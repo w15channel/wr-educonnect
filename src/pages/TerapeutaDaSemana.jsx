@@ -16,7 +16,7 @@ import { format } from 'date-fns';
 import { toast } from 'sonner';
 import { roundScore } from '@/lib/scoreUtils';
 import { sortBySequence } from '@/lib/sequenceUtils';
-import { resolveAvatarEmoji } from '@/lib/avatarUtils';
+import { resolveStudentIdentity } from '@/lib/studentIdentity';
 import RelatosMural from '@/components/therapist/RelatosMural';
 import ParticipationCelebration from '@/components/shared/ParticipationCelebration';
 import { publishToStudentWallBatch } from '@/lib/studentWallPost';
@@ -230,11 +230,13 @@ export default function TerapeutaDaSemana() {
     const normalizedEmail = normalizeStudentEmail(email);
     const code = accessCodes.find(c => normalizeStudentEmail(c.student_email) === normalizedEmail);
     const profile = studentProfiles.find(p => normalizeStudentEmail(p.student_email) === normalizedEmail);
+    // Identidade unificada: StudentProfile como fonte primária, AccessCode como fallback
+    const identity = resolveStudentIdentity(code, profile);
     return {
-      name: profile?.nickname || code?.profile_name || code?.student_name || email,
-      photo: code?.profile_photo_url || profile?.photo_url || '',
-      color: code?.profile_avatar_color || profile?.avatar_color || '#5b5ef4',
-      avatarEmoji: resolveAvatarEmoji(code?.profile_avatar_emoji),
+      name: identity.name,
+      photo: identity.photoUrl,
+      color: identity.avatarColor,
+      avatarEmoji: identity.avatarEmoji,
     };
   };
 
