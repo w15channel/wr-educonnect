@@ -14,6 +14,7 @@ import { toast } from 'sonner';
 import jsPDF from 'jspdf';
 import html2canvas from 'html2canvas';
 import { buildParticipationRanking } from '@/lib/participationUtils';
+import { resolveStudentIdentity } from '@/lib/studentIdentity';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, WR_CERTIFICATE_LOGO } from '@/lib/brand';
 import { saveBlobWithPicker, shareBlob } from '@/lib/fileExport';
 
@@ -202,9 +203,10 @@ export default function Monitores() {
       for (let i = 0; i < topMonitors.length; i++) {
         const r = topMonitors[i];
         const code = accessCodes.find(c => c.student_email === r.email);
+        const profile = profiles.find(p => p.student_email === r.email);
         await base44.entities.MonitorHistory.create({
           student_email: r.email,
-          student_name: getDisplayName(r.email) || code?.profile_name || code?.student_name || r.email,
+          student_name: resolveStudentIdentity(code, profile).name,
           period_start: newPeriodStart,
           period_end: newPeriodEnd,
           rank_position: i + 1,
@@ -230,10 +232,12 @@ export default function Monitores() {
 
   const getStudentInfo = (email) => {
     const code = accessCodes.find(c => c.student_email === email);
+    const profile = profiles.find(p => p.student_email === email);
+    const identity = resolveStudentIdentity(code, profile);
     return {
-      name: getDisplayName(email) || code?.profile_name || code?.student_name || email,
-      photo: code?.profile_photo_url || '',
-      color: code?.profile_avatar_color || '#5b5ef4',
+      name: identity.name,
+      photo: identity.photoUrl,
+      color: identity.avatarColor,
     };
   };
 
