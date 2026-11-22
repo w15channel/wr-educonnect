@@ -25,7 +25,7 @@ const VoiceDictationButton = forwardRef(function VoiceDictationButton({ value = 
       title={listening ? 'Desligar microfone' : 'Escrever falando'}
       aria-label={listening ? 'Parar de ditar' : 'Escrever falando'}
       aria-pressed={listening}
-      className={`inline-flex items-center justify-center w-8 h-8 rounded-full border transition-colors shrink-0 ${
+      className={`inline-flex items-center justify-center w-9 h-9 sm:w-8 sm:h-8 rounded-full border transition-colors shrink-0 ${
         listening
           ? 'border-red-400 bg-red-500 text-white animate-pulse'
           : 'border-border bg-secondary text-muted-foreground hover:text-foreground'
