@@ -134,7 +134,7 @@ export default function ChecklistReturnBar() {
     } Quando você terminar, toque em "Concluir etapa" aqui no menu flutuante.`;
     voice.speak(script);
     return () => voice.stop();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+     
   }, [phase, effectiveKey, moduleNumber, isChecklistPage]);
 
   const handleSaveDone = useCallback(

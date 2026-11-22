@@ -4,18 +4,17 @@ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { adminApi } from '@/lib/adminApi';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
-import { Heart, Shuffle, UserCheck, ClipboardList, Star, Lock, CheckCircle2, Trash2, ArrowLeftRight, Send, Phone, Mail, Archive } from 'lucide-react';
+import { Heart, Shuffle, UserCheck, ClipboardList, Lock, CheckCircle2, Trash2, ArrowLeftRight, Send, Phone, Mail, Archive } from 'lucide-react';
 import { ClickableStudent } from '@/components/shared/StudentProfileCard';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
-import { Slider } from '@/components/ui/slider';
 import { Badge } from '@/components/ui/badge';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { format } from 'date-fns';
 import { toast } from 'sonner';
-import { formatScore, roundScore } from '@/lib/scoreUtils';
+import { roundScore } from '@/lib/scoreUtils';
 import { sortBySequence } from '@/lib/sequenceUtils';
 import { resolveAvatarEmoji } from '@/lib/avatarUtils';
 import RelatosMural from '@/components/therapist/RelatosMural';
@@ -23,7 +22,6 @@ import ParticipationCelebration from '@/components/shared/ParticipationCelebrati
 import { publishToStudentWallBatch } from '@/lib/studentWallPost';
 import { buildScoreBalancedPairings, getLatestPairingDate, getStudentPendingReports, isActiveStudent, normalizeStudentEmail } from '@/lib/therapistPairings';
 import { visiblePairingsForReportWall } from '@/lib/therapistReports';
-import { pickAutoCorrectionResponse } from '@/lib/autoCorrectionResponses';
 
 export default function TerapeutaDaSemana() {
   const { user: session } = useOutletContext();
