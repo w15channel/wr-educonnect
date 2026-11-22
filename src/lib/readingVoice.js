@@ -1,0 +1,250 @@
+// Voz de leitura da Apostila — "nossa voz" feminina do portal.
+//
+// O áudio é gerado pela função de backend `generateReaderVoice`:
+//   • ElevenLabs (voz dedicada WR-THERAPHY, pt-BR) quando há chave configurada;
+//   • senão (ou se a cota acabar), o TTS gratuito do Pollinations, voz feminina.
+//
+// Cada bloco gerado fica guardado em IndexedDB neste dispositivo (30 dias,
+// no máx. 300 blocos), então a segunda leitura é instantânea e sem custo.
+// Se o serviço falhar, o módulo devolve null — e o leitor da apostila cai na
+// voz nativa do navegador (comportamento existente em Apostila.jsx).
+//
+// Este módulo NÃO faz parte da Luna: é totalmente independente.
+
+const CACHE_DB_NAME = 'wr-reading-voice';
+const CACHE_STORE = 'audio';
+const CACHE_DB_VERSION = 1;
+const MAX_CACHE_ENTRIES = 300;
+const CACHE_TTL_MS = 30 * 24 * 60 * 60 * 1000; // 30 dias
+// Após uma falha do serviço, esperamos um pouco antes de tentar de novo
+// (no intervalo, o leitor usa a voz nativa do navegador).
+const FAILURE_COOLDOWN_MS = 2 * 60 * 1000;
+
+let cooledUntil = 0;
+const inFlight = new Map();
+
+/**
+ * Prepara o texto para narração: quebras de parágrafo viram pausas de
+ * frase (ponto), espaços são colapsados e o texto termina com pontuação.
+ */
+export function normalizeForReading(text) {
+  let normalized = String(text || '');
+  normalized = normalized.replace(/[\f\x00\x0B]/g, ' ');
+  normalized = normalized.replace(/\n{2,}/g, '. ');
+  normalized = normalized.replace(/\n/g, ' ');
+  normalized = normalized.replace(/ {2,}/g, ' ');
+  normalized = normalized.replace(/\.{2,}/g, '.');
+  normalized = normalized.replace(/-{2,}/g, ', ');
+  normalized = normalized.trim();
+  if (normalized && !/[.!?,;:]$/.test(normalized)) {
+    normalized += '.';
+  }
+  return normalized;
+}
+
+function hashText(text) {
+  const str = String(text || '');
+  let hash = 5381;
+  for (let i = 0; i < str.length; i += 1) {
+    hash = ((hash << 5) + hash) + str.charCodeAt(i);
+    hash = hash & 0xffffffff;
+  }
+  return Math.abs(hash).toString(36);
+}
+
+/** Chave estável do cache para um texto (idêntica em todo dispositivo). */
+export function readingVoiceKey(text) {
+  return `v1:reader:${hashText(normalizeForReading(text))}`;
+}
+
+/** Converte a resposta base64 da função de backend em Blob de áudio. */
+export function base64ToBlob(base64, contentType = 'audio/mpeg') {
+  const binary = atob(String(base64 || ''));
+  const bytes = new Uint8Array(binary.length);
+  for (let i = 0; i < binary.length; i += 1) {
+    bytes[i] = binary.charCodeAt(i);
+  }
+  return new Blob([bytes], { type: contentType });
+}
+
+// ── Cache em IndexedDB ─────────────────────────────────────────────────
+
+let dbPromise = null;
+
+function openCache() {
+  if (typeof window === 'undefined' || typeof window.indexedDB === 'undefined') {
+    return Promise.resolve(null);
+  }
+  if (!dbPromise) {
+    dbPromise = new Promise((resolve) => {
+      let request;
+      try {
+        request = window.indexedDB.open(CACHE_DB_NAME, CACHE_DB_VERSION);
+      } catch {
+        resolve(null);
+        return;
+      }
+      request.onupgradeneeded = () => {
+        const db = request.result;
+        if (!db.objectStoreNames.contains(CACHE_STORE)) {
+          db.createObjectStore(CACHE_STORE, { keyPath: 'key' });
+        }
+      };
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => resolve(null);
+    });
+  }
+  return dbPromise;
+}
+
+function store(db, mode) {
+  return db.transaction(CACHE_STORE, mode).objectStore(CACHE_STORE);
+}
+
+function requestAsPromise(request) {
+  return new Promise((resolve, reject) => {
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error);
+  });
+}
+
+async function cacheGet(key) {
+  const db = await openCache();
+  if (!db) return null;
+  try {
+    const entry = await requestAsPromise(store(db, 'readonly').get(key));
+    if (!entry?.blob || Date.now() - (entry.ts || 0) > CACHE_TTL_MS) return null;
+    return entry.blob;
+  } catch {
+    return null;
+  }
+}
+
+async function cacheSet(key, blob) {
+  const db = await openCache();
+  if (!db) return;
+  try {
+    await requestAsPromise(store(db, 'readwrite').put({ key, blob, ts: Date.now() }));
+    await evictIfFull(db);
+  } catch {
+    // Cache é conveniência: falha aqui não deve impedir a leitura.
+  }
+}
+
+async function evictIfFull(db) {
+  const keys = await requestAsPromise(store(db, 'readonly').getAllKeys()).catch(() => []);
+  if (!keys.length || keys.length <= MAX_CACHE_ENTRIES + 10) return;
+  const entries = [];
+  await new Promise((resolve) => {
+    const cursorRequest = store(db, 'readonly').openCursor();
+    cursorRequest.onsuccess = () => {
+      const cursor = cursorRequest.result;
+      if (!cursor) return resolve();
+      if (cursor.value?.ts) entries.push({ key: cursor.key, ts: cursor.value.ts });
+      cursor.continue();
+    };
+    cursorRequest.onerror = () => resolve();
+  });
+  entries.sort((a, b) => a.ts - b.ts);
+  const toDelete = entries.slice(0, keys.length - MAX_CACHE_ENTRIES).map((entry) => entry.key);
+  if (!toDelete.length) return;
+  await new Promise((resolve) => {
+    const writeTx = store(db, 'readwrite');
+    toDelete.forEach((key) => writeTx.delete(key));
+    writeTx.oncomplete = () => resolve();
+    writeTx.onerror = () => resolve();
+  });
+}
+
+// ── Geração de áudio ───────────────────────────────────────────────────
+
+async function fetchReadingAudioBlob(normalizedText) {
+  // Import dinâmico: o client do Base44 só existe no navegador.
+  const { base44 } = await import('@/api/base44Client');
+  const response = await base44.functions.invoke('generateReaderVoice', { text: normalizedText });
+  const data = response?.data ?? response;
+  if (!data?.success || !data.audio_base64) {
+    throw new Error(data?.error || 'A narração em voz feminina retornou uma resposta inválida.');
+  }
+  return base64ToBlob(data.audio_base64, data.content_type || 'audio/mpeg');
+}
+
+async function getOrFetchBlob(text) {
+  const normalized = normalizeForReading(text);
+  if (!normalized) return null;
+  if (Date.now() < cooledUntil) return null;
+
+  const key = readingVoiceKey(text);
+  const cached = await cacheGet(key);
+  if (cached) return cached;
+
+  if (!inFlight.has(key)) {
+    inFlight.set(key, fetchReadingAudioBlob(normalized)
+      .then((blob) => {
+        cacheSet(key, blob);
+        return blob;
+      })
+      .catch((error) => {
+        cooledUntil = Date.now() + FAILURE_COOLDOWN_MS;
+        console.warn('Voz de leitura indisponível, usando a voz nativa.', error?.message || error);
+        throw error;
+      })
+      .finally(() => {
+        inFlight.delete(key);
+      }));
+  }
+
+  return inFlight.get(key);
+}
+
+function makeAudio(blob) {
+  const audio = new Audio(URL.createObjectURL(blob));
+  audio.preload = 'auto';
+  return audio;
+}
+
+/**
+ * Retorna um <Audio> pronto para tocar com a voz de leitura da apostila.
+ * Devolve null quando o texto está vazio ou o serviço falhou — o chamador
+ * deve, nesse caso, usar a voz nativa do navegador.
+ */
+export async function createReadingVoiceAudio(text) {
+  const blob = await getOrFetchBlob(text).catch(() => null);
+  return blob ? makeAudio(blob) : null;
+}
+
+/**
+ * Pré-carrega (ou confirma no cache) o áudio de um bloco sem tocar —
+ * usado para o botão "Play" responder na hora e para buscar o próximo
+// bloco enquanto o atual está sendo lido.
+ */
+export function prefetchReadingVoice(text) {
+  return getOrFetchBlob(text).catch(() => null);
+}
+
+/** Libera um <Audio> criado por este módulo (revoga a blob URL). */
+export function releaseReadingVoiceAudio(audio) {
+  if (!audio) return;
+  audio.onended = null;
+  audio.onerror = null;
+  audio.ontimeupdate = null;
+  audio.oncanplaythrough = null;
+  const src = audio.src;
+  audio.removeAttribute('src');
+  audio.load();
+  if (typeof URL !== 'undefined' && src && src.startsWith('blob:')) {
+    URL.revokeObjectURL(src);
+  }
+}
+
+/** Limpa todo o cache local de narração (uso em manutenção/debug). */
+export async function clearReadingVoiceCache() {
+  const db = await openCache();
+  if (!db) return;
+  await new Promise((resolve) => {
+    const tx = store(db, 'readwrite');
+    tx.clear();
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => resolve();
+  });
+}
