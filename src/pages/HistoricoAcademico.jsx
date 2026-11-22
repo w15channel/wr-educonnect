@@ -11,12 +11,11 @@ import { toast } from 'sonner';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import jsPDF from 'jspdf';
 import html2canvas from 'html2canvas';
-import { formatScore, roundScore, capScore } from '@/lib/scoreUtils';
+import { roundScore, capScore } from '@/lib/scoreUtils';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, WR_CERTIFICATE_LOGO, WR_SIGNATURE_IMAGE } from '@/lib/brand';
 import { saveBlobWithPicker, shareBlob } from '@/lib/fileExport';
 import { buildStudentAcademicData } from '@/lib/buildStudentAcademicData';
 import { formatDuration } from '@/lib/durationUtils';
-import { resolveItemModule } from '@/lib/moduleAttribution';
 import useModuleAccess from '@/hooks/useModuleAccess';
 
 const HISTORY_MODULES = Array.from({ length: 10 }, (_, index) => index + 1);

@@ -165,7 +165,7 @@ function StudentParticipationDetail({ entry, data, onBack }) {
           ) : (
             watchedLessons.map((item) => (
               <div key={item.id} className="bg-card border border-border rounded-xl px-4 py-3 flex items-center justify-between gap-3">
-                <span className="text-sm font-medium text-foreground">{item.title}</span>
+                <span className="text-sm font-medium text-foreground min-w-0 truncate">{item.title}</span>
                 <span className="text-xs font-bold text-emerald-600 flex items-center gap-1 shrink-0">
                   <CheckCircle size={13} /> Concluída
                 </span>
@@ -181,7 +181,7 @@ function StudentParticipationDetail({ entry, data, onBack }) {
             submittedTasks.map((item) => (
               <div key={item.id} className="bg-card border border-border rounded-xl px-4 py-3 space-y-1">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-sm font-semibold text-foreground">{item.title}</span>
+                  <span className="text-sm font-semibold text-foreground min-w-0 truncate">{item.title}</span>
                   <span className="text-xs font-bold text-emerald-600 flex items-center gap-1 shrink-0">
                     <CheckCircle size={13} /> Participação registrada
                   </span>
@@ -235,7 +235,7 @@ function StudentParticipationDetail({ entry, data, onBack }) {
           ) : (
             [...therapistItems, ...mentorshipItems, ...ofensivaItems].map((item) => (
               <div key={item.id} className="bg-card border border-border rounded-xl px-4 py-3 flex items-center justify-between gap-3">
-                <span className="text-sm text-foreground">{item.title}</span>
+                <span className="text-sm text-foreground min-w-0 truncate">{item.title}</span>
                 <span className="text-xs font-bold text-emerald-600 flex items-center gap-1 shrink-0">
                   <CheckCircle size={13} /> Realizada
                 </span>
@@ -439,13 +439,13 @@ export default function ScoreControl() {
             placeholder="Buscar aluno por nome ou e-mail..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="pl-9 h-9"
+            className="pl-9 h-10 sm:h-9"
           />
         </div>
         <select
           value={selectedModule}
           onChange={(e) => setSelectedModule(e.target.value)}
-          className="h-9 rounded-lg border border-border bg-background px-3 text-xs font-bold text-foreground"
+          className="h-10 sm:h-9 w-full sm:w-auto rounded-lg border border-border bg-background px-3 text-xs font-bold text-foreground"
         >
           <option value="all">Somatória Geral (Todos os módulos)</option>
           {Array.from({ length: 10 }, (_, i) => i + 1).map((modNum) => (
@@ -504,14 +504,17 @@ export default function ScoreControl() {
                       </p>
                     </div>
                     <p className="text-[11px] text-muted-foreground truncate">
-                      {item.stats.lessons} aulas · {item.stats.tasks} tarefas · {item.stats.exams} provas · {item.stats.forum} debates · {item.stats.ofensivas} ofensivas
+                      {/* Mobile: resumo compacto (as 3 métricas principais cabem sem truncar); desktop: quebra completa */}
+                      <span className="sm:hidden">{item.stats.lessons} aulas · {item.stats.tasks} tarefas · {item.stats.exams} provas</span>
+                      <span className="hidden sm:inline">{item.stats.lessons} aulas · {item.stats.tasks} tarefas · {item.stats.exams} provas · {item.stats.forum} debates · {item.stats.ofensivas} ofensivas</span>
                     </p>
                   </div>
 
                   <div className="flex items-center gap-1.5 bg-primary/10 border border-primary/20 px-3 py-1.5 rounded-full shrink-0">
                     <Activity size={13} className="text-primary" />
                     <span className="text-xs font-black text-primary">
-                      {item.total} {item.total === 1 ? 'atividade' : 'atividades'}
+                      {item.total}
+                      <span className="hidden sm:inline">{item.total === 1 ? ' atividade' : ' atividades'}</span>
                     </span>
                   </div>
                 </div>

@@ -6,7 +6,6 @@ import { toast } from 'sonner';
 import { base44 } from '@/api/base44Client';
 import { adminApi } from '@/lib/adminApi';
 import { LESSON_FEEDBACK_OPTIONS, randomLessonFeedback } from '@/lib/lessonFeedback';
-import { formatScore, roundScore, SCORE_RULES } from '@/lib/scoreUtils';
 import { sortBySequence } from '@/lib/sequenceUtils';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';

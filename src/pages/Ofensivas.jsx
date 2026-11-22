@@ -4,7 +4,7 @@ import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useCustomAuth } from '@/lib/CustomAuthContext';
 import { base44 } from '@/api/base44Client';
 import {
-  Flame, CheckCircle, Star, Zap, BookOpen, Loader2, Users, Calendar, Lock, Send, ClipboardList
+  Flame, CheckCircle, Zap, BookOpen, Loader2, Users, Calendar, Lock, Send, ClipboardList
 } from 'lucide-react';
 import GameModal from '@/components/ofensivas/GameModal';
 import OwlGuide from '@/components/ofensivas/OwlGuide';
