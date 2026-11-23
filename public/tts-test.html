@@ -137,7 +137,10 @@ $('btn-synth').addEventListener('click', async () => {
 $('btn-clear').addEventListener('click', async () => {
   const n = await clearAssets();
   $('bar').style.width = '0%';
-  $('st-asset').textContent = `Removidos ${n} asset(s) do IndexedDB.`;
+  $('st-asset').innerHTML =
+    `Removidos ${n} asset(s) do IndexedDB. ` +
+    '<span class="muted">(As sessões já criadas nesta página continuam em memória — ' +
+    'recarregue a página para liberá-las.)</span>';
   $('st-synth').textContent = 'Aguardando assets…';
   $('btn-synth').disabled = true;
   $('audio-wrap').innerHTML = '';
