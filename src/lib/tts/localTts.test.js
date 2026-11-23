@@ -10,6 +10,10 @@ const mocks = vi.hoisted(() => ({
   deleteAssetBlob: vi.fn(async () => {}),
   loadOrt: vi.fn(async () => ({})),
   createModelSessions: vi.fn(),
+  synthesizeChunk: vi.fn(async () => new Float32Array()),
+  espeakInitialize: vi.fn(async () => {}),
+  espeakSetVoice: vi.fn(),
+  espeakGetPhonemes: vi.fn(),
 }));
 vi.mock('./idbStore.js', () => ({
   getAssetBlob: mocks.getAssetBlob,
@@ -21,12 +25,13 @@ vi.mock('./idbStore.js', () => ({
 vi.mock('./engine.js', () => ({
   loadOrt: mocks.loadOrt,
   createModelSessions: mocks.createModelSessions,
-  synthesizeChunk: vi.fn(async () => new Float32Array()),
+  synthesizeChunk: mocks.synthesizeChunk,
 }));
 
 vi.mock('espeak-phonemizer', () => ({
-  initialize: vi.fn(async () => {}),
-  setVoice: vi.fn(),
+  initialize: mocks.espeakInitialize,
+  setVoice: mocks.espeakSetVoice,
+  getPhonemes: mocks.espeakGetPhonemes,
 }));
 
 /** Importa localTts.js "fresco" (reset do estado de módulos: engines etc). */
@@ -52,6 +57,13 @@ beforeEach(() => {
   mocks.deleteAssetBlob.mockReset();
   mocks.loadOrt.mockReset();
   mocks.createModelSessions.mockReset();
+  mocks.synthesizeChunk.mockReset();
+  mocks.synthesizeChunk.mockResolvedValue(new Float32Array());
+  mocks.espeakGetPhonemes.mockReset();
+  // fonemas plausíveis (minúsculas do próprio texto mapeiam no vocab)
+  mocks.espeakGetPhonemes.mockImplementation((t) => [
+    { phonemes: String(t).toLowerCase(), terminator: '', isSentenceEnd: false },
+  ]);
 });
 
 afterEach(() => {
@@ -274,5 +286,54 @@ describe('warmUpLocalTts', () => {
     expect(await mod.warmUpLocalTts()).toBe(false); // 1ª: falhou
     expect(await mod.warmUpLocalTts()).toBe(true); // 2ª: tenta de novo e consegue
     expect(mocks.createModelSessions).toHaveBeenCalledTimes(2);
+  });
+});
+
+// ── generateWithLocalTts ───────────────────────────────────────────────
+
+describe('generateWithLocalTts', () => {
+  beforeEach(() => {
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
+    mocks.synthesizeChunk.mockResolvedValue(new Float32Array(2400).fill(0.05));
+  });
+
+  it('sintetiza e devolve um Blob WAV (velocidade padrão 1)', async () => {
+    const mod = await freshLocalTts();
+    const blob = await mod.generateWithLocalTts('Olá, mundo.');
+    expect(blob).toBeInstanceOf(Blob);
+    expect(blob.type).toBe('audio/wav');
+    expect(blob.size).toBeGreaterThan(44);
+    expect(mocks.synthesizeChunk).toHaveBeenCalledWith(
+      expect.anything(),
+      expect.anything(),
+      expect.objectContaining({ speed: 1 }),
+    );
+  });
+
+  it('passa a velocidade pedida ao tensor do modelo', async () => {
+    const mod = await freshLocalTts();
+    await mod.generateWithLocalTts('Olá, mundo.', { speed: 1.5 });
+    expect(mocks.synthesizeChunk).toHaveBeenCalledWith(
+      expect.anything(),
+      expect.anything(),
+      expect.objectContaining({ speed: 1.5 }),
+    );
+  });
+
+  it('limita a velocidade ao intervalo do modelo (0.5–2)', async () => {
+    const mod = await freshLocalTts();
+    await mod.generateWithLocalTts('Olá, mundo.', { speed: 5 });
+    expect(mocks.synthesizeChunk).toHaveBeenLastCalledWith(
+      expect.anything(),
+      expect.anything(),
+      expect.objectContaining({ speed: 2 }),
+    );
+    await mod.generateWithLocalTts('Olá, mundo.', { speed: 0.1 });
+    expect(mocks.synthesizeChunk).toHaveBeenLastCalledWith(
+      expect.anything(),
+      expect.anything(),
+      expect.objectContaining({ speed: 0.5 }),
+    );
   });
 });

@@ -58,9 +58,15 @@ function hashText(text) {
   return Math.abs(hash).toString(36);
 }
 
-/** Chave estável do cache para um texto (idêntica em todo dispositivo). */
-export function readingVoiceKey(text) {
-  return `v1:reader:${hashText(normalizeForReading(text))}`;
+/**
+ * Chave estável do cache para um texto + velocidade (idêntica em todo
+ * dispositivo). A velocidade entra na chave porque o áudio local é
+ * gerado com a velocidade embutida no modelo: o mesmo texto em 1x e 2x
+ * são áudios diferentes. Entradas antigas (sem sufixo) simplesmente
+ * saem do caminho — o TTL/evicção as limpa.
+ */
+export function readingVoiceKey(text, rate = 1) {
+  return `v1:reader:${hashText(normalizeForReading(text))}:${String(rate)}`;
 }
 
 /** Converte a resposta base64 da função de backend em Blob de áudio. */
@@ -114,23 +120,31 @@ function requestAsPromise(request) {
   });
 }
 
+/**
+ * Devolve { blob, genRate } ou null. `genRate` é a velocidade embutida
+ * na GERAÇÃO: 1 para o backend, a velocidade real para o áudio local
+ * (o modelo já o gerou mais rápido). Entradas antigas (pré-speed) não
+ * têm o campo — todas eram geradas em velocidade 1, então `?? 1`.
+ */
 async function cacheGet(key) {
   const db = await openCache();
   if (!db) return null;
   try {
     const entry = await requestAsPromise(store(db, 'readonly').get(key));
     if (!entry?.blob || Date.now() - (entry.ts || 0) > CACHE_TTL_MS) return null;
-    return entry.blob;
+    return { blob: entry.blob, genRate: entry.genRate ?? 1 };
   } catch {
     return null;
   }
 }
 
-async function cacheSet(key, blob) {
+async function cacheSet(key, blob, genRate) {
   const db = await openCache();
   if (!db) return;
   try {
-    await requestAsPromise(store(db, 'readwrite').put({ key, blob, ts: Date.now() }));
+    await requestAsPromise(
+      store(db, 'readwrite').put({ key, blob, genRate, ts: Date.now() }),
+    );
     await evictIfFull(db);
   } catch {
     // Cache é conveniência: falha aqui não deve impedir a leitura.
@@ -164,15 +178,20 @@ async function evictIfFull(db) {
 
 // ── Geração de áudio ───────────────────────────────────────────────────
 
-async function fetchReadingAudioBlob(normalizedText) {
+/**
+ * Devolve { blob, genRate }. `genRate` = velocidade embutida na geração
+ * (1 no backend — a velocidade dele é aplicada só na reprodução; a
+ * velocidade pedida no local — o modelo já gerou o áudio mais rápido).
+ */
+async function fetchReadingAudioBlob(normalizedText, rate) {
   // 1ª chance: a nossa voz NO DISPOSITIVO (Kokoro-82M via
   // onnxruntime-web/WASM — gratuita, privada e sem cota). Só responde se o
   // aluno já baixou o modelo no leitor da apostila; caso contrário devolve
   // null na hora, sem iniciar nenhum download por conta própria.
   try {
     const { generateWithLocalTts } = await import('@/lib/tts/localTts');
-    const localBlob = await generateWithLocalTts(normalizedText);
-    if (localBlob) return localBlob;
+    const localBlob = await generateWithLocalTts(normalizedText, { speed: rate });
+    if (localBlob) return { blob: localBlob, genRate: rate };
   } catch {
     // seguimos para o backend
   }
@@ -185,23 +204,23 @@ async function fetchReadingAudioBlob(normalizedText) {
   if (!data?.success || !data.audio_base64) {
     throw new Error(data?.error || 'A narração em voz feminina retornou uma resposta inválida.');
   }
-  return base64ToBlob(data.audio_base64, data.content_type || 'audio/mpeg');
+  return { blob: base64ToBlob(data.audio_base64, data.content_type || 'audio/mpeg'), genRate: 1 };
 }
 
-async function getOrFetchBlob(text) {
+async function getOrFetchBlob(text, rate = 1) {
   const normalized = normalizeForReading(text);
   if (!normalized) return null;
   if (Date.now() < cooledUntil) return null;
 
-  const key = readingVoiceKey(text);
+  const key = readingVoiceKey(text, rate);
   const cached = await cacheGet(key);
   if (cached) return cached;
 
   if (!inFlight.has(key)) {
-    inFlight.set(key, fetchReadingAudioBlob(normalized)
-      .then((blob) => {
-        cacheSet(key, blob);
-        return blob;
+    inFlight.set(key, fetchReadingAudioBlob(normalized, rate)
+      .then((result) => {
+        cacheSet(key, result.blob, result.genRate);
+        return result;
       })
       .catch((error) => {
         cooledUntil = Date.now() + FAILURE_COOLDOWN_MS;
@@ -216,29 +235,38 @@ async function getOrFetchBlob(text) {
   return inFlight.get(key);
 }
 
-function makeAudio(blob) {
+/**
+ * O `audio` já sai com a velocidade correta: `playbackRate = rate /
+ * genRate`. Para o backend (genRate 1) é a mesma fórmula de antes; para o
+ * local o modelo já embutiu a velocidade, então o playbackRate fica 1 (ou
+ * a fração, se a velocidade mudar em tempo real — ver Apostila.jsx).
+ */
+function makeAudio(blob, rate, genRate) {
   const audio = new Audio(URL.createObjectURL(blob));
   audio.preload = 'auto';
+  audio.readingVoiceGenRate = genRate;
+  audio.playbackRate = rate / genRate;
   return audio;
 }
 
 /**
- * Retorna um <Audio> pronto para tocar com a voz de leitura da apostila.
- * Devolve null quando o texto está vazio ou o serviço falhou — o chamador
- * deve, nesse caso, usar a voz nativa do navegador.
+ * Retorna um <Audio> pronto para tocar com a voz de leitura da apostila,
+ * já com a velocidade pedida aplicada (ver makeAudio). Devolve null quando
+ * o texto está vazio ou o serviço falhou — o chamador deve, nesse caso,
+ * usar a voz nativa do navegador.
  */
-export async function createReadingVoiceAudio(text) {
-  const blob = await getOrFetchBlob(text).catch(() => null);
-  return blob ? makeAudio(blob) : null;
+export async function createReadingVoiceAudio(text, rate = 1) {
+  const result = await getOrFetchBlob(text, rate).catch(() => null);
+  return result ? makeAudio(result.blob, rate, result.genRate) : null;
 }
 
 /**
  * Pré-carrega (ou confirma no cache) o áudio de um bloco sem tocar —
  * usado para o botão "Play" responder na hora e para buscar o próximo
-// bloco enquanto o atual está sendo lido.
+ * bloco enquanto o atual está sendo lido.
  */
-export function prefetchReadingVoice(text) {
-  return getOrFetchBlob(text).catch(() => null);
+export function prefetchReadingVoice(text, rate = 1) {
+  return getOrFetchBlob(text, rate).catch(() => null);
 }
 
 /** Libera um <Audio> criado por este módulo (revoga a blob URL). */
