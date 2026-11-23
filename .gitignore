@@ -31,7 +31,10 @@ dist-ssr
 .vite
 base44/.app.jsonc
 
-# Binários grandes do TTS in-browser (não versionados: vão para o GitHub
-# Release "tts-models-v0.1.0"; protótipo de validação em .tts-proto/)
+# TTS in-browser: os assets VIVEM versionados em public/tts-assets/
+# (commit pinado em src/lib/tts/assets.js — distribuição via
+# raw.githubusercontent.com, sem GitHub Release). release-assets/ é
+# staging obsoleto (fallback Drive) e .tts-proto/ guarda o protótipo
+# de validação.
 release-assets/
 .tts-proto/
