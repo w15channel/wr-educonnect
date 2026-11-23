@@ -2,10 +2,11 @@
 //
 // Ciclo de vida:
 //   1. `downloadTtsAssets()` — baixa modelo/voz/G2P (arquivos versionados
-//      em public/tts-assets → IndexedDB), com progresso. O usuário decide
-//      (botão no leitor). O runtime ORT (~15 MB) não entra neste download:
-//      o próprio ORT o busca de ASSET_BASE na primeira síntese (fica no
-//      cache HTTP do navegador).
+//      em public/tts-assets → IndexedDB), com progresso e 2 arquivos em
+//      paralelo, com novas tentativas em falhas transitórias. O usuário
+//      decide (botão no leitor). Ao fim, os motores são aquecidos em
+//      segundo plano (o ORT busca seu runtime ~15 MB de ASSET_BASE; o
+//      cache HTTP do navegador o mantém para a primeira síntese).
 //   2. `generateWithLocalTts(text)` — se os assets já estão no dispositivo
 //      (baixados agora ou numa visita anterior), inicializa os motores e
 //      sintetiza; caso contrário devolve null na hora (o chamador usa o
@@ -64,11 +65,38 @@ export function ttsDownloadInfo() {
 
 const ASSET_ORDER = ['modelA', 'modelB', 'modelC', 'voice', 'espeakWasm', 'espeakManifest', 'espeakData'];
 
+/**
+ * Baixa um arquivo com novas tentativas: falhas de rede e respostas
+ * transitórias (5xx, 408, 429) são repetidas com espera crescente;
+ * 4xx determinísticos (404, 403, …) falham na hora. Devolve o Blob.
+ * `delayMs` controla a espera base entre tentativas (1 s em produção).
+ */
+export async function fetchWithRetries(url, { tries = 3, delayMs = 1000 } = {}) {
+  let lastError = null;
+  for (let attempt = 1; attempt <= tries; attempt += 1) {
+    let response;
+    try {
+      response = await fetch(url, { credentials: 'omit' });
+    } catch (error) {
+      lastError = error; // falha de rede: repetível
+    }
+    if (response) {
+      if (response.ok) return response.blob();
+      lastError = new Error(`HTTP ${response.status}`);
+      const retryable = response.status >= 500 || response.status === 408 || response.status === 429;
+      if (!retryable) break; // 4xx determinístico: não adianta repetir
+    }
+    if (attempt < tries) await new Promise((resolve) => setTimeout(resolve, delayMs * attempt));
+  }
+  throw lastError;
+}
+
 let downloading = null;
 
 /**
- * Baixa (ou confirma no IndexedDB) todos os assets do TTS.
- * Idempotente: assets já baixados são pulados. Devolve true ao final.
+ * Baixa (ou confirma no IndexedDB) todos os assets do TTS, com 2 arquivos
+ * em paralelo. Idempotente: assets já baixados são pulados. Devolve true
+ * ao final; falha (após as tentativas) rejeita com o erro do arquivo.
  */
 export async function downloadTtsAssets({ onProgress } = {}) {
   if (downloading) return downloading;
@@ -81,31 +109,38 @@ export async function downloadTtsAssets({ onProgress } = {}) {
       if (onProgress) onProgress({ done, total, progress, label });
     };
     report('Preparando o download');
-    for (const key of ASSET_ORDER) {
-      const asset = ASSETS[key];
-      const existing = await getAssetBlob(key);
-      if (existing && existing.size === asset.size) {
-        done += asset.size;
-        report(asset.label);
-        continue;
+    const queue = [...ASSET_ORDER];
+    let firstError = null;
+    const worker = async () => {
+      while (queue.length > 0 && !firstError) {
+        const key = queue.shift();
+        const asset = ASSETS[key];
+        try {
+          const existing = await getAssetBlob(key);
+          if (!(existing && existing.size === asset.size)) {
+            const blob = await fetchWithRetries(assetUrl(key));
+            if (blob.size !== asset.size) {
+              throw new Error(`Arquivo corrompido no download: ${asset.file} (${blob.size} ≠ ${asset.size} bytes).`);
+            }
+            await putAssetBlob(key, blob);
+          }
+          done += asset.size;
+          report(asset.label);
+        } catch (error) {
+          firstError = firstError || error;
+        }
       }
-      const response = await fetch(assetUrl(key), { credentials: 'omit' });
-      if (!response.ok) {
-        throw new Error(`Falha ao baixar ${asset.file} (HTTP ${response.status}).`);
-      }
-      const blob = await response.blob();
-      if (blob.size !== asset.size) {
-        throw new Error(`Arquivo corrompido no download: ${asset.file} (${blob.size} ≠ ${asset.size} bytes).`);
-      }
-      await putAssetBlob(key, blob);
-      done += asset.size;
-      report(asset.label);
-    }
+    };
+    await Promise.all([worker(), worker()]);
+    if (firstError) throw firstError;
     // Versão anterior baixava um modelo único "model" (163 MB); o modelo
     // agora é dividido em modelA/B/C. Remove a chave antiga, se existir,
     // para liberar o espaço no dispositivo.
     await deleteAssetBlob('model');
     setState({ status: 'idle', detail: '', progress: 1 });
+    // Aquece os motores em segundo plano (3 sessões ORT + eSpeak): a
+    // primeira leitura não precisa esperar a inicialização (~10 s).
+    ensureEngines().catch(() => {});
     return true;
   })();
   try {
@@ -174,12 +209,33 @@ async function initEngines() {
 function ensureEngines() {
   if (engines) return Promise.resolve(engines);
   if (!enginesPromise) {
-    enginesPromise = initEngines().then((result) => {
-      if (!result) enginesPromise = null;
-      return result;
-    });
+    enginesPromise = initEngines().then(
+      (result) => {
+        if (!result) enginesPromise = null;
+        return result;
+      },
+      (error) => {
+        // Falha transitória (ex.: o fetch do kernel WASM tropeçou): a
+        // próxima chamada tenta de novo, em vez de reutilizar o erro.
+        enginesPromise = null;
+        throw error;
+      },
+    );
   }
   return enginesPromise;
+}
+
+/**
+ * Aquece os motores em segundo plano quando os assets já estão no
+ * dispositivo (3 sessões ORT + eSpeak, ~10 s), para a primeira leitura
+ * sair sem esperar a criação das sessões. Quem ainda não baixou não
+ * sente efeito nenhum. Nunca lança.
+ */
+export function warmUpLocalTts() {
+  return hasLocalAssets()
+    .then((ready) => (ready ? ensureEngines() : null))
+    .then((engines) => Boolean(engines))
+    .catch(() => false);
 }
 
 /**

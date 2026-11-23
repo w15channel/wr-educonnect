@@ -146,9 +146,13 @@ o leitor.
   `.tts-proto/NOTES-root-cause.md`).
 - **Tamanho**: 162 MB é pesado; por isso o download é explícito, com
   barra de progresso, e o app segue funcionando sem ele.
-- **3 sessões**: a cadeia A→B→C cria 3 sessões ORT (~10 s no total na
-  inicialização, em vez de ~4 s para uma). A memória extra é só o tempo
-  de vida dos buffers de handoff (liberados entre etapas).
+- **3 sessões**: a cadeia A→B→C cria 3 sessões ORT (~10 s no total, em
+  vez de ~4 s para uma). Esse custo é pago **logo após o download** (os
+  motores são aquecidos em segundo plano), de modo que a primeira leitura
+  já sai sem espera extra.
+- **Download**: 2 arquivos em paralelo, com novas tentativas em falhas
+  transitórias (rede, 5xx, 408, 429) — 4xx determinísticos (404/403)
+  falham na hora. Arquivos já no IndexedDB são pulados.
 - **Nem todo navegador dá conta**: é WASM single-thread
   (~3 s para criar cada sessão + ~14 s por trecho de 5 s em hardware
   modesto). Nos telefones antigos a via local pode ser lenta demais — o
