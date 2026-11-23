@@ -65,30 +65,77 @@ export function ttsDownloadInfo() {
 
 const ASSET_ORDER = ['modelA', 'modelB', 'modelC', 'voice', 'espeakWasm', 'espeakManifest', 'espeakData'];
 
+/** Tempo sem NENHUM byte (header ou corpo) antes de considerar a conexão travada. */
+const DEFAULT_IDLE_TIMEOUT_MS = 60_000;
+
 /**
- * Baixa um arquivo com novas tentativas: falhas de rede e respostas
- * transitórias (5xx, 408, 429) são repetidas com espera crescente;
- * 4xx determinísticos (404, 403, …) falham na hora. Devolve o Blob.
+ * Baixa um arquivo com novas tentativas: falhas de rede, respostas
+ * transitórias (5xx, 408, 429) e download TRAVADO (sem bytes por
+ * `idleTimeoutMs`) são repetidas com espera crescente; 4xx determinísticos
+ * (404, 403, …) falham na hora. Devolve o Blob.
  * `delayMs` controla a espera base entre tentativas (1 s em produção).
  */
-export async function fetchWithRetries(url, { tries = 3, delayMs = 1000 } = {}) {
+export async function fetchWithRetries(url, {
+  tries = 3,
+  delayMs = 1000,
+  idleTimeoutMs = DEFAULT_IDLE_TIMEOUT_MS,
+} = {}) {
   let lastError = null;
   for (let attempt = 1; attempt <= tries; attempt += 1) {
-    let response;
+    const controller = new AbortController();
+    let idleTimer = null;
+    const armIdle = () => {
+      clearTimeout(idleTimer);
+      if (idleTimeoutMs > 0) idleTimer = setTimeout(() => controller.abort(), idleTimeoutMs);
+    };
     try {
-      response = await fetch(url, { credentials: 'omit' });
-    } catch (error) {
-      lastError = error; // falha de rede: repetível
+      let response;
+      armIdle(); // trava na fase de cabeçalho (servidor que não responde): aborta
+      try {
+        response = await fetch(url, { credentials: 'omit', signal: controller.signal });
+      } catch (error) {
+        lastError = error; // falha de rede ou timeout de inatividade: repetível
+      }
+      if (response) {
+        if (response.ok) {
+          armIdle(); // agora o timer protege a leitura do corpo
+          try {
+            return await readResponseBody(response, armIdle);
+          } catch (error) {
+            lastError = error; // ex.: corpo travado (abort): repetível
+          }
+        } else {
+          lastError = new Error(`HTTP ${response.status}`);
+          const retryable = response.status >= 500 || response.status === 408 || response.status === 429;
+          if (!retryable) break; // 4xx determinístico: não adianta repetir
+        }
+      }
+      if (attempt < tries) await new Promise((resolve) => setTimeout(resolve, delayMs * attempt));
+    } finally {
+      clearTimeout(idleTimer);
     }
-    if (response) {
-      if (response.ok) return response.blob();
-      lastError = new Error(`HTTP ${response.status}`);
-      const retryable = response.status >= 500 || response.status === 408 || response.status === 429;
-      if (!retryable) break; // 4xx determinístico: não adianta repetir
-    }
-    if (attempt < tries) await new Promise((resolve) => setTimeout(resolve, delayMs * attempt));
   }
   throw lastError;
+}
+
+/**
+ * Lê o corpo da resposta com timer de inatividade: cada chunk recebido
+ * rearma o `armIdle` (o chamador aborta o fetch se a espera estourar).
+ * Usa o stream do corpo quando existe (caso real em browser); sem stream
+ * (mocks de teste) cai em `response.blob()`.
+ */
+async function readResponseBody(response, armIdle) {
+  const body = response.body;
+  if (!body || typeof body.getReader !== 'function') return response.blob();
+  const reader = body.getReader();
+  const chunks = [];
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    chunks.push(value);
+    armIdle();
+  }
+  return new Blob(chunks);
 }
 
 let downloading = null;
@@ -137,17 +184,22 @@ export async function downloadTtsAssets({ onProgress } = {}) {
         }
       }
     };
-    await Promise.all([worker(), worker()]);
-    if (firstError) throw firstError;
-    // Versão anterior baixava um modelo único "model" (163 MB); o modelo
-    // agora é dividido em modelA/B/C. Remove a chave antiga, se existir,
-    // para liberar o espaço no dispositivo.
-    await deleteAssetBlob('model');
-    setState({ status: 'idle', detail: '', progress: 1 });
-    // Aquece os motores em segundo plano (3 sessões ORT + eSpeak): a
-    // primeira leitura não precisa esperar a inicialização (~10 s).
-    ensureEngines().catch(() => {});
-    return true;
+    try {
+      await Promise.all([worker(), worker()]);
+      if (firstError) throw firstError;
+      // Versão anterior baixava um modelo único "model" (163 MB); o modelo
+      // agora é dividido em modelA/B/C. Remove a chave antiga, se existir,
+      // para liberar o espaço no dispositivo.
+      await deleteAssetBlob('model');
+      // Aquece os motores em segundo plano (3 sessões ORT + eSpeak): a
+      // primeira leitura não precisa esperar a inicialização (~10 s).
+      ensureEngines().catch(() => {});
+      return true;
+    } finally {
+      // Sai do estado "downloading" SEMPRE — inclusive em falha: sem isso,
+      // o botão ficaria travado em "Baixando… X%" até recarregar a página.
+      setState({ status: 'idle', detail: '', progress: 0 });
+    }
   })();
   try {
     return await downloading;
@@ -162,22 +214,15 @@ let enginesPromise = null;
 let engines = null; // { ort, sessions, espeak, pool }
 
 async function initEngines() {
-  const [modelABlob, modelBBlob, modelCBlob, voiceBlob, espeakWasmBlob, espeakManifestBlob, espeakDataBlob] =
-    await Promise.all([
-      getAssetBlob('modelA'),
-      getAssetBlob('modelB'),
-      getAssetBlob('modelC'),
-      getAssetBlob('voice'),
-      getAssetBlob('espeakWasm'),
-      getAssetBlob('espeakManifest'),
-      getAssetBlob('espeakData'),
-    ]);
-  if (
-    !modelABlob || !modelBBlob || !modelCBlob ||
-    !voiceBlob || !espeakWasmBlob || !espeakManifestBlob || !espeakDataBlob
-  ) {
-    return null; // assets incompletos no dispositivo
-  }
+  const blobs = await Promise.all(ASSET_ORDER.map((key) => getAssetBlob(key)));
+  // Valida o TAMANHO do que está guardado: asset truncado/corrompido no
+  // IndexedDB (download antigo interrompido, store danificado) não pode
+  // virar um erro criptográfico do ORT — devolve null e o chamador faz o
+  // fallback limpo (backend/voz nativa), como quando não há assets.
+  const broken = ASSET_ORDER.find((key, i) => !blobs[i] || blobs[i].size !== ASSETS[key].size);
+  if (broken) return null; // assets incompletos (ou com tamanho errado) no dispositivo
+
+  const [modelABlob, modelBBlob, modelCBlob, voiceBlob, espeakWasmBlob, espeakManifestBlob, espeakDataBlob] = blobs;
 
   // loadOrt() também faz o ORT buscar o próprio ort-wasm-simd-threaded.* a
   // partir de ASSET_BASE (fora do IndexedDB; cache HTTP do navegador).

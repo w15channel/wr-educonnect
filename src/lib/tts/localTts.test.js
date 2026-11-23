@@ -123,6 +123,44 @@ describe('fetchWithRetries', () => {
       .rejects.toThrow('HTTP 502');
     expect(fn).toHaveBeenCalledTimes(2);
   });
+
+  it('download travado (sem bytes) aborta a tentativa e tenta de novo', async () => {
+    let first = true;
+    const fn = vi.fn(async (url, options) => {
+      if (first) {
+        first = false;
+        // corpo: entrega um chunk e congela — o abort (idle timeout)
+        // deve rejeitar a leitura pendente
+        return {
+          ok: true,
+          status: 200,
+          body: {
+            getReader: () => {
+              let chunkSent = false;
+              return {
+                read: () => {
+                  if (!chunkSent) {
+                    chunkSent = true;
+                    return Promise.resolve({ done: false, value: new Uint8Array([1, 2, 3]) });
+                  }
+                  return new Promise((resolve, reject) => {
+                    options.signal.addEventListener('abort', () => {
+                      reject(Object.assign(new Error('aborted'), { name: 'AbortError' }));
+                    }, { once: true });
+                  });
+                },
+              };
+            },
+          },
+        };
+      }
+      return { ok: true, status: 200, blob: async () => new Blob(['ok']) };
+    });
+    vi.stubGlobal('fetch', fn);
+    const blob = await fetchWithRetries('http://x/a', { delayMs: 1, idleTimeoutMs: 25 });
+    expect(await blob.text()).toBe('ok');
+    expect(fn).toHaveBeenCalledTimes(2);
+  });
 });
 
 // ── downloadTtsAssets ──────────────────────────────────────────────────
@@ -178,6 +216,19 @@ describe('downloadTtsAssets', () => {
     expect(fn).not.toHaveBeenCalled();
     expect(mocks.putAssetBlob).not.toHaveBeenCalled();
   });
+
+  it('falha no download devolve o estado para "idle" (botão não trava em "Baixando…")', async () => {
+    mocks.getAssetBlob.mockResolvedValue(null);
+    mocks.putAssetBlob.mockResolvedValue(true);
+    vi.stubGlobal('fetch', vi.fn(async () => {
+      throw new Error('network down');
+    }));
+    const mod = await freshLocalTts();
+    await expect(mod.downloadTtsAssets()).rejects.toThrow('network down');
+    // sem o reset no finally, o estado ficaria 'downloading' com o
+    // progresso de onde parou — e o botão, travado, até recarregar a página
+    expect(mod.getTtsState().status).toBe('idle');
+  });
 });
 
 // ── warmUpLocalTts ─────────────────────────────────────────────────────
@@ -196,6 +247,19 @@ describe('warmUpLocalTts', () => {
 
   it('não faz nada quando ainda não há assets', async () => {
     mocks.getAssetBlob.mockResolvedValue(null);
+    const mod = await freshLocalTts();
+    expect(await mod.warmUpLocalTts()).toBe(false);
+    expect(mocks.createModelSessions).not.toHaveBeenCalled();
+  });
+
+  it('asset guardado com tamanho errado não inicializa os motores (fallback limpo)', async () => {
+    // download antigo interrompido: blob truncado no IndexedDB. Em vez de
+    // estourar com erro criptográfico do ORT, initEngines devolve null.
+    mocks.getAssetBlob.mockImplementation(async (key) => {
+      const blob = makeAssetBlob(key);
+      if (key === 'modelA') Object.defineProperty(blob, 'size', { value: 1234, configurable: true });
+      return blob;
+    });
     const mod = await freshLocalTts();
     expect(await mod.warmUpLocalTts()).toBe(false);
     expect(mocks.createModelSessions).not.toHaveBeenCalled();
