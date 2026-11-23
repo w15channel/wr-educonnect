@@ -1,16 +1,25 @@
 // Assets do TTS in-browser e onde eles ficam hospedados.
 //
-// Em produção os arquivos vivem num release do próprio repositório
-// (GitHub Release "tts-models-v0.1.0"); em desenvolvimento o Vite serve
-// a pasta public/tts-assets (VITE_TTS_ASSET_BASE="/tts-assets").
-// Após o primeiro download os bytes ficam no IndexedDB do dispositivo.
+// Os arquivos vivem VERSIONADOS no próprio repositório, em public/tts-assets/
+// (commit dcb7147). Em produção o app os baixa de
+// raw.githubusercontent.com (commit pinado, URL estável para sempre); em
+// desenvolvimento o Vite serve a pasta public/tts-assets diretamente
+// (VITE_TTS_ASSET_BASE="/tts-assets"). Após o primeiro download os bytes
+// ficam no IndexedDB do dispositivo.
 //
-// O runtime do ORT (ort-wasm-simd-threaded.*) também está no release: o
-// app importa `onnxruntime-web/wasm` (EP WASM puro) e, em runtime, o ORT
+// O runtime do ORT (ort-wasm-simd-threaded.*) também está em public/tts-assets:
+// o app importa `onnxruntime-web/wasm` (EP WASM puro) e, em runtime, o ORT
 // busca os próprios arquivos a partir de ASSET_BASE (cache HTTP).
+//
+// Por que raw.githubusercontent.com e não um GitHub Release? O modelo FP16
+// validado (163 MB) passou a ser distribuído dividido em 3 partes, cada uma
+// abaixo do limite de 100 MB do git — assim a distribuição acontece com
+// zero intervenção manual (nada de upload de release).
+
+const ASSET_BASE_COMMIT = 'dcb714724139c58801c830c134acffde56f191a1';
 
 const DEFAULT_ASSET_BASE =
-  'https://github.com/w15channel/wr-educonnect/releases/download/tts-models-v0.1.0';
+  `https://raw.githubusercontent.com/w15channel/wr-educonnect/${ASSET_BASE_COMMIT}/public/tts-assets`;
 
 /** Base de URL dos assets (sem barra no final). */
 export const ASSET_BASE = (
@@ -18,13 +27,19 @@ export const ASSET_BASE = (
 ).replace(/\/+$/, '');
 
 /**
- * Manifesto dos assets baixados no IndexedDB: nome lógico → arquivo no
- * release + tamanho exato (usado para validar o download). Tamanhos em
- * bytes. (Os arquivos do runtime ORT NÃO estão aqui: o ORT busca os
- * próprios a partir de ASSET_BASE em runtime.)
+ * Manifesto dos assets baixados no IndexedDB: nome lógico → arquivo em
+ * public/tts-assets + tamanho exato (usado para validar o download).
+ * Tamanhos em bytes. (Os arquivos do runtime ORT NÃO estão aqui: o ORT
+ * busca os próprios a partir de ASSET_BASE em runtime.)
+ *
+ * O modelo de voz é o Kokoro-82M FP16 validado, dividido em 3 partes
+ * (A: entrada→encoder/decodificador, B: decodificador→features,
+ * C: HiFi-GAN→waveform). Cada parte tem menos de 100 MB, o limite do git.
  */
 export const ASSETS = {
-  model: { file: 'kokoro-fp16-fixed.onnx', size: 163020448, label: 'Modelo de voz (Kokoro-82M)' },
+  modelA: { file: 'kokoro-partA.onnx', size: 56905643, label: 'Modelo de voz — parte A (Kokoro-82M)' },
+  modelB: { file: 'kokoro-partB.onnx', size: 51683991, label: 'Modelo de voz — parte B (Kokoro-82M)' },
+  modelC: { file: 'kokoro-partC.onnx', size: 54710392, label: 'Modelo de voz — parte C (Kokoro-82M)' },
   voice: { file: 'pf_dora.bin', size: 522240, label: 'Voz "Dora"' },
   espeakWasm: { file: 'espeak-ng.wasm', size: 305592, label: 'Conversor texto→fonemas' },
   espeakManifest: { file: 'espeak-manifest.json', size: 9015, label: 'Conversor texto→fonemas' },
@@ -41,7 +56,7 @@ export function assetUrl(name) {
   return `${ASSET_BASE}/${asset.file}`;
 }
 
-/** Formata bytes para exibição ("163 MB", "5,9 MB"). */
+/** Formata bytes para exibição ("162 MB", "5,9 MB"). */
 export function formatBytes(bytes) {
   if (!Number.isFinite(bytes) || bytes <= 0) return '0 MB';
   if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(1).replace('.', ',')} MB`;

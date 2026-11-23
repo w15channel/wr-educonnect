@@ -1,10 +1,11 @@
 // Fachada da voz local (Kokoro-82M no navegador) da Apostila.
 //
 // Ciclo de vida:
-//   1. `downloadTtsAssets()` — baixa modelo/voz/G2P (release → IndexedDB),
-//      com progresso. O usuário decide (botão no leitor). O runtime ORT
-//      (~15 MB) não entra neste download: o próprio ORT o busca do release
-//      na primeira síntese (fica no cache HTTP do navegador).
+//   1. `downloadTtsAssets()` — baixa modelo/voz/G2P (arquivos versionados
+//      em public/tts-assets → IndexedDB), com progresso. O usuário decide
+//      (botão no leitor). O runtime ORT (~15 MB) não entra neste download:
+//      o próprio ORT o busca de ASSET_BASE na primeira síntese (fica no
+//      cache HTTP do navegador).
 //   2. `generateWithLocalTts(text)` — se os assets já estão no dispositivo
 //      (baixados agora ou numa visita anterior), inicializa os motores e
 //      sintetiza; caso contrário devolve null na hora (o chamador usa o
@@ -14,10 +15,10 @@
 // leitor da apostila mantém seu fallback existente.
 
 import { ASSETS, assetUrl, TOTAL_ASSET_BYTES, formatBytes } from './assets.js';
-import { getAssetBlob, putAssetBlob } from './idbStore.js';
+import { getAssetBlob, putAssetBlob, deleteAssetBlob } from './idbStore.js';
 import { textToIdChunks } from './g2p.js';
 import { loadVoicePool, styleForTokens } from './voice.js';
-import { loadOrt, createSession, synthesizeChunk } from './engine.js';
+import { loadOrt, createModelSessions, synthesizeChunk } from './engine.js';
 import { concatSamples, wavBlob } from './wav.js';
 
 let state = { status: 'idle', detail: '', progress: 0 };
@@ -61,7 +62,7 @@ export function ttsDownloadInfo() {
 
 // ── Download dos assets ────────────────────────────────────────────────
 
-const ASSET_ORDER = ['model', 'voice', 'espeakWasm', 'espeakManifest', 'espeakData'];
+const ASSET_ORDER = ['modelA', 'modelB', 'modelC', 'voice', 'espeakWasm', 'espeakManifest', 'espeakData'];
 
 let downloading = null;
 
@@ -100,6 +101,10 @@ export async function downloadTtsAssets({ onProgress } = {}) {
       done += asset.size;
       report(asset.label);
     }
+    // Versão anterior baixava um modelo único "model" (163 MB); o modelo
+    // agora é dividido em modelA/B/C. Remove a chave antiga, se existir,
+    // para liberar o espaço no dispositivo.
+    await deleteAssetBlob('model');
     setState({ status: 'idle', detail: '', progress: 1 });
     return true;
   })();
@@ -113,26 +118,33 @@ export async function downloadTtsAssets({ onProgress } = {}) {
 // ── Motores (espeak G2P + voz + sessão ORT) ───────────────────────────
 
 let enginesPromise = null;
-let engines = null; // { ort, session, espeak, pool }
+let engines = null; // { ort, sessions, espeak, pool }
 
 async function initEngines() {
-  const [modelBlob, voiceBlob, espeakWasmBlob, espeakManifestBlob, espeakDataBlob] =
+  const [modelABlob, modelBBlob, modelCBlob, voiceBlob, espeakWasmBlob, espeakManifestBlob, espeakDataBlob] =
     await Promise.all([
-      getAssetBlob('model'),
+      getAssetBlob('modelA'),
+      getAssetBlob('modelB'),
+      getAssetBlob('modelC'),
       getAssetBlob('voice'),
       getAssetBlob('espeakWasm'),
       getAssetBlob('espeakManifest'),
       getAssetBlob('espeakData'),
     ]);
-  if (!modelBlob || !voiceBlob || !espeakWasmBlob || !espeakManifestBlob || !espeakDataBlob) {
+  if (
+    !modelABlob || !modelBBlob || !modelCBlob ||
+    !voiceBlob || !espeakWasmBlob || !espeakManifestBlob || !espeakDataBlob
+  ) {
     return null; // assets incompletos no dispositivo
   }
 
   // loadOrt() também faz o ORT buscar o próprio ort-wasm-simd-threaded.* a
   // partir de ASSET_BASE (fora do IndexedDB; cache HTTP do navegador).
   const ort = await loadOrt();
-  const [modelBytes, voiceBytes, espeakManifestText] = await Promise.all([
-    modelBlob.arrayBuffer(),
+  const [modelABytes, modelBBytes, modelCBytes, voiceBytes, espeakManifestText] = await Promise.all([
+    modelABlob.arrayBuffer(),
+    modelBBlob.arrayBuffer(),
+    modelCBlob.arrayBuffer(),
     voiceBlob.arrayBuffer(),
     espeakManifestBlob.text(),
   ]);
@@ -145,10 +157,14 @@ async function initEngines() {
   });
   espeak.setVoice('pt-br');
 
-  const session = await createSession(ort, modelBytes);
+  const sessions = await createModelSessions(ort, {
+    modelA: modelABytes,
+    modelB: modelBBytes,
+    modelC: modelCBytes,
+  });
   engines = {
     ort,
-    session,
+    sessions,
     espeak,
     pool: loadVoicePool(voiceBytes),
   };
@@ -205,7 +221,7 @@ export function generateWithLocalTts(text) {
       const parts = [];
       for (const chunk of chunks) {
         const style = styleForTokens(e.pool, chunk.length);
-        const samples = await synthesizeChunk(e.ort, e.session, {
+        const samples = await synthesizeChunk(e.ort, e.sessions, {
           ids: chunk,
           style,
           speed: 1,

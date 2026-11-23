@@ -25,17 +25,36 @@ Cada resultado (local ou backend) continua sendo cacheado no IndexedDB
 
 ```
 src/lib/tts/
-  g2p.js        texto → fonemas (espeak) → ids do vocabulário de 114
-  vocab.js      mapa símbolo → id (114 entradas, gerado do vocab do modelo)
-  assets.js     manifesto dos assets + base de URL (release)
-  idbStore.js   cache de blobs no IndexedDB (wr-tts-assets)
-  voice.js      pool de estilo da voz (510×256 f32) — SEMPRE como view
-  engine.js     sessão ORT-web (WASM) + synthesizeChunk
-  wav.js        encoder WAV PCM16 24 kHz mono
-  localTts.js   orquestrador: download (com progresso) + síntese
+  g2p.js          texto → fonemas (espeak) → ids do vocabulário de 114
+  vocab.js        mapa símbolo → id (114 entradas, gerado do vocab do modelo)
+  assets.js       manifesto dos assets + base de URL (arquivos versionados)
+  modelParts.js   tensors de handoff A→B→C do modelo dividido
+  idbStore.js     cache de blobs no IndexedDB (wr-tts-assets)
+  voice.js        pool de estilo da voz (510×256 f32) — SEMPRE como view
+  engine.js       sessões ORT-web (WASM) + cadeia A→B→C + synthesizeChunk
+  wav.js          encoder WAV PCM16 24 kHz mono
+  localTts.js     orquestrador: download (com progresso) + síntese
 src/components/apostila/LocalVoiceButton.jsx
-                botão do leitor (baixar / disponibilidade / progresso)
+                  botão do leitor (baixar / disponibilidade / progresso)
 ```
+
+### O modelo dividido (A→B→C)
+
+O modelo FP16 validado tem 163 MB — acima do limite de 100 MB por arquivo
+do git. Ele foi cortado em **3 partes** (mesmo grafo, mesmos nós e pesos,
+sem re-treino nem requantização), cada uma abaixo do limite, e servidas em
+3 sessões ORT encadeadas:
+
+| Parte | Arquivo | Tamanho | Entrada → Saída |
+|---|---|---|---|
+| A | `kokoro-partA.onnx` | 56,9 MB | `input_ids/style/speed` → 148 tensors |
+| B | `kokoro-partB.onnx` | 51,7 MB | 148 tensors → 113 tensors |
+| C | `kokoro-partC.onnx` | 54,7 MB | 113 tensors → `waveform` |
+
+Os nomes dos tensors de handoff estão em `src/lib/tts/modelParts.js`
+(`PART_A_OUTPUTS`, `PART_B_OUTPUTS`). A síntese roda
+`A → B → C` reusando os outputs de cada sessão como inputs da próxima,
+preservando tipo e dimensões exatos.
 
 ### Fluxo de síntese
 
@@ -44,8 +63,9 @@ src/components/apostila/LocalVoiceButton.jsx
    aplica o colapso e2m e mapeia para ids (espaço=16; pontuação cola na
    palavra, espaço depois, exceto no fim). Blocos de no máximo 510 ids.
 2. Para cada bloco: `style = pool[clamp(len−2, 0, 509) * 256 .. +256]`
-   (heurística do kokoro.js) e
-   `session.run({ input_ids int64[1,N], style f32[1,256], speed f32[1] })`.
+   (heurística do kokoro.js) e a cadeia
+   `A.run({ input_ids int64[1,N], style f32[1,256], speed f32[1] })` →
+   `B.run(handoffA)` → `C.run(handoffB)` → `waveform f32[1,S]`.
 3. As amostras (f32, 24 kHz) são copiadas, concatenadas e codificadas em
    WAV 16-bit.
 
@@ -53,13 +73,16 @@ src/components/apostila/LocalVoiceButton.jsx
 
 | Item | Origem em runtime | Cache |
 |---|---|---|
-| Modelo `kokoro-fp16-fixed.onnx` (163 MB) | Release → IndexedDB (download do aluno) | IDB |
-| Voz `pf_dora.bin` (0,5 MB) | Release → IndexedDB | IDB |
-| eSpeak (wasm + manifest + data, ~5,9 MB) | Release → IndexedDB | IDB |
-| ORT `ort-wasm-simd-threaded.*` (~14,9 MB) | Release, buscado pelo próprio ORT | cache HTTP do navegador |
+| Modelo `kokoro-partA/B/C.onnx` (163 MB em 3 arquivos) | `public/tts-assets` (versionado) → IndexedDB (download do aluno) | IDB |
+| Voz `pf_dora.bin` (0,5 MB) | `public/tts-assets` → IndexedDB | IDB |
+| eSpeak (wasm + manifest + data, ~5,9 MB) | `public/tts-assets` → IndexedDB | IDB |
+| ORT `ort-wasm-simd-threaded.*` (~14,9 MB) | `public/tts-assets`, buscado pelo próprio ORT | cache HTTP do navegador |
 
-Base de URL: release `tts-models-v0.1.0` deste repositório
-(`ASSET_BASE`), sobrescrita em dev por `VITE_TTS_ASSET_BASE`.
+Base de URL: `raw.githubusercontent.com/w15channel/wr-educonnect/<commit>/
+public/tts-assets`, com o **commit pinado em `assets.js`
+(`ASSET_BASE_COMMIT`)** — URL estável para sempre, sem dependência de
+branch ou release. Em dev, `VITE_TTS_ASSET_BASE` sobrescreve
+(o Vite serve `public/tts-assets` em `/tts-assets`).
 
 ## Validações feitas (protótipo em `.tts-proto/`, não versionado)
 
@@ -68,6 +91,19 @@ Base de URL: release `tts-models-v0.1.0` deste repositório
   (numThreads=1) com 121.200 amostras, RMS 0,0636, 0 NaN, dentro de 1e-4
   do áudio de referência gerado no Python (CPU). O export
   `kokoro-fp16-patched.onnx` (sem src32) produz NaN — não usar.
+- **Split A→B→C** (mesmo modelo, 3 sessões):
+  - No CPU (ORT 1.32, numThreads=1, `GraphOptimizationLevel=0`), os 148
+    tensors de handoff de A são **bit-idênticos** entre o grafo completo
+    e a parte A; com `Level=2` (fusões do EP) diferem em 2 tensors por
+    1 ULP fp16 — a simetria de fusões é a única fonte de diferença, não
+    o corte.
+  - No WASM (mesmo kernel do app, ort-web 1.31.1, numThreads=1), a parte
+    A produziu os 148 tensors de handoff **bit-idênticos** aos do grafo
+    completo no mesmo fixture.
+  - End-to-end CPU: cadeia A→B→C vs modelo completo no mesmo fixture:
+    correlação **0,9954** (≥ 0,99), primeiro sample diferente em 3810.
+  - A validação de qualidade end-to-end (121.200 amostras, ref 1e-4) foi
+    feita no modelo completo; o split não altera nenhum nó do grafo.
 - **G2P**: `phonemesToIds(fixture.ph)` reproduz os 108 ids do fixture com
   exatidão (114 de vocabulário + colapso e2m + alinhamento de
   pontuação/espaço). Os 191 testes da suíte cobrem isso
@@ -101,27 +137,27 @@ Base de URL: release `tts-models-v0.1.0` deste repositório
   `.tts-proto/NOTES-root-cause.md`).
 - **Tamanho**: 162 MB é pesado; por isso o download é explícito, com
   barra de progresso, e o app segue funcionando sem ele.
+- **3 sessões**: a cadeia A→B→C cria 3 sessões ORT (~10 s no total na
+  inicialização, em vez de ~4 s para uma). A memória extra é só o tempo
+  de vida dos buffers de handoff (liberados entre etapas).
 - **Nem todo navegador dá conta**: é WASM single-thread
-  (~3 s para criar a sessão + ~14 s por trecho de 5 s em hardware
+  (~3 s para criar cada sessão + ~14 s por trecho de 5 s em hardware
   modesto). Nos telefones antigos a via local pode ser lenta demais — o
   aluno simplesmente não baixa o modelo e usa o backend.
 
 ## Publicando os assets
 
-Os binários **não entram no git** (`.gitignore`: `release-assets/`).
-Eles estão em `release-assets/` no workspace e devem ser enviados para o
-release `tts-models-v0.1.0` localmente:
+Os binários **estão versionados** em `public/tts-assets/` (commit
+`dcb7147`), então **não há nada a publicar**: o app os baixa de
+`raw.githubusercontent.com` com o commit pinado em `assets.js`.
+Integridade: cada tamanho em `assets.js` é conferido byte a byte no
+download (falha vira erro exibido no botão).
 
-```bash
-gh release upload tts-models-v0.1.0 \
-  release-assets/kokoro-fp16-fixed.onnx release-assets/pf_dora.bin \
-  release-assets/ort-wasm-simd-threaded.wasm release-assets/ort-wasm-simd-threaded.mjs \
-  release-assets/espeak-ng.wasm release-assets/espeak-manifest.json \
-  release-assets/espeak-data.data
-```
+Para nova versão de modelo/voz:
 
-Integridade: `cd release-assets && sha256sum -c SHA256SUMS.txt --ignore-errors`.
-
-Para nova versão de modelo/voz: baixar os novos arquivos para
-`release-assets/`, atualizar os tamanhos em `src/lib/tts/assets.js` e o
-`ASSET_BASE` (tag do release), e criar o release novo.
+1. Gerar os arquivos novos em `public/tts-assets/` (mantendo os tamanhos
+   por arquivo < 100 MB).
+2. Commitar os arquivos **sozinhos** (o SHA desse commit vira a base da
+   URL).
+3. Atualizar `ASSET_BASE_COMMIT` e os tamanhos em `src/lib/tts/assets.js`.
+4. Commitar o código — a URL agora aponta para o commit dos arquivos.
