@@ -442,7 +442,7 @@ export default function Apostila() {
     // Nossa voz feminina da apostila (gerada no backend e cacheada no
     // dispositivo). Sem serviço disponível, o leitor usa a voz nativa.
     try {
-      const audio = await createReadingVoiceAudio(text);
+      const audio = await createReadingVoiceAudio(text, rate);
       if (!audio) {
         if (readerSessionRef.current === sessionId) startNativeFallback();
         return;
@@ -452,7 +452,9 @@ export default function Apostila() {
         releaseReadingVoiceAudio(audio);
         return;
       }
-      audio.playbackRate = rate;
+      // A velocidade já está no `audio` (playbackRate = rate / genRate,
+      // definido pelo readingVoice): no backend genRate é 1; na voz local
+      // o modelo já gerou o áudio na velocidade pedida.
       readerAudioRef.current = audio;
       setReader((current) => ({ ...current, preparing: false }));
 
@@ -498,7 +500,7 @@ export default function Apostila() {
       // continuar sem pausa (fica pronto no cache do dispositivo).
       if (blockEnd < paragraphs.length) {
         const nextText = paragraphs.slice(blockEnd, Math.min(blockEnd + READER_BLOCK_SIZE, paragraphs.length)).join('\n\n');
-        prefetchReadingVoice(nextText);
+        prefetchReadingVoice(nextText, rate);
       }
     } catch {
       if (readerAudioRef.current) {
@@ -553,7 +555,12 @@ export default function Apostila() {
   const changeReaderRate = (lessonKey, rate) => {
     setReader((current) => ({ ...current, lessonKey, rate }));
     if (reader.lessonKey === lessonKey && readerAudioRef.current) {
-      readerAudioRef.current.playbackRate = rate;
+      // A velocidade em tempo real ajusta o playbackRate em relação à
+      // velocidade em que o áudio foi GERADO (readingVoiceGenRate): no
+      // backend é 1 (comportamento anterior); na voz local o modelo já
+      // embutiu a velocidade original, então a fórmula compensa.
+      const audio = readerAudioRef.current;
+      audio.playbackRate = rate / (audio.readingVoiceGenRate || 1);
     } else if (reader.lessonKey === lessonKey && reader.isPlaying) {
       speakParagraph(lessonKey, reader.paragraphIndex, rate);
     }
@@ -705,7 +712,7 @@ export default function Apostila() {
                             // Antecedendo a primeira leitura: o 1º bloco já
                             // está sendo gerado enquanto o aluno abre o texto.
                             if (opening && lessonParagraphs.length) {
-                              prefetchReadingVoice(lessonParagraphs.slice(0, READER_BLOCK_SIZE).join('\n\n'));
+                              prefetchReadingVoice(lessonParagraphs.slice(0, READER_BLOCK_SIZE).join('\n\n'), reader.rate);
                             }
                           }}
                           className={`w-full flex items-center justify-between px-5 py-3.5 hover:bg-secondary/30 transition-colors text-left ${isRead ? 'bg-emerald-500/5' : ''}`}

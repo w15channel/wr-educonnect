@@ -99,7 +99,7 @@ sintetiza uma frase fixa, decodifica o WAV e mostra amostras/RMS/duração
 para validar o ambiente do aluno (IndexedDB, WASM, rede) antes de abrir
 o leitor.
 
-## Validações feitas (protótipo em `.tts-proto/`, não versionado)
+## Validações feitas (protótipo local, não versionado)
 
 - **Modelo**: `kokoro-fp16-fixed.onnx` (src32 corrigido no
   `source_length`) sintetiza o fixture `ids.json` no ORT-web WASM
@@ -138,18 +138,27 @@ o leitor.
   referência; o colapso em pares (`eɪ→A`, `tʃ→ʧ`, …) cobre os casos do
   vocabulário, mas fonemizações divergentes do 1.52 produzem pronúncia
   levemente diferente (o modelo tolera — é treinado com G2P do misaki).
-- **`speed`**: por ora fixo em 1.0 no caminho local. O seletor 1x/1.5x/2x
-  do leitor aplica `audio.playbackRate` (reprodução), o que funciona para
-  qualquer origem; mapear `speed` para o modelo é melhoria futura
-  (o tensor já existe nos inputs).
+- **`speed`**: a velocidade do seletor 1x/1.5x/2x agora vai para o
+  TENSOR `speed` do modelo no caminho local (limitada a 0.5–2, a faixa de
+  treino do Kokoro) — o áudio já sai do modelo na velocidade pedida. No
+  backend (ElevenLabs/Pollinations) a velocidade continua aplicada por
+  `audio.playbackRate`. A fórmula unificada de reprodução é
+  `playbackRate = rate / genRate`, onde `genRate` é a velocidade embutida
+  na geração (1 no backend, a própria velocidade no local) — por isso o
+  `Audio` criado pelo readingVoice expõe `readingVoiceGenRate` (usado no
+  ajuste em tempo real em `Apostila.jsx`). A velocidade entra na chave do
+  cache (`readingVoiceKey`), e entradas antigas (sem o campo `genRate`)
+  são tratadas como velocidade 1 — todas eram geradas assim.
+  Validação auditiva (speed do modelo vs playbackRate) ainda por fazer em
+  browser real; se soar pior, o fallback é forçar `rate` sempre por
+  playbackRate.
 - **Pool de estilo**: o índice do estilo é `clamp(tokens−2, 0, 509)`, a
   mesma heurística do kokoro.js (slot "genérico"); não há mapeamento
   palavra→slot específico.
 - **Leitura de bytes f32**: `loadVoicePool` (e qualquer consumer de
   binário f32) deve usar `new Float32Array(buf, byteOffset, n)` (view),
   nunca `new Float32Array(Uint8Array)` — a cópia element-wise corrompe os
-  dados (foi a causa raiz dos NaN do patch anterior; ver
-  `.tts-proto/NOTES-root-cause.md`).
+  dados (foi a causa raiz dos NaN do patch anterior do modelo).
 - **Tamanho**: 162 MB é pesado; por isso o download é explícito, com
   barra de progresso, e o app segue funcionando sem ele.
 - **3 sessões**: a cadeia A→B→C cria 3 sessões ORT (~10 s no total, em

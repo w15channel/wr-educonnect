@@ -7,9 +7,9 @@ atual do sistema (arquitetura, fluxos, validações, limitações) está em
 
 > **Como usar**: pegue o primeiro item não marcado `[x]`, faça num
 > branch, valide (`npx vitest run` · `npx eslint src/` · `npm run build`),
-> abra PR → merge, e marque o item aqui. Itens 1 e 3 são independentes e
-> podem sair em qualquer ordem: o item 1 rende o maior ganho de UX
-> (UI livre durante a síntese); o item 3 é o menor (bom para começar).
+> abra PR → merge, e marque o item aqui. O próximo em pé é o item 1
+> (maior ganho de UX: UI livre durante a síntese); o 3bis é rápido e
+> só precisa de um browser real para ouvir.
 
 ## [ ] 1. Síntese em Web Worker (UI não trava mais)
 
@@ -59,23 +59,26 @@ sem rede a primeira síntese local falha (cai na voz nativa).
 
 **Decisão a registrar aqui ao concluir**: qual rota foi usada e por quê.
 
-## [ ] 3. `speed` real no modelo (1x / 1.5x / 2x)
+## [x] 3. `speed` real no modelo (1x / 1.5x / 2x) — FEITO
 
-**Problema**: `speed` é fixo em 1.0 no caminho local; o seletor do
-leitor usa `audio.playbackRate` (funciona, mas acelera o pitch junto e
-é inconsistente com o que o modelo faria).
+Concluído: `generateWithLocalTts(text, { speed })` limita a 0.5–2 e
+passa ao tensor; `readingVoice` carrega a velocidade na chave do cache e
+guarda `genRate` na entrada; a reprodução usa a fórmula unificada
+`playbackRate = rate / genRate` (backend genRate=1 — comportamento
+anterior; local, o modelo já embutiu a velocidade); ajuste em tempo real
+em `Apostila.jsx` compensa por `readingVoiceGenRate`. Entradas antigas do
+cache (sem `genRate`) são lidas como velocidade 1. Testes: speed no
+tensor + clamps (localTts.test.js) e geração/cache por velocidade
+(readingVoice.test.js). **Restou para o mundo real**: validação
+auditiva speed do modelo vs playbackRate (browser real, `/tts-test.html`
+com seletor) — se soar pior, forçar tudo por playbackRate.
 
-**Caminho sugerido** (menor dos 3):
-- `synthesizeChunk` **já** recebe `speed` (o tensor existe nos inputs);
-  falta passar: `generateWithLocalTts(text, { speed = 1 })` e
-  `readingVoice` repassar a velocidade escolhida no leitor
-  (verificar onde o seletor 1x/1.5x/2x guarda o valor em `Apostila.jsx`).
-- O cache do `readingVoice` já diferencia por texto; incluir a
-  velocidade na key (`readingVoiceKey`) ou no sufixo do cache, senão o
-  mesmo bloco em 1x e 2x colide.
-- **Validar auditivamente**: `speed=1.5` no modelo vs `playbackRate=1.5`
-  no áudio 1x — escolher o que soar melhor (o modelo provavelmente ganha
-  em naturalidade).
+## [ ] 3bis. (novo) validar auditivamente o `speed` do modelo
+
+Fazer em browser real: gerar o mesmo bloco com `speed=1.5` no modelo vs
+`playbackRate=1.5` no áudio 1x e ouvir. Se o modelo soar melhor (o
+esperado — pitch preservado), manter; senão, regredir o caminho local
+para `speed=1` sempre + playbackRate. Documentar a decisão aqui.
 
 ## [ ] 4. Pool de estilo por palavra (prosódia)
 
@@ -88,13 +91,15 @@ específicos para slots (existe mapeamento por caractere nos .bin
 oficiais?); se houver tabela, portar para `voice.js` (função pura,
 fácil de testar). Se for heurística mesmo, documentar e encerrar.
 
-## [ ] 5. Limpeza de artefatos obsoletos
+## [x] 5. Limpeza de artefatos obsoletos — FEITO (sem ação)
 
-- `.tts-proto/` (protótipo de validação) e `release-assets/` (tentativa
-  morta de release): ignorados pelo git, mas ainda ocupam o workspace.
-  Remover do disco quando o protótipo não for mais referência
-  (o `NOTES-root-cause.md` do `.tts-proto` ainda é citado no doc —
-  resgatar o conteúdo para `docs/tts-in-browser.md` antes de apagar).
+- `.tts-proto/` e `release-assets/` **não existem mais no workspace**
+  (o sandbox foi re-criado e os arquivos gitignored não voltaram com o
+  clone) — nada a remover do disco.
+- As referências nos docs foram ajustadas (a nota de causa raiz dos NaN
+  já estava resumida na seção de limitações).
+- As linhas do `.gitignore` foram mantidas de propósito: se alguém
+  recriar essas pastas, continuam fora do git.
 
 ## Só monitorar (sem ação planejada)
 

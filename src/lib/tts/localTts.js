@@ -310,10 +310,16 @@ let generation = Promise.resolve();
 
 /**
  * Texto → Blob WAV (24 kHz mono, 16-bit) com a voz local.
+ * `speed` é a velocidade no PRÓPRIO MODELO (tensor `speed` dos inputs,
+ * validada em 1.0; a distribuição de treino do Kokoro fica em 0.5–2.0 —
+ * fora disso o áudio degrada). A velocidade fica embutida no áudio
+ * gerado; quem reproduz aplica só o excedente via playbackRate
+ * (ver readingVoice.js).
  * Devolve null quando os assets não estão no dispositivo ou algo falha —
  * o chamador (readingVoice) segue para o backend/voz nativa.
  */
-export function generateWithLocalTts(text) {
+export function generateWithLocalTts(text, { speed = 1 } = {}) {
+  const modelSpeed = Math.min(Math.max(Number(speed) || 1, 0.5), 2);
   generation = generation
     .catch(() => {})
     .then(async () => {
@@ -331,7 +337,7 @@ export function generateWithLocalTts(text) {
         const samples = await synthesizeChunk(e.ort, e.sessions, {
           ids: chunk,
           style,
-          speed: 1,
+          speed: modelSpeed,
         });
         if (samples.length) parts.push(samples);
       }
