@@ -122,7 +122,13 @@ export async function downloadTtsAssets({ onProgress } = {}) {
             if (blob.size !== asset.size) {
               throw new Error(`Arquivo corrompido no download: ${asset.file} (${blob.size} ≠ ${asset.size} bytes).`);
             }
-            await putAssetBlob(key, blob);
+            const saved = await putAssetBlob(key, blob);
+            if (!saved) {
+              // Sem isso a falha de escrita no IndexedDB (cota, modo
+              // privado, store corrompido) passaria despercebida: o
+              // download "terminaria" com 100% e nada ficaria salvo.
+              throw new Error(`Não foi possível salvar ${asset.file} no armazenamento deste dispositivo.`);
+            }
           }
           done += asset.size;
           report(asset.label);

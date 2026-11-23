@@ -125,6 +125,61 @@ describe('fetchWithRetries', () => {
   });
 });
 
+// ── downloadTtsAssets ──────────────────────────────────────────────────
+
+function keyFromUrl(url) {
+  const file = url.split('/').pop();
+  return Object.keys(ASSETS).find((key) => ASSETS[key].file === file);
+}
+
+function mockFetchOk() {
+  const fn = vi.fn(async (url) => {
+    const key = keyFromUrl(String(url));
+    return { ok: true, status: 200, blob: async () => makeAssetBlob(key) };
+  });
+  vi.stubGlobal('fetch', fn);
+  return fn;
+}
+
+describe('downloadTtsAssets', () => {
+  it('baixa e salva todos os assets e aquece os motores', async () => {
+    // store com estado: simula o IndexedDB real (o que é "salvo" vira
+    // "existente" — inclusive para o aquecimento pós-download)
+    const store = new Map();
+    mocks.getAssetBlob.mockImplementation(async (key) => store.get(key) ?? null);
+    mocks.putAssetBlob.mockImplementation(async (key, blob) => {
+      store.set(key, blob);
+      return true;
+    });
+    mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
+    const fn = mockFetchOk();
+    const mod = await freshLocalTts();
+    expect(await mod.downloadTtsAssets()).toBe(true);
+    expect(fn).toHaveBeenCalledTimes(7);
+    expect(store.size).toBe(7);
+    // pós-download: aquecimento das 3 sessões em segundo plano
+    await vi.waitFor(() => expect(mocks.createModelSessions).toHaveBeenCalledTimes(1));
+  });
+
+  it('falha de escrita no IndexedDB rejeita o download (sem fingir sucesso)', async () => {
+    mocks.getAssetBlob.mockResolvedValue(null);
+    mocks.putAssetBlob.mockResolvedValue(false);
+    mockFetchOk();
+    const mod = await freshLocalTts();
+    await expect(mod.downloadTtsAssets()).rejects.toThrow(/armazenamento/i);
+  });
+
+  it('assets já salvos com o tamanho certo são pulados (sem fetch)', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
+    const fn = mockFetchOk();
+    const mod = await freshLocalTts();
+    expect(await mod.downloadTtsAssets()).toBe(true);
+    expect(fn).not.toHaveBeenCalled();
+    expect(mocks.putAssetBlob).not.toHaveBeenCalled();
+  });
+});
+
 // ── warmUpLocalTts ─────────────────────────────────────────────────────
 
 describe('warmUpLocalTts', () => {
