@@ -10,6 +10,7 @@ import {
   ttsDownloadInfo,
   warmUpLocalTts,
 } from '@/lib/tts/localTts';
+import { clearReadingVoiceCache } from '@/lib/readingVoice';
 
 /**
  * Botão "nossa voz no dispositivo" do leitor da apostila.
@@ -49,14 +50,17 @@ export default function LocalVoiceButton() {
 
   const handleDownload = async () => {
     try {
-      await downloadTtsAssets({
-        onProgress: ({ progress }) => {
-          // o subscribeTts já atualiza; mantemos o toast de "começou"
-          void progress;
-        },
-      });
+      await downloadTtsAssets();
+      // Blocos lidos ANTES do download ficaram no cache com a voz do
+      // backend (ElevenLabs/Pollinations). Sem limpar, o capítulo abriria
+      // com a voz antiga (bloco 1, do cache) e mudaria de voz no bloco 2
+      // (gerado local). Limpar faz tudo ser (re)gerado na voz local.
+      await clearReadingVoiceCache();
       setAvailable(true);
-      toast.success('Nossa voz está ativa neste dispositivo. As leituras agora são geradas aqui, sem custo.');
+      toast.success(
+        'Nossa voz está ativa neste dispositivo. As leituras agora são geradas aqui, sem custo — ' +
+        'as já lidas serão re-geradas com a nova voz na próxima reprodução.',
+      );
     } catch (error) {
       console.warn('Falha no download da voz local', error?.message || error);
       toast.error('Não foi possível baixar a voz local. Verifique sua conexão e tente de novo.');

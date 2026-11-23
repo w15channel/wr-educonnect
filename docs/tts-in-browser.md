@@ -21,6 +21,12 @@ onnxruntime-web/WASM). É opcional e ativada por um download único de
 Cada resultado (local ou backend) continua sendo cacheado no IndexedDB
 (30 dias / 300 blocos) e no `inFlight` anti-duplicação existentes.
 
+Ao instalar a voz local (download concluído no botão), o cache de narração
+é limpo uma vez: blocos lidos antes tinham a voz do backend guardada e,
+sem limpar, o capítulo abriria com a voz antiga (bloco do cache) e mudaria
+de voz no bloco seguinte (gerado local). Tudo passa a ser (re)gerado na
+voz local — o cache local repõe o que for lido.
+
 ## Arquitetura
 
 ```
@@ -151,8 +157,22 @@ o leitor.
   motores são aquecidos em segundo plano), de modo que a primeira leitura
   já sai sem espera extra.
 - **Download**: 2 arquivos em paralelo, com novas tentativas em falhas
-  transitórias (rede, 5xx, 408, 429) — 4xx determinísticos (404/403)
-  falham na hora. Arquivos já no IndexedDB são pulados.
+  transitórias (rede, 5xx, 408, 429) e em download **travado** (sem
+  nenhum byte por 60 s a tentativa é abortada e repetida) — 4xx
+  determinísticos (404/403) falham na hora. Arquivos já no IndexedDB são
+  pulados. Em falha, o estado volta para "idle" (o botão recua para
+  "Baixar" — nunca fica travado em "Baixando… X%").
+- **Runtime ORT fica na rede**: os kernels `ort-wasm-simd-threaded.*`
+  (~14,9 MB) **não** vão para o IndexedDB — o ORT os busca de `ASSET_BASE`
+  na primeira síntese e o cache HTTP do navegador os mantém. Ou seja: a
+  voz local funciona offline **após a primeira síntese** (os assets do
+  modelo já estão no dispositivo); sem rede desde o zero, a primeira
+  síntese local falha e o leitor cai na voz nativa.
+- **Asset corrompido é ignorado limpo**: a inicialização dos motores
+  confere o tamanho exato de cada asset no IndexedDB; asset truncado
+  (download antigo interrompido) não vira erro criptográfico do ORT — a
+  voz local devolve null (fallback para backend/nativa) e o botão de
+  download re-baixa o arquivo com tamanho errado.
 - **Nem todo navegador dá conta**: é WASM single-thread
   (~3 s para criar cada sessão + ~14 s por trecho de 5 s em hardware
   modesto). Nos telefones antigos a via local pode ser lenta demais — o

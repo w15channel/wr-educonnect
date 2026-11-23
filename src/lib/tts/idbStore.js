@@ -15,24 +15,44 @@ function openDb() {
     return Promise.resolve(null);
   }
   if (!dbPromise) {
-    dbPromise = new Promise((resolve) => {
-      let request;
-      try {
-        request = window.indexedDB.open(DB_NAME, DB_VERSION);
-      } catch {
+    let request;
+    try {
+      request = window.indexedDB.open(DB_NAME, DB_VERSION);
+    } catch {
+      // Throw síncrono (raro): null SEM memoizar — a próxima chamada
+      // tenta abrir de novo (memoizar mataria o store até recarregar).
+      return Promise.resolve(null);
+    }
+    let openPromise;
+    openPromise = new Promise((resolve) => {
+      let blockedTimer = null;
+      const giveUp = () => {
+        // Falha de open NÃO fica memoizada: a próxima chamada tenta de
+        // novo. (O guard evita apagar um open POSTERIOR já em curso.)
+        if (blockedTimer) clearTimeout(blockedTimer);
+        if (dbPromise === openPromise) dbPromise = null;
         resolve(null);
-        return;
-      }
+      };
       request.onupgradeneeded = () => {
         const db = request.result;
         if (!db.objectStoreNames.contains(STORE)) {
           db.createObjectStore(STORE, { keyPath: 'name' });
         }
       };
-      request.onsuccess = () => resolve(request.result);
-      request.onerror = () => resolve(null);
-      request.onblocked = () => resolve(null);
+      request.onsuccess = () => {
+        if (blockedTimer) clearTimeout(blockedTimer);
+        resolve(request.result);
+      };
+      request.onerror = () => giveUp();
+      request.onblocked = () => {
+        // Outra conexão segura uma versão antiga do banco (aba do app
+        // aberto na versão anterior): por spec o open completa quando
+        // ela fecha. Se não fechar, libera os chamados após 30 s — via
+        // giveUp, para a próxima chamada tentar abrir de novo.
+        blockedTimer = setTimeout(giveUp, 30_000);
+      };
     });
+    dbPromise = openPromise;
   }
   return dbPromise;
 }
