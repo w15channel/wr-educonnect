@@ -84,6 +84,15 @@ public/tts-assets`, com o **commit pinado em `assets.js`
 branch ou release. Em dev, `VITE_TTS_ASSET_BASE` sobrescreve
 (o Vite serve `public/tts-assets` em `/tts-assets`).
 
+## Diagnóstico no navegador
+
+`/tts-test.html` (em `public/`, servida em qualquer build) testa o
+pipeline completo sem depender do app: baixa os assets com progresso,
+sintetiza uma frase fixa, decodifica o WAV e mostra amostras/RMS/duração
+(esperado: ~5 s de áudio, RMS ≈ 0,06, 100% de amostras não-zero). Útil
+para validar o ambiente do aluno (IndexedDB, WASM, rede) antes de abrir
+o leitor.
+
 ## Validações feitas (protótipo em `.tts-proto/`, não versionado)
 
 - **Modelo**: `kokoro-fp16-fixed.onnx` (src32 corrigido no
