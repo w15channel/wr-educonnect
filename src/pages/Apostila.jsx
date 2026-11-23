@@ -15,6 +15,7 @@ import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 import ApostilaPrintModal from '@/components/apostila/ApostilaPrintModal';
 import ChapterRewriteModal from '@/components/apostila/ChapterRewriteModal';
+import LocalVoiceButton from '@/components/apostila/LocalVoiceButton';
 import ModuleBatchGenerator from '@/components/apostila/ModuleBatchGenerator';
 import { createReadingVoiceAudio, prefetchReadingVoice, releaseReadingVoiceAudio } from '@/lib/readingVoice';
 import { MOD1 } from '@/lib/apostila/mod1';
@@ -748,6 +749,7 @@ export default function Apostila() {
                                       <div className="flex items-center gap-1 rounded-lg border border-border bg-background/70 p-1" aria-label="Velocidade de leitura">
                                         {READER_RATES.map((rate) => <button key={rate} type="button" onClick={() => changeReaderRate(key, rate)} className={`rounded-md px-2 py-1 text-xs font-bold transition-colors ${reader.rate === rate ? 'bg-emerald-500 text-white' : 'text-muted-foreground hover:bg-secondary'}`} aria-pressed={reader.rate === rate}>{rate.toFixed(1)}x</button>)}
                                       </div>
+                                      <LocalVoiceButton />
                                     </div>
                                   </div>
                                 </div>

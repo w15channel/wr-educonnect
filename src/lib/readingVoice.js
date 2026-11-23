@@ -1,12 +1,18 @@
 // Voz de leitura da Apostila — "nossa voz" feminina do portal.
 //
-// O áudio é gerado pela função de backend `generateReaderVoice`:
-//   • ElevenLabs (voz dedicada WR-THERAPHY, pt-BR) quando há chave configurada;
-//   • senão (ou se a cota acabar), o TTS gratuito do Pollinations, voz feminina.
+// Ordem de geração de cada bloco:
+//   1. Voz LOCAL no dispositivo: Kokoro-82M rodando em WASM no navegador
+//      (módulo src/lib/tts — gratuita, privada, sem cota). Dispara apenas
+//      se o aluno já baixou o modelo no leitor da apostila (~162 MB, um
+//      download só, fica em IndexedDB).
+//   2. Função de backend `generateReaderVoice`:
+//      • ElevenLabs (voz dedicada WR-THERAPHY, pt-BR) quando há chave
+//        configurada;
+//      • senão (ou se a cota acabar), o TTS gratuito do Pollinations.
 //
 // Cada bloco gerado fica guardado em IndexedDB neste dispositivo (30 dias,
 // no máx. 300 blocos), então a segunda leitura é instantânea e sem custo.
-// Se o serviço falhar, o módulo devolve null — e o leitor da apostila cai na
+// Se tudo falhar, o módulo devolve null — e o leitor da apostila cai na
 // voz nativa do navegador (comportamento existente em Apostila.jsx).
 //
 // Este módulo NÃO faz parte da Luna: é totalmente independente.
@@ -159,7 +165,20 @@ async function evictIfFull(db) {
 // ── Geração de áudio ───────────────────────────────────────────────────
 
 async function fetchReadingAudioBlob(normalizedText) {
-  // Import dinâmico: o client do Base44 só existe no navegador.
+  // 1ª chance: a nossa voz NO DISPOSITIVO (Kokoro-82M via
+  // onnxruntime-web/WASM — gratuita, privada e sem cota). Só responde se o
+  // aluno já baixou o modelo no leitor da apostila; caso contrário devolve
+  // null na hora, sem iniciar nenhum download por conta própria.
+  try {
+    const { generateWithLocalTts } = await import('@/lib/tts/localTts');
+    const localBlob = await generateWithLocalTts(normalizedText);
+    if (localBlob) return localBlob;
+  } catch {
+    // seguimos para o backend
+  }
+
+  // 2ª chance: função de backend (import dinâmico: o client do Base44 só
+  // existe no navegador).
   const { base44 } = await import('@/api/base44Client');
   const response = await base44.functions.invoke('generateReaderVoice', { text: normalizedText });
   const data = response?.data ?? response;
