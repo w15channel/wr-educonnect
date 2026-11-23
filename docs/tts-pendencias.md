@@ -8,7 +8,8 @@ atual do sistema (arquitetura, fluxos, validações, limitações) está em
 > **Como usar**: pegue o primeiro item não marcado `[x]`, faça num
 > branch, valide (`npx vitest run` · `npx eslint src/` · `npm run build`),
 > abra PR → merge, e marque o item aqui. Itens 1 e 3 são independentes e
-> podem sair em qualquer ordem; o item 2 rende o maior ganho de UX.
+> podem sair em qualquer ordem: o item 1 rende o maior ganho de UX
+> (UI livre durante a síntese); o item 3 é o menor (bom para começar).
 
 ## [ ] 1. Síntese em Web Worker (UI não trava mais)
 
