@@ -47,11 +47,18 @@
   <pre id="detail">(nenhuma ainda)</pre>
 </div>
 
+<div class="card">
+  <strong>Manutenção</strong>
+  <div class="muted">Libera os assets do IndexedDB para baixar de novo do zero.</div>
+  <p><button id="btn-clear">Limpar assets baixados</button></p>
+</div>
+
 <script type="module">
 import {
   downloadTtsAssets, generateWithLocalTts,
   subscribeTts, getTtsState, ttsDownloadInfo,
 } from '/src/lib/tts/localTts.js';
+import { clearAssets } from '/src/lib/tts/idbStore.js';
 
 const $ = (id) => document.getElementById(id);
 const info = ttsDownloadInfo();
@@ -125,6 +132,16 @@ $('btn-synth').addEventListener('click', async () => {
   } finally {
     $('btn-synth').disabled = false;
   }
+});
+
+$('btn-clear').addEventListener('click', async () => {
+  const n = await clearAssets();
+  $('bar').style.width = '0%';
+  $('st-asset').textContent = `Removidos ${n} asset(s) do IndexedDB.`;
+  $('st-synth').textContent = 'Aguardando assets…';
+  $('btn-synth').disabled = true;
+  $('audio-wrap').innerHTML = '';
+  $('detail').textContent = '(nenhuma ainda)';
 });
 </script>
 </body>

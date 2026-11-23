@@ -8,6 +8,7 @@ import {
   hasLocalAssets,
   subscribeTts,
   ttsDownloadInfo,
+  warmUpLocalTts,
 } from '@/lib/tts/localTts';
 
 /**
@@ -30,6 +31,9 @@ export default function LocalVoiceButton() {
       if (alive) {
         setAvailable(ok);
         setChecking(false);
+        // Quem já baixou: aquece as 3 sessões em segundo plano para a
+        // primeira leitura não esperar a criação delas (~10 s).
+        if (ok) void warmUpLocalTts();
       }
     });
     const unsubscribe = subscribeTts(setState);

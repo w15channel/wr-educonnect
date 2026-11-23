@@ -1,0 +1,159 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { fetchWithRetries } from './localTts.js';
+import { ASSETS } from './assets.js';
+
+// ── mocks de dependência (para os testes de warmUpLocalTts) ────────────
+
+const mocks = vi.hoisted(() => ({
+  getAssetBlob: vi.fn(),
+  putAssetBlob: vi.fn(async () => true),
+  deleteAssetBlob: vi.fn(async () => {}),
+  loadOrt: vi.fn(async () => ({})),
+  createModelSessions: vi.fn(),
+}));
+vi.mock('./idbStore.js', () => ({
+  getAssetBlob: mocks.getAssetBlob,
+  putAssetBlob: mocks.putAssetBlob,
+  deleteAssetBlob: mocks.deleteAssetBlob,
+  clearAssets: vi.fn(async () => 0),
+}));
+
+vi.mock('./engine.js', () => ({
+  loadOrt: mocks.loadOrt,
+  createModelSessions: mocks.createModelSessions,
+  synthesizeChunk: vi.fn(async () => new Float32Array()),
+}));
+
+vi.mock('espeak-phonemizer', () => ({
+  initialize: vi.fn(async () => {}),
+  setVoice: vi.fn(),
+}));
+
+/** Importa localTts.js "fresco" (reset do estado de módulos: engines etc). */
+async function freshLocalTts() {
+  vi.resetModules();
+  return import('./localTts.js');
+}
+
+/** Blob fake com o tamanho exato esperado pelo manifesto (e content plausível). */
+function makeAssetBlob(key) {
+  // "voice" precisa de buffer REAL (loadVoicePool valida byteLength);
+  // os demais só precisam do tamanho certo no manifesto + content ok.
+  if (key === 'voice') return new Blob([new Uint8Array(ASSETS.voice.size)]);
+  const content = key === 'espeakManifest' ? JSON.stringify({ v: 1 }) : 'x';
+  const blob = new Blob([content]);
+  Object.defineProperty(blob, 'size', { value: ASSETS[key].size, configurable: true });
+  return blob;
+}
+
+beforeEach(() => {
+  mocks.getAssetBlob.mockReset();
+  mocks.putAssetBlob.mockReset();
+  mocks.deleteAssetBlob.mockReset();
+  mocks.loadOrt.mockReset();
+  mocks.createModelSessions.mockReset();
+});
+
+afterEach(() => {
+  vi.unstubAllGlobals();
+});
+
+// ── fetchWithRetries ───────────────────────────────────────────────────
+
+/**
+ * Mock de fetch: `behaviors` descreve a resposta de cada chamada
+ * (usa a última para sempre, se acabarem). Item = número de status
+ * ou Error (falha de rede).
+ */
+function mockFetch(behaviors) {
+  let calls = 0;
+  const fn = vi.fn(async () => {
+    calls += 1;
+    const behavior = behaviors[Math.min(calls - 1, behaviors.length - 1)];
+    if (behavior instanceof Error) throw behavior;
+    return {
+      ok: behavior < 400,
+      status: behavior,
+      blob: async () => new Blob([`body-${behavior}`]),
+    };
+  });
+  vi.stubGlobal('fetch', fn);
+  return fn;
+}
+
+describe('fetchWithRetries', () => {
+  it('sucesso na primeira tentativa (1 chamada)', async () => {
+    const fn = mockFetch([200]);
+    const blob = await fetchWithRetries('http://x/a', { delayMs: 1 });
+    expect(await blob.text()).toBe('body-200');
+    expect(fn).toHaveBeenCalledTimes(1);
+  });
+
+  it('503 transitório → nova tentativa → sucesso (2 chamadas)', async () => {
+    const fn = mockFetch([503, 200]);
+    const blob = await fetchWithRetries('http://x/a', { delayMs: 1 });
+    expect(await blob.text()).toBe('body-200');
+    expect(fn).toHaveBeenCalledTimes(2);
+  });
+
+  it('falha de rede → novas tentativas até esgotar', async () => {
+    const fn = mockFetch([new Error('network down')]);
+    await expect(fetchWithRetries('http://x/a', { delayMs: 1, tries: 3 }))
+      .rejects.toThrow('network down');
+    expect(fn).toHaveBeenCalledTimes(3);
+  });
+
+  it('404 determinístico falha na hora (1 chamada, sem retry)', async () => {
+    const fn = mockFetch([404]);
+    await expect(fetchWithRetries('http://x/a', { delayMs: 1, tries: 3 }))
+      .rejects.toThrow('HTTP 404');
+    expect(fn).toHaveBeenCalledTimes(1);
+  });
+
+  it('429 (rate limit) é tratado como transitório', async () => {
+    const fn = mockFetch([429, 429, 200]);
+    const blob = await fetchWithRetries('http://x/a', { delayMs: 1 });
+    expect(await blob.text()).toBe('body-200');
+    expect(fn).toHaveBeenCalledTimes(3);
+  });
+
+  it('5xx esgotando as tentativas lança o último erro', async () => {
+    const fn = mockFetch([502]);
+    await expect(fetchWithRetries('http://x/a', { delayMs: 1, tries: 2 }))
+      .rejects.toThrow('HTTP 502');
+    expect(fn).toHaveBeenCalledTimes(2);
+  });
+});
+
+// ── warmUpLocalTts ─────────────────────────────────────────────────────
+
+describe('warmUpLocalTts', () => {
+  it('aquece os motores quando os assets existem (e memoiza)', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
+    const mod = await freshLocalTts();
+    expect(await mod.warmUpLocalTts()).toBe(true);
+    expect(mocks.createModelSessions).toHaveBeenCalledTimes(1);
+    // segunda chamada reutiliza: não recria as sessões
+    expect(await mod.warmUpLocalTts()).toBe(true);
+    expect(mocks.createModelSessions).toHaveBeenCalledTimes(1);
+  });
+
+  it('não faz nada quando ainda não há assets', async () => {
+    mocks.getAssetBlob.mockResolvedValue(null);
+    const mod = await freshLocalTts();
+    expect(await mod.warmUpLocalTts()).toBe(false);
+    expect(mocks.createModelSessions).not.toHaveBeenCalled();
+  });
+
+  it('falha transitória é recuperável (tenta de novo na próxima chamada)', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    mocks.createModelSessions
+      .mockRejectedValueOnce(new Error('kernel fetch falhou'))
+      .mockResolvedValueOnce({ sessionA: {}, sessionB: {}, sessionC: {} });
+    const mod = await freshLocalTts();
+    expect(await mod.warmUpLocalTts()).toBe(false); // 1ª: falhou
+    expect(await mod.warmUpLocalTts()).toBe(true); // 2ª: tenta de novo e consegue
+    expect(mocks.createModelSessions).toHaveBeenCalledTimes(2);
+  });
+});
