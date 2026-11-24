@@ -239,8 +239,9 @@ describe('downloadTtsAssets', () => {
     const fn = mockFetchOk();
     const mod = await freshLocalTts();
     expect(await mod.downloadTtsAssets()).toBe(true);
-    expect(fn).toHaveBeenCalledTimes(7);
-    expect(store.size).toBe(7);
+    // 8 arquivos: modelo A/B/C + voz + eSpeak (3) + kernel ORT (offline)
+    expect(fn).toHaveBeenCalledTimes(8);
+    expect(store.size).toBe(8);
     // pós-download, SEM Worker (este teste roda sem stub): aquecimento
     // na main thread em segundo plano
     await vi.waitFor(() => expect(mocks.createModelSessions).toHaveBeenCalledTimes(1));
@@ -275,6 +276,38 @@ describe('downloadTtsAssets', () => {
     // sem o reset no finally, o estado ficaria 'downloading' com o
     // progresso de onde parou — e o botão, travado, até recarregar a página
     expect(mod.getTtsState().status).toBe('idle');
+  });
+});
+
+// ── hasLocalAssets ─────────────────────────────────────────────────────
+
+describe('hasLocalAssets', () => {
+  it('verdadeiro com os 7 assets obrigatórios (kernel é bônus)', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    const mod = await freshLocalTts();
+    expect(await mod.hasLocalAssets()).toBe(true);
+  });
+
+  it('kernel ausente (download antigo) NÃO tira a disponibilidade da voz', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => (key === 'ortWasm' ? null : makeAssetBlob(key)));
+    const mod = await freshLocalTts();
+    expect(await mod.hasLocalAssets()).toBe(true);
+  });
+
+  it('falso sem os assets do modelo', async () => {
+    mocks.getAssetBlob.mockResolvedValue(null);
+    const mod = await freshLocalTts();
+    expect(await mod.hasLocalAssets()).toBe(false);
+  });
+
+  it('falso com asset core com tamanho errado (corrompido)', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => {
+      const blob = makeAssetBlob(key);
+      if (key === 'modelA') Object.defineProperty(blob, 'size', { value: 1234, configurable: true });
+      return blob;
+    });
+    const mod = await freshLocalTts();
+    expect(await mod.hasLocalAssets()).toBe(false);
   });
 });
 

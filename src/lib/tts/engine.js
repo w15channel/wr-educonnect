@@ -19,14 +19,18 @@ let ortPromise = null;
 
 /**
  * Carrega onnxruntime-web (subpath /wasm: só o EP WASM, bundle de 77 KB)
- * uma única vez. Em runtime o ORT busca seu próprio
- * ort-wasm-simd-threaded.wasm/.mjs a partir de ASSET_BASE (o mesmo lugar
- * dos assets; fica no cache HTTP do navegador).
+ * uma única vez.
+ *
+ * `wasmBinary` (opcional): o ArrayBuffer do ort-wasm-simd-threaded.wasm,
+ * quando já está no IndexedDB (baixado com os assets). Com ele o ORT NUNCA
+ * faz fetch do kernel (1ª síntese funciona offline — o glue do ORT usa o
+ * binário direto). Sem ele, o ORT busca de ASSET_BASE (cache HTTP).
  */
-export function loadOrt() {
+export function loadOrt(wasmBinary = null) {
   if (!ortPromise) {
     ortPromise = import('onnxruntime-web/wasm').then((ort) => {
       ort.env.wasm.wasmPaths = `${ASSET_BASE}/`;
+      if (wasmBinary) ort.env.wasm.wasmBinary = wasmBinary;
       return ort;
     });
   }

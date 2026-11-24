@@ -3,7 +3,7 @@
 A leitura da Apostila ganhou uma terceira origem de áudio: **a nossa voz
 rodando no próprio navegador do aluno** (modelo Kokoro-82M via
 onnxruntime-web/WASM). É opcional e ativada por um download único de
-~162 MB feito pelo próprio aluno no leitor da apostila
+~176 MB feito pelo próprio aluno no leitor da apostila
 (botão "Nossa voz no dispositivo").
 
 ## Ordem de geração de um bloco de áudio
@@ -38,6 +38,7 @@ src/lib/tts/
   idbStore.js     cache de blobs no IndexedDB (wr-tts-assets) — main e worker
   voice.js        pool de estilo da voz (510×256 f32) — SEMPRE como view
   engine.js       sessões ORT-web (WASM) + cadeia A→B→C + synthesizeChunk
+                  (loadOrt aceita o kernel do IDB via env.wasm.wasmBinary)
   ttsCore.js      motores + pipeline de geração (roda na main OU no worker)
   ttsWorker.js    Web Worker (módulo): protocolo warm/generate, síntese off-main
   wav.js          encoder WAV PCM16 24 kHz mono
@@ -111,7 +112,7 @@ preservando tipo e dimensões exatos.
 | Modelo `kokoro-partA/B/C.onnx` (163 MB em 3 arquivos) | `public/tts-assets` (versionado) → IndexedDB (download do aluno) | IDB |
 | Voz `pf_dora.bin` (0,5 MB) | `public/tts-assets` → IndexedDB | IDB |
 | eSpeak (wasm + manifest + data, ~5,9 MB) | `public/tts-assets` → IndexedDB | IDB |
-| ORT `ort-wasm-simd-threaded.*` (~14,9 MB) | `public/tts-assets`, buscado pelo próprio ORT | cache HTTP do navegador |
+| ORT `ort-wasm-simd-threaded.wasm` (kernel, ~14,8 MB) | `public/tts-assets` → IndexedDB; entregue ao ORT via `env.wasm.wasmBinary` | IDB (1ª síntese offline) |
 
 Base de URL: `raw.githubusercontent.com/w15channel/wr-educonnect/<commit>/
 public/tts-assets`, com o **commit pinado em `assets.js`
@@ -188,7 +189,7 @@ o leitor.
   binário f32) deve usar `new Float32Array(buf, byteOffset, n)` (view),
   nunca `new Float32Array(Uint8Array)` — a cópia element-wise corrompe os
   dados (foi a causa raiz dos NaN do patch anterior do modelo).
-- **Tamanho**: 162 MB é pesado; por isso o download é explícito, com
+- **Tamanho**: 176 MB é pesado; por isso o download é explícito, com
   barra de progresso, e o app segue funcionando sem ele.
 - **3 sessões**: a cadeia A→B→C cria 3 sessões ORT (~10 s no total, em
   vez de ~4 s para uma). Esse custo é pago **logo após o download** (os
@@ -200,12 +201,15 @@ o leitor.
   determinísticos (404/403) falham na hora. Arquivos já no IndexedDB são
   pulados. Em falha, o estado volta para "idle" (o botão recua para
   "Baixar" — nunca fica travado em "Baixando… X%").
-- **Runtime ORT fica na rede**: os kernels `ort-wasm-simd-threaded.*`
-  (~14,9 MB) **não** vão para o IndexedDB — o ORT os busca de `ASSET_BASE`
-  na primeira síntese e o cache HTTP do navegador os mantém. Ou seja: a
-  voz local funciona offline **após a primeira síntese** (os assets do
-  modelo já estão no dispositivo); sem rede desde o zero, a primeira
-  síntese local falha e o leitor cai na voz nativa.
+- **Runtime ORT offline**: o kernel `ort-wasm-simd-threaded.wasm`
+  (~14,8 MB) agora **vai para o IndexedDB** junto com os assets e é
+  entregue ao ORT via `env.wasm.wasmBinary` (o glue do ORT usa o binário
+  direto, sem fetch). Ou seja: após o download a voz local funciona
+  **100% offline, desde a primeira síntese**. Migração: download anterior
+  a essa versão (sem o kernel no IDB) segue no caminho antigo — o ORT
+  busca o kernel de `ASSET_BASE` (cache HTTP) — e a voz continua
+  funcionando; o kernel só entra no IDB num re-download. (O `.mjs` do ORT
+  é bundlado pelo Vite, não precisa de rede.)
 - **Asset corrompido é ignorado limpo**: a inicialização dos motores
   confere o tamanho exato de cada asset no IndexedDB; asset truncado
   (download antigo interrompido) não vira erro criptográfico do ORT — a
