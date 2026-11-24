@@ -1,4 +1,4 @@
-// Importação dos vídeos curados dos Módulos 1 a 3 (src/lib/lessonVideos/)
+// Importação dos vídeos curados por curso (src/lib/lessonVideos/)
 // para a entidade RecordedLesson do Base44.
 //
 // Por que uma camada pura e testável: a criação/atualização em si acontece
@@ -12,6 +12,7 @@
 // (só campos de vídeo — nunca order/is_hidden/module).
 
 import { getVideoSource } from './videoEmbed.js';
+import { getCuratedVideoLessons } from './lessonVideos/index.js';
 
 /**
  * Thumbnail derivada do id do vídeo (CDN público do YouTube — o mesmo que
@@ -68,7 +69,7 @@ export function buildLessonSeedPayloads(seedLessons, existingLessons, { course, 
         text_content: '',
         material_links: '',
         research_links: '',
-        duration: '',
+        duration: seed.duration || '',
         module_type: 'apostila',
         module_number: seed.module_number,
         apostila_chapter_id: seed.apostila_chapter_id || '',
@@ -79,6 +80,8 @@ export function buildLessonSeedPayloads(seedLessons, existingLessons, { course, 
         order: order++,
       },
     });
+    // Também evita duplicatas dentro da própria lista de seeds.
+    existing.add(lessonIdentityKey(seed));
   }
   return toCreate;
 }
@@ -125,4 +128,30 @@ export function buildLessonSeedUpdates(seedLessons, existingLessons, { course })
     });
   }
   return toUpdate;
+}
+
+/**
+ * Plano da importação da página Aulas. A seleção por curso acontece aqui,
+ * antes de gerar qualquer payload, para não importar TC noutros cursos.
+ *
+ * Em TC mantemos a sincronização histórica de vídeos divergentes. Em
+ * Psicanálise a importação é apenas de aulas ausentes: registros existentes
+ * (inclusive vídeo, título, descrição, duração, posição e visibilidade)
+ * pertencem ao professor e não são substituídos pelo seed.
+ */
+export function buildCuratedVideoImportPlan(course, existingLessons = []) {
+  const normalizedCourse = String(course || '').trim().toLowerCase();
+  const seedLessons = getCuratedVideoLessons(normalizedCourse);
+  if (seedLessons.length === 0) return { toCreate: [], toUpdate: [] };
+
+  const ownLessons = existingLessons.filter(
+    (lesson) => String(lesson?.course || '').trim().toLowerCase() === normalizedCourse,
+  );
+  const startOrder = Math.max(0, ...ownLessons.map((lesson) => Number(lesson?.order) || 0)) + 1;
+  return {
+    toCreate: buildLessonSeedPayloads(seedLessons, ownLessons, { course: normalizedCourse, startOrder }),
+    toUpdate: normalizedCourse === 'tcc'
+      ? buildLessonSeedUpdates(seedLessons, ownLessons, { course: normalizedCourse })
+      : [],
+  };
 }
