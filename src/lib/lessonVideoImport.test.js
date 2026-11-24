@@ -9,6 +9,9 @@ import {
   MODULE5_VIDEO_LESSONS,
   MODULE6_VIDEO_LESSONS,
   MODULE7_VIDEO_LESSONS,
+  MODULE8_VIDEO_LESSONS,
+  MODULE9_VIDEO_LESSONS,
+  MODULE10_VIDEO_LESSONS,
 } from './lessonVideos/index.js';
 import { buildLessonSeedPayloads, buildLessonSeedUpdates, lessonIdentityKey, videoThumbnail } from './lessonVideoImport.js';
 
@@ -168,50 +171,113 @@ describe('seed do Módulo 7 (lessonVideos/mod7.js)', () => {
   });
 });
 
-describe('agregação dos seeds curados (lessonVideos/index.js)', () => {
-  it('Módulos 1 a 7 = 35 aulas, com identidades únicas', () => {
-    expect(ALL_CURATED_VIDEO_LESSONS).toHaveLength(35);
-    const keys = ALL_CURATED_VIDEO_LESSONS.map(lessonIdentityKey);
-    expect(new Set(keys).size).toBe(35);
+describe('seed do Módulo 8 (lessonVideos/mod8.js)', () => {
+  it('tem 5 aulas, uma por cada aula do módulo (mod8-a1…a5)', () => {
+    expect(MODULE8_VIDEO_LESSONS).toHaveLength(5);
+    const ids = MODULE8_VIDEO_LESSONS.map((l) => l.apostila_lesson_id);
+    expect([...ids].sort()).toEqual(['mod8-a1', 'mod8-a2', 'mod8-a3', 'mod8-a4', 'mod8-a5']);
   });
 
-  it('importação limpa: 35 payloads, order 1–35, 5 por módulo (1 → 2 → … → 7)', () => {
+  it('todos os vídeos são do YouTube (gratuitos) e parseáveis pelo player', () => {
+    for (const lesson of MODULE8_VIDEO_LESSONS) {
+      const source = getVideoSource(lesson.video_url);
+      expect(source.kind, lesson.apostila_lesson_id).toBe('youtube');
+      expect(source.videoId, lesson.apostila_lesson_id).toBeTruthy();
+      expect(lesson.module_number).toBe(8);
+      expect(lesson.apostila_chapter_id).toBe('mod8');
+      expect(lesson.lesson_type).toBe('video_external');
+      expect(lesson.title.length).toBeGreaterThan(10);
+      expect(lesson.description.length).toBeGreaterThan(30);
+    }
+  });
+});
+
+describe('seed do Módulo 9 (lessonVideos/mod9.js)', () => {
+  it('tem 5 aulas, uma por cada aula do módulo (mod9-a1…a5)', () => {
+    expect(MODULE9_VIDEO_LESSONS).toHaveLength(5);
+    const ids = MODULE9_VIDEO_LESSONS.map((l) => l.apostila_lesson_id);
+    expect([...ids].sort()).toEqual(['mod9-a1', 'mod9-a2', 'mod9-a3', 'mod9-a4', 'mod9-a5']);
+  });
+
+  it('todos os vídeos são do YouTube (gratuitos) e parseáveis pelo player', () => {
+    for (const lesson of MODULE9_VIDEO_LESSONS) {
+      const source = getVideoSource(lesson.video_url);
+      expect(source.kind, lesson.apostila_lesson_id).toBe('youtube');
+      expect(source.videoId, lesson.apostila_lesson_id).toBeTruthy();
+      expect(lesson.module_number).toBe(9);
+      expect(lesson.apostila_chapter_id).toBe('mod9');
+      expect(lesson.lesson_type).toBe('video_external');
+      expect(lesson.title.length).toBeGreaterThan(10);
+      expect(lesson.description.length).toBeGreaterThan(30);
+    }
+  });
+});
+
+describe('seed do Módulo 10 (lessonVideos/mod10.js)', () => {
+  it('tem 5 aulas, uma por cada aula do módulo (mod10-a1…a5)', () => {
+    expect(MODULE10_VIDEO_LESSONS).toHaveLength(5);
+    const ids = MODULE10_VIDEO_LESSONS.map((l) => l.apostila_lesson_id);
+    expect([...ids].sort()).toEqual(['mod10-a1', 'mod10-a2', 'mod10-a3', 'mod10-a4', 'mod10-a5']);
+  });
+
+  it('todos os vídeos são do YouTube (gratuitos) e parseáveis pelo player', () => {
+    for (const lesson of MODULE10_VIDEO_LESSONS) {
+      const source = getVideoSource(lesson.video_url);
+      expect(source.kind, lesson.apostila_lesson_id).toBe('youtube');
+      expect(source.videoId, lesson.apostila_lesson_id).toBeTruthy();
+      expect(lesson.module_number).toBe(10);
+      expect(lesson.apostila_chapter_id).toBe('mod10');
+      expect(lesson.lesson_type).toBe('video_external');
+      expect(lesson.title.length).toBeGreaterThan(10);
+      expect(lesson.description.length).toBeGreaterThan(30);
+    }
+  });
+});
+
+describe('agregação dos seeds curados (lessonVideos/index.js)', () => {
+  it('Módulos 1 a 10 = 50 aulas, com identidades únicas', () => {
+    expect(ALL_CURATED_VIDEO_LESSONS).toHaveLength(50);
+    const keys = ALL_CURATED_VIDEO_LESSONS.map(lessonIdentityKey);
+    expect(new Set(keys).size).toBe(50);
+  });
+
+  it('importação limpa: 50 payloads, order 1–50, 5 por módulo (1 → 2 → … → 10)', () => {
     const toCreate = buildLessonSeedPayloads(ALL_CURATED_VIDEO_LESSONS, [], { course: 'tcc', startOrder: 1 });
-    expect(toCreate.map(({ payload }) => payload.order)).toEqual(Array.from({ length: 35 }, (_, i) => i + 1));
-    for (const moduleNumber of [1, 2, 3, 4, 5, 6, 7]) {
+    expect(toCreate.map(({ payload }) => payload.order)).toEqual(Array.from({ length: 50 }, (_, i) => i + 1));
+    for (const moduleNumber of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
       expect(toCreate.filter(({ payload }) => payload.module_number === moduleNumber)).toHaveLength(5);
     }
   });
 
-  it('Módulo 1 já publicado: importa só os Módulos 2 a 7 (vídeos do 1 intocados)', () => {
+  it('Módulo 1 já publicado: importa só os Módulos 2 a 10 (vídeos do 1 intocados)', () => {
     const existing = MODULE1_VIDEO_LESSONS.map((seed) => ({
       course: 'tcc',
       apostila_chapter_id: seed.apostila_chapter_id,
       apostila_lesson_id: seed.apostila_lesson_id,
     }));
     const toCreate = buildLessonSeedPayloads(ALL_CURATED_VIDEO_LESSONS, existing, { course: 'tcc', startOrder: 6 });
-    expect(toCreate).toHaveLength(30);
+    expect(toCreate).toHaveLength(45);
     expect(toCreate.map(({ seed }) => seed.apostila_lesson_id).slice(0, 5)).toEqual([
       'mod2-a1', 'mod2-a2', 'mod2-a3', 'mod2-a4', 'mod2-a5',
     ]);
     expect(toCreate.map(({ seed }) => seed.apostila_lesson_id).slice(-5)).toEqual([
-      'mod7-a1', 'mod7-a2', 'mod7-a3', 'mod7-a4', 'mod7-a5',
+      'mod10-a1', 'mod10-a2', 'mod10-a3', 'mod10-a4', 'mod10-a5',
     ]);
-    expect(toCreate.map(({ payload }) => payload.order)).toEqual(Array.from({ length: 30 }, (_, i) => i + 6));
+    expect(toCreate.map(({ payload }) => payload.order)).toEqual(Array.from({ length: 45 }, (_, i) => i + 6));
   });
 
-  it('Módulos 1 e 2 já publicados: importa só os Módulos 3 a 7 (vídeos dos 1 e 2 intocados)', () => {
+  it('Módulos 1 e 2 já publicados: importa só os Módulos 3 a 10 (vídeos dos 1 e 2 intocados)', () => {
     const existing = [...MODULE1_VIDEO_LESSONS, ...MODULE2_VIDEO_LESSONS].map((seed) => ({
       course: 'tcc',
       apostila_chapter_id: seed.apostila_chapter_id,
       apostila_lesson_id: seed.apostila_lesson_id,
     }));
     const toCreate = buildLessonSeedPayloads(ALL_CURATED_VIDEO_LESSONS, existing, { course: 'tcc', startOrder: 11 });
-    expect(toCreate).toHaveLength(25);
+    expect(toCreate).toHaveLength(40);
     expect(toCreate.map(({ seed }) => seed.apostila_lesson_id).slice(0, 5)).toEqual([
       'mod3-a1', 'mod3-a2', 'mod3-a3', 'mod3-a4', 'mod3-a5',
     ]);
-    expect(toCreate.map(({ payload }) => payload.order)).toEqual(Array.from({ length: 25 }, (_, i) => i + 11));
+    expect(toCreate.map(({ payload }) => payload.order)).toEqual(Array.from({ length: 40 }, (_, i) => i + 11));
   });
 });
 
