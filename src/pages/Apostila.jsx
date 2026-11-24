@@ -28,6 +28,7 @@ import { MOD7 } from '@/lib/apostila/mod7';
 import { MOD8 } from '@/lib/apostila/mod8';
 import { MOD9 } from '@/lib/apostila/mod9';
 import { MOD10 } from '@/lib/apostila/mod10';
+import { resolveLessonContent } from '@/lib/apostila/resolveLessonContent';
 
 import courseWorkbookChapters from '@/components/courses/courseWorkbookChapters';
 import { PORTAL_COURSES } from '@/components/courses/portalCourses';
@@ -299,7 +300,7 @@ export default function Apostila() {
     ...chapter,
     lessons: chapter.lessons.map((lesson) => {
       const savedLesson = savedLessonByKey.get(`${chapter.id}__${lesson.id}`);
-      const rawContent = savedLesson?.content ?? lesson.content ?? '';
+      const rawContent = resolveLessonContent(lesson, savedLesson);
       return {
         ...lesson,
         title: savedLesson?.title || lesson.title,
