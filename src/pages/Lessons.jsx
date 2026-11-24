@@ -29,6 +29,8 @@ import { MOD10 } from '@/lib/apostila/mod10';
 import VideoPlayer from '@/components/video/VideoPlayer';
 import { isTextLongEnough, insufficientTextMessage } from '@/lib/minTextLength';
 import useApostilaModuleUnlocks from '@/hooks/useApostilaModuleUnlocks';
+import { MODULE1_VIDEO_LESSONS } from '@/lib/lessonVideos/mod1';
+import { buildLessonSeedPayloads } from '@/lib/lessonVideoImport';
 
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbycd1dcbc1UTonX4c_-z9Xa4tpJpR7UE6h_uZjWBMXnOlxdKz89PZwaIfUUNwSxkPB3/exec';
 const EMPTY_FORM = { title: '', description: '', lesson_type: 'video_external', video_url: '', external_url: '', text_content: '', thumbnail_url: '', duration: '', material_links: '', research_links: '', module_type: 'apostila', module_number: '', apostila_chapter_id: '', apostila_lesson_id: '' };
@@ -88,6 +90,7 @@ export default function Lessons() {
   const [uploadFile, setUploadFile] = useState({});
   const [showModuleEditor, setShowModuleEditor] = useState(false);
   const [moduleEditorState, setModuleEditorState] = useState([]);
+  const [importingVideos, setImportingVideos] = useState(false);
 
   // A tela cheia (botão "Girar tela") e todos os demais controles agora ficam
   // dentro do <VideoPlayer>, que é o player integrado da plataforma.
@@ -304,6 +307,33 @@ export default function Lessons() {
     else createMutation.mutate({ ...buildLessonPayload(), order: lessons.length + 1 });
   };
 
+  // Importa os vídeos curados do Módulo 1 (vídeos gratuitos do YouTube,
+  // src/lib/lessonVideos/mod1.js) criando os RecordedLesson que faltam —
+  // idempotente por apostila_lesson_id e com disponibilidade pública
+  // (is_hidden=false). A `order` continua a sequência GLOBAL atual.
+  const handleImportModule1Videos = async () => {
+    const startOrder = Math.max(0, ...lessons.map((l) => Number(l?.order) || 0)) + 1;
+    const toCreate = buildLessonSeedPayloads(MODULE1_VIDEO_LESSONS, lessons, { course: userCourse, startOrder });
+    if (toCreate.length === 0) {
+      toast.info('As 5 aulas do Módulo 1 já estão publicadas — nada a importar.');
+      return;
+    }
+    const confirmMessage = `Publicar ${toCreate.length} aula(s) de vídeo do Módulo 1 (vídeos gratuitos do YouTube) com disponibilidade pública?`;
+    if (!window.confirm(confirmMessage)) return;
+    setImportingVideos(true);
+    try {
+      for (const { payload } of toCreate) {
+        await adminApi.create('RecordedLesson', payload);
+      }
+      queryClient.invalidateQueries({ queryKey: ['lessons'] });
+      toast.success(`${toCreate.length} aula(s) do Módulo 1 publicada(s) com vídeo!`);
+    } catch (error) {
+      toast.error(`Erro na importação: ${error.message || 'tente novamente.'}`);
+    } finally {
+      setImportingVideos(false);
+    }
+  };
+
   const handleCompleteModule = useCallback((moduleIndex) => {
     const key = moduleCompKey(session?.email || session?.code || 'guest', userCourse);
     const next = new Set(moduleCompletions);
@@ -413,6 +443,10 @@ export default function Lessons() {
 
             <Button variant="outline" className="h-9 text-sm" onClick={openModuleEditor}>
               Organizar módulos
+            </Button>
+            <Button variant="outline" className="h-9 text-sm" onClick={handleImportModule1Videos} disabled={importingVideos}
+              title="Cria as aulas do Módulo 1 com os vídeos gratuitos curados (idempotente; disponibilidade pública)">
+              <Video size={15} /> {importingVideos ? 'Importando…' : 'Importar vídeos (Módulo 1)'}
             </Button>
             <Dialog open={showForm} onOpenChange={(v) => { setShowForm(v); if (!v) { setEditingLesson(null); setForm(EMPTY_FORM); } }}>
               <DialogTrigger asChild>
