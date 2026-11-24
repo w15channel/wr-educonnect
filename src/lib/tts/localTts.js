@@ -8,19 +8,21 @@
 //      segundo plano (o ORT busca seu runtime ~15 MB de ASSET_BASE; o
 //      cache HTTP do navegador o mantém para a primeira síntese).
 //   2. `generateWithLocalTts(text)` — se os assets já estão no dispositivo
-//      (baixados agora ou numa visita anterior), inicializa os motores e
-//      sintetiza; caso contrário devolve null na hora (o chamador usa o
-//      backend ou a voz nativa).
+//      (baixados agora ou numa visita anterior), sintetiza num WEB WORKER
+//      (ttsWorker.js): o ORT-WASM e os ~170 MB do modelo ficam fora da
+//      main thread, então a UI não congela durante os ~14 s de cada
+//      trecho. Sem suporte a Worker (ou se o worker falhar), cai no
+//      fallback da main thread (mesma lógica, via ttsCore). Caso ainda
+//      não haja assets, devolve null na hora (o chamador usa o backend
+//      ou a voz nativa).
 //
 // Este módulo NUNCA lança para o chamador: qualquer falha vira null, e o
 // leitor da apostila mantém seu fallback existente.
 
 import { ASSETS, assetUrl, TOTAL_ASSET_BYTES, formatBytes } from './assets.js';
 import { getAssetBlob, putAssetBlob, deleteAssetBlob } from './idbStore.js';
-import { textToIdChunks } from './g2p.js';
-import { loadVoicePool, styleForTokens } from './voice.js';
-import { loadOrt, createModelSessions, synthesizeChunk } from './engine.js';
-import { concatSamples, wavBlob } from './wav.js';
+import { ensureEngines, generateSamples, TTS_ASSET_ORDER } from './ttsCore.js';
+import { wavBlob } from './wav.js';
 
 let state = { status: 'idle', detail: '', progress: 0 };
 const listeners = new Set();
@@ -63,11 +65,6 @@ export function ttsDownloadInfo() {
 
 // ── Download dos assets ────────────────────────────────────────────────
 
-const ASSET_ORDER = ['modelA', 'modelB', 'modelC', 'voice', 'espeakWasm', 'espeakManifest', 'espeakData'];
-
-/** Tempo sem NENHUM byte (header ou corpo) antes de considerar a conexão travada. */
-const DEFAULT_IDLE_TIMEOUT_MS = 60_000;
-
 /**
  * Baixa um arquivo com novas tentativas: falhas de rede, respostas
  * transitórias (5xx, 408, 429) e download TRAVADO (sem bytes por
@@ -78,7 +75,7 @@ const DEFAULT_IDLE_TIMEOUT_MS = 60_000;
 export async function fetchWithRetries(url, {
   tries = 3,
   delayMs = 1000,
-  idleTimeoutMs = DEFAULT_IDLE_TIMEOUT_MS,
+  idleTimeoutMs = 60_000,
 } = {}) {
   let lastError = null;
   for (let attempt = 1; attempt <= tries; attempt += 1) {
@@ -156,7 +153,7 @@ export async function downloadTtsAssets({ onProgress } = {}) {
       if (onProgress) onProgress({ done, total, progress, label });
     };
     report('Preparando o download');
-    const queue = [...ASSET_ORDER];
+    const queue = [...TTS_ASSET_ORDER];
     let firstError = null;
     const worker = async () => {
       while (queue.length > 0 && !firstError) {
@@ -191,9 +188,10 @@ export async function downloadTtsAssets({ onProgress } = {}) {
       // agora é dividido em modelA/B/C. Remove a chave antiga, se existir,
       // para liberar o espaço no dispositivo.
       await deleteAssetBlob('model');
-      // Aquece os motores em segundo plano (3 sessões ORT + eSpeak): a
-      // primeira leitura não precisa esperar a inicialização (~10 s).
-      ensureEngines().catch(() => {});
+      // Aquece os motores em segundo plano (worker, se disponível — 3
+      // sessões ORT + eSpeak, ~10 s): a primeira leitura não precisa
+      // esperar a criação das sessões.
+      warmUpLocalTts().catch(() => {});
       return true;
     } finally {
       // Sai do estado "downloading" SEMPRE — inclusive em falha: sem isso,
@@ -208,86 +206,70 @@ export async function downloadTtsAssets({ onProgress } = {}) {
   }
 }
 
-// ── Motores (espeak G2P + voz + sessão ORT) ───────────────────────────
+// ── Web Worker de síntese ──────────────────────────────────────────────
 
-let enginesPromise = null;
-let engines = null; // { ort, sessions, espeak, pool }
-
-async function initEngines() {
-  const blobs = await Promise.all(ASSET_ORDER.map((key) => getAssetBlob(key)));
-  // Valida o TAMANHO do que está guardado: asset truncado/corrompido no
-  // IndexedDB (download antigo interrompido, store danificado) não pode
-  // virar um erro criptográfico do ORT — devolve null e o chamador faz o
-  // fallback limpo (backend/voz nativa), como quando não há assets.
-  const broken = ASSET_ORDER.find((key, i) => !blobs[i] || blobs[i].size !== ASSETS[key].size);
-  if (broken) return null; // assets incompletos (ou com tamanho errado) no dispositivo
-
-  const [modelABlob, modelBBlob, modelCBlob, voiceBlob, espeakWasmBlob, espeakManifestBlob, espeakDataBlob] = blobs;
-
-  // loadOrt() também faz o ORT buscar o próprio ort-wasm-simd-threaded.* a
-  // partir de ASSET_BASE (fora do IndexedDB; cache HTTP do navegador).
-  const ort = await loadOrt();
-  const [modelABytes, modelBBytes, modelCBytes, voiceBytes, espeakManifestText] = await Promise.all([
-    modelABlob.arrayBuffer(),
-    modelBBlob.arrayBuffer(),
-    modelCBlob.arrayBuffer(),
-    voiceBlob.arrayBuffer(),
-    espeakManifestBlob.text(),
-  ]);
-
-  const espeak = await import('espeak-phonemizer');
-  await espeak.initialize({
-    wasm: espeakWasmBlob,
-    manifest: JSON.parse(espeakManifestText),
-    data: espeakDataBlob,
-  });
-  espeak.setVoice('pt-br');
-
-  const sessions = await createModelSessions(ort, {
-    modelA: modelABytes,
-    modelB: modelBBytes,
-    modelC: modelCBytes,
-  });
-  engines = {
-    ort,
-    sessions,
-    espeak,
-    pool: loadVoicePool(voiceBytes),
-  };
-  return engines;
-}
-
-function ensureEngines() {
-  if (engines) return Promise.resolve(engines);
-  if (!enginesPromise) {
-    enginesPromise = initEngines().then(
-      (result) => {
-        if (!result) enginesPromise = null;
-        return result;
-      },
-      (error) => {
-        // Falha transitória (ex.: o fetch do kernel WASM tropeçou): a
-        // próxima chamada tenta de novo, em vez de reutilizar o erro.
-        enginesPromise = null;
-        throw error;
-      },
-    );
-  }
-  return enginesPromise;
-}
+let worker = null;
+let workerBroken = false; // worker falhou: sessão segue só na main thread
+let nextMessageId = 1;
+const pendingMessages = new Map(); // id → { resolve, reject }
 
 /**
- * Aquece os motores em segundo plano quando os assets já estão no
- * dispositivo (3 sessões ORT + eSpeak, ~10 s), para a primeira leitura
- * sair sem esperar a criação das sessões. Quem ainda não baixou não
- * sente efeito nenhum. Nunca lança.
+ * Cria o worker sob demanda. Sem a API Worker (ou com o worker marcado
+ * como quebrado) devolve null — a síntese cai no fallback da main
+ * thread. O modelo fica NA MEMÓRIA DO WORKER: se o worker quebra, o
+ * fallback carrega os motores na main thread (degradado, mas funcional).
  */
-export function warmUpLocalTts() {
-  return hasLocalAssets()
-    .then((ready) => (ready ? ensureEngines() : null))
-    .then((engines) => Boolean(engines))
-    .catch(() => false);
+function getWorker() {
+  if (workerBroken) return null;
+  if (typeof Worker === 'undefined') return null;
+  if (!worker) {
+    const w = new Worker(new URL('./ttsWorker.js', import.meta.url), { type: 'module' });
+    w.onmessage = (event) => {
+      const { type, id, samples, message } = event.data || {};
+      const pending = id != null ? pendingMessages.get(id) : null;
+      if (!pending) return;
+      pendingMessages.delete(id);
+      if (type === 'ready') pending.resolve(true);
+      else if (type === 'samples') pending.resolve(samples);
+      else pending.reject(new Error(message || 'falha no worker de voz'));
+    };
+    w.onerror = () => onWorkerCrash();
+    worker = w;
+  }
+  return worker;
 }
+
+function onWorkerCrash() {
+  // Worker morreu (OOM, bundle quebrado…): descarta para esta sessão —
+  // recriá-lo colocaria o modelo de novo em memória ao lado do fallback
+  // da main thread (2×170 MB). O fallback assume a partir de agora.
+  const error = new Error('worker de voz caiu');
+  for (const pending of pendingMessages.values()) pending.reject(error);
+  pendingMessages.clear();
+  if (worker) {
+    try {
+      worker.terminate();
+    } catch {
+      // já terminado
+    }
+    worker = null;
+  }
+  workerBroken = true;
+}
+
+/** Envia uma mensagem ao worker e devolve a Promise da resposta. */
+function postToWorker(message) {
+  const w = getWorker();
+  if (!w) return null;
+  const id = nextMessageId++;
+  const reply = new Promise((resolve, reject) => {
+    pendingMessages.set(id, { resolve, reject });
+  });
+  w.postMessage({ ...message, id });
+  return reply;
+}
+
+// ── Aquecimento e disponibilidade ──────────────────────────────────────
 
 /**
  * Verifica se os assets já estão no dispositivo (sem baixar nada).
@@ -296,56 +278,89 @@ export function warmUpLocalTts() {
 export async function hasLocalAssets() {
   try {
     const blobs = await Promise.all(
-      ASSET_ORDER.map((key) => getAssetBlob(key)),
+      TTS_ASSET_ORDER.map((key) => getAssetBlob(key)),
     );
-    return blobs.every((blob, i) => blob && blob.size === ASSETS[ASSET_ORDER[i]].size);
+    return blobs.every((blob, i) => blob && blob.size === ASSETS[TTS_ASSET_ORDER[i]].size);
   } catch {
     return false;
   }
 }
 
+/**
+ * Aquece os motores em segundo plano quando os assets já estão no
+ * dispositivo (3 sessões ORT + eSpeak, ~10 s), para a primeira leitura
+ * sair sem esperar a criação das sessões. Com Worker, aquece o WORKER
+ * (o modelo fica lá, fora da main thread); sem, aquece na main.
+ * Quem ainda não baixou não sente efeito nenhum. Nunca lança.
+ */
+export function warmUpLocalTts() {
+  return hasLocalAssets()
+    .then((ready) => {
+      if (!ready) return false;
+      if (getWorker()) {
+        return postToWorker({ type: 'warm' }).then(() => true).catch(() => false);
+      }
+      return ensureEngines()
+        .then((engines) => Boolean(engines))
+        .catch(() => false);
+    })
+    .catch(() => false);
+}
+
 // ── Síntese ────────────────────────────────────────────────────────────
 
-let generation = Promise.resolve();
+let mainGeneration = Promise.resolve();
+
+/**
+ * Fallback da main thread (ambientes sem Worker, ou worker quebrado).
+ * Mesma lógica do worker (ttsCore), mas ocupando a UI durante a síntese.
+ */
+function generateOnMainThread(normalized, speed) {
+  mainGeneration = mainGeneration
+    .catch(() => {})
+    .then(async () => {
+      const engine = await ensureEngines();
+      if (!engine) return null;
+      const samples = await generateSamples(engine, normalized, { speed });
+      return samples ? wavBlob(samples) : null;
+    });
+  return mainGeneration.catch((error) => {
+    console.warn('Voz local indisponível:', error?.message || error);
+    return null;
+  });
+}
 
 /**
  * Texto → Blob WAV (24 kHz mono, 16-bit) com a voz local.
- * `speed` é a velocidade no PRÓPRIO MODELO (tensor `speed` dos inputs,
- * validada em 1.0; a distribuição de treino do Kokoro fica em 0.5–2.0 —
- * fora disso o áudio degrada). A velocidade fica embutida no áudio
- * gerado; quem reproduz aplica só o excedente via playbackRate
- * (ver readingVoice.js).
+ * `speed` é a velocidade no PRÓPRIO MODELO (tensor `speed` dos inputs;
+ * o worker limita a 0.5–2, a faixa de treino do Kokoro). A velocidade
+ * fica embutida no áudio gerado; quem reproduz aplica só o excedente via
+ * playbackRate (ver readingVoice.js).
  * Devolve null quando os assets não estão no dispositivo ou algo falha —
  * o chamador (readingVoice) segue para o backend/voz nativa.
  */
 export function generateWithLocalTts(text, { speed = 1 } = {}) {
-  const modelSpeed = Math.min(Math.max(Number(speed) || 1, 0.5), 2);
-  generation = generation
-    .catch(() => {})
-    .then(async () => {
-      const normalized = String(text || '').trim();
-      if (!normalized) return null;
-      const e = await ensureEngines();
-      if (!e) return null;
-      const chunks = await textToIdChunks(normalized, {
-        getPhonemes: (t) => e.espeak.getPhonemes(t),
+  const normalized = String(text || '').trim();
+  if (!normalized) return Promise.resolve(null);
+  if (getWorker()) {
+    return postToWorker({ type: 'generate', text: normalized, speed })
+      .then((samples) => (samples ? wavBlob(samples) : null))
+      .catch((error) => {
+        // Worker falhou (mensagem de erro OU crash): abandona o caminho
+        // do worker para esta sessão — manter o modelo vivo nele E
+        // carregar os motores na main thread seria 2×170 MB de RAM.
+        console.warn('Voz local: worker indisponível, usando a main thread.', error?.message || error);
+        if (worker) {
+          try {
+            worker.terminate();
+          } catch {
+            // já terminado
+          }
+          worker = null;
+        }
+        workerBroken = true;
+        return generateOnMainThread(normalized, speed);
       });
-      if (!chunks.length) return null;
-      const parts = [];
-      for (const chunk of chunks) {
-        const style = styleForTokens(e.pool, chunk.length);
-        const samples = await synthesizeChunk(e.ort, e.sessions, {
-          ids: chunk,
-          style,
-          speed: modelSpeed,
-        });
-        if (samples.length) parts.push(samples);
-      }
-      if (!parts.length) return null;
-      return wavBlob(concatSamples(parts));
-    });
-  return generation.catch((error) => {
-    console.warn('Voz local indisponível:', error?.message || error);
-    return null;
-  });
+  }
+  return generateOnMainThread(normalized, speed);
 }

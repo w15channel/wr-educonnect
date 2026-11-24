@@ -35,14 +35,43 @@ src/lib/tts/
   vocab.js        mapa símbolo → id (114 entradas, gerado do vocab do modelo)
   assets.js       manifesto dos assets + base de URL (arquivos versionados)
   modelParts.js   tensors de handoff A→B→C do modelo dividido
-  idbStore.js     cache de blobs no IndexedDB (wr-tts-assets)
+  idbStore.js     cache de blobs no IndexedDB (wr-tts-assets) — main e worker
   voice.js        pool de estilo da voz (510×256 f32) — SEMPRE como view
   engine.js       sessões ORT-web (WASM) + cadeia A→B→C + synthesizeChunk
+  ttsCore.js      motores + pipeline de geração (roda na main OU no worker)
+  ttsWorker.js    Web Worker (módulo): protocolo warm/generate, síntese off-main
   wav.js          encoder WAV PCM16 24 kHz mono
-  localTts.js     orquestrador: download (com progresso) + síntese
+  localTts.js     orquestrador: download (com progresso) + síntese (worker-first)
 src/components/apostila/LocalVoiceButton.jsx
                   botão do leitor (baixar / disponibilidade / progresso)
 ```
+
+### Síntese no Web Worker (UI não trava)
+
+`generateWithLocalTts` delega a geração a um **Web Worker dedicado**
+(`ttsWorker.js`, criado como `new Worker(new URL('./ttsWorker.js',
+import.meta.url), {type:'module'})` — o Vite o bundla em chunk separado).
+O worker lê os assets no IndexedDB (o mesmo banco da main — o
+`idbStore` funciona nos dois contextos via `globalThis.indexedDB`), cria
+os motores na **sua** memória e roda a cadeia A→B→C fora da main: os
+~14 s de processamento de um trecho de 5 s não travam mais o leitor.
+
+- **Protocolo** (mensagens com `id` de correlação): `{type:'warm',id}` →
+  `{type:'ready',id}` ou `{type:'error',id,message}`;
+  `{type:'generate',id,text,speed}` → `{type:'samples',id,samples}`.
+  Gerações são **seriais** (uma por vez) — a fila do leitor já é sequencial.
+- As amostras (Float32Array) voltam com **transfer list** (zero-copy); o
+  WAV é codificado na main. O estado da sessão continua sendo o da main
+  (`ttsReady`/`ttsPreparing`); "preparando" agora significa "o worker
+  está criando os motores".
+- **Fallback transparente**: browser sem module Worker, worker que morre
+  (Out of Memory) ou erro no worker → a geração cai na main thread (mesmo
+  `ttsCore`), sem interromper a sessão. Após qualquer falha do worker a
+  sessão fica **só-main** (o worker não é recriado — recriar pagaria de
+  novo ~170 MB de modelos duplicados).
+- **Vite**: `worker.format: 'es'` em `vite.config.js` — o worker faz
+  code-splitting (import dinâmico do ORT/espeak) e o formato IIFE
+  (padrão) não o suporta.
 
 ### O modelo dividido (A→B→C)
 
@@ -163,8 +192,8 @@ o leitor.
   barra de progresso, e o app segue funcionando sem ele.
 - **3 sessões**: a cadeia A→B→C cria 3 sessões ORT (~10 s no total, em
   vez de ~4 s para uma). Esse custo é pago **logo após o download** (os
-  motores são aquecidos em segundo plano), de modo que a primeira leitura
-  já sai sem espera extra.
+  motores são aquecidos em segundo plano **dentro do Web Worker** — a UI
+  nem percebe), de modo que a primeira leitura já sai sem espera extra.
 - **Download**: 2 arquivos em paralelo, com novas tentativas em falhas
   transitórias (rede, 5xx, 408, 429) e em download **travado** (sem
   nenhum byte por 60 s a tentativa é abortada e repetida) — 4xx
@@ -184,8 +213,10 @@ o leitor.
   download re-baixa o arquivo com tamanho errado.
 - **Nem todo navegador dá conta**: é WASM single-thread
   (~3 s para criar cada sessão + ~14 s por trecho de 5 s em hardware
-  modesto). Nos telefones antigos a via local pode ser lenta demais — o
-  aluno simplesmente não baixa o modelo e usa o backend.
+  modesto). Desde o item 1 do backlog esse processamento roda **no Web
+  Worker** (a UI não trava; o aluno só vê o indicador "preparando"); nos
+  telefones antigos a via local pode ser lenta demais — o aluno
+  simplesmente não baixa o modelo e usa o backend.
 
 ## Publicando os assets
 
