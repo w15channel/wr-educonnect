@@ -7,8 +7,9 @@ atual do sistema (arquitetura, fluxos, validações, limitações) está em
 
 > **Como usar**: pegue o primeiro item não marcado `[x]`, faça num
 > branch, valide (`npx vitest run` · `npx eslint src/` · `npm run build`),
-> abra PR → merge, e marque o item aqui. O próximo em pé é o 3bis (rápido — só precisa de um browser real para
-> ouvir) e, depois, o item 4 (pesquisa do pool de estilo).
+> abra PR → merge, e marque o item aqui. Itens 1, 2, 3, 4 e 5: FEITOS.
+> O único em pé é o 3bis — tarefa humana (protocolo pronto na própria
+> seção; só falta ouvir num browser real).
 
 ## [x] 1. Síntese em Web Worker (UI não trava mais) — FEITO
 
@@ -74,23 +75,59 @@ tensor + clamps (localTts.test.js) e geração/cache por velocidade
 auditiva speed do modelo vs playbackRate (browser real, `/tts-test.html`
 com seletor) — se soar pior, forçar tudo por playbackRate.
 
-## [ ] 3bis. (novo) validar auditivamente o `speed` do modelo
+## [ ] 3bis. Validar auditivamente o `speed` do modelo — AGUARDANDO browser real
 
-Fazer em browser real: gerar o mesmo bloco com `speed=1.5` no modelo vs
-`playbackRate=1.5` no áudio 1x e ouvir. Se o modelo soar melhor (o
-esperado — pitch preservado), manter; senão, regredir o caminho local
-para `speed=1` sempre + playbackRate. Documentar a decisão aqui.
+Único item que precisa de um humano com navegador: o sandbox não roda o
+modelo fp16 numericamente (no Node 22 o AR loop explode — ver "Só
+monitorar"). Protocolo (~2 min):
 
-## [ ] 4. Pool de estilo por palavra (prosódia)
+1. No app (ou em `/tts-test.html`), com a voz local baixada, ler o
+   **mesmo bloco** em **1x**, **1.5x** e **2x** — o 1.5x/2x atuais já
+   usam o tensor `speed` do modelo (`genRate` = velocidade pedida,
+   `playbackRate` = 1).
+2. Para o áudio de **1x**, forçar `playbackRate` 1.5x/2x (DevTools:
+   `document.querySelector('audio').playbackRate = 1.5`) e ouvir o
+   mesmo bloco.
+3. Comparar: com `playbackRate` o pitch sobe (efeito Chipmunk); com o
+   `speed` do modelo o pitch/timbre deve se manter e encolher só a
+   duração (~1.5x / ~2x).
+4. **Regra de decisão**: modelo melhor ou igual → marcar FEITO (status
+   quo). Modelo pior (degradado pela velocidade de treino) → rollback:
+   `generateWithLocalTts` gerando sempre com `speed=1` (1 linha em
+   `localTts.js`, antes de postar para o worker) — a fórmula existente
+   `playbackRate = rate / genRate` (genRate=1) já aplica a velocidade
+   na reprodução, igual ao caminho do backend. Registrar a decisão
+   aqui ao concluir.
 
-**Problema**: o slot de estilo é a heurística "genérica" do kokoro.js
-(`clamp(tokens−2, 0, 509)`). Não há mapeamento palavra→slot; a variação
-de timbre é acidental.
+## [x] 4. Pool de estilo por palavra (prosódia) — FEITO (pesquisa; sem mudança de código)
 
-**Caminho sugerido**: pesquisar como o kokoro.js / misaki mapeiam tokens
-específicos para slots (existe mapeamento por caractere nos .bin
-oficiais?); se houver tabela, portar para `voice.js` (função pura,
-fácil de testar). Se for heurística mesmo, documentar e encerrar.
+Pesquisa (2026-11-24) — **resposta: não existe mapeamento palavra→slot
+em nenhuma implementação**; o pool de 510 vetores é indexado pelo
+**número de tokens** do bloco:
+
+- **Python oficial** (hexgrad/Kokoro-82M, README):
+  `ref_s = voices[len(tokens)]` — input com 2 pad tokens (0) nas pontas,
+  **sem clamp** (estoura `IndexError` com 510 tokens — issue #115 do
+  kokoro-onnx).
+- **kokoro-js** (hexgrad/kokoro — a referência in-browser; npm
+  `kokoro-js`): `num_tokens = clamp(input_ids.dims[-1] − 2, 0, 509)` —
+  input **sem** pad.
+- Ports ONNX / Sherpa / GGUF / Rust (kokoroxide): mesmo — "style
+  vectors indexed by token length".
+
+**Decisão**: manter a implementação atual, que é **idêntica ao
+kokoro-js** (`styleSlotForTokenCount` = `clamp(len−2, 0, 509)` + input
+sem pad). O "−2" nunca foi heurística nossa: é a fórmula oficial da
+biblioteca JS (no Python o equivalente `len(tokens)` vem do tensor COM
+pad — N+2−2 = N). Motivos para não mudar: a voz já está validada e em
+cache, a variação de timbre entre frases é propriedade do próprio pool
+(variações de estilo da Dora, não ruído), e a diferença end-to-end
+medida entre as convenções está na tolerância da validação
+(correlação 0.9954 no CPU, A→B→C).
+
+Se um A/B auditivo futuro preferir a convenção do Python: 2 linhas
+(adicionar os 2 pads em `engine.js` + indexar por `len` sem o −2 em
+`voice.js`) — registrado em "Só monitorar".
 
 ## [x] 5. Limpeza de artefatos obsoletos — FEITO (sem ação)
 
@@ -114,3 +151,8 @@ fácil de testar). Se for heurística mesmo, documentar e encerrar.
 - **e2e em browser real**: o sandbox não tem browser headless; manter o
   hábito de validar mudanças de áudio em `/tts-test.html` num browser
   real antes do merge.
+- **Pool de estilo — convenção Python**: a escolha atual é idêntica ao
+  kokoro-js oficial (input sem pads, `clamp(len−2, 0, 509)`). Se um A/B
+  auditivo num browser real preferir a convenção do README Python
+  (2 pads + índice `len`): 2 linhas (pads em `engine.js` + índice em
+  `voice.js`) — ver o item 4 (FEITO) para o contexto da pesquisa.

@@ -182,9 +182,14 @@ o leitor.
   Validação auditiva (speed do modelo vs playbackRate) ainda por fazer em
   browser real; se soar pior, o fallback é forçar `rate` sempre por
   playbackRate.
-- **Pool de estilo**: o índice do estilo é `clamp(tokens−2, 0, 509)`, a
-  mesma heurística do kokoro.js (slot "genérico"); não há mapeamento
-  palavra→slot específico.
+- **Pool de estilo**: os 510 vetores são indexados pelo **número de
+  tokens** do bloco — a fórmula `clamp(tokens−2, 0, 509)` é a da
+  biblioteca oficial kokoro-js (hexgrad/kokoro); o README Python usa o
+  equivalente `voices[len(tokens)]` (input com 2 pads; sem clamp, estoura
+  em 510). **Não existe mapeamento palavra→slot** em nenhuma
+  implementação (pesquisa registrada no item 4 do
+  `tts-pendencias.md` — concluída); a variação de timbre entre frases é
+  propriedade do próprio pool (estilos da Dora), não acidental.
 - **Leitura de bytes f32**: `loadVoicePool` (e qualquer consumer de
   binário f32) deve usar `new Float32Array(buf, byteOffset, n)` (view),
   nunca `new Float32Array(Uint8Array)` — a cópia element-wise corrompe os
