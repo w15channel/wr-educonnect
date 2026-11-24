@@ -1,12 +1,15 @@
-// Importação dos vídeos curados do Módulo 1 (src/lib/lessonVideos/mod1.js)
+// Importação dos vídeos curados dos Módulos 1 a 3 (src/lib/lessonVideos/)
 // para a entidade RecordedLesson do Base44.
 //
-// Por que uma camada pura e testável: a criação em si acontece no browser
-// (adminApi exige sessão autenticada — admin/teacher), mas toda a decisão
-// DE O QUE criar, NA QUE ORDEM e COM QUAIS CAMPOS vive aqui, onde a suíte
-// de testes cobre: idempotência (por apostila_lesson_id + course),
-// numeração `order` global e shape exato do payload (igual ao formulário
-// "Nova Aula" de Lessons.jsx + course + is_hidden=false).
+// Por que uma camada pura e testável: a criação/atualização em si acontece
+// no browser (adminApi exige sessão autenticada — admin/teacher), mas toda
+// a decisão DE O QUE criar, NA QUE ORDEM e COM QUAIS CAMPOS — e, depois
+// que um seed muda, DE O QUE ATUALIZAR nas aulas já publicadas — vive
+// aqui, onde a suíte de testes cobre: idempotência (por
+// apostila_lesson_id + course), numeração `order` global, shape exato do
+// payload de criação (igual ao formulário "Nova Aula" de Lessons.jsx +
+// course + is_hidden=false) e o payload de atualização de vídeo
+// (só campos de vídeo — nunca order/is_hidden/module).
 
 import { getVideoSource } from './videoEmbed.js';
 
@@ -78,4 +81,48 @@ export function buildLessonSeedPayloads(seedLessons, existingLessons, { course, 
     });
   }
   return toCreate;
+}
+
+/**
+ * Monta os payloads de `adminApi.update('RecordedLesson', id, …)` para as
+ * aulas que JÁ EXISTEM no curso mas cujo vídeo publicado DIFERE do seed
+ * (troca de vídeo curado: o seed atualiza e a aula publicada precisa
+ * acompanhar). Idempotente no mesmo sentido da criação: aula cujo
+ * `video_url` já coincide com o seed não entra no resultado.
+ *
+ * O payload atualiza SOMENTE os campos de vídeo (title, description,
+ * lesson_type, video_url, thumbnail_url) — `order`, `is_hidden`,
+ * `module_number` e afins continuam como o professor deixou. Aulas que
+ * ainda não existem não entram aqui (cabe a buildLessonSeedPayloads).
+ *
+ * @param {Array} seedLessons aulas do seed (lessonVideos/mod*.js)
+ * @param {Array} existingLessons registros atuais do curso
+ * @param {{ course: string }} opts curso do professor autenticado
+ * @returns {Array<{ seed, existing, payload }>} na ordem do seed
+ */
+export function buildLessonSeedUpdates(seedLessons, existingLessons, { course }) {
+  const byKey = new Map();
+  for (const lesson of existingLessons || []) {
+    if (String(lesson?.course || '').toLowerCase() !== String(course || '').toLowerCase()) continue;
+    byKey.set(lessonIdentityKey(lesson), lesson);
+  }
+  const toUpdate = [];
+  for (const seed of seedLessons || []) {
+    if (!seed?.apostila_lesson_id || !seed?.video_url) continue;
+    const existing = byKey.get(lessonIdentityKey(seed));
+    if (!existing?.id) continue; // ainda não publicada → criação cuida
+    if (String(existing.video_url || '') === String(seed.video_url)) continue; // em sincronia
+    toUpdate.push({
+      seed,
+      existing,
+      payload: {
+        title: seed.title,
+        description: seed.description || '',
+        lesson_type: seed.lesson_type || 'video_external',
+        video_url: seed.video_url,
+        thumbnail_url: videoThumbnail(seed.video_url),
+      },
+    });
+  }
+  return toUpdate;
 }

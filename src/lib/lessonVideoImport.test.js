@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { getVideoSource } from './videoEmbed.js';
 import { ALL_CURATED_VIDEO_LESSONS, MODULE1_VIDEO_LESSONS, MODULE2_VIDEO_LESSONS, MODULE3_VIDEO_LESSONS } from './lessonVideos/index.js';
-import { buildLessonSeedPayloads, lessonIdentityKey, videoThumbnail } from './lessonVideoImport.js';
+import { buildLessonSeedPayloads, buildLessonSeedUpdates, lessonIdentityKey, videoThumbnail } from './lessonVideoImport.js';
 
 describe('seed do Módulo 1 (lessonVideos/mod1.js)', () => {
   it('tem 5 aulas, uma por cada aula do módulo (mod1-a1…a5)', () => {
@@ -174,5 +174,84 @@ describe('buildLessonSeedPayloads (importação idempotente)', () => {
     expect(lessonIdentityKey({ apostila_chapter_id: 'mod1', apostila_lesson_id: 'mod1-a1' })).toBe('mod1|mod1-a1');
     expect(lessonIdentityKey({})).toBe('|');
     expect(lessonIdentityKey(null)).toBe('|');
+  });
+});
+
+describe('buildLessonSeedUpdates (sincronização de vídeos já publicados)', () => {
+  const opts = { course: 'tcc' };
+
+  it('sem diferença de vídeo: nada a atualizar (idempotente)', () => {
+    const existing = MODULE1_VIDEO_LESSONS.map((seed) => ({
+      id: `id-${seed.apostila_lesson_id}`,
+      course: 'tcc',
+      apostila_chapter_id: seed.apostila_chapter_id,
+      apostila_lesson_id: seed.apostila_lesson_id,
+      video_url: seed.video_url,
+      is_hidden: false,
+      order: 1,
+    }));
+    expect(buildLessonSeedUpdates(MODULE1_VIDEO_LESSONS, existing, opts)).toEqual([]);
+  });
+
+  it('troca de vídeo no seed: um update por aula divergente, só campos de vídeo', () => {
+    const swapped = { ...MODULE1_VIDEO_LESSONS[0], video_url: 'https://www.youtube.com/watch?v=novovideo123' };
+    const seed = [swapped, ...MODULE1_VIDEO_LESSONS.slice(1)];
+    const existing = MODULE1_VIDEO_LESSONS.map((l) => ({
+      id: `id-${l.apostila_lesson_id}`,
+      course: 'tcc',
+      title: l.title,
+      apostila_chapter_id: l.apostila_chapter_id,
+      apostila_lesson_id: l.apostila_lesson_id,
+      video_url: l.video_url,
+      is_hidden: false,
+      order: 1,
+    }));
+    const toUpdate = buildLessonSeedUpdates(seed, existing, opts);
+    expect(toUpdate).toHaveLength(1);
+    const { seed: s, existing: e, payload } = toUpdate[0];
+    expect(s.apostila_lesson_id).toBe('mod1-a1');
+    expect(e.id).toBe('id-mod1-a1');
+    expect(payload.video_url).toBe('https://www.youtube.com/watch?v=novovideo123');
+    expect(payload.thumbnail_url).toBe('https://i.ytimg.com/vi/novovideo123/hqdefault.jpg');
+    expect(payload.title).toBe(swapped.title);
+    expect(payload.description).toBe(swapped.description);
+    expect(payload.lesson_type).toBe('video_external');
+    // NUNCA toca posição/visibilidade/módulo — o professor mantém o controle
+    expect(payload).not.toHaveProperty('order');
+    expect(payload).not.toHaveProperty('is_hidden');
+    expect(payload).not.toHaveProperty('module_number');
+    expect(payload).not.toHaveProperty('course');
+  });
+
+  it('aula que ainda não existe não gera update (cabe à criação)', () => {
+    const existing = [
+      { id: 'x1', course: 'tcc', apostila_chapter_id: 'mod1', apostila_lesson_id: 'mod1-a1', video_url: 'https://www.youtube.com/watch?v=antigo00001' },
+    ];
+    const toUpdate = buildLessonSeedUpdates(MODULE1_VIDEO_LESSONS, existing, opts);
+    expect(toUpdate.map(({ seed }) => seed.apostila_lesson_id)).toEqual(['mod1-a1']);
+  });
+
+  it('escopo por curso: aula de outro curso não gera update nem bloqueia', () => {
+    const existing = [
+      { id: 'y1', course: 'psicanalise', apostila_chapter_id: 'mod1', apostila_lesson_id: 'mod1-a1', video_url: 'https://www.youtube.com/watch?v=outrors0001' },
+    ];
+    expect(buildLessonSeedUpdates(MODULE1_VIDEO_LESSONS, existing, opts)).toEqual([]);
+  });
+
+  it('Módulo 2 todo trocado: 5 updates na ordem do seed (cenário da PR de reposição)', () => {
+    const swapped = MODULE2_VIDEO_LESSONS.map((l) => ({ ...l, video_url: 'https://www.youtube.com/watch?v=trocadoXXXX' }));
+    const existing = MODULE2_VIDEO_LESSONS.map((l, i) => ({
+      id: `pub-${i + 1}`,
+      course: 'tcc',
+      apostila_chapter_id: l.apostila_chapter_id,
+      apostila_lesson_id: l.apostila_lesson_id,
+      video_url: l.video_url,
+      order: i + 1,
+    }));
+    const toUpdate = buildLessonSeedUpdates(swapped, existing, opts);
+    expect(toUpdate.map(({ seed }) => seed.apostila_lesson_id)).toEqual([
+      'mod2-a1', 'mod2-a2', 'mod2-a3', 'mod2-a4', 'mod2-a5',
+    ]);
+    expect(toUpdate.every(({ payload }) => payload.video_url === 'https://www.youtube.com/watch?v=trocadoXXXX')).toBe(true);
   });
 });
