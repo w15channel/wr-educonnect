@@ -307,11 +307,11 @@ export default function Lessons() {
     else createMutation.mutate({ ...buildLessonPayload(), order: lessons.length + 1 });
   };
 
-  // Importa as aulas com vídeos curados (Módulos 1 e 2 — vídeos gratuitos
+  // Importa as aulas com vídeos curados (Módulos 1 a 3 — vídeos gratuitos
   // do YouTube, src/lib/lessonVideos/) criando os RecordedLesson que
   // faltam — idempotente por apostila_lesson_id (aula já publicada nunca
-  // é duplicada, e os vídeos do Módulo 1 publicados não mudam) e com
-  // disponibilidade pública (is_hidden=false). A `order` continua a
+  // é duplicada, e os vídeos publicados dos módulos anteriores não mudam)
+  // e com disponibilidade pública (is_hidden=false). A `order` continua a
   // sequência GLOBAL atual.
   const handleImportCuratedVideos = async () => {
     const startOrder = Math.max(0, ...lessons.map((l) => Number(l?.order) || 0)) + 1;
@@ -425,11 +425,19 @@ export default function Lessons() {
             <h3 className="font-bold text-foreground">{selectedVideo?.title}</h3>
           </div>
           {selectedVideo && (
-            <VideoPlayer
-              url={selectedVideo.video_url}
-              title={selectedVideo.title}
-              poster={selectedVideo.thumbnail_url || ''}
-            />
+            <>
+              <VideoPlayer
+                url={selectedVideo.video_url}
+                title={selectedVideo.title}
+                poster={selectedVideo.thumbnail_url || ''}
+              />
+              {selectedVideo.description && (
+                <div className="px-4 py-3 border-t border-border bg-secondary/20">
+                  <p className="text-xs font-black tracking-wide text-muted-foreground mb-1.5">SOBRE ESTE VÍDEO</p>
+                  <p className="text-sm text-foreground/80 leading-relaxed">{selectedVideo.description}</p>
+                </div>
+              )}
+            </>
           )}
         </DialogContent>
       </Dialog>
@@ -447,7 +455,7 @@ export default function Lessons() {
               Organizar módulos
             </Button>
             <Button variant="outline" className="h-9 text-sm" onClick={handleImportCuratedVideos} disabled={importingVideos}
-              title="Cria as aulas com os vídeos gratuitos curados (Módulos 1 e 2) — idempotente; disponibilidade pública">
+              title="Cria as aulas com os vídeos gratuitos curados (Módulos 1 a 3) — idempotente; disponibilidade pública">
               <Video size={15} /> {importingVideos ? 'Importando…' : 'Importar vídeos (aulas curadas)'}
             </Button>
             <Dialog open={showForm} onOpenChange={(v) => { setShowForm(v); if (!v) { setEditingLesson(null); setForm(EMPTY_FORM); } }}>

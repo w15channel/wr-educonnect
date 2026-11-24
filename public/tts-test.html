@@ -38,6 +38,19 @@
 <div class="card">
   <strong>2. Síntese</strong>
   <div id="st-synth" class="muted">Aguardando assets…</div>
+  <p class="muted" style="margin-top:.4rem">
+    Velocidade do modelo (protocolo 3bis):
+    <select id="speed" style="font:inherit;padding:.25rem .5rem;border-radius:8px;border:1px solid #e5e7eb;margin-left:.35rem">
+      <option value="1" selected>1x</option>
+      <option value="1.5">1.5x</option>
+      <option value="2">2x</option>
+    </select>
+  </p>
+  <p class="muted">
+    Com o <code>speed</code> do modelo, o pitch/timbre deve se manter (encolhe só a duração).
+    Para comparar com a rota "Chipmunk", force no DevTools do player acima:
+    <code>document.querySelector('audio').playbackRate = 1.5</code>
+  </p>
   <button id="btn-synth" disabled>Sintetizar frase de teste</button>
   <div id="audio-wrap"></div>
 </div>
@@ -100,9 +113,10 @@ $('btn-synth').addEventListener('click', async () => {
   const text = 'Olá, tudo bem? Meu nome é Maria. Estou em uma técnica da nossa nova voz feminina para a apostila.';
   $('btn-synth').disabled = true;
   $('st-synth').textContent = 'Sintetizando (primeira vez cria as 3 sessões WASM, ~10 s; depois é mais rápido)…';
+  const speed = Number($('speed').value);
   const t0 = performance.now();
   try {
-    const blob = await generateWithLocalTts(text);
+    const blob = await generateWithLocalTts(text, { speed });
     const ms = Math.round(performance.now() - t0);
     if (!blob) {
       $('st-synth').innerHTML = '<span class="err">Síntese devolveu null — veja o console (F12).</span>';
@@ -118,6 +132,7 @@ $('btn-synth').addEventListener('click', async () => {
     const rms = Math.sqrt(s / Math.max(1, d.length));
     $('detail').textContent = [
       `texto: ${text}`,
+      `velocidade pedida: ${speed}x (tensor speed do modelo — playbackRate recomendado: 1x)`,
       `tempo total: ${ms} ms`,
       `WAV: ${blob.size} bytes`,
       `amostras: ${d.length} (${(d.length / audio.sampleRate).toFixed(2)} s a ${audio.sampleRate} Hz)`,
