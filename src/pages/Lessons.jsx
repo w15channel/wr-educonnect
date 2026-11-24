@@ -30,7 +30,7 @@ import VideoPlayer from '@/components/video/VideoPlayer';
 import { isTextLongEnough, insufficientTextMessage } from '@/lib/minTextLength';
 import useApostilaModuleUnlocks from '@/hooks/useApostilaModuleUnlocks';
 import { ALL_CURATED_VIDEO_LESSONS } from '@/lib/lessonVideos';
-import { buildLessonSeedPayloads } from '@/lib/lessonVideoImport';
+import { buildLessonSeedPayloads, buildLessonSeedUpdates } from '@/lib/lessonVideoImport';
 
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbycd1dcbc1UTonX4c_-z9Xa4tpJpR7UE6h_uZjWBMXnOlxdKz89PZwaIfUUNwSxkPB3/exec';
 const EMPTY_FORM = { title: '', description: '', lesson_type: 'video_external', video_url: '', external_url: '', text_content: '', thumbnail_url: '', duration: '', material_links: '', research_links: '', module_type: 'apostila', module_number: '', apostila_chapter_id: '', apostila_lesson_id: '' };
@@ -307,30 +307,44 @@ export default function Lessons() {
     else createMutation.mutate({ ...buildLessonPayload(), order: lessons.length + 1 });
   };
 
-  // Importa as aulas com vídeos curados (Módulos 1 a 3 — vídeos gratuitos
-  // do YouTube, src/lib/lessonVideos/) criando os RecordedLesson que
-  // faltam — idempotente por apostila_lesson_id (aula já publicada nunca
-  // é duplicada, e os vídeos publicados dos módulos anteriores não mudam)
-  // e com disponibilidade pública (is_hidden=false). A `order` continua a
-  // sequência GLOBAL atual.
+  // Sincroniza as aulas com vídeos curados (Módulos 1 a 3 — vídeos
+  // gratuitos do YouTube, src/lib/lessonVideos/): cria os RecordedLesson
+  // que faltam (idempotente por apostila_lesson_id, com disponibilidade
+  // pública is_hidden=false; a `order` continua a sequência GLOBAL
+  // atual) E atualiza as aulas já publicadas cujo vídeo publicado difere
+  // do seed (troca de vídeo curado: atualizam-se só título/descrição/
+  // vídeo/thumb — posição e visibilidade continuam como deixadas).
   const handleImportCuratedVideos = async () => {
     const startOrder = Math.max(0, ...lessons.map((l) => Number(l?.order) || 0)) + 1;
     const toCreate = buildLessonSeedPayloads(ALL_CURATED_VIDEO_LESSONS, lessons, { course: userCourse, startOrder });
-    if (toCreate.length === 0) {
-      toast.info('Todas as aulas curadas com vídeo já estão publicadas — nada a importar.');
+    const toUpdate = buildLessonSeedUpdates(ALL_CURATED_VIDEO_LESSONS, lessons, { course: userCourse });
+    if (toCreate.length === 0 && toUpdate.length === 0) {
+      toast.info('Todas as aulas curadas com vídeo já estão publicadas e em sincronia — nada a importar.');
       return;
     }
-    const confirmMessage = `Publicar ${toCreate.length} aula(s) de vídeo curada(s) (gratuitas, do YouTube) com disponibilidade pública?`;
+    const lines = [];
+    if (toCreate.length > 0) lines.push(`• ${toCreate.length} aula(s) nova(s) será(ão) publicada(s) com disponibilidade pública.`);
+    if (toUpdate.length > 0) {
+      lines.push(`• ${toUpdate.length} aula(s) já publicada(s) terá(ão) o vídeo atualizado:`);
+      for (const { existing, seed } of toUpdate) lines.push(`    – ${existing.title || seed.title} → ${seed.title}`);
+    }
+    const confirmMessage = `Sincronizar os vídeos curados (gratuitos, do YouTube)?\n\n${lines.join('\n')}`;
     if (!window.confirm(confirmMessage)) return;
     setImportingVideos(true);
     try {
       for (const { payload } of toCreate) {
         await adminApi.create('RecordedLesson', payload);
       }
+      for (const { existing, payload } of toUpdate) {
+        await adminApi.update('RecordedLesson', existing.id, payload);
+      }
       queryClient.invalidateQueries({ queryKey: ['lessons'] });
-      toast.success(`${toCreate.length} aula(s) publicada(s) com vídeo!`);
+      const parts = [];
+      if (toCreate.length > 0) parts.push(`${toCreate.length} publicada(s)`);
+      if (toUpdate.length > 0) parts.push(`${toUpdate.length} vídeo(s) atualizado(s)`);
+      toast.success(`Vídeos curados sincronizados: ${parts.join(' + ')}.`);
     } catch (error) {
-      toast.error(`Erro na importação: ${error.message || 'tente novamente.'}`);
+      toast.error(`Erro na sincronização: ${error.message || 'tente novamente.'}`);
     } finally {
       setImportingVideos(false);
     }
