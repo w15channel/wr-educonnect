@@ -79,7 +79,14 @@ com seletor) — se soar pior, forçar tudo por playbackRate.
 
 Único item que precisa de um humano com navegador: o sandbox não roda o
 modelo fp16 numericamente (no Node 22 o AR loop explode — ver "Só
-monitorar"). Protocolo (~2 min):
+monitorar").
+
+> **2026-11-24**: `/tts-test.html` ganhou o **seletor de velocidade
+> (1x / 1.5x / 2x)** — o passo 1 do protocolo agora roda integralmente
+> na página de teste (o passo 2, comparação via `playbackRate` forçado,
+> continua por DevTools, com a instrução já escrita na página).
+
+Protocolo (~2 min):
 
 1. No app (ou em `/tts-test.html`), com a voz local baixada, ler o
    **mesmo bloco** em **1x**, **1.5x** e **2x** — o 1.5x/2x atuais já
