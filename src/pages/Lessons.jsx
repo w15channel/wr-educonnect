@@ -29,7 +29,7 @@ import { MOD10 } from '@/lib/apostila/mod10';
 import VideoPlayer from '@/components/video/VideoPlayer';
 import { isTextLongEnough, insufficientTextMessage } from '@/lib/minTextLength';
 import useApostilaModuleUnlocks from '@/hooks/useApostilaModuleUnlocks';
-import { MODULE1_VIDEO_LESSONS } from '@/lib/lessonVideos/mod1';
+import { ALL_CURATED_VIDEO_LESSONS } from '@/lib/lessonVideos';
 import { buildLessonSeedPayloads } from '@/lib/lessonVideoImport';
 
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbycd1dcbc1UTonX4c_-z9Xa4tpJpR7UE6h_uZjWBMXnOlxdKz89PZwaIfUUNwSxkPB3/exec';
@@ -307,18 +307,20 @@ export default function Lessons() {
     else createMutation.mutate({ ...buildLessonPayload(), order: lessons.length + 1 });
   };
 
-  // Importa os vídeos curados do Módulo 1 (vídeos gratuitos do YouTube,
-  // src/lib/lessonVideos/mod1.js) criando os RecordedLesson que faltam —
-  // idempotente por apostila_lesson_id e com disponibilidade pública
-  // (is_hidden=false). A `order` continua a sequência GLOBAL atual.
-  const handleImportModule1Videos = async () => {
+  // Importa as aulas com vídeos curados (Módulos 1 e 2 — vídeos gratuitos
+  // do YouTube, src/lib/lessonVideos/) criando os RecordedLesson que
+  // faltam — idempotente por apostila_lesson_id (aula já publicada nunca
+  // é duplicada, e os vídeos do Módulo 1 publicados não mudam) e com
+  // disponibilidade pública (is_hidden=false). A `order` continua a
+  // sequência GLOBAL atual.
+  const handleImportCuratedVideos = async () => {
     const startOrder = Math.max(0, ...lessons.map((l) => Number(l?.order) || 0)) + 1;
-    const toCreate = buildLessonSeedPayloads(MODULE1_VIDEO_LESSONS, lessons, { course: userCourse, startOrder });
+    const toCreate = buildLessonSeedPayloads(ALL_CURATED_VIDEO_LESSONS, lessons, { course: userCourse, startOrder });
     if (toCreate.length === 0) {
-      toast.info('As 5 aulas do Módulo 1 já estão publicadas — nada a importar.');
+      toast.info('Todas as aulas curadas com vídeo já estão publicadas — nada a importar.');
       return;
     }
-    const confirmMessage = `Publicar ${toCreate.length} aula(s) de vídeo do Módulo 1 (vídeos gratuitos do YouTube) com disponibilidade pública?`;
+    const confirmMessage = `Publicar ${toCreate.length} aula(s) de vídeo curada(s) (gratuitas, do YouTube) com disponibilidade pública?`;
     if (!window.confirm(confirmMessage)) return;
     setImportingVideos(true);
     try {
@@ -326,7 +328,7 @@ export default function Lessons() {
         await adminApi.create('RecordedLesson', payload);
       }
       queryClient.invalidateQueries({ queryKey: ['lessons'] });
-      toast.success(`${toCreate.length} aula(s) do Módulo 1 publicada(s) com vídeo!`);
+      toast.success(`${toCreate.length} aula(s) publicada(s) com vídeo!`);
     } catch (error) {
       toast.error(`Erro na importação: ${error.message || 'tente novamente.'}`);
     } finally {
@@ -444,9 +446,9 @@ export default function Lessons() {
             <Button variant="outline" className="h-9 text-sm" onClick={openModuleEditor}>
               Organizar módulos
             </Button>
-            <Button variant="outline" className="h-9 text-sm" onClick={handleImportModule1Videos} disabled={importingVideos}
-              title="Cria as aulas do Módulo 1 com os vídeos gratuitos curados (idempotente; disponibilidade pública)">
-              <Video size={15} /> {importingVideos ? 'Importando…' : 'Importar vídeos (Módulo 1)'}
+            <Button variant="outline" className="h-9 text-sm" onClick={handleImportCuratedVideos} disabled={importingVideos}
+              title="Cria as aulas com os vídeos gratuitos curados (Módulos 1 e 2) — idempotente; disponibilidade pública">
+              <Video size={15} /> {importingVideos ? 'Importando…' : 'Importar vídeos (aulas curadas)'}
             </Button>
             <Dialog open={showForm} onOpenChange={(v) => { setShowForm(v); if (!v) { setEditingLesson(null); setForm(EMPTY_FORM); } }}>
               <DialogTrigger asChild>

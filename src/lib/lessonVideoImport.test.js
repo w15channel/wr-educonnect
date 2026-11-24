@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getVideoSource } from './videoEmbed.js';
-import { MODULE1_VIDEO_LESSONS } from './lessonVideos/mod1.js';
+import { ALL_CURATED_VIDEO_LESSONS, MODULE1_VIDEO_LESSONS, MODULE2_VIDEO_LESSONS } from './lessonVideos/index.js';
 import { buildLessonSeedPayloads, lessonIdentityKey, videoThumbnail } from './lessonVideoImport.js';
 
 describe('seed do Módulo 1 (lessonVideos/mod1.js)', () => {
@@ -30,6 +30,55 @@ describe('seed do Módulo 1 (lessonVideos/mod1.js)', () => {
     // url não suportada → vazio (o campo aceita string vazia)
     expect(videoThumbnail('https://exemplo.com/x.mp4')).toBe('');
     expect(videoThumbnail('')).toBe('');
+  });
+});
+
+describe('seed do Módulo 2 (lessonVideos/mod2.js)', () => {
+  it('tem 5 aulas, uma por cada aula do módulo (mod2-a1…a5)', () => {
+    expect(MODULE2_VIDEO_LESSONS).toHaveLength(5);
+    const ids = MODULE2_VIDEO_LESSONS.map((l) => l.apostila_lesson_id);
+    expect([...ids].sort()).toEqual(['mod2-a1', 'mod2-a2', 'mod2-a3', 'mod2-a4', 'mod2-a5']);
+  });
+
+  it('todos os vídeos são do YouTube (gratuitos) e parseáveis pelo player', () => {
+    for (const lesson of MODULE2_VIDEO_LESSONS) {
+      const source = getVideoSource(lesson.video_url);
+      expect(source.kind, lesson.apostila_lesson_id).toBe('youtube');
+      expect(source.videoId, lesson.apostila_lesson_id).toBeTruthy();
+      expect(lesson.module_number).toBe(2);
+      expect(lesson.apostila_chapter_id).toBe('mod2');
+      expect(lesson.lesson_type).toBe('video_external');
+      expect(lesson.title.length).toBeGreaterThan(10);
+      expect(lesson.description.length).toBeGreaterThan(30);
+    }
+  });
+});
+
+describe('agregação dos seeds curados (lessonVideos/index.js)', () => {
+  it('Módulo 1 + Módulo 2 = 10 aulas, com identidades únicas', () => {
+    expect(ALL_CURATED_VIDEO_LESSONS).toHaveLength(10);
+    const keys = ALL_CURATED_VIDEO_LESSONS.map(lessonIdentityKey);
+    expect(new Set(keys).size).toBe(10);
+  });
+
+  it('importação limpa: 10 payloads, order 1–10, 5 por módulo (1 antes do 2)', () => {
+    const toCreate = buildLessonSeedPayloads(ALL_CURATED_VIDEO_LESSONS, [], { course: 'tcc', startOrder: 1 });
+    expect(toCreate.map(({ payload }) => payload.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+    expect(toCreate.filter(({ payload }) => payload.module_number === 1)).toHaveLength(5);
+    expect(toCreate.filter(({ payload }) => payload.module_number === 2)).toHaveLength(5);
+  });
+
+  it('Módulo 1 já publicado: importa só o Módulo 2 (vídeos do 1 intocados)', () => {
+    const existing = MODULE1_VIDEO_LESSONS.map((seed) => ({
+      course: 'tcc',
+      apostila_chapter_id: seed.apostila_chapter_id,
+      apostila_lesson_id: seed.apostila_lesson_id,
+    }));
+    const toCreate = buildLessonSeedPayloads(ALL_CURATED_VIDEO_LESSONS, existing, { course: 'tcc', startOrder: 6 });
+    expect(toCreate.map(({ seed }) => seed.apostila_lesson_id)).toEqual([
+      'mod2-a1', 'mod2-a2', 'mod2-a3', 'mod2-a4', 'mod2-a5',
+    ]);
+    expect(toCreate.map(({ payload }) => payload.order)).toEqual([6, 7, 8, 9, 10]);
   });
 });
 
