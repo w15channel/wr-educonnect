@@ -7,9 +7,8 @@ atual do sistema (arquitetura, fluxos, validações, limitações) está em
 
 > **Como usar**: pegue o primeiro item não marcado `[x]`, faça num
 > branch, valide (`npx vitest run` · `npx eslint src/` · `npm run build`),
-> abra PR → merge, e marque o item aqui. O próximo em pé é o item 2
-> (runtime ORT offline); o 3bis é rápido e
-> só precisa de um browser real para ouvir.
+> abra PR → merge, e marque o item aqui. O próximo em pé é o 3bis (rápido — só precisa de um browser real para
+> ouvir) e, depois, o item 4 (pesquisa do pool de estilo).
 
 ## [x] 1. Síntese em Web Worker (UI não trava mais) — FEITO
 
@@ -32,26 +31,34 @@ suporta o code-splitting do import dinâmico de ORT/espeak no worker).
 Validação: 242 testes verdes (15 novos — protocolo do worker, fallbacks,
 warm, download→aquece no worker), ESLint limpo, build OK.
 
-## [ ] 2. Runtime ORT offline (1ª síntese sem rede)
+## [x] 2. Runtime ORT offline (1ª síntese sem rede) — FEITO
 
-**Problema**: os kernels `ort-wasm-simd-threaded.*` (~14,9 MB) **não**
-vão para o IndexedDB — o ORT os busca de `ASSET_BASE` na primeira
-síntese. Após o download de 170 MB, o aluno "deveria" estar offline, mas
-sem rede a primeira síntese local falha (cai na voz nativa).
+Concluído (2026-11-24): **rota (b) simplificada, sem interceptar
+fetch**. Spike no glue do ORT 1.31.1
+(`ort-wasm-simd-threaded.mjs`): ele respeita
+`env.wasm.wasmBinary` (ArrayBuffer) — com ele definido, o binário é
+usado direto e **nenhum fetch de kernel acontece**; sem ele, busca
+`${wasmPaths}ort-wasm-simd-threaded.wasm`. Como o `.mjs` é bundlado pelo
+Vite (não sai da rede no build), o único runtime fetch era o `.wasm` —
+e ele foi eliminado:
 
-**Caminho sugerido** (escolher no spike):
-- (a) **Service worker** que cacheia os 2 arquivos (já versionados em
-  `public/tts-assets/`): registro no app + estratégia cache-first para
-  `ASSET_BASE`. Robusto, mas adiciona superfície (SW + base path).
-- (b) Adicionar os 2 arquivos ao manifesto `ASSETS` (download passa de
-  ~170 para ~185 MB) e interceptar o fetch do ORT para esses dois URLs
-  respondendo com os blobs do IDB — verificar se o ORT usa `fetch`
-  simples (facilita) ou `import()` do `.mjs` (aí a interceptação só
-  cobre o `.wasm` e o `.mjs` continua vindo da rede/HTTP cache).
-- Spike primeiro: `strace`-equivalente no navegador (DevTools →
-  Network) para ver exatamente o que o ORT 1.31.1 requisita.
+- `ortWasm` entrou no manifesto `ASSETS` (14,848,852 B; o arquivo JÁ
+  existe no commit pinado `dcb7147` — sem novo commit de asset) →
+  download passa de ~162 para ~176 MB e o kernel vai para o IDB.
+- `ttsCore.js` lê o kernel do IDB e o passa a `loadOrt(wasmBinary)` →
+  `engine.js` define `env.wasm.wasmBinary` antes da 1ª sessão.
+- **Kernel é OPCIONAL para a voz existir** (`TTS_CORE_ASSETS` = os 7
+  antigos): download anterior a essa versão (sem kernel no IDB) segue no
+  caminho antigo (fetch de `ASSET_BASE`, cache HTTP) e funciona; kernel
+  truncado no IDB também não derruba a voz (cai no fetch).
+  `hasLocalAssets` continua exigindo só os 7 core — ninguém é forçado a
+  re-baixar 176 MB só para ganhar 14,9 MB.
 
-**Decisão a registrar aqui ao concluir**: qual rota foi usada e por quê.
+**Decisão registrada**: sem service worker (superfície extra desnecessária
+com o `wasmBinary`) e sem monkey-patch de fetch (o ORT já expõe o
+binário direto). Resultado: após o download a voz local é 100% offline,
+desde a primeira síntese. Validação: suíte 248 testes verdes (7 novos),
+ESLint limpo, build OK.
 
 ## [x] 3. `speed` real no modelo (1x / 1.5x / 2x) — FEITO
 

@@ -21,7 +21,7 @@
 
 import { ASSETS, assetUrl, TOTAL_ASSET_BYTES, formatBytes } from './assets.js';
 import { getAssetBlob, putAssetBlob, deleteAssetBlob } from './idbStore.js';
-import { ensureEngines, generateSamples, TTS_ASSET_ORDER } from './ttsCore.js';
+import { ensureEngines, generateSamples, TTS_ASSET_ORDER, TTS_CORE_ASSETS } from './ttsCore.js';
 import { wavBlob } from './wav.js';
 
 let state = { status: 'idle', detail: '', progress: 0 };
@@ -277,10 +277,14 @@ function postToWorker(message) {
  */
 export async function hasLocalAssets() {
   try {
+    // Só os assets OBRIGATÓRIOS: o kernel do ORT (ortWasm) é bônus de
+    // offline — download antigo (sem ele) ainda tem a voz funcionando
+    // (o ORT busca o kernel de ASSET_BASE), e exigir o kernel aqui
+    // forçaria re-download de 176 MB só para ganhar 14,9 MB.
     const blobs = await Promise.all(
-      TTS_ASSET_ORDER.map((key) => getAssetBlob(key)),
+      TTS_CORE_ASSETS.map((key) => getAssetBlob(key)),
     );
-    return blobs.every((blob, i) => blob && blob.size === ASSETS[TTS_ASSET_ORDER[i]].size);
+    return blobs.every((blob, i) => blob && blob.size === ASSETS[TTS_CORE_ASSETS[i]].size);
   } catch {
     return false;
   }

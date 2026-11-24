@@ -16,7 +16,7 @@ import { clearReadingVoiceCache } from '@/lib/readingVoice';
  * Botão "nossa voz no dispositivo" do leitor da apostila.
  *
  * A voz local (Kokoro-82M em WASM) é 100% opcional: enquanto o aluno não
- * baixar os ~162 MB de modelo, o leitor segue usando o backend/voz nativa.
+ * baixar os ~176 MB de modelo, o leitor segue usando o backend/voz nativa.
  * Depois do download (que fica guardado em IndexedDB), as leituras são
  * geradas no próprio dispositivo — sem custo, sem cota e sem enviar o
  * texto para fora.
@@ -97,7 +97,7 @@ export default function LocalVoiceButton() {
 
   return (
     <Button size="sm" variant="outline" onClick={handleDownload} className="gap-1.5" title={
-      'Baixa a voz da apostila para este dispositivo (~162 MB, um download só). ' +
+      'Baixa a voz da apostila para este dispositivo (~176 MB, um download só). ' +
       'Depois as leituras são geradas aqui mesmo: gratuitas, privadas e sem cota.'
     }>
       <Download size={13} /> Nossa voz no dispositivo ({info.label})

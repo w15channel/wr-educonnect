@@ -16,26 +16,46 @@ import { concatSamples } from './wav.js';
 
 /** Ordem em que os assets existem no IndexedDB (e o download os salva). */
 export const TTS_ASSET_ORDER = [
-  'modelA', 'modelB', 'modelC', 'voice', 'espeakWasm', 'espeakManifest', 'espeakData',
+  'modelA', 'modelB', 'modelC', 'voice', 'espeakWasm', 'espeakManifest', 'espeakData', 'ortWasm',
 ];
+
+/**
+ * Assets OBRIGATÓRIOS para a voz existir. `ortWasm` (kernel do runtime ORT)
+ * fica de fora: sem ele no IndexedDB (download anterior a essa versão),
+ * o ORT busca o kernel de ASSET_BASE (cache HTTP) — a voz continua.
+ */
+export const TTS_CORE_ASSETS = TTS_ASSET_ORDER.filter((key) => key !== 'ortWasm');
 
 let enginesPromise = null;
 let engines = null; // { ort, sessions, espeak, pool }
 
 async function initEngines() {
   const blobs = await Promise.all(TTS_ASSET_ORDER.map((key) => getAssetBlob(key)));
+  const blobOf = (key) => blobs[TTS_ASSET_ORDER.indexOf(key)];
   // Valida o TAMANHO do que está guardado: asset truncado/corrompido no
   // IndexedDB (download antigo interrompido, store danificado) não pode
   // virar um erro criptográfico do ORT — devolve null e o chamador faz o
   // fallback limpo (backend/voz nativa), como quando não há assets.
-  const broken = TTS_ASSET_ORDER.find((key, i) => !blobs[i] || blobs[i].size !== ASSETS[key].size);
+  const broken = TTS_CORE_ASSETS.find((key) => {
+    const blob = blobOf(key);
+    return !blob || blob.size !== ASSETS[key].size;
+  });
   if (broken) return null; // assets incompletos (ou com tamanho errado)
 
   const [modelABlob, modelBBlob, modelCBlob, voiceBlob, espeakWasmBlob, espeakManifestBlob, espeakDataBlob] = blobs;
 
-  // loadOrt() também faz o ORT buscar o próprio ort-wasm-simd-threaded.* a
-  // partir de ASSET_BASE (fora do IndexedDB; cache HTTP do navegador).
-  const ort = await loadOrt();
+  // Kernel do runtime ORT — OPCIONAL (offline bonus): se está no IndexedDB
+  // com o tamanho certo, entregamos o binário direto ao ORT
+  // (env.wasm.wasmBinary) e o kernel NUNCA sai daqui (nem da rede). Ausente
+  // (download antigo) ou com tamanho errado (truncado — nesse caso o
+  // re-download substitui) → o ORT busca de ASSET_BASE (cache HTTP), como
+  // sempre. Um kernel ruim não derruba a voz: o caminho de rede cobre.
+  let ortWasmBinary = null;
+  const ortWasmBlob = blobOf('ortWasm');
+  if (ortWasmBlob && ortWasmBlob.size === ASSETS.ortWasm.size) {
+    ortWasmBinary = await ortWasmBlob.arrayBuffer();
+  }
+  const ort = await loadOrt(ortWasmBinary);
   const [modelABytes, modelBBytes, modelCBytes, voiceBytes, espeakManifestText] = await Promise.all([
     modelABlob.arrayBuffer(),
     modelBBlob.arrayBuffer(),

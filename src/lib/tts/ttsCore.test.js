@@ -31,8 +31,15 @@ async function freshCore() {
   return import('./ttsCore.js');
 }
 
+// Buffer real do kernel (arrayBuffer() devolve o conteúdo, não o size
+// sobrescrito — os demais assets só precisam do tamanho certo no manifesto)
+let ortWasmBuffer = null;
 function makeAssetBlob(key) {
   if (key === 'voice') return new Blob([new Uint8Array(ASSETS.voice.size)]);
+  if (key === 'ortWasm') {
+    if (!ortWasmBuffer) ortWasmBuffer = new Uint8Array(ASSETS.ortWasm.size);
+    return new Blob([ortWasmBuffer]);
+  }
   const content = key === 'espeakManifest' ? JSON.stringify({ v: 1 }) : 'x';
   const blob = new Blob([content]);
   Object.defineProperty(blob, 'size', { value: ASSETS[key].size, configurable: true });
@@ -82,6 +89,37 @@ describe('ensureEngines', () => {
     mocks.getAssetBlob.mockResolvedValue(null);
     const core = await freshCore();
     expect(await core.ensureEngines()).toBeNull();
+  });
+
+  it('passa o kernel ORT ao ORT (wasmBinary) quando está no IndexedDB (offline)', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
+    const core = await freshCore();
+    expect(await core.ensureEngines()).toBeTruthy();
+    expect(mocks.loadOrt).toHaveBeenCalledTimes(1);
+    const binary = mocks.loadOrt.mock.calls[0][0];
+    expect(binary).toBeInstanceOf(ArrayBuffer);
+    expect(binary.byteLength).toBe(ASSETS.ortWasm.size);
+  });
+
+  it('kernel ausente do IndexedDB (download antigo): ORT recebe null (caminho de rede)', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => (key === 'ortWasm' ? null : makeAssetBlob(key)));
+    mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
+    const core = await freshCore();
+    expect(await core.ensureEngines()).toBeTruthy(); // a voz segue sem o kernel
+    expect(mocks.loadOrt).toHaveBeenCalledWith(null);
+  });
+
+  it('kernel com tamanho errado é ignorado (rede) — não derruba a voz', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => {
+      const blob = makeAssetBlob(key);
+      if (key === 'ortWasm') Object.defineProperty(blob, 'size', { value: 1234, configurable: true });
+      return blob;
+    });
+    mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
+    const core = await freshCore();
+    expect(await core.ensureEngines()).toBeTruthy();
+    expect(mocks.loadOrt).toHaveBeenCalledWith(null);
   });
 });
 
