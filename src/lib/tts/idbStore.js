@@ -10,14 +10,25 @@ const DB_VERSION = 1;
 
 let dbPromise = null;
 
+/**
+ * indexedDB independente de contexto: na main thread globalThis é o
+ * window; no worker de síntese é o self — nos dois expõem indexedDB.
+ * (Este store é lido PELO WORKER, então "window" não pode ser
+ * pré-requisito.)
+ */
+function getIndexedDB() {
+  if (typeof globalThis !== 'undefined' && globalThis.indexedDB) return globalThis.indexedDB;
+  if (typeof window !== 'undefined' && window.indexedDB) return window.indexedDB;
+  return undefined;
+}
+
 function openDb() {
-  if (typeof window === 'undefined' || typeof window.indexedDB === 'undefined') {
-    return Promise.resolve(null);
-  }
+  const indexedDB = getIndexedDB();
+  if (!indexedDB) return Promise.resolve(null);
   if (!dbPromise) {
     let request;
     try {
-      request = window.indexedDB.open(DB_NAME, DB_VERSION);
+      request = indexedDB.open(DB_NAME, DB_VERSION);
     } catch {
       // Throw síncrono (raro): null SEM memoizar — a próxima chamada
       // tenta abrir de novo (memoizar mataria o store até recarregar).

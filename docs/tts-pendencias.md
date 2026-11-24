@@ -7,36 +7,30 @@ atual do sistema (arquitetura, fluxos, validações, limitações) está em
 
 > **Como usar**: pegue o primeiro item não marcado `[x]`, faça num
 > branch, valide (`npx vitest run` · `npx eslint src/` · `npm run build`),
-> abra PR → merge, e marque o item aqui. O próximo em pé é o item 1
-> (maior ganho de UX: UI livre durante a síntese); o 3bis é rápido e
+> abra PR → merge, e marque o item aqui. O próximo em pé é o item 2
+> (runtime ORT offline); o 3bis é rápido e
 > só precisa de um browser real para ouvir.
 
-## [ ] 1. Síntese em Web Worker (UI não trava mais)
+## [x] 1. Síntese em Web Worker (UI não trava mais) — FEITO
 
-**Problema**: o ORT-WASM roda na main thread; cada trecho de ~5 s de
-áudio ocupa a UI por ~14 s em hardware modesto (spinner congelado,
-scroll travado, o botão "próximo bloco" não responde).
-
-**Caminho sugerido**:
-- Criar `src/lib/tts/ttsWorker.js` (Vite: `new Worker(new URL(...))`) que
-  importe `onnxruntime-web/wasm`, abra as 3 sessões (lembra: `numThreads=1`,
-  `wasmPaths = ASSET_BASE`), leia os assets do IndexedDB **dentro do
-  worker** (IDB é acessível do worker) e sintetize blocos inteiros.
-- `localTts.js` vira fachada: `generateWithLocalTts(text)` → postMessage
-  do texto, recebe `ArrayBuffer` de amostras (transferível, sem cópia),
-  codifica o WAV na main thread (barato).
-- Manter a serialização atual (uma síntese por vez) e o fallback:
-  qualquer erro do worker devolve `null` (o leitor já cai no
-  backend/nativa).
-- `warmUpLocalTts` passa a fazer o `postMessage('warm')` (criar sessões
-  no worker em segundo plano).
-
-**Validar**: tempo de UI bloqueado cai a ~0; suíte verde; teste de
-integração existente continua valendo (a fachada mantém a mesma API).
-
-**Riscos**: o worker precisa do mesmo `wasmPaths` (os kernels do ORT vêm
-do HTTP cache — mesmo problema do item 2); mensagens com typed arrays
-devem ser transferidas (`transferList`) para não duplicar memória.
+Concluído (2026-11-22): `ttsWorker.js` (worker de módulo, criado na main
+com `new Worker(new URL('./ttsWorker.js', import.meta.url), {type:'module'})`
+— o Vite o bundla em chunk separado) **detém os motores na própria
+memória**; a main virou façade (`localTts.js`), com o protocolo
+`{warm|generate, id}` → `{ready|samples|error, id}` (amostras como
+Float32Array em transferList, zero-copy; gerações seriais). O worker lê
+os assets do **mesmo IndexedDB** da main (o `idbStore` agora usa
+`globalThis.indexedDB` — sem novo download). `ttsCore.js` extraiu
+motores + pipeline de geração do `localTts` para o worker reusar.
+Fallback transparente: browser sem module Worker, worker que morre ou
+erro no warm → geração cai na main thread (mesmo `ttsCore`), sem
+interromper a sessão; após falha do worker a sessão fica só-main (não
+recriar = não duplicar ~170 MB de modelos em RAM). `warmUpLocalTts` e o
+pós-download aquecem os motores **no worker**, em segundo plano. Vite:
+`worker.format: 'es'` em `vite.config.js` (o formato IIFE padrão não
+suporta o code-splitting do import dinâmico de ORT/espeak no worker).
+Validação: 242 testes verdes (15 novos — protocolo do worker, fallbacks,
+warm, download→aquece no worker), ESLint limpo, build OK.
 
 ## [ ] 2. Runtime ORT offline (1ª síntese sem rede)
 
