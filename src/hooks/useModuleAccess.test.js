@@ -14,6 +14,15 @@ function Probe({ course, session }) {
   return null;
 }
 
+async function waitForUnlocks(ids) {
+  // As notificações do React Query são assíncronas; esperar a condição evita
+  // depender de um único prazo fixo quando a suíte roda sob carga.
+  await vi.waitFor(async () => {
+    await act(async () => { await new Promise((resolve) => setTimeout(resolve, 10)); });
+    expect(state.current.unlocks.map((item) => item.id)).toEqual(ids);
+  }, { timeout: 4000, interval: 20 });
+}
+
 describe('liberações de módulo por matrícula', () => {
   beforeEach(() => {
     state.entity = mockEntity([
@@ -28,10 +37,10 @@ describe('liberações de módulo por matrícula', () => {
     const session = { email: 'aluna@example.com', code: 'psi-001' };
     const tree = (course) => React.createElement(QueryClientProvider, { client }, React.createElement(Probe, { session, course }));
     let renderer;
-    await act(async () => { renderer = TestRenderer.create(tree('tcc')); await new Promise((resolve) => setTimeout(resolve, 25)); });
-    expect(state.current.unlocks.map((item) => item.id)).toEqual(['tc']);
-    await act(async () => { renderer.update(tree('psicanalise')); await new Promise((resolve) => setTimeout(resolve, 25)); });
-    expect(state.current.unlocks.map((item) => item.id)).toEqual(['psi']);
+    await act(async () => { renderer = TestRenderer.create(tree('tcc')); });
+    await waitForUnlocks(['tc']);
+    await act(async () => { renderer.update(tree('psicanalise')); });
+    await waitForUnlocks(['psi']);
     expect(state.entity.filter).toHaveBeenCalledWith(expect.objectContaining({ course: 'psicanalise', student_email: { $in: expect.arrayContaining(['aluna@example.com', 'PSI-001']) } }), '-unlocked_at', 100);
     await act(async () => { renderer.unmount(); });
     client.clear();

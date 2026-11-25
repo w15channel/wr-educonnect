@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import LunaChat from '@/components/luna/LunaChat';
 import OperationsChat from '@/components/luna/OperationsChat';
-import { getDMSessionId, LUNA_DM_EMAIL, LUNA_DM_NAME } from '@/lib/lunaDM';
+import { getDMSessionId, getDMOtherParticipant, LUNA_DM_EMAIL, LUNA_DM_NAME } from '@/lib/lunaDM';
 import { resolveDisplayNameFromMaps, buildProfileMap } from '@/lib/avatarUtils';
 import { toast } from 'sonner';
 
@@ -44,10 +44,8 @@ function LunaAdminConversations({ session }) {
     queryKey: ['luna-admin-conversations'],
     queryFn: async () => {
       const all = await base44.entities.ChatMessage.list('-created_date', 5000);
-      return all.filter((msg) =>
-        msg.session_id?.includes('luna@wr-edu.internal') &&
-        !msg.is_luna_distribution
-      );
+      return all.filter((msg) => getDMOtherParticipant(msg.session_id, LUNA_DM_EMAIL)
+        && !msg.is_luna_distribution);
     },
     refetchInterval: 10000,
     staleTime: 5000,
@@ -56,14 +54,16 @@ function LunaAdminConversations({ session }) {
   const conversations = useMemo(() => {
     const groups = new Map();
     for (const msg of allLunaMessages) {
-      if (!groups.has(msg.session_id)) groups.set(msg.session_id, []);
-      groups.get(msg.session_id).push(msg);
+      const studentEmail = getDMOtherParticipant(msg.session_id, LUNA_DM_EMAIL);
+      if (!studentEmail) continue;
+      const sid = getDMSessionId(LUNA_DM_EMAIL, studentEmail);
+      if (!groups.has(sid)) groups.set(sid, []);
+      groups.get(sid).push(msg);
     }
     const result = [];
     for (const [sid, msgs] of groups) {
       const sorted = msgs.sort((a, b) => new Date(a.created_date) - new Date(b.created_date));
-      const parts = sid.replace(/^dm_/, '').split('_');
-      const studentEmail = parts.find((p) => p !== 'luna@wr-edu.internal') || '';
+      const studentEmail = getDMOtherParticipant(sid, LUNA_DM_EMAIL);
       const studentName = resolveDisplayNameFromMaps(studentEmail, profileMap, accessCodes);
       const lastMsg = sorted[sorted.length - 1];
       const recentCount = sorted.filter(m =>

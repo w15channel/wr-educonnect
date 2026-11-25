@@ -129,6 +129,19 @@ describe('lotes de monitoria em várias matrículas', () => {
     await close(renderer, client);
   });
 
+  it('não seleciona monitores com ajuste manual ambíguo em múltiplos cursos', async () => {
+    state.entities.StudentProfile = mockEntity([{ id: 'legacy', student_email: 'ana@example.com', participacoes_manual_ativa: true, participacoes_manual: 12 }]);
+    const dashboard = await mount(Dashboard);
+    expect(text(dashboard.renderer.root)).toContain('ajustes manuais conflitantes ou sem atribuição segura');
+    expect(findButton(dashboard.renderer, 'Selecionar Monitores').props.disabled).toBe(true);
+    await close(dashboard.renderer, dashboard.client);
+    const monitors = await mount(Monitores);
+    expect(text(monitors.renderer.root)).toContain('ajustes manuais conflitantes ou sem atribuição segura');
+    expect(findButton(monitors.renderer, 'Definir Monitores').props.disabled).toBe(true);
+    expect(state.create).not.toHaveBeenCalled();
+    await close(monitors.renderer, monitors.client);
+  });
+
   it('Monitores confirma a substituição e registra um lote para cada curso', async () => {
     const { renderer, client } = await mount(Monitores);
     state.confirm.mockReturnValueOnce(false);

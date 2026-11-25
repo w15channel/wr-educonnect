@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { loadVisibleAnnouncements } from '@/lib/announcementVisibility';
+import { isIncomingDirectMessage } from '@/lib/lunaDM';
 import { monitorEnrollments, newMonitorBatch } from '@/lib/monitorHistory';
 import { useOutletContext, useNavigate, useLocation } from 'react-router-dom';
 import { useQuery, useQueryClient, useMutation } from '@tanstack/react-query';
@@ -223,12 +224,9 @@ export default function Dashboard() {
 
   const unreadDMs = React.useMemo(() => {
     if (!recentDMs.length || !studentEmailLower) return [];
-    return recentDMs.filter((msg) => {
-      if (!msg.session_id || !msg.session_id.startsWith('dm_')) return false;
-      if (msg.author_email === session?.email) return false;
-      return msg.session_id.includes(studentEmailLower);
-    }).filter((msg) => new Date(msg.created_date || 0).getTime() > new Date(dmLastSeen).getTime());
-  }, [recentDMs, studentEmailLower, session?.email, dmLastSeen]);
+    return recentDMs.filter((msg) => isIncomingDirectMessage(msg, studentEmailLower))
+      .filter((msg) => new Date(msg.created_date || 0).getTime() > new Date(dmLastSeen).getTime());
+  }, [recentDMs, studentEmailLower, dmLastSeen]);
 
   const unreadDMCount = unreadDMs.length;
 
@@ -385,12 +383,13 @@ export default function Dashboard() {
   const selectionError = [podcastsError, submissionsError, progressError, lessonsError, tasksError,
     examsError, examSubsError, postsError, repliesError, mentorshipsError, challengesError,
     profilesError, pairingsError, codesError].some(Boolean);
+  const rankingAmbiguous = ranking.some((entry) => entry.manualParticipationsAmbiguous);
 
   const myRankingEntry = ranking.find((r) => String(r.email || '').toLowerCase() === studentEmailLower);
   const myParticipations = myRankingEntry?.total || 0;
 
   const handleSaveMonitors = async () => {
-    if (!isTeacher || selectedMonitorEmails.size === 0 || savingMonitors || selectionLoading || selectionError) return;
+    if (!isTeacher || selectedMonitorEmails.size === 0 || savingMonitors || selectionLoading || selectionError || rankingAmbiguous) return;
     const selected = [...selectedMonitorEmails].map((email) => ({ email }));
     const enrollments = monitorEnrollments(selected, accessCodes);
     const foundEmails = new Set(enrollments.map(({ entry }) => entry.email.toLowerCase().trim()));
@@ -836,7 +835,7 @@ export default function Dashboard() {
           <div className="flex flex-wrap items-center justify-end gap-2">
                 <button
                   onClick={() => setMonitorSelectMode(true)}
-                  disabled={selectionLoading || selectionError}
+                  disabled={selectionLoading || selectionError || rankingAmbiguous}
                   className="flex items-center gap-1.5 text-xs font-bold bg-yellow-100 text-yellow-800 border border-yellow-300 px-3 py-1.5 rounded-xl hover:bg-yellow-200 disabled:opacity-50 transition-colors">
                   <Crown size={12} /> Selecionar Monitores
                 </button>
@@ -848,7 +847,7 @@ export default function Dashboard() {
                 </button>
                 <button
               onClick={handleSaveMonitors}
-              disabled={selectedMonitorEmails.size === 0 || savingMonitors || selectionLoading || selectionError}
+              disabled={selectedMonitorEmails.size === 0 || savingMonitors || selectionLoading || selectionError || rankingAmbiguous}
               className="flex items-center gap-1.5 text-xs font-bold bg-primary text-primary-foreground px-3 py-1.5 rounded-xl disabled:opacity-50 hover:opacity-90 transition-opacity">
                   <Crown size={12} /> {savingMonitors ? 'Salvando...' : 'Salvar Monitores'}
                 </button>
@@ -857,6 +856,7 @@ export default function Dashboard() {
           </div>
           {selectionLoading && <p role="status" className="mb-3 text-xs text-muted-foreground">Carregando dados do ranking...</p>}
           {selectionError && <p role="alert" className="mb-3 text-xs text-destructive">Não foi possível carregar todos os dados do ranking. <button type="button" className="underline" onClick={() => queryClient.invalidateQueries()}>Tentar novamente</button></p>}
+          {rankingAmbiguous && <p role="alert" className="mb-3 text-xs text-destructive">Há ajustes manuais conflitantes ou sem atribuição segura ao ranking geral. Revise os perfis antes de selecionar monitores.</p>}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {visibleStudentRanking.map((r, i) => {
               const code = accessCodes.find((c) => c.student_email === r.email);

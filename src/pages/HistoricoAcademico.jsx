@@ -278,7 +278,7 @@ export default function HistoricoAcademico() {
   const [selectedModules, setSelectedModules] = useState(new Set());
   const [showDocument, setShowDocument] = useState(false);
 
-  const { emails: courseEmails, course: routeCourse, codePrefix } = useCourseFilteredEmails();
+  const { course: routeCourse } = useCourseFilteredEmails(session);
   const activeCourse = routeCourse || session?.course || 'tcc';
   // O ADM escolhe qualquer matrícula na lista geral; o histórico exibido é
   // o dessa matrícula, não o curso que estava aberto no lobby.
@@ -652,8 +652,6 @@ export default function HistoricoAcademico() {
 
   const filtered = codes.filter(c => {
     if (!isTeacher && activeCourse && !(c.course === activeCourse || (activeCourse === 'tcc' && !c.course))) return false;
-    if (!isTeacher && codePrefix && !(c.code || '').startsWith(codePrefix)) return false;
-    if (!isTeacher && courseEmails && !courseEmails.has(c.student_email || '')) return false;
     const identityName = resolveStudentIdentity(c, profileMap.get(String(c.student_email || '').toLowerCase().trim())).name;
     return !search ||
       identityName.toLowerCase().includes(search.toLowerCase()) ||

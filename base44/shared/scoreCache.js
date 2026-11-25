@@ -1,4 +1,5 @@
-import { academicScoreOrigin, createAcademicScoreOriginIndex, deduplicateAcademicScores } from './academicScoreScope.js';
+import { academicScoreOrigin, createAcademicScoreOriginIndex, deduplicateAcademicScores, hasFiniteAcademicScore } from './academicScoreScope.js';
+import { resolveEnrollmentProfileCourse } from './enrollmentProfile.js';
 
 const COURSES = new Set(['tcc', 'psicanalise', 'sexologia', 'aconselhamento-familiar']);
 const CATEGORIES = new Set(['lesson', 'task', 'quiz', 'exam', 'forum', 'mentorship', 'therapist', 'ofensiva', 'live_attendance']);
@@ -18,17 +19,6 @@ function groupByEmail(items, field) {
     groups.get(email).push(item);
   }
   return groups;
-}
-
-function profileCourse(profile, codes, enrollmentCourses) {
-  const code = profile.code_id && codes.find((item) => item.id === profile.code_id);
-  const codeCourse = code ? courseOfCode(code) : null;
-  if (profile.dashboard_course && codeCourse && profile.dashboard_course !== codeCourse) return null;
-  if (profile.dashboard_course) return profile.dashboard_course;
-  if (codeCourse) return codeCourse;
-  // Um perfil geral sem matrícula vinculada não pode ser atribuído a uma das
-  // várias turmas; a identidade permanece preservada sem atualizar seu cache.
-  return enrollmentCourses.size === 1 ? [...enrollmentCourses][0] : null;
 }
 
 /** Planeja atualizações sem escrever nem excluir dados. */
@@ -54,8 +44,12 @@ export function buildScoreCachePlan({ scoreItems = [], accessCodes = [], profile
     // Presenças em lives não geram pontos, mesmo quando um registro legado
     // contém valor diferente de zero; não precisam bloquear a atualização.
     const relevant = verified.filter((item) => item.category !== 'live_attendance');
-    const unresolved = relevant.filter((item) => !item.category || !item.ref_id || !CATEGORIES.has(item.category)
-      || (!academicScoreOrigin(item, index).shared && !academicScoreOrigin(item, index).course));
+    const unresolved = relevant.filter((item) => {
+      if (!item.category || !item.ref_id || !CATEGORIES.has(item.category)) return true;
+      const origin = academicScoreOrigin(item, index);
+      return !origin.shared && (!origin.course || !COURSES.has(origin.course));
+    });
+    const invalidScores = relevant.filter((item) => !hasFiniteAcademicScore(item));
 
     for (const course of courses) {
       if (targetCourse && course !== targetCourse) continue;
@@ -65,6 +59,15 @@ export function buildScoreCachePlan({ scoreItems = [], accessCodes = [], profile
       }
       if (unresolved.length) {
         warnings.push({ email, course, reason: 'origem_nao_identificada', count: unresolved.length });
+        continue;
+      }
+      const invalidForCourse = invalidScores.filter((item) => {
+        const origin = academicScoreOrigin(item, index);
+        return origin.shared || origin.course === course;
+      });
+      if (invalidForCourse.length) {
+        warnings.push({ email, course, reason: 'valor_de_pontuacao_invalido', count: invalidForCourse.length,
+          scoreItemIds: invalidForCourse.map((item) => item.id).filter(Boolean) });
         continue;
       }
       const scoped = deduplicateAcademicScores(relevant.filter((item) => {
@@ -83,7 +86,7 @@ export function buildScoreCachePlan({ scoreItems = [], accessCodes = [], profile
           && !String(item.ref_id || '').startsWith('therapist_pairing:');
         return sum + (studyItem ? round(item.score) : 0);
       }, 0));
-      const matchingProfiles = studentProfiles.filter((profile) => profileCourse(profile, allCodes, enrollmentCourses) === course);
+      const matchingProfiles = studentProfiles.filter((profile) => resolveEnrollmentProfileCourse(profile, allCodes) === course);
       const manual = matchingProfiles.some((profile) => profile.pontuacao_total_manual_ativa === true);
       totals[`${email}|${course}`] = { total, study, manual_preserved: manual };
       const addWrite = (entity, record, values) => {
@@ -97,7 +100,7 @@ export function buildScoreCachePlan({ scoreItems = [], accessCodes = [], profile
       for (const profile of matchingProfiles) {
         addWrite('StudentProfile', profile, manual || studyOnly ? { pontuacao_estudos: study } : { points: total, pontuacao_total: total, pontuacao_estudos: study });
       }
-      if (studentProfiles.some((profile) => !profileCourse(profile, allCodes, enrollmentCourses))) {
+      if (studentProfiles.some((profile) => !resolveEnrollmentProfileCourse(profile, allCodes))) {
         warnings.push({ email, course, reason: 'perfil_sem_matricula_identificada' });
       }
     }

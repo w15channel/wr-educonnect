@@ -30,10 +30,10 @@ export async function sendCommunityMessages(courses, send) {
   const failedCourses = courses.filter((_, index) => results[index].status === 'rejected');
   if (failedCourses.length) {
     const labels = failedCourses.map((id) => COMMUNITY_COURSES.find((course) => course.id === id)?.title || id);
-    const error = new Error(`${sentCourses.length} de ${courses.length} mensagens enviadas. Falha em: ${labels.join(', ')}. Confira o histórico antes de tentar novamente.`);
-    error.sentCourses = sentCourses;
-    error.failedCourses = failedCourses;
-    throw error;
+    throw Object.assign(
+      new Error(`${sentCourses.length} de ${courses.length} mensagens enviadas. Falha em: ${labels.join(', ')}. Confira o histórico antes de tentar novamente.`),
+      { sentCourses, failedCourses },
+    );
   }
   return sentCourses;
 }

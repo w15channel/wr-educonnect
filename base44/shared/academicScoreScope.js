@@ -14,6 +14,13 @@ export function createAcademicScoreOriginIndex({
   };
 }
 
+// Uma nota ausente, inválida ou apenas espaços não é zero comprovado.
+export function hasFiniteAcademicScore(item) {
+  const value = item?.score;
+  if (typeof value === 'number') return Number.isFinite(value);
+  return typeof value === 'string' && value.trim() !== '' && Number.isFinite(Number(value));
+}
+
 export function academicScoreOrigin(item, index) {
   const ref = String(item?.ref_id || '');
   let parent;
@@ -55,6 +62,7 @@ export function academicScoreOrigin(item, index) {
   return { course: inferredCourse || (parent ? parent.course || 'tcc' : item?.course || null), shared: false };
 }
 
+/** @param {{ course?: string, scoreItems?: any[], [key: string]: any }} options */
 export function partitionAcademicScores({ course, scoreItems = [], ...parents } = {}) {
   if (!course) return { scoped: scoreItems, unresolved: [] };
   const index = createAcademicScoreOriginIndex(parents);

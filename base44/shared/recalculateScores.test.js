@@ -54,13 +54,23 @@ function fixture() {
   };
   return { entities, client: { auth: { me: vi.fn().mockResolvedValue({ role: 'admin' }) }, asServiceRole: { entities } } };
 }
-async function run(client) {
-  const request = new Request('https://example.test', { method: 'POST', body: '{}' });
+async function run(client, payload = { confirm_recalculate_all: true }) {
+  const request = new Request('https://example.test', { method: 'POST', body: JSON.stringify(payload) });
   const response = await recalculateScores(request, () => client, { delay: async () => {} });
   return { status: response.status, body: await response.json() };
 }
 
 describe('recálculo sem apagar histórico e com origem de curso', () => {
+  it('exige administrador nativo e confirmação do recálculo global', async () => {
+    const { entities, client } = fixture();
+    client.auth.me.mockResolvedValueOnce(null);
+    expect((await run(client, { automation: { type: 'scheduled' }, admin_email: 'admin@example.com', confirm_recalculate_all: true })).status).toBe(403);
+    expect((await run(client, {})).status).toBe(400);
+    expect(entities.AccessCode.list).not.toHaveBeenCalled();
+    expect(entities.ScoreItem.create).not.toHaveBeenCalled();
+    expect(entities.ScoreItem.update).not.toHaveBeenCalled();
+  });
+
   it('mantém monitores, perfis e órfãos; usa os pais e só atualiza estudos por matrícula', async () => {
     const { entities, client } = fixture();
     const { status, body } = await run(client);
@@ -88,6 +98,100 @@ describe('recálculo sem apagar histórico e com origem de curso', () => {
     expect(entities.StudentProfile.update.mock.calls.every(([, data]) => Object.keys(data).join(',') === 'pontuacao_estudos')).toBe(true);
     expect(entities.StudentProfile.update.mock.calls.some(([id]) => id === 'pambiguous')).toBe(false);
     expect(entities.User.update).not.toHaveBeenCalled();
+  });
+
+  it('calcula o bônus de fórum com atividades únicas e provas da turma correta', async () => {
+    const { entities, client } = fixture();
+    entities.AccessCode.records.push({ id: 'bia-tc', student_email: 'bia@example.com', course: 'tcc', is_active: true });
+    entities.Exam.records.push({ id: 'exam-tc', course: 'tcc', title: 'Prova TC' });
+    entities.ExamSubmission.records.push({ id: 'bia-exam', student_email: 'bia@example.com', exam_id: 'exam-tc', status: 'graded' });
+    for (let i = 0; i < 35; i++) entities.LessonProgress.records.push({ id: `dup-${i}`, student_email: email, lesson_id: 'tc-lesson', watched: true });
+    entities.ForumPost.records.push(
+      { id: 'ana-post', author_email: email, course: 'tcc' },
+      { id: 'bia-post', author_email: 'bia@example.com', course: 'tcc' },
+    );
+    const { status, body } = await run(client);
+    expect(status).toBe(200);
+    expect(body.forumScoresSkipped).toBe(0);
+    expect(body.rankingWarnings).toEqual([]);
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'bia-post')).toMatchObject({ course: 'tcc', score: 0.4 });
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'ana-post')).toMatchObject({ course: 'tcc', score: 0.3 });
+  });
+
+  it('respeita a avaliação manual e não usa a nota de outro curso para o bônus', async () => {
+    const { entities, client } = fixture();
+    entities.AccessCode.records.push({ id: 'bia-tc', student_email: 'bia@example.com', course: 'tcc', is_active: true });
+    entities.Exam.records.push({ id: 'bia-psi-exam', course: 'psicanalise' });
+    entities.ScoreItem.records.push(
+      { id: 'manual-lesson', student_email: email, category: 'lesson', ref_id: 'tc-lesson', score: 4, max_score: 5, verified: true, reviewed_by: 'professor', notes: 'Nota revisada' },
+      { id: 'bia-psi-score', student_email: 'bia@example.com', category: 'exam', ref_id: 'exam:bia-psi-exam', course: 'tcc', score: 80, verified: true },
+    );
+    entities.ForumPost.records.push(
+      { id: 'ana-post', author_email: email, course: 'tcc' },
+      { id: 'bia-post', author_email: 'bia@example.com', course: 'tcc' },
+    );
+    const { body } = await run(client);
+    expect(body.rankingWarnings).toEqual([]);
+    expect(entities.ScoreItem.records.find((item) => item.id === 'manual-lesson')).toMatchObject({ score: 4, notes: 'Nota revisada' });
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'ana-post')).toMatchObject({ score: 0.4 });
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'bia-post')).toMatchObject({ score: 0.3 });
+  });
+
+  it('conta o pareamento global uma vez por ranking, sem duplicar a pontuação entre matrículas', async () => {
+    const { entities, client } = fixture();
+    const bia = 'bia@example.com';
+    entities.AccessCode.records.push(
+      { id: 'bia-tc', student_email: bia, course: 'tcc', is_active: true },
+      { id: 'bia-psi', student_email: bia, course: 'psicanalise', is_active: true },
+    );
+    entities.TherapistPairing.records.push({ id: 'pair', therapist_email: bia, therapist_submitted: true });
+    entities.ForumPost.records.push(
+      { id: 'ana-tc', author_email: email, course: 'tcc' },
+      { id: 'bia-tc-post', author_email: bia, course: 'tcc' },
+      { id: 'ana-psi', author_email: email, course: 'psicanalise' },
+      { id: 'bia-psi-post', author_email: bia, course: 'psicanalise' },
+    );
+    const { body } = await run(client);
+    expect(body.rankingWarnings).toEqual([]);
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'bia-tc-post')).toMatchObject({ score: 0.4 });
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'ana-tc')).toMatchObject({ score: 0.3 });
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'ana-psi')).toMatchObject({ score: 0.4 });
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'bia-psi-post')).toMatchObject({ score: 0.3 });
+    expect(entities.ScoreItem.records.filter((item) => item.ref_id === 'therapist_pairing:pair:therapist')).toHaveLength(1);
+  });
+
+  it('não altera bônus de fórum quando a posição pode depender de uma origem desconhecida', async () => {
+    const { entities, client } = fixture();
+    entities.AccessCode.records.push({ id: 'bia-tc', student_email: 'bia@example.com', course: 'tcc', is_active: true });
+    entities.ForumPost.records.push(
+      { id: 'ana-post', author_email: email, course: 'tcc' },
+      { id: 'bia-post', author_email: 'bia@example.com', course: 'tcc' },
+    );
+    entities.ScoreItem.records.push(
+      { id: 'unknown-score', student_email: email, category: 'task', ref_id: 'sem-origem', verified: true, score: 5 },
+      { id: 'existing-forum', student_email: email, category: 'forum', ref_id: 'ana-post', verified: true, score: 0.2, notes: 'Preservar' },
+    );
+    const { status, body } = await run(client);
+    expect(status).toBe(200);
+    expect(body.forumScoresSkipped).toBe(2);
+    expect(body.rankingWarnings).toContainEqual(expect.objectContaining({ course: 'tcc', reason: 'pontuacao_sem_origem_ou_valor', scoreItemIds: ['unknown-score'] }));
+    expect(entities.ScoreItem.records.find((item) => item.id === 'existing-forum')).toMatchObject({ score: 0.2, notes: 'Preservar' });
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'bia-post')).toBeUndefined();
+  });
+
+  it('preserva uma avaliação manual sem valor e bloqueia o cache afetado', async () => {
+    const { entities, client } = fixture();
+    entities.ScoreItem.records.push({ id: 'manual-invalid', student_email: email, category: 'lesson', ref_id: 'tc-lesson',
+      verified: true, reviewed_by: 'professor', score: null, max_score: 5, notes: 'Revisar nota' });
+    entities.ForumPost.records.push({ id: 'tc-post', author_email: email, course: 'tcc' });
+    const { status, body } = await run(client);
+    expect(status).toBe(200);
+    expect(body.rankingWarnings).toContainEqual(expect.objectContaining({ course: 'tcc', scoreItemIds: ['manual-invalid'] }));
+    expect(body.cacheWarnings).toContainEqual(expect.objectContaining({ course: 'tcc', reason: 'valor_de_pontuacao_invalido' }));
+    expect(entities.ScoreItem.records.find((item) => item.id === 'manual-invalid')).toMatchObject({ score: null, notes: 'Revisar nota' });
+    expect(entities.ScoreItem.update.mock.calls.some(([id]) => id === 'manual-invalid')).toBe(false);
+    expect(entities.AccessCode.update.mock.calls.some(([id]) => id === 'tc')).toBe(false);
+    expect(entities.ScoreItem.records.find((item) => item.ref_id === 'tc-post')).toBeUndefined();
   });
 
   it('uma pontuação verificada sem origem bloqueia o cache sem apagar a evidência', async () => {

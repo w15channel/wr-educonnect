@@ -59,6 +59,8 @@ describe('participações entre cursos', () => {
     expect(workbookProgressCourse('apostila:psicanalise-mod1:psicanalise-aula1')).toBe('psicanalise');
     expect(workbookProgressCourse('apostila:sexologia-mod1:a1')).toBe('sexologia');
     expect(workbookProgressCourse('apostila:aconselhamento-familiar-mod1:a1')).toBe('aconselhamento-familiar');
+    expect(workbookProgressCourse('apostila:livro-desconhecido:aula1')).toBeNull();
+    expect(workbookProgressCourse('apostila:mod1:')).toBeNull();
   });
 
   it('conta vídeos, livros, podcasts, tarefas, provas e debates pelo curso de origem', () => {
@@ -85,6 +87,48 @@ describe('participações entre cursos', () => {
       total: 8, lessons: 2, tasks: 1, exams: 1, forum: 0, mentorships: 2, therapist: 1, ofensivas: 1,
     });
     expect(countStudentParticipations('', data).total).toBe(0);
+  });
+
+  it('usa o curso da matrícula, não o prefixo textual, para o ranking', () => {
+    const codes = [
+      { id: 'psi', student_email: student, course: 'psicanalise', code: 'PSI-1' },
+      { id: 'tc', student_email: student, course: 'tcc', code: 'OUTRO-1' },
+      { id: 'tc-legacy', student_email: 'bia@example.com', code: 'ANTIGO-1' },
+      { id: 'other', student_email: 'caio@example.com', course: 'psicanalise', code: 'EDU-1' },
+    ];
+    expect(buildParticipationRanking(codes, [], {}, { course: 'tcc' }).map((entry) => entry.code.id).sort())
+      .toEqual(['tc', 'tc-legacy']);
+    expect(buildParticipationRanking(codes, [], {}, { course: 'psicanalise' }).map((entry) => entry.code.id).sort())
+      .toEqual(['other', 'psi']);
+  });
+
+  it('aplica participação manual somente ao curso inequivocamente vinculado', () => {
+    const codes = [
+      { id: 'tc', student_email: student, course: 'tcc' },
+      { id: 'psi', student_email: student, course: 'psicanalise' },
+    ];
+    const profiles = [
+      { id: 'general', student_email: student, participacoes_manual_ativa: true, participacoes_manual: 99 },
+      { id: 'psi-profile', student_email: student, code_id: 'psi', participacoes_manual_ativa: true, participacoes_manual: 7 },
+      { id: 'tc-profile', student_email: student, dashboard_course: 'tcc', participacoes_manual_ativa: true, participacoes_manual: 3 },
+    ];
+    expect(buildParticipationRanking(codes, profiles, data, { course: 'tcc' })[0]).toMatchObject({ total: 3, manualParticipationsActive: true });
+    expect(buildParticipationRanking(codes, profiles, data, { course: 'psicanalise' })[0]).toMatchObject({ total: 7, manualParticipationsActive: true });
+    expect(buildParticipationRanking(codes, profiles, data, { course: null })[0]).toMatchObject({ total: 20, manualParticipationsActive: false, manualParticipationsAmbiguous: true });
+    expect(buildParticipationRanking(codes, [profiles[0]], data, { course: 'psicanalise' })[0]).toMatchObject({ total: 11, manualParticipationsActive: false, manualParticipationsAmbiguous: true });
+    expect(buildParticipationRanking(codes, profiles.slice(1), data, { course: 'psicanalise' })[0]).toMatchObject({ total: 7, manualParticipationsActive: true, manualParticipationsAmbiguous: false });
+  });
+
+  it('preserva o legado de matrícula única, mas não escolhe valores conflitantes', () => {
+    const codes = [{ id: 'tc', student_email: student, course: 'tcc' }];
+    const legacy = { student_email: student, participacoes_manual_ativa: true, participacoes_manual: 0 };
+    expect(buildParticipationRanking(codes, [legacy], data, { course: 'tcc' })[0]).toMatchObject({ total: 0, manualParticipationsActive: true });
+    const conflicting = { ...legacy, dashboard_course: 'tcc', participacoes_manual: 9 };
+    expect(buildParticipationRanking(codes, [legacy, conflicting], data, { course: 'tcc' })[0])
+      .toMatchObject({ total: 11, manualParticipationsActive: false, manualParticipationsAmbiguous: true });
+    const orphanedLink = { ...legacy, code_id: 'ausente', participacoes_manual: 6 };
+    expect(buildParticipationRanking(codes, [orphanedLink], data, { course: 'tcc' })[0])
+      .toMatchObject({ total: 11, manualParticipationsActive: false, manualParticipationsAmbiguous: true });
   });
 
   it('mantém ranking geral independente do curso ativo e evita duplicar email com duas matrículas', () => {

@@ -8,9 +8,10 @@ import {
   preserveOrGenerateFeedback,
   LIVE_ATTENDANCE_NOTE,
 } from './scoreMessages.ts';
-import { academicScoreKey, preferAcademicScore } from './academicScoreScope.js';
+import { academicScoreKey, academicScoreOrigin, createAcademicScoreOriginIndex, hasFiniteAcademicScore, preferAcademicScore } from './academicScoreScope.js';
 import { challengeResponseCourse } from './courseProgress.js';
-import { fetchAllEntityRecords, synchronizeScoreCache } from './scoreCache.js';
+import { fetchAllEntityRecords, loadScoreOrigins, synchronizeScoreCache } from './scoreCache.js';
+import { isNativeAdmin } from './adminReport.js';
 
 // ═══════════════════════════════════════════════════════════════════════════════
 // SCORING RULES — canonical reference (update here, propagates everywhere)
@@ -33,6 +34,7 @@ const COURSES = ['tcc', 'psicanalise', 'sexologia', 'aconselhamento-familiar'];
 const STUDY_POINTS = { lesson: 2, task: 5, quiz: 50, exam: 50 };
 const THERAPIST_SESSION_POINTS = 10;
 const LIVE_ATTENDANCE_POINTS = 0;
+const SCORE_CATEGORIES = new Set(['lesson', 'task', 'quiz', 'exam', 'forum', 'mentorship', 'therapist', 'ofensiva', 'live_attendance']);
 
 function sameCourse(record, course) {
   return record?.course === course || (course === 'tcc' && !record?.course);
@@ -58,30 +60,16 @@ export async function recalculateScores(req, createClientFromRequest, { delay = 
   let createdScores = 0;
   let updatedScores = 0;
   let correctedSubmissions = 0;
+  const rankingWarnings = [];
+  let forumScoresSkipped = 0;
   try {
     const base44 = createClientFromRequest(req);
-    const payload = await req.json().catch(() => ({}));
-    const isAutomation = ['scheduled', 'entity'].includes(payload?.automation?.type);
-    const user = await base44.auth.me().catch(() => null);
-
-    // Auth: native admin, automation, AdminCredential, or AccessCode with admin/management profile
-    let isAdmin = isAutomation || user?.role === 'admin';
-    if (!isAdmin && payload?.admin_email) {
-      const normAdmin = String(payload.admin_email).trim().toLowerCase();
-      const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-      isAdmin = credentials.some((c) => String(c.email || '').trim().toLowerCase() === normAdmin);
-      if (!isAdmin) {
-        const codes = await base44.asServiceRole.entities.AccessCode.filter(
-          { student_email: normAdmin }, '-created_date', 10
-        );
-        isAdmin = codes.some((c) =>
-          c.is_active !== false &&
-          ['admin', 'management'].includes(c.profile_category)
-        );
-      }
+    if (!(await isNativeAdmin(base44))) {
+      return Response.json({ success: false, error: 'É necessário um administrador autenticado no Base44.' }, { status: 403 });
     }
-    if (!isAdmin) {
-      return Response.json({ error: 'Forbidden: Admin access required' }, { status: 403 });
+    const payload = await req.json().catch(() => ({}));
+    if (payload.confirm_recalculate_all !== true) {
+      return Response.json({ success: false, error: 'O recálculo global exige confirm_recalculate_all=true.' }, { status: 400 });
     }
 
     // Carrega todas as páginas antes de qualquer escrita: dados incompletos
@@ -97,6 +85,10 @@ export async function recalculateScores(req, createClientFromRequest, { delay = 
       all('ForumPost', '-created_date'), all('ForumReply', '-created_date'), all('ScoreItem', '-created_date'),
       all('TherapistPairing', '-pairing_date'), all('DailyChallenge', '-date'), all('DailyChallengeResponse', '-created_date'),
     ]);
+
+    // Resolver as origens dos itens antes de qualquer escrita permite deixar
+    // o bônus de fórum intacto quando o ranking não pode ser comprovado.
+    const originIndex = createAcademicScoreOriginIndex(await loadScoreOrigins(entities, scoreItems));
 
     // ── Build existingScores Map: deduplicate in-memory ───────────────────
     const existingScores = new Map();
@@ -128,6 +120,9 @@ export async function recalculateScores(req, createClientFromRequest, { delay = 
       if (!studentEmail || !refId) return;
       const key = scoreKey(studentEmail, category, refId);
       const existing = existingScores.get(key);
+      // Uma avaliação manual sem valor válido deve permanecer intacta para
+      // revisão, em vez de ser convertida em zero ou valor automático.
+      if (existing?.verified === true && existing.reviewed_by && !hasFiniteAcademicScore(existing)) return;
       const p = {
         student_email: studentEmail,
         category,
@@ -193,9 +188,6 @@ export async function recalculateScores(req, createClientFromRequest, { delay = 
         .sort((a, b) => displayName(a).localeCompare(displayName(b), 'pt-BR'));
       const courseEmails = new Set(courseCodes.map((code) => normEmail(code.student_email)));
 
-      // Os módulos não têm janela temporal: todo registro válido do curso conta.
-      const afterCutoff = () => true;
-
       const courseLessons = lessons.filter((lesson) => sameCourse(lesson, course));
       const courseTasks = tasks.filter((task) => sameCourse(task, course));
       const courseExams = exams.filter((exam) => sameCourse(exam, course));
@@ -210,49 +202,81 @@ export async function recalculateScores(req, createClientFromRequest, { delay = 
       const liveMap = new Map(courseLives.map((live) => [live.id, live]));
       const coursePostIds = new Set(coursePosts.map((post) => post.id));
 
-      // ── Base totals for monitor pre-ranking ─────────────────────────────
+      // O pré-ranking do bônus usa uma única contribuição por atividade e
+      // inclui provas e itens já creditados (apostilas, podcasts e mentorias).
+      // O fórum entra sem bônus para não criar um ciclo de realimentação.
       const baseTotals = new Map(courseCodes.map((code) => [normEmail(code.student_email), 0]));
-      const addBase = (email, pts) => {
-        const key = normEmail(email);
-        baseTotals.set(key, roundScore((baseTotals.get(key) || 0) + roundScore(pts)));
+      const baseActivities = new Map();
+      const addBase = (email, category, refId, pts) => {
+        if (!email || !refId) return;
+        const key = scoreKey(email, category, refId);
+        const existing = existingScores.get(key);
+        const manual = existing?.verified === true && Boolean(existing.reviewed_by) && hasFiniteAcademicScore(existing);
+        baseActivities.set(key, { email: normEmail(email), score: roundScore(manual ? existing.score : pts) });
       };
 
       progresses.forEach((p) => {
-        if (p.watched && courseEmails.has(normEmail(p.student_email)) && lessonMap.has(p.lesson_id) && afterCutoff(p)) addBase(p.student_email, STUDY_POINTS.lesson);
-      });
-      attendances.forEach((a) => {
-        if (courseEmails.has(normEmail(a.student_email)) && liveMap.has(a.session_id) && afterCutoff(a)) addBase(a.student_email, LIVE_ATTENDANCE_POINTS);
+        if (p.watched && courseEmails.has(normEmail(p.student_email)) && lessonMap.has(p.lesson_id)) addBase(p.student_email, 'lesson', p.lesson_id, STUDY_POINTS.lesson);
       });
       submissions.forEach((s) => {
-        if (courseEmails.has(normEmail(s.student_email)) && taskMap.has(s.task_id) && afterCutoff(s)) {
-          const task = taskMap.get(s.task_id);
-          addBase(s.student_email, task?.type === 'quiz' ? STUDY_POINTS.exam : STUDY_POINTS.task);
+        const task = taskMap.get(s.task_id);
+        if (task && courseEmails.has(normEmail(s.student_email))) {
+          const quiz = task.type === 'quiz';
+          addBase(s.student_email, quiz ? 'quiz' : 'task', s.task_id, quiz ? STUDY_POINTS.quiz : STUDY_POINTS.task);
         }
       });
+      courseExamSubs.forEach((s) => {
+        if (courseEmails.has(normEmail(s.student_email))) addBase(s.student_email, 'exam', `exam:${s.exam_id}`, STUDY_POINTS.exam);
+      });
       coursePosts.forEach((p) => {
-        if (courseEmails.has(normEmail(p.author_email)) && afterCutoff(p)) addBase(p.author_email, 0.1);
+        if (courseEmails.has(normEmail(p.author_email))) addBase(p.author_email, 'forum', p.id, 0.1);
       });
       forumReplies.forEach((r) => {
         const parent = postById.get(r.post_id);
-        if (parent && coursePostIds.has(parent.id) && courseEmails.has(normEmail(r.author_email)) && normEmail(parent.author_email) !== normEmail(r.author_email) && afterCutoff(r)) {
-          addBase(r.author_email, 0.1);
+        if (parent && coursePostIds.has(parent.id) && courseEmails.has(normEmail(r.author_email)) && normEmail(parent.author_email) !== normEmail(r.author_email)) {
+          addBase(r.author_email, 'forum', r.id, 0.1);
         }
       });
+      // TherapistPairing atualmente não tem curso: é uma atividade global e
+      // o mesmo relato entra uma vez no ranking de cada matrícula do aluno.
+      // A regra de compartilhamento precisa ser confirmada na homologação.
       therapistPairings.forEach((p) => {
-        if (courseEmails.has(normEmail(p.therapist_email)) && p.therapist_submitted && afterCutoff(p)) addBase(p.therapist_email, 10);
-        if (courseEmails.has(normEmail(p.patient_email))   && p.patient_submitted   && afterCutoff(p)) addBase(p.patient_email,   10);
+        if (!p.id) return;
+        if (courseEmails.has(normEmail(p.therapist_email)) && p.therapist_submitted) addBase(p.therapist_email, 'task', `therapist_pairing:${p.id}:therapist`, 10);
+        if (courseEmails.has(normEmail(p.patient_email)) && p.patient_submitted) addBase(p.patient_email, 'task', `therapist_pairing:${p.id}:patient`, 10);
       });
       bestChallengeResponses.forEach((r) => {
-        if (courseEmails.has(normEmail(r.student_email)) && challengeResponseCourse(r, challengeById) === course && afterCutoff(r)) {
-          addBase(r.student_email, roundScore(r.points_earned || 0));
+        if (courseEmails.has(normEmail(r.student_email)) && challengeResponseCourse(r, challengeById) === course) {
+          addBase(r.student_email, 'ofensiva', `ofensiva:${r.challenge_id}:${r.student_email}`, roundScore(r.points_earned || 0));
         }
       });
+
+      const uncertain = scoreItems.filter((item) => {
+        if (item.verified !== true || item.category === 'live_attendance' || !courseEmails.has(normEmail(item.student_email))) return false;
+        if (!item.category || !item.ref_id || !SCORE_CATEGORIES.has(item.category) || !hasFiniteAcademicScore(item)) return true;
+        const origin = academicScoreOrigin(item, originIndex);
+        return !origin.shared && (!origin.course || !COURSES.includes(origin.course));
+      });
+      if (uncertain.length) {
+        rankingWarnings.push({ course, reason: 'pontuacao_sem_origem_ou_valor', count: uncertain.length,
+          scoreItemIds: uncertain.map((item) => item.id).filter(Boolean) });
+      }
+      for (const [key, item] of existingScores) {
+        if (item.verified !== true || item.category === 'live_attendance' || !courseEmails.has(normEmail(item.student_email)) || baseActivities.has(key)) continue;
+        const origin = academicScoreOrigin(item, originIndex);
+        if (!origin.shared && origin.course !== course) continue;
+        const isForum = item.category === 'forum' && !String(item.ref_id).startsWith('ofensiva:');
+        addBase(item.student_email, item.category, item.ref_id, isForum && !item.reviewed_by ? 0.1 : item.score);
+      }
+      for (const { email, score } of baseActivities.values()) {
+        baseTotals.set(email, roundScore((baseTotals.get(email) || 0) + score));
+      }
 
       // A definição de monitores é explícita na interface e preserva os lotes anteriores.
       // Itens antigos ou órfãos também são preservados para revisão, nunca apagados aqui.
 
       // ── Forum ranking bonus — based on baseTotals ranking position ─────
-      // Rank all course students by baseTotals (descending); ties broken by name.
+      // Rank all course students by baseTotals (descending); ties broken by email.
       const rankingForForum = [...baseTotals.entries()]
         .sort((a, b) => b[1] !== a[1] ? b[1] - a[1] : a[0].localeCompare(b[0], 'pt-BR'));
       // Map email → 1-based rank position
@@ -328,6 +352,7 @@ export async function recalculateScores(req, createClientFromRequest, { delay = 
       // Forum posts
       for (const post of coursePosts) {
         if (!courseEmails.has(normEmail(post.author_email))) continue;
+        if (uncertain.length) { forumScoresSkipped++; continue; }
         const space = post.space === 'debates' ? 'Sala de Debates' : 'Fórum';
         const pts = forumScore(post.author_email);
         const pos = rankPositionMap.get(normEmail(post.author_email)) ?? 0;
@@ -339,6 +364,7 @@ export async function recalculateScores(req, createClientFromRequest, { delay = 
       for (const reply of forumReplies) {
         const parent = postById.get(reply.post_id);
         if (!parent || !coursePostIds.has(parent.id) || !courseEmails.has(normEmail(reply.author_email)) || normEmail(parent.author_email) === normEmail(reply.author_email)) continue;
+        if (uncertain.length) { forumScoresSkipped++; continue; }
         const space = reply.space === 'debates' ? 'Sala de Debates' : 'Fórum';
         const pts = forumScore(reply.author_email);
         const pos = rankPositionMap.get(normEmail(reply.author_email)) ?? 0;
@@ -414,6 +440,8 @@ export async function recalculateScores(req, createClientFromRequest, { delay = 
       createdScores,
       updatedScores,
       correctedSubmissions,
+      forumScoresSkipped,
+      rankingWarnings,
       monitorsDefined: 0,
       profilesUpdated: cache.updatedByEntity.StudentProfile || 0,
       scoreCachesUpdated: cache.updated,

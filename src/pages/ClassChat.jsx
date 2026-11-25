@@ -20,7 +20,7 @@ import ChatReactions from '@/components/chat/ChatReactions';
 import ChatContacts from '@/components/chat/ChatContacts';
 import ChatComposer from '@/components/chat/ChatComposer';
 import VoiceDictationButton from '@/components/shared/VoiceDictationButton';
-import { getDMSessionId, isLunaDistribution, LUNA_DM_EMAIL, LUNA_DM_NAME } from '@/lib/lunaDM';
+import { getDMSessionId, getDMOtherParticipant, isLunaDistribution, LUNA_DM_EMAIL, LUNA_DM_NAME } from '@/lib/lunaDM';
 
 const WALL_EMOJIS = ['🙂', '😉', '😄', '😛', '😮', '😢', '😎', '❤️', '💔', '👍', '👎', '☕', '🍕', '😴', '🌹', '🥀', '💋', '👏', '💪', '✨', '🎉', '🌟', '🎓', '🚀'];
 
@@ -28,8 +28,6 @@ const MSN_LOGO_URL = 'https://media.base44.com/images/public/69f55577840a3c93cee
 const ATTENTION_PREFIX = '[MSN_ATTENTION]';
 
 const MSN_COLORS = ['#4f6edc', '#0a7ad1', '#9a59c5', '#de4f8b', '#f2a327', '#17a589'];
-
-const DM_PREFIX = 'dm_';
 
 // ── Controle de leitura das conversas particulares ──────────────────────────
 // Persiste em localStorage um mapa sessionId → timestamp da última leitura.
@@ -100,11 +98,8 @@ function AdminDMConversations({ session, students }) {
     queryKey: ['admin-dm-messages', adminEmail],
     queryFn: async () => {
       const msgs = await base44.entities.ChatMessage.list('-created_date', 2000);
-      const lowerAdmin = adminEmail.toLowerCase();
-      return msgs.filter(m =>
-        m.session_id?.startsWith(DM_PREFIX) &&
-        (m.session_id?.toLowerCase().includes(lowerAdmin) || m.session_id?.toLowerCase().includes(LUNA_DM_EMAIL))
-      );
+      return msgs.filter((msg) => getDMOtherParticipant(msg.session_id, adminEmail)
+        || getDMOtherParticipant(msg.session_id, LUNA_DM_EMAIL));
     },
     refetchInterval: 5000,
   });

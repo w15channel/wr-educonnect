@@ -64,6 +64,30 @@ describe('cache acadêmico por matrícula', () => {
     ]));
   });
 
+  it('não grava o cache de um curso com nota verificada sem valor numérico', () => {
+    for (const value of [null, undefined, '', '   ', NaN, Infinity, true]) {
+      const invalid = { id: 'invalid-tc', student_email: email, category: 'lesson', ref_id: 'l-tc', score: value, verified: true };
+      const plan = buildScoreCachePlan({ scoreItems: [...scoreItems, invalid], accessCodes: codes, profiles, parents });
+      expect(plan.writes.some((write) => write.id === 'tc' || write.id === 'p-tc')).toBe(false);
+      expect(plan.writes.some((write) => write.id === 'psi')).toBe(true);
+      expect(plan.warnings).toContainEqual(expect.objectContaining({ course: 'tcc', reason: 'valor_de_pontuacao_invalido', scoreItemIds: ['invalid-tc'] }));
+    }
+    const zero = { id: 'zero-tc', student_email: email, category: 'lesson', ref_id: 'l-tc', score: 0, verified: true };
+    const plan = buildScoreCachePlan({ scoreItems: [zero], accessCodes: codes, profiles, parents });
+    expect(plan.totals[`${email}|tcc`]).toMatchObject({ total: 0, study: 0 });
+  });
+
+  it('não ignora pontuação cujo pai declara um curso desconhecido', () => {
+    const invalidOrigin = { id: 'unknown-course', student_email: email, category: 'lesson', ref_id: 'unknown-course-lesson', score: 5, verified: true };
+    const plan = buildScoreCachePlan({ scoreItems: [...scoreItems, invalidOrigin], accessCodes: codes, profiles,
+      parents: { ...parents, lessons: [...parents.lessons, { id: 'unknown-course-lesson', course: 'curso-desconhecido' }] } });
+    expect(plan.writes).toEqual([]);
+    expect(plan.warnings).toEqual(expect.arrayContaining([
+      expect.objectContaining({ course: 'tcc', reason: 'origem_nao_identificada' }),
+      expect.objectContaining({ course: 'psicanalise', reason: 'origem_nao_identificada' }),
+    ]));
+  });
+
   it('preserva o total manual e não zera uma matrícula sem atividades identificadas', () => {
     const manualProfile = { ...profiles[0], pontuacao_total_manual_ativa: true, pontuacao_total: 88 };
     const plan = buildScoreCachePlan({ scoreItems: scoreItems.slice(0, 1), accessCodes: codes, profiles: [manualProfile, profiles[1]], parents });
@@ -82,9 +106,10 @@ describe('cache acadêmico por matrícula', () => {
   it('identifica perfil sem course somente quando existe vínculo claro', () => {
     const linked = { id: 'linked', student_email: email, code_id: 'psi' };
     const conflicting = { id: 'conflict', student_email: email, code_id: 'psi', dashboard_course: 'tcc' };
-    const plan = buildScoreCachePlan({ scoreItems, accessCodes: codes, profiles: [linked, conflicting], parents });
+    const missingLink = { id: 'missing-link', student_email: email, code_id: 'unknown', dashboard_course: 'tcc' };
+    const plan = buildScoreCachePlan({ scoreItems, accessCodes: codes, profiles: [linked, conflicting, missingLink], parents });
     expect(plan.writes.find((item) => item.id === 'linked').values.pontuacao_total).toBe(70.7);
-    expect(plan.writes.some((item) => item.id === 'conflict')).toBe(false);
+    expect(plan.writes.some((item) => item.id === 'conflict' || item.id === 'missing-link')).toBe(false);
   });
 
   it('consulta os pais antes de gravar e restringe a atualização ao curso solicitado', async () => {

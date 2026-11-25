@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { belongsToCourse, courseFilter, filterByParentIds, filterCourseRecords, studentIdentifiers } from './courseScope';
+import { belongsToCourse, courseFilter, filterByParentIds, filterCourseRecords, studentIdentifiers, uniqueActiveEnrollments } from './courseScope';
 import { mockEntity } from '@/test/mockEntity';
 
 describe('escopo dos conteúdos acadêmicos', () => {
@@ -50,6 +50,20 @@ describe('escopo dos conteúdos acadêmicos', () => {
     expect(await filterByParentIds(entity, 'post_id', ['allowed'])).toEqual([{ id: 'y', post_id: 'allowed' }]);
     entity.filter.mockRejectedValueOnce(new Error('sem conexão'));
     await expect(filterCourseRecords(entity, 'tcc')).rejects.toThrow('sem conexão');
+  });
+
+  it('seleciona a matrícula da turma antes de deduplicar pessoas com o mesmo e-mail', () => {
+    const codes = [
+      { id: 'psi', student_email: ' Ana@Example.com ', code: 'PSI-1', course: 'psicanalise' },
+      { id: 'tc', student_email: 'ana@example.com', code: 'OUTRO-1', course: 'tcc' },
+      { id: 'tc-duplicate', student_email: 'ANA@example.com', code: 'EDU-2', course: 'tcc' },
+      { id: 'legacy', student_email: 'bia@example.com', code: 'ANTIGO-1' },
+      { id: 'inactive', student_email: 'caio@example.com', course: 'tcc', is_active: false },
+      { id: 'blank', student_email: ' ', course: 'tcc' },
+    ];
+    expect(uniqueActiveEnrollments(codes, 'tcc').map((code) => code.id)).toEqual(['tc', 'legacy']);
+    expect(uniqueActiveEnrollments(codes, 'psicanalise').map((code) => code.id)).toEqual(['psi']);
+    expect(uniqueActiveEnrollments(codes).map((code) => code.id)).toEqual(['psi', 'legacy']);
   });
 
   it('conserva identificadores de email e código em suas formas legadas', () => {

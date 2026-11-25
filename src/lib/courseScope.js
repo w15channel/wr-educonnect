@@ -9,6 +9,19 @@ export function belongsToCourse(record, course) {
   return (record?.course || 'tcc') === course;
 }
 
+// Na lista de colegas, uma pessoa aparece uma vez por turma. Filtrar a
+// matrícula antes de deduplicar evita trazer o código de outro curso quando
+// a mesma pessoa possui vários. Prefixos são identificadores, não escopo.
+export function uniqueActiveEnrollments(codes = [], course = null) {
+  const seen = new Set();
+  return codes.filter((code) => {
+    const email = String(code?.student_email || '').trim().toLowerCase();
+    if (!email || code.is_active === false || (course && !belongsToCourse(code, course)) || seen.has(email)) return false;
+    seen.add(email);
+    return true;
+  });
+}
+
 export async function filterCourseRecords(entity, course, filter = {}, sort = '-created_date', limit = 300) {
   const records = await entity.filter({ ...filter, course: courseFilter(course) }, sort, limit);
   return (records || []).filter((record) => belongsToCourse(record, course));

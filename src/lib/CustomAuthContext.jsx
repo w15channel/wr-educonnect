@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { getSession, setSession as persistSession, clearSession } from '@/lib/customAuth';
 import { base44 } from '@/api/base44Client';
+import { queryClientInstance } from '@/lib/query-client';
 
 const CustomAuthContext = createContext();
 
@@ -92,11 +93,15 @@ export function CustomAuthProvider({ children }) {
   }, []);
 
   const login = () => {
+    // A mesma chave de consulta pode ter sido preenchida pela sessão anterior.
+    // Esvazie o cache antes de trocar pessoa, função ou matrícula.
+    queryClientInstance.clear();
     setSession(getSession());
   };
 
   const logout = () => {
     clearSession();
+    queryClientInstance.clear();
     setSession(null);
   };
 

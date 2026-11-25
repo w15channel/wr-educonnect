@@ -1,8 +1,11 @@
 import React, { useState } from 'react';
-import { useNavigate, useOutletContext, useLocation } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { generateCode } from '@/lib/customAuth';
+import { deleteAccessCodePreservingHistory } from '@/lib/accessCodeActions';
+import { buildEnrollmentActivityStats, enrollmentStatsKey } from '@/lib/studentManagementStats';
+import { fetchAllEntityRecords } from '../../base44/shared/scoreCache.js';
 import { Users, Search, Eye, CheckCircle, XCircle, RefreshCw, SlidersHorizontal, Trash2, Pencil } from 'lucide-react';
 import StudentQuickEdit from '@/components/admin/StudentQuickEdit';
 import { functionLabel } from '@/lib/profileRoles';
@@ -11,6 +14,10 @@ import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { toast } from 'sonner';
+
+const COURSE_NAMES = {
+  tcc: 'Terapia TC', psicanalise: 'Psicanálise', sexologia: 'Sexologia', 'aconselhamento-familiar': 'Aconselhamento Familiar',
+};
 
 function FunctionBadge({ code }) {
   return (
@@ -23,7 +30,6 @@ function FunctionBadge({ code }) {
 export default function Students() {
   const navigate = useNavigate();
   const location = useLocation();
-  const { user: session } = useOutletContext() || {};
 
   // Build base prefix: /adm or /student (no slug — routes are now flat)
   const scopedPrefix = (() => {
@@ -38,21 +44,21 @@ export default function Students() {
   const [editingCodeId, setEditingCodeId] = useState(null);
   const queryClient = useQueryClient();
 
-  const { data: codes = [], isLoading: codesLoading } = useQuery({
-    queryKey: ['access-codes'],
-    queryFn: () => base44.entities.AccessCode.list('-created_date', 2000),
+  const { data: codes = [], isLoading: codesLoading, error: codesError } = useQuery({
+    queryKey: ['access-codes', 'student-management'],
+    queryFn: () => fetchAllEntityRecords(base44.entities.AccessCode),
   });
 
-  // Fase 2: query key padronizada — 'task-submissions-all' (global) não conflita
-  // com 'task-submissions', email (filtrado, usado em StudentDetail e HistoricoAcademico)
-  const { data: allSubmissions = [] } = useQuery({
-    queryKey: ['task-submissions-all'],
-    queryFn: () => base44.entities.TaskSubmission.list('-created_date', 1000),
-  });
-
-  const { data: studentProfiles = [] } = useQuery({
-    queryKey: ['student-profiles'],
-    queryFn: () => base44.entities.StudentProfile.list('-created_date', 10000),
+  const { data: activitySources, isLoading: activitiesLoading, error: activitiesError } = useQuery({
+    queryKey: ['student-management-activity-sources'],
+    queryFn: async () => {
+      const [lessons, podcasts, tasks, lessonProgresses, taskSubmissions] = await Promise.all([
+        fetchAllEntityRecords(base44.entities.RecordedLesson), fetchAllEntityRecords(base44.entities.Podcast),
+        fetchAllEntityRecords(base44.entities.Task), fetchAllEntityRecords(base44.entities.LessonProgress),
+        fetchAllEntityRecords(base44.entities.TaskSubmission),
+      ]);
+      return { lessons, podcasts, tasks, lessonProgresses, taskSubmissions };
+    },
   });
 
   const { data: tuitions = [] } = useQuery({
@@ -66,27 +72,24 @@ export default function Students() {
   });
 
   const deleteCodeMutation = useMutation({
-    mutationFn: (id) => base44.functions.invoke('deleteStudentData', { code_id: id, admin_email: session?.email }),
+    mutationFn: (code) => deleteAccessCodePreservingHistory(base44.entities.AccessCode, code),
     onSuccess: () => {
-      queryClient.invalidateQueries();
-      toast.success('Aluno e todos os seus dados foram removidos permanentemente.');
+      queryClient.invalidateQueries({ queryKey: ['access-codes'] });
+      toast.success('Código da matrícula removido. O histórico e as demais matrículas foram preservados.');
     },
-    onError: () => toast.error('Erro ao remover aluno.'),
+    onError: (error) => toast.error(`Erro ao remover código: ${error.message}`),
   });
 
-  const { data: allLessonProgresses = [] } = useQuery({
-    queryKey: ['students-lesson-progress'],
-    queryFn: () => base44.entities.LessonProgress.list('-created_date', 3000),
-  });
-
-  const getStudentProfile = (code) => studentProfiles.find(p => p.student_email === code.student_email);
-
+  const enrollmentStats = React.useMemo(() => buildEnrollmentActivityStats(codes, activitySources), [codes, activitySources]);
   const getStudentStats = (code) => {
-    const email = String(code.student_email || '').trim().toLowerCase();
-    const subs = allSubmissions.filter(s => String(s.student_email || '').trim().toLowerCase() === email);
-    const watched = allLessonProgresses.filter(p => p.watched && String(p.student_email || '').trim().toLowerCase() === email && !String(p.lesson_id || '').startsWith('checklist:')).length;
-    const participations = subs.length + watched;
-    return { moduleScore: participations, moduleScoreDisplay: `${participations} ativ.`, submissions: subs.length };
+    const stats = enrollmentStats.get(enrollmentStatsKey(code.student_email, code.course)) || { submissions: 0, total: 0 };
+    const ready = !activitiesLoading && !activitiesError && Boolean(activitySources) && Boolean(String(code.student_email || '').trim());
+    return {
+      moduleScore: stats.total,
+      moduleScoreDisplay: ready ? `${stats.total} ativ.` : '—',
+      submissions: ready ? stats.submissions : '—',
+      submissionsValue: stats.submissions,
+    };
   };
 
   const getStudentTuitionStatus = (code) => {
@@ -140,8 +143,8 @@ export default function Students() {
         const order = { overdue: 0, pending: 1, paid: 2, '': 3 };
         return (order[ta] ?? 3) - (order[tb] ?? 3);
       }
-      if (sortBy === 'submissions_desc') return getStudentStats(b).submissions - getStudentStats(a).submissions;
-      if (sortBy === 'submissions_asc') return getStudentStats(a).submissions - getStudentStats(b).submissions;
+      if (sortBy === 'submissions_desc') return getStudentStats(b).submissionsValue - getStudentStats(a).submissionsValue;
+      if (sortBy === 'submissions_asc') return getStudentStats(a).submissionsValue - getStudentStats(b).submissionsValue;
       if (sortBy === 'avg_desc') {
         return getStudentStats(b).moduleScore - getStudentStats(a).moduleScore;
       }
@@ -234,7 +237,11 @@ export default function Students() {
             </Button>
           </div>
 
-          {codesLoading ? (
+          {activitiesLoading && <p role="status" className="mb-3 text-xs text-muted-foreground">Carregando atividades por matrícula...</p>}
+          {activitiesError && <p role="alert" className="mb-3 text-xs text-destructive">Não foi possível carregar as atividades por curso. Atualize os dados para tentar novamente.</p>}
+          {codesError ? (
+            <p role="alert" className="py-8 text-sm text-destructive">Não foi possível carregar as matrículas. Atualize os dados para tentar novamente.</p>
+          ) : codesLoading ? (
             <div className="space-y-2">{[1,2,3].map(i => <div key={i} className="h-16 bg-muted rounded-2xl animate-pulse" />)}</div>
           ) : filtered.length === 0 ? (
             <div className="text-center py-16 text-muted-foreground">
@@ -271,6 +278,7 @@ export default function Students() {
                       <div className="flex-1 min-w-0">
                         <p className="font-bold text-sm text-foreground truncate">{displayName}</p>
                         <p className="text-[11px] text-muted-foreground truncate">{code.student_email || 'Sem e-mail cadastrado'}</p>
+                        <p className="text-[11px] text-muted-foreground">Turma: {COURSE_NAMES[code.course || 'tcc'] || code.course}</p>
                         <div className="flex items-center gap-2 flex-wrap mt-0.5">
                           <code className="text-[10px] font-mono text-primary bg-primary/10 px-1.5 py-0.5 rounded">{code.code}</code>
                           {tCfg && (
@@ -308,7 +316,7 @@ export default function Students() {
                       </div>
 
                       <div className="w-full">
-                         <button onClick={() => { if (confirm('Remover este aluno? TODOS os dados dele (pontuação, entregas, fórum, presenças, mensalidades, certificados) serão apagados permanentemente e sem deixar rastros. Esta ação não pode ser desfeita.')) deleteCodeMutation.mutate(code.id); }} disabled={deleteCodeMutation.isPending} className="w-full h-10 px-3 text-red-500 border border-red-200 hover:bg-red-100 rounded-xl transition-colors text-xs font-semibold flex items-center justify-center gap-1.5 disabled:opacity-50" title="Remover aluno">
+                         <button onClick={() => { if (confirm('Remover apenas o código desta matrícula? As demais matrículas, pontuações, entregas e certificados serão preservados.')) deleteCodeMutation.mutate(code); }} disabled={deleteCodeMutation.isPending} className="w-full h-10 px-3 text-red-500 border border-red-200 hover:bg-red-100 rounded-xl transition-colors text-xs font-semibold flex items-center justify-center gap-1.5 disabled:opacity-50" title="Remover código da matrícula">
                            <Trash2 size={15} /> Remover
                          </button>
                       </div>
@@ -364,6 +372,7 @@ export default function Students() {
                                 <div>
                                   <p className="font-semibold text-foreground text-sm">{displayName}</p>
                                   <p className="text-xs text-muted-foreground">{code.student_email || '—'}</p>
+                                  <p className="text-xs text-muted-foreground">Turma: {COURSE_NAMES[code.course || 'tcc'] || code.course}</p>
                                 </div>
                               </div>
                             </td>
@@ -404,7 +413,7 @@ export default function Students() {
                                 <button onClick={() => navigate(`${scopedPrefix}/students/${code.id}`)} className="flex items-center gap-1 text-xs text-primary hover:underline font-semibold">
                                   <Eye size={13} /> Detalhes
                                 </button>
-                                <button onClick={() => { if (confirm('Remover este aluno? TODOS os dados dele (pontuação, entregas, fórum, presenças, mensalidades, certificados) serão apagados permanentemente e sem deixar rastros. Esta ação não pode ser desfeita.')) deleteCodeMutation.mutate(code.id); }} disabled={deleteCodeMutation.isPending} className="flex items-center gap-1 text-xs text-red-500 hover:underline font-semibold disabled:opacity-50">
+                                <button onClick={() => { if (confirm('Remover apenas o código desta matrícula? As demais matrículas, pontuações, entregas e certificados serão preservados.')) deleteCodeMutation.mutate(code); }} disabled={deleteCodeMutation.isPending} className="flex items-center gap-1 text-xs text-red-500 hover:underline font-semibold disabled:opacity-50">
                                   <Trash2 size={13} /> Remover
                                 </button>
                               </div>

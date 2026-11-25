@@ -469,6 +469,8 @@ export default function ScoreControl() {
         </select>
       </div>
 
+      {ranking.some((item) => item.manualParticipationsAmbiguous) && <p role="alert" className="text-sm text-destructive">Há ajustes manuais conflitantes ou sem atribuição segura a este ranking. Os valores calculados podem exigir revisão.</p>}
+
       {/* Lista de Ranking */}
       <div className="bg-card border border-border rounded-2xl overflow-hidden">
         {loadingCodes ? (

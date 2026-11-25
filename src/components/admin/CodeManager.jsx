@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
-import { generateCode, getSession } from '@/lib/customAuth';
+import { generateCode } from '@/lib/customAuth';
 import { deleteAccessCodePreservingHistory } from '@/lib/accessCodeActions';
+import { belongsToCourse } from '@/lib/courseScope';
+import { fetchAllEntityRecords } from '../../../base44/shared/scoreCache.js';
 import { Plus, Copy, Trash2, ToggleLeft, ToggleRight, RefreshCw, Pencil, Check, X, UserCog } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -16,7 +18,7 @@ import StudentProfileEditDialog from '@/components/admin/StudentProfileEditDialo
  * Correção v2: ordenação por "Acesso mais recente" agora usa
  * safeTime() com NaN guard + Math.max(last_seen_at, last_login).
  */
-export default function CodeManager({ course: lockedCourse }) {
+export default function CodeManager({ course: lockedCourse = undefined }) {
   const queryClient = useQueryClient();
   const [newName, setNewName] = useState('');
   const [newCourse, setNewCourse] = useState(lockedCourse || 'tcc');
@@ -26,18 +28,13 @@ export default function CodeManager({ course: lockedCourse }) {
   const [editingProfileCode, setEditingProfileCode] = useState(null);
   const [sortBy, setSortBy] = useState('created');
 
-  const { data: allCodes = [], isLoading } = useQuery({
-    queryKey: ['access-codes'],
-    queryFn: () => base44.entities.AccessCode.list('-created_date', 200),
+  const { data: allCodes = [], isLoading, isError, refetch } = useQuery({
+    queryKey: ['access-codes', 'code-manager'],
+    queryFn: () => fetchAllEntityRecords(base44.entities.AccessCode),
   });
 
-  const COURSE_PREFIX = { tcc: 'EDU-', psicanalise: 'PSI-', sexologia: 'SEX-', 'aconselhamento-familiar': 'FAM-' };
-  const lockedPrefix = lockedCourse ? COURSE_PREFIX[lockedCourse] : null;
   const filteredCodes = lockedCourse
-    ? allCodes.filter(c =>
-        (c.course === lockedCourse || (lockedCourse === 'tcc' && !c.course)) &&
-        (!lockedPrefix || (c.code || '').startsWith(lockedPrefix))
-      )
+    ? allCodes.filter((code) => belongsToCourse(code, lockedCourse))
     : allCodes;
 
   // ── Robust timestamp helper ──────────────────────────────────────────
@@ -126,10 +123,21 @@ export default function CodeManager({ course: lockedCourse }) {
   });
 
   const syncEduMutation = useMutation({
-    mutationFn: () => base44.functions.invoke('syncEduCodes', { admin_email: getSession()?.email || '' }),
-    onSuccess: (response) => {
+    mutationFn: async () => {
+      const response = await base44.functions.invoke('syncEduCodes', {});
+      if (!response?.data || response.data.success !== true) throw new Error(response?.data?.error || 'Falha na sincronização.');
+      return response.data;
+    },
+    onSuccess: (result) => {
       queryClient.invalidateQueries({ queryKey: ['access-codes'] });
-      toast.success(response?.data?.message || 'Códigos da turma TC sincronizados.');
+      toast.success(result.message);
+    },
+    onError: (error) => {
+      queryClient.invalidateQueries({ queryKey: ['access-codes'] });
+      // O SDK pode anexar a resposta HTTP com detalhes de uma falha parcial.
+      /** @type {any} */
+      const sdkError = error;
+      toast.error(sdkError?.response?.data?.error || error?.message || 'Erro ao sincronizar códigos.');
     },
   });
 
@@ -148,7 +156,9 @@ export default function CodeManager({ course: lockedCourse }) {
         <div className="flex items-center justify-between gap-3 mb-4">
           <h3 className="font-semibold text-foreground">Gerar Novo Código</h3>
           {(!lockedCourse || lockedCourse === 'tcc') && (
-            <Button variant="outline" size="sm" onClick={() => syncEduMutation.mutate()} disabled={syncEduMutation.isPending} className="gap-2">
+            <Button variant="outline" size="sm" onClick={() => {
+              if (window.confirm('Preencher o curso TC apenas nos códigos EDU sem curso definido? Os demais cursos serão preservados.')) syncEduMutation.mutate();
+            }} disabled={syncEduMutation.isPending} className="gap-2">
               <RefreshCw size={14} className={syncEduMutation.isPending ? 'animate-spin' : ''} /> Vincular TC
             </Button>
           )}
@@ -205,6 +215,8 @@ export default function CodeManager({ course: lockedCourse }) {
         </div>
         {isLoading ? (
           <div className="p-6 space-y-3">{[1,2,3].map(i => <div key={i} className="h-14 bg-muted rounded-xl animate-pulse" />)}</div>
+        ) : isError ? (
+          <div role="alert" className="p-6 text-sm text-destructive">Não foi possível carregar os códigos. <button type="button" className="underline" onClick={() => refetch()}>Tentar novamente</button></div>
         ) : codes.length === 0 ? (
           <div className="p-10 text-center text-muted-foreground text-sm">
             Nenhum código gerado ainda. Crie o primeiro acima.

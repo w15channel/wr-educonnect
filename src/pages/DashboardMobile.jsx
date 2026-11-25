@@ -163,7 +163,6 @@ export default function DashboardMobile() {
   const watchedCount = progresses.filter(p => p.watched && visibleLessons.some((lesson) => lesson.id === p.lesson_id)).length;
   const progressPct = visibleLessons.length > 0 ? Math.round(watchedCount / visibleLessons.length * 100) : 0;
 
-  const expectedPrefix = { tcc: 'EDU-', psicanalise: 'PSI-', sexologia: 'SEX-', 'aconselhamento-familiar': 'FAM-' }[userCourse];
   const visibleRanking = useMemo(
     () =>
       buildParticipationRanking(
@@ -184,7 +183,7 @@ export default function DashboardMobile() {
           challengeResponses: allChallenges,
           dailyChallenges,
         },
-        { course: isTeacher ? null : userCourse || 'tcc', codePrefix: isTeacher ? null : expectedPrefix }
+        { course: isTeacher ? null : userCourse || 'tcc' }
       ),
     [
       accessCodes,
@@ -206,7 +205,6 @@ export default function DashboardMobile() {
       dailyChallenges,
       isTeacher,
       userCourse,
-      expectedPrefix,
     ]
   );
   const myRank = visibleRanking.findIndex(r => String(r.email || '').toLowerCase() === String(session?.email || '').toLowerCase()) + 1;

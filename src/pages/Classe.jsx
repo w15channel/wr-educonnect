@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useOutletContext, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
-import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
+import { filterByParentIds, filterCourseRecords, uniqueActiveEnrollments } from '@/lib/courseScope';
 import { MessageCircle, Crown, Star, Activity, Search, Phone, X, Users, Award } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
@@ -157,8 +157,9 @@ export default function Classe() {
   const [search, setSearch] = useState('');
   const [selectedStudent, setSelectedStudent] = useState(null);
   const [activeTab, setActiveTab] = useState('turma');
-  const { emails: courseEmails, course: routeCourse, codePrefix } = useCourseFilteredEmails();
+  const { course: routeCourse } = useCourseFilteredEmails(session);
   const activeCourse = routeCourse || session?.course || 'tcc';
+  useEffect(() => setSelectedStudent(null), [activeCourse, session?.email, isAdmin]);
   const { data: rankingPodcasts = [] } = useRankingPodcasts(isAdmin ? null : activeCourse);
   const { completions: moduleCompletions, byEmail: moduleTrophiesByEmail } = useModuleTrophies(isAdmin ? null : activeCourse);
 
@@ -245,11 +246,9 @@ export default function Classe() {
   const weekStartTime = new Date(`${weekStart}T00:00:00`).getTime();
   const weeklyTrophies = moduleCompletions.filter((item) => new Date(item.submitted_at || item.created_date).getTime() >= weekStartTime);
 
-  const courseEmailSet = courseEmails || new Set(
-    codes
-      .filter(c => c.course === activeCourse && c.student_email && (!codePrefix || (c.code || '').startsWith(codePrefix)))
-      .map(c => c.student_email)
-  );
+  const activeStudents = uniqueActiveEnrollments(codes, isAdmin ? null : activeCourse);
+  const classCodeForEmail = (email) => activeStudents.find((code) =>
+    String(code.student_email || '').trim().toLowerCase() === String(email || '').trim().toLowerCase());
 
   const participationRanking = buildParticipationRanking(
     codes,
@@ -269,7 +268,7 @@ export default function Classe() {
       challengeResponses,
       dailyChallenges,
     },
-    { course: isAdmin ? null : activeCourse, codePrefix: isAdmin ? null : codePrefix }
+    { course: isAdmin ? null : activeCourse }
   );
   const rankPosition = {};
   const participationsByEmail = {};
@@ -279,13 +278,6 @@ export default function Classe() {
   });
 
   const weeklyTopEmail = participationRanking[0]?.total > 0 ? participationRanking[0].email : null;
-
-  const activeStudents = codes.filter(c =>
-    c.is_active !== false &&
-    c.student_email &&
-    (isAdmin || !codePrefix || (c.code || '').startsWith(codePrefix)) &&
-    (isAdmin || !courseEmailSet || courseEmailSet.has(c.student_email))
-  ).filter((code, index, all) => !isAdmin || all.findIndex((item) => String(item.student_email || '').trim().toLowerCase() === String(code.student_email || '').trim().toLowerCase()) === index);
 
   const students = activeStudents.map(code => {
     const profile = profiles.find(p => p.student_email === code.student_email);
@@ -329,8 +321,8 @@ export default function Classe() {
                   <div>
                     <p className="text-xs font-bold text-yellow-600 uppercase tracking-wide">Conquistas da Semana</p>
                     <div className="flex flex-wrap gap-1.5 mt-1">
-                      {currentMonitors.sort((a, b) => a.rank_position - b.rank_position).map(m => { const code = codes.find((entry) => entry.student_email === m.student_email); const profile = profiles.find((entry) => entry.student_email === m.student_email); return <span key={m.id} className="text-xs font-semibold text-foreground bg-yellow-400/10 border border-yellow-400/20 px-2 py-0.5 rounded-full">{m.rank_position === 1 ? '🥇' : m.rank_position === 2 ? '🥈' : '🥉'} {resolveDisplayName({ email: m.student_email, code, profile })}</span>; })}
-                      {weeklyTrophies.map((item) => { const code = codes.find((entry) => entry.student_email === item.student_email); const profile = profiles.find((entry) => entry.student_email === item.student_email); return <span key={item.id} className="inline-flex items-center gap-1 text-xs font-semibold text-foreground bg-violet-400/10 border border-violet-400/20 px-2 py-0.5 rounded-full"><ModuleTrophies completions={[item]} compact /> {resolveDisplayName({ email: item.student_email, code, profile })} · Módulo {item.moduleNumber}</span>; })}
+                      {currentMonitors.sort((a, b) => a.rank_position - b.rank_position).map(m => { const code = classCodeForEmail(m.student_email); const profile = profiles.find((entry) => entry.student_email === m.student_email); return <span key={m.id} className="text-xs font-semibold text-foreground bg-yellow-400/10 border border-yellow-400/20 px-2 py-0.5 rounded-full">{m.rank_position === 1 ? '🥇' : m.rank_position === 2 ? '🥈' : '🥉'} {resolveDisplayName({ email: m.student_email, code, profile })}</span>; })}
+                      {weeklyTrophies.map((item) => { const code = classCodeForEmail(item.student_email); const profile = profiles.find((entry) => entry.student_email === item.student_email); return <span key={item.id} className="inline-flex items-center gap-1 text-xs font-semibold text-foreground bg-violet-400/10 border border-violet-400/20 px-2 py-0.5 rounded-full"><ModuleTrophies completions={[item]} compact /> {resolveDisplayName({ email: item.student_email, code, profile })} · Módulo {item.moduleNumber}</span>; })}
                     </div>
                   </div>
                 </div>
@@ -342,8 +334,8 @@ export default function Classe() {
                     <p className="text-xs font-bold text-emerald-600 uppercase tracking-wide">Líder em Participações</p>
                     <p className="text-sm font-bold text-foreground mt-0.5">
                       {(() => {
-                        const c = codes.find(c => c.student_email === weeklyTopEmail);
-                        const p = profiles.find(p => p.student_email === weeklyTopEmail);
+                        const c = classCodeForEmail(weeklyTopEmail);
+                        const p = profiles.find((profile) => String(profile.student_email || '').trim().toLowerCase() === String(weeklyTopEmail).trim().toLowerCase());
                         return resolveDisplayName({ email: weeklyTopEmail, code: c, profile: p });
                       })()}
                     </p>
@@ -410,7 +402,7 @@ export default function Classe() {
         </TabsContent>
       </Tabs>
 
-      {selectedStudent && (
+      {selectedStudent && activeStudents.some((code) => code.id === selectedStudent.code?.id) && (
         <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4" onClick={() => setSelectedStudent(null)}>
           <div className="w-full max-w-md max-h-[90vh] overflow-y-auto border border-white/15 rounded-3xl p-5 relative" style={{ backgroundColor: (selectedStudent?.profile?.avatar_color || selectedStudent?.code?.profile_avatar_color || '#0f172a') }} onClick={(e) => e.stopPropagation()}>
             <button type="button" onClick={() => setSelectedStudent(null)} className="absolute right-3 top-3 text-white/70 hover:text-white">

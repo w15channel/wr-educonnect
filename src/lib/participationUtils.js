@@ -11,12 +11,14 @@ import { isExamPassed } from '@/lib/autoCorrectionResponses';
 import { resolveDisplayNameFromMaps, buildProfileMap } from '@/lib/avatarUtils';
 import { resolveStudentIdentity } from '@/lib/studentIdentity';
 import { challengeResponseCourse } from '../../base44/shared/courseProgress.js';
+import { resolveEnrollmentProfileCourse } from '../../base44/shared/enrollmentProfile.js';
 
 const normEmail = (v = '') => String(v || '').trim().toLowerCase();
 
 export function workbookProgressCourse(lessonId) {
-  const chapterId = String(lessonId || '').split(':')[1] || '';
-  return ['psicanalise', 'sexologia', 'aconselhamento-familiar'].find((slug) => chapterId.startsWith(`${slug}-`)) || 'tcc';
+  const match = String(lessonId || '').match(/^apostila:(mod\d+|(?:psicanalise|sexologia|aconselhamento-familiar)-mod\d+):.+$/);
+  if (!match) return null;
+  return ['psicanalise', 'sexologia', 'aconselhamento-familiar'].find((slug) => match[1].startsWith(`${slug}-`)) || 'tcc';
 }
 
 const parseModNum = (value) => {
@@ -214,10 +216,24 @@ export function buildParticipationRanking(
   codes = [],
   profiles = [],
   activityData = {},
-  { course = 'tcc', moduleNumber = null, codePrefix = null } = {}
+  { course = 'tcc', moduleNumber = null } = {}
 ) {
   const profileMap = buildProfileMap(profiles);
   const seenEmails = new Set();
+  const codesByEmail = new Map();
+  const profilesByEmail = new Map();
+  for (const code of codes) {
+    const email = normEmail(code?.student_email);
+    if (!email) continue;
+    if (!codesByEmail.has(email)) codesByEmail.set(email, []);
+    codesByEmail.get(email).push(code);
+  }
+  for (const profile of profiles) {
+    const email = normEmail(profile?.student_email);
+    if (!email) continue;
+    if (!profilesByEmail.has(email)) profilesByEmail.set(email, []);
+    profilesByEmail.get(email).push(profile);
+  }
 
   const eligibleCodes = codes.filter((c) => {
     if (!c?.student_email || c.is_active === false) return false;
@@ -225,7 +241,6 @@ export function buildParticipationRanking(
       return false;
     }
     if (course && c.course !== course && !(course === 'tcc' && !c.course)) return false;
-    if (codePrefix && !(c.code || '').startsWith(codePrefix)) return false;
     const email = normEmail(c.student_email);
     if (seenEmails.has(email)) return false;
     seenEmails.add(email);
@@ -236,14 +251,32 @@ export function buildParticipationRanking(
     .map((c) => {
       const email = c.student_email;
       const stats = countStudentParticipations(email, activityData, { moduleNumber, course });
-      const profile = profiles.find(
-        (p) => normEmail(p.student_email) === normEmail(email) && (!course || !p.dashboard_course || p.dashboard_course === course)
-      );
-      const manualActive =
-        !moduleNumber &&
-        profile?.participacoes_manual_ativa === true &&
-        Number.isFinite(Number(profile?.participacoes_manual));
-      const total = manualActive ? Math.max(0, Math.round(Number(profile.participacoes_manual))) : stats.total;
+      const normalizedEmail = normEmail(email);
+      const studentCodes = codesByEmail.get(normalizedEmail) || [];
+      const studentProfiles = profilesByEmail.get(normalizedEmail) || [];
+      const activeCourses = new Set(studentCodes.filter((code) => code.is_active !== false
+        && !['admin', 'management', 'support', 'teacher'].includes(code.profile_category))
+        .map((code) => code.course || 'tcc'));
+      // Um ajuste de uma turma não pode substituir o ranking geral de uma
+      // pessoa com várias matrículas, nem migrar para outra turma.
+      const manualCourse = course || (activeCourses.size === 1 ? [...activeCourses][0] : null);
+      const scopedProfiles = manualCourse
+        ? studentProfiles.filter((item) => resolveEnrollmentProfileCourse(item, studentCodes) === manualCourse)
+        : [];
+      const profile = scopedProfiles.find((item) => item.code_id === c.id) || scopedProfiles[0]
+        || studentProfiles.find((item) => !item.dashboard_course && !item.code_id);
+      const validManual = (item) => item.participacoes_manual_ativa === true
+        && item.participacoes_manual !== null && item.participacoes_manual !== undefined
+        && item.participacoes_manual !== '' && Number.isFinite(Number(item.participacoes_manual));
+      const manualValues = new Set(scopedProfiles.filter(validManual)
+        .map((item) => Math.max(0, Math.round(Number(item.participacoes_manual)))));
+      const unresolvedManual = studentProfiles.some((item) => item.participacoes_manual_ativa === true
+        && (!validManual(item) || !resolveEnrollmentProfileCourse(item, studentCodes)));
+      const multiCourseGlobalManual = !course && activeCourses.size > 1
+        && studentProfiles.some((item) => item.participacoes_manual_ativa === true);
+      const manualAmbiguous = !moduleNumber && (manualValues.size > 1 || unresolvedManual || multiCourseGlobalManual);
+      const manualActive = !moduleNumber && manualValues.size === 1;
+      const total = manualActive ? [...manualValues][0] : stats.total;
       const displayName =
         resolveDisplayNameFromMaps(email, profileMap, codes) ||
         c.profile_name ||
@@ -262,6 +295,7 @@ export function buildParticipationRanking(
         count: total,
         calculatedTotal: stats.total,
         manualParticipationsActive: manualActive,
+        manualParticipationsAmbiguous: manualAmbiguous,
         stats,
         enrolledAt: c.created_date ? new Date(c.created_date).getTime() : Number.MAX_SAFE_INTEGER,
         avatarColor: identity.avatarColor,

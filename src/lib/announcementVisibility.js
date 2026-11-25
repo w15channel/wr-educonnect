@@ -14,7 +14,7 @@ export function isAnnouncementVisible(announcement, viewerEmail, isTeacher = fal
   return announcement.is_general === true || (announcement.course || 'tcc') === viewerCourse;
 }
 
-export async function loadVisibleAnnouncements(entity, { email, course = 'tcc', isAdmin = false, limit = 100 } = {}) {
+export async function loadVisibleAnnouncements(entity, { email = undefined, course = 'tcc', isAdmin = false, limit = 100 } = {}) {
   if (isAdmin) {
     const records = await entity.list('-created_date', limit);
     return records.filter((item) => isAnnouncementVisible(item, email, true, course));

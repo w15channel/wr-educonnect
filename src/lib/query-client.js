@@ -7,7 +7,8 @@ import { QueryClient } from '@tanstack/react-query';
  *   listas aparecendo vazias até o aluno sair e voltar).
  * - retry com espera progressiva: quando o servidor recusa por excesso de
  *   pedidos, a consulta tenta de novo sozinha em vez de exibir vazio.
- * - placeholderData: mantém o conteúdo anterior na tela enquanto atualiza.
+ * - Ao trocar a chave, não reutiliza dados de outra consulta como placeholder:
+ *   a chave pode representar outro curso, aluno ou conversa.
  */
 export const queryClientInstance = new QueryClient({
 	defaultOptions: {
@@ -17,7 +18,6 @@ export const queryClientInstance = new QueryClient({
 			gcTime: 15 * 60000,
 			retry: 3,
 			retryDelay: (attempt) => Math.min(800 * 2 ** attempt, 8000),
-			placeholderData: (previous) => previous,
 		},
 	},
 });

@@ -189,6 +189,7 @@ export default function Monitores() {
     ]
   );
   const topMonitors = ranking.slice(0, 3);
+  const rankingAmbiguous = ranking.some((entry) => entry.manualParticipationsAmbiguous);
 
   const currentMonitorEmails = new Set(currentMonitors.map(m => m.student_email));
   const canUseMonitorChat = isTeacher || currentMonitorEmails.has(session?.email);
@@ -203,7 +204,7 @@ export default function Monitores() {
   const getCodeByEmail = (email) => accessCodes.find(c => c.student_email === email);
 
   const handleDefineMonitors = async (forceReset = false) => {
-    if (defining || selectionLoading || selectionError) return;
+    if (defining || selectionLoading || selectionError || rankingAmbiguous) return;
     if (topMonitors.length === 0) {
       toast.error('Nenhum aluno encontrado no ranking.');
       return;
@@ -251,7 +252,7 @@ export default function Monitores() {
   };
 
   const handleReset = async () => {
-    if (defining || selectionLoading || selectionError) return;
+    if (defining || selectionLoading || selectionError || rankingAmbiguous) return;
     if (currentMonitors.length === 0) {
       await handleDefineMonitors(false);
       return;
@@ -360,12 +361,12 @@ export default function Monitores() {
         {isTeacher && (
           <div className="flex gap-2 flex-wrap">
             {currentMonitors.length > 0 && (
-              <Button variant="outline" onClick={handleReset} disabled={defining || selectionLoading || selectionError} className="gap-2">
+              <Button variant="outline" onClick={handleReset} disabled={defining || selectionLoading || selectionError || rankingAmbiguous} className="gap-2">
                 <RotateCcw size={14} className={defining ? 'animate-spin' : ''} />
                 Definir novo lote
               </Button>
             )}
-            <Button onClick={() => handleDefineMonitors(false)} disabled={defining || selectionLoading || selectionError} className="gap-2">
+            <Button onClick={() => handleDefineMonitors(false)} disabled={defining || selectionLoading || selectionError || rankingAmbiguous} className="gap-2">
               <UserPlus size={15} className={defining ? 'animate-pulse' : ''} />
               {defining ? 'Definindo...' : 'Definir Monitores'}
             </Button>
@@ -375,6 +376,7 @@ export default function Monitores() {
 
       {isTeacher && selectionLoading && <p role="status" className="text-sm text-muted-foreground">Carregando ranking e histórico de monitores...</p>}
       {isTeacher && selectionError && <p role="alert" className="text-sm text-destructive">Não foi possível carregar todos os dados para definir os monitores. <button type="button" className="underline" onClick={() => queryClient.invalidateQueries()}>Tentar novamente</button></p>}
+      {isTeacher && rankingAmbiguous && <p role="alert" className="text-sm text-destructive">Há ajustes manuais conflitantes ou sem atribuição segura ao ranking geral. Revise os perfis antes de definir monitores.</p>}
 
       {/* Critérios */}
       {isTeacher && (
