@@ -1,10 +1,13 @@
 // Voz "Dora" (pf_dora.bin) para o Kokoro-82M no navegador.
 //
 // O arquivo é um pool de 510 vetores de estilo de 256 dimensões (float32),
-// no mesmo formato dos .bin do kokoro.js. O vetor usado para uma fala é
-// escolhido pela posição derivada do número de tokens (mesma heurística do
-// kokoro.js: numTokens = clamp(len(ids) - 2, 0, 509)), o que dá leve
-// variação de timbre sem o usuário escolher nada.
+// indexado pelo NÚMERO DE TOKENS do bloco (não há mapeamento palavra→slot
+// em nenhuma implementação — pesquisa no item 4 do tts-pendencias.md).
+// A fórmula usada é a da biblioteca oficial kokoro-js (hexgrad/kokoro,
+// kokoro.js/src/kokoro.js): numTokens = clamp(len(ids) - 2, 0, 509) —
+// o README Python usa o equivalente voices[len(tokens)] (input com 2
+// pads, sem clamp — estoura em 510 tokens). Dá leve variação de timbre
+// sem o usuário escolher nada.
 
 export const STYLE_DIM = 256;
 export const VOICE_POOL_SLOTS = 510;
@@ -18,7 +21,7 @@ export function loadVoicePool(bytes) {
   return new Float32Array(bytes, 0, (VOICE_POOL_SLOTS * STYLE_DIM * 4) / 4);
 }
 
-/** Posição do slot de estilo para um dado número de tokens (heurística do kokoro.js). */
+/** Posição do slot de estilo para um dado número de tokens (fórmula oficial do kokoro-js, hexgrad/kokoro). */
 export function styleSlotForTokenCount(tokenCount) {
   return Math.min(Math.max(tokenCount - 2, 0), VOICE_POOL_SLOTS - 1);
 }

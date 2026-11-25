@@ -7,6 +7,7 @@ import { buildModuleChecklist, parseModuleNumber } from '@/lib/examChecklistRule
 import { isExamPassed } from '@/lib/autoCorrectionResponses';
 import { applyChecklistVerification } from '@/lib/verifiedChecklist';
 import { allocateWindowActivities } from '@/lib/checklistAllocation';
+import { filterCourseRecords } from '@/lib/courseScope';
 
 const MODULE_COUNT = 10;
 // O calendário define o módulo disponível; concluir atividades não antecipa datas.
@@ -22,36 +23,41 @@ export default function useModuleChecklist({ course = 'tcc', session, includeOfe
   const queryClient = useQueryClient();
 
   const { data: progresses = [], isLoading: l2, error: progressError } = useStudentRecords('LessonProgress', session);
-  const { data: tasks = [], isLoading: l3 } = useQuery({
+  const { data: tasks = [], isLoading: l3, error: tasksError } = useQuery({
     queryKey: ['checklist-tasks', course],
-    queryFn: () => base44.entities.Task.filter({ course }, '-created_date', 300),
+    queryFn: () => filterCourseRecords(base44.entities.Task, course, {}, '-created_date', 300),
   });
   const { data: submissions = [], isLoading: l4, error: submissionError } = useStudentRecords('TaskSubmission', session);
   // Debates antigos foram gravados sem o campo "space" — buscamos tudo do curso
   // e filtramos aqui para reconhecer também as participações já existentes.
-  const { data: allPosts = [], isLoading: l5 } = useQuery({
+  const { data: allPosts = [], isLoading: l5, error: postsError } = useQuery({
     queryKey: ['checklist-debates', course],
-    queryFn: () => base44.entities.ForumPost.filter({ course }, '-created_date', 1000),
+    queryFn: () => filterCourseRecords(base44.entities.ForumPost, course, {}, '-created_date', 1000),
   });
-  const { data: allReplies = [], isLoading: l6 } = useQuery({
+  const { data: allReplies = [], isLoading: l6, error: repliesError } = useQuery({
     queryKey: ['checklist-debate-replies'],
     queryFn: () => base44.entities.ForumReply.list('-created_date', 2000),
   });
   const debatePosts = useMemo(() => allPosts.filter((p) => p.space !== 'forum'), [allPosts]);
   // A área da resposta pode estar ausente em registros antigos; o post pai define se ela pertence aos debates.
   const debateReplies = allReplies;
-  const { data: pairings = [], isLoading: l7 } = useQuery({
+  const { data: pairings = [], isLoading: l7, error: pairingsError } = useQuery({
     queryKey: ['checklist-pairings', email],
     queryFn: () => base44.entities.TherapistPairing.list('-pairing_date', 1000),
     enabled: !!email,
   });
   // Busca por todas as identidades do aluno (email e código), em qualquer grafia.
-  const { data: challengeResponses = [], isLoading: l8 } = useStudentRecords('DailyChallengeResponse', session, includeOfensiva);
-  const { data: exams = [], isLoading: l9 } = useQuery({
-    queryKey: ['checklist-exams', course],
-    queryFn: () => base44.entities.Exam.filter({ course }, '-created_date', 300),
+  const { data: challengeResponses = [], isLoading: l8, error: responsesError } = useStudentRecords('DailyChallengeResponse', session, includeOfensiva);
+  const { data: dailyChallenges = [], isLoading: l11, error: challengesError } = useQuery({
+    queryKey: ['checklist-daily-challenges', course],
+    queryFn: () => filterCourseRecords(base44.entities.DailyChallenge, course, {}, '-created_date', 2000),
+    enabled: includeOfensiva,
   });
-  const { data: examSubmissions = [], isLoading: l10 } = useStudentRecords('ExamSubmission', session);
+  const { data: exams = [], isLoading: l9, error: examsError } = useQuery({
+    queryKey: ['checklist-exams', course],
+    queryFn: () => filterCourseRecords(base44.entities.Exam, course, {}, '-created_date', 300),
+  });
+  const { data: examSubmissions = [], isLoading: l10, error: examSubmissionsError } = useStudentRecords('ExamSubmission', session);
   const { data: verification = null } = useQuery({
     queryKey: ['checklist-verification', session?.codeId, email, course],
     queryFn: async () => {
@@ -62,7 +68,8 @@ export default function useModuleChecklist({ course = 'tcc', session, includeOfe
     staleTime: 30000,
     refetchInterval: 60000,
   });
-  const verified = verification?.rules_version === 1 ? verification : null;
+  // Auditorias anteriores não diferenciavam a apostila de cada curso.
+  const verified = verification?.rules_version === 2 ? verification : null;
   useEffect(() => {
     if (!verification?.verified_at) return;
     queryClient.invalidateQueries({ predicate: query => {
@@ -72,7 +79,9 @@ export default function useModuleChecklist({ course = 'tcc', session, includeOfe
   }, [verification?.verified_at, queryClient]);
   const moduleUnlocks = access.unlocks;
 
-  const isLoading = l2 || l3 || l4 || l5 || l6 || l7 || l8 || l9 || l10 || access.isLoading;
+  const isLoading = l2 || l3 || l4 || l5 || l6 || l7 || l8 || l9 || l10 || l11 || access.isLoading;
+  const error = progressError || tasksError || submissionError || postsError || repliesError || pairingsError
+    || responsesError || challengesError || examsError || examSubmissionsError || access.error;
 
   // Data em que cada módulo foi liberado para o aluno — usada para que
   // debates, terapeuta da semana, ofensiva contem apenas o que
@@ -91,7 +100,7 @@ export default function useModuleChecklist({ course = 'tcc', session, includeOfe
 
   const modules = useMemo(() => {
     const { result: allocation, otherPosts } = allocateWindowActivities({
-      moduleCount: MODULE_COUNT, identities, unlockDateByModule, debatePosts, debateReplies, challengeResponses, course,
+      moduleCount: MODULE_COUNT, identities, unlockDateByModule, debatePosts, debateReplies, challengeResponses, dailyChallenges, course,
     });
     return Array.from({ length: MODULE_COUNT }, (_, index) => {
       const moduleNumber = index + 1;
@@ -99,6 +108,7 @@ export default function useModuleChecklist({ course = 'tcc', session, includeOfe
       const checklist = buildModuleChecklist({
         moduleNumber,
         email,
+        course,
         progresses: progresses.map((p) => ({ ...p, student_email: email })),
         tasks,
         submissions,
@@ -124,7 +134,7 @@ export default function useModuleChecklist({ course = 'tcc', session, includeOfe
       const examDone = moduleExams.length > 0 && (moduleExams.every((exam) => submittedExamIds.has(exam.id)) || (sameExams && confirmed?.examDone === true));
       return { moduleNumber, ...reconciled, examDone, exams: moduleExams };
     });
-  }, [email, identities, course, progresses, tasks, submissions, debatePosts, debateReplies, pairings, challengeResponses, exams, submittedExamIds, unlockDateByModule, verified, includeOfensiva]);
+  }, [email, identities, course, progresses, tasks, submissions, debatePosts, debateReplies, pairings, challengeResponses, dailyChallenges, exams, submittedExamIds, unlockDateByModule, verified, includeOfensiva]);
 
   // Conteúdo liberado pelo calendário não equivale a acesso antecipado à
   // trilha. O checklist N só abre depois da entrega da prova N-1.
@@ -149,5 +159,5 @@ export default function useModuleChecklist({ course = 'tcc', session, includeOfe
     return access.moduleUnlocked[Number(moduleNumber) - 1] === true && !!found?.complete;
   };
 
-  return { modules, currentModule, isModuleUnlockedForExam, isLoading, error: progressError || submissionError || access.error, availableModules: access.availableModules, checklistAvailableModules };
+  return { modules, currentModule, isModuleUnlockedForExam, isLoading, error, availableModules: access.availableModules, checklistAvailableModules };
 }

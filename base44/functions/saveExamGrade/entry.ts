@@ -1,5 +1,6 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
 import { examScoreNote } from '../../shared/scoreMessages.ts';
+import { refreshScopedScoreCache } from '../../shared/scoreCache.js';
 
 Deno.serve(async (req) => {
   try {
@@ -49,10 +50,11 @@ Deno.serve(async (req) => {
       category: 'exam',
       ref_id: `exam:${exam_id}`,
       ref_title: exam.title,
+      course: exam.course || 'tcc',
       score: 50,
       max_score: 50,
       verified: true,
-      notes: feedback || examScoreNote(exam_id, grade),
+      notes: feedback || matchingScore?.notes || examScoreNote(exam_id, grade),
     };
 
     if (matchingScore) {
@@ -61,12 +63,13 @@ Deno.serve(async (req) => {
       await base44.asServiceRole.entities.ScoreItem.create(scoreData);
     }
 
-    await base44.functions.invoke('populateScoreCache', { student_email });
+    const cache = await refreshScopedScoreCache(base44.asServiceRole.functions, student_email, exam.course || 'tcc');
 
     return Response.json({
       success: true,
-      message: 'Correção salva e pontuação atualizada',
+      message: cache.cache_synchronized ? 'Correção salva e pontuação atualizada' : 'Correção salva; cache pendente de conferência',
       score: scoreData.score,
+      ...cache,
     });
   } catch (error) {
     return Response.json({ error: error.message }, { status: 500 });

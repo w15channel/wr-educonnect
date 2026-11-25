@@ -6,18 +6,9 @@ import { ChevronLeft, CheckCircle, Loader2, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 
-import { MOD1 } from '@/lib/apostila/mod1';
-import { MOD2 } from '@/lib/apostila/mod2';
-import { MOD3 } from '@/lib/apostila/mod3';
-import { MOD4 } from '@/lib/apostila/mod4';
-import { MOD5 } from '@/lib/apostila/mod5';
-import { MOD6 } from '@/lib/apostila/mod6';
-import { MOD7 } from '@/lib/apostila/mod7';
-import { MOD8 } from '@/lib/apostila/mod8';
-import { MOD9 } from '@/lib/apostila/mod9';
-import { MOD10 } from '@/lib/apostila/mod10';
-
-export const ANNUAL_MODULES = [MOD1, MOD2, MOD3, MOD4, MOD5, MOD6, MOD7, MOD8, MOD9, MOD10];
+import useCourseWorkbook from '@/hooks/useCourseWorkbook';
+import { PORTAL_COURSES } from '@/components/courses/portalCourses';
+import { parseModuleNumber } from '@/lib/examChecklistRules';
 
 function moduleContent(module) {
   return module.lessons
@@ -57,8 +48,8 @@ function normalizeQuestions(questions) {
   });
 }
 
-async function generateQuestions(module) {
-  const prompt = `Você é professor especialista em terapia comportamental. Crie EXATAMENTE 10 questões de prova exclusivamente com base no conteúdo do ${module.title} abaixo.
+async function generateQuestions(module, courseTitle) {
+  const prompt = `Você é professor especialista em ${courseTitle}. Crie EXATAMENTE 10 questões de prova exclusivamente com base no conteúdo do ${module.title} abaixo.
 
 REGRAS OBRIGATÓRIAS:
 1. As 5 primeiras questões devem ser de múltipla escolha, com exatamente 4 alternativas (A, B, C, D) e uma única resposta correta.
@@ -98,29 +89,33 @@ ${moduleContent(module)}`;
 
 export default function AnnualExamGenerator({ onBack, course, exams = [], templateExam }) {
   const queryClient = useQueryClient();
+  const activeCourse = course || 'tcc';
+  const courseTitle = PORTAL_COURSES.find((item) => item.id === activeCourse)?.title || 'curso selecionado';
+  const { chapters: modules, isLoading: loadingWorkbook, error: workbookError, refetch: reloadWorkbook } = useCourseWorkbook(activeCourse);
   const [completed, setCompleted] = useState([]);
   const [current, setCurrent] = useState(null);
   const missingModules = useMemo(
-    () => ANNUAL_MODULES.slice(1).filter((module) => !exams.some(
-      (exam) => exam.course === course && exam.module_ref === module.id,
+    () => modules.slice(1).filter((module, index) => !completed.includes(module.id) && !exams.some(
+      (exam) => (exam.course || 'tcc') === activeCourse && parseModuleNumber(exam.module_ref) === index + 2,
     )),
-    [course, exams],
+    [activeCourse, exams, modules, completed],
   );
 
   const generateMutation = useMutation({
     mutationFn: async () => {
+      if (loadingWorkbook || workbookError) throw new Error('A apostila do curso ainda não foi carregada.');
       const created = [];
       for (const module of missingModules) {
         setCurrent(module.id);
-        const questions = await generateQuestions(module);
-        const moduleNumber = ANNUAL_MODULES.indexOf(module) + 1;
-        const suffix = module.title.replace(/^Módulo \d+ —\s*/, '');
+        const questions = await generateQuestions(module, courseTitle);
+        const moduleNumber = modules.indexOf(module) + 1;
+        const suffix = /^Módulo \d+$/.test(module.title) ? (module.subtitle || module.title) : module.title.replace(/^Módulo \d+ —\s*/, '');
         await adminApi.create('Exam', {
           title: `Prova ${moduleNumber} — ${suffix}`,
           description: templateExam?.description
             || `Avaliação do Módulo ${moduleNumber}. Responda às 10 questões com atenção.`,
           max_grade: 40,
-          course: course || 'tcc',
+          course: activeCourse,
           quiz_questions: questions,
           module_ref: module.id,
           generated_by_ai: true,
@@ -136,7 +131,7 @@ export default function AnnualExamGenerator({ onBack, course, exams = [], templa
       toast.success(`${created.length} prova${created.length === 1 ? '' : 's'} criada${created.length === 1 ? '' : 's'} com sucesso.`);
     },
     onError: (error) => toast.error(error.message || 'Não foi possível gerar as provas.'),
-    onSettled: () => setCurrent(null),
+    onSettled: () => { setCurrent(null); queryClient.invalidateQueries({ queryKey: ['exams', activeCourse] }); },
   });
 
   return (
@@ -156,8 +151,10 @@ export default function AnnualExamGenerator({ onBack, course, exams = [], templa
           Cada prova será criada com conteúdo exclusivo do seu módulo e publicada para os alunos.
           {templateExam ? ' O formato e as instruções da Prova 1 serão usados como referência.' : ''}
         </p>
+        {loadingWorkbook && <p role="status" className="text-sm text-muted-foreground">Carregando a apostila do curso...</p>}
+        {workbookError && <p role="alert" className="text-sm text-destructive">Não foi possível carregar a apostila. <button type="button" className="underline" onClick={() => reloadWorkbook()}>Tentar novamente</button></p>}
         <div className="space-y-2">
-          {ANNUAL_MODULES.slice(1).map((module) => {
+          {!loadingWorkbook && !workbookError && modules.slice(1).map((module) => {
             const done = !missingModules.includes(module) || completed.includes(module.id);
             return (
               <div key={module.id} className="flex items-center gap-2 text-sm">
@@ -168,12 +165,12 @@ export default function AnnualExamGenerator({ onBack, course, exams = [], templa
             );
           })}
         </div>
-        {missingModules.length === 0 ? (
+        {!loadingWorkbook && !workbookError && missingModules.length === 0 ? (
           <p className="text-sm font-bold text-emerald-600">As provas dos módulos 2 a 10 já estão cadastradas.</p>
         ) : (
           <Button
             className="w-full gap-2 font-black"
-            disabled={generateMutation.isPending}
+            disabled={generateMutation.isPending || loadingWorkbook || !!workbookError || missingModules.length === 0}
             onClick={() => generateMutation.mutate()}
           >
             {generateMutation.isPending ? <Loader2 size={16} className="animate-spin" /> : <Sparkles size={16} />}

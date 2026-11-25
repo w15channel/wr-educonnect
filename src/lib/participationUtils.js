@@ -10,8 +10,14 @@
 import { isExamPassed } from '@/lib/autoCorrectionResponses';
 import { resolveDisplayNameFromMaps, buildProfileMap } from '@/lib/avatarUtils';
 import { resolveStudentIdentity } from '@/lib/studentIdentity';
+import { challengeResponseCourse } from '../../base44/shared/courseProgress.js';
 
 const normEmail = (v = '') => String(v || '').trim().toLowerCase();
+
+export function workbookProgressCourse(lessonId) {
+  const chapterId = String(lessonId || '').split(':')[1] || '';
+  return ['psicanalise', 'sexologia', 'aconselhamento-familiar'].find((slug) => chapterId.startsWith(`${slug}-`)) || 'tcc';
+}
 
 const parseModNum = (value) => {
   if (value === null || value === undefined || value === '') return null;
@@ -27,6 +33,7 @@ export function countStudentParticipations(
   studentEmail,
   {
     lessons = [],
+    podcasts = [],
     lessonProgresses = [],
     tasks = [],
     taskSubmissions = [],
@@ -57,6 +64,7 @@ export function countStudentParticipations(
 
   const modFilter = moduleNumber ? Number(moduleNumber) : null;
   const lessonById = new Map(lessons.map((l) => [l.id, l]));
+  const podcastById = new Map(podcasts.map((item) => [item.id, item]));
   const taskById = new Map(tasks.map((t) => [t.id, t]));
   const examById = new Map(exams.map((e) => [e.id, e]));
   const challengeById = new Map(dailyChallenges.map((c) => [c.id, c]));
@@ -70,19 +78,23 @@ export function countStudentParticipations(
     if (!lid || lid.startsWith('checklist:')) return;
 
     if (lid.startsWith('apostila:')) {
+      if (course && workbookProgressCourse(lid) !== course) return;
       const mod = parseModNum(lid);
       if (modFilter && mod !== modFilter) return;
       watchedLessonKeys.add(lid);
       return;
     }
     if (lid.startsWith('podcast:')) {
-      if (modFilter) return; // podcasts entram no total geral se o episódio não estiver carregado aqui
+      const podcast = podcastById.get(lid.slice('podcast:'.length));
+      if ((course || podcasts.length > 0) && !podcast) return;
+      if (course && (podcast?.course || 'tcc') !== course) return;
+      if (modFilter) return;
       watchedLessonKeys.add(lid);
       return;
     }
     const lesson = lessonById.get(lid);
-    if (lessons.length > 0 && !lesson) return;
-    if (course && lesson?.course && lesson.course !== course) return;
+    if ((course || lessons.length > 0) && !lesson) return;
+    if (course && (lesson?.course || 'tcc') !== course) return;
     if (modFilter && parseModNum(lesson?.module_number) !== modFilter) return;
     watchedLessonKeys.add(lid);
   });
@@ -92,8 +104,8 @@ export function countStudentParticipations(
   taskSubmissions.forEach((sub) => {
     if (normEmail(sub?.student_email) !== email || !sub?.task_id) return;
     const task = taskById.get(sub.task_id);
-    if (tasks.length > 0 && !task) return;
-    if (course && (sub.course || task?.course) && (sub.course || task?.course) !== course) return;
+    if ((course || tasks.length > 0) && !task) return;
+    if (course && (task?.course || 'tcc') !== course) return;
     if (modFilter && parseModNum(task?.module_number) !== modFilter) return;
     submittedTaskIds.add(sub.task_id);
   });
@@ -104,8 +116,8 @@ export function countStudentParticipations(
     if (normEmail(sub?.student_email) !== email || !sub?.exam_id) return;
     if (!isExamPassed(sub)) return;
     const exam = examById.get(sub.exam_id);
-    if (exams.length > 0 && !exam) return;
-    if (course && (sub.course || exam?.course) && (sub.course || exam?.course) !== course) return;
+    if ((course || exams.length > 0) && !exam) return;
+    if (course && (exam?.course || 'tcc') !== course) return;
     if (modFilter && parseModNum(exam?.module_ref) !== modFilter) return;
     passedExamIds.add(sub.exam_id);
   });
@@ -116,7 +128,7 @@ export function countStudentParticipations(
     const ownPostIds = new Set();
     forumPosts.forEach((p) => {
       if (normEmail(p?.author_email) !== email || p?.author_role === 'teacher') return;
-      if (course && p.course && p.course !== course) return;
+      if (course && (p.course || 'tcc') !== course) return;
       if (p?.id && !ownPostIds.has(p.id)) {
         ownPostIds.add(p.id);
         forumCount += 1;
@@ -126,8 +138,9 @@ export function countStudentParticipations(
     forumReplies.forEach((r) => {
       if (normEmail(r?.author_email) !== email || r?.author_role === 'teacher') return;
       const parent = postById.get(r.post_id);
+      if ((course || forumPosts.length > 0) && !parent) return;
       if (parent && normEmail(parent.author_email) === email) return;
-      if (course && (r.course || parent?.course) && (r.course || parent?.course) !== course) return;
+      if (course && (parent?.course || 'tcc') !== course) return;
       if (r?.id && !ownReplyIds.has(r.id)) {
         ownReplyIds.add(r.id);
         forumCount += 1;
@@ -139,7 +152,7 @@ export function countStudentParticipations(
   let mentorshipCount = 0;
   mentorships.forEach((m) => {
     if (m?.status === 'cancelada') return;
-    if (course && m.course && m.course !== course) return;
+    if (course && m.is_general !== true && (m.course || 'tcc') !== course) return;
     if (modFilter && parseModNum(m.module_number) !== modFilter) return;
     const participants = (m?.participant_emails || []).map(normEmail);
     if (participants.includes(email)) mentorshipCount += 1;
@@ -157,7 +170,7 @@ export function countStudentParticipations(
   const ofensivaKeys = new Set();
   challengeResponses.forEach((r) => {
     if (normEmail(r?.student_email) !== email) return;
-    if (course && r.course && r.course !== course) return;
+    if (course && challengeResponseCourse(r, challengeById) !== course) return;
     const answered = Number(r?.questions_answered) || (Array.isArray(r?.answers) ? r.answers.length : 0);
     if (answered <= 0) return;
     if (modFilter) {
@@ -224,7 +237,7 @@ export function buildParticipationRanking(
       const email = c.student_email;
       const stats = countStudentParticipations(email, activityData, { moduleNumber, course });
       const profile = profiles.find(
-        (p) => normEmail(p.student_email) === normEmail(email) && (!p.dashboard_course || p.dashboard_course === course)
+        (p) => normEmail(p.student_email) === normEmail(email) && (!course || !p.dashboard_course || p.dashboard_course === course)
       );
       const manualActive =
         !moduleNumber &&

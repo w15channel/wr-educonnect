@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useOutletContext, useLocation, useNavigate } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
 import { adminApi } from '@/lib/adminApi';
 import {
   ClipboardList, CheckCircle, Plus, Pencil, Trash2, Play, Send, GraduationCap, FileText, ChevronDown, ChevronUp,
@@ -32,7 +33,8 @@ const EMPTY_FORM = { title: '', description: '', type: 'upload', deadline: '', m
 function useScopedPrefix() {
   const location = useLocation();
   const parts = location.pathname.split('/').filter(Boolean);
-  if ((parts[0] === 'student' || parts[0] === 'adm') && parts[1]) return `/${parts[0]}/${parts[1]}`;
+  if (parts[0] === 'degree') return '/degree/student';
+  if (parts[0] === 'student' || parts[0] === 'adm') return `/${parts[0]}`;
   return '';
 }
 
@@ -133,12 +135,16 @@ function SubmittedView({ submission, onSaveEdit, isSaving }) {
 
 export default function Tasks({ mode = 'tasks' }) {
   const { user: session } = useOutletContext();
+  const userCourse = session?.course || 'tcc';
+  return <CourseTasks key={`${userCourse}:${mode}`} session={session} userCourse={userCourse} mode={mode} />;
+}
+
+function CourseTasks({ session, userCourse, mode }) {
   const user = session;
   const isTeacher = session?.role === 'admin';
   const prefix = useScopedPrefix();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
-  const userCourse = session?.course || 'tcc';
 
   const [expandedId, setExpandedId] = useState(null);
   const [commentInputs, setCommentInputs] = useState({});
@@ -153,29 +159,31 @@ export default function Tasks({ mode = 'tasks' }) {
 
   const { data: tasks = [] } = useQuery({
     queryKey: ['tasks', userCourse],
-    queryFn: () => base44.entities.Task.filter({ course: userCourse }, '-created_date', 300),
+    queryFn: () => filterCourseRecords(base44.entities.Task, userCourse, {}, '-created_date', 300),
   });
 
   const { data: ownSubmissions = [], isLoading: loadingSubmissions, error: submissionsError, refetch: reloadSubmissions } = useStudentRecords('TaskSubmission', user, !isTeacher);
   const { data: adminSubmissions = [] } = useQuery({
-    queryKey: ['submissions-mine', 'all'],
-    queryFn: () => base44.entities.TaskSubmission.list('-created_date', 3000),
-    enabled: isTeacher,
+    queryKey: ['submissions-mine', 'admin', userCourse, tasks.map((task) => task.id)],
+    queryFn: () => filterByParentIds(base44.entities.TaskSubmission, 'task_id', tasks.map((task) => task.id), {}, '-created_date', 3000),
+    enabled: isTeacher && tasks.length > 0,
   });
-  const submissions = isTeacher ? adminSubmissions : ownSubmissions;
+  const taskIds = new Set(tasks.map((task) => task.id));
+  const submissions = (isTeacher ? adminSubmissions : ownSubmissions).filter((submission) => taskIds.has(submission.task_id));
 
   useEffect(() => {
     const hasPending = submissions.some((s) => s.status !== 'graded' || !s.feedback);
     if (!hasPending) return;
     base44.functions.invoke('saveStudentRecord', {
       action: 'autoCorrectPending',
+      course: userCourse,
       student_email: isTeacher ? undefined : (user?.email || user?.code || ''),
       student_identifiers: isTeacher ? undefined : [user?.email, user?.code].filter(Boolean),
     }).then(() => {
       queryClient.invalidateQueries({ queryKey: ['submissions-mine'] });
       queryClient.invalidateQueries({ queryKey: ['student-learning-records', 'TaskSubmission'] });
     }).catch(() => null);
-  }, [submissions.length, isTeacher, user?.email, user?.code, queryClient]);
+  }, [submissions.length, isTeacher, user?.email, user?.code, userCourse, queryClient]);
 
   const submissionByTaskId = {};
   submissions.forEach(s => { if (!submissionByTaskId[s.task_id]) submissionByTaskId[s.task_id] = s; });

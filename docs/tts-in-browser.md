@@ -3,7 +3,7 @@
 A leitura da Apostila ganhou uma terceira origem de áudio: **a nossa voz
 rodando no próprio navegador do aluno** (modelo Kokoro-82M via
 onnxruntime-web/WASM). É opcional e ativada por um download único de
-~162 MB feito pelo próprio aluno no leitor da apostila
+~176 MB feito pelo próprio aluno no leitor da apostila
 (botão "Nossa voz no dispositivo").
 
 ## Ordem de geração de um bloco de áudio
@@ -35,14 +35,44 @@ src/lib/tts/
   vocab.js        mapa símbolo → id (114 entradas, gerado do vocab do modelo)
   assets.js       manifesto dos assets + base de URL (arquivos versionados)
   modelParts.js   tensors de handoff A→B→C do modelo dividido
-  idbStore.js     cache de blobs no IndexedDB (wr-tts-assets)
+  idbStore.js     cache de blobs no IndexedDB (wr-tts-assets) — main e worker
   voice.js        pool de estilo da voz (510×256 f32) — SEMPRE como view
   engine.js       sessões ORT-web (WASM) + cadeia A→B→C + synthesizeChunk
+                  (loadOrt aceita o kernel do IDB via env.wasm.wasmBinary)
+  ttsCore.js      motores + pipeline de geração (roda na main OU no worker)
+  ttsWorker.js    Web Worker (módulo): protocolo warm/generate, síntese off-main
   wav.js          encoder WAV PCM16 24 kHz mono
-  localTts.js     orquestrador: download (com progresso) + síntese
+  localTts.js     orquestrador: download (com progresso) + síntese (worker-first)
 src/components/apostila/LocalVoiceButton.jsx
                   botão do leitor (baixar / disponibilidade / progresso)
 ```
+
+### Síntese no Web Worker (UI não trava)
+
+`generateWithLocalTts` delega a geração a um **Web Worker dedicado**
+(`ttsWorker.js`, criado como `new Worker(new URL('./ttsWorker.js',
+import.meta.url), {type:'module'})` — o Vite o bundla em chunk separado).
+O worker lê os assets no IndexedDB (o mesmo banco da main — o
+`idbStore` funciona nos dois contextos via `globalThis.indexedDB`), cria
+os motores na **sua** memória e roda a cadeia A→B→C fora da main: os
+~14 s de processamento de um trecho de 5 s não travam mais o leitor.
+
+- **Protocolo** (mensagens com `id` de correlação): `{type:'warm',id}` →
+  `{type:'ready',id}` ou `{type:'error',id,message}`;
+  `{type:'generate',id,text,speed}` → `{type:'samples',id,samples}`.
+  Gerações são **seriais** (uma por vez) — a fila do leitor já é sequencial.
+- As amostras (Float32Array) voltam com **transfer list** (zero-copy); o
+  WAV é codificado na main. O estado da sessão continua sendo o da main
+  (`ttsReady`/`ttsPreparing`); "preparando" agora significa "o worker
+  está criando os motores".
+- **Fallback transparente**: browser sem module Worker, worker que morre
+  (Out of Memory) ou erro no worker → a geração cai na main thread (mesmo
+  `ttsCore`), sem interromper a sessão. Após qualquer falha do worker a
+  sessão fica **só-main** (o worker não é recriado — recriar pagaria de
+  novo ~170 MB de modelos duplicados).
+- **Vite**: `worker.format: 'es'` em `vite.config.js` — o worker faz
+  code-splitting (import dinâmico do ORT/espeak) e o formato IIFE
+  (padrão) não o suporta.
 
 ### O modelo dividido (A→B→C)
 
@@ -82,7 +112,7 @@ preservando tipo e dimensões exatos.
 | Modelo `kokoro-partA/B/C.onnx` (163 MB em 3 arquivos) | `public/tts-assets` (versionado) → IndexedDB (download do aluno) | IDB |
 | Voz `pf_dora.bin` (0,5 MB) | `public/tts-assets` → IndexedDB | IDB |
 | eSpeak (wasm + manifest + data, ~5,9 MB) | `public/tts-assets` → IndexedDB | IDB |
-| ORT `ort-wasm-simd-threaded.*` (~14,9 MB) | `public/tts-assets`, buscado pelo próprio ORT | cache HTTP do navegador |
+| ORT `ort-wasm-simd-threaded.wasm` (kernel, ~14,8 MB) | `public/tts-assets` → IndexedDB; entregue ao ORT via `env.wasm.wasmBinary` | IDB (1ª síntese offline) |
 
 Base de URL: `raw.githubusercontent.com/w15channel/wr-educonnect/<commit>/
 public/tts-assets`, com o **commit pinado em `assets.js`
@@ -152,31 +182,39 @@ o leitor.
   Validação auditiva (speed do modelo vs playbackRate) ainda por fazer em
   browser real; se soar pior, o fallback é forçar `rate` sempre por
   playbackRate.
-- **Pool de estilo**: o índice do estilo é `clamp(tokens−2, 0, 509)`, a
-  mesma heurística do kokoro.js (slot "genérico"); não há mapeamento
-  palavra→slot específico.
+- **Pool de estilo**: os 510 vetores são indexados pelo **número de
+  tokens** do bloco — a fórmula `clamp(tokens−2, 0, 509)` é a da
+  biblioteca oficial kokoro-js (hexgrad/kokoro); o README Python usa o
+  equivalente `voices[len(tokens)]` (input com 2 pads; sem clamp, estoura
+  em 510). **Não existe mapeamento palavra→slot** em nenhuma
+  implementação (pesquisa registrada no item 4 do
+  `tts-pendencias.md` — concluída); a variação de timbre entre frases é
+  propriedade do próprio pool (estilos da Dora), não acidental.
 - **Leitura de bytes f32**: `loadVoicePool` (e qualquer consumer de
   binário f32) deve usar `new Float32Array(buf, byteOffset, n)` (view),
   nunca `new Float32Array(Uint8Array)` — a cópia element-wise corrompe os
   dados (foi a causa raiz dos NaN do patch anterior do modelo).
-- **Tamanho**: 162 MB é pesado; por isso o download é explícito, com
+- **Tamanho**: 176 MB é pesado; por isso o download é explícito, com
   barra de progresso, e o app segue funcionando sem ele.
 - **3 sessões**: a cadeia A→B→C cria 3 sessões ORT (~10 s no total, em
   vez de ~4 s para uma). Esse custo é pago **logo após o download** (os
-  motores são aquecidos em segundo plano), de modo que a primeira leitura
-  já sai sem espera extra.
+  motores são aquecidos em segundo plano **dentro do Web Worker** — a UI
+  nem percebe), de modo que a primeira leitura já sai sem espera extra.
 - **Download**: 2 arquivos em paralelo, com novas tentativas em falhas
   transitórias (rede, 5xx, 408, 429) e em download **travado** (sem
   nenhum byte por 60 s a tentativa é abortada e repetida) — 4xx
   determinísticos (404/403) falham na hora. Arquivos já no IndexedDB são
   pulados. Em falha, o estado volta para "idle" (o botão recua para
   "Baixar" — nunca fica travado em "Baixando… X%").
-- **Runtime ORT fica na rede**: os kernels `ort-wasm-simd-threaded.*`
-  (~14,9 MB) **não** vão para o IndexedDB — o ORT os busca de `ASSET_BASE`
-  na primeira síntese e o cache HTTP do navegador os mantém. Ou seja: a
-  voz local funciona offline **após a primeira síntese** (os assets do
-  modelo já estão no dispositivo); sem rede desde o zero, a primeira
-  síntese local falha e o leitor cai na voz nativa.
+- **Runtime ORT offline**: o kernel `ort-wasm-simd-threaded.wasm`
+  (~14,8 MB) agora **vai para o IndexedDB** junto com os assets e é
+  entregue ao ORT via `env.wasm.wasmBinary` (o glue do ORT usa o binário
+  direto, sem fetch). Ou seja: após o download a voz local funciona
+  **100% offline, desde a primeira síntese**. Migração: download anterior
+  a essa versão (sem o kernel no IDB) segue no caminho antigo — o ORT
+  busca o kernel de `ASSET_BASE` (cache HTTP) — e a voz continua
+  funcionando; o kernel só entra no IDB num re-download. (O `.mjs` do ORT
+  é bundlado pelo Vite, não precisa de rede.)
 - **Asset corrompido é ignorado limpo**: a inicialização dos motores
   confere o tamanho exato de cada asset no IndexedDB; asset truncado
   (download antigo interrompido) não vira erro criptográfico do ORT — a
@@ -184,8 +222,10 @@ o leitor.
   download re-baixa o arquivo com tamanho errado.
 - **Nem todo navegador dá conta**: é WASM single-thread
   (~3 s para criar cada sessão + ~14 s por trecho de 5 s em hardware
-  modesto). Nos telefones antigos a via local pode ser lenta demais — o
-  aluno simplesmente não baixa o modelo e usa o backend.
+  modesto). Desde o item 1 do backlog esse processamento roda **no Web
+  Worker** (a UI não trava; o aluno só vê o indicador "preparando"); nos
+  telefones antigos a via local pode ser lenta demais — o aluno
+  simplesmente não baixa o modelo e usa o backend.
 
 ## Publicando os assets
 

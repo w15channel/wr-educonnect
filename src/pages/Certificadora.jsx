@@ -1,13 +1,19 @@
 import React, { useEffect, useState } from 'react';
 import { Award, BookOpen, FileText, Heart, Bell, Download, Loader2, CheckCircle2, Clock } from 'lucide-react';
-import { useOutletContext, useLocation } from 'react-router-dom';
+import { useOutletContext } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { toast } from 'sonner';
 import MeuCertificado from './MeuCertificado';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import useStudentRecords from '@/hooks/useStudentRecords';
+import useStudentCertificates from '@/hooks/useStudentCertificates';
 import { ACTIVITY_MINUTES } from '@/lib/durationUtils';
+import { loadSharedAreaRecords } from '@/lib/sharedAreaRecords';
+import { filterByParentIds, filterCourseRecords, studentIdentifiers } from '@/lib/courseScope';
+import { defaultWorkbookChapters } from '@/lib/courseWorkbook';
+import { countCertificationProgress } from '@/lib/certificationProgress';
+import { certificateEnrollmentStatus } from '@/lib/certificateRecords';
 
 const TOTAL_LESSONS = 50;
 const TOTAL_TASKS = 50;
@@ -19,6 +25,7 @@ const COURSE_NAMES = {
   tcc: 'Formação de Terapeuta em Terapia Comportamental',
   psicanalise: 'Formação de Terapeutas do Método Psicanalítico',
   sexologia: 'Formação de Terapeutas da Sexualidade Humana',
+  'aconselhamento-familiar': 'Formação Profissional em Aconselhamento Familiar',
 };
 
 function ProgressBar({ label, icon: Icon, colorClass, current, total, unit, description }) {
@@ -62,7 +69,7 @@ export default function Certificadora() {
   const [showReminder, setShowReminder] = useState(false);
   const [activeTab, setActiveTab] = useState('progresso');
   const [isRequesting, setIsRequesting] = useState(false);
-  const [hasRequested, setHasRequested] = useState(false);
+  const [requestState, setRequestState] = useState({ key: '', requested: false, legacy: false });
 
   useEffect(() => {
     if (isTeacher) return;
@@ -78,34 +85,62 @@ export default function Certificadora() {
   };
 
   // ── Queries de progresso do aluno ──────────────────────────────────
-  const { data: lessonProgresses = [] } = useStudentRecords('LessonProgress', session, !isTeacher);
-  const { data: taskSubmissions = [] } = useStudentRecords('TaskSubmission', session, !isTeacher);
+  const { data: lessonProgresses = [], isLoading: loadingLessons, isError: lessonsError } = useStudentRecords('LessonProgress', session, !isTeacher);
+  const { data: taskSubmissions = [], isLoading: loadingSubmissions, isError: submissionsError } = useStudentRecords('TaskSubmission', session, !isTeacher);
+  const course = session?.course || 'tcc';
+  const { data: courseTasks = [], isLoading: loadingTasks, isError: tasksError } = useQuery({
+    queryKey: ['cert-course-tasks', course],
+    queryFn: () => filterCourseRecords(base44.entities.Task, course, {}, '-created_date', 1000),
+    enabled: !isTeacher && !!session,
+  });
 
-  const { data: complementary = {} } = useQuery({
-    queryKey: ['cert-complementary-hours', session?.course],
+  const { data: complementary = {}, isLoading: loadingComplementary, isError: complementaryError } = useQuery({
+    queryKey: ['cert-complementary-hours', session?.course, session?.email, session?.code],
     queryFn: async () => {
-      const course = session?.course || 'tcc';
-      const posts = await base44.entities.ForumPost.filter({ course }, '-created_date', 1000);
-      const replies = await base44.entities.ForumReply.filter({ course }, '-created_date', 2000);
-      const pairings = await base44.entities.TherapistPairing.list('-pairing_date', 1000);
-      const mentorships = await base44.entities.Mentorship.filter({ course }, '-date', 500);
-      const challenges = await base44.entities.DailyChallengeResponse.filter({ course }, '-created_date', 2000);
+      const [posts, pairings, mentorships, dailyChallenges] = await Promise.all([
+        filterCourseRecords(base44.entities.ForumPost, course, {}, '-created_date', 1000),
+        base44.entities.TherapistPairing.list('-pairing_date', 1000),
+        loadSharedAreaRecords(base44.entities.Mentorship, {
+          course, filter: { participant_emails: { $in: studentIdentifiers(session) } }, sort: '-date', limit: 500,
+        }),
+        filterCourseRecords(base44.entities.DailyChallenge, course, {}, '-created_date', 2000),
+      ]);
+      const [replies, challenges] = await Promise.all([
+        filterByParentIds(base44.entities.ForumReply, 'post_id', posts.map((post) => post.id), {}, '-created_date', 2000),
+        filterByParentIds(base44.entities.DailyChallengeResponse, 'challenge_id', dailyChallenges.map((item) => item.id),
+          { student_email: { $in: studentIdentifiers(session) } }, '-created_date', 2000),
+      ]);
       return { posts, replies, pairings, mentorships, challenges };
     },
     enabled: !isTeacher && !!session,
   });
 
-  // ── Verifica se já solicitou emissão ───────────────────────────────
+  // O marcador antigo não identificava o curso. Não o atribuímos a todas as
+  // matrículas: ele permanece visível como aviso para conferência humana.
+  const requestIdentity = session?.email || session?.code || '';
+  const requestKey = requestIdentity ? `${SOLICITUD_KEY}_${course}_${requestIdentity}` : '';
   useEffect(() => {
-    if (isTeacher || !session?.email) return;
-    const local = localStorage.getItem(`${SOLICITUD_KEY}_${session.email}`);
-    setHasRequested(Boolean(local));
-  }, [session?.email, isTeacher]);
+    if (isTeacher || !requestKey) return;
+    try {
+      setRequestState({
+        key: requestKey,
+        requested: Boolean(localStorage.getItem(requestKey)),
+        legacy: Boolean(session?.email && localStorage.getItem(`${SOLICITUD_KEY}_${session.email}`)),
+      });
+    } catch {
+      // O marcador é apenas uma conveniência local; o pedido ainda é enviado à coordenação.
+      setRequestState({ key: requestKey, requested: false, legacy: false });
+    }
+  }, [requestKey, session?.email, isTeacher]);
+  const requestStateReady = !!requestKey && requestState.key === requestKey;
+  const hasRequested = requestStateReady && requestState.requested;
+  const hasLegacyRequest = requestStateReady && requestState.legacy;
 
   const identifiers = new Set([session?.email, session?.code].filter(Boolean).map((value) => String(value).trim().toLowerCase()));
   const belongsToStudent = (value) => identifiers.has(String(value || '').trim().toLowerCase());
-  const lessonsWatched = new Set(lessonProgresses.filter((p) => p.watched && String(p.lesson_id || '').startsWith('apostila:')).map((p) => p.lesson_id)).size;
-  const tasksSubmitted = new Set(taskSubmissions.map((submission) => submission.task_id).filter(Boolean)).size;
+  const { lessonsWatched, tasksSubmitted } = countCertificationProgress(defaultWorkbookChapters(course), lessonProgresses, courseTasks, taskSubmissions);
+  const progressLoading = loadingLessons || loadingSubmissions || loadingTasks || loadingComplementary;
+  const progressError = lessonsError || submissionsError || tasksError || complementaryError;
   const posts = complementary.posts || [];
   const ownPosts = posts.filter((post) => belongsToStudent(post.author_email));
   const postById = new Map(posts.map((post) => [post.id, post]));
@@ -122,23 +157,18 @@ export default function Certificadora() {
       (Math.min(practiceCompleted, TOTAL_PRACTICE) / TOTAL_PRACTICE)) / 3 * 100
   );
 
-  const courseName = COURSE_NAMES[session?.course] || 'Seu Curso';
-  const location = useLocation();
-  const prefix = (() => {
-    const parts = location.pathname.split('/').filter(Boolean);
-    if ((parts[0] === 'student' || parts[0] === 'adm') && parts[1]) return `/${parts[0]}/${parts[1]}`;
-    return '';
-  })();
-
-  const { data: myCerts = [] } = useQuery({
-    queryKey: ['my-certs-check', session?.email],
-    queryFn: () => base44.entities.CertificateRecord.filter({ student_email: session?.email || '' }, '-created_date', 1),
-    enabled: !isTeacher && !!session?.email,
+  const courseName = COURSE_NAMES[course] || 'Seu Curso';
+  const { data: myCerts = [], isLoading: loadingCertificates, isError: certificatesError, refetch: refetchCertificates } = useStudentCertificates(session, !isTeacher);
+  const certificateStatus = certificateEnrollmentStatus(myCerts, {
+    student_email: session?.email, code: session?.code, course,
   });
-  const hasCertificate = myCerts.length > 0;
+  const hasCertificate = certificateStatus === 'issued';
+  const ambiguousCertificate = certificateStatus === 'ambiguous';
 
   // ── Solicitação real de emissão ────────────────────────────────────
   const requestEmission = async () => {
+    if (progressLoading || progressError || loadingCertificates || certificatesError || !requestStateReady
+      || hasCertificate || ambiguousCertificate || totalPct < 80 || isRequesting) return;
     if (hasRequested) {
       toast.info('Você já solicitou a emissão do seu certificado. Aguarde a análise da coordenação.');
       return;
@@ -155,10 +185,16 @@ export default function Certificadora() {
         content: `📋 Nova solicitação de emissão de certificado\n\nAluno: ${studentName}\nE-mail: ${studentEmail}\nCurso: ${courseName}\n\nProgresso atual:\n• Aulas completas: ${lessonsWatched}/${TOTAL_LESSONS}\n• Tarefas entregues: ${tasksSubmitted}/${TOTAL_TASKS}\n• Prática terapêutica: ${practiceCompleted}/${TOTAL_PRACTICE} horas\n• Progresso geral: ${totalPct}%\n\nO aluno solicitou a emissão do certificado. Acesse o Gerador de Certificados para revisar e emitir.`,
         type: 'info',
         course,
+        recipient_email: 'admin',
+        certificate_request_status: 'pending',
       });
 
-      localStorage.setItem(`${SOLICITUD_KEY}_${studentEmail}`, new Date().toISOString());
-      setHasRequested(true);
+      setRequestState({ key: requestKey, requested: true, legacy: hasLegacyRequest });
+      try {
+        localStorage.setItem(requestKey, new Date().toISOString());
+      } catch {
+        toast.info('Pedido enviado, mas este navegador não conseguiu guardar o lembrete local. Evite reenviá-lo.');
+      }
       toast.success('Solicitação enviada! A coordenação irá analisar e emitir seu certificado em breve.');
     } catch (error) {
       toast.error('Erro ao enviar solicitação: ' + (error.message || ''));
@@ -201,6 +237,12 @@ export default function Certificadora() {
         </TabsList>
 
         <TabsContent value="progresso" className="space-y-5">
+          {progressLoading && <p role="status" className="text-sm text-muted-foreground">Carregando seu progresso de certificação...</p>}
+          {progressError && <p role="alert" className="text-sm text-destructive">Não foi possível carregar todo o progresso. Atualize a página antes de solicitar a emissão.</p>}
+          {loadingCertificates && <p role="status" className="text-sm text-muted-foreground">Verificando certificados disponíveis...</p>}
+          {certificatesError && <p role="alert" className="text-sm text-destructive">Não foi possível verificar seus certificados. <button type="button" className="underline" onClick={() => refetchCertificates()}>Tentar novamente</button></p>}
+          {!loadingCertificates && !certificatesError && ambiguousCertificate && !hasCertificate && <p role="alert" className="text-sm text-amber-700">Há um certificado antigo sem curso identificado. Consulte a coordenação para confirmar a qual matrícula ele pertence antes de solicitar outra emissão.</p>}
+          {hasLegacyRequest && !hasRequested && <p className="text-sm text-amber-700">Há uma solicitação antiga sem curso identificado. Confira com a coordenação antes de enviar um novo pedido para esta matrícula.</p>}
           {/* Certificate available banner */}
           {hasCertificate && (
             <div className="bg-gradient-to-r from-yellow-50 to-amber-50 border border-yellow-300 rounded-2xl p-4 flex items-center gap-4">
@@ -291,11 +333,13 @@ export default function Certificadora() {
             <div>
               <p className="font-bold text-sm text-foreground">Emissão de certificado</p>
               <p className="text-xs text-muted-foreground">
-                {hasCertificate
-                  ? 'Seu certificado já foi emitido.'
-                  : hasRequested
-                    ? 'Solicitação enviada. Aguarde a análise da coordenação.'
-                    : 'Disponível ao atingir 80% do progresso geral.'}
+                {loadingCertificates ? 'Verificando certificados...' : certificatesError ? 'Verificação indisponível. Tente novamente.' : ambiguousCertificate && !hasCertificate
+                  ? 'Confirme o certificado antigo com a coordenação.'
+                  : hasCertificate
+                    ? 'O certificado deste curso já foi emitido.'
+                    : hasRequested
+                      ? 'Solicitação enviada. Aguarde a análise da coordenação.'
+                      : 'Disponível ao atingir 80% do progresso geral.'}
               </p>
             </div>
             {hasCertificate ? (
@@ -311,7 +355,7 @@ export default function Certificadora() {
               </span>
             ) : (
               <button
-                disabled={totalPct < 80}
+                disabled={totalPct < 80 || progressLoading || progressError || loadingCertificates || certificatesError || ambiguousCertificate || !requestStateReady || isRequesting}
                 onClick={requestEmission}
                 className="px-4 py-2 rounded-xl text-xs font-bold bg-primary text-primary-foreground disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1.5"
               >
@@ -335,25 +379,8 @@ export default function Certificadora() {
         </TabsContent>
 
         <TabsContent value="diploma">
-          {hasCertificate ? (
-            <MeuCertificado />
-          ) : (
-            <div className="bg-card rounded-2xl border border-border p-12 text-center">
-              <div className="w-16 h-16 rounded-2xl bg-secondary flex items-center justify-center mx-auto mb-4">
-                <Award size={28} className="text-muted-foreground" />
-              </div>
-              <p className="font-bold text-lg text-foreground">Seu diploma aparecerá aqui</p>
-              <p className="text-sm text-muted-foreground mt-1 max-w-md mx-auto">
-                Quando a coordenação emitir seu certificado, ele ficará disponível nesta aba para visualização e download.
-              </p>
-              <button
-                onClick={() => setActiveTab('progresso')}
-                className="mt-5 inline-flex items-center gap-2 bg-primary text-primary-foreground text-xs font-bold px-4 py-2.5 rounded-xl transition"
-              >
-                <BookOpen size={14} /> Ver meu progresso
-              </button>
-            </div>
-          )}
+          {/* A área de diplomas permanece geral, independentemente da matrícula ativa. */}
+          <MeuCertificado preferredCourse={course} />
         </TabsContent>
       </Tabs>
     </div>

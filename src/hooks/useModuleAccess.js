@@ -2,17 +2,20 @@ import { useMemo } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import useModuleReleaseSchedule from '@/hooks/useModuleReleaseSchedule';
+import { filterCourseRecords, studentIdentifiers } from '@/lib/courseScope';
 
 export default function useModuleAccess(course = 'tcc', session) {
   const email = session?.email || session?.code || '';
+  const identifiers = studentIdentifiers(session);
   // O calendário de liberação é relevante tanto para alunos Google OAuth
   // quanto para alunos de código de acesso — ambos precisam ver os módulos
   // liberados pelo calendário além das liberações manuais.
   const { schedule, now, isLoading: loadingSchedule, error: scheduleError } = useModuleReleaseSchedule(true);
   const { data: saved = [], isLoading, error } = useQuery({
-    queryKey: ['module-unlocks', email],
-    queryFn: () => base44.entities.StudentModuleUnlock.filter({ student_email: email }, '-unlocked_at', 100),
-    enabled: !!email,
+    queryKey: ['module-unlocks', course, identifiers],
+    queryFn: () => filterCourseRecords(base44.entities.StudentModuleUnlock, course,
+      { student_email: { $in: identifiers } }, '-unlocked_at', 100),
+    enabled: !!course && identifiers.length > 0,
     staleTime: 30000,
     refetchInterval: 60000,
   });

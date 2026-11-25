@@ -3,7 +3,6 @@ import { useOutletContext } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { adminApi } from '@/lib/adminApi';
-import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import { Heart, Shuffle, UserCheck, ClipboardList, Lock, CheckCircle2, Trash2, ArrowLeftRight, Send, Phone, Mail, Archive } from 'lucide-react';
 import { ClickableStudent } from '@/components/shared/StudentProfileCard';
 import { Button } from '@/components/ui/button';
@@ -27,8 +26,7 @@ export default function TerapeutaDaSemana() {
   const { user: session } = useOutletContext();
   const isTeacher = session?.role === 'admin';
   const queryClient = useQueryClient();
-  const { emails: courseEmails, course: routeCourse, codePrefix } = useCourseFilteredEmails();
-  const activeCourse = routeCourse || session?.course || 'tcc';
+  const activeCourse = session?.course || 'tcc';
   const [evalDialog, setEvalDialog] = useState(null); // { pairing, role: 'therapist'|'patient' }
   const [comment, setComment] = useState('');
   const [score, setScore] = useState([7]);
@@ -173,42 +171,22 @@ export default function TerapeutaDaSemana() {
   const today = new Date();
   const todayStr = format(today, 'yyyy-MM-dd');
 
-  // Filtro por curso: /sex/ exibe apenas alunos SEX-
-  const isCodeInActiveDomain = (code) => {
-    const email = code.student_email || '';
-    if (!isActiveStudent(code) || !email) return false;
-    if (courseEmails && courseEmails.size > 0) return courseEmails.has(email);
-    return code.course === activeCourse && (!codePrefix || (code.code || '').startsWith(codePrefix));
-  };
+  // A atividade é comum ao portal, independentemente do curso acessado.
+  const isCodeInActiveDomain = (code) => isActiveStudent(code) && Boolean(code.student_email);
 
   const getStudentTotalScore = (email, items = accessCodes) => roundScore(items.find((code) => code.student_email === email)?.pontuacao_total || 0);
 
-  const courseEmailSet = new Set([...(courseEmails || accessCodes
-      .filter(isCodeInActiveDomain)
-      .map(c => c.student_email))]
-    .map(normalizeStudentEmail)
-    .filter(Boolean));
-
-  // Todos os alunos ativos do domínio participam
-  const activeDomainStudents = accessCodes.filter(isCodeInActiveDomain);
+  const activeDomainStudents = accessCodes.filter(isCodeInActiveDomain)
+    .filter((code, index, all) => all.findIndex((item) => normalizeStudentEmail(item.student_email) === normalizeStudentEmail(code.student_email)) === index);
   const rankedDomainStudents = [...activeDomainStudents].sort((a, b) => getStudentTotalScore(b.student_email) - getStudentTotalScore(a.student_email));
 
 
   // Todos os pareamentos começam como "atuais". Só passam para "anteriores"
   // quando ambos os alunos enviam seus depoimentos OU quando o admin arquiva
   // manualmente.
-  // Para alunos, a query já traz apenas seus próprios pareamentos — não
-  // aplicamos o filtro de curso, que poderia excluí-los por divergência de
-  // email ou curso entre o AccessCode e o pareamento. Para professores,
-  // mantemos o filtro por domínio do curso.
-  const domainPairingsAll = isTeacher
-    ? pairings.filter(p =>
-        courseEmailSet.size === 0 || (
-          courseEmailSet.has(normalizeStudentEmail(p.therapist_email)) &&
-          courseEmailSet.has(normalizeStudentEmail(p.patient_email))
-        )
-      )
-    : pairings;
+  // Alunos continuam vendo apenas seus próprios pareamentos; o administrador
+  // acompanha todos, sem mudar o conjunto ao trocar de curso.
+  const domainPairingsAll = pairings;
   const latestPairingDate = getLatestPairingDate(domainPairingsAll);
 
   const isPairingCompleted = (p) => Boolean(p.therapist_submitted && p.patient_submitted);
@@ -295,7 +273,8 @@ export default function TerapeutaDaSemana() {
   const handleGeneratePairings = async () => {
     await queryClient.invalidateQueries({ queryKey: ['access-codes'] });
     const freshCodes = await base44.entities.AccessCode.list('-created_date', 10000);
-    const activeStudents = freshCodes.filter(isCodeInActiveDomain);
+    const activeStudents = freshCodes.filter(isCodeInActiveDomain)
+      .filter((code, index, all) => all.findIndex((item) => normalizeStudentEmail(item.student_email) === normalizeStudentEmail(code.student_email)) === index);
     if (activeStudents.length < 2) {
       toast.error('São necessários pelo menos 2 alunos ativos neste domínio.');
       return;
@@ -459,7 +438,7 @@ export default function TerapeutaDaSemana() {
           </div>
           <div className="flex items-center justify-between gap-3">
             <div>
-              <h3 className="font-bold text-sm text-foreground">Alunos deste domínio</h3>
+              <h3 className="font-bold text-sm text-foreground">Alunos de todos os cursos</h3>
               <p className="text-xs text-muted-foreground">
                 Monte as duplas manualmente: clique em um aluno para defini-lo como <strong>terapeuta</strong> e depois clique em outro para defini-lo como <strong>paciente</strong>. Você também pode usar "Gerar Novos Pareamentos" para criar um rascunho automático.
               </p>

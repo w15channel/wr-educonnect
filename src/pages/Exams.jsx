@@ -2,6 +2,7 @@ import React, { useState, useMemo, useEffect } from 'react';
 import { useOutletContext, useLocation, useNavigate } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords, studentIdentifiers } from '@/lib/courseScope';
 import { adminApi } from '@/lib/adminApi';
 import {
   GraduationCap, CheckCircle, Pencil, Trash2, Play, RotateCcw,
@@ -79,11 +80,15 @@ function SubmittedView({ submission, onRetake }) {
 
 export default function Exams() {
   const { user: session } = useOutletContext();
+  const userCourse = session?.course || 'tcc';
+  return <CourseExams key={userCourse} session={session} userCourse={userCourse} />;
+}
+
+function CourseExams({ session, userCourse }) {
   const isTeacher = session?.role === 'admin';
   const prefix = useScopedPrefix();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
-  const userCourse = session?.course || 'tcc';
 
   const [expandedId, setExpandedId] = useState(null);
   const [showAIGenerator, setShowAIGenerator] = useState(false);
@@ -94,24 +99,24 @@ export default function Exams() {
   const [selectedStudent, setSelectedStudent] = useState('all');
 
   const { data: exams = [], isLoading } = useQuery({
-    queryKey: ['exams', userCourse],
-    queryFn: () => {
-      if (isTeacher) return base44.entities.Exam.list('-created_date', 300);
-      return base44.entities.Exam.filter({ course: userCourse, is_published: true }, '-created_date', 300);
-    },
+    queryKey: ['exams', userCourse, isTeacher ? 'admin' : 'published'],
+    queryFn: () => filterCourseRecords(base44.entities.Exam, userCourse,
+      isTeacher ? {} : { is_published: true }, '-created_date', 300),
   });
   const visibleExams = isTeacher ? exams : exams.filter((exam) => !exam.is_hidden);
 
   const normalizeEmail = (v = '') => String(v || '').trim().toLowerCase();
-  const studentEmails = [session?.email, session?.code].filter(Boolean).map(normalizeEmail);
+  const identifiers = studentIdentifiers(session);
+  const studentEmails = identifiers.map(normalizeEmail);
 
   const { data: submissions = [] } = useQuery({
-    queryKey: ['exam-submissions', userCourse],
+    queryKey: ['exam-submissions', userCourse, isTeacher ? 'admin' : studentEmails.join('|'), exams.map((exam) => exam.id)],
     queryFn: async () => {
-      const records = await base44.entities.ExamSubmission.filter({ course: userCourse }, '-submitted_at', 3000);
-      return isTeacher ? records : records.filter((s) => studentEmails.includes(normalizeEmail(s.student_email)));
+      const filter = isTeacher ? {} : { student_email: { $in: identifiers } };
+      const records = await filterByParentIds(base44.entities.ExamSubmission, 'exam_id', exams.map((exam) => exam.id), filter, '-submitted_at', 3000);
+      return records.filter((s) => isTeacher || studentEmails.includes(normalizeEmail(s.student_email)));
     },
-    enabled: exams.length > 0,
+    enabled: exams.length > 0 && (isTeacher || identifiers.length > 0),
   });
 
   useEffect(() => {
@@ -120,6 +125,7 @@ export default function Exams() {
     base44.functions
       .invoke('saveStudentRecord', {
         action: 'autoCorrectPending',
+        course: userCourse,
         student_email: isTeacher ? undefined : session?.email || session?.code || '',
         student_identifiers: isTeacher ? undefined : [session?.email, session?.code].filter(Boolean),
       })

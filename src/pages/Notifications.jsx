@@ -6,9 +6,9 @@ import { Bell, CheckCheck, ClipboardList, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { format } from 'date-fns';
 import { ptBR } from 'date-fns/locale';
+import { toast } from 'sonner';
 
 const COURSE_SLUGS = new Set(['tcc', 'psi', 'sex']);
-const SLUG_TO_PREFIX = { sex: 'SEX-', tcc: 'EDU-', psi: 'PSI-' };
 
 function useScopedPrefix() {
   const location = useLocation();
@@ -24,62 +24,36 @@ function useScopedPrefix() {
   return '';
 }
 
-function useCourseSlug() {
-  const location = useLocation();
-  const parts = location.pathname.split('/').filter(Boolean);
-  if ((parts[0] === 'student' || parts[0] === 'adm') && COURSE_SLUGS.has(parts[1])) return parts[1];
-  return null;
-}
-
 export default function Notifications() {
   const { user: session } = useOutletContext() || {};
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const prefix = useScopedPrefix();
-  const courseSlug = useCourseSlug();
-  const codePrefix = courseSlug ? SLUG_TO_PREFIX[courseSlug] : null;
   const isAdmin = session?.role === 'admin';
 
-  const { data: allNotifications = [] } = useQuery({
+  const { data: notifications = [], isLoading, error, refetch } = useQuery({
     queryKey: ['notifications-admin'],
     queryFn: () => base44.entities.Notification.filter({ recipient_email: 'admin' }, '-created_date', 200),
     enabled: isAdmin,
     refetchInterval: 15000,
   });
 
-  const { data: accessCodes = [] } = useQuery({
-    queryKey: ['access-codes-notif'],
-    queryFn: () => base44.entities.AccessCode.list('-created_date', 500),
-    enabled: isAdmin,
-  });
-
-  // Build set of emails that belong to the current course (by code prefix)
-  const courseEmails = React.useMemo(() => {
-    if (!codePrefix) return null;
-    const set = new Set();
-    accessCodes.forEach(c => {
-      if ((c.code || '').startsWith(codePrefix) && c.student_email) set.add(c.student_email);
-    });
-    return set;
-  }, [accessCodes, codePrefix]);
-
-  const notifications = React.useMemo(() => {
-    if (!courseEmails) return allNotifications;
-    return allNotifications.filter(n => n.sender_email && courseEmails.has(n.sender_email));
-  }, [allNotifications, courseEmails]);
-
   const unread = notifications.filter(n => !n.is_read);
 
   const markAllReadMutation = useMutation({
     mutationFn: async () => {
-      await Promise.all(unread.map(n => base44.entities.Notification.update(n.id, { is_read: true })));
+      const results = await Promise.allSettled(unread.map(n => base44.entities.Notification.update(n.id, { is_read: true })));
+      const failed = results.filter((result) => result.status === 'rejected').length;
+      if (failed) throw new Error(`${failed} notificação(ões) não puderam ser marcadas; as demais podem ter sido atualizadas.`);
     },
-    onSuccess: () => queryClient.invalidateQueries({ queryKey: ['notifications-admin'] }),
+    onSettled: () => queryClient.invalidateQueries({ queryKey: ['notifications-admin'] }),
+    onError: (err) => toast.error(err?.message || 'Não foi possível marcar as notificações como lidas.'),
   });
 
   const markOneRead = useMutation({
     mutationFn: (id) => base44.entities.Notification.update(id, { is_read: true }),
-    onSuccess: () => queryClient.invalidateQueries({ queryKey: ['notifications-admin'] }),
+    onSettled: () => queryClient.invalidateQueries({ queryKey: ['notifications-admin'] }),
+    onError: (err) => toast.error(err?.message || 'Não foi possível marcar a notificação como lida.'),
   });
 
   if (!isAdmin) {
@@ -115,7 +89,7 @@ export default function Notifications() {
       </div>
 
       {/* Stats */}
-      <div className="grid grid-cols-2 gap-3">
+      {!isLoading && !error && <div className="grid grid-cols-2 gap-3">
         <div className="bg-card border border-border rounded-2xl p-4">
           <p className="text-xs text-muted-foreground">Não lidas</p>
           <p className="text-2xl font-black text-orange-500">{unread.length}</p>
@@ -124,10 +98,12 @@ export default function Notifications() {
           <p className="text-xs text-muted-foreground">Total</p>
           <p className="text-2xl font-black text-foreground">{notifications.length}</p>
         </div>
-      </div>
+      </div>}
 
-      {/* List */}
-      {notifications.length === 0 ? (
+      {/* A caixa administrativa é geral, mesmo em uma rota antiga de curso. */}
+      {isLoading ? <p role="status" className="text-sm text-muted-foreground">Carregando notificações...</p> : error ? (
+        <p role="alert" className="text-sm text-destructive">Não foi possível carregar as notificações. <button className="underline" onClick={() => refetch()}>Tentar novamente</button></p>
+      ) : notifications.length === 0 ? (
         <div className="bg-card border border-border rounded-2xl py-16 text-center">
           <ClipboardList size={40} className="mx-auto mb-3 opacity-20" />
           <p className="text-sm font-semibold text-muted-foreground">Nenhuma notificação ainda</p>

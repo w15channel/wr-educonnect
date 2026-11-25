@@ -1,4 +1,5 @@
 import { completeReleaseSchedule } from './moduleReleasePlan.ts';
+import { workbookModulePrefix } from './courseProgress.js';
 
 export const normalizeIdentity = value => String(value || '').trim().toLowerCase();
 const moduleOf = value => Number(String(value || '').match(/\d+/)?.[0]) || null;
@@ -44,7 +45,7 @@ export function buildVerifiedChecklist(student, data, now) {
       const explicit = Number(String(post.topic || '').match(/^(\d+)\./)?.[1]);
       return explicit ? explicit === number : within(date);
     };
-    const reads = progresses.filter(row => row.watched && String(row.lesson_id || '').startsWith(`apostila:mod${number}:`));
+    const reads = progresses.filter(row => row.watched && String(row.lesson_id || '').startsWith(workbookModulePrefix(course, number)));
     const moduleTasks = tasks.filter(row => Number(row.module_number) === number);
     const doneTasks = moduleTasks.filter(task => submissions.some(row => row.task_id === task.id && hasSubmission(row)));
     const topics = posts.filter(row => owns(row.author_email) && matchesPost(row, row.created_date));
@@ -53,9 +54,9 @@ export function buildVerifiedChecklist(student, data, now) {
       return owns(row.author_email) && parent && !owns(parent.author_email) && matchesPost(parent, row.created_date);
     });
     const responses = mine('DailyChallengeResponse').filter(row => {
-      if (courseOf(row) !== course || !row.date) return false;
+      if (!row.date) return false;
       const challenge = challengeById.get(row.challenge_id);
-      if (challenge && courseOf(challenge) !== course) return false;
+      if (!challenge || courseOf(challenge) !== course) return false;
       const explicit = Number(challenge?.module_number || row.module_number);
       return explicit ? explicit === number : within(`${row.date}T12:00:00-03:00`);
     });
@@ -71,5 +72,5 @@ export function buildVerifiedChecklist(student, data, now) {
     ];
     modules.push({ moduleNumber: number, items, complete: items.every(row => row.done), task_ids: moduleTasks.map(row => row.id).sort(), previous_exam_ids: previous.map(row => row.id).sort(), exam_ids: currentExams.map(row => row.id).sort(), examDone: currentExams.length > 0 && currentExams.every(row => submittedIds.has(row.id)) });
   }
-  return { student_key: student.key, code_id: student.code_id || '', student_email: student.email, course, verified_at: now, rules_version: 1, modules };
+  return { student_key: student.key, code_id: student.code_id || '', student_email: student.email, course, verified_at: now, rules_version: 2, modules };
 }

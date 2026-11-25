@@ -1,8 +1,8 @@
 import React from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate, useOutletContext } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
-import { getSession } from '@/lib/customAuth';
+import { filterCourseRecords } from '@/lib/courseScope';
 import QuizView from '@/components/tasks/QuizView';
 import useModuleAccess from '@/hooks/useModuleAccess';
 
@@ -10,15 +10,17 @@ export default function TaskQuizView() {
   const { id } = useParams();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
-  const session = getSession();
+  const { user: session } = useOutletContext();
+  const course = session?.course || 'tcc';
 
   const { data: tasks = [], isLoading } = useQuery({
-    queryKey: ['tasks'],
-    queryFn: () => base44.entities.Task.list('-created_date', 100),
+    queryKey: ['task-detail', course, id],
+    queryFn: () => filterCourseRecords(base44.entities.Task, course, { id }, '-created_date', 1),
+    enabled: !!id,
   });
 
   const task = tasks.find(t => t.id === id);
-  const access = useModuleAccess(task?.course || session?.course || 'tcc', session);
+  const access = useModuleAccess(course, session);
   const moduleLocked = !!task?.module_number && !access.moduleUnlocked[Number(task.module_number) - 1];
   const isAdmin = session?.role === 'admin';
   const isHiddenForStudent = task?.is_hidden && !isAdmin;

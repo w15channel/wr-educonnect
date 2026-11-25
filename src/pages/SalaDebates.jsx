@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useOutletContext } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
 import { sortBySequence } from '@/lib/sequenceUtils';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import { MessageSquare, Send } from 'lucide-react';
@@ -14,16 +15,23 @@ import VoiceDictationButton from '@/components/shared/VoiceDictationButton';
 import { resolveAvatarEmoji } from '@/lib/avatarUtils';
 import { pickAutoCorrectionResponse } from '@/lib/autoCorrectionResponses';
 
-import { DEBATE_TOPIC_GROUPS, FREE_TOPIC, topicModuleNumber } from '@/lib/apostila/debateTopics';
-
-const DEFAULT_TOPIC = DEBATE_TOPIC_GROUPS[0]?.topics?.[0] || FREE_TOPIC;
+import { FREE_TOPIC, getDebateTopicGroups, topicModuleNumber } from '@/lib/apostila/debateTopics';
+import { PORTAL_COURSES } from '@/components/courses/portalCourses';
 
 export default function SalaDebates() {
   const { user: session } = useOutletContext();
+  const { course: routeCourse } = useCourseFilteredEmails(session);
+  const userCourse = routeCourse || session?.course || 'tcc';
+  return <CourseDebates key={userCourse} session={session} userCourse={userCourse} />;
+}
+
+function CourseDebates({ session, userCourse }) {
   const isTeacher = session?.role === 'admin';
+  const topicGroups = getDebateTopicGroups(userCourse);
+  const courseLabel = PORTAL_COURSES.find((course) => course.id === userCourse)?.title || 'curso';
   const queryClient = useQueryClient();
   const [newPost, setNewPost] = useState('');
-  const [topic, setTopic] = useState(DEFAULT_TOPIC);
+  const [topic, setTopic] = useState(() => topicGroups[0]?.topics?.[0] || FREE_TOPIC);
   const [filterModule, setFilterModule] = useState('Todos');
   const [expandedPost, setExpandedPost] = useState(null);
   const [replyTexts, setReplyTexts] = useState({});
@@ -37,17 +45,17 @@ export default function SalaDebates() {
     queryFn: () => base44.entities.AccessCode.list('-created_date', 10000),
   });
 
-  const { course: routeCourse } = useCourseFilteredEmails();
-  const userCourse = routeCourse || session?.course || 'tcc';
-
   const { data: posts = [] } = useQuery({
     queryKey: ['debate-posts', userCourse],
-    queryFn: () => base44.entities.ForumPost.filter({ course: userCourse, space: 'debates' }, '-created_date', 100),
+    queryFn: () => filterCourseRecords(base44.entities.ForumPost, userCourse, { space: 'debates' }, '-created_date', 100),
   });
 
   const { data: allReplies = [] } = useQuery({
-    queryKey: ['debate-replies-all', userCourse],
-    queryFn: () => base44.entities.ForumReply.filter({ course: userCourse, space: 'debates' }, 'created_date', 500),
+    queryKey: ['debate-replies-all', userCourse, posts.map((post) => post.id)],
+    // As respostas antigas nem sempre tinham curso próprio. O post é a
+    // referência autoritativa e impede misturar debates de outras turmas.
+    queryFn: () => filterByParentIds(base44.entities.ForumReply, 'post_id', posts.map((post) => post.id), {}, 'created_date', 500),
+    enabled: posts.length > 0,
   });
 
   const getRepliesForPost = (postId) => allReplies.filter(r => r.post_id === postId);
@@ -68,7 +76,7 @@ export default function SalaDebates() {
       queryClient.setQueryData(['debate-posts', userCourse], old => [{
         id: `optimistic-${Date.now()}`, content: data.content, topic: data.topic,
         author_name: session?.name || 'Anônimo', author_email: session?.email || '',
-        author_role: isTeacher ? 'teacher' : 'student', reply_count: 0, space: 'debates',
+        author_role: isTeacher ? 'teacher' : 'student', course: userCourse, reply_count: 0, space: 'debates',
         created_date: new Date().toISOString(),
       }, ...(old || [])]);
       setNewPost('');
@@ -135,7 +143,7 @@ export default function SalaDebates() {
 
       <div className="mb-5">
         <h2 className="text-xl lg:text-2xl font-bold text-foreground">Sala de Debates</h2>
-        <p className="text-muted-foreground text-sm mt-0.5">Debata temas de TC e proponha novas ideias. Cada participação vale +0,01 ponto.</p>
+        <p className="text-muted-foreground text-sm mt-0.5">Debata temas de {courseLabel} e proponha novas ideias. Cada participação vale +0,01 ponto.</p>
       </div>
 
       {/* New Post */}
@@ -152,7 +160,7 @@ export default function SalaDebates() {
                 <Select value={topic} onValueChange={setTopic}>
                   <SelectTrigger className="h-9 text-sm w-full max-w-full [&>span]:truncate [&>span]:text-left"><SelectValue /></SelectTrigger>
                   <SelectContent className="max-h-80 w-[var(--radix-select-trigger-width)] max-w-[calc(100vw-2rem)]">
-                    {DEBATE_TOPIC_GROUPS.map(group => (
+                    {topicGroups.map(group => (
                       <SelectGroup key={group.moduleNumber}>
                         <SelectLabel>{group.label}</SelectLabel>
                         {group.topics.map(t => <SelectItem key={t} value={t} className="whitespace-normal break-words">{t}</SelectItem>)}
@@ -179,7 +187,7 @@ export default function SalaDebates() {
 
       {/* Topic filter */}
       <div className="flex gap-2 flex-wrap mb-4">
-        {['Todos', ...DEBATE_TOPIC_GROUPS.map(g => String(g.moduleNumber))].map(value => (
+        {['Todos', ...topicGroups.map(g => String(g.moduleNumber))].map(value => (
           <button key={value} onClick={() => setFilterModule(value)}
             className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all ${filterModule === value ? 'bg-primary text-primary-foreground shadow-sm' : 'bg-secondary text-muted-foreground hover:bg-secondary/70 hover:text-foreground'}`}>
             {value === 'Todos' ? 'Todos' : `Módulo ${value}`}

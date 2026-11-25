@@ -32,6 +32,9 @@ import { ACTIVITY_MINUTES, parseDurationToMinutes } from '@/lib/durationUtils';
 import { resolveActivityModule, parseModuleNumber } from '@/lib/academicModules';
 import { resolveItemModule } from '@/lib/moduleAttribution';
 import { isExamPassed } from '@/lib/autoCorrectionResponses';
+import { workbookProgressCourse } from '@/lib/participationUtils';
+import { challengeResponseCourse } from '../../base44/shared/courseProgress.js';
+import { academicScoreKey, deduplicateAcademicScores, partitionAcademicScores } from '@/lib/academicScoreScope';
 
 // A carga horária é contada em MINUTOS e exibida como tempo (HH:MM:SS).
 export const MINUTES_MAP = ACTIVITY_MINUTES;
@@ -61,10 +64,22 @@ function roundScore(v) {
 
 const normEmail = (v = '') => String(v || '').trim().toLowerCase();
 
+// Chaves do histórico usam um prefixo próprio para a apostila; as demais
+// acompanham as categorias do ScoreItem, inclusive suas versões legadas.
+export function academicRowScoreKey(row) {
+  const key = String(row?.key || '');
+  if (key.startsWith('apostila_')) return academicScoreKey({ category: 'lesson', ref_id: key.slice('apostila_'.length) });
+  const separator = key.indexOf('_');
+  return separator < 0 ? '' : academicScoreKey({ category: key.slice(0, separator), ref_id: key.slice(separator + 1) });
+}
+
 export function buildStudentAcademicData({
   studentEmail,
+  course = null,
   scoreItems = [],
   lessons = [],
+  podcasts = [],
+  liveSessions = [],
   tasks = [],
   exams = [],
   examSubs = [],
@@ -81,13 +96,14 @@ export function buildStudentAcademicData({
   const challengeById = new Map(challenges.map((c) => [c.id, c]));
   const email = normEmail(studentEmail);
 
-  // ScoreItems do aluno — usados apenas para enriquecer (nota/observação do
-  // professor). Preferimos itens verificados quando existem duplicatas.
-  const studentScores = scoreItems.filter((s) => normEmail(s.student_email) === email);
-  const findScore = (category, refId) => {
-    const matches = studentScores.filter((s) => s.category === category && s.ref_id === refId);
-    return matches.find((s) => s.verified) || matches[0] || null;
-  };
+  // ScoreItems legados não têm curso: usar a origem antes de enriquecer o
+  // histórico, evitando atribuir uma nota desconhecida a outra matrícula.
+  const { scoped: courseScores } = partitionAcademicScores({
+    course, scoreItems, lessons, podcasts, liveSessions, tasks, exams, pairings, forumPosts, forumReplies, mentorships, challenges,
+  });
+  const studentScores = deduplicateAcademicScores(courseScores.filter((s) => normEmail(s.student_email) === email));
+  const scoreByKey = new Map(studentScores.map((item) => [academicScoreKey(item), item]));
+  const findScore = (category, refId) => scoreByKey.get(academicScoreKey({ category, ref_id: refId })) || null;
 
   const rows = [];
 
@@ -98,7 +114,7 @@ export function buildStudentAcademicData({
   const watchedLessonIds = new Set(
     lessonProgress.filter((p) => p.watched && normEmail(p.student_email) === email).map((p) => p.lesson_id)
   );
-  lessons.forEach((l) => {
+  lessons.filter((lesson) => !course || (lesson.course || 'tcc') === course).forEach((l) => {
     const si = findScore('lesson', l.id);
     const done = watchedLessonIds.has(l.id) || si?.verified === true;
     // A carga da aula é a duração do vídeo cadastrado pelo professor.
@@ -120,9 +136,12 @@ export function buildStudentAcademicData({
   // ── Capítulos da apostila marcados como lidos — 30 minutos por capítulo ──
   // Cada capítulo da apostila marcado como "lido" pelo aluno conta como
   // atividade concluída com 30 minutos de carga horária.
-  const apostilaProgress = lessonProgress.filter(
-    (p) => p.watched && normEmail(p.student_email) === email && String(p.lesson_id || '').startsWith('apostila:mod')
-  );
+  const apostilaProgress = lessonProgress.filter((p) => {
+    const id = String(p.lesson_id || '');
+    if (!p.watched || normEmail(p.student_email) !== email || !id.startsWith('apostila:')) return false;
+    // Chamadores antigos sem curso continuam usando apenas a apostila de TC.
+    return workbookProgressCourse(id) === (course || 'tcc');
+  });
   const seenApostilaIds = new Set();
   apostilaProgress.forEach((p) => {
     const lessonId = p.lesson_id;
@@ -130,17 +149,18 @@ export function buildStudentAcademicData({
     seenApostilaIds.add(lessonId);
     const moduleMatch = String(lessonId).match(/mod(\d+)/);
     const moduleNum = moduleMatch ? Number(moduleMatch[1]) : null;
-    const chapterLabel = String(lessonId).replace(/^apostila:mod\d+:/, '').replace(/_/g, ' ');
+    const chapterLabel = String(lessonId).split(':').slice(2).join(':').replace(/_/g, ' ');
+    const si = findScore('lesson', lessonId);
     rows.push({
       key: `apostila_${lessonId}`,
       category: 'Aula Gravada',
       title: `Apostila — Módulo ${moduleNum || '?'} — Capítulo ${chapterLabel}`,
-      score: STUDY_SCORE_RULES.lesson,
+      score: roundScore(si?.score ?? STUDY_SCORE_RULES.lesson),
       max: STUDY_SCORE_RULES.lesson,
       minutes: ACTIVITY_MINUTES.apostila,
       hours: toHours(ACTIVITY_MINUTES.apostila),
       status: 'Avaliado',
-      notes: 'Capítulo da apostila marcado como lido',
+      notes: si?.notes || 'Capítulo da apostila marcado como lido',
       module: moduleNum,
       date: p.updated_date || p.created_date,
     });
@@ -154,7 +174,7 @@ export function buildStudentAcademicData({
   const submittedTaskIds = new Set(
     taskSubmissions.filter((s) => normEmail(s.student_email) === email).map((s) => s.task_id)
   );
-  tasks.forEach((t) => {
+  tasks.filter((task) => !course || (task.course || 'tcc') === course).forEach((t) => {
     const cat = t.type === 'quiz' ? 'quiz' : 'task';
     const si = findScore(cat, t.id);
     const done = submittedTaskIds.has(t.id) || si?.verified === true;
@@ -174,10 +194,12 @@ export function buildStudentAcademicData({
   });
 
   // ── Provas aprovadas (>= 50% de acerto) ──
+  const seenExams = new Set();
   examSubs.forEach((sub) => {
     if (!isExamPassed(sub) || normEmail(sub.student_email) !== email) return;
-    const exam = exams.find((e) => e.id === sub.exam_id);
-    if (!exam) return;
+    const exam = exams.find((e) => e.id === sub.exam_id && (!course || (e.course || 'tcc') === course));
+    if (!exam || seenExams.has(exam.id)) return;
+    seenExams.add(exam.id);
     rows.push({
       key: `exam_${exam.id}`,
       category: 'Prova',
@@ -195,7 +217,8 @@ export function buildStudentAcademicData({
   // ── Atividades complementares ─────────────────────────────────────────────
 
   // Fórum e Sala de Debates — publicações do aluno
-  forumPosts
+  const coursePosts = forumPosts.filter((post) => !course || (post.course || 'tcc') === course);
+  coursePosts
     .filter((p) => normEmail(p.author_email) === email)
     .forEach((p) => {
       const si = findScore('forum', p.id);
@@ -216,7 +239,7 @@ export function buildStudentAcademicData({
     });
 
   // Respostas a colegas no fórum/debates
-  const postById = new Map(forumPosts.map((p) => [p.id, p]));
+  const postById = new Map(coursePosts.map((p) => [p.id, p]));
   forumReplies
     .filter((r) => normEmail(r.author_email) === email)
     .forEach((r) => {
@@ -267,7 +290,8 @@ export function buildStudentAcademicData({
 
   // Mentorias — participações registradas pelo admin
   mentorships
-    .filter((m) => m.status !== 'cancelada' && (m.participant_emails || []).map(normEmail).includes(email))
+    .filter((m) => m.status !== 'cancelada' && (!course || m.is_general === true || (m.course || 'tcc') === course)
+      && (m.participant_emails || []).map(normEmail).includes(email))
     .forEach((m) => {
       const si = findScore('mentorship', m.id);
       rows.push({
@@ -285,10 +309,20 @@ export function buildStudentAcademicData({
       });
     });
 
-  // Ofensivas Diárias — participações realizadas (sem pontos)
+  // Ofensivas Diárias — apenas uma participação por desafio, preservando a
+  // melhor resposta quando coexistem registros duplicados.
+  const responseByChallenge = new Map();
   challengeResponses
-    .filter((r) => normEmail(r.student_email) === email && ((Number(r.questions_answered) || (r.answers || []).length) > 0))
-    .forEach((r) => {
+    .filter((r) => normEmail(r.student_email) === email
+      && (!course || challengeResponseCourse(r, challengeById) === course)
+      && ((Number(r.questions_answered) || (r.answers || []).length) > 0))
+    .forEach((response) => {
+      const key = response.challenge_id || response.id || response.date;
+      if (!key) return;
+      const previous = responseByChallenge.get(key);
+      if (!previous || (Number(response.points_earned) || 0) > (Number(previous.points_earned) || 0)) responseByChallenge.set(key, response);
+    });
+  [...responseByChallenge.values()].forEach((r) => {
       const refId = `ofensiva:${r.challenge_id}:${r.student_email}`;
       const si = findScore('forum', refId) || findScore('ofensiva', refId);
       // A ofensiva herda o módulo registrado na geração do desafio.
@@ -320,7 +354,7 @@ export function buildStudentAcademicData({
     row.module = resolveActivityModule({
       explicitModule: row.module,
       dateValue: row.date,
-      moduleClosures,
+      moduleClosures: course ? moduleClosures.filter((item) => (item.course || 'tcc') === course) : moduleClosures,
     });
   });
 
@@ -414,26 +448,20 @@ export function buildStudentAcademicData({
 
 /**
  * Single source of truth used by the academic history, score control and
- * ranking.  In addition to rebuilding activities from their source entities,
- * it keeps verified, manually-created ScoreItems that have no source record.
+ * ranking. Unscoped summaries retain verified manual scores; course summaries
+ * leave unidentified origins for administrative review instead of guessing.
  */
 export function buildStudentScoreSummary(params, { studentUnlocks = [], moduleNumber = null } = {}) {
   const academic = buildStudentAcademicData(params);
   const email = normEmail(params.studentEmail);
+  const { scoped: courseScores, unresolved } = partitionAcademicScores(params);
   const evaluatedRows = academic.rows.filter((row) => row.status === 'Avaliado');
-  const representedKeys = new Set();
+  const representedKeys = new Set(evaluatedRows.map(academicRowScoreKey));
+  const studentScores = deduplicateAcademicScores(courseScores.filter((item) => normEmail(item.student_email) === email));
 
-  evaluatedRows.forEach((row) => {
-    representedKeys.add(row.key);
-    // New ofensivas use category `ofensiva`, while legacy records used `forum`.
-    if (row.key.startsWith('forum_ofensiva:')) representedKeys.add(row.key.replace(/^forum_/, 'ofensiva_'));
-    // Therapist records also changed category during the data migration.
-    if (row.key.startsWith('task_therapist_pairing:')) representedKeys.add(row.key.replace(/^task_/, 'therapist_'));
-  });
-
-  const complementaryRows = (params.scoreItems || [])
-    .filter((item) => normEmail(item.student_email) === email && item.verified)
-    .filter((item) => !representedKeys.has(`${item.category}_${String(item.ref_id || '').replace(/^exam:/, '')}`))
+  const complementaryRows = studentScores
+    .filter((item) => item.verified && item.category !== 'live_attendance')
+    .filter((item) => !representedKeys.has(academicScoreKey(item)))
     .map((item) => ({
       key: `complementary_${item.id || `${item.category}_${item.ref_id}`}`,
       category: 'Atividade Complementar',
@@ -453,15 +481,9 @@ export function buildStudentScoreSummary(params, { studentUnlocks = [], moduleNu
 
   // Keep the same individual module timeline used by the history for legacy
   // ScoreItems whose module was inferred from unlock dates.
-  const scoreByKey = new Map(
-    (params.scoreItems || [])
-      .filter((item) => normEmail(item.student_email) === email)
-      .map((item) => [`${item.category}_${String(item.ref_id || '').replace(/^exam:/, '')}`, item])
-  );
+  const scoreByKey = new Map(studentScores.map((item) => [academicScoreKey(item), item]));
   const rows = [...evaluatedRows, ...complementaryRows].map((row) => {
-    const scoreItem = scoreByKey.get(row.key)
-      || (row.key.startsWith('forum_ofensiva:') ? scoreByKey.get(row.key.replace(/^forum_/, 'ofensiva_')) : null)
-      || (row.key.startsWith('task_therapist_pairing:') ? scoreByKey.get(row.key.replace(/^task_/, 'therapist_')) : null);
+    const scoreItem = scoreByKey.get(academicRowScoreKey(row));
     // Passa row.module como fallback: se o ScoreItem não tem module_number,
     // usamos o módulo da atividade de origem (lesson/task/exam) antes de
     // recorrer à linha do tempo de liberações do aluno.
@@ -476,18 +498,17 @@ export function buildStudentScoreSummary(params, { studentUnlocks = [], moduleNu
   // daquele módulo — não o somatório de todos os módulos. Isso garante que ao
   // trocar de módulo no Controle de Pontuação, os valores exibidos sejam
   // próprios de cada módulo, sem espelhamento.
-  const scopedScore = moduleNumber
-    ? scopedRows.filter((r) => r.status === 'Avaliado').reduce(
-        (sum, r) => roundScore(sum + (r.score !== null ? roundScore(r.score) : 0)),
-        0
-      )
-    : academic.totalScore;
+  const scopedScore = scopedRows.filter((r) => r.status === 'Avaliado').reduce(
+    (sum, r) => roundScore(sum + (r.score !== null ? roundScore(r.score) : 0)),
+    0
+  );
 
   return {
     ...academic,
     totalScore: scopedScore,
     rows,
     scopedRows,
+    unresolvedScores: unresolved.filter((item) => normEmail(item.student_email) === email),
     activityCount: scopedRows.filter((r) => r.status === 'Avaliado').length,
     availableCount: scopedRows.length,
   };

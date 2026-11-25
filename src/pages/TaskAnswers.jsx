@@ -4,6 +4,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ArrowLeft, CheckCircle2, ChevronDown, ClipboardCheck, ExternalLink, MessageSquare, Search, Shuffle, Sparkles, WandSparkles } from 'lucide-react';
 import { toast } from 'sonner';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
 import { adminApi } from '@/lib/adminApi';
 import { LESSON_FEEDBACK_OPTIONS, randomLessonFeedback } from '@/lib/lessonFeedback';
 import { Button } from '@/components/ui/button';
@@ -74,8 +75,12 @@ function SubmissionCard({ submission, task }) {
 
 export default function TaskAnswers() {
   const { user: session } = useOutletContext();
-  const queryClient = useQueryClient();
   const course = session?.course || 'tcc';
+  return <CourseTaskAnswers key={course} session={session} course={course} />;
+}
+
+function CourseTaskAnswers({ session, course }) {
+  const queryClient = useQueryClient();
   const initialTask = new URLSearchParams(window.location.search).get('task') || 'all';
   const [taskFilter, setTaskFilter] = useState(initialTask);
   const [statusFilter, setStatusFilter] = useState('all');
@@ -84,12 +89,9 @@ export default function TaskAnswers() {
   const { data = {}, isLoading } = useQuery({
     queryKey: ['task-answer-data', course],
     queryFn: async () => {
-      const [tasks, submissions] = await Promise.all([
-        base44.entities.Task.filter({ course }, '-created_date', 500),
-        base44.entities.TaskSubmission.list('-created_date', 5000),
-      ]);
-      const ids = new Set(tasks.map((task) => task.id));
-      return { tasks: tasks.filter((task) => task.type === 'upload'), submissions: submissions.filter((item) => ids.has(item.task_id)) };
+      const tasks = (await filterCourseRecords(base44.entities.Task, course, {}, '-created_date', 500)).filter((task) => task.type === 'upload');
+      const submissions = await filterByParentIds(base44.entities.TaskSubmission, 'task_id', tasks.map((task) => task.id), {}, '-created_date', 5000);
+      return { tasks, submissions };
     },
   });
   const tasks = data.tasks || [];

@@ -1,8 +1,10 @@
 import React, { useEffect } from 'react';
-import { isAnnouncementVisible } from '@/lib/announcementVisibility';
+import { loadVisibleAnnouncements } from '@/lib/announcementVisibility';
+import { monitorEnrollments, newMonitorBatch } from '@/lib/monitorHistory';
 import { useOutletContext, useNavigate, useLocation } from 'react-router-dom';
 import { useQuery, useQueryClient, useMutation } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
 import { adminApi } from '@/lib/adminApi';
 import { FileText, Users, Trophy, Activity, Bell, BookOpen, ArrowRight, AlertTriangle, RefreshCw, Crown, Heart, Send, Smile, Sparkles, PartyPopper, Hand, MessageCircle, Share2, Gem, Pin } from 'lucide-react';
 import ServicosCard from '@/components/dashboard/ServicosCard';
@@ -10,6 +12,9 @@ import LessonCommentsPanel from '@/components/dashboard/LessonCommentsPanel';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 import { buildParticipationRanking } from '@/lib/participationUtils';
+import useRankingPodcasts from '@/hooks/useRankingPodcasts';
+import useRankingChallenges from '@/hooks/useRankingChallenges';
+import { loadSharedAreaRecords } from '@/lib/sharedAreaRecords';
 import { getAvatarPrefixedName, getInitials, resolveAvatarEmoji, buildProfileMap, resolveDisplayNameFromMaps } from '@/lib/avatarUtils';
 import useOvercomingWall from '@/hooks/useOvercomingWall';
 import { format, addDays } from 'date-fns';
@@ -73,7 +78,8 @@ export default function Dashboard() {
   const isTeacher = session?.role === 'admin';
   const { firstName: socialFirstName, isLoading: isSocialIdentityLoading } = useSocialIdentity(session);
   const userCourse = session?.course;
-  const { byEmail: moduleTrophiesByEmail } = useModuleTrophies(userCourse || 'tcc');
+  const { data: rankingPodcasts = [], isLoading: podcastsLoading, error: podcastsError } = useRankingPodcasts(isTeacher ? null : userCourse || 'tcc');
+  const { byEmail: moduleTrophiesByEmail } = useModuleTrophies(isTeacher ? null : userCourse || 'tcc');
   const [refreshing, setRefreshing] = React.useState(false);
   const [monitorSelectMode, setMonitorSelectMode] = React.useState(false);
   const [selectedMonitorEmails, setSelectedMonitorEmails] = React.useState(new Set());
@@ -108,14 +114,13 @@ export default function Dashboard() {
   };
 
   const { data: tasks = [] } = useQuery({
-    queryKey: ['tasks', userCourse || 'all'],
-    queryFn: () => userCourse ?
-    base44.entities.Task.filter({ course: userCourse }, '-created_date', 200) :
-    base44.entities.Task.list('-created_date', 200)
+    queryKey: ['dashboard-current-tasks', userCourse || 'tcc'],
+    queryFn: () => filterCourseRecords(base44.entities.Task, userCourse || 'tcc', {}, '-created_date', 300),
+    enabled: !isTeacher,
   });
 
   const { data: submissions = [] } = useQuery({
-    queryKey: ['submissions'],
+    queryKey: ['dashboard-submissions', isTeacher ? 'admin' : session?.email || session?.code],
     queryFn: () => base44.entities.TaskSubmission.filter(
       isTeacher ? {} : { student_email: session?.email || '' },
       '-created_date',
@@ -124,67 +129,70 @@ export default function Dashboard() {
     enabled: !!session
   });
 
-  const { data: allTaskSubmissions = [] } = useQuery({
+  const { data: allTaskSubmissions = [], isLoading: submissionsLoading, error: submissionsError } = useQuery({
     queryKey: ['dashboard-all-task-subs', userCourse || 'all'],
     queryFn: () => base44.entities.TaskSubmission.list('-created_date', 2000),
   });
 
-  const { data: allLessonProgresses = [] } = useQuery({
+  const { data: allLessonProgresses = [], isLoading: progressLoading, error: progressError } = useQuery({
     queryKey: ['dashboard-all-lesson-progress'],
     queryFn: () => base44.entities.LessonProgress.list('-created_date', 3000),
   });
-
-  const { data: allExams = [] } = useQuery({
-    queryKey: ['dashboard-all-exams', userCourse || 'all'],
-    queryFn: () => userCourse
-      ? base44.entities.Exam.filter({ course: userCourse }, '-created_date', 300)
-      : base44.entities.Exam.list('-created_date', 300),
+  const { data: rankingLessons = [], isLoading: lessonsLoading, error: lessonsError } = useQuery({
+    queryKey: ['dashboard-ranking-lessons', 'geral'],
+    queryFn: () => base44.entities.RecordedLesson.list('order', 1000),
+    enabled: isTeacher,
+  });
+  const { data: rankingTasks = [], isLoading: tasksLoading, error: tasksError } = useQuery({
+    queryKey: ['dashboard-ranking-tasks', 'geral'],
+    queryFn: () => base44.entities.Task.list('-created_date', 1000),
+    enabled: isTeacher,
   });
 
-  const { data: allExamSubmissions = [] } = useQuery({
-    queryKey: ['dashboard-all-exam-subs', userCourse || 'all'],
-    queryFn: () => userCourse
-      ? base44.entities.ExamSubmission.filter({ course: userCourse }, '-submitted_at', 2000)
-      : base44.entities.ExamSubmission.list('-submitted_at', 2000),
+  const { data: allExams = [], isLoading: examsLoading, error: examsError } = useQuery({
+    queryKey: ['dashboard-all-exams', isTeacher ? 'geral' : userCourse || 'all'],
+    queryFn: () => isTeacher
+      ? base44.entities.Exam.list('-created_date', 1000)
+      : filterCourseRecords(base44.entities.Exam, userCourse || 'tcc', {}, '-created_date', 300),
   });
 
-  const { data: allForumPosts = [] } = useQuery({
-    queryKey: ['dashboard-all-forum-posts', userCourse || 'all'],
-    queryFn: () => userCourse
-      ? base44.entities.ForumPost.filter({ course: userCourse }, '-created_date', 1500)
-      : base44.entities.ForumPost.list('-created_date', 1500),
+  const { data: allExamSubmissions = [], isLoading: examSubsLoading, error: examSubsError } = useQuery({
+    queryKey: ['dashboard-all-exam-subs', isTeacher ? 'geral' : userCourse || 'tcc', allExams.map((exam) => exam.id)],
+    queryFn: () => isTeacher ? base44.entities.ExamSubmission.list('-submitted_at', 2000)
+      : filterByParentIds(base44.entities.ExamSubmission, 'exam_id', allExams.map((exam) => exam.id), {}, '-submitted_at', 2000),
+    enabled: isTeacher || allExams.length > 0,
   });
 
-  const { data: allForumReplies = [] } = useQuery({
+  const { data: allForumPosts = [], isLoading: postsLoading, error: postsError } = useQuery({
+    queryKey: ['dashboard-all-forum-posts', isTeacher ? 'geral' : userCourse || 'all'],
+    queryFn: () => isTeacher
+      ? base44.entities.ForumPost.list('-created_date', 1500)
+      : filterCourseRecords(base44.entities.ForumPost, userCourse || 'tcc', {}, '-created_date', 1500),
+  });
+
+  const { data: allForumReplies = [], isLoading: repliesLoading, error: repliesError } = useQuery({
     queryKey: ['dashboard-all-forum-replies'],
     queryFn: () => base44.entities.ForumReply.list('-created_date', 2000),
   });
 
-  const { data: allMentorships = [] } = useQuery({
-    queryKey: ['dashboard-all-mentorships', userCourse || 'all'],
-    queryFn: () => userCourse
-      ? base44.entities.Mentorship.filter({ course: userCourse }, '-date', 500)
-      : base44.entities.Mentorship.list('-date', 500),
+  const { data: allMentorships = [], isLoading: mentorshipsLoading, error: mentorshipsError } = useQuery({
+    queryKey: ['dashboard-all-mentorships', isTeacher ? 'geral' : userCourse || 'all'],
+    queryFn: () => loadSharedAreaRecords(base44.entities.Mentorship, { course: userCourse || 'tcc', isAdmin: isTeacher, sort: '-date', limit: 500 }),
   });
 
-  const { data: allChallengeResponses = [] } = useQuery({
-    queryKey: ['dashboard-all-challenge-responses', userCourse || 'all'],
-    queryFn: () => userCourse
-      ? base44.entities.DailyChallengeResponse.filter({ course: userCourse }, '-date', 3000)
-      : base44.entities.DailyChallengeResponse.list('-date', 3000),
-  });
+  const { dailyChallenges, challengeResponses: allChallengeResponses, isLoading: challengesLoading, error: challengesError } = useRankingChallenges(isTeacher ? null : userCourse || 'tcc');
 
-  const { data: publishedScores = [] } = useQuery({
+  const { data: publishedScores = [], isLoading: profilesLoading, error: profilesError } = useQuery({
     queryKey: ['student-profiles-score-overview'],
     queryFn: () => base44.entities.StudentProfile.list('-updated_date', 10000)
   });
 
-  const { data: therapistPairings = [] } = useQuery({
+  const { data: therapistPairings = [], isLoading: pairingsLoading, error: pairingsError } = useQuery({
     queryKey: ['therapist-pairings-dashboard'],
     queryFn: () => base44.entities.TherapistPairing.list('-pairing_date', 500)
   });
 
-  const { data: accessCodes = [] } = useQuery({
+  const { data: accessCodes = [], isLoading: codesLoading, error: codesError } = useQuery({
     queryKey: ['access-codes'],
     queryFn: () => base44.entities.AccessCode.list('-created_date', 2000)
   });
@@ -231,10 +239,9 @@ export default function Dashboard() {
   };
 
   const { data: lessons = [] } = useQuery({
-    queryKey: ['lessons', userCourse || 'all'],
-    queryFn: () => userCourse ?
-    base44.entities.RecordedLesson.filter({ course: userCourse }, 'order', 200) :
-    base44.entities.RecordedLesson.list('order', 200)
+    queryKey: ['dashboard-current-lessons', userCourse || 'tcc'],
+    queryFn: () => filterCourseRecords(base44.entities.RecordedLesson, userCourse || 'tcc', {}, 'order', 300),
+    enabled: !isTeacher,
   });
 
   const { data: progresses = [] } = useQuery({
@@ -247,19 +254,23 @@ export default function Dashboard() {
 
   useEffect(() => {
     if (isTeacher || !session?.email) return;
-    const myCode = accessCodes.find((c) => c.student_email === session.email);
+    const email = String(session.email).trim().toLowerCase();
+    const candidates = accessCodes.filter((code) => String(code.student_email || '').trim().toLowerCase() === email
+      && (code.course || 'tcc') === (userCourse || 'tcc') && code.is_active !== false);
+    const myCode = candidates.find((code) => code.id === session.codeId)
+      || candidates.find((code) => String(code.code || '').toUpperCase() === String(session.code || '').toUpperCase())
+      || candidates[0];
     if (!myCode?.id) return;
     const markOnline = () => base44.entities.AccessCode.update(myCode.id, { is_online: true, last_seen_at: new Date().toISOString() });
     markOnline();
     const timer = setInterval(markOnline, 30000);
     return () => clearInterval(timer);
-  }, [accessCodes, isTeacher, session?.email]);
+  }, [accessCodes, isTeacher, session?.email, session?.code, session?.codeId, userCourse]);
 
-  const { data: allAnnouncements = [] } = useQuery({
-    queryKey: ['announcements'],
-    queryFn: () => base44.entities.Announcement.list('-created_date', 20)
+  const { data: announcements = [] } = useQuery({
+    queryKey: ['visible-announcements', isTeacher ? 'admin' : session?.email, isTeacher ? 'geral' : userCourse || 'tcc', 20],
+    queryFn: () => loadVisibleAnnouncements(base44.entities.Announcement, { email: session?.email, course: userCourse || 'tcc', isAdmin: isTeacher, limit: 20 }),
   });
-  const announcements = allAnnouncements.filter((item) => isAnnouncementVisible(item, session?.email, isTeacher));
 
   const visibleTasks = isTeacher ? tasks : tasks.filter((task) => !task.is_hidden);
   const visibleLessons = isTeacher ? lessons : lessons.filter((lesson) => !lesson.is_hidden);
@@ -268,11 +279,9 @@ export default function Dashboard() {
   submissions.filter((s) => s.status === 'submitted').length :
   visibleTasks.filter((t) => isTaskAvailable(t, moduleUnlocked) && !submissions.find((s) => s.task_id === t.id)).length;
 
-  const studentCount = accessCodes.filter((c) => {
-    if (!c.is_active) return false;
-    if (!userCourse) return true;
-    return c.course === userCourse || userCourse === 'tcc' && !c.course;
-  }).length;
+  const studentCount = isTeacher
+    ? new Set(accessCodes.filter((c) => c.is_active && c.student_email).map((c) => c.student_email.trim().toLowerCase())).size
+    : accessCodes.filter((c) => c.is_active && (!userCourse || c.course === userCourse || (userCourse === 'tcc' && !c.course))).length;
   const getTherapistContact = (email) => {
     const profile = publishedScores.find((p) => p.student_email === email);
     return profile?.whatsapp || profile?.email || email || 'contato não informado';
@@ -330,9 +339,10 @@ export default function Dashboard() {
         accessCodes,
         publishedScores,
         {
-          lessons,
+          lessons: isTeacher ? rankingLessons : lessons,
+          podcasts: rankingPodcasts,
           lessonProgresses: allLessonProgresses,
-          tasks,
+          tasks: isTeacher ? rankingTasks : tasks,
           taskSubmissions: allTaskSubmissions,
           exams: allExams,
           examSubmissions: allExamSubmissions,
@@ -341,14 +351,18 @@ export default function Dashboard() {
           mentorships: allMentorships,
           therapistPairings,
           challengeResponses: allChallengeResponses,
+          dailyChallenges,
         },
-        { course: userCourse || 'tcc' }
+        { course: isTeacher ? null : userCourse || 'tcc' }
       ),
     [
       accessCodes,
       publishedScores,
+      rankingLessons,
+      rankingPodcasts,
       lessons,
       allLessonProgresses,
+      rankingTasks,
       tasks,
       allTaskSubmissions,
       allExams,
@@ -358,71 +372,74 @@ export default function Dashboard() {
       allMentorships,
       therapistPairings,
       allChallengeResponses,
+      dailyChallenges,
+      isTeacher,
       userCourse,
     ]
   );
+
+  // Nunca selecionar monitores a partir de um ranking incompleto.
+  const selectionLoading = [podcastsLoading, submissionsLoading, progressLoading, lessonsLoading, tasksLoading,
+    examsLoading, examSubsLoading, postsLoading, repliesLoading, mentorshipsLoading, challengesLoading,
+    profilesLoading, pairingsLoading, codesLoading].some(Boolean);
+  const selectionError = [podcastsError, submissionsError, progressError, lessonsError, tasksError,
+    examsError, examSubsError, postsError, repliesError, mentorshipsError, challengesError,
+    profilesError, pairingsError, codesError].some(Boolean);
 
   const myRankingEntry = ranking.find((r) => String(r.email || '').toLowerCase() === studentEmailLower);
   const myParticipations = myRankingEntry?.total || 0;
 
   const handleSaveMonitors = async () => {
-    if (selectedMonitorEmails.size === 0) return;
+    if (!isTeacher || selectedMonitorEmails.size === 0 || savingMonitors || selectionLoading || selectionError) return;
+    const selected = [...selectedMonitorEmails].map((email) => ({ email }));
+    const enrollments = monitorEnrollments(selected, accessCodes);
+    const foundEmails = new Set(enrollments.map(({ entry }) => entry.email.toLowerCase().trim()));
+    if (selected.some(({ email }) => !foundEmails.has(email.toLowerCase().trim()))) {
+      toast.error('Não foi encontrada matrícula ativa para todos os selecionados.');
+      return;
+    }
+    if (!window.confirm('Registrar um novo lote nas turmas dos alunos selecionados? A seleção atual dessas turmas será substituída, mas o histórico e os certificados serão preservados.')) return;
     setSavingMonitors(true);
-    const periodStart = format(new Date(), 'yyyy-MM-dd');
-    const periodEnd = format(addDays(new Date(), 6), 'yyyy-MM-dd');
-    const existing = await adminApi.list('MonitorHistory', { sort_by: '-period_start', limit: 100 });
-    const courseExisting = existing.filter((m) => m.course === userCourse || !m.course);
-    const latestExistingPeriodStart = courseExisting.reduce(
-      (max, m) => (!max || m.period_start > max ? m.period_start : max),
-      null
-    );
-    const currentBatch = latestExistingPeriodStart
-      ? courseExisting.filter((m) => m.period_start === latestExistingPeriodStart)
-      : [];
-    for (const m of currentBatch) await adminApi.delete('MonitorHistory', m.id);
-    const oldMonitorAnnouncements = await adminApi.list('Announcement', { filter: { course: userCourse || 'tcc' }, sort_by: '-created_date', limit: 300 });
-    for (const announcement of oldMonitorAnnouncements) {
-      const isMonitorNotice = Boolean(announcement.certificate_monitor_id) || (announcement.title || '').includes('Monitor(a) da Semana');
-      if (isMonitorNotice) await adminApi.delete('Announcement', announcement.id);
+    try {
+      const periodStart = format(new Date(), 'yyyy-MM-dd');
+      const periodEnd = format(addDays(new Date(), 6), 'yyyy-MM-dd');
+      const batch = newMonitorBatch();
+      const byCourse = new Map();
+      // Um aluno com várias matrículas recebe um registro em cada curso, sem
+      // atribuir arbitrariamente o primeiro código ao lote geral.
+      for (const { entry, course, rankPosition } of enrollments) {
+        const email = entry.email;
+        const studentName = getDisplayName(email);
+        const { record: monitorRecord } = await adminApi.create('MonitorHistory', {
+          student_email: email, student_name: studentName, period_start: periodStart,
+          period_end: periodEnd, rank_position: rankPosition, course, ...batch,
+        });
+        await adminApi.create('Announcement', {
+          title: '🏅 Você é Monitor(a) da Semana!',
+          content: `${studentName}, parabéns! Você foi selecionado(a) como ${rankPosition}º monitor(a) da semana. Abra o link do certificado para baixar o PDF e escolher onde salvar no seu dispositivo.`,
+          type: 'info', course, recipient_email: email, certificate_monitor_id: monitorRecord.id,
+        });
+        byCourse.set(course, [...(byCourse.get(course) || []), email]);
+      }
+      for (const [course, emails] of byCourse) {
+        const names = emails.map((email) => getDisplayName(email));
+        await adminApi.create('Achievement', {
+          dedupe_key: `monitor-batch:${course}:${batch.batch_id}`,
+          student_email: emails[0], mentioned_emails: emails, course, kind: 'monitor',
+          title: 'Monitores da Semana',
+          message: `🏅 Monitores da Semana: ${names.join(', ')}. Parabéns pela dedicação — celebre com a turma!`,
+          occurred_at: batch.batch_created_at,
+        });
+      }
+      toast.success('✅ Monitores salvos com sucesso!');
+      setMonitorSelectMode(false);
+      setSelectedMonitorEmails(new Set());
+    } catch (error) {
+      toast.error(`Não foi possível concluir o lote. Confira os registros salvos antes de tentar novamente: ${error?.message || 'tente novamente.'}`);
+    } finally {
+      await queryClient.invalidateQueries();
+      setSavingMonitors(false);
     }
-    const emailsArr = [...selectedMonitorEmails];
-    for (let i = 0; i < emailsArr.length; i++) {
-      const email = emailsArr[i];
-      const code = accessCodes.find((c) => c.student_email === email);
-      const studentName = getDisplayName(email);
-      const { record: monitorRecord } = await adminApi.create('MonitorHistory', {
-        student_email: email,
-        student_name: studentName,
-        period_start: periodStart,
-        period_end: periodEnd,
-        rank_position: i + 1,
-        course: userCourse || 'tcc'
-      });
-      await adminApi.create('Announcement', {
-        title: '🏅 Você é Monitor(a) da Semana!',
-        content: `${studentName}, parabéns! Você foi selecionado(a) como ${i + 1}º monitor(a) da semana. Abra o link do certificado para baixar o PDF e escolher onde salvar no seu dispositivo.`,
-        type: 'info',
-        course: userCourse || 'tcc',
-        recipient_email: email,
-        certificate_monitor_id: monitorRecord.id,
-      });
-    }
-    const monitorNames = emailsArr.map((email) => getDisplayName(email));
-    await adminApi.create('Achievement', {
-      dedupe_key: `monitor-batch:${userCourse || 'tcc'}:${periodStart}`,
-      student_email: emailsArr[0],
-      mentioned_emails: emailsArr,
-      course: userCourse || 'tcc',
-      kind: 'monitor',
-      title: 'Monitores da Semana',
-      message: `🏅 Monitores da Semana: ${monitorNames.join(', ')}. Parabéns pela dedicação — celebre com a turma!`,
-      occurred_at: new Date().toISOString(),
-    });
-    await queryClient.invalidateQueries();
-    toast.success('✅ Monitores salvos com sucesso!');
-    setMonitorSelectMode(false);
-    setSelectedMonitorEmails(new Set());
-    setSavingMonitors(false);
   };
 
   const handleRefreshAll = async () => {
@@ -819,7 +836,8 @@ export default function Dashboard() {
           <div className="flex flex-wrap items-center justify-end gap-2">
                 <button
                   onClick={() => setMonitorSelectMode(true)}
-                  className="flex items-center gap-1.5 text-xs font-bold bg-yellow-100 text-yellow-800 border border-yellow-300 px-3 py-1.5 rounded-xl hover:bg-yellow-200 transition-colors">
+                  disabled={selectionLoading || selectionError}
+                  className="flex items-center gap-1.5 text-xs font-bold bg-yellow-100 text-yellow-800 border border-yellow-300 px-3 py-1.5 rounded-xl hover:bg-yellow-200 disabled:opacity-50 transition-colors">
                   <Crown size={12} /> Selecionar Monitores
                 </button>
               </div> :
@@ -830,13 +848,15 @@ export default function Dashboard() {
                 </button>
                 <button
               onClick={handleSaveMonitors}
-              disabled={selectedMonitorEmails.size === 0 || savingMonitors}
+              disabled={selectedMonitorEmails.size === 0 || savingMonitors || selectionLoading || selectionError}
               className="flex items-center gap-1.5 text-xs font-bold bg-primary text-primary-foreground px-3 py-1.5 rounded-xl disabled:opacity-50 hover:opacity-90 transition-opacity">
                   <Crown size={12} /> {savingMonitors ? 'Salvando...' : 'Salvar Monitores'}
                 </button>
               </div>
             }
           </div>
+          {selectionLoading && <p role="status" className="mb-3 text-xs text-muted-foreground">Carregando dados do ranking...</p>}
+          {selectionError && <p role="alert" className="mb-3 text-xs text-destructive">Não foi possível carregar todos os dados do ranking. <button type="button" className="underline" onClick={() => queryClient.invalidateQueries()}>Tentar novamente</button></p>}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
             {visibleStudentRanking.map((r, i) => {
               const code = accessCodes.find((c) => c.student_email === r.email);
@@ -908,12 +928,12 @@ export default function Dashboard() {
           subtitle={isTeacher ? 'Ver alunos' : 'Total de atividades realizadas'} />
         
         <StatCard
-          title={isTeacher ? 'Total de Aulas' : 'Aulas Assistidas'}
-          value={isTeacher ? lessons.length : `${watchedCount}/${visibleLessons.length}`}
+          title={isTeacher ? 'Aulas de todos os cursos' : 'Aulas Assistidas'}
+          value={isTeacher ? rankingLessons.length : `${watchedCount}/${visibleLessons.length}`}
           icon={BookOpen}
           iconBg="bg-purple-500"
           to="/lessons"
-          subtitle="Ir para Videoaulas" />
+          subtitle={isTeacher ? "Abrir videoaulas do curso atual" : "Ir para Videoaulas"} />
         
       </div>
 

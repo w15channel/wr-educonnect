@@ -5,9 +5,10 @@ import {
   isDiamondRecognitionPost,
   isSelectedAugustContributor,
 } from '../../shared/augustContributionAwards.ts';
+import { syncAchievements } from '../../shared/wallAchievements.ts';
+import { challengeResponseCourse } from '../../shared/courseProgress.js';
 
 const norm = (value) => String(value || '').trim().toLowerCase();
-const dateOf = (record) => record.updated_date || record.submitted_at || record.created_date || record.date || new Date().toISOString();
 
 const PIN_MARKER_RE = /^📌\[PIN:(\d{4}-\d{2}-\d{2})\]\s*/;
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -73,77 +74,6 @@ async function resolveRecipients(base44, payload, targetType) {
   return { recipients: known ? [claimedOwner] : [] };
 }
 
-async function syncAchievements(base44, user, requestedCourse) {
-  const service = base44.asServiceRole.entities;
-  const course = requestedCourse || user.course || 'tcc';
-  const [codes, lessons, books, tasks, exams, progresses, submissions, examSubs, challenges, existing] = await Promise.all([
-    service.AccessCode.list('-created_date', 10000), service.RecordedLesson.list('order', 1000),
-    service.BookChapter.filter({ course }, 'order', 1000), service.Task.list('-created_date', 1000),
-    service.Exam.list('-created_date', 1000), service.LessonProgress.list('-updated_date', 10000),
-    service.TaskSubmission.list('-created_date', 10000), service.ExamSubmission.list('-submitted_at', 10000),
-    service.DailyChallengeResponse.list('-created_date', 10000), service.Achievement.list('-occurred_at', 20000),
-  ]);
-  const students = new Set(codes.filter((c) => c.student_email && (c.course === course || (course === 'tcc' && !c.course))).map((c) => norm(c.student_email)));
-  const lessonMap = new Map(lessons.map((x) => [x.id, x]));
-  const bookMap = new Map(books.map((x) => [`apostila:${x.chapter_id}:${x.lesson_id}`, x]));
-  const taskMap = new Map(tasks.map((x) => [x.id, x]));
-  const examMap = new Map(exams.map((x) => [x.id, x]));
-  const known = new Set(existing.map((x) => x.dedupe_key));
-  const candidates = [];
-  const add = (key, record, kind, message, title = '') => {
-    const email = norm(record.student_email);
-    if (!students.has(email) || known.has(key)) return;
-    known.add(key); candidates.push({ dedupe_key: key, student_email: email, course, kind, title, message, source_id: record.id, occurred_at: dateOf(record) });
-  };
-  for (const record of progresses.filter((x) => x.watched)) {
-    const video = lessonMap.get(record.lesson_id);
-    const book = bookMap.get(record.lesson_id);
-    if (video) add(`lesson:${record.id}`, record, 'lesson', `concluiu a aula “${video.title || 'Nova aula'}”.`, video.title);
-    if (book) add(`book:${record.student_email}:${record.lesson_id}`, record, 'book_lesson', `concluiu a aula “${book.lesson_title || book.title || 'Aula da apostila'}” na apostila.`, book.lesson_title || book.title);
-  }
-  // A primeira atividade concluída marca o início da jornada. Uma única coroa
-  // é mantida por aluno, mesmo se houver Aula 1 em vídeo e na apostila.
-  const firstVideoIds = new Set(lessons.filter((lesson) => Number(lesson.order) === 1 || /^aula\s*1\b/i.test(String(lesson.title || ''))).map((lesson) => lesson.id));
-  const firstBookIds = new Set(books.filter((lesson) => Number(lesson.lesson_id) === 1 || /^aula\s*1\b/i.test(String(lesson.lesson_title || lesson.title || ''))).map((lesson) => `apostila:${lesson.chapter_id}:${lesson.lesson_id}`));
-  for (const email of students) {
-    const initial = progresses.filter((progress) => norm(progress.student_email) === email && progress.watched && (firstVideoIds.has(progress.lesson_id) || firstBookIds.has(progress.lesson_id))).sort((a, b) => new Date(dateOf(a)) - new Date(dateOf(b)))[0];
-    if (initial) add(`beginner:${course}:${email}`, { ...initial, student_email: email }, 'beginner', 'concluiu a atividade inicial e conquistou a Coroa Bronze do Iniciante. 👑', 'Coroa Bronze do Iniciante');
-  }
-  for (const record of submissions) { const item = taskMap.get(record.task_id); if (item) add(`task:${record.id}`, record, 'task', `respondeu a tarefa “${item.title || 'Nova tarefa'}”.`, item.title); }
-  for (const record of examSubs.filter((r) => r.passed !== false)) { const item = examMap.get(record.exam_id); if (item) add(`exam:${record.id}`, record, 'exam', `foi aprovado(a) em “${item.title || 'uma avaliação'}”.`, item.title); }
-  for (const record of challenges) add(`challenge:${record.id}`, record, 'challenge', 'venceu mais uma etapa da ofensiva diária.');
-  const emailsWithDiamond = new Set(existing.filter((x) => x.kind === 'tuition').map((x) => norm(x.student_email)));
-  for (const email of students) {
-    if (emailsWithDiamond.has(email)) continue;
-    const key = `diamond:all-students:${course}:${email}`;
-    if (known.has(key)) continue;
-    known.add(key);
-    emailsWithDiamond.add(email);
-    const nowIso = new Date().toISOString();
-    candidates.push({
-      dedupe_key: key,
-      student_email: email,
-      course,
-      kind: 'tuition',
-      title: 'Diamante da Contribuição',
-      message: 'conquistou o Diamante da Contribuição por fazer parte e fortalecer nossa comunidade. 💎',
-      mentioned_emails: [email],
-      source_id: `diamond-all-${email}`,
-      occurred_at: nowIso,
-      student_feature_until: new Date(Date.now() + 15 * DAY_MS).toISOString(),
-      wall_highlight_until: new Date(Date.now() + 7 * DAY_MS).toISOString(),
-    });
-  }
-  const modules = new Map();
-  for (const book of books) { if (!modules.has(book.chapter_id)) modules.set(book.chapter_id, []); modules.get(book.chapter_id).push(book); }
-  for (const email of students) for (const [moduleId, moduleLessons] of modules) {
-    if (!moduleLessons.length || !moduleLessons.every((lesson) => progresses.some((p) => norm(p.student_email) === email && p.watched && p.lesson_id === `apostila:${lesson.chapter_id}:${lesson.lesson_id}`))) continue;
-    const latest = progresses.filter((p) => norm(p.student_email) === email && moduleLessons.some((l) => p.lesson_id === `apostila:${l.chapter_id}:${l.lesson_id}`)).sort((a,b) => new Date(dateOf(b)) - new Date(dateOf(a)))[0];
-    add(`module:${email}:${moduleId}`, { ...latest, student_email: email, id: moduleId }, 'module', `concluiu o ${moduleLessons[0].chapter_title || moduleId}.`, moduleLessons[0].chapter_title || moduleId);
-  }
-  for (const achievement of candidates) await service.Achievement.create(achievement);
-  return { created: candidates.length };
-}
 
 export default async function(req) {
   try {
@@ -298,24 +228,65 @@ export default async function(req) {
     if (payload.action === 'bootstrap') {
       const service = base44.asServiceRole.entities;
       const course = payload.course || user.course || 'tcc';
-      if (user.course && course !== user.course) return Response.json({ error: 'Curso não autorizado.' }, { status: 403 });
-      // O bootstrap é somente leitura e executa consultas independentes em paralelo.
-      // Sincronizações pesadas continuam disponíveis pela ação `sync`, sem
-      // bloquear cada abertura da dashboard.
-      const [allAccessCodes, messages, lessonProgresses, taskSubmissions, examSubmissions, challengeResponses, forumPosts, pairings, lessons, tasks, exams, savedAchievements, shared, notices, liveSessions, calendarEvents, reactions, allNotifications, personalPosts, readReceipts, monitorHistory] = await Promise.all([
+      if (course !== (user.course || 'tcc')) return Response.json({ error: 'Curso não autorizado.' }, { status: 403 });
+      const courseQuery = course === 'tcc' ? { $in: ['tcc', null, ''] } : course;
+      const noRecipient = { $in: [null, ''] };
+      const [allAccessCodes, messages, lessonProgresses, taskSubmissions, examSubmissions, challengeResponses, challengeDefinitions, forumPosts, pairings, lessons, tasks, exams, savedAchievements, shared, courseNotices, generalNotices, personalNotices, courseLiveSessions, generalLiveSessions, calendarEvents, reactions, allNotifications, personalPosts, readReceipts, monitorHistory] = await Promise.all([
         service.AccessCode.list('-created_date', 2000), service.ChatMessage.filter({ session_id: `class_chat_${course}` }, 'created_date', 150),
         service.LessonProgress.list('-created_date', 200), service.TaskSubmission.list('-created_date', 150), service.ExamSubmission.list('-submitted_at', 100),
-        service.DailyChallengeResponse.list('-created_date', 150), service.ForumPost.list('-created_date', 150), service.TherapistPairing.list('-updated_date', 100),
+        service.DailyChallengeResponse.list('-created_date', 150), service.DailyChallenge.list('-created_date', 2000), service.ForumPost.list('-created_date', 150), service.TherapistPairing.list('-updated_date', 100),
         service.RecordedLesson.list('-created_date', 500), service.Task.list('-created_date', 300), service.Exam.list('-created_date', 300),
-        service.Achievement.filter({ course }, '-occurred_at', 150), service.WallPublication.filter({ course }, '-published_at', 50),
-        service.Announcement.filter({ course }, '-created_date', 50), service.LiveSession.filter({ course }, '-scheduled_at', 50), service.CalendarEvent.list('-date', 100),
+        service.Achievement.filter({ course: courseQuery }, '-occurred_at', 150), service.WallPublication.filter({ course }, '-published_at', 50),
+        service.Announcement.filter({ course: courseQuery, recipient_email: noRecipient }, '-created_date', 50),
+        service.Announcement.filter({ is_general: true, recipient_email: noRecipient }, '-created_date', 50),
+        service.Announcement.filter({ recipient_email: user.email }, '-created_date', 50),
+        service.LiveSession.filter({ course: courseQuery }, '-scheduled_at', 50), service.LiveSession.filter({ is_general: true }, '-scheduled_at', 50), service.CalendarEvent.list('-date', 100),
         service.AchievementReaction.list('-created_date', 750), service.Notification.filter({ recipient_email: user.email }, '-created_date', 50),
         service.StudentWallPost.filter({ student_email: user.email }, '-published_at', 30), service.WallReadReceipt.filter({ reader_email: user.email }, '-read_at', 250),
-        service.MonitorHistory.filter({ course }, '-period_start', 50),
+        service.MonitorHistory.filter({ course: courseQuery }, '-period_start', 50),
       ]);
-      const accessCodes = allAccessCodes.filter((item) => item.course === course || (course === 'tcc' && !item.course));
+      const belongs = (item) => (item?.course || 'tcc') === course;
+      // Contatos desativados permanecem reconhecíveis para leitura de DMs antigas.
+      const courseCodes = allAccessCodes.filter((item) => belongs(item) && item.student_email);
+      const emails = new Set(courseCodes.map((item) => norm(item.student_email)));
+      // Nunca devolvemos códigos de acesso nem IDs de credencial de terceiros.
+      const accessCodes = courseCodes.map((item) => ({
+        id: `contact:${norm(item.student_email)}`, course: item.course || 'tcc', student_email: item.student_email,
+        student_name: item.student_name, profile_name: item.profile_name,
+        profile_photo_url: item.profile_photo_url, profile_avatar_color: item.profile_avatar_color,
+        profile_avatar_emoji: item.profile_avatar_emoji, is_active: item.is_active,
+        is_online: item.is_online, last_seen_at: item.last_seen_at,
+      }));
+      const courseLessons = lessons.filter(belongs);
+      const courseTasks = tasks.filter(belongs);
+      const courseExams = exams.filter(belongs);
+      const lessonIds = new Set(courseLessons.map((item) => item.id));
+      const taskIds = new Set(courseTasks.map((item) => item.id));
+      const examIds = new Set(courseExams.map((item) => item.id));
+      const challengeById = new Map(challengeDefinitions.map((item) => [item.id, item]));
+      const activityRecords = {
+        lessonProgresses: lessonProgresses.filter((item) => emails.has(norm(item.student_email)) && lessonIds.has(item.lesson_id)).map(({ id, student_email, lesson_id, watched, updated_date, created_date }) => ({ id, student_email, lesson_id, watched, updated_date, created_date })),
+        taskSubmissions: taskSubmissions.filter((item) => emails.has(norm(item.student_email)) && taskIds.has(item.task_id)).map(({ id, student_email, task_id, submitted_at, created_date }) => ({ id, student_email, task_id, submitted_at, created_date })),
+        examSubmissions: examSubmissions.filter((item) => emails.has(norm(item.student_email)) && examIds.has(item.exam_id)).map(({ id, student_email, exam_id, submitted_at, created_date }) => ({ id, student_email, exam_id, submitted_at, created_date })),
+        challengeResponses: challengeResponses.filter((item) => emails.has(norm(item.student_email)) && challengeResponseCourse(item, challengeById) === course).map(({ id, student_email, challenge_id, updated_date, created_date, date }) => ({ id, student_email, challenge_id, course, updated_date, created_date, date })),
+        // A origem é preservada mesmo após remover o conteúdo privado do post.
+        forumPosts: forumPosts.filter((item) => emails.has(norm(item.author_email)) && belongs(item)).map(({ id, author_email, author_role, space, created_date }) => ({ id, author_email, author_role, space, course, created_date })),
+        pairings: pairings.filter((item) => emails.has(norm(item.therapist_email)) || emails.has(norm(item.patient_email))).map(({ id, therapist_email, patient_email, therapist_submitted, patient_submitted, updated_date, created_date }) => ({ id, therapist_email, patient_email, therapist_submitted, patient_submitted, updated_date, created_date })),
+        lessons: courseLessons.map(({ id, title, course }) => ({ id, title, course })),
+        tasks: courseTasks.map(({ id, title, course }) => ({ id, title, course })),
+        exams: courseExams.map(({ id, title, course }) => ({ id, title, course })),
+      };
+      const notices = [...new Map([...courseNotices, ...generalNotices, ...personalNotices]
+        .filter((item) => item.type !== 'unlock_rule' && !String(item.title || '').startsWith('Solicitação de Certificado') && (item.recipient_email
+          ? norm(item.recipient_email) === user.email
+          : item.is_general === true || belongs(item)))
+        .map((item) => [item.id, item])).values()];
+      const liveSessions = [...new Map([...courseLiveSessions, ...generalLiveSessions]
+        .filter((item) => item.is_general === true || belongs(item)).map((item) => [item.id, item])).values()];
+      const visibleCalendar = calendarEvents.filter((item) => !item.student_email || norm(item.student_email) === user.email);
+      const visibleReactions = reactions.filter((item) => emails.has(norm(item.target_owner_email)));
       const notifications = allNotifications.filter((item) => item.type === 'wall_reaction' || item.type === 'wall_reply');
-      return Response.json({ success: true, accessCodes, messages, activityRecords: { lessonProgresses, taskSubmissions, examSubmissions, challengeResponses, forumPosts, pairings, lessons, tasks, exams }, savedAchievements, institutionalRecords: { shared, notices, liveSessions, calendarEvents }, reactions, notifications, personalPosts, readReceipts, monitorHistory });
+      return Response.json({ success: true, accessCodes, messages, activityRecords, savedAchievements: savedAchievements.filter(belongs), institutionalRecords: { shared, notices, liveSessions, calendarEvents: visibleCalendar }, reactions: visibleReactions, notifications, personalPosts, readReceipts, monitorHistory });
     }
     if (payload.action === 'profiles') {
       const service = base44.asServiceRole.entities;
@@ -336,8 +307,12 @@ export default async function(req) {
       if (!prior.length) await base44.asServiceRole.entities.WallReadReceipt.create({ dedupe_key: dedupeKey, reader_email: user.email, highlight_key: highlightKey, read_at: new Date().toISOString() });
       return Response.json({ success: true, duplicate: prior.length > 0 });
     }
-    if (payload.action === 'sync') return Response.json({ success: true, ...(await syncAchievements(base44, user, payload.course)) });
+    if (payload.action === 'sync') {
+      if (payload.course && payload.course !== (user.course || 'tcc')) return Response.json({ error: 'Curso não autorizado.' }, { status: 403 });
+      return Response.json({ success: true, ...(await syncAchievements(base44, user, payload.course)) });
+    }
     if (payload.action === 'publish') {
+      if (payload.course && payload.course !== (user.course || 'tcc')) return Response.json({ error: 'Curso não autorizado.' }, { status: 403 });
       const kind = String(payload.kind || 'achievement').trim().slice(0, 40);
       const title = String(payload.title || '').trim().slice(0, 160);
       const message = String(payload.message || '').trim().slice(0, 500);

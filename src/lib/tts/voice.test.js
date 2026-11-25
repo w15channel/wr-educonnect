@@ -33,7 +33,7 @@ describe('voice pool (pf_dora.bin, 510×256 f32)', () => {
   });
 });
 
-describe('styleSlotForTokenCount (heurística do kokoro.js)', () => {
+describe('styleSlotForTokenCount (fórmula do kokoro-js — hexgrad/kokoro)', () => {
   it('clamp: 0..509', () => {
     expect(styleSlotForTokenCount(0)).toBe(0);
     expect(styleSlotForTokenCount(1)).toBe(0);

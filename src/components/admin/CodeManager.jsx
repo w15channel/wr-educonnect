@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { generateCode, getSession } from '@/lib/customAuth';
+import { deleteAccessCodePreservingHistory } from '@/lib/accessCodeActions';
 import { Plus, Copy, Trash2, ToggleLeft, ToggleRight, RefreshCw, Pencil, Check, X, UserCog } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -30,7 +31,7 @@ export default function CodeManager({ course: lockedCourse }) {
     queryFn: () => base44.entities.AccessCode.list('-created_date', 200),
   });
 
-  const COURSE_PREFIX = { tcc: 'EDU-', psicanalise: 'PSI-', sexologia: 'SEX-' };
+  const COURSE_PREFIX = { tcc: 'EDU-', psicanalise: 'PSI-', sexologia: 'SEX-', 'aconselhamento-familiar': 'FAM-' };
   const lockedPrefix = lockedCourse ? COURSE_PREFIX[lockedCourse] : null;
   const filteredCodes = lockedCourse
     ? allCodes.filter(c =>
@@ -95,36 +96,12 @@ export default function CodeManager({ course: lockedCourse }) {
   });
 
   const deleteMutation = useMutation({
-    mutationFn: async (code) => {
-      const email = code.student_email;
-      // Cascade delete all student data
-      const [profiles, submissions, progresses, tuitions, attendances, scoreItems, chatMessages, forumPosts, forumReplies] = await Promise.all([
-        email ? base44.entities.StudentProfile.filter({ student_email: email }, '-created_date', 200) : [],
-        email ? base44.entities.TaskSubmission.filter({ student_email: email }, '-created_date', 500) : [],
-        email ? base44.entities.LessonProgress.filter({ student_email: email }, '-created_date', 500) : [],
-        email ? base44.entities.Tuition.filter({ student_email: email }, '-created_date', 500) : [],
-        email ? base44.entities.LiveAttendance.filter({ student_email: email }, '-created_date', 500) : [],
-        email ? base44.entities.ScoreItem.filter({ student_email: email }, '-created_date', 500) : [],
-        email ? base44.entities.ChatMessage.filter({ author_email: email }, '-created_date', 500) : [],
-        email ? base44.entities.ForumPost.filter({ author_email: email }, '-created_date', 500) : [],
-        email ? base44.entities.ForumReply.filter({ author_email: email }, '-created_date', 500) : [],
-      ]);
-      await Promise.all([
-        ...profiles.map(r => base44.entities.StudentProfile.delete(r.id)),
-        ...submissions.map(r => base44.entities.TaskSubmission.delete(r.id)),
-        ...progresses.map(r => base44.entities.LessonProgress.delete(r.id)),
-        ...tuitions.map(r => base44.entities.Tuition.delete(r.id)),
-        ...attendances.map(r => base44.entities.LiveAttendance.delete(r.id)),
-        ...scoreItems.map(r => base44.entities.ScoreItem.delete(r.id)),
-        ...chatMessages.map(r => base44.entities.ChatMessage.delete(r.id)),
-        ...forumPosts.map(r => base44.entities.ForumPost.delete(r.id)),
-        ...forumReplies.map(r => base44.entities.ForumReply.delete(r.id)),
-      ]);
-      return base44.entities.AccessCode.delete(code.id);
-    },
+    // Um email pode ter matrículas em vários cursos. Remover uma credencial
+    // não deve apagar perfil, entregas ou históricos compartilhados.
+    mutationFn: (code) => deleteAccessCodePreservingHistory(base44.entities.AccessCode, code),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['access-codes'] });
-      toast.success('Aluno e todos os dados excluídos.');
+      toast.success('Código excluído. Os demais dados do aluno foram preservados.');
     },
     onError: (err) => {
       toast.error(`Erro ao excluir: ${err.message}`);
@@ -170,7 +147,7 @@ export default function CodeManager({ course: lockedCourse }) {
       <div className="bg-card p-5 rounded-2xl border border-border shadow-sm">
         <div className="flex items-center justify-between gap-3 mb-4">
           <h3 className="font-semibold text-foreground">Gerar Novo Código</h3>
-          {lockedCourse === 'tcc' && (
+          {(!lockedCourse || lockedCourse === 'tcc') && (
             <Button variant="outline" size="sm" onClick={() => syncEduMutation.mutate()} disabled={syncEduMutation.isPending} className="gap-2">
               <RefreshCw size={14} className={syncEduMutation.isPending ? 'animate-spin' : ''} /> Vincular TC
             </Button>
@@ -198,6 +175,7 @@ export default function CodeManager({ course: lockedCourse }) {
               <option value="tcc">Terapeuta TC</option>
               <option value="psicanalise">Psicanalista Freudiano</option>
               <option value="sexologia">Sexólogo(a)</option>
+              <option value="aconselhamento-familiar">Aconselhamento Familiar</option>
             </select>
           )}
           <Button
@@ -241,7 +219,7 @@ export default function CodeManager({ course: lockedCourse }) {
                   <div>
                     <p className="font-medium text-foreground text-sm">{c.student_name || 'Sem nome'}</p>
                       <span className="text-[10px] font-bold px-2 py-0.5 rounded-full" style={{ background: c.course === 'psicanalise' ? '#1db89e20' : c.course === 'sexologia' ? '#a855f720' : '#5b5ef420', color: c.course === 'psicanalise' ? '#1db89e' : c.course === 'sexologia' ? '#a855f7' : '#5b5ef4' }}>
-                        {c.course === 'psicanalise' ? 'Psicanalista' : c.course === 'sexologia' ? 'Sexólogo(a)' : 'TC'}
+                        {c.course === 'psicanalise' ? 'Psicanálise' : c.course === 'sexologia' ? 'Sexologia' : c.course === 'aconselhamento-familiar' ? 'Aconselhamento Familiar' : 'TC'}
                       </span>
                     <div className="flex items-center gap-2 mt-0.5 flex-wrap">
                       <code className="text-xs font-mono text-primary bg-primary/10 px-2 py-0.5 rounded-md">
@@ -301,7 +279,7 @@ export default function CodeManager({ course: lockedCourse }) {
                   >
                     {c.is_active ? <ToggleRight size={18} className="text-green-600" /> : <ToggleLeft size={18} />}
                   </button>
-                  <button onClick={() => { if (confirm(`Excluir "${c.student_name}" permanentemente? Todos os dados do aluno serão apagados.`)) deleteMutation.mutate(c); }} title="Excluir" disabled={deleteMutation.isPending} className="p-1.5 rounded-lg hover:bg-red-50 text-muted-foreground hover:text-destructive transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+                  <button onClick={() => { if (confirm(`Excluir o código de acesso de "${c.student_name}"? O histórico e as demais matrículas serão preservados.`)) deleteMutation.mutate(c); }} title="Excluir código" disabled={deleteMutation.isPending} className="p-1.5 rounded-lg hover:bg-red-50 text-muted-foreground hover:text-destructive transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
                     <Trash2 size={15} className={deleteMutation.isPending ? 'animate-spin' : ''} />
                   </button>
                 </div>

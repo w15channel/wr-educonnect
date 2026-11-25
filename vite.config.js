@@ -5,6 +5,11 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   logLevel: 'error', // Suppress warnings, only show errors
+  worker: {
+    // O worker de TTS (ttsWorker.js) faz code-splitting (import dinâmico do ORT/espeak),
+    // que o formato IIFE (padrão) não suporta — usa ES modules.
+    format: 'es',
+  },
   server: {
     // Allow the sandbox preview host (https://{port}-{sandboxId}.e2b.app)
     allowedHosts: ['.e2b.app'],

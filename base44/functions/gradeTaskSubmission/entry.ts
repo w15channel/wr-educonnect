@@ -7,6 +7,7 @@
  */
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
 import { preserveOrGenerateFeedback, taskScoreNote } from '../../shared/scoreMessages.ts';
+import { refreshScopedScoreCache } from '../../shared/scoreCache.js';
 
 const TASK_POINTS = 5;
 const QUIZ_POINTS = 50;
@@ -62,14 +63,18 @@ Deno.serve(async (req) => {
       existing?.notes,
       taskScoreNote(task.id, points, isQuiz)
     );
-    const submissionUpdate = { grade: points, feedback, status: 'graded' };
+    const hasExistingGrade = submission.grade !== null && submission.grade !== undefined
+      && submission.grade !== '' && Number.isFinite(Number(submission.grade));
+    const submissionUpdate = { grade: hasExistingGrade ? submission.grade : points, feedback, status: 'graded' };
+    const manuallyReviewed = existing?.verified === true && !!existing.reviewed_by;
     const scorePayload = {
       student_email: studentEmail,
       category,
       ref_id: task.id,
       ref_title: task.title,
-      score: points,
-      max_score: points,
+      course: task.course || 'tcc',
+      score: manuallyReviewed ? (existing.score ?? points) : points,
+      max_score: manuallyReviewed ? (existing.max_score ?? points) : points,
       verified: true,
       notes: feedback,
       ...(Number(task.module_number) ? { module_number: Number(task.module_number) } : {}),
@@ -85,17 +90,15 @@ Deno.serve(async (req) => {
       await base44.asServiceRole.entities.ScoreItem.create(scorePayload);
     }
 
-    await base44.asServiceRole.functions.invoke('populateScoreCache', {
-      automation: { type: 'scheduled' },
-      student_email: studentEmail,
-    }).catch(() => null);
+    const cache = await refreshScopedScoreCache(base44.asServiceRole.functions, studentEmail, task.course || 'tcc');
 
     return Response.json({
       success: true,
       student_email: studentEmail,
       task_id: taskId,
-      grade: points,
+      grade: submissionUpdate.grade,
       feedback,
+      ...cache,
     });
   } catch (error) {
     return Response.json({ error: error.message }, { status: 500 });

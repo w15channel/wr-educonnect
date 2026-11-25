@@ -18,6 +18,8 @@ import { BRAND_CNPJ, BRAND_LEGAL_NAME, BRAND_SHORT_NAME, WR_PRIMARY_LOGO } from 
 import useApostilaModuleUnlocks from '@/hooks/useApostilaModuleUnlocks';
 import { functionLabel } from '@/lib/profileRoles';
 import MyCoursesLink from '@/components/courses/MyCoursesLink';
+import { loadVisibleAnnouncements } from '@/lib/announcementVisibility';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
 
 
 const STUDENT_BADGE_PATHS = new Set(['/ofensivas', '/lessons', '/tasks', '/exams', '/chat', '/forum', '/debates', '/terapeuta', '/announcements', '/tuitions']);
@@ -200,7 +202,7 @@ export default function Sidebar({ session, mobileOpen: mobileOpenProp, onMobileC
 
   const { data: lessons = [] } = useQuery({
     queryKey: ['sidebar-lessons', userCourse],
-    queryFn: () => base44.entities.RecordedLesson.filter({ course: userCourse }, 'order', 300),
+    queryFn: () => filterCourseRecords(base44.entities.RecordedLesson, userCourse, {}, 'order', 300),
     ...queryDefaults,
     refetchInterval: SIDEBAR_REFETCH_INTERVAL,
   });
@@ -212,38 +214,41 @@ export default function Sidebar({ session, mobileOpen: mobileOpenProp, onMobileC
   });
   const { data: tasks = [] } = useQuery({
     queryKey: ['sidebar-tasks', userCourse],
-    queryFn: () => base44.entities.Task.filter({ course: userCourse }, '-created_date', 300),
+    queryFn: () => filterCourseRecords(base44.entities.Task, userCourse, {}, '-created_date', 300),
     ...queryDefaults,
     refetchInterval: SIDEBAR_REFETCH_INTERVAL,
   });
   const { data: taskSubmissions = [] } = useQuery({
-    queryKey: ['sidebar-task-submissions', studentEmail, userCourse],
-    queryFn: () => base44.entities.TaskSubmission.filter({ student_email: studentEmail, course: userCourse }, '-created_date', 500),
+    queryKey: ['sidebar-task-submissions', studentEmail, userCourse, tasks.map((task) => task.id)],
+    queryFn: () => filterByParentIds(base44.entities.TaskSubmission, 'task_id', tasks.map((task) => task.id), { student_email: studentEmail }, '-created_date', 500),
     ...queryDefaults,
+    enabled: studentQueryEnabled && tasks.length > 0,
     refetchInterval: SIDEBAR_REFETCH_INTERVAL,
   });
   const { data: exams = [] } = useQuery({
     queryKey: ['sidebar-exams', userCourse],
-    queryFn: () => base44.entities.Exam.filter({ course: userCourse, is_published: true }, '-created_date', 300),
+    queryFn: () => filterCourseRecords(base44.entities.Exam, userCourse, { is_published: true }, '-created_date', 300),
     ...queryDefaults,
     refetchInterval: SIDEBAR_REFETCH_INTERVAL,
   });
   const { data: examSubmissions = [] } = useQuery({
-    queryKey: ['sidebar-exam-submissions', studentEmail, userCourse],
-    queryFn: () => base44.entities.ExamSubmission.filter({ student_email: studentEmail, course: userCourse }, '-submitted_at', 500),
+    queryKey: ['sidebar-exam-submissions', studentEmail, userCourse, exams.map((exam) => exam.id)],
+    queryFn: () => filterByParentIds(base44.entities.ExamSubmission, 'exam_id', exams.map((exam) => exam.id), { student_email: studentEmail }, '-submitted_at', 500),
     ...queryDefaults,
+    enabled: studentQueryEnabled && exams.length > 0,
     refetchInterval: SIDEBAR_REFETCH_INTERVAL,
   });
   const { data: challenges = [] } = useQuery({
     queryKey: ['sidebar-daily-challenge', userCourse, today],
-    queryFn: () => base44.entities.DailyChallenge.filter({ course: userCourse, date: today }, '-created_date', 5),
+    queryFn: () => filterCourseRecords(base44.entities.DailyChallenge, userCourse, { date: today }, '-created_date', 5),
     ...queryDefaults,
     refetchInterval: SIDEBAR_REFETCH_INTERVAL,
   });
   const { data: challengeResponses = [] } = useQuery({
-    queryKey: ['sidebar-daily-response', studentEmail, userCourse, today],
-    queryFn: () => base44.entities.DailyChallengeResponse.filter({ student_email: studentEmail, course: userCourse, date: today }, '-created_date', 5),
+    queryKey: ['sidebar-daily-response', studentEmail, userCourse, today, challenges.map((item) => item.id)],
+    queryFn: () => filterByParentIds(base44.entities.DailyChallengeResponse, 'challenge_id', challenges.map((item) => item.id), { student_email: studentEmail, date: today }, '-created_date', 5),
     ...queryDefaults,
+    enabled: studentQueryEnabled && challenges.length > 0,
     refetchInterval: SIDEBAR_REFETCH_INTERVAL,
   });
   const { data: chatMessages = [] } = useQuery({
@@ -254,22 +259,10 @@ export default function Sidebar({ session, mobileOpen: mobileOpenProp, onMobileC
   });
   const { data: forumPosts = [] } = useQuery({ queryKey: ['sidebar-forum-posts', userCourse], queryFn: () => base44.entities.ForumPost.filter({ course: userCourse, space: 'forum' }, '-created_date', 100), ...queryDefaults, refetchInterval: SIDEBAR_ACTIVITY_REFETCH_INTERVAL });
   const { data: forumReplies = [] } = useQuery({ queryKey: ['sidebar-forum-replies', userCourse], queryFn: () => base44.entities.ForumReply.filter({ course: userCourse, space: 'forum' }, '-created_date', 300), ...queryDefaults, refetchInterval: SIDEBAR_ACTIVITY_REFETCH_INTERVAL });
-  const { data: debatePosts = [] } = useQuery({ queryKey: ['sidebar-debate-posts', userCourse], queryFn: () => base44.entities.ForumPost.filter({ course: userCourse, space: 'debates' }, '-created_date', 100), ...queryDefaults, refetchInterval: SIDEBAR_ACTIVITY_REFETCH_INTERVAL });
-  const { data: debateReplies = [] } = useQuery({ queryKey: ['sidebar-debate-replies', userCourse], queryFn: () => base44.entities.ForumReply.filter({ course: userCourse, space: 'debates' }, '-created_date', 300), ...queryDefaults, refetchInterval: SIDEBAR_ACTIVITY_REFETCH_INTERVAL });
+  const { data: debatePosts = [] } = useQuery({ queryKey: ['sidebar-debate-posts', userCourse], queryFn: () => filterCourseRecords(base44.entities.ForumPost, userCourse, { space: 'debates' }, '-created_date', 100), ...queryDefaults, refetchInterval: SIDEBAR_ACTIVITY_REFETCH_INTERVAL });
+  const { data: debateReplies = [] } = useQuery({ queryKey: ['sidebar-debate-replies', userCourse, debatePosts.map((post) => post.id)], queryFn: () => filterByParentIds(base44.entities.ForumReply, 'post_id', debatePosts.map((post) => post.id), {}, '-created_date', 300), ...queryDefaults, enabled: studentQueryEnabled && debatePosts.length > 0, refetchInterval: SIDEBAR_ACTIVITY_REFETCH_INTERVAL });
   const { data: pairings = [] } = useQuery({ queryKey: ['sidebar-therapist-pairings', studentEmail], queryFn: () => base44.entities.TherapistPairing.filter({ therapist_email: studentEmail }, '-created_date', 20), ...queryDefaults, refetchInterval: SIDEBAR_REFETCH_INTERVAL });
-  const { data: announcements = [] } = useQuery({ queryKey: ['sidebar-announcements', userCourse, studentEmail], queryFn: async () => {
-    const [courseItems = [], personalItems = []] = await Promise.all([
-      base44.entities.Announcement.filter({ course: userCourse }, '-created_date', 100),
-      base44.entities.Announcement.filter({ recipient_email: studentEmail }, '-created_date', 100),
-    ]);
-    return [...courseItems, ...personalItems].filter((item, index, arr) => {
-      if (!item || typeof item !== 'object') return false;
-      if (typeof item.recipient_email === 'string' && item.recipient_email.length > 0) {
-        return item.recipient_email === studentEmail;
-      }
-      return arr.findIndex(candidate => candidate?.id === item.id) === index;
-    });
-  }, ...queryDefaults, refetchInterval: SIDEBAR_ACTIVITY_REFETCH_INTERVAL });
+  const { data: announcements = [] } = useQuery({ queryKey: ['visible-announcements', studentEmail, userCourse, 100], queryFn: () => loadVisibleAnnouncements(base44.entities.Announcement, { email: studentEmail, course: userCourse }), ...queryDefaults, refetchInterval: SIDEBAR_ACTIVITY_REFETCH_INTERVAL });
   const { data: tuitions = [] } = useQuery({ queryKey: ['sidebar-tuitions', studentEmail], queryFn: () => base44.entities.Tuition.filter({ student_email: studentEmail }, '-due_date', 100), ...queryDefaults, refetchInterval: SIDEBAR_REFETCH_INTERVAL });
   const { moduleUnlocked } = useApostilaModuleUnlocks(userCourse, studentQueryEnabled ? session : null);
 

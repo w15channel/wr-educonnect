@@ -2,12 +2,18 @@ import React, { useState } from 'react';
 import { useOutletContext, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
 import { MessageCircle, Crown, Star, Activity, Search, Phone, X, Users, Award } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import { startOfWeek, format } from 'date-fns';
 import { buildParticipationRanking } from '@/lib/participationUtils';
+import useRankingPodcasts from '@/hooks/useRankingPodcasts';
+import useRankingChallenges from '@/hooks/useRankingChallenges';
+import { loadSharedAreaRecords } from '@/lib/sharedAreaRecords';
+import { COMMUNITY_COURSES } from '@/lib/communityScope';
+import { currentMonitorBatch } from '@/lib/monitorHistory';
 import { getAvatarPrefixedName, getInitials, resolveAvatarEmoji, resolveDisplayName } from '@/lib/avatarUtils';
 import Monitores from './Monitores';
 import useModuleTrophies from '@/hooks/useModuleTrophies';
@@ -146,13 +152,15 @@ function getAge(birthDate) {
 
 export default function Classe() {
   const { user: session } = useOutletContext();
+  const isAdmin = session?.role === 'admin';
   const navigate = useNavigate();
   const [search, setSearch] = useState('');
   const [selectedStudent, setSelectedStudent] = useState(null);
   const [activeTab, setActiveTab] = useState('turma');
   const { emails: courseEmails, course: routeCourse, codePrefix } = useCourseFilteredEmails();
   const activeCourse = routeCourse || session?.course || 'tcc';
-  const { completions: moduleCompletions, byEmail: moduleTrophiesByEmail } = useModuleTrophies(activeCourse);
+  const { data: rankingPodcasts = [] } = useRankingPodcasts(isAdmin ? null : activeCourse);
+  const { completions: moduleCompletions, byEmail: moduleTrophiesByEmail } = useModuleTrophies(isAdmin ? null : activeCourse);
 
   const { data: codes = [], isLoading: loadingCodes } = useQuery({
     queryKey: ['access-codes'],
@@ -165,69 +173,74 @@ export default function Classe() {
   });
 
   const { data: lessons = [] } = useQuery({
-    queryKey: ['classe-lessons', activeCourse],
-    queryFn: () => base44.entities.RecordedLesson.filter({ course: activeCourse }, 'order', 300),
+    queryKey: ['classe-lessons', isAdmin ? 'geral' : activeCourse],
+    queryFn: () => isAdmin ? base44.entities.RecordedLesson.list('order', 1000)
+      : filterCourseRecords(base44.entities.RecordedLesson, activeCourse, {}, 'order', 300),
   });
   const { data: lessonProgresses = [] } = useQuery({
     queryKey: ['classe-lesson-progress'],
     queryFn: () => base44.entities.LessonProgress.list('-created_date', 3000),
   });
   const { data: tasks = [] } = useQuery({
-    queryKey: ['classe-tasks', activeCourse],
-    queryFn: () => base44.entities.Task.filter({ course: activeCourse }, '-created_date', 300),
+    queryKey: ['classe-tasks', isAdmin ? 'geral' : activeCourse],
+    queryFn: () => isAdmin ? base44.entities.Task.list('-created_date', 1000)
+      : filterCourseRecords(base44.entities.Task, activeCourse, {}, '-created_date', 300),
   });
   const { data: taskSubmissions = [] } = useQuery({
     queryKey: ['classe-task-subs'],
     queryFn: () => base44.entities.TaskSubmission.list('-created_date', 2000),
   });
   const { data: exams = [] } = useQuery({
-    queryKey: ['classe-exams', activeCourse],
-    queryFn: () => base44.entities.Exam.filter({ course: activeCourse }, '-created_date', 300),
+    queryKey: ['classe-exams', isAdmin ? 'geral' : activeCourse],
+    queryFn: () => isAdmin ? base44.entities.Exam.list('-created_date', 1000)
+      : filterCourseRecords(base44.entities.Exam, activeCourse, {}, '-created_date', 300),
   });
   const { data: examSubmissions = [] } = useQuery({
-    queryKey: ['classe-exam-subs', activeCourse],
-    queryFn: () => base44.entities.ExamSubmission.filter({ course: activeCourse }, '-submitted_at', 2000),
+    queryKey: ['classe-exam-subs', isAdmin ? 'geral' : activeCourse, exams.map((exam) => exam.id)],
+    queryFn: () => isAdmin ? base44.entities.ExamSubmission.list('-submitted_at', 2000)
+      : filterByParentIds(base44.entities.ExamSubmission, 'exam_id', exams.map((exam) => exam.id), {}, '-submitted_at', 2000),
+    enabled: isAdmin || exams.length > 0,
   });
   const { data: forumPosts = [] } = useQuery({
-    queryKey: ['classe-forum-posts', activeCourse],
-    queryFn: () => base44.entities.ForumPost.filter({ course: activeCourse }, '-created_date', 1500),
+    queryKey: ['classe-forum-posts', isAdmin ? 'geral' : activeCourse],
+    queryFn: () => isAdmin ? base44.entities.ForumPost.list('-created_date', 1500)
+      : filterCourseRecords(base44.entities.ForumPost, activeCourse, {}, '-created_date', 1500),
   });
   const { data: forumReplies = [] } = useQuery({
     queryKey: ['classe-forum-replies'],
     queryFn: () => base44.entities.ForumReply.list('-created_date', 2000),
   });
   const { data: mentorships = [] } = useQuery({
-    queryKey: ['classe-mentorships', activeCourse],
-    queryFn: () => base44.entities.Mentorship.filter({ course: activeCourse }, '-date', 500),
+    queryKey: ['classe-mentorships', isAdmin ? 'geral' : activeCourse],
+    queryFn: () => loadSharedAreaRecords(base44.entities.Mentorship, { course: activeCourse, isAdmin, sort: '-date', limit: 500 }),
   });
   const { data: therapistPairings = [] } = useQuery({
     queryKey: ['classe-pairings'],
     queryFn: () => base44.entities.TherapistPairing.list('-pairing_date', 500),
   });
-  const { data: challengeResponses = [] } = useQuery({
-    queryKey: ['classe-challenges', activeCourse],
-    queryFn: () => base44.entities.DailyChallengeResponse.filter({ course: activeCourse }, '-date', 3000),
-  });
+  const { dailyChallenges, challengeResponses } = useRankingChallenges(isAdmin ? null : activeCourse);
 
   const { data: monitorHistory = [] } = useQuery({
-    queryKey: ['monitor-history'],
-    queryFn: () => base44.entities.MonitorHistory.list('-period_start', 50),
+    queryKey: ['monitor-history', isAdmin ? 'geral' : activeCourse],
+    queryFn: async () => {
+      const courses = isAdmin ? COMMUNITY_COURSES.map(({ id }) => id) : [activeCourse];
+      const groups = await Promise.all(courses.map((course) => filterCourseRecords(base44.entities.MonitorHistory, course, {}, '-period_start', 100)));
+      return groups.flat();
+    },
   });
 
   const { data: contributionAwards = [] } = useQuery({
-    queryKey: ['class-contribution-awards', activeCourse],
-    queryFn: () => base44.entities.Achievement.filter({ course: activeCourse, kind: 'tuition' }, '-occurred_at', 2000),
+    queryKey: ['class-contribution-awards', isAdmin ? 'geral' : activeCourse],
+    queryFn: () => base44.entities.Achievement.filter(isAdmin ? { kind: 'tuition' } : { course: activeCourse, kind: 'tuition' }, '-occurred_at', 2000),
   });
   const { data: beginnerAwards = [] } = useQuery({
-    queryKey: ['class-beginner-awards', activeCourse],
-    queryFn: () => base44.entities.Achievement.filter({ course: activeCourse, kind: 'beginner' }, '-occurred_at', 2000),
+    queryKey: ['class-beginner-awards', isAdmin ? 'geral' : activeCourse],
+    queryFn: () => base44.entities.Achievement.filter(isAdmin ? { kind: 'beginner' } : { course: activeCourse, kind: 'beginner' }, '-occurred_at', 2000),
   });
 
   const today = new Date();
   const weekStart = format(startOfWeek(today, { weekStartsOn: 1 }), 'yyyy-MM-dd');
-  const currentMonitors = monitorHistory.filter(m =>
-    m.period_start === weekStart && (m.course === activeCourse || (!m.course && activeCourse === 'tcc'))
-  );
+  const currentMonitors = currentMonitorBatch(monitorHistory, isAdmin ? null : activeCourse);
   const monitorEmails = new Set(currentMonitors.map(m => m.student_email));
   const weekStartTime = new Date(`${weekStart}T00:00:00`).getTime();
   const weeklyTrophies = moduleCompletions.filter((item) => new Date(item.submitted_at || item.created_date).getTime() >= weekStartTime);
@@ -243,6 +256,7 @@ export default function Classe() {
     profiles,
     {
       lessons,
+      podcasts: rankingPodcasts,
       lessonProgresses,
       tasks,
       taskSubmissions,
@@ -253,8 +267,9 @@ export default function Classe() {
       mentorships,
       therapistPairings,
       challengeResponses,
+      dailyChallenges,
     },
-    { course: activeCourse, codePrefix }
+    { course: isAdmin ? null : activeCourse, codePrefix: isAdmin ? null : codePrefix }
   );
   const rankPosition = {};
   const participationsByEmail = {};
@@ -268,9 +283,9 @@ export default function Classe() {
   const activeStudents = codes.filter(c =>
     c.is_active !== false &&
     c.student_email &&
-    (!codePrefix || (c.code || '').startsWith(codePrefix)) &&
-    (!courseEmailSet || courseEmailSet.has(c.student_email))
-  );
+    (isAdmin || !codePrefix || (c.code || '').startsWith(codePrefix)) &&
+    (isAdmin || !courseEmailSet || courseEmailSet.has(c.student_email))
+  ).filter((code, index, all) => !isAdmin || all.findIndex((item) => String(item.student_email || '').trim().toLowerCase() === String(code.student_email || '').trim().toLowerCase()) === index);
 
   const students = activeStudents.map(code => {
     const profile = profiles.find(p => p.student_email === code.student_email);

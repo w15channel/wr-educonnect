@@ -1,8 +1,8 @@
 import React, { useRef, useState } from 'react';
 import { useOutletContext } from 'react-router-dom';
-import { useQuery } from '@tanstack/react-query';
 import { Award, Download, FileImage, ShieldCheck, Loader2, AlertCircle } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
+import useStudentCertificates from '@/hooks/useStudentCertificates';
+import { certificateEnrollmentStatus } from '@/lib/certificateRecords';
 import html2canvas from 'html2canvas';
 import jsPDF from 'jspdf';
 import { toast } from 'sonner';
@@ -49,35 +49,21 @@ function recordToCert(r) {
   };
 }
 
-export default function MeuCertificado() {
+export default function MeuCertificado({ preferredCourse = null }) {
   const { user: session } = useOutletContext();
   const frontRef = useRef(null);
   const backRef = useRef(null);
   const [isGenerating, setIsGenerating] = useState(false);
+  const [selectedId, setSelectedId] = useState('');
   const positions = loadPositions();
+  const { data: certificates = [], isLoading, isError, refetch } = useStudentCertificates(session);
 
-  const { data: certificates = [], isLoading } = useQuery({
-    queryKey: ['my-certificates', session?.email],
-    queryFn: () => base44.entities.CertificateRecord.filter(
-      { student_email: session?.email || '' },
-      '-created_date',
-      10
-    ),
-    enabled: !!session?.email,
-  });
-
-  // Use access code as fallback if email not found
-  const { data: certsByCode = [] } = useQuery({
-    queryKey: ['my-certificates-code', session?.code],
-    queryFn: () => base44.entities.CertificateRecord.filter(
-      { student_access_code: session?.code || '' },
-      '-created_date',
-      10
-    ),
-    enabled: !certificates.length && !!session?.code,
-  });
-
-  const record = certificates[0] || certsByCode[0];
+  // A área é comum aos cursos; o aluno pode escolher qualquer diploma seu.
+  // Ao abrir pelo progresso, priorizamos o certificado da matrícula ativa.
+  const preferred = preferredCourse && certificates.find((item) => certificateEnrollmentStatus([item], {
+    student_email: session?.email, code: session?.code, course: preferredCourse,
+  }) === 'issued');
+  const record = certificates.find((item) => (item.id || item.verification_code) === selectedId) || preferred || certificates[0];
   const cert = record ? recordToCert(record) : null;
 
   const waitImages = async (node) => {
@@ -155,6 +141,10 @@ export default function MeuCertificado() {
     );
   }
 
+  if (isError) {
+    return <div role="alert" className="p-6 text-center text-sm text-destructive">Não foi possível carregar os certificados. <button type="button" className="underline" onClick={() => refetch()}>Tentar novamente</button></div>;
+  }
+
   return (
     <div className="app-page space-y-6 animate-fade-in-up max-w-7xl mx-auto">
       <div className="flex items-center gap-3">
@@ -166,6 +156,15 @@ export default function MeuCertificado() {
           <p className="text-sm text-muted-foreground">Baixe seu certificado de conclusão</p>
         </div>
       </div>
+
+      {certificates.length > 1 && (
+        <label className="block text-sm font-semibold text-foreground">
+          Escolha um certificado
+          <select className="mt-2 block w-full rounded-lg border border-border bg-background p-2 text-sm" value={record?.id || record?.verification_code || ''} onChange={(event) => setSelectedId(event.target.value)}>
+            {certificates.map((item) => <option key={item.id || item.verification_code} value={item.id || item.verification_code}>{item.course_name || 'Curso'} · {item.verification_code || item.issue_date || ''}</option>)}
+          </select>
+        </label>
+      )}
 
       {!cert ? (
         <div className="bg-card border border-border rounded-2xl p-10 text-center">

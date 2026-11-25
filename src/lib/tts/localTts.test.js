@@ -51,6 +51,40 @@ function makeAssetBlob(key) {
   return blob;
 }
 
+// ── Worker fake (para os testes do caminho worker) ─────────────────────
+
+class FakeWorker {
+  constructor() {
+    this.messages = [];
+    this.onmessage = null;
+    this.onerror = null;
+    this.terminated = false;
+    this.replyScript = null; // (worker, message) => void
+    FakeWorker.instances.push(this);
+  }
+  postMessage(message) {
+    this.messages.push(message);
+    if (this.replyScript) this.replyScript(this, message);
+  }
+  reply(data) {
+    if (this.onmessage) this.onmessage({ data });
+  }
+  crash() {
+    if (this.onerror) this.onerror(new Error('boom'));
+  }
+  terminate() {
+    this.terminated = true;
+  }
+  static instances = [];
+}
+
+/** Ativa o FakeWorker como global Worker (e zera a contagem de instâncias). */
+function stubWorker() {
+  FakeWorker.instances = [];
+  vi.stubGlobal('Worker', FakeWorker);
+  return FakeWorker;
+}
+
 beforeEach(() => {
   mocks.getAssetBlob.mockReset();
   mocks.putAssetBlob.mockReset();
@@ -205,9 +239,11 @@ describe('downloadTtsAssets', () => {
     const fn = mockFetchOk();
     const mod = await freshLocalTts();
     expect(await mod.downloadTtsAssets()).toBe(true);
-    expect(fn).toHaveBeenCalledTimes(7);
-    expect(store.size).toBe(7);
-    // pós-download: aquecimento das 3 sessões em segundo plano
+    // 8 arquivos: modelo A/B/C + voz + eSpeak (3) + kernel ORT (offline)
+    expect(fn).toHaveBeenCalledTimes(8);
+    expect(store.size).toBe(8);
+    // pós-download, SEM Worker (este teste roda sem stub): aquecimento
+    // na main thread em segundo plano
     await vi.waitFor(() => expect(mocks.createModelSessions).toHaveBeenCalledTimes(1));
   });
 
@@ -243,9 +279,41 @@ describe('downloadTtsAssets', () => {
   });
 });
 
-// ── warmUpLocalTts ─────────────────────────────────────────────────────
+// ── hasLocalAssets ─────────────────────────────────────────────────────
 
-describe('warmUpLocalTts', () => {
+describe('hasLocalAssets', () => {
+  it('verdadeiro com os 7 assets obrigatórios (kernel é bônus)', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    const mod = await freshLocalTts();
+    expect(await mod.hasLocalAssets()).toBe(true);
+  });
+
+  it('kernel ausente (download antigo) NÃO tira a disponibilidade da voz', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => (key === 'ortWasm' ? null : makeAssetBlob(key)));
+    const mod = await freshLocalTts();
+    expect(await mod.hasLocalAssets()).toBe(true);
+  });
+
+  it('falso sem os assets do modelo', async () => {
+    mocks.getAssetBlob.mockResolvedValue(null);
+    const mod = await freshLocalTts();
+    expect(await mod.hasLocalAssets()).toBe(false);
+  });
+
+  it('falso com asset core com tamanho errado (corrompido)', async () => {
+    mocks.getAssetBlob.mockImplementation(async (key) => {
+      const blob = makeAssetBlob(key);
+      if (key === 'modelA') Object.defineProperty(blob, 'size', { value: 1234, configurable: true });
+      return blob;
+    });
+    const mod = await freshLocalTts();
+    expect(await mod.hasLocalAssets()).toBe(false);
+  });
+});
+
+// ── warmUpLocalTts (sem Worker: aquece na main thread) ────────────────
+
+describe('warmUpLocalTts — sem Worker', () => {
   it('aquece os motores quando os assets existem (e memoiza)', async () => {
     mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
     mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
@@ -291,7 +359,7 @@ describe('warmUpLocalTts', () => {
 
 // ── generateWithLocalTts ───────────────────────────────────────────────
 
-describe('generateWithLocalTts', () => {
+describe('generateWithLocalTts — fallback da main thread (sem Worker)', () => {
   beforeEach(() => {
     mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
     mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
@@ -335,5 +403,136 @@ describe('generateWithLocalTts', () => {
       expect.anything(),
       expect.objectContaining({ speed: 0.5 }),
     );
+  });
+});
+
+// ── caminho WORKER ─────────────────────────────────────────────────────
+
+describe('generateWithLocalTts — via Web Worker', () => {
+  it('envia o texto ao worker e codifica as amostras em WAV na main', async () => {
+    stubWorker();
+    const samples = new Float32Array(2400).fill(0.05);
+    const mod = await freshLocalTts();
+    const blobPromise = mod.generateWithLocalTts('Olá, mundo.', { speed: 1.5 });
+    const w = FakeWorker.instances[0];
+    expect(w).toBeTruthy(); // worker criado sob demanda
+    // responde como o ttsWorker.js responderia
+    const msg = w.messages[0];
+    expect(msg).toMatchObject({ type: 'generate', text: 'Olá, mundo.', speed: 1.5 });
+    w.reply({ type: 'samples', id: msg.id, samples });
+    const blob = await blobPromise;
+    expect(blob).toBeInstanceOf(Blob);
+    expect(blob.type).toBe('audio/wav');
+    expect(FakeWorker.instances).toHaveLength(1); // reutilizado, não recriado
+  });
+
+  it('samples null (sem assets) vira null — SEM fallback (não é erro)', async () => {
+    stubWorker();
+    const mod = await freshLocalTts();
+    const blobPromise = mod.generateWithLocalTts('Olá, mundo.');
+    const w = FakeWorker.instances[0];
+    const msg = w.messages[0];
+    w.reply({ type: 'samples', id: msg.id, samples: null });
+    expect(await blobPromise).toBeNull();
+    expect(mocks.createModelSessions).not.toHaveBeenCalled(); // main não foi tocada
+  });
+
+  it('erro do worker cai no fallback da main thread e desliga o worker', async () => {
+    const worker = stubWorker();
+    // main thread pronta para assumir (fallback)
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
+    mocks.synthesizeChunk.mockResolvedValue(new Float32Array(2400).fill(0.05));
+    const mod = await freshLocalTts();
+    const blobPromise = mod.generateWithLocalTts('Olá, mundo.');
+    const w = FakeWorker.instances[0];
+    w.reply({ type: 'error', id: w.messages[0].id, message: 'bom' });
+    // fallback na main thread devolve o áudio mesmo assim
+    const blob = await blobPromise;
+    expect(blob).toBeInstanceOf(Blob);
+    expect(mocks.createModelSessions).toHaveBeenCalledTimes(1);
+    // worker desligado: próxima geração não recria worker, vai direto p/ main
+    await mod.generateWithLocalTts('Outro bloco.');
+    expect(FakeWorker.instances).toHaveLength(1);
+  });
+
+  it('crash do worker rejeita a geração pendente e o fallback assume', async () => {
+    stubWorker();
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    mocks.createModelSessions.mockResolvedValue({ sessionA: {}, sessionB: {}, sessionC: {} });
+    mocks.synthesizeChunk.mockResolvedValue(new Float32Array(2400).fill(0.05));
+    const mod = await freshLocalTts();
+    const blobPromise = mod.generateWithLocalTts('Olá, mundo.');
+    const w = FakeWorker.instances[0];
+    w.crash(); // onerror → worker cai
+    const blob = await blobPromise;
+    expect(blob).toBeInstanceOf(Blob); // fallback na main
+    expect(w.terminated).toBe(true);
+    await mod.generateWithLocalTts('Outro bloco.');
+    expect(FakeWorker.instances).toHaveLength(1);
+  });
+});
+
+describe('warmUpLocalTts — via Web Worker', () => {
+  it('aquece o WORKER (mensagem warm + ready) quando os assets existem', async () => {
+    stubWorker();
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    const mod = await freshLocalTts();
+    const warmPromise = mod.warmUpLocalTts();
+    // o worker nasce depois da checagem de assets (microtasks)
+    await vi.waitFor(() => {
+      const w = FakeWorker.instances[0];
+      expect(w).toBeTruthy();
+      expect(w.messages.some((m) => m.type === 'warm')).toBe(true);
+    });
+    const w = FakeWorker.instances[0];
+    w.reply({ type: 'ready', id: w.messages[0].id });
+    expect(await warmPromise).toBe(true);
+    expect(mocks.createModelSessions).not.toHaveBeenCalled(); // nada na main
+  });
+
+  it('worker sem assets não é criado', async () => {
+    stubWorker();
+    mocks.getAssetBlob.mockResolvedValue(null);
+    const mod = await freshLocalTts();
+    expect(await mod.warmUpLocalTts()).toBe(false);
+    expect(FakeWorker.instances).toHaveLength(0);
+  });
+
+  it('falha no warm devolve false (e nunca lança)', async () => {
+    stubWorker();
+    mocks.getAssetBlob.mockImplementation(async (key) => makeAssetBlob(key));
+    const mod = await freshLocalTts();
+    const warmPromise = mod.warmUpLocalTts();
+    await vi.waitFor(() => {
+      const w = FakeWorker.instances[0];
+      expect(w).toBeTruthy();
+      expect(w.messages.some((m) => m.type === 'warm')).toBe(true);
+    });
+    const w = FakeWorker.instances[0];
+    w.reply({ type: 'error', id: w.messages[0].id, message: 'falhou' });
+    expect(await warmPromise).toBe(false);
+  });
+});
+
+describe('downloadTtsAssets — via Web Worker', () => {
+  it('pós-download, aquece o WORKER em segundo plano (sem tocar a main)', async () => {
+    stubWorker();
+    mockFetchOk();
+    const store = new Map();
+    mocks.getAssetBlob.mockImplementation(async (key) => store.get(key) ?? null);
+    mocks.putAssetBlob.mockImplementation(async (key, blob) => {
+      store.set(key, blob);
+      return true;
+    });
+    const mod = await freshLocalTts();
+    expect(await mod.downloadTtsAssets()).toBe(true);
+    // worker é criado durante o aquecimento pós-download
+    await vi.waitFor(() => {
+      const w = FakeWorker.instances[0];
+      expect(w).toBeTruthy();
+      expect(w.messages.some((m) => m.type === 'warm')).toBe(true);
+    });
+    expect(mocks.createModelSessions).not.toHaveBeenCalled();
   });
 });

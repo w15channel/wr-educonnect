@@ -7,57 +7,59 @@ atual do sistema (arquitetura, fluxos, validações, limitações) está em
 
 > **Como usar**: pegue o primeiro item não marcado `[x]`, faça num
 > branch, valide (`npx vitest run` · `npx eslint src/` · `npm run build`),
-> abra PR → merge, e marque o item aqui. O próximo em pé é o item 1
-> (maior ganho de UX: UI livre durante a síntese); o 3bis é rápido e
-> só precisa de um browser real para ouvir.
+> abra PR → merge, e marque o item aqui. Itens 1, 2, 3, 4 e 5: FEITOS.
+> O único em pé é o 3bis — tarefa humana (protocolo pronto na própria
+> seção; só falta ouvir num browser real).
 
-## [ ] 1. Síntese em Web Worker (UI não trava mais)
+## [x] 1. Síntese em Web Worker (UI não trava mais) — FEITO
 
-**Problema**: o ORT-WASM roda na main thread; cada trecho de ~5 s de
-áudio ocupa a UI por ~14 s em hardware modesto (spinner congelado,
-scroll travado, o botão "próximo bloco" não responde).
+Concluído (2026-11-22): `ttsWorker.js` (worker de módulo, criado na main
+com `new Worker(new URL('./ttsWorker.js', import.meta.url), {type:'module'})`
+— o Vite o bundla em chunk separado) **detém os motores na própria
+memória**; a main virou façade (`localTts.js`), com o protocolo
+`{warm|generate, id}` → `{ready|samples|error, id}` (amostras como
+Float32Array em transferList, zero-copy; gerações seriais). O worker lê
+os assets do **mesmo IndexedDB** da main (o `idbStore` agora usa
+`globalThis.indexedDB` — sem novo download). `ttsCore.js` extraiu
+motores + pipeline de geração do `localTts` para o worker reusar.
+Fallback transparente: browser sem module Worker, worker que morre ou
+erro no warm → geração cai na main thread (mesmo `ttsCore`), sem
+interromper a sessão; após falha do worker a sessão fica só-main (não
+recriar = não duplicar ~170 MB de modelos em RAM). `warmUpLocalTts` e o
+pós-download aquecem os motores **no worker**, em segundo plano. Vite:
+`worker.format: 'es'` em `vite.config.js` (o formato IIFE padrão não
+suporta o code-splitting do import dinâmico de ORT/espeak no worker).
+Validação: 242 testes verdes (15 novos — protocolo do worker, fallbacks,
+warm, download→aquece no worker), ESLint limpo, build OK.
 
-**Caminho sugerido**:
-- Criar `src/lib/tts/ttsWorker.js` (Vite: `new Worker(new URL(...))`) que
-  importe `onnxruntime-web/wasm`, abra as 3 sessões (lembra: `numThreads=1`,
-  `wasmPaths = ASSET_BASE`), leia os assets do IndexedDB **dentro do
-  worker** (IDB é acessível do worker) e sintetize blocos inteiros.
-- `localTts.js` vira fachada: `generateWithLocalTts(text)` → postMessage
-  do texto, recebe `ArrayBuffer` de amostras (transferível, sem cópia),
-  codifica o WAV na main thread (barato).
-- Manter a serialização atual (uma síntese por vez) e o fallback:
-  qualquer erro do worker devolve `null` (o leitor já cai no
-  backend/nativa).
-- `warmUpLocalTts` passa a fazer o `postMessage('warm')` (criar sessões
-  no worker em segundo plano).
+## [x] 2. Runtime ORT offline (1ª síntese sem rede) — FEITO
 
-**Validar**: tempo de UI bloqueado cai a ~0; suíte verde; teste de
-integração existente continua valendo (a fachada mantém a mesma API).
+Concluído (2026-11-24): **rota (b) simplificada, sem interceptar
+fetch**. Spike no glue do ORT 1.31.1
+(`ort-wasm-simd-threaded.mjs`): ele respeita
+`env.wasm.wasmBinary` (ArrayBuffer) — com ele definido, o binário é
+usado direto e **nenhum fetch de kernel acontece**; sem ele, busca
+`${wasmPaths}ort-wasm-simd-threaded.wasm`. Como o `.mjs` é bundlado pelo
+Vite (não sai da rede no build), o único runtime fetch era o `.wasm` —
+e ele foi eliminado:
 
-**Riscos**: o worker precisa do mesmo `wasmPaths` (os kernels do ORT vêm
-do HTTP cache — mesmo problema do item 2); mensagens com typed arrays
-devem ser transferidas (`transferList`) para não duplicar memória.
+- `ortWasm` entrou no manifesto `ASSETS` (14,848,852 B; o arquivo JÁ
+  existe no commit pinado `dcb7147` — sem novo commit de asset) →
+  download passa de ~162 para ~176 MB e o kernel vai para o IDB.
+- `ttsCore.js` lê o kernel do IDB e o passa a `loadOrt(wasmBinary)` →
+  `engine.js` define `env.wasm.wasmBinary` antes da 1ª sessão.
+- **Kernel é OPCIONAL para a voz existir** (`TTS_CORE_ASSETS` = os 7
+  antigos): download anterior a essa versão (sem kernel no IDB) segue no
+  caminho antigo (fetch de `ASSET_BASE`, cache HTTP) e funciona; kernel
+  truncado no IDB também não derruba a voz (cai no fetch).
+  `hasLocalAssets` continua exigindo só os 7 core — ninguém é forçado a
+  re-baixar 176 MB só para ganhar 14,9 MB.
 
-## [ ] 2. Runtime ORT offline (1ª síntese sem rede)
-
-**Problema**: os kernels `ort-wasm-simd-threaded.*` (~14,9 MB) **não**
-vão para o IndexedDB — o ORT os busca de `ASSET_BASE` na primeira
-síntese. Após o download de 170 MB, o aluno "deveria" estar offline, mas
-sem rede a primeira síntese local falha (cai na voz nativa).
-
-**Caminho sugerido** (escolher no spike):
-- (a) **Service worker** que cacheia os 2 arquivos (já versionados em
-  `public/tts-assets/`): registro no app + estratégia cache-first para
-  `ASSET_BASE`. Robusto, mas adiciona superfície (SW + base path).
-- (b) Adicionar os 2 arquivos ao manifesto `ASSETS` (download passa de
-  ~170 para ~185 MB) e interceptar o fetch do ORT para esses dois URLs
-  respondendo com os blobs do IDB — verificar se o ORT usa `fetch`
-  simples (facilita) ou `import()` do `.mjs` (aí a interceptação só
-  cobre o `.wasm` e o `.mjs` continua vindo da rede/HTTP cache).
-- Spike primeiro: `strace`-equivalente no navegador (DevTools →
-  Network) para ver exatamente o que o ORT 1.31.1 requisita.
-
-**Decisão a registrar aqui ao concluir**: qual rota foi usada e por quê.
+**Decisão registrada**: sem service worker (superfície extra desnecessária
+com o `wasmBinary`) e sem monkey-patch de fetch (o ORT já expõe o
+binário direto). Resultado: após o download a voz local é 100% offline,
+desde a primeira síntese. Validação: suíte 248 testes verdes (7 novos),
+ESLint limpo, build OK.
 
 ## [x] 3. `speed` real no modelo (1x / 1.5x / 2x) — FEITO
 
@@ -73,23 +75,66 @@ tensor + clamps (localTts.test.js) e geração/cache por velocidade
 auditiva speed do modelo vs playbackRate (browser real, `/tts-test.html`
 com seletor) — se soar pior, forçar tudo por playbackRate.
 
-## [ ] 3bis. (novo) validar auditivamente o `speed` do modelo
+## [ ] 3bis. Validar auditivamente o `speed` do modelo — AGUARDANDO browser real
 
-Fazer em browser real: gerar o mesmo bloco com `speed=1.5` no modelo vs
-`playbackRate=1.5` no áudio 1x e ouvir. Se o modelo soar melhor (o
-esperado — pitch preservado), manter; senão, regredir o caminho local
-para `speed=1` sempre + playbackRate. Documentar a decisão aqui.
+Único item que precisa de um humano com navegador: o sandbox não roda o
+modelo fp16 numericamente (no Node 22 o AR loop explode — ver "Só
+monitorar").
 
-## [ ] 4. Pool de estilo por palavra (prosódia)
+> **2026-11-24**: `/tts-test.html` ganhou o **seletor de velocidade
+> (1x / 1.5x / 2x)** — o passo 1 do protocolo agora roda integralmente
+> na página de teste (o passo 2, comparação via `playbackRate` forçado,
+> continua por DevTools, com a instrução já escrita na página).
 
-**Problema**: o slot de estilo é a heurística "genérica" do kokoro.js
-(`clamp(tokens−2, 0, 509)`). Não há mapeamento palavra→slot; a variação
-de timbre é acidental.
+Protocolo (~2 min):
 
-**Caminho sugerido**: pesquisar como o kokoro.js / misaki mapeiam tokens
-específicos para slots (existe mapeamento por caractere nos .bin
-oficiais?); se houver tabela, portar para `voice.js` (função pura,
-fácil de testar). Se for heurística mesmo, documentar e encerrar.
+1. No app (ou em `/tts-test.html`), com a voz local baixada, ler o
+   **mesmo bloco** em **1x**, **1.5x** e **2x** — o 1.5x/2x atuais já
+   usam o tensor `speed` do modelo (`genRate` = velocidade pedida,
+   `playbackRate` = 1).
+2. Para o áudio de **1x**, forçar `playbackRate` 1.5x/2x (DevTools:
+   `document.querySelector('audio').playbackRate = 1.5`) e ouvir o
+   mesmo bloco.
+3. Comparar: com `playbackRate` o pitch sobe (efeito Chipmunk); com o
+   `speed` do modelo o pitch/timbre deve se manter e encolher só a
+   duração (~1.5x / ~2x).
+4. **Regra de decisão**: modelo melhor ou igual → marcar FEITO (status
+   quo). Modelo pior (degradado pela velocidade de treino) → rollback:
+   `generateWithLocalTts` gerando sempre com `speed=1` (1 linha em
+   `localTts.js`, antes de postar para o worker) — a fórmula existente
+   `playbackRate = rate / genRate` (genRate=1) já aplica a velocidade
+   na reprodução, igual ao caminho do backend. Registrar a decisão
+   aqui ao concluir.
+
+## [x] 4. Pool de estilo por palavra (prosódia) — FEITO (pesquisa; sem mudança de código)
+
+Pesquisa (2026-11-24) — **resposta: não existe mapeamento palavra→slot
+em nenhuma implementação**; o pool de 510 vetores é indexado pelo
+**número de tokens** do bloco:
+
+- **Python oficial** (hexgrad/Kokoro-82M, README):
+  `ref_s = voices[len(tokens)]` — input com 2 pad tokens (0) nas pontas,
+  **sem clamp** (estoura `IndexError` com 510 tokens — issue #115 do
+  kokoro-onnx).
+- **kokoro-js** (hexgrad/kokoro — a referência in-browser; npm
+  `kokoro-js`): `num_tokens = clamp(input_ids.dims[-1] − 2, 0, 509)` —
+  input **sem** pad.
+- Ports ONNX / Sherpa / GGUF / Rust (kokoroxide): mesmo — "style
+  vectors indexed by token length".
+
+**Decisão**: manter a implementação atual, que é **idêntica ao
+kokoro-js** (`styleSlotForTokenCount` = `clamp(len−2, 0, 509)` + input
+sem pad). O "−2" nunca foi heurística nossa: é a fórmula oficial da
+biblioteca JS (no Python o equivalente `len(tokens)` vem do tensor COM
+pad — N+2−2 = N). Motivos para não mudar: a voz já está validada e em
+cache, a variação de timbre entre frases é propriedade do próprio pool
+(variações de estilo da Dora, não ruído), e a diferença end-to-end
+medida entre as convenções está na tolerância da validação
+(correlação 0.9954 no CPU, A→B→C).
+
+Se um A/B auditivo futuro preferir a convenção do Python: 2 linhas
+(adicionar os 2 pads em `engine.js` + indexar por `len` sem o −2 em
+`voice.js`) — registrado em "Só monitorar".
 
 ## [x] 5. Limpeza de artefatos obsoletos — FEITO (sem ação)
 
@@ -113,3 +158,8 @@ fácil de testar). Se for heurística mesmo, documentar e encerrar.
 - **e2e em browser real**: o sandbox não tem browser headless; manter o
   hábito de validar mudanças de áudio em `/tts-test.html` num browser
   real antes do merge.
+- **Pool de estilo — convenção Python**: a escolha atual é idêntica ao
+  kokoro-js oficial (input sem pads, `clamp(len−2, 0, 509)`). Se um A/B
+  auditivo num browser real preferir a convenção do README Python
+  (2 pads + índice `len`): 2 linhas (pads em `engine.js` + índice em
+  `voice.js`) — ver o item 4 (FEITO) para o contexto da pesquisa.

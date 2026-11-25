@@ -18,19 +18,8 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { toast } from 'sonner';
 
-// Import all modules
-import { MOD1 } from '@/lib/apostila/mod1';
-import { MOD2 } from '@/lib/apostila/mod2';
-import { MOD3 } from '@/lib/apostila/mod3';
-import { MOD4 } from '@/lib/apostila/mod4';
-import { MOD5 } from '@/lib/apostila/mod5';
-import { MOD6 } from '@/lib/apostila/mod6';
-import { MOD7 } from '@/lib/apostila/mod7';
-import { MOD8 } from '@/lib/apostila/mod8';
-import { MOD9 } from '@/lib/apostila/mod9';
-import { MOD10 } from '@/lib/apostila/mod10';
-
-const ALL_MODULES = [MOD1, MOD2, MOD3, MOD4, MOD5, MOD6, MOD7, MOD8, MOD9, MOD10];
+import useCourseWorkbook from '@/hooks/useCourseWorkbook';
+import { PORTAL_COURSES } from '@/components/courses/portalCourses';
 
 // Build module content — limit to ~6000 chars per lesson to avoid LLM context overflow
 function buildModuleContent(mod) {
@@ -48,6 +37,9 @@ const STEPS = ['Módulo', 'Configurações', 'Geração', 'Revisão'];
 
 export default function AIExamGenerator({ onBack, course }) {
   const queryClient = useQueryClient();
+  const activeCourse = course || 'tcc';
+  const courseTitle = PORTAL_COURSES.find((item) => item.id === activeCourse)?.title || 'curso selecionado';
+  const { chapters: modules, isLoading: loadingWorkbook, error: workbookError, refetch: reloadWorkbook } = useCourseWorkbook(activeCourse);
 
   const [step, setStep] = useState(0);
   const [selectedMod, setSelectedMod] = useState(null);
@@ -75,6 +67,7 @@ export default function AIExamGenerator({ onBack, course }) {
   });
 
   const handleSelectModule = (mod) => {
+    setUseCustomText(false);
     setSelectedMod(mod);
     setExamTitle(`Prova — ${mod.title}`);
     setExamDescription(`Prova gerada automaticamente com base no conteúdo completo do ${mod.title}. Leia com atenção cada questão antes de responder.`);
@@ -89,7 +82,8 @@ export default function AIExamGenerator({ onBack, course }) {
   };
 
   const handleGenerate = async () => {
-    if (!selectedMod && !useCustomText) return;
+    if ((!selectedMod && !useCustomText) || (useCustomText && !customText.trim())) return;
+    if (!useCustomText && (loadingWorkbook || workbookError)) return;
     setGenerating(true);
     setStep(2);
 
@@ -105,7 +99,7 @@ export default function AIExamGenerator({ onBack, course }) {
     const safeCount = Math.min(questionCount, 20);
     const sourceTitle = useCustomText ? 'Texto Personalizado' : selectedMod.title;
     const sourceContent = moduleContent;
-    const prompt = `Você é professor especialista em terapia comportamental. Crie EXATAMENTE ${safeCount} questões de prova com base no conteúdo abaixo.
+    const prompt = `Você é professor especialista em ${courseTitle}. Crie EXATAMENTE ${safeCount} questões de prova com base no conteúdo abaixo.
 
 REGRAS OBRIGATÓRIAS:
 1. Baseie-se SOMENTE no conteúdo fornecido.
@@ -215,7 +209,7 @@ ${sourceContent}`;
       description: examDescription,
       deadline: deadline || undefined,
       max_grade: Number(maxGrade),
-      course: course || 'tcc',
+      course: activeCourse,
       quiz_questions: sanitizedQuestions,
       module_ref: useCustomText ? 'custom' : (selectedMod?.id || ''),
       generated_by_ai: true,
@@ -296,8 +290,10 @@ ${sourceContent}`;
             </div>
           </div>
 
+          {loadingWorkbook && <p role="status" className="text-sm text-muted-foreground">Carregando a apostila do curso...</p>}
+          {workbookError && <p role="alert" className="text-sm text-destructive">Não foi possível carregar a apostila. <button type="button" className="underline" onClick={() => reloadWorkbook()}>Tentar novamente</button></p>}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-[400px] overflow-y-auto pr-2">
-            {ALL_MODULES.map(mod => (
+            {!loadingWorkbook && !workbookError && modules.map(mod => (
               <button
                 key={mod.id}
                 onClick={() => handleSelectModule(mod)}

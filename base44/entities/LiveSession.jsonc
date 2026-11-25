@@ -27,6 +27,11 @@
       "default": "tcc",
       "description": "Curso ao qual a sess\u00e3o ao vivo pertence"
     },
+    "is_general": {
+      "type": "boolean",
+      "default": false,
+      "description": "Sessão compartilhada entre todos os cursos"
+    },
     "scheduled_at": {
       "type": "string",
       "format": "date-time",

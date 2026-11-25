@@ -3,7 +3,6 @@ import { useNavigate, useOutletContext, useLocation } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { generateCode } from '@/lib/customAuth';
-import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import { Users, Search, Eye, CheckCircle, XCircle, RefreshCw, SlidersHorizontal, Trash2, Pencil } from 'lucide-react';
 import StudentQuickEdit from '@/components/admin/StudentQuickEdit';
 import { functionLabel } from '@/lib/profileRoles';
@@ -38,9 +37,6 @@ export default function Students() {
   const [enrollNewCourse, setEnrollNewCourse] = useState('');
   const [editingCodeId, setEditingCodeId] = useState(null);
   const queryClient = useQueryClient();
-
-  const { emails: courseEmails, course: routeCourse, codePrefix } = useCourseFilteredEmails();
-  const activeCourse = routeCourse || session?.course || 'tcc';
 
   const { data: codes = [], isLoading: codesLoading } = useQuery({
     queryKey: ['access-codes'],
@@ -127,8 +123,6 @@ export default function Students() {
   });
 
   const filtered = codes
-    .filter(c => codePrefix ? (c.code || '').startsWith(codePrefix) : true)
-    .filter(c => courseEmails ? courseEmails.has(c.student_email || '') : true)
     .filter(c =>
       !search ||
       (c.student_name || '').toLowerCase().includes(search.toLowerCase()) ||
@@ -164,14 +158,12 @@ export default function Students() {
     overdue: { label: 'Inadimplente', class: 'text-red-700 bg-red-100 border-red-200', icon: XCircle },
   };
 
-  const courseLabel = { tcc: 'Terapia TC', psicanalise: 'Psicanalista Freudiano', sexologia: 'Sexólogo(a)' }[activeCourse] || activeCourse;
-
   return (
     <div className="app-page max-w-[1100px] mx-auto animate-fade-in-up">
       <div className="mb-5 flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h2 className="text-xl lg:text-2xl font-bold text-foreground">Gestão de Alunos — {courseLabel}</h2>
-          <p className="text-muted-foreground text-sm mt-0.5">Gerencie alunos e códigos de acesso da turma ativa</p>
+          <h2 className="text-xl lg:text-2xl font-bold text-foreground">Gestão de Alunos</h2>
+          <p className="text-muted-foreground text-sm mt-0.5">Gerencie alunos e códigos de acesso de todos os cursos</p>
         </div>
       </div>
 
@@ -191,6 +183,7 @@ export default function Students() {
               <option value="tcc" disabled={enrollingCode?.course === 'tcc'}>Terapia TC</option>
               <option value="psicanalise" disabled={enrollingCode?.course === 'psicanalise'}>Psicanalista Freudiano</option>
               <option value="sexologia" disabled={enrollingCode?.course === 'sexologia'}>Sexólogo(a)</option>
+              <option value="aconselhamento-familiar" disabled={enrollingCode?.course === 'aconselhamento-familiar'}>Aconselhamento Familiar</option>
             </select>
           </div>
           <DialogFooter>

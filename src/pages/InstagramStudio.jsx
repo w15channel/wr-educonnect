@@ -2,19 +2,15 @@ import React, { useMemo, useState } from 'react';
 import { useOutletContext } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
-import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
+import { buildInstagramSuggestions } from '@/lib/instagramSuggestions';
 import { Instagram, Star, MessageSquare, TrendingUp, Copy, CheckCircle, Award, BookOpen } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { toast } from 'sonner';
-import { formatScore, roundScore } from '@/lib/scoreUtils';
-import { BRAND_LEGAL_NAME, BRAND_SHORT_NAME } from '@/lib/brand';
+import { formatScore } from '@/lib/scoreUtils';
+import { BRAND_LEGAL_NAME } from '@/lib/brand';
 
-const COURSE_LABELS = { tcc: 'TC', psicanalise: 'Psicanálise', sexologia: 'Sexologia' };
-
-function getStudentName(code, fallbackEmail) {
-  return code?.profile_name || code?.student_name || fallbackEmail || `Aluno ${BRAND_SHORT_NAME}`;
-}
+const COURSE_LABELS = { tcc: 'TC', psicanalise: 'Psicanálise', sexologia: 'Sexologia', 'aconselhamento-familiar': 'Aconselhamento Familiar' };
 
 function buildCaption(item, courseLabel) {
   const intro = item.type === 'ranking'
@@ -42,6 +38,7 @@ function SuggestionCard({ item, selected, onSelect }) {
             <p className="font-bold text-sm text-foreground truncate">{item.studentName}</p>
             <Badge variant="secondary" className="text-[10px]">{item.label}</Badge>
           </div>
+          <p className="text-[11px] text-muted-foreground">{COURSE_LABELS[item.course] || 'Comunidade WR'}</p>
           <p className="text-xs text-muted-foreground line-clamp-2">“{item.quote}”</p>
           {item.points !== undefined && (
             <div className="flex items-center gap-1 mt-2 text-xs font-bold text-yellow-700">
@@ -91,80 +88,47 @@ function PostPreview({ item, courseLabel }) {
 export default function InstagramStudio() {
   const { user: session } = useOutletContext();
   const isTeacher = session?.role === 'admin';
-  const { emails: courseEmails, course: routeCourse } = useCourseFilteredEmails();
-  const activeCourse = routeCourse || session?.course || 'tcc';
-  const courseLabel = COURSE_LABELS[activeCourse] || activeCourse;
-  const [selectedItem, setSelectedItem] = useState(null);
+  const [selectedItemId, setSelectedItemId] = useState(null);
 
   const { data: accessCodes = [] } = useQuery({
     queryKey: ['access-codes-instagram'],
     queryFn: () => base44.entities.AccessCode.list('-created_date', 500),
+    enabled: isTeacher,
   });
 
   const { data: profiles = [] } = useQuery({
     queryKey: ['student-profiles-instagram'],
     queryFn: () => base44.entities.StudentProfile.list('-updated_date', 1000),
+    enabled: isTeacher,
   });
 
   const { data: progresses = [] } = useQuery({
     queryKey: ['lesson-progress-instagram'],
     queryFn: () => base44.entities.LessonProgress.list('-created_date', 1000),
+    enabled: isTeacher,
   });
 
   const { data: forumPosts = [] } = useQuery({
-    queryKey: ['forum-posts-instagram', activeCourse],
-    queryFn: () => base44.entities.ForumPost.filter({ course: activeCourse }, '-created_date', 500),
+    queryKey: ['forum-posts-instagram', 'geral'],
+    queryFn: () => base44.entities.ForumPost.list('-created_date', 500),
+    enabled: isTeacher,
   });
+  const { data: lessons = [] } = useQuery({
+    queryKey: ['instagram-lessons', 'geral'],
+    queryFn: () => base44.entities.RecordedLesson.list('-created_date', 1000),
+    enabled: isTeacher,
+  });
+  const { data: podcasts = [] } = useQuery({
+    queryKey: ['instagram-podcasts', 'geral'],
+    queryFn: () => base44.entities.Podcast.list('-created_date', 1000),
+    enabled: isTeacher,
+  });
+  const suggestions = useMemo(() => buildInstagramSuggestions({
+    accessCodes, profiles, progresses, forumPosts, lessons, podcasts,
+  }), [accessCodes, profiles, progresses, forumPosts, lessons, podcasts]);
 
-  const courseCodes = useMemo(() => accessCodes.filter((code) => {
-    if (!code.student_email) return false;
-    if (code.course !== activeCourse && !(activeCourse === 'tcc' && !code.course)) return false;
-    if (courseEmails && !courseEmails.has(code.student_email)) return false;
-    return true;
-  }), [accessCodes, activeCourse, courseEmails]);
-
-  const codeByEmail = useMemo(() => new Map(courseCodes.map((code) => [code.student_email, code])), [courseCodes]);
-
-  const suggestions = useMemo(() => {
-    const rankingItems = profiles
-      .filter((profile) => profile.dashboard_course === activeCourse && roundScore(codeByEmail.get(profile.student_email)?.pontuacao_total ?? profile.pontuacao_total ?? profile.points ?? 0) > 0)
-      .sort((a, b) => (a.dashboard_rank || 9999) - (b.dashboard_rank || 9999))
-      .slice(0, 6)
-      .map((profile) => ({
-        id: `ranking-${profile.student_email}`,
-        type: 'ranking',
-        label: `Ranking #${profile.dashboard_rank || '—'}`,
-        studentName: profile.full_name || getStudentName(codeByEmail.get(profile.student_email), profile.student_email),
-        quote: `Com dedicação constante, alcançou ${formatScore(codeByEmail.get(profile.student_email)?.pontuacao_total ?? profile.pontuacao_total ?? profile.points ?? 0)} pontos no ranking acadêmico.`,
-        points: roundScore(codeByEmail.get(profile.student_email)?.pontuacao_total ?? profile.pontuacao_total ?? profile.points ?? 0),
-      }));
-
-    const progressItems = progresses
-      .filter((progress) => codeByEmail.has(progress.student_email) && (progress.comment || progress.summary))
-      .slice(0, 8)
-      .map((progress) => ({
-        id: `progress-${progress.id}`,
-        type: 'lesson',
-        label: 'Progresso',
-        studentName: getStudentName(codeByEmail.get(progress.student_email), progress.student_email),
-        quote: (progress.summary || progress.comment || '').slice(0, 180),
-      }));
-
-    const forumItems = forumPosts
-      .filter((post) => codeByEmail.has(post.author_email) && post.content && post.content.length > 20)
-      .slice(0, 8)
-      .map((post) => ({
-        id: `forum-${post.id}`,
-        type: 'forum',
-        label: 'Bom comentário',
-        studentName: getStudentName(codeByEmail.get(post.author_email), post.author_email),
-        quote: post.content.slice(0, 180),
-      }));
-
-    return [...rankingItems, ...progressItems, ...forumItems];
-  }, [profiles, progresses, forumPosts, activeCourse, codeByEmail]);
-
-  const activeItem = selectedItem || suggestions[0];
+  const activeItem = suggestions.find((item) => item.id === selectedItemId) || suggestions[0];
+  const courseLabel = COURSE_LABELS[activeItem?.course] || 'Comunidade WR';
   const caption = activeItem ? buildCaption(activeItem, courseLabel) : '';
 
   const copyCaption = async () => {
@@ -214,7 +178,7 @@ export default function InstagramStudio() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {suggestions.map((item) => (
-                <SuggestionCard key={item.id} item={item} selected={activeItem?.id === item.id} onSelect={setSelectedItem} />
+                <SuggestionCard key={item.id} item={item} selected={activeItem?.id === item.id} onSelect={(selected) => setSelectedItemId(selected.id)} />
               ))}
             </div>
           </div>

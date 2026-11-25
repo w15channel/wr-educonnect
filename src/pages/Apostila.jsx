@@ -28,6 +28,8 @@ import { MOD7 } from '@/lib/apostila/mod7';
 import { MOD8 } from '@/lib/apostila/mod8';
 import { MOD9 } from '@/lib/apostila/mod9';
 import { MOD10 } from '@/lib/apostila/mod10';
+import { resolveLessonContent } from '@/lib/apostila/resolveLessonContent';
+import { loadWorkbookRecords } from '@/lib/courseWorkbook';
 
 import courseWorkbookChapters from '@/components/courses/courseWorkbookChapters';
 import { PORTAL_COURSES } from '@/components/courses/portalCourses';
@@ -64,17 +66,6 @@ async function uploadLessonContent(chapterId, lessonId, content) {
   const file = new File([content || ''], name, { type: 'text/plain;charset=utf-8' });
   const { file_url } = await base44.integrations.Core.UploadFile({ file });
   return file_url;
-}
-
-async function resolveStoredLesson(record) {
-  if (!record?.content_url) return record;
-  try {
-    const response = await fetch(record.content_url);
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    return { ...record, content: await response.text() };
-  } catch {
-    return { ...record, content: record.content || '' };
-  }
 }
 
 async function buildStoredContentPayload(chapterId, lessonId, content) {
@@ -173,6 +164,10 @@ function ReadingViewport({ paragraphs, activeParagraph, activeWord, isPlaying, n
 export default function Apostila() {
   const { session } = useCustomAuth();
   const course = session?.course || 'tcc';
+  return <CourseApostila key={course} course={course} session={session} />;
+}
+
+function CourseApostila({ course, session }) {
   const courseInfo = PORTAL_COURSES.find(item => item.id === course);
   const APOSTILA_BOOK_ID = `apostila-${course}`;
   const DEFAULT_CHAPTERS = useMemo(() => course === 'tcc' ? TCC_CHAPTERS : courseWorkbookChapters(course), [course]);
@@ -251,12 +246,10 @@ export default function Apostila() {
     setCelebrating(true);
   };
 
-  const { data: savedLessons = [], isFetched: savedLessonsFetched } = useQuery({
+  const { data: savedLessons = [], isSuccess: savedLessonsFetched, isLoading: loadingSavedLessons, error: savedLessonsError, refetch: reloadSavedLessons } = useQuery({
     queryKey: ['apostila-lessons', APOSTILA_BOOK_ID],
-    queryFn: async () => {
-      const records = await base44.entities.BookChapter.filter({ book_id: APOSTILA_BOOK_ID }, 'order', 500);
-      return Promise.all((records || []).map(resolveStoredLesson));
-    },
+    queryFn: () => loadWorkbookRecords(course),
+    placeholderData: undefined,
   });
 
   const defaultServerLessons = useMemo(() => DEFAULT_CHAPTERS.flatMap((chapter, chapterIndex) =>
@@ -289,7 +282,7 @@ export default function Apostila() {
       .catch((error) => {
         toast.error(`Erro ao sincronizar aulas no servidor: ${error.message || 'tente novamente.'}`);
       });
-  }, [defaultServerLessons, isAdmin, queryClient, savedLessons, savedLessonsFetched]);
+  }, [course, APOSTILA_BOOK_ID, defaultServerLessons, isAdmin, queryClient, savedLessons, savedLessonsFetched]);
 
   const savedLessonByKey = useMemo(() => {
     return new Map((savedLessons || []).map((lesson) => [`${lesson.chapter_id}__${lesson.lesson_id}`, lesson]));
@@ -299,7 +292,7 @@ export default function Apostila() {
     ...chapter,
     lessons: chapter.lessons.map((lesson) => {
       const savedLesson = savedLessonByKey.get(`${chapter.id}__${lesson.id}`);
-      const rawContent = savedLesson?.content ?? lesson.content ?? '';
+      const rawContent = resolveLessonContent(lesson, savedLesson);
       return {
         ...lesson,
         title: savedLesson?.title || lesson.title,
@@ -573,7 +566,7 @@ export default function Apostila() {
       const lessonIndex = chapter?.lessons.findIndex((lesson) => lesson.id === lessonId) ?? -1;
       const defaultLesson = lessonIndex >= 0 ? chapter.lessons[lessonIndex] : null;
       const existingLesson = savedLessonByKey.get(`${chapterId}__${lessonId}`)
-        || (await base44.entities.BookChapter.filter({ book_id: APOSTILA_BOOK_ID, chapter_id: chapterId, lesson_id: lessonId }, 'order', 1))?.[0];
+        || (await adminApi.list('BookChapter', { filter: { book_id: APOSTILA_BOOK_ID, chapter_id: chapterId, lesson_id: lessonId }, sort_by: '-updated_date', limit: 1 }))?.[0];
       const storedContent = existingLesson?.content === content && existingLesson?.content_url
         ? { content: existingLesson.content_storage === 'file' ? '' : content, content_url: existingLesson.content_url, content_storage: existingLesson.content_storage }
         : await buildStoredContentPayload(chapterId, lessonId, content);
@@ -585,7 +578,7 @@ export default function Apostila() {
         chapter_id: chapterId,
         chapter_title: chapter?.title || '',
         lesson_id: lessonId,
-        title: defaultLesson?.title || 'Aula da apostila',
+        title: existingLesson?.title || defaultLesson?.title || 'Aula da apostila',
         ...storedContent,
         order: (chapterIndex * 100) + (lessonIndex + 1),
       };
@@ -624,6 +617,9 @@ export default function Apostila() {
 
   const totalLessons = chapters.reduce((total, chapter) => total + chapter.lessons.length, 0);
   const totalRead = readLessons.size;
+
+  if (loadingSavedLessons) return <div role="status" className="app-page text-muted-foreground">Carregando a apostila deste curso...</div>;
+  if (savedLessonsError) return <div role="alert" className="app-page text-destructive">Não foi possível carregar a apostila salva. <button type="button" onClick={() => reloadSavedLessons()} className="underline">Tentar novamente</button></div>;
 
   return (
     <div className="app-page max-w-4xl mx-auto space-y-6 animate-fade-in-up pb-24">

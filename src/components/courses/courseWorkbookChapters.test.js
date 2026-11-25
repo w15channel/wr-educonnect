@@ -1,0 +1,123 @@
+import { describe, expect, it } from 'vitest';
+import { parseLesson } from '@/lib/apostilaStructure';
+import courseWorkbookChapters from './courseWorkbookChapters.js';
+import psychoanalysisCurriculum, { legacyPsychoanalysisCurriculum } from './psychoanalysisCurriculum.js';
+
+// Os títulos e a posição de cada aula determinam os IDs de progresso já existentes.
+const expectedModules = [
+  ['Origens e fundamentos da psicanálise', [
+    'O surgimento da psicanálise', 'Freud e o contexto histórico', 'O inconsciente como hipótese', 'Sintoma e sentido', 'Ética e limites da prática',
+  ]],
+  ['Bases da teoria freudiana', [
+    'Primeira tópica', 'Segunda tópica', 'Pulsão e desejo', 'Recalque e conflito', 'Defesas psíquicas',
+  ]],
+  ['Formação psíquica e desenvolvimento', [
+    'Infância e constituição subjetiva', 'Desenvolvimento psicossexual em Freud', 'Complexo de Édipo e suas leituras', 'Narcisismo e identificação', 'Trauma e elaboração',
+  ]],
+  ['Método e escuta clássica', [
+    'Associação livre', 'Atenção flutuante', 'Sonhos e trabalho do sonho', 'Atos falhos e formações do inconsciente', 'Enquadre e contrato de trabalho',
+  ]],
+  ['Relação analítica e manejo', [
+    'Transferência', 'Contratransferência', 'Resistência e processo', 'Interpretação e intervenções', 'Supervisão e cuidado profissional',
+  ]],
+  ['Escolas clássicas e pós-freudianas', [
+    'Melanie Klein e relações de objeto', 'Anna Freud e defesas', 'Donald Winnicott e ambiente', 'Wilfred Bion e pensamento', 'Jacques Lacan e linguagem',
+  ]],
+  ['Abordagens modernas e contemporâneas', [
+    'Psicanálise relacional', 'Teoria do apego em diálogo', 'Mentalização e compreensão de estados mentais', 'Psicanálise e estudos do trauma', 'Pesquisa e avaliação crítica',
+  ]],
+  ['Subjetividade e contextos', [
+    'Família e laços afetivos', 'Cultura e sociedade', 'Gênero e diversidade', 'Luto e perdas', 'Infância e adolescência',
+  ]],
+  ['Clínica e responsabilidade', [
+    'Primeiras entrevistas e demanda', 'Sofrimento psíquico e escuta', 'Risco e encaminhamento', 'Sigilo e documentação', 'Diálogo interdisciplinar',
+  ]],
+  ['Integração e percurso de formação', [
+    'Comparando escolas e conceitos', 'Leitura crítica de casos', 'Análise pessoal e supervisão', 'Prática ética e seus limites', 'Formação continuada',
+  ]],
+];
+
+const topicAnchors = [
+  ['freud', 'viena', 'inconsciente', 'sintoma', 'sigilo'],
+  ['pré-consciente', 'superego', 'pulsão', 'recalque', 'defesa'],
+  ['subjetiva', 'fases', 'édipo', 'identificação', 'trauma'],
+  ['associação livre', 'atenção flutuante', 'conteúdo manifesto', 'atos falhos', 'enquadre'],
+  ['transferência', 'contratransferência', 'resistência', 'interpretação', 'supervisão'],
+  ['klein', 'anna freud', 'winnicott', 'bion', 'lacan'],
+  ['relacional', 'apego', 'mentalização', 'trauma', 'pesquisa'],
+  ['família', 'cultura', 'gênero', 'luto', 'adolescente'],
+  ['entrevistas', 'sofrimento', 'risco', 'sigilo', 'interdisciplinar'],
+  ['escolas', 'caso', 'supervisão', 'ética', 'formação'],
+];
+
+describe('apostila de Psicanálise', () => {
+  const chapters = courseWorkbookChapters('psicanalise');
+
+  it('preserva os dez módulos, a ordem, os títulos e os identificadores de progresso', () => {
+    expect(chapters).toHaveLength(10);
+    expectedModules.forEach(([subtitle, titles], moduleIndex) => {
+      const chapter = chapters[moduleIndex];
+      const moduleNumber = moduleIndex + 1;
+      expect(chapter.id).toBe(`psicanalise-mod${moduleNumber}`);
+      expect(chapter.title).toBe(`Módulo ${moduleNumber}`);
+      expect(chapter.subtitle).toBe(subtitle);
+      expect(chapter.lessons).toHaveLength(5);
+      titles.forEach((title, lessonIndex) => {
+        const lessonNumber = lessonIndex + 1;
+        const lesson = chapter.lessons[lessonIndex];
+        const id = lessonIndex === 0
+          ? `psicanalise-aula${moduleNumber}`
+          : `psicanalise-mod${moduleNumber}-aula${lessonNumber}`;
+        expect(lesson.id).toBe(id);
+        expect(lesson.title).toBe(`Aula ${lessonNumber} — ${title}`);
+        expect(lesson.previousDefaultContent).toBe(legacyPsychoanalysisCurriculum[moduleIndex][1][lessonIndex][1]);
+        expect(lesson.content).toBe(psychoanalysisCurriculum[moduleIndex][1][lessonIndex][1]);
+      });
+    });
+    const ids = chapters.flatMap((chapter) => chapter.lessons.map((lesson) => lesson.id));
+    expect(ids).toHaveLength(50);
+    expect(new Set(ids).size).toBe(50);
+  });
+
+  it('oferece conteúdo próprio e substancial, com seis tópicos, exercício e leitura em cada aula', () => {
+    const contents = [];
+    const bodyParagraphs = [];
+    chapters.forEach((chapter, moduleIndex) => {
+      chapter.lessons.forEach((lesson, lessonIndex) => {
+        const { content } = lesson;
+        const label = `${chapter.id}/${lesson.id}`;
+        expect(typeof content, label).toBe('string');
+        expect(content.length, label).toBeGreaterThan(3000);
+        expect(content.trim().split(/\s+/).length, label).toBeGreaterThan(450);
+        expect(content.toLocaleLowerCase('pt-BR'), label).toContain(topicAnchors[moduleIndex][lessonIndex]);
+        expect(content, label).toMatch(/\n\n6\. ATIVIDADE/);
+        // Texto simples é convertido em parágrafos pela página da apostila.
+        expect(content, label).not.toMatch(/<[^>]+>/);
+        const blocks = content.split(/\n{2,}/);
+        const headings = blocks.filter((block) => /^\d\. /m.test(block));
+        expect(headings.map((heading) => heading.match(/^(\d)\./)?.[1]), label).toEqual(['1', '2', '3', '4', '5', '6']);
+        headings.forEach((heading) => expect(heading, label).toBe(heading.toLocaleUpperCase('pt-BR')));
+        const parsedTopics = parseLesson(content);
+        expect(parsedTopics, label).toHaveLength(6);
+        parsedTopics.forEach((topic) => expect(topic.paragraphs.length, label).toBeGreaterThan(0));
+        const paragraphs = blocks.filter((block) => !/^\d\. /m.test(block));
+        expect(paragraphs.length, label).toBeGreaterThanOrEqual(11);
+        expect(content, label).not.toBe(lesson.previousDefaultContent);
+        contents.push(content);
+        bodyParagraphs.push(...paragraphs);
+      });
+    });
+    expect(new Set(contents).size).toBe(50);
+    expect(new Set(bodyParagraphs).size).toBe(bodyParagraphs.length);
+  });
+
+  it('não altera os conteúdos nem adiciona descrições antigas aos outros cursos', () => {
+    const family = courseWorkbookChapters('aconselhamento-familiar');
+    const sexuality = courseWorkbookChapters('sexologia');
+    expect(family[0].lessons[0].content).toBe('O aconselhamento é uma prática de escuta e orientação que reconhece a dignidade, a autonomia e o contexto de cada pessoa.');
+    expect(sexuality[0].lessons[0].content).toBe('A sexualidade envolve dimensões biológicas, psicológicas, relacionais, culturais e sociais ao longo da vida.');
+    expect(family[0].lessons[0]).not.toHaveProperty('previousDefaultContent');
+    expect(sexuality[0].lessons[0]).not.toHaveProperty('previousDefaultContent');
+    expect(courseWorkbookChapters('curso-inexistente')).toEqual([]);
+  });
+});

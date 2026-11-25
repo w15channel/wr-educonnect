@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import { base44 } from '@/api/base44Client';
+import { adminApi } from '@/lib/adminApi';
 import { Plus, Trash2, GraduationCap, AlignLeft, List, ChevronLeft } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -9,7 +9,7 @@ import { toast } from 'sonner';
 
 const EMPTY_QUESTION = { question: '', answer_type: 'choice', options: ['', '', '', ''], correct_index: 0 };
 
-export default function ExamBuilder({ onBack, editingExam }) {
+export default function ExamBuilder({ onBack, editingExam, course }) {
   const queryClient = useQueryClient();
   const [title, setTitle] = useState(editingExam?.title || '');
   const [description, setDescription] = useState(editingExam?.description || '');
@@ -21,8 +21,8 @@ export default function ExamBuilder({ onBack, editingExam }) {
 
   const saveMutation = useMutation({
     mutationFn: (data) => editingExam
-      ? base44.entities.Task.update(editingExam.id, data)
-      : base44.entities.Task.create(data),
+      ? adminApi.update('Task', editingExam.id, data)
+      : adminApi.create('Task', data),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['tasks'] });
       toast.success(editingExam ? 'Prova atualizada!' : 'Prova criada!');
@@ -68,6 +68,7 @@ export default function ExamBuilder({ onBack, editingExam }) {
     saveMutation.mutate({
       title, description, deadline, max_grade: Number(maxGrade),
       type: 'quiz',
+      course: course || 'tcc',
       quiz_questions: questions,
     });
   };

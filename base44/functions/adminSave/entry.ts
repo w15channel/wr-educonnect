@@ -11,7 +11,7 @@ const ADMIN_ENTITIES = new Set([
   'Notification', 'DailyChallenge', 'AdminCredential',
   'DailyChallengeResponse', 'ForumPost', 'ForumReply', 'LessonProgress',
   'LiveAttendance', 'ChatMessage', 'Exam', 'Mentorship', 'MentorshipReflection',
-  'WallPublication', 'Podcast',
+  'WallPublication', 'Podcast', 'Achievement',
 ]);
 
 // Entidades que teacher/suporte podem criar e atualizar (sem excluir)

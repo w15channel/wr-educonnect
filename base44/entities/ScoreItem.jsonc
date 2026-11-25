@@ -6,6 +6,11 @@
       "type": "string",
       "description": "Email do aluno"
     },
+    "course": {
+      "type": "string",
+      "enum": ["tcc", "psicanalise", "sexologia", "aconselhamento-familiar"],
+      "description": "Curso da atividade quando conhecido; registros antigos podem não informar origem"
+    },
     "category": {
       "type": "string",
       "enum": [

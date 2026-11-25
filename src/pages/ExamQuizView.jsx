@@ -2,6 +2,7 @@ import React from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterCourseRecords } from '@/lib/courseScope';
 import { useOutletContext } from 'react-router-dom';
 import ExamQuizRenderer from '@/components/exams/ExamQuizView';
 
@@ -12,14 +13,16 @@ export default function ExamQuizView() {
   // Use outlet context (same pattern as all other pages) so session works on published site
   const { user: session } = useOutletContext();
 
+  const course = session?.course || 'tcc';
   const { data: exams = [], isLoading } = useQuery({
-    queryKey: ['exams'],
-    queryFn: () => base44.entities.Exam.list('-created_date', 200),
+    queryKey: ['exam-detail', course, id],
+    queryFn: () => filterCourseRecords(base44.entities.Exam, course, { id }, '-created_date', 1),
+    enabled: !!id,
   });
 
   const exam = exams.find(e => e.id === id);
   const isAdmin = session?.role === 'admin';
-  const isHiddenForStudent = exam?.is_hidden && !isAdmin;
+  const isHiddenForStudent = !isAdmin && (exam?.is_hidden || exam?.is_published !== true);
 
   const handleBack = () => {
     queryClient.invalidateQueries({ queryKey: ['exam-submissions'] });

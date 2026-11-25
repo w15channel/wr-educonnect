@@ -2,6 +2,8 @@ import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { useOutletContext, Link } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterCourseRecords } from '@/lib/courseScope';
+import { loadSharedAreaRecords } from '@/lib/sharedAreaRecords';
 import { GraduationCap, Download, Search, Settings2, CheckSquare, Square, Layers, Trophy } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -14,7 +16,8 @@ import html2canvas from 'html2canvas';
 import { roundScore, capScore } from '@/lib/scoreUtils';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, WR_CERTIFICATE_LOGO, WR_SIGNATURE_IMAGE } from '@/lib/brand';
 import { saveBlobWithPicker, shareBlob } from '@/lib/fileExport';
-import { buildStudentAcademicData } from '@/lib/buildStudentAcademicData';
+import { academicRowScoreKey, buildStudentAcademicData } from '@/lib/buildStudentAcademicData';
+import { academicScoreKey, deduplicateAcademicScores, partitionAcademicScores } from '@/lib/academicScoreScope';
 import { formatDuration } from '@/lib/durationUtils';
 import { buildProfileMap } from '@/lib/avatarUtils';
 import { resolveStudentIdentity } from '@/lib/studentIdentity';
@@ -277,31 +280,33 @@ export default function HistoricoAcademico() {
 
   const { emails: courseEmails, course: routeCourse, codePrefix } = useCourseFilteredEmails();
   const activeCourse = routeCourse || session?.course || 'tcc';
-  const studentCourse = activeCourse;
+  // O ADM escolhe qualquer matrícula na lista geral; o histórico exibido é
+  // o dessa matrícula, não o curso que estava aberto no lobby.
+  const studentCourse = isTeacher ? (selectedStudent?.code?.course || 'tcc') : activeCourse;
 
   const { data: codes = [] } = useQuery({ queryKey: ['access-codes'], queryFn: () => base44.entities.AccessCode.list('-created_date', 2000) });
   const { data: profiles = [] } = useQuery({ queryKey: ['historico-student-profiles'], queryFn: () => base44.entities.StudentProfile.list('-updated_date', 5000) });
   const profileMap = useMemo(() => buildProfileMap(profiles), [profiles]);
   const { data: lessons = [] } = useQuery({
     queryKey: ['lessons', studentCourse],
-    queryFn: () => base44.entities.RecordedLesson.filter({ course: studentCourse }, 'order', 200),
+    queryFn: () => filterCourseRecords(base44.entities.RecordedLesson, studentCourse, {}, 'order', 200),
   });
   const { data: tasks = [] } = useQuery({
     queryKey: ['tasks', studentCourse],
-    queryFn: () => base44.entities.Task.filter({ course: studentCourse }, '-created_date', 200),
+    queryFn: () => filterCourseRecords(base44.entities.Task, studentCourse, {}, '-created_date', 200),
   });
   const { data: exams = [] } = useQuery({
     queryKey: ['exams', studentCourse],
-    queryFn: () => base44.entities.Exam.filter({ course: studentCourse }, '-created_date', 500),
+    queryFn: () => filterCourseRecords(base44.entities.Exam, studentCourse, {}, '-created_date', 500),
   });
   const { data: forumPosts = [] } = useQuery({ queryKey: ['forum-posts-all'], queryFn: () => base44.entities.ForumPost.list('-created_date', 1000) });
   const { data: forumReplies = [] } = useQuery({ queryKey: ['forum-replies-all'], queryFn: () => base44.entities.ForumReply.list('-created_date', 1000) });
   const { data: pairings = [] } = useQuery({ queryKey: ['therapist-pairings-all'], queryFn: () => base44.entities.TherapistPairing.list('-pairing_date', 500) });
-  const { data: challenges = [] } = useQuery({ queryKey: ['daily-challenges', studentCourse], queryFn: () => base44.entities.DailyChallenge.filter({ course: studentCourse }, '-date', 500) });
+  const { data: challenges = [] } = useQuery({ queryKey: ['daily-challenges', studentCourse], queryFn: () => filterCourseRecords(base44.entities.DailyChallenge, studentCourse, {}, '-date', 500) });
   const { data: moduleClosures = [] } = useQuery({ queryKey: ['module-closures'], queryFn: () => base44.entities.ModuleClosure.list('-closed_at', 100) });
   const { data: mentorships = [] } = useQuery({
     queryKey: ['mentorships', studentCourse],
-    queryFn: () => base44.entities.Mentorship.filter({ course: studentCourse }, '-date', 500),
+    queryFn: () => loadSharedAreaRecords(base44.entities.Mentorship, { course: studentCourse, sort: '-date', limit: 500 }),
   });
 
   const studentEmail = selectedStudent?.email;
@@ -333,30 +338,51 @@ export default function HistoricoAcademico() {
   });
 
   useEffect(() => {
-    if (!isTeacher && session?.email && codes.length > 0) {
-      const myCode = codes.find(c => c.student_email === session.email);
-      const identity = resolveStudentIdentity(myCode, profileMap.get(String(session.email).toLowerCase().trim()));
-      const email = myCode?.student_email || session.email;
-      setSelectedStudent({ name: identity.name, email, code: myCode });
-      setShowDocument(false);
-      setShowSelector(false);
-    }
-  }, [isTeacher, session, codes, profileMap]);
+    if (isTeacher || !session?.email) return;
+    const email = String(session.email).trim().toLowerCase();
+    const matches = codes.filter((code) => String(code.student_email || '').trim().toLowerCase() === email
+      && (code.course || 'tcc') === activeCourse && code.is_active !== false);
+    const myCode = matches.find((code) => code.id === session.codeId)
+      || matches.find((code) => String(code.code || '').trim().toUpperCase() === String(session.code || '').trim().toUpperCase())
+      || matches[0]
+      || { student_email: session.email, student_name: session.name, course: activeCourse };
+    const identity = resolveStudentIdentity(myCode, profileMap.get(email));
+    setSelectedStudent((current) => {
+      if (current?.email === session.email && current?.name === identity.name
+        && current?.code?.id === myCode.id && (current?.code?.course || 'tcc') === activeCourse) return current;
+      return { name: identity.name, email: session.email, code: myCode };
+    });
+  }, [isTeacher, session?.email, session?.name, session?.code, session?.codeId, activeCourse, codes, profileMap]);
 
-  const { rows: allRows, availableRows, availableModuleList } = useMemo(() => {
-    if (!selectedStudent) return { rows: [], availableRows: [], availableModuleList: [] };
+  // Trocar de matrícula deve fechar um documento e uma seleção da anterior.
+  useEffect(() => {
+    setShowDocument(false);
+    setShowSelector(false);
+    setSelectedItems(new Set());
+    setSelectedModules(new Set());
+  }, [session?.email, activeCourse]);
+
+  const { rows: allRows, availableRows, availableModuleList, unresolvedScores } = useMemo(() => {
+    if (!selectedStudent) return { rows: [], availableRows: [], availableModuleList: [], unresolvedScores: [] };
 
     const vLessons = isTeacher ? lessons : lessons.filter((l) => !l.is_hidden);
     const vTasks = isTeacher ? tasks : tasks.filter((t) => !t.is_hidden);
     const vExams = isTeacher ? exams : exams.filter((e) => !e.is_hidden);
 
-    const examsForCourse = vExams.filter(e => e.course === studentCourse);
-    const examSubsForStudent = examSubmissions.filter(s => s.student_email === selectedStudent.email && s.status === 'graded');
+    const norm = (value) => String(value || '').trim().toLowerCase();
+    const examsForCourse = vExams.filter(e => (e.course || 'tcc') === studentCourse);
+    const examSubsForStudent = examSubmissions.filter(s => norm(s.student_email) === norm(selectedStudent.email) && s.status === 'graded');
     const coursePosts = forumPosts.filter((p) => p.course === studentCourse || (studentCourse === 'tcc' && !p.course));
+    const studentScores = scoreItems.filter((item) => norm(item.student_email) === norm(selectedStudent.email));
+    const { scoped: courseScores, unresolved } = partitionAcademicScores({
+      course: studentCourse, scoreItems: studentScores, lessons: vLessons, tasks: vTasks,
+      exams: examsForCourse, forumPosts: coursePosts, forumReplies, mentorships, pairings, challenges,
+    });
 
     const { rows } = buildStudentAcademicData({
       studentEmail: selectedStudent.email,
-      scoreItems,
+      course: studentCourse,
+      scoreItems: courseScores,
       lessons: vLessons,
       tasks: vTasks,
       exams: examsForCourse,
@@ -372,29 +398,20 @@ export default function HistoricoAcademico() {
       moduleClosures,
     });
 
-    const studentUnlocks = moduleUnlocks.filter((unlock) => unlock.student_email === selectedStudent.email);
-    const studentScoreByKey = new Map(
-      scoreItems
-        .filter((item) => item.student_email === selectedStudent.email)
-        .map((item) => [`${item.category}_${String(item.ref_id || '').replace(/^exam:/, '')}`, item])
-    );
-    const mappedRows = rows.map(r => {
-      const scoreItem = studentScoreByKey.get(r.key);
-      return {
-        ...r,
-        category: HISTORY_CATEGORY[r.category] || 'ATIVIDADES COMPLEMENTARES',
-        score: r.score,
-        // Preserva o módulo da própria atividade (definido por resolveActivityModule
-        // em buildStudentAcademicData), sem sobrescrever pela data de liberação do aluno.
-        module: r.module,
-      };
-    });
+    const studentUnlocks = moduleUnlocks.filter((unlock) => norm(unlock.student_email) === norm(selectedStudent.email));
+    const mappedRows = rows.map(r => ({
+      ...r,
+      category: HISTORY_CATEGORY[r.category] || 'ATIVIDADES COMPLEMENTARES',
+      score: r.score,
+      // Preserva o módulo da atividade, sem sobrescrever pela data de liberação.
+      module: r.module,
+    }));
     const academicRows = mappedRows.filter((r) => r.status === 'Avaliado');
 
-    const representedKeys = new Set(academicRows.map((row) => row.key));
-    const complementaryRows = scoreItems
-      .filter((item) => item.student_email === selectedStudent.email && item.verified)
-      .filter((item) => !representedKeys.has(`${item.category}_${String(item.ref_id || '').replace(/^exam:/, '')}`))
+    const representedKeys = new Set(academicRows.map(academicRowScoreKey));
+    const complementaryRows = deduplicateAcademicScores(courseScores)
+      .filter((item) => item.verified && item.category !== 'live_attendance')
+      .filter((item) => !representedKeys.has(academicScoreKey(item)))
       .map((item) => ({
         key: `complementary_${item.id || `${item.category}_${item.ref_id}`}`,
         category: 'ATIVIDADES COMPLEMENTARES',
@@ -414,6 +431,7 @@ export default function HistoricoAcademico() {
       rows: [...academicRows, ...complementaryRows].filter(r => r.module == null || unlockedSet.has(Number(r.module))),
       availableRows: [...mappedRows, ...complementaryRows].filter(r => r.module == null || unlockedSet.has(Number(r.module))),
       availableModuleList: [...unlockedSet].sort((a, b) => a - b),
+      unresolvedScores: deduplicateAcademicScores(unresolved.filter((item) => item.verified && item.category !== 'live_attendance')),
     };
   }, [selectedStudent, scoreItems, examSubmissions, forumPosts, lessons, tasks, exams, isTeacher, studentCourse, pairings, challengeResponses, lessonProgress, taskSubmissions, forumReplies, mentorships, challenges, moduleClosures, moduleUnlocks]);
 
@@ -598,6 +616,13 @@ export default function HistoricoAcademico() {
             <p className="text-sm text-muted-foreground">Aluno: <span className="font-semibold text-foreground">{selectedStudent.name}</span></p>
           </div>
         </div>
+        {unresolvedScores.length > 0 && <details className="rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">
+          <summary className="cursor-pointer font-semibold">{unresolvedScores.length} pontuação(ões) sem origem identificada nesta matrícula</summary>
+          <p className="mt-2 text-xs">Podem pertencer a outro curso ou a registros antigos. Foram preservadas, mas não são incluídas no histórico deste curso sem conferência.</p>
+          <ul className="mt-2 list-inside list-disc text-xs">
+            {unresolvedScores.map((item, index) => <li key={item.id || `${item.ref_id}-${index}`}>{item.ref_title || item.ref_id || 'Atividade sem referência'} · {roundScore(item.score)} ponto(s)</li>)}
+          </ul>
+        </details>}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           {[{ label: 'Itens selecionados', value: selectedRows.length }, { label: 'Atividades realizadas', value: activitiesCount }, { label: 'Aproveitamento', value: `${approvalRate}%` }, { label: 'Carga Horária', value: formatDuration(totalMinutes) }].map(item => (
             <div key={item.label} className="bg-card border border-border rounded-xl p-3 text-center">
@@ -626,9 +651,9 @@ export default function HistoricoAcademico() {
   }
 
   const filtered = codes.filter(c => {
-    if (activeCourse && !(c.course === activeCourse || (activeCourse === 'tcc' && !c.course))) return false;
-    if (codePrefix && !(c.code || '').startsWith(codePrefix)) return false;
-    if (courseEmails && !courseEmails.has(c.student_email || '')) return false;
+    if (!isTeacher && activeCourse && !(c.course === activeCourse || (activeCourse === 'tcc' && !c.course))) return false;
+    if (!isTeacher && codePrefix && !(c.code || '').startsWith(codePrefix)) return false;
+    if (!isTeacher && courseEmails && !courseEmails.has(c.student_email || '')) return false;
     const identityName = resolveStudentIdentity(c, profileMap.get(String(c.student_email || '').toLowerCase().trim())).name;
     return !search ||
       identityName.toLowerCase().includes(search.toLowerCase()) ||
@@ -665,7 +690,7 @@ export default function HistoricoAcademico() {
               </div>
               <div className="flex-1 min-w-0">
                 <p className="font-bold text-sm text-foreground truncate">{name}</p>
-                <p className="text-xs text-muted-foreground">{email}</p>
+                <p className="text-xs text-muted-foreground">{email} · {({'tcc': 'TC', 'psicanalise': 'Psicanálise', 'sexologia': 'Sexologia', 'aconselhamento-familiar': 'Aconselhamento Familiar'})[code.course || 'tcc'] || code.course}</p>
               </div>
               <Settings2 size={15} className="text-muted-foreground" />
             </div>

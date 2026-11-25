@@ -112,9 +112,9 @@ function AppRoutesTree() {
         <Route path="suporte" element={<Support />} />
         <Route path="debates" element={<SalaDebates />} />
         <Route path="chat" element={<ClassChat />} />
-        <Route path="students" element={<Students />} />
-        <Route path="students/:id" element={<StudentDetail />} />
-        <Route path="keys" element={<Keys />} />
+        <Route path="students" element={<AdminOnly><Students /></AdminOnly>} />
+        <Route path="students/:id" element={<AdminOnly><StudentDetail /></AdminOnly>} />
+        <Route path="keys" element={<AdminOnly><Keys /></AdminOnly>} />
         <Route path="announcements" element={<Announcements />} />
         <Route path="profile" element={<Profile />} />
         <Route path="study-profile" element={<StudyProfile />} />

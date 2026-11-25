@@ -7,7 +7,8 @@ describe('distribuição das atividades entre módulos', () => {
     unlockDateByModule: new Map([[1, '2026-09-01'], [2, '2026-09-10']]),
     debatePosts: [{ id: 'o', author_email: 'bia@x.com', created_date: '2026-09-02' }, { id: 'p1', author_email: 'ANA@x.com', created_date: '2026-09-12' }],
     debateReplies: [{ id: 'r1', post_id: 'o', author_email: 'abc123', created_date: '2026-09-12' }],
-    challengeResponses: ['2026-09-11', '2026-09-12', '2026-09-13'].map((date) => ({ student_email: 'ana@x.com', date })),
+    dailyChallenges: [{ id: 'tc', course: 'tcc' }],
+    challengeResponses: ['2026-09-11', '2026-09-12', '2026-09-13'].map((date) => ({ student_email: 'ana@x.com', challenge_id: 'tc', date })),
   };
   it('atividade atrasada conta para o módulo pendente e não se repete', () => {
     const { result } = allocateWindowActivities(base);
@@ -16,5 +17,17 @@ describe('distribuição das atividades entre módulos', () => {
     expect(result.get(1).days).toHaveLength(3);
     expect(result.get(2).posts).toHaveLength(0);
     expect(result.get(2).days).toHaveLength(0);
+  });
+
+  it('usa a origem do desafio, não o curso da resposta, e não atribui órfãos', () => {
+    const { result } = allocateWindowActivities({ ...base,
+      dailyChallenges: [{ id: 'tc' }, { id: 'psi', course: 'psicanalise' }],
+      challengeResponses: [
+        { student_email: 'ana@x.com', challenge_id: 'tc', course: 'psicanalise', date: '2026-09-11' },
+        { student_email: 'ana@x.com', challenge_id: 'psi', course: 'tcc', date: '2026-09-12' },
+        { student_email: 'ana@x.com', challenge_id: 'missing', course: 'tcc', date: '2026-09-13' },
+      ],
+    });
+    expect(result.get(1).days).toEqual(['2026-09-11']);
   });
 });

@@ -4,6 +4,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ArrowLeft, CheckCircle, MessageSquare, Search, Shuffle, Sparkles } from 'lucide-react';
 import { toast } from 'sonner';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
 import { adminApi } from '@/lib/adminApi';
 import { LESSON_FEEDBACK_OPTIONS, randomLessonFeedback } from '@/lib/lessonFeedback';
 import { sortBySequence } from '@/lib/sequenceUtils';
@@ -74,17 +75,22 @@ function AnswerCard({ progress, lesson }) {
 
 export default function LessonAnswers() {
   const { user: session } = useOutletContext();
+  const course = session?.course || 'tcc';
+  return <CourseLessonAnswers key={course} session={session} course={course} />;
+}
+
+function CourseLessonAnswers({ session, course }) {
   const [search, setSearch] = useState('');
   const [lessonFilter, setLessonFilter] = useState(() => new URLSearchParams(window.location.search).get('lesson') || 'all');
-  const course = session?.course || 'tcc';
 
   const { data: lessons = [], isLoading: lessonsLoading } = useQuery({
     queryKey: ['lesson-answers-lessons', course],
-    queryFn: () => base44.entities.RecordedLesson.filter({ course }, 'order', 200),
+    queryFn: () => filterCourseRecords(base44.entities.RecordedLesson, course, {}, 'order', 200),
   });
   const { data: progresses = [], isLoading: progressLoading } = useQuery({
-    queryKey: ['lesson-answers-progress'],
-    queryFn: () => base44.entities.LessonProgress.list('-created_date', 5000),
+    queryKey: ['lesson-answers-progress', course, lessons.map((lesson) => lesson.id)],
+    queryFn: () => filterByParentIds(base44.entities.LessonProgress, 'lesson_id', lessons.map((lesson) => lesson.id), {}, '-created_date', 5000),
+    enabled: lessons.length > 0,
   });
   const orderedLessons = useMemo(() => sortBySequence(lessons), [lessons]);
   const lessonById = useMemo(() => new Map(orderedLessons.map((lesson) => [lesson.id, lesson])), [orderedLessons]);

@@ -7,7 +7,7 @@ import {
 import { LESSON_KNOWLEDGE } from './lessonKnowledge.ts';
 import { generateLunaModuleChallenges } from './lunaCohortGenerator.ts';
 
-const COURSES = ['tcc', 'psicanalise', 'sexologia'];
+const COURSES = ['tcc', 'psicanalise', 'sexologia', 'aconselhamento-familiar'];
 
 function ymd(date: Date) {
   return date.toISOString().slice(0, 10);
@@ -64,7 +64,10 @@ Deno.serve(async (req) => {
     // Manual save with explicit questions
     if (!isScheduledAutomation && hasManualParams) {
       const { date, course, lesson_ref, lesson_id, questions, force = false } = payload;
-      if (date && course && questions && questions.length >= 3) {
+      if (!course || !COURSES.includes(course)) {
+        return Response.json({ error: 'Curso inválido' }, { status: 400 });
+      }
+      if (date && questions && questions.length >= 3) {
         const record = await base44.asServiceRole.entities.DailyChallenge.create({
           date,
           course,
@@ -77,9 +80,8 @@ Deno.serve(async (req) => {
       }
 
       // Admin generation from the app sends { course, force, module_id, lesson_id, duration_days }.
-      if (!course || !COURSES.includes(course)) {
-        return Response.json({ error: 'Curso inválido' }, { status: 400 });
-      }
+      // O banco existente é de TC; a interface informa essa origem para os
+      // demais cursos, preservando a geração que já existia nessa área geral.
       return await generateChallengeForCourse(
         base44,
         course,
@@ -118,7 +120,9 @@ async function generateChallengeForCourse(
 
   for (let offset = 0; offset < safeDuration; offset += 1) {
     const date = addDays(today, offset);
-    const existing = await base44.asServiceRole.entities.DailyChallenge.filter({ course, date });
+    const moduleNumber = moduleNumberFrom(moduleId, selectedLessonId, lessonRef);
+    const sameDay = await base44.asServiceRole.entities.DailyChallenge.filter({ course, date });
+    const existing = sameDay.filter((item) => Number(item.module_number || 1) === moduleNumber);
     const questions = toStoredQuestions(
       buildQuestionsForLesson(knowledge, offset, `${date}|${course}`),
     );
@@ -127,22 +131,22 @@ async function generateChallengeForCourse(
       course,
       lesson_ref: lessonRef,
       lesson_id: selectedLessonId,
-      module_number: moduleNumberFrom(moduleId, selectedLessonId, lessonRef),
+      module_number: moduleNumber,
       questions,
       created_by_admin: 'ofensiva-generator-v2',
     };
 
-    // Applies the selected theme whenever it differs from what's already stored,
-    // even without an explicit "force". This is what makes picking a new
-    // módulo/tema in the admin panel actually take effect immediately —
-    // previously, an existing DailyChallenge for the date silently blocked any
-    // update unless "force" was set, so choosing a different theme appeared to
-    // do nothing.
-    const themeChanged = existing?.length > 0 && existing[0]?.lesson_id !== selectedLessonId;
-
-    if (existing?.length && (force || themeChanged)) {
-      await base44.asServiceRole.entities.DailyChallenge.update(existing[0].id, data);
-      results.push({ date, id: existing[0].id, action: 'updated' });
+    // Nunca substituir uma ofensiva respondida: isso mudaria as perguntas sob
+    // respostas já salvas. A atualização de uma ofensiva sem respostas também
+    // exige a opção explícita de regenerar.
+    if (existing?.length && force) {
+      const responses = await base44.asServiceRole.entities.DailyChallengeResponse.filter({ challenge_id: existing[0].id }, '-created_date', 1);
+      if (responses.length) {
+        results.push({ date, id: existing[0].id, action: 'skipped' });
+      } else {
+        await base44.asServiceRole.entities.DailyChallenge.update(existing[0].id, data);
+        results.push({ date, id: existing[0].id, action: 'updated' });
+      }
     } else if (existing?.length) {
       results.push({ date, id: existing[0].id, action: 'skipped' });
     } else {

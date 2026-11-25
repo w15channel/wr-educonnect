@@ -3,7 +3,7 @@
 // Ordem de geração de cada bloco:
 //   1. Voz LOCAL no dispositivo: Kokoro-82M rodando em WASM no navegador
 //      (módulo src/lib/tts — gratuita, privada, sem cota). Dispara apenas
-//      se o aluno já baixou o modelo no leitor da apostila (~162 MB, um
+//      se o aluno já baixou o modelo no leitor da apostila (~176 MB, um
 //      download só, fica em IndexedDB).
 //   2. Função de backend `generateReaderVoice`:
 //      • ElevenLabs (voz dedicada WR-THERAPHY, pt-BR) quando há chave

@@ -1,5 +1,6 @@
 // Regras do Checklist de liberação da prova do módulo.
 // Tudo é calculado por aluno e por módulo — cada aluno avança no seu tempo.
+import { checklistProgressKey, workbookModulePrefix } from '../../base44/shared/courseProgress.js';
 
 export const CHECKLIST_RULES = {
   apostilaChapters: 5,
@@ -45,6 +46,7 @@ const isWithinModuleWindow = (dateValue, window) => {
 export function buildModuleChecklist({
   moduleNumber,
   email,
+  course = 'tcc',
   lessons = [],
   progresses = [],
   tasks = [],
@@ -62,7 +64,7 @@ export function buildModuleChecklist({
   // Debates, ofensivas e terapeuta usam janela de tempo para não herdar de módulos anteriores.
 
   // 2 — Capítulos da apostila do módulo marcados como lidos (cumulativo).
-  const apostilaPrefix = `apostila:mod${moduleNumber}:`;
+  const apostilaPrefix = workbookModulePrefix(course, moduleNumber);
   const apostilaRead = new Set(
     progresses
       .filter((p) => p.watched && String(p.lesson_id || '').startsWith(apostilaPrefix))
@@ -148,7 +150,7 @@ export function buildModuleChecklist({
     // A autodeclaração fica gravada junto ao histórico individual do aluno.
     // Ela é usada apenas para a etapa correspondente e não altera outros módulos.
     const selfMarked = progresses.some((progress) => progress.watched
-      && progress.lesson_id === `checklist:mod${moduleNumber}:${item.key}`
+      && progress.lesson_id === checklistProgressKey(course, moduleNumber, item.key)
       && (!studentIdentity || !progress.student_email || normalizeIdentity(progress.student_email) === studentIdentity));
     const current = selfMarked ? item.target : item.current;
     return { ...item, current, done: current >= item.target, selfMarked };

@@ -424,16 +424,27 @@ export default async function(req) {
     if (action === 'autoCorrectPending') {
       const identifiers = uniqueNormList([payload.student_email, ...(payload.student_identifiers || [])]);
       const filterByStudent = identifiers.length > 0;
+      const course = String(payload.course || '').trim();
+      if (!['tcc', 'psicanalise', 'sexologia', 'aconselhamento-familiar'].includes(course)) {
+        return Response.json({ error: 'Informe um curso válido para a autocorreção.' }, { status: 400 });
+      }
+      const service = base44.asServiceRole.entities;
 
-      const [taskSubs, examSubs] = await Promise.all([
-        base44.asServiceRole.entities.TaskSubmission.list('-updated_date', 2000),
-        base44.asServiceRole.entities.ExamSubmission.list('-submitted_at', 2000),
+      const [taskSubs, examSubs, tasks, exams] = await Promise.all([
+        service.TaskSubmission.list('-updated_date', 2000),
+        service.ExamSubmission.list('-submitted_at', 2000),
+        course ? service.Task.filter({ course: course === 'tcc' ? { $in: ['tcc', null, ''] } : course }, '-created_date', 1000) : [],
+        course ? service.Exam.filter({ course: course === 'tcc' ? { $in: ['tcc', null, ''] } : course }, '-created_date', 1000) : [],
       ]);
+      // A atividade, e não o campo legado da entrega, é a fonte de verdade.
+      const taskIds = new Set(tasks.filter((task) => (task.course || 'tcc') === course).map((task) => task.id));
+      const examIds = new Set(exams.filter((exam) => (exam.course || 'tcc') === course).map((exam) => exam.id));
 
       let correctedTasks = 0;
       let correctedExams = 0;
 
       for (const sub of taskSubs) {
+        if (course && !taskIds.has(sub.task_id)) continue;
         if (filterByStudent && !identifiers.includes(norm(sub.student_email))) continue;
         if (sub.status !== 'graded' || !sub.feedback) {
           const feedback = preserveOrGenerateFeedback(sub.feedback, null, taskScoreNote(sub.task_id, 0, Boolean(sub.quiz_answers?.length)));
@@ -443,6 +454,7 @@ export default async function(req) {
       }
 
       for (const exSub of examSubs) {
+        if (course && !examIds.has(exSub.exam_id)) continue;
         if (filterByStudent && !identifiers.includes(norm(exSub.student_email))) continue;
         if (exSub.status !== 'graded' || !exSub.feedback) {
           await evaluateAndSaveExamSubmission(base44, exSub);
