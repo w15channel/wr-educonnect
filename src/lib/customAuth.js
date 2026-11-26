@@ -51,15 +51,6 @@ export function isStudentSession() {
   return s?.role === 'student';
 }
 
-// Simple reversible hash (not for real security, just obfuscation)
-export function hashPassword(password) {
-  return btoa(unescape(encodeURIComponent(password + '_educonnect')));
-}
-
-export function verifyPassword(password, hash) {
-  return hashPassword(password) === hash;
-}
-
 // Returns current timestamp in ISO format adjusted to GMT-3 (Brasília)
 export function nowBRT() {
   const now = new Date();

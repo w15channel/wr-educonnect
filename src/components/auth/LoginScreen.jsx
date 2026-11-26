@@ -1,11 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { Lock, Eye, EyeOff, Key, AlertCircle, Heart, Star, Sparkles, ChevronRight, Users, BookOpen, Shield, Zap } from 'lucide-react';
+import { Lock, Key, AlertCircle, Heart, Star, Sparkles, ChevronRight, Users, BookOpen, Shield, Zap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Checkbox } from '@/components/ui/checkbox';
 import { base44 } from '@/api/base44Client';
 import { setSession } from '@/lib/customAuth';
-import SetupAdminModal from './SetupAdminModal';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, BRAND_SHORT_NAME, WR_PRIMARY_LOGO } from '@/lib/brand';
 
 const HERO_IMAGES = [
@@ -25,29 +24,17 @@ const FEATURES = [
 export default function LoginScreen({ onLogin }) {
   const [mode, setMode] = useState('code');
   const [code, setCode] = useState('');
-  const [adminEmail, setAdminEmail] = useState('');
-  const [adminPassword, setAdminPassword] = useState('');
-  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
-  const [showSetup, setShowSetup] = useState(false);
-  const [adminConfigured, setAdminConfigured] = useState(null);
   const [heroImg, setHeroImg] = useState(0);
   const [rememberCode, setRememberCode] = useState(localStorage.getItem('wr_remember_student_code') === 'yes');
-  const [rememberAdmin, setRememberAdmin] = useState(localStorage.getItem('wr_remember_admin') === 'yes');
 
   useEffect(() => {
     const savedCode = localStorage.getItem('wr_saved_student_code') || '';
     if (savedCode) setCode(savedCode);
-    checkAdminSetup();
     const interval = setInterval(() => setHeroImg(i => (i + 1) % HERO_IMAGES.length), 6000);
     return () => clearInterval(interval);
   }, []);
-
-  const checkAdminSetup = async () => {
-    const creds = await base44.entities.AdminCredential.list();
-    setAdminConfigured(creds.length > 0);
-  };
 
   const handleCodeLogin = async (e) => {
     e.preventDefault();
@@ -75,19 +62,10 @@ export default function LoginScreen({ onLogin }) {
     setLoading(false);
   };
 
-  const handleAdminLogin = async (e) => {
-    e.preventDefault();
-    setError('');
-    setLoading(true);
-    try {
-      const response = await base44.functions.invoke('siteLogin', { mode: 'admin', email: adminEmail, password: adminPassword });
-      localStorage.setItem('wr_remember_admin', rememberAdmin ? 'yes' : 'no');
-      setSession(response.data.session, { remember: rememberAdmin });
-      onLogin();
-    } catch (err) {
-      setError(err?.response?.data?.error || 'Email ou senha incorretos.');
-    }
-    setLoading(false);
+  const handleAdminLogin = () => {
+    // A credencial legada é reversível e não autoriza uma sessão. Após o
+    // redirecionamento, o servidor valida o papel nativo de administrador.
+    base44.auth.redirectToLogin(window.location.href);
   };
 
   return (
@@ -267,70 +245,21 @@ export default function LoginScreen({ onLogin }) {
                     </Button>
                   </form>
                 ) : (
-                  <form onSubmit={handleAdminLogin} className="space-y-4">
-                    <div>
-                      <label className="text-white/50 text-[11px] font-bold uppercase tracking-widest block mb-2">Email administrativo</label>
-                      <Input
-                        type="email"
-                        placeholder="seu@email.com"
-                        value={adminEmail}
-                        onChange={(e) => setAdminEmail(e.target.value)}
-                        className="bg-white/6 border-white/10 text-white placeholder:text-white/20 h-11 focus:border-[#5b5ef4]/60 focus:bg-white/8 transition-all rounded-xl"
-                      />
-                    </div>
-                    <div>
-                      <label className="text-white/50 text-[11px] font-bold uppercase tracking-widest block mb-2">Senha</label>
-                      <div className="relative">
-                        <Input
-                          type={showPassword ? 'text' : 'password'}
-                          placeholder="••••••••"
-                          value={adminPassword}
-                          onChange={(e) => setAdminPassword(e.target.value)}
-                          className="bg-white/6 border-white/10 text-white placeholder:text-white/20 h-11 pr-11 focus:border-[#5b5ef4]/60 focus:bg-white/8 transition-all rounded-xl"
-                        />
-                        <button
-                          type="button"
-                          onClick={() => setShowPassword(!showPassword)}
-                          className="absolute right-3 top-1/2 -translate-y-1/2 text-white/25 hover:text-white/70 transition-colors"
-                        >
-                          {showPassword ? <EyeOff size={15} /> : <Eye size={15} />}
-                        </button>
-                      </div>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <Checkbox id="remember-admin" checked={rememberAdmin} onCheckedChange={(checked) => setRememberAdmin(Boolean(checked))} />
-                      <label htmlFor="remember-admin" className="text-xs text-white/55 cursor-pointer">
-                        Lembrar acesso neste dispositivo
-                      </label>
-                    </div>
+                  <div className="space-y-4">
+                    <p className="text-sm text-white/60">
+                      Use uma conta autenticada no Base44 com o papel de administrador. O acesso antigo por senha não está disponível.
+                    </p>
                     <Button
-                      type="submit"
+                      type="button"
+                      onClick={handleAdminLogin}
                       className="w-full h-12 text-sm font-bold bg-gradient-to-r from-[#5b5ef4] via-[#6d5ef4] to-[#1db89e] hover:opacity-90 hover:shadow-xl transition-all border-0 shadow-lg shadow-[#5b5ef4]/35 gap-2 rounded-xl"
-                      disabled={!adminEmail || !adminPassword || loading}
                     >
-                      {loading
-                        ? <><div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" /> Entrando...</>
-                        : <><span>Entrar como Admin</span> <ChevronRight size={16} /></>
-                      }
+                      <span>Entrar com a conta Base44</span> <ChevronRight size={16} />
                     </Button>
-                  </form>
+                  </div>
                 )}
               </div>
 
-              {/* Setup lock */}
-              {adminConfigured === false && (
-                <div className="flex justify-center mt-5">
-                  <button
-                    onClick={() => setShowSetup(true)}
-                    className="flex items-center gap-2.5 bg-blue-500/10 border border-blue-400/20 backdrop-blur text-blue-300 hover:text-blue-200 hover:bg-blue-500/20 transition-all px-5 py-3 rounded-2xl text-sm font-medium"
-                  >
-                    <div className="w-6 h-6 rounded-full bg-blue-500/20 flex items-center justify-center">
-                      <Lock size={12} className="text-blue-400" />
-                    </div>
-                    Configurar acesso administrativo
-                  </button>
-                </div>
-              )}
             </div>
 
             {/* Footer */}
@@ -352,12 +281,6 @@ export default function LoginScreen({ onLogin }) {
         </div>
       </div>
 
-      {showSetup && (
-        <SetupAdminModal
-          onClose={() => setShowSetup(false)}
-          onConfigured={() => { setAdminConfigured(true); setShowSetup(false); }}
-        />
-      )}
     </div>
   );
 }

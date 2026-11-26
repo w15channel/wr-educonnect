@@ -9,7 +9,7 @@ const ADMIN_ENTITIES = new Set([
   'TCBookChapter', 'FamilyBookChapter', 'PsychoanalysisBookChapter', 'SexologyBookChapter',
   'TrailActivity', 'TaskSubmission', 'TherapistPairing',
   'CertificateRecord', 'Tuition', 'SiteImprovementRequest',
-  'Notification', 'DailyChallenge', 'AdminCredential',
+  'Notification', 'DailyChallenge',
   'DailyChallengeResponse', 'ForumPost', 'ForumReply', 'LessonProgress',
   'LiveAttendance', 'ChatMessage', 'Exam', 'Mentorship', 'MentorshipReflection',
   'WallPublication', 'Podcast', 'Achievement',

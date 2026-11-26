@@ -58,6 +58,15 @@ describe('handlers administrativos com service role', () => {
     expect(create).toHaveBeenCalledWith({ book_id: 'apostila-psicanalise', chapter_id: 'm1', lesson_id: 'a1' });
   });
 
+  it.each(['list', 'create', 'update', 'delete'])('adminSave não acessa AdminCredential legada nem para admin: %s', async (action) => {
+    state.client.auth.me.mockResolvedValue({ role: 'admin', email: 'real@example.com' });
+    const service = vi.fn(() => { throw new Error('credenciais legadas não devem ser acessadas'); });
+    Object.defineProperty(state.client, 'asServiceRole', { get: service });
+    const response = await adminSave(request({ action, entity: 'AdminCredential', id: 'old', data: { email: 'test@example.com' } }));
+    expect(response.status).toBe(400);
+    expect(service).not.toHaveBeenCalled();
+  });
+
   it('salva pontuação de prova e atualiza apenas o cache da origem', async () => {
     state.client.auth.me.mockResolvedValue({ role: 'admin', email: 'real@example.com' });
     const entities = {
