@@ -126,7 +126,7 @@ export default function MeuBestSeller() {
   });
 
   const updateBookMutation = useMutation({
-    mutationFn: ({ id, data }) => base44.entities.Book.update(id, data),
+    mutationFn: (/** @type {{ id: string, data: Record<string, unknown> }} */ { id, data }) => base44.entities.Book.update(id, data),
     onSuccess: (updated) => {
       queryClient.invalidateQueries({ queryKey: ['books'] });
       setSelectedBook(prev => ({ ...prev, ...updated }));

@@ -16,6 +16,7 @@ const MODULE_COUNT = 10;
  * Checklist individual do aluno: calcula os requisitos de cada módulo (1–10)
  * e identifica o módulo em que ele está agora — o primeiro cuja prova ainda
  * não foi entregue. Nada é compartilhado entre alunos.
+ * @param {{ course?: string, session?: { email?: string, code?: string, codeId?: string, role?: string } | null, includeOfensiva?: boolean }} options
  */
 export default function useModuleChecklist({ course = 'tcc', session, includeOfensiva = true } = {}) {
   const email = session?.email || session?.code || '';

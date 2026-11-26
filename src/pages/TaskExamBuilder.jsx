@@ -8,7 +8,7 @@ import ExamBuilder from '@/components/tasks/ExamBuilder';
 export default function TaskExamBuilder() {
   const { id } = useParams();
   const navigate = useNavigate();
-  const { user: session } = useOutletContext();
+  const { user: session } = /** @type {{ user: { course?: string | null, role?: string } | null }} */ (useOutletContext());
   const course = session?.course || 'tcc';
   const isAdmin = session?.role === 'admin';
 

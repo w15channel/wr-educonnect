@@ -82,7 +82,7 @@ export default function Announcements() {
   ]);
 
   const createMutation = useMutation({
-    mutationFn: (data) => adminApi.create('Announcement', { ...data, is_general: true }),
+    mutationFn: (/** @type {typeof EMPTY_FORM} */ data) => adminApi.create('Announcement', { ...data, is_general: true }),
     onSuccess: () => {
       invalidateAnnouncements();
       setShowForm(false);
@@ -92,7 +92,7 @@ export default function Announcements() {
   });
 
   const updateMutation = useMutation({
-    mutationFn: ({ id, data }) => adminApi.update('Announcement', id, data),
+    mutationFn: (/** @type {{ id: string, data: typeof EMPTY_FORM }} */ { id, data }) => adminApi.update('Announcement', id, data),
     onSuccess: () => {
       invalidateAnnouncements();
       setShowForm(false);

@@ -10,7 +10,7 @@ export default function TaskQuizView() {
   const { id } = useParams();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
-  const { user: session } = useOutletContext();
+  const { user: session } = /** @type {{ user: { course?: string | null, role?: string, name?: string, email?: string, code?: string, codeId?: string } | null }} */ (useOutletContext());
   const course = session?.course || 'tcc';
 
   const { data: tasks = [], isLoading } = useQuery({

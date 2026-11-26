@@ -21,7 +21,7 @@ export default function ModuleUnlockPanel({ course = 'tcc', adminEmail = '' }) {
   const moduleRequests = requests.filter((request) => request.request_type !== 'exam');
 
   const resolveMutation = useMutation({
-    mutationFn: async ({ request, approve }) => {
+    mutationFn: async (/** @type {{ request: { id: string, student_email: string, student_name?: string, course?: string, module_number: number }, approve: boolean }} */ { request, approve }) => {
       if (approve) {
         await base44.entities.StudentModuleUnlock.create({
           student_email: request.student_email,

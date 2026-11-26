@@ -20,7 +20,7 @@ export default function ExamBuilder({ onBack, editingExam, course }) {
   );
 
   const saveMutation = useMutation({
-    mutationFn: (data) => editingExam
+    mutationFn: (/** @type {{ title: string, description: string, deadline: string, max_grade: number, type: 'quiz', course: string, quiz_questions: Array<{ question: string, answer_type: string, options: string[], correct_index: number }> }} */ data) => editingExam
       ? adminApi.update('Task', editingExam.id, data)
       : adminApi.create('Task', data),
     onSuccess: () => {

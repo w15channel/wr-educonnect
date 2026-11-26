@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@base44/sdk": "^0.8.63",
-    "@base44/vite-plugin": "^1.0.54",
+    "@base44/vite-plugin": "^1.0.55",
     "@hello-pangea/dnd": "^17.0.0",
     "@hookform/resolvers": "^4.1.2",
     "@radix-ui/react-accordion": "^1.2.3",
@@ -83,9 +83,11 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.19.0",
+    "@types/canvas-confetti": "^1.9.0",
     "@types/node": "^22.13.5",
     "@types/react": "^18.2.66",
     "@types/react-dom": "^18.2.22",
+    "@types/react-test-renderer": "^18.3.2",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
     "baseline-browser-mapping": "^2.8.32",

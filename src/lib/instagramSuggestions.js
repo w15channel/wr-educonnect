@@ -24,8 +24,8 @@ export function buildInstagramSuggestions({ accessCodes = [], profiles = [], pro
       || matches[0];
   };
   const contentCourses = new Map([
-    ...lessons.map((item) => [item.id, item.course || 'tcc']),
-    ...podcasts.map((item) => [`podcast:${item.id}`, item.course || 'tcc']),
+    ...lessons.map((item) => /** @type {[string, string]} */ ([item.id, item.course || 'tcc'])),
+    ...podcasts.map((item) => /** @type {[string, string]} */ ([`podcast:${item.id}`, item.course || 'tcc'])),
   ]);
 
   const rankingItems = profiles.flatMap((profile) => {

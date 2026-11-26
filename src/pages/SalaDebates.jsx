@@ -63,7 +63,7 @@ function CourseDebates({ session, userCourse }) {
   const triggerCelebration = (msg) => { setCelebrationMsg(msg); setCelebrating(true); };
 
   const createPostMutation = useMutation({
-    mutationFn: async (data) => {
+    mutationFn: async (/** @type {{ content: string, topic: string }} */ data) => {
       const res = await base44.functions.invoke('saveStudentRecord', {
         action: 'create', entity: 'ForumPost',
         data: { content: data.content, topic: data.topic, author_name: session?.name || 'Anônimo', author_email: session?.email || session?.code || '', author_role: isTeacher ? 'teacher' : 'student', course: userCourse, reply_count: 0, space: 'debates' },

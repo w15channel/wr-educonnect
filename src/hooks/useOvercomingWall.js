@@ -385,7 +385,7 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
   });
 
   const sendMessageMutation = useMutation({
-    mutationFn: async (value) => {
+    mutationFn: async (/** @type {string | { content: string, destination?: string }} */ value) => {
       const content = typeof value === 'string' ? value : value?.content;
       const destination = typeof value === 'string' ? activeCourse : value?.destination;
       const courses = adminCommunity ? communityDestinations(destination, activeCourse) : [activeCourse];

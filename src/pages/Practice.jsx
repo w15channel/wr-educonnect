@@ -17,7 +17,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Textarea } from '@/components/ui/textarea';
 import { toast } from 'sonner';
 
-const EMPTY = { date: new Date().toISOString().slice(0, 10), theme: '', objective: '', practices: '', facilitator: '', duration_minutes: 60, admin_notes: '', participant_emails: [], module_number: 1 };
+const EMPTY = { date: new Date().toISOString().slice(0, 10), theme: '', objective: '', practices: '', facilitator: '', duration_minutes: /** @type {number | string} */ (60), admin_notes: '', participant_emails: [], module_number: 1 };
 const emailOf = value => String(value || '').trim().toLowerCase();
 
 export default function Practice() {
@@ -51,7 +51,7 @@ export default function Practice() {
     && (m.participant_emails || []).some((value) => normalizedIdentifiers.has(emailOf(value)))));
 
   const create = useMutation({
-    mutationFn: async data => {
+    mutationFn: async (/** @type {typeof EMPTY} */ data) => {
       const selected = students.filter(s => data.participant_emails.includes(s.student_email));
       const payload = { ...data, duration_minutes: Number(data.duration_minutes), module_number: Number(data.module_number), course: 'tcc', is_general: true, status: 'realizada', participant_names: selected.map(s => s.profile_name || s.student_name || s.student_email) };
       const response = await adminApi.create('Mentorship', payload);
@@ -62,7 +62,7 @@ export default function Practice() {
   });
 
   const update = useMutation({
-    mutationFn: async data => {
+    mutationFn: async (/** @type {typeof EMPTY} */ data) => {
       const selected = students.filter(s => data.participant_emails.includes(s.student_email));
       const payload = { ...data, duration_minutes: Number(data.duration_minutes), module_number: Number(data.module_number), participant_names: selected.map(s => s.profile_name || s.student_name || s.student_email) };
       await adminApi.update('Mentorship', editing.id, payload);

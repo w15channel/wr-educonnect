@@ -43,6 +43,7 @@ function useScopedPrefix() {
   return '';
 }
 
+/** @param {{ title: string, value: React.ReactNode, icon: React.ElementType, iconBg: string, to: string, subtitle?: string, pulse?: boolean }} props */
 function StatCard({ title, value, icon: Icon, iconBg, to, subtitle, pulse }) {
   const navigate = useNavigate();
   const prefix = useScopedPrefix();
@@ -474,7 +475,7 @@ export default function Dashboard() {
   const overcomingWallFeed = wall.feed.slice(0, 20);
 
   const sendMiniChatMutation = useMutation({
-    mutationFn: (content) => wall.sendMessageMutation.mutateAsync(content),
+    mutationFn: (/** @type {string} */ content) => wall.sendMessageMutation.mutateAsync(content),
     onSuccess: () => {
       setMiniChatText('');
       setShowMiniChatEmojiPicker(false);

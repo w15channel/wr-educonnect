@@ -155,7 +155,7 @@ function CourseLessons({ session, userCourse }) {
   const lessonScores = [];
 
   const createMutation = useMutation({
-    mutationFn: (data) => adminApi.create('RecordedLesson', data),
+    mutationFn: (/** @type {Record<string, unknown>} */ data) => adminApi.create('RecordedLesson', data),
     onSuccess: () => { queryClient.invalidateQueries({ queryKey: ['lessons'] }); setShowForm(false); setForm(EMPTY_FORM); toast.success('Aula criada!'); },
     onError: (error) => toast.error(`Erro ao criar aula: ${error.message || 'tente novamente.'}`),
   });
