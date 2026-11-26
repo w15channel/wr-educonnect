@@ -45,7 +45,7 @@ async function resolveLesson(entities, reference) {
   return lesson ? { course: lesson.course || 'tcc', lesson } : null;
 }
 
-export async function syncLessonScore(entities, functions, progress) {
+export async function syncLessonScore(entities, progress, refreshCache = refreshScopedScoreCache) {
   const studentEmail = String(progress?.student_email || '').trim();
   const lessonId = String(progress?.lesson_id || '').trim();
   if (!studentEmail || !lessonId) return { success: false, error: 'Dados inválidos: student_email e lesson_id são obrigatórios.' };
@@ -74,6 +74,6 @@ export async function syncLessonScore(entities, functions, progress) {
     await entities.ScoreItem.update(existing.id, score);
     scoreAction = 'updated';
   }
-  const cache = await refreshScopedScoreCache(functions, studentEmail, origin.course);
+  const cache = await refreshCache(entities, studentEmail, origin.course);
   return { success: true, student_email: studentEmail, lesson_id: lessonId, course: origin.course, score_action: scoreAction, ...cache };
 }

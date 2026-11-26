@@ -71,7 +71,10 @@ export default function DirectMessage() {
   const { data: messages = [], isLoading: loadingMessages, error: messagesError, refetch: reloadMessages } = useQuery({
     queryKey: ['dm', sessionId],
     queryFn: async () => {
-      const response = await base44.functions.invoke('saveStudentRecord', { action: 'listChatMessages', session_id: sessionId });
+      const response = await base44.functions.invoke('saveStudentRecord', {
+        action: 'listChatMessages', session_id: sessionId, peer_email: targetCode?.student_email || normalizedTargetEmail,
+        actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
+      });
       if (response.data?.error || response.data?.success === false) throw new Error(response.data.error || 'Falha ao carregar mensagens.');
       return response.data?.records || [];
     },
@@ -156,6 +159,8 @@ export default function DirectMessage() {
       const response = await base44.functions.invoke('saveStudentRecord', {
         action: 'create',
         entity: 'ChatMessage',
+        peer_email: targetCode?.student_email || normalizedTargetEmail,
+        actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
         data: {
           session_id: sessionId,
           author_name: session?.name || 'Eu',

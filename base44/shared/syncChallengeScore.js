@@ -7,7 +7,7 @@ const round = (value) => {
 };
 
 /** Credita apenas quando o desafio pai existe; nunca escolhe o curso da resposta. */
-export async function syncChallengeScore(entities, functions, response) {
+export async function syncChallengeScore(entities, response, refreshCache = refreshScopedScoreCache) {
   const studentEmail = String(response?.student_email || '').trim();
   const challengeId = String(response?.challenge_id || '').trim();
   const points = round(response?.points_earned);
@@ -43,7 +43,7 @@ export async function syncChallengeScore(entities, functions, response) {
     await entities.ScoreItem.update(existing.id, score);
     scoreAction = 'updated';
   }
-  const cache = await refreshScopedScoreCache(functions, studentEmail, course);
+  const cache = await refreshCache(entities, studentEmail, course);
   return {
     success: true, student_email: studentEmail, course, pts_credited: points,
     ref_id: refId, score_action: scoreAction, ...cache,

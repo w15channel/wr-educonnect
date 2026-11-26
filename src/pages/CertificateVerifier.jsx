@@ -1,30 +1,13 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Award, CheckCircle2, Search, ShieldCheck } from 'lucide-react';
 import { toast } from 'sonner';
 import { base44 } from '@/api/base44Client';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, WR_CERTIFICATE_LOGO } from '@/lib/brand';
+import { normalizeCertificateCode, sameCertificateCode } from '../../base44/shared/certificateVerification.js';
 
-function readCertificateParams(search) {
-  const params = new URLSearchParams(search);
-  const codigo = params.get('codigo') || '';
-  return {
-    codigo,
-    aluno: params.get('aluno') || '',
-    curso: params.get('curso') || '',
-    carga: params.get('carga') || '',
-    media: params.get('media') || '',
-    emissao: params.get('emissao') || '',
-    honra: params.get('honra') || '',
-  };
-}
-
-function normalizeVerificationCode(value) {
-  return String(value || '')
-    .trim()
-    .toUpperCase()
-    .replace(/[–—−]/g, '-')
-    .replace(/\s+/g, '')
-    .replace(/[^A-Z0-9-]/g, '');
+// Outros parâmetros antigos da URL não são prova de emissão.
+function readCertificateCode(search) {
+  return new URLSearchParams(search).get('codigo') || '';
 }
 
 async function searchCertificateRecords(code) {
@@ -48,22 +31,25 @@ function mapCertificateRecord(record) {
 }
 
 export default function CertificateVerifier() {
-  const [certificateParams, setCertificateParams] = useState(() => readCertificateParams(window.location.search));
-  const [certificateData, setCertificateData] = useState(certificateParams);
-  const [typedCode, setTypedCode] = useState(certificateParams.codigo);
+  const [certificateData, setCertificateData] = useState(null);
+  const [typedCode, setTypedCode] = useState(() => readCertificateCode(window.location.search));
   const [isSearching, setIsSearching] = useState(false);
-  const normalizedTypedCode = normalizeVerificationCode(typedCode);
-  const normalizedCertificateCode = normalizeVerificationCode(certificateData.codigo);
-  const hasCertificateData = Boolean(normalizedCertificateCode && certificateData.aluno && certificateData.curso);
-  const isCodeConfirmed = hasCertificateData && normalizedTypedCode === normalizedCertificateCode;
+  const requestId = useRef(0);
+  const lastSearch = useRef(window.location.search);
+  const normalizedTypedCode = normalizeCertificateCode(typedCode);
+  const hasCertificateData = Boolean(certificateData?.codigo && certificateData?.aluno && certificateData?.curso);
+  const isCodeConfirmed = hasCertificateData && sameCertificateCode(typedCode, certificateData.codigo);
 
-  // Detecta mudanças na URL e atualiza o estado
+  // Uma navegação externa invalida o resultado anterior e qualquer busca em voo.
   useEffect(() => {
-    const params = readCertificateParams(window.location.search);
-    setCertificateParams(params);
-    setCertificateData(params);
-    setTypedCode(params.codigo);
+    if (lastSearch.current === window.location.search) return;
+    lastSearch.current = window.location.search;
+    requestId.current += 1;
+    setIsSearching(false);
+    setCertificateData(null);
+    setTypedCode(readCertificateCode(window.location.search));
   }, [window.location.search]);
+  useEffect(() => () => { requestId.current += 1; }, []);
 
   const searchCertificateCode = async () => {
     const code = normalizedTypedCode;
@@ -72,26 +58,37 @@ export default function CertificateVerifier() {
       return;
     }
 
+    const currentRequest = ++requestId.current;
+    setCertificateData(null);
     setIsSearching(true);
     try {
       const records = await searchCertificateRecords(code);
-      const publicData = mapCertificateRecord(records[0]);
-      if (!publicData) {
-        setCertificateData({ codigo: code, aluno: '', curso: '', carga: '', media: '', emissao: '', honra: '' });
+      if (requestId.current !== currentRequest) return;
+      if (!Array.isArray(records)) throw new Error('Resposta inválida da consulta.');
+      if (records.length === 0) {
         toast.error('Nenhum certificado foi encontrado para este código.');
         return;
       }
-      setCertificateData(publicData);
-      setTypedCode(publicData.codigo);
+      // Também protege instalações antigas que ainda retornem uma busca parcial
+      // ou múltiplos registros com o mesmo código.
+      if (records.length !== 1 || !sameCertificateCode(code, records[0]?.verification_code)) {
+        throw new Error('O código informado não identifica um único certificado. Peça uma revisão à coordenação.');
+      }
+      const publicData = mapCertificateRecord(records[0]);
+      if (!publicData?.aluno || !publicData?.curso) throw new Error('O certificado está incompleto e precisa de revisão.');
       const url = new URL(window.location.href);
       url.search = new URLSearchParams({ codigo: publicData.codigo }).toString();
       window.history.replaceState({}, '', url.toString());
+      lastSearch.current = url.search;
+      setCertificateData(publicData);
+      setTypedCode(publicData.codigo);
       toast.success('Certificado encontrado no banco de dados.');
     } catch (error) {
+      if (requestId.current !== currentRequest) return;
       console.error('Erro ao pesquisar certificado:', error);
-      toast.error('Não foi possível pesquisar o código agora.');
+      toast.error(error?.response?.data?.error || error?.message || 'Não foi possível pesquisar o código agora.');
     } finally {
-      setIsSearching(false);
+      if (requestId.current === currentRequest) setIsSearching(false);
     }
   };
 
@@ -130,7 +127,12 @@ export default function CertificateVerifier() {
             <input
               className="h-12 w-full rounded-2xl border border-slate-300 bg-white px-4 text-sm font-black uppercase tracking-widest text-black outline-none transition focus:border-amber-500 focus:ring-2 focus:ring-amber-500/30"
               value={typedCode}
-              onChange={(event) => setTypedCode(event.target.value.toUpperCase())}
+              onChange={(event) => {
+                requestId.current += 1;
+                setIsSearching(false);
+                setCertificateData(null);
+                setTypedCode(event.target.value.toUpperCase());
+              }}
               onKeyDown={(event) => {
                 if (event.key === 'Enter') searchCertificateCode();
               }}

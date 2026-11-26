@@ -1,30 +1,20 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
 import { synchronizeScoreCache } from '../../shared/scoreCache.js';
+import { getNativeUser } from '../../shared/adminReport.js';
 
 Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
     const payload = await req.json().catch(() => ({}));
-    const isAutomation = payload?.automation?.type === 'scheduled';
-    const currentUser = await base44.auth.me().catch(() => null);
-    const targetEmail = payload?.student_email || payload?.email || null;
+    const currentUser = await getNativeUser(base44);
     const norm = (value) => String(value || '').trim().toLowerCase();
-
-    // Preserva os fluxos de autorização existentes; a segurança de cada
-    // entidade e das automações deve também ser validada no Base44.
-    let isAuthorized = isAutomation || currentUser?.role === 'admin'
-      || (targetEmail && norm(targetEmail) === norm(currentUser?.email));
-    if (!isAuthorized && payload?.admin_email) {
-      const normAdmin = norm(payload.admin_email);
-      const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-      isAuthorized = credentials.some((credential) => norm(credential.email) === normAdmin);
-      if (!isAuthorized) {
-        const codes = await base44.asServiceRole.entities.AccessCode.filter({ student_email: normAdmin }, '-created_date', 10);
-        isAuthorized = codes.some((code) => code.is_active !== false && ['admin', 'management'].includes(code.profile_category));
-      }
+    const targetEmail = norm(payload?.student_email || payload?.email) || null;
+    const isOwner = !!currentUser?.email && !!targetEmail && norm(currentUser.email) === targetEmail;
+    if (currentUser?.role !== 'admin' && !isOwner) {
+      return Response.json({ error: 'Acesso restrito ao administrador nativo ou ao aluno autenticado proprietário do cache.' }, { status: 403 });
     }
-    if (!isAuthorized) {
-      return Response.json({ error: 'Forbidden: only admins or the owner student can update this cache' }, { status: 403 });
+    if (!targetEmail && payload.confirm_update_all !== true) {
+      return Response.json({ error: 'Atualização global exige confirm_update_all=true após revisão do impacto.' }, { status: 400 });
     }
 
     const result = await synchronizeScoreCache(base44.asServiceRole.entities, {

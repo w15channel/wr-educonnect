@@ -101,7 +101,16 @@ describe('mensagens particulares', () => {
     await act(async () => { await retry.props.onClick(); });
     await settle();
     expect(JSON.stringify(renderer.toJSON())).toContain('Contato TC');
-    expect(state.invoke).toHaveBeenCalledWith('saveStudentRecord', expect.objectContaining({ action: 'listChatMessages' }));
+    expect(state.invoke).toHaveBeenCalledWith('saveStudentRecord', expect.objectContaining({
+      action: 'listChatMessages', peer_email: 'tc@example.com', actor_email: 'aluno@example.com',
+      access_code: 'EDU-123', access_code_id: 'my-code',
+    }));
+    await act(async () => { renderer.root.findByType('input').props.onChange({ target: { value: 'Olá' } }); });
+    const send = renderer.root.findAllByType('button').find((item) => textOf(item).includes('Enviar'));
+    await act(async () => { await send.props.onClick(); });
+    expect(state.invoke).toHaveBeenCalledWith('saveStudentRecord', expect.objectContaining({
+      action: 'create', entity: 'ChatMessage', peer_email: 'tc@example.com', access_code: 'EDU-123',
+    }));
     await close(renderer, client);
   });
 });

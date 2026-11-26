@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { mockEntity } from '@/test/mockEntity';
-import { buildScoreCachePlan, fetchAllEntityRecords, synchronizeScoreCache } from './scoreCache.js';
+import { buildScoreCachePlan, fetchAllEntityRecords, refreshScopedScoreCache, synchronizeScoreCache } from './scoreCache.js';
 
 const email = 'ana@example.com';
 const codes = [
@@ -142,6 +142,38 @@ describe('cache acadêmico por matrícula', () => {
     expect(source.list).toHaveBeenCalledWith('-created_date', 500, 500);
     const repeating = { list: vi.fn().mockResolvedValue(rows.slice(0, 500)) };
     await expect(fetchAllEntityRecords(repeating)).rejects.toThrow('Paginação inconsistente');
+  });
+
+  it('atualiza o cache scoped diretamente sem chamar outra função com automação declarada', async () => {
+    const entities = stores();
+    entities.StudentProfile = entity(profiles.filter((profile) => profile.id !== 'p-general'));
+    const result = await refreshScopedScoreCache(entities, email, 'psicanalise');
+    expect(result).toEqual({ cache_synchronized: true });
+    expect(entities.AccessCode.update).toHaveBeenCalledTimes(1);
+    expect(entities.AccessCode.update).toHaveBeenCalledWith('psi', { pontuacao_total: 70.7, pontuacao_estudos: 50 });
+  });
+
+  it('nunca inicia atualização global quando faltam aluno ou curso, e relata falhas parciais', async () => {
+    const entities = stores();
+    expect(await refreshScopedScoreCache(entities, '', 'tcc')).toMatchObject({ cache_synchronized: false });
+    expect(await refreshScopedScoreCache(entities, email, '')).toMatchObject({ cache_synchronized: false });
+    expect(entities.ScoreItem.list).not.toHaveBeenCalled();
+    entities.AccessCode.update.mockRejectedValueOnce(new Error('offline'));
+    const result = await refreshScopedScoreCache(entities, email, 'psicanalise');
+    expect(result).toMatchObject({ cache_synchronized: false });
+    expect(result.cache_warning).toContain('outras podem ter sido aplicadas');
+    expect(entities.StudentProfile.update).toHaveBeenCalledTimes(1);
+  });
+
+  it('relata ambiguidade e falhas de leitura do cache', async () => {
+    const entities = stores();
+    entities.ScoreItem = entity([{ id: 'orphan', student_email: email, category: 'task', ref_id: 'desconhecido', score: 5, verified: true }]);
+    let result = await refreshScopedScoreCache(entities, email, 'psicanalise');
+    expect(result).toMatchObject({ cache_synchronized: false, cache_warnings: [expect.objectContaining({ reason: 'origem_nao_identificada' })] });
+    expect(entities.AccessCode.update).not.toHaveBeenCalled();
+    entities.ScoreItem.list.mockRejectedValueOnce(new Error('offline'));
+    result = await refreshScopedScoreCache(entities, email, 'psicanalise');
+    expect(result.cache_warning).toContain('offline');
   });
 
   it('uma falha ao consultar a origem impede todas as escritas', async () => {

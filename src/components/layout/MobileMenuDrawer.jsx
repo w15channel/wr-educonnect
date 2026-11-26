@@ -21,7 +21,6 @@ import { useCustomAuth } from '@/lib/CustomAuthContext';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { BRAND_LEGAL_NAME, BRAND_SHORT_NAME, WR_PRIMARY_LOGO } from '@/lib/brand';
-import { setSession, getSession } from '@/lib/customAuth';
 import { applyTheme, getStoredTheme } from './MobileHeader';
 import ThemeToggle from './ThemeToggle';
 import MyCoursesLink from '@/components/courses/MyCoursesLink';
@@ -98,7 +97,7 @@ const studentGroups = [
 export default function MobileMenuDrawer({ open, onClose, session }) {
   const location = useLocation();
   const navigate = useNavigate();
-  const { logout, login } = useCustomAuth();
+  const { logout } = useCustomAuth();
   const [theme, setTheme] = useState(() => getStoredTheme());
   const isAdmin = session?.role === 'admin';
 
@@ -123,9 +122,7 @@ export default function MobileMenuDrawer({ open, onClose, session }) {
   const handleNav = () => onClose();
 
   const handleChangeCourse = () => {
-    const current = getSession();
-    setSession({ ...current, course: null });
-    login();
+    // Voltar ao lobby não deve apagar o curso vinculado ao código da matrícula.
     navigate('/lobby');
     onClose();
   };

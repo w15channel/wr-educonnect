@@ -177,17 +177,24 @@ export async function loadScoreOrigins(entities, scoreItems) {
   };
 }
 
-/** Informa falhas do cache sem esconder que a pontuação original já foi salva. */
-export async function refreshScopedScoreCache(functions, studentEmail, course) {
+/**
+ * Atualiza o cache diretamente no handler que já possui service role, sem
+ * forjar um marcador público de automação em outra chamada. Uma falha não
+ * apaga a pontuação que já pode ter sido salva.
+ */
+export async function refreshScopedScoreCache(entities, studentEmail, course) {
+  const email = normEmail(studentEmail);
+  if (!email || !COURSES.has(course)) {
+    return { cache_synchronized: false, cache_warning: 'Pontuação registrada; matrícula ou curso inválido para atualizar o cache.' };
+  }
   try {
-    const response = await functions.invoke('populateScoreCache', {
-      automation: { type: 'scheduled' }, student_email: studentEmail, course,
-    });
-    const data = response?.data;
-    if (!data || data.error || data.success === false) throw new Error(data?.error || 'Resposta inválida do cache.');
-    const key = `${normEmail(studentEmail)}|${course}`;
-    const warnings = (data.warnings || []).filter((item) => item.email === normEmail(studentEmail) && item.course === course);
-    if (!(key in (data.totals || {})) || warnings.length) {
+    const result = await synchronizeScoreCache(entities, { targetEmail: email, targetCourse: course });
+    if (result.failures.length) {
+      return { cache_synchronized: false, cache_warning: 'Pontuação registrada; algumas atualizações do cache falharam e outras podem ter sido aplicadas.' };
+    }
+    const key = `${email}|${course}`;
+    const warnings = result.warnings.filter((item) => item.email === email && item.course === course);
+    if (!(key in result.totals) || warnings.length) {
       return { cache_synchronized: false, cache_warning: 'Pontuação registrada; o cache requer conferência de matrícula ou de origem.', cache_warnings: warnings };
     }
     return { cache_synchronized: true };

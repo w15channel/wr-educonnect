@@ -90,7 +90,7 @@ Deno.serve(async (req) => {
       await base44.asServiceRole.entities.ScoreItem.create(scorePayload);
     }
 
-    const cache = await refreshScopedScoreCache(base44.asServiceRole.functions, studentEmail, task.course || 'tcc');
+    const cache = await refreshScopedScoreCache(base44.asServiceRole.entities, studentEmail, task.course || 'tcc');
 
     return Response.json({
       success: true,

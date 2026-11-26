@@ -2,7 +2,7 @@ export const LUNA_DM_EMAIL = 'luna@wr-edu.internal';
 export const LUNA_DM_NAME = 'Luna · Assistente digital';
 
 export function getDMSessionId(emailA, emailB) {
-  const sorted = [String(emailA || '').toLowerCase(), String(emailB || '').toLowerCase()].sort();
+  const sorted = [String(emailA || '').trim().toLowerCase(), String(emailB || '').trim().toLowerCase()].sort();
   return `dm_${sorted[0]}_${sorted[1]}`;
 }
 

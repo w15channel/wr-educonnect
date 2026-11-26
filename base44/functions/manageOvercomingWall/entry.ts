@@ -7,6 +7,8 @@ import {
 } from '../../shared/augustContributionAwards.ts';
 import { syncAchievements } from '../../shared/wallAchievements.ts';
 import { challengeResponseCourse } from '../../shared/courseProgress.js';
+import { authenticateAccessCode } from '../../shared/accessCodeAuth.js';
+import { getNativeUser } from '../../shared/adminReport.js';
 
 const norm = (value) => String(value || '').trim().toLowerCase();
 
@@ -14,41 +16,17 @@ const PIN_MARKER_RE = /^📌\[PIN:(\d{4}-\d{2}-\d{2})\]\s*/;
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 async function authenticatedUser(base44, payload) {
-  const claimedEmail = norm(payload.actor_email);
-  const code = String(payload.access_code || '').trim();
-  const codeId = String(payload.access_code_id || '').trim();
-  if (!code && !codeId) throw new Error('Acesso não autorizado.');
-  let access = codeId ? await base44.asServiceRole.entities.AccessCode.get(codeId).catch(() => null) : null;
-  if (!access && code) {
-    const byCode = await base44.asServiceRole.entities.AccessCode.filter({ code }, '-created_date', 5);
-    access = byCode.find((item) => item.code === code) || null;
-  }
-  if (!access || (code && access.code !== code) || access.is_active === false) throw new Error('Acesso não autorizado.');
-  const storedEmail = norm(access.student_email);
-  if (claimedEmail && storedEmail && storedEmail !== claimedEmail) throw new Error('Acesso não autorizado.');
-  const email = norm(access.student_email) || `access-code:${access.id}`;
-  return { email, name: access.profile_name || access.student_name, full_name: access.profile_name || access.student_name, course: access.course };
+  const user = await authenticateAccessCode(base44, payload);
+  if (!user) throw Object.assign(new Error('Acesso não autorizado.'), { status: 401 });
+  return user;
 }
 
 async function adminAuth(base44, payload) {
-  const user = await base44.auth.me().catch(() => null);
-  let isAdmin = user?.role === 'admin';
-  if (!isAdmin && payload.admin_email) {
-    const normAdmin = String(payload.admin_email).trim().toLowerCase();
-    const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-    isAdmin = credentials.some((c) => String(c.email || '').trim().toLowerCase() === normAdmin);
-    if (!isAdmin) {
-      const codes = await base44.asServiceRole.entities.AccessCode.filter(
-        { student_email: normAdmin }, '-created_date', 10
-      );
-      isAdmin = codes.some((c) =>
-        c.is_active !== false &&
-        ['admin', 'management'].includes(c.profile_category)
-      );
-    }
+  const user = await getNativeUser(base44);
+  if (user?.role !== 'admin') {
+    throw Object.assign(new Error('Acesso restrito a administradores autenticados no Base44.'), { status: 403 });
   }
-  if (!isAdmin) throw new Error('Acesso não autorizado.');
-  return { email: String(payload.admin_email || user?.email || '').trim().toLowerCase(), name: 'Admin', full_name: 'Admin', course: payload.course || 'tcc' };
+  return { email: norm(user.email), name: user.full_name || 'Admin', full_name: user.full_name || 'Admin', course: payload.course || 'tcc' };
 }
 
 async function resolveRecipients(base44, payload, targetType) {
@@ -193,10 +171,10 @@ export default async function(req) {
       return Response.json({ success: true, tuitionRecordsCreated, settled, beginnerCrowns, contributors: selected.map((code) => code.profile_name || code.student_name) });
     }
     if (payload.action === 'adminDeleteMessage') {
-      const admin = await adminAuth(base44, payload);
+      await adminAuth(base44, payload);
       const messageId = String(payload.message_id || '').trim();
       if (!messageId) return Response.json({ error: 'message_id obrigatório.' }, { status: 400 });
-      await base44.asServiceRole.entities.ChatMessage.delete(messageId).catch(() => {});
+      await base44.asServiceRole.entities.ChatMessage.delete(messageId);
       return Response.json({ success: true, deleted: messageId });
     }
     if (payload.action === 'adminPinMessage') {
@@ -290,7 +268,7 @@ export default async function(req) {
     }
     if (payload.action === 'profiles') {
       const service = base44.asServiceRole.entities;
-      const byCode = payload.access_code_id ? await service.StudentProfile.filter({ code_id: payload.access_code_id }, '-created_date', 20) : [];
+      const byCode = await service.StudentProfile.filter({ code_id: user.id }, '-created_date', 20);
       const byEmail = user.email ? await service.StudentProfile.filter({ student_email: user.email }, '-created_date', 20) : [];
       const records = [...byCode, ...byEmail].filter((item, index, all) => all.findIndex((candidate) => candidate.id === item.id) === index);
       return Response.json({ success: true, records });
@@ -375,5 +353,5 @@ export default async function(req) {
       return Response.json({ success: true });
     }
     return Response.json({ error: 'Ação inválida.' }, { status: 400 });
-  } catch (error) { return Response.json({ error: error.message || 'Erro interno.' }, { status: error.message === 'Acesso não autorizado.' ? 401 : 500 }); }
+  } catch (error) { return Response.json({ error: error.message || 'Erro interno.' }, { status: [401, 403].includes(error.status) ? error.status : 500 }); }
 }

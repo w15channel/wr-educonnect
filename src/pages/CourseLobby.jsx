@@ -1,7 +1,8 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useCustomAuth } from '@/lib/CustomAuthContext';
 import { setSession, getSession } from '@/lib/customAuth';
+import { base44 } from '@/api/base44Client';
 import useSocialIdentity from '@/hooks/useSocialIdentity';
 import { PORTAL_COURSES, portalStudyPath, canPrepareCourses } from '@/components/courses/portalCourses';
 import { useQueryClient } from '@tanstack/react-query';
@@ -32,10 +33,17 @@ const DIVISIONS = [
 
 export default function CourseLobby() {
   const navigate = useNavigate();
-  const { session, login, isAdmin } = useCustomAuth();
+  const { session, login, logout, isAdmin } = useCustomAuth();
   const { firstName, isLoading } = useSocialIdentity(session);
   const [selectedDivisionId, setSelectedDivisionId] = useState(null);
-  useEffect(() => { localStorage.setItem('wr_lobby_music_enabled', 'off'); }, []);
+  const [enteringCourse, setEnteringCourse] = useState('');
+  const [entryError, setEntryError] = useState('');
+  const mounted = useRef(true);
+  useEffect(() => {
+    mounted.current = true;
+    localStorage.setItem('wr_lobby_music_enabled', 'off');
+    return () => { mounted.current = false; };
+  }, []);
   const queryClient = useQueryClient();
   const staffAccess = canPrepareCourses(session);
   const selectedDivision = DIVISIONS.find((division) => division.id === selectedDivisionId);
@@ -43,13 +51,59 @@ export default function CourseLobby() {
     ? PORTAL_COURSES.filter((course) => course.division === selectedDivision.id)
     : [];
 
-  const enterCourse = (id) => {
-    if (!PORTAL_COURSES.some(course => course.id === id && (course.available || staffAccess))) return;
-    const next = { ...getSession(), course: id };
-    setSession(next, { remember: !!localStorage.getItem('educonnect_session') });
-    queryClient.clear();
-    login();
-    navigate(`${portalStudyPath(next)}/dashboard`);
+  const enterCourse = async (id) => {
+    if (enteringCourse || !PORTAL_COURSES.some(course => course.id === id && (course.available || staffAccess))) return;
+    setEntryError('');
+    setEnteringCourse(id);
+    try {
+      const current = getSession();
+      const sameLocalIdentity = (left, right) => !!left && !!right
+        && left.role === right.role && left.code === right.code && left.codeId === right.codeId
+        && String(left.email || '').trim().toLowerCase() === String(right.email || '').trim().toLowerCase();
+      if (!sameLocalIdentity(current, session)) throw new Error('A sessão mudou. Atualize a página ou entre novamente.');
+      let next;
+      if (current.role !== 'admin') {
+        if (!current.code) throw new Error('Entre novamente com o código completo da matrícula.');
+        // O curso e o perfil vêm da matrícula no servidor, nunca do cartão
+        // escolhido nem do curso gravado anteriormente no navegador.
+        const response = await base44.functions.invoke('siteLogin', { mode: 'student_validate', code: current.code });
+        // Uma resposta tardia não pode restaurar uma sessão que saiu ou foi
+        // substituída em outra aba enquanto a matrícula era consultada.
+        if (!mounted.current || !sameLocalIdentity(current, getSession())) return;
+        const verified = response?.data?.session;
+        if (!response?.data?.success || !verified?.codeId || !verified?.code || !verified?.enrollmentCourse
+          || !['student', 'teacher'].includes(verified.role)) {
+          throw new Error(response?.data?.error || 'Não foi possível confirmar a matrícula.');
+        }
+        const norm = (value) => String(value || '').trim().toLowerCase();
+        const sameIdentity = current.codeId === verified.codeId && norm(current.email) === norm(verified.email);
+        const mayPreview = canPrepareCourses(verified);
+        next = { ...(sameIdentity ? current : {}), ...verified };
+        const permitted = PORTAL_COURSES.some(course => course.id === id && (course.available || mayPreview));
+        if (mayPreview && permitted) next.course = id;
+        setSession(next, { remember: !!localStorage.getItem('educonnect_session') });
+        queryClient.clear();
+        login();
+        if (!permitted) {
+          setEntryError('Este curso ainda não está disponível para acesso.');
+          return;
+        }
+        if (!mayPreview && id !== verified.enrollmentCourse) {
+          setEntryError('Este código pertence a outro curso. Para acessar outra matrícula, entre com o código correspondente.');
+          return;
+        }
+      } else {
+        next = { ...current, course: id };
+        setSession(next, { remember: !!localStorage.getItem('educonnect_session') });
+        queryClient.clear();
+        login();
+      }
+      navigate(`${portalStudyPath(next)}/dashboard`);
+    } catch (error) {
+      if (mounted.current) setEntryError(error?.data?.error || error?.response?.data?.error || error?.message || 'Não foi possível confirmar a matrícula. Tente novamente.');
+    } finally {
+      if (mounted.current) setEnteringCourse('');
+    }
   };
 
   return <div className="portal-shell h-[100dvh] overflow-y-auto bg-portal-background text-portal-text">
@@ -59,6 +113,9 @@ export default function CourseLobby() {
         <p className="text-xs uppercase tracking-widest text-course">{isAdmin ? 'Gestão das formações' : 'Seu espaço de aprendizagem'}</p>
         <h1 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">{isAdmin ? 'Todos os cursos, um só portal.' : isLoading ? 'Preparando seu espaço…' : `Olá, ${firstName}!`}</h1>
         <p className="mb-5 mt-3 max-w-2xl text-sm leading-relaxed text-portal-muted">Escolha uma área para explorar os percursos disponíveis. Seu perfil e acesso continuam reunidos em um só lugar.</p>
+        {session?.role !== 'admin' && !staffAccess && <p className="mb-3 text-sm text-portal-muted">Cada curso usa o código da respectiva matrícula. Para acessar outro curso, entre com o outro código.</p>}
+        {session?.role !== 'admin' && !staffAccess && <button type="button" onClick={logout} className="mb-4 text-sm font-semibold text-course underline">Entrar com outro código</button>}
+        {entryError && <p role="alert" className="mb-4 text-sm text-red-400">{entryError}</p>}
         <PortalAccountLinks session={session} />
       </section>
 
@@ -115,7 +172,7 @@ export default function CourseLobby() {
 
           {divisionCourses.length > 0 ? (
             <div className="grid gap-5 sm:grid-cols-2">
-              {divisionCourses.map(course => <PortalCourseCard key={course.id} course={course} isAdmin={isAdmin} staffAccess={staffAccess} onEnter={enterCourse} />)}
+              {divisionCourses.map(course => <PortalCourseCard key={course.id} course={course} isAdmin={isAdmin} staffAccess={staffAccess} onEnter={enterCourse} entering={!!enteringCourse} />)}
             </div>
           ) : (
             <div className="relative overflow-hidden rounded-3xl border border-sky-400/20 bg-gradient-to-br from-sky-500/10 via-portal-surface to-portal-surface p-7 sm:p-10">

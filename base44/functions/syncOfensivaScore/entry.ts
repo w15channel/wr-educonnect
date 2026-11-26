@@ -17,7 +17,7 @@ Deno.serve(async (req) => {
     if (!response && entityId) response = await base44.asServiceRole.entities.DailyChallengeResponse.get(entityId);
     if (!response) return Response.json({ success: true, skipped: true, reason: 'no response data' });
 
-    const result = await syncChallengeScore(base44.asServiceRole.entities, base44.asServiceRole.functions, response);
+    const result = await syncChallengeScore(base44.asServiceRole.entities, response);
     return Response.json(result);
   } catch (error) {
     return Response.json({ error: error.message }, { status: 500 });

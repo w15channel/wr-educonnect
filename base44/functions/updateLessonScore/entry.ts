@@ -12,7 +12,7 @@ Deno.serve(async (req) => {
     const rawPayload = await req.json().catch(() => ({}));
     const payload = normalizePayload(rawPayload);
     const progress = payload?.data || payload;
-    const result = await syncLessonScore(base44.asServiceRole.entities, base44.asServiceRole.functions, progress);
+    const result = await syncLessonScore(base44.asServiceRole.entities, progress);
     return Response.json(result, { status: result.success ? 200 : 400 });
   } catch (error) {
     return Response.json({ error: error.message }, { status: 500 });

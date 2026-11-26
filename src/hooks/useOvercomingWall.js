@@ -72,6 +72,7 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
       const groups = await Promise.all(courses.map(async (item) => {
         const res = await base44.functions.invoke('saveStudentRecord', {
           action: 'listChatMessages', session_id: communitySessionId(item),
+          actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
         });
         if (res.data?.error || res.data?.success === false) throw new Error(res.data.error || 'Falha ao carregar mensagens.');
         return res.data?.records || [];
@@ -391,6 +392,7 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
       return sendCommunityMessages(courses, (item) => base44.functions.invoke('saveStudentRecord', {
         action: 'create',
         entity: 'ChatMessage',
+        actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
         data: {
           session_id: communitySessionId(item),
           author_name: session?.name || 'Aluno',

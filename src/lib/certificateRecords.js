@@ -1,26 +1,18 @@
-const normEmail = (value) => String(value || '').trim().toLowerCase();
-export const normalizeCertificateCode = (value) => String(value || '').trim().toUpperCase()
-  .replace(/[–—−]/g, '-').replace(/\s+/g, '').replace(/[^A-Z0-9-]/g, '');
+import { certificateEnrollmentStatus, normalizeCertificateCode } from '../../base44/shared/certificateVerification.js';
 
-/** Legados sem curso e sem código correspondente precisam de revisão humana. */
-export function certificateEnrollmentStatus(records, enrollment) {
-  const email = normEmail(enrollment?.student_email);
-  const code = normalizeCertificateCode(enrollment?.code);
-  const course = enrollment?.course || 'tcc';
-  let ambiguous = false;
-  for (const record of records || []) {
-    const sameEmail = email && normEmail(record.student_email) === email;
-    const sameCode = code && normalizeCertificateCode(record.student_access_code) === code;
-    if (!sameEmail && !sameCode) continue;
-    if (record.course_slug) {
-      if (record.course_slug === course) return 'issued';
-    } else if (sameCode) {
-      return 'issued';
-    } else {
-      ambiguous = true;
-    }
+export { certificateEnrollmentStatus, normalizeCertificateCode };
+const normEmail = (value) => String(value || '').trim().toLowerCase();
+
+/** O identificador público não deve conter trechos do código de acesso. */
+export function newCertificateVerificationCode({ now = new Date(), random = globalThis.crypto } = {}) {
+  if (typeof random?.getRandomValues !== 'function') {
+    throw new Error('Não foi possível gerar um código seguro. Acesse a plataforma por HTTPS.');
   }
-  return ambiguous ? 'ambiguous' : 'none';
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // 32 símbolos: sem viés ao usar módulo 32.
+  const bytes = new Uint8Array(16);
+  random.getRandomValues(bytes);
+  const token = Array.from(bytes, (byte) => alphabet[byte % alphabet.length]).join('');
+  return `WR-${String(now.getFullYear()).slice(-2)}-${token}`;
 }
 
 /** Nunca reutilizar automaticamente o código de outro certificado. */
@@ -28,6 +20,23 @@ export function assertCertificateCodeAvailable(records, editingId = null) {
   if ((records || []).some((record) => !editingId || record.id !== editingId)) {
     throw new Error('Este código de autenticidade já pertence a outro certificado. Informe outro código ou resgate o certificado existente.');
   }
+}
+
+/** Emissão e edição usam a mesma validação administrativa no servidor. */
+export async function saveCertificateRecord(functions, data, id = null) {
+  let response;
+  try {
+    response = await functions.invoke('saveStudentRecord', {
+      action: 'certificateUpsert', data, ...(id ? { id } : {}),
+    });
+  } catch (error) {
+    throw new Error(error?.response?.data?.error || error?.message || 'Não foi possível salvar o certificado.');
+  }
+  const result = response?.data || response;
+  if (!result?.success || !result.record?.id) {
+    throw new Error(result?.error || 'Resultado incerto. Confira os certificados salvos antes de tentar novamente.');
+  }
+  return result.record;
 }
 
 /** A área de diplomas é geral: busca por e-mail e também por código, sem

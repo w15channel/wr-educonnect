@@ -8,6 +8,7 @@ import {
 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { setSession } from '@/lib/customAuth';
+import { useCustomAuth } from '@/lib/CustomAuthContext';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, BRAND_SHORT_NAME, WR_PRIMARY_LOGO } from '@/lib/brand';
 import {
   buildWhatsAppLink, WHATSAPP_DISPLAY, WHATSAPP_DEFAULT_MESSAGE,
@@ -179,6 +180,7 @@ const BG2 = '#0f0f12'; // secções alternadas — quase preto
 const BG3 = '#141418'; // cards escuros
 
 export default function LandingPage({ onLogin }) {
+  const { adminLoginError } = useCustomAuth();
   const [heroImg, setHeroImg] = useState(0);
   const [courseImgs, setCourseImgs] = useState([0, 0, 0]);
 
@@ -292,9 +294,8 @@ export default function LandingPage({ onLogin }) {
     setLoading(false);
   };
 
-  // Login admin via Google OAuth — redireciona para o fluxo nativo do Base44.
-  // Após autenticação Google, o CustomAuthContext detecta o retorno e valida
-  // o email autorizado via siteLogin (mode: 'admin_google').
+  // Login admin via Google OAuth. O backend exige o papel nativo de admin
+  // no Base44 ao restaurar a sessão após o redirecionamento.
   const handleGoogleLogin = () => {
     base44.auth.redirectToLogin(window.location.href);
   };
@@ -1128,9 +1129,9 @@ export default function LandingPage({ onLogin }) {
               )}
             </div>
 
-            {error && (
-              <div className="mb-4 flex items-center gap-2.5 border p-3 text-[11px] font-light text-white/60" style={{ borderColor: 'rgba(239,68,68,0.25)', background: 'rgba(239,68,68,0.07)' }}>
-                <AlertCircle size={11} className="shrink-0 text-red-400/70" /> {error}
+            {(error || (mode === 'admin' && adminLoginError)) && (
+              <div role="alert" className="mb-4 flex items-center gap-2.5 border p-3 text-[11px] font-light text-white/60" style={{ borderColor: 'rgba(239,68,68,0.25)', background: 'rgba(239,68,68,0.07)' }}>
+                <AlertCircle size={11} className="shrink-0 text-red-400/70" /> {error || adminLoginError}
               </div>
             )}
 
@@ -1155,7 +1156,7 @@ export default function LandingPage({ onLogin }) {
                   <div className="mx-auto flex h-12 w-12 items-center justify-center border" style={{ borderColor: `${G}28` }}>
                     <Shield size={20} style={{ color: G }} />
                   </div>
-                  <p className="text-[11.5px] font-light leading-relaxed text-white/45">Acesso restrito ao administrador.<br/>Autenticação obrigatória via conta Google.</p>
+                  <p className="text-[11.5px] font-light leading-relaxed text-white/45">Acesso restrito ao administrador.<br/>Entre com uma conta Google que tenha o papel de administrador no Base44.</p>
                 </div>
                 <button onClick={handleGoogleLogin} className="site-btn w-full">
                   <svg width="16" height="16" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>

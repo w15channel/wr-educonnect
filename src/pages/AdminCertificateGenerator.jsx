@@ -30,7 +30,7 @@ import { useCustomAuth } from '@/lib/CustomAuthContext';
 import CertificateFront from '@/components/certificates/CertificateFront';
 import CertificateBack from '@/components/certificates/CertificateBack';
 import { formatDuration, parseDurationToMinutes } from '@/lib/durationUtils';
-import { assertCertificateCodeAvailable, certificateEnrollmentStatus } from '@/lib/certificateRecords';
+import { certificateEnrollmentStatus, newCertificateVerificationCode, normalizeCertificateCode, saveCertificateRecord } from '@/lib/certificateRecords';
 import {
   CERTIFICATE_STYLES,
   generateCertificateBackground,
@@ -168,7 +168,7 @@ function randomToken(length = 4) {
 }
 
 export function makeVerifCode() {
-  return `WR-${String(new Date().getFullYear()).slice(-2)}-${randomToken(5)}`;
+  return newCertificateVerificationCode();
 }
 
 export function todayPtBr() {
@@ -181,7 +181,7 @@ export function sanitizeFileName(value) {
 }
 
 export function normalizeCode(value) {
-  return String(value || '').trim().toUpperCase().replace(/[–—−]/g, '-').replace(/\s+/g, '').replace(/[^A-Z0-9-]/g, '');
+  return normalizeCertificateCode(value);
 }
 
 export function makeVerifUrl(code) {
@@ -373,8 +373,8 @@ export default function AdminCertificateGenerator() {
     }
 
     const cleanAccessCode = normalizeCode(student.code);
-    const studentCodeSuffix = cleanAccessCode.replace(/[^A-Z0-9]/g, '').slice(-5) || randomToken(5);
-    const uniqueCode = `WR-${String(new Date().getFullYear()).slice(-2)}-${studentCodeSuffix}`;
+    // O código de autenticidade é público; nunca incorporar credenciais nele.
+    const uniqueCode = makeVerifCode();
     const course = student.course || 'tcc';
     const studentEmail = cleanText(student.student_email);
     const template = COURSE_TEMPLATES[course] || {};
@@ -491,8 +491,7 @@ export default function AdminCertificateGenerator() {
         const studentEmail = cleanText(student.student_email).toLowerCase();
         const course = student.course || 'tcc';
         const template = COURSE_TEMPLATES[course] || {};
-        const studentCodeSuffix = normalizeCode(student.code).replace(/[^A-Z0-9]/g, '').slice(-5) || randomToken(5);
-        const uniqueCode = `WR-${String(new Date().getFullYear()).slice(-2)}-${studentCodeSuffix}`;
+        const uniqueCode = makeVerifCode();
 
         const payload = {
           verification_code: uniqueCode,
@@ -516,16 +515,15 @@ export default function AdminCertificateGenerator() {
 
         // Reconsulta imediatamente antes da emissão: nunca sobrescreve um
         // diploma de outra matrícula nem decide a origem de um legado ambíguo.
-        const [byEmail, byCode, byVerification] = await Promise.all([
+        const [byEmail, byCode] = await Promise.all([
           base44.entities.CertificateRecord.filter({ student_email: studentEmail }),
           payload.student_access_code ? base44.entities.CertificateRecord.filter({ student_access_code: payload.student_access_code }) : Promise.resolve([]),
-          base44.entities.CertificateRecord.filter({ verification_code: uniqueCode }),
         ]);
         const status = certificateEnrollmentStatus([...byEmail, ...byCode], student);
         if (status === 'issued') { skippedCount++; continue; }
         if (status === 'ambiguous') throw new Error('Certificado antigo sem curso exige revisão manual.');
-        assertCertificateCodeAvailable(byVerification);
-        await base44.entities.CertificateRecord.create(payload);
+        // O servidor também reconsulta e verifica variantes do código público.
+        await saveCertificateRecord(base44.functions, payload);
         successCount++;
       } catch (error) {
         console.error('[Certificados] Erro na emissão em lote:', error);
@@ -642,8 +640,6 @@ export default function AdminCertificateGenerator() {
         is_available_to_student: true,
       };
 
-      const existing = await base44.entities.CertificateRecord.filter({ verification_code: payload.verification_code });
-      assertCertificateCodeAvailable(existing, savedId);
       if (!savedId && payload.student_email && payload.course_slug) {
         const [byEmail, byCode] = await Promise.all([
           base44.entities.CertificateRecord.filter({ student_email: payload.student_email }),
@@ -655,9 +651,7 @@ export default function AdminCertificateGenerator() {
         if (status === 'issued') throw new Error('Esta matrícula já possui certificado. Resgate o registro existente para editá-lo.');
         if (status === 'ambiguous') throw new Error('Certificado antigo sem curso exige revisão manual antes de emitir.');
       }
-      const record = savedId
-        ? await base44.entities.CertificateRecord.update(savedId, payload)
-        : await base44.entities.CertificateRecord.create(payload);
+      const record = await saveCertificateRecord(base44.functions, payload, savedId);
 
       setSavedId(record?.id || savedId);
       setSavedCourse(payload.course_slug);

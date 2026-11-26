@@ -1,6 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { mockEntity } from '@/test/mockEntity';
-import { assertCertificateCodeAvailable, certificateEnrollmentStatus, loadStudentCertificates } from './certificateRecords';
+import { assertCertificateCodeAvailable, certificateEnrollmentStatus, loadStudentCertificates, newCertificateVerificationCode, saveCertificateRecord } from './certificateRecords';
 
 describe('certificados de alunos com várias matrículas', () => {
   const tc = { student_email: 'Ana@exemplo.com', code: 'EDU-001', course: 'tcc' };
@@ -15,10 +15,29 @@ describe('certificados de alunos com várias matrículas', () => {
     expect(certificateEnrollmentStatus([legacy], psi)).toBe('ambiguous');
   });
 
+  it('gera códigos públicos independentes da matrícula com aleatoriedade criptográfica', () => {
+    const random = { getRandomValues: (bytes) => { bytes.fill(0); return bytes; } };
+    expect(newCertificateVerificationCode({ now: new Date('2026-06-01T12:00:00Z'), random }))
+      .toBe('WR-26-AAAAAAAAAAAAAAAA');
+    expect(() => newCertificateVerificationCode({ random: {} })).toThrow('HTTPS');
+  });
+
   it('impede atualização acidental de outro certificado com código repetido', () => {
     expect(() => assertCertificateCodeAvailable([{ id: 'other' }])).toThrow('já pertence a outro certificado');
     expect(() => assertCertificateCodeAvailable([{ id: 'this' }], 'this')).not.toThrow();
     expect(() => assertCertificateCodeAvailable([{ id: 'this' }, { id: 'other' }], 'this')).toThrow();
+  });
+
+  it('envia emissão e edição ao handler e não trata resultado incerto como sucesso', async () => {
+    const functions = { invoke: vi.fn().mockResolvedValue({ data: { success: true, record: { id: 'cert' } } }) };
+    expect(await saveCertificateRecord(functions, { verification_code: 'WR-26-XYZ' })).toEqual({ id: 'cert' });
+    expect(functions.invoke).toHaveBeenCalledWith('saveStudentRecord', { action: 'certificateUpsert', data: { verification_code: 'WR-26-XYZ' } });
+    await saveCertificateRecord(functions, { course_name: 'TC' }, 'cert');
+    expect(functions.invoke).toHaveBeenLastCalledWith('saveStudentRecord', { action: 'certificateUpsert', data: { course_name: 'TC' }, id: 'cert' });
+    functions.invoke.mockResolvedValueOnce({ data: { success: true } });
+    await expect(saveCertificateRecord(functions, {})).rejects.toThrow('Confira os certificados');
+    functions.invoke.mockRejectedValueOnce({ response: { data: { error: 'Vínculo ambíguo' } } });
+    await expect(saveCertificateRecord(functions, {})).rejects.toThrow('Vínculo ambíguo');
   });
 
   it('reúne diplomas disponíveis por e-mail e por código, sem duplicar, independentemente do curso', async () => {

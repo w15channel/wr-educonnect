@@ -253,7 +253,10 @@ export default function Sidebar({ session, mobileOpen: mobileOpenProp, onMobileC
   });
   const { data: chatMessages = [] } = useQuery({
     queryKey: ['overcoming-wall-messages', `class_chat_${userCourse}`],
-    queryFn: () => base44.functions.invoke('saveStudentRecord', { action: 'listChatMessages', session_id: `class_chat_${userCourse}` }).then(res => res?.data?.records || res?.data || []),
+    queryFn: () => base44.functions.invoke('saveStudentRecord', {
+      action: 'listChatMessages', session_id: `class_chat_${userCourse}`,
+      actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
+    }).then(res => res?.data?.records || res?.data || []),
     ...queryDefaults,
     refetchInterval: SIDEBAR_ACTIVITY_REFETCH_INTERVAL,
   });

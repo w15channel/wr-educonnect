@@ -1,7 +1,7 @@
 import { refreshScopedScoreCache } from './scoreCache.js';
 
 /** Lives não geram pontos. Um resíduo antigo só atualiza caches resolvidos. */
-export async function syncLiveScore(entities, functions, attendance) {
+export async function syncLiveScore(entities, attendance, refreshCache = refreshScopedScoreCache) {
   const studentEmail = String(attendance?.student_email || '').trim();
   const sessionId = String(attendance?.session_id || '').trim();
   if (!studentEmail || !sessionId) return { success: false, error: 'Dados inválidos: student_email e session_id são obrigatórios.' };
@@ -36,7 +36,7 @@ export async function syncLiveScore(entities, functions, attendance) {
       courses = [...new Set(codes.filter((code) => code.is_active !== false).map((code) => code.course || 'tcc'))];
     }
     if (!courses.length) return { success: true, score_action: scoreAction, cache_synchronized: false, cache_warning: 'Presença atualizada; nenhuma matrícula ativa identificada.' };
-    const results = await Promise.all(courses.map(async (course) => ({ course, ...await refreshScopedScoreCache(functions, studentEmail, course) })));
+    const results = await Promise.all(courses.map(async (course) => ({ course, ...await refreshCache(entities, studentEmail, course) })));
     return { success: true, student_email: studentEmail, session_id: sessionId, score_action: scoreAction,
       cache_synchronized: results.every((item) => item.cache_synchronized), cache_results: results };
   } catch (error) {

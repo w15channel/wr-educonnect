@@ -88,6 +88,7 @@ export default function LiveSessions() {
     mutationFn: (data) => base44.functions.invoke('saveStudentRecord', {
       action: 'create',
       entity: 'ChatMessage',
+      actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
       data,
     }),
     onSuccess: () => queryClient.invalidateQueries({ queryKey: ['chat', selectedSession?.id] }),
