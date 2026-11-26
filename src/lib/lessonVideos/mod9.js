@@ -1,38 +1,11 @@
-// Vídeos públicos e GRATUITOS (YouTube) para as 5 aulas do Módulo 9
-// ("Ferramentas de Consultório I — Comunicação, Anamnese e Perfil
-// Comportamental") do curso TC (tcc) — um por aula, alinhados à abordagem
-// temática de cada texto em src/lib/apostila/mod9.js (capítulos
-// mod9-a1…mod9-a5).
-//
-// MESMO PADRÃO dos Módulos 1 a 8 (src/lib/lessonVideos/mod1.js…mod8.js — os
-// vídeos curados neles são fixos e não devem ser alterados): a importação é
-// feita pelo botão "Importar vídeos (aulas curadas)" da página Aulas
-// (src/pages/Lessons.jsx), que cria os registros RecordedLesson que faltam
-// (disponibilidade pública: is_hidden=false) usando o client autenticado do
-// app. Idempotente por apostila_lesson_id + course — ver buildLessonSeedPayloads
-// (src/lib/lessonVideoImport.js). Quando o seed muda, o MESMO botão atualiza
-// as aulas já publicadas cujo vídeo publicado difere (buildLessonSeedUpdates
-// — só título/descrição/vídeo/thumbnail; ordem e visibilidade continuam como
-// o professor deixou).
-//
-// PADRÃO DE SELEÇÃO (2026-11): cada vídeo aborda o tema da sua aula, tem
-// duração entre 15 e 30 minutos (no máximo), formato de aula (fala
-// didática contínua, sem lives com espera antes da aula) e começa no
-// assunto quase imediatamente, sem lacunas. Cada URL abaixo foi verificada
-// (duração exata, disponibilidade pública e início do conteúdo) antes da
-// seleção. Exceção de enquadramento documentada (Aula 1): a aula é de
-// comunicação terapêutica com pacientes e este vídeo (26:38) parte do
-// vocabulário da comunicação terapêutica na saúde/enfermagem; é, porém, a
-// aula de pt-BR disponível que trata exatamente do conteúdo da aula — o que
-// se comunica além das palavras, comunicação terapêutica vs. não terapêutica
-// e os fatores que influenciam o diálogo clínico — e nenhuma aula de
-// 15–30 min com essa profundidade do tema em pt-BR foi encontrada após
-// buscas múltiplas.
-//
-// PARA TROCAR UM VÍDEO: edite `video_url` (thumbnail derivada
-// automaticamente do id) e a `description` — o commit fica como registro
-// do que foi anexado a qual aula, e o botão de sincronização da página
-// Aulas aplica a troca nas aulas já publicadas.
+// Vídeos propostos para as cinco aulas do Módulo 9 de TC (tcc).
+// Algumas seleções cobrem somente um recorte; reprodução, incorporação,
+// idioma, duração e adequação clínica ainda precisam de conferência.
+// Histórico, trocas e pendências por aula: docs/revisao-videos-tc-modulos-2-a-10.md.
+// A importação pela página Aulas é manual. Aulas ausentes são criadas como
+// públicas; em TC, divergência de URL propõe atualização dos campos de vídeo,
+// preservando ordem e visibilidade. Apenas descrição não aciona atualização.
+// A edição local, por si só, não altera registros do banco.
 
 export const MODULE9_VIDEO_LESSONS = [
   {
@@ -41,18 +14,13 @@ export const MODULE9_VIDEO_LESSONS = [
     module_number: 9,
     title: 'Aula 1 — Comunicação Terapêutica: O Que Você Diz, Como Diz e o Que Não Diz',
     description:
-      'Aula sobre comunicação terapêutica no atendimento em saúde mental: o ' +
-      'que comunicação é (além das palavras — gestos, imagens e a própria ' +
-      'ausência de palavras), por que o profissional também é um ser humano ' +
-      'que responde aos estímulos, a dimensão verbal e não verbal do diálogo ' +
-      'com o paciente e os fatores que influenciam a comunicação (percepção, ' +
-      'valores, emoções, formação sociocultural, papéis e ambiente): o ' +
-      'repertório de "o que dizer, como dizer e o que não dizer" que a aula ' +
-      'sistematiza. Conteúdo gratuito: "Comunicação terapeutica" (Elizana ' +
-      'Zaninha, YouTube, ~27 min; exceção de enquadramento documentada no ' +
-      'cabeçalho).',
+      'A psicóloga Luciana Salvador discute como favorecer a fala do paciente ' +
+      'em psicoterapia, incluindo perguntas abertas, comunicação não verbal e ' +
+      'silêncio. É um recorte de comunicação terapêutica; não cobre comprovadamente ' +
+      'todos os tópicos da apostila. Vídeo: "Como fazer meu paciente falar mais ' +
+      'na sessão de psicoterapia" (YouTube, cerca de 12 min).',
     lesson_type: 'video_external',
-    video_url: 'https://www.youtube.com/watch?v=iR9bWhNf_FM',
+    video_url: 'https://www.youtube.com/watch?v=rwe2uLGp8I0',
   },
   {
     apostila_chapter_id: 'mod9',
@@ -60,16 +28,11 @@ export const MODULE9_VIDEO_LESSONS = [
     module_number: 9,
     title: 'Aula 2 — Anamnese Clínica: Construindo o Método Avaliativo desde a Primeira Sessão',
     description:
-      'O que é a anamnese psicológica, quais são os seus principais conteúdos ' +
-      'e os seus diferentes tipos dentro da avaliação clínica — com a leitura ' +
-      'fundamentada de referência técnica (Dicionário de Avaliação ' +
-      'Psicológica): técnica de entrevista para recolher dados ' +
-      'sociodemográficos, queixa principal, histórico, hábitos, antecedentes ' +
-      'e história de vida, com as habilidades que o método exige (perguntas ' +
-      'assertivas, atenção a esquecimentos, vieses, omissões) e o registro: ' +
-      'o método avaliativo que a aula constrói desde a primeira sessão. ' +
-      'Conteúdo gratuito: "Anamnese Psicológica - O que é e como fazer?" ' +
-      '(Psicólogo Manoel Carvalho, YouTube, ~15 min).',
+      'O psicólogo Manoel Carvalho apresenta anamnese psicológica, conteúdos ' +
+      'principais e instrumentos de avaliação. O roteiro específico em três ' +
+      'fases e a devolutiva da apostila não foram comprovados integralmente. ' +
+      'Vídeo: "Anamnese Psicológica — O que é e como fazer?" ' +
+      '(YouTube, cerca de 15 min).',
     lesson_type: 'video_external',
     video_url: 'https://www.youtube.com/watch?v=ClTw9re7MU0',
   },
@@ -79,16 +42,10 @@ export const MODULE9_VIDEO_LESSONS = [
     module_number: 9,
     title: 'Aula 3 — Construção de Perfil Comportamental: Da Observação ao Mapa Clínico',
     description:
-      'A sessão de avaliação na TCC (baseada em Judith Beck, "Terapia ' +
-      'Cognitivo-Comportamental: teoria e prática"): como estruturar o ' +
-      'primeiro encontro — pauta colaborativa, coleta de dados por área da ' +
-      'vida, avaliação do passado voltada à demanda, risco de suicídio, ' +
-      'descrição de um dia típico (humor, interações, funcionamento, ' +
-      'autocuidado) e as dicas clínicas de observação (paciente que fala ' +
-      'demais ou desvia da pergunta) — a passagem da observação ao mapa ' +
-      'clínico que a aula ensina a construir. Conteúdo gratuito: "Como é a ' +
-      'sessão de avaliação na TCC? Curso Gratuito" (Dr. Felipe de Souza, ' +
-      'YouTube, ~16 min).',
+      'O psicólogo Felipe de Souza apresenta uma sessão de avaliação em TCC, ' +
+      'com coleta de dados e planejamento. O perfil em quatro dimensões e sua ' +
+      'revisão longitudinal, conforme a apostila, precisam de complemento. ' +
+      'Vídeo: "Como é a sessão de avaliação na TCC?" (YouTube, cerca de 16 min).',
     lesson_type: 'video_external',
     video_url: 'https://www.youtube.com/watch?v=QhoGkPn1zpA',
   },
@@ -98,16 +55,12 @@ export const MODULE9_VIDEO_LESSONS = [
     module_number: 9,
     title: 'Aula 4 — Formulação de Caso: Transformando Dados em Direção Clínica',
     description:
-      'O raciocínio clínico como processo ativo, reflexivo e contínuo: ' +
-      'escuta qualificada para coletar o que o paciente traz, formulação de ' +
-      'hipóteses, contextualização, definição de objetivos terapêuticos e ' +
-      'escolha das melhores intervenções para aquele caso — com exemplo ' +
-      'clínico conduzido passo a passo. É a própria transformação de dados ' +
-      'em direção clínica que a aula propõe como espinha dorsal da formulação ' +
-      'de caso. Conteúdo gratuito: "Como desenvolver raciocínio clínico em ' +
-      'psicologia?" (Andreza Moraes, YouTube, ~17 min).',
+      'A psicóloga Nathalya apresenta formulação de caso ou conceitualização ' +
+      'cognitiva em TCC, com exemplo. Os passos exatos da apostila e a revisão ' +
+      'em caso de estagnação precisam de complemento. Vídeo: "Formulação de ' +
+      'caso (conceitualização cognitiva) — TCC" (YouTube, cerca de 28 min).',
     lesson_type: 'video_external',
-    video_url: 'https://www.youtube.com/watch?v=kUN5N6Q-DmY',
+    video_url: 'https://www.youtube.com/watch?v=NHxJB46wGD8',
   },
   {
     apostila_chapter_id: 'mod9',
@@ -115,16 +68,11 @@ export const MODULE9_VIDEO_LESSONS = [
     module_number: 9,
     title: 'Aula 5 — Avaliação de Progresso: Como Saber Se o Trabalho Está Funcionando',
     description:
-      '"A psicoterapia está funcionando?" — como avaliar a eficácia do ' +
-      'processo terapêutico de forma ética, estruturada e com base ' +
-      'científica: avaliação permanente, periódica e final do processo, o ' +
-      'papel da aliança terapêutica, os indícios de abandono e a leitura de ' +
-      'referência técnica (Instrumentos de Avaliação em Saúde Mental) com um ' +
-      'instrumento de fácil aplicação para monitorar o progresso e ajustar o ' +
-      'trabalho: a pergunta que a aula ensina a responder com dados. ' +
-      'Conteúdo gratuito: "A Psicoterapia Está Funcionando? Como Avaliar a ' +
-      'Eficácia do Processo Terapêutico" (Psicólogo Manoel Carvalho, YouTube, ' +
-      '~19 min).',
+      'O psicólogo Manoel Carvalho discute avaliação do processo psicoterápico ' +
+      'e apresenta instrumento de aliança terapêutica. A escala de aliança não ' +
+      'substitui sozinha a avaliação de desfechos; os demais instrumentos da ' +
+      'apostila requerem conferência. Vídeo: "A psicoterapia está funcionando?" ' +
+      '(YouTube, cerca de 19 min).',
     lesson_type: 'video_external',
     video_url: 'https://www.youtube.com/watch?v=oHKLOvUBrJI',
   },
