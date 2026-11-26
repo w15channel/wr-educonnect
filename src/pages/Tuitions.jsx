@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useOutletContext, useNavigate } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
-import { DollarSign, Plus, CheckCircle, XCircle, AlertCircle, Trash2, CreditCard, Users, ChevronDown, ChevronUp, Gem, FileDown, RotateCcw, ArrowUpDown } from 'lucide-react';
+import { DollarSign, Plus, CheckCircle, XCircle, AlertCircle, Trash2, CreditCard, Users, ChevronDown, ChevronUp, Gem, FileDown, ArrowUpDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
@@ -113,17 +113,6 @@ export default function Tuitions() {
       toast.success(response.data?.duplicate ? 'Este Diamante já havia sido atribuído.' : 'Diamante atribuído individualmente!');
     },
     onError: (error) => toast.error(error?.message || 'Não foi possível conceder o diamante.'),
-  });
-
-  const resetAwardsMutation = useMutation({
-    mutationFn: () => base44.functions.invoke('manageOvercomingWall', { action: 'adminResetContributionAwards', admin_email: session?.email }),
-    onSuccess: (response) => {
-      queryClient.invalidateQueries({ queryKey: ['tuitions'] });
-      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-achievements'] });
-      queryClient.invalidateQueries({ queryKey: ['class-contribution-awards'] });
-      toast.success(`${response.data?.removedDiamonds || 0} diamante(s) e ${response.data?.removedMessages || 0} mensagem(ns) removidos.`);
-    },
-    onError: (error) => toast.error(error?.message || 'Não foi possível remover os diamantes.'),
   });
 
   const [defaultTemplateUrl, setDefaultTemplateUrl] = useState(null);
@@ -449,21 +438,6 @@ export default function Tuitions() {
               </div>
             );
           })}
-        </div>
-      )}
-
-      {/* Zona de ação destrutiva — separada visualmente das ações principais
-          (checklist mobile do repositório: ações destrutivas com cor/borda próprias) */}
-      {isAdmin && (
-        <div className="flex justify-end pt-1">
-          <Button
-            variant="outline"
-            className="gap-2 h-10 sm:h-9 text-sm border-destructive/30 text-destructive hover:bg-destructive/10 hover:text-destructive"
-            onClick={() => window.confirm('Remover TODOS os Diamantes da Contribuição, mensagens e reações relacionadas? Esta ação não pode ser desfeita.') && resetAwardsMutation.mutate()}
-            disabled={resetAwardsMutation.isPending}
-          >
-            <RotateCcw size={15} /> {resetAwardsMutation.isPending ? 'Removendo...' : 'Remover todos os diamantes'}
-          </Button>
         </div>
       )}
 

@@ -1,10 +1,4 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.44';
-import {
-  AUGUST_2026_CONTRIBUTORS,
-  contributorName,
-  isDiamondRecognitionPost,
-  isSelectedAugustContributor,
-} from '../../shared/augustContributionAwards.ts';
 import { syncAchievements } from '../../shared/wallAchievements.ts';
 import { challengeResponseCourse } from '../../shared/courseProgress.js';
 import { authenticateAccessCode } from '../../shared/accessCodeAuth.js';
@@ -60,42 +54,9 @@ export default async function(req) {
     // ── Admin actions (no access code required) ──────────────────────────
     if (payload.action === 'adminResetContributionAwards') {
       await adminAuth(base44, payload);
-      const service = base44.asServiceRole.entities;
-      const [achievements, personalPosts, chatMessages, tuitions, reactions, notifications, wallPublications] = await Promise.all([
-        service.Achievement.list('-occurred_at', 20000),
-        service.StudentWallPost.list('-published_at', 20000),
-        service.ChatMessage.list('-created_date', 20000),
-        service.Tuition.list('-month_ref', 20000),
-        service.AchievementReaction.list('-created_date', 20000),
-        service.Notification.list('-created_date', 20000),
-        service.WallPublication.list('-published_at', 20000),
-      ]);
-      const diamonds = achievements.filter((item) => item.kind === 'tuition');
-      const diamondIds = new Set(diamonds.map((item) => item.id));
-      const diamondCopy = (item) => /\bdiamante\b/i.test(`${item.title || ''} ${item.message || ''} ${item.content || ''}`);
-      const diamondPosts = personalPosts.filter((item) => isDiamondRecognitionPost(item) || diamondCopy(item));
-      const diamondChats = chatMessages.filter(diamondCopy);
-      const diamondReactions = reactions.filter((item) => item.target_type === 'achievement' && diamondIds.has(item.target_id));
-      const diamondNotifications = notifications.filter((item) => diamondIds.has(item.target_id) || diamondCopy(item));
-      const diamondPublications = wallPublications.filter((item) =>
-        (item.source_type === 'achievement' && diamondIds.has(item.source_id)) || diamondCopy(item)
-      );
-
-      for (const item of diamondReactions) await service.AchievementReaction.delete(item.id);
-      for (const item of diamondNotifications) await service.Notification.delete(item.id);
-      for (const item of diamondPublications) await service.WallPublication.delete(item.id);
-      for (const item of diamondPosts) await service.StudentWallPost.delete(item.id);
-      for (const item of diamondChats) await service.ChatMessage.delete(item.id);
-      for (const item of diamonds) await service.Achievement.delete(item.id);
-      for (const tuition of tuitions.filter((item) => item.wall_shared)) await service.Tuition.update(tuition.id, { wall_shared: false });
-
-      return Response.json({
-        success: true,
-        removedDiamonds: diamonds.length,
-        removedMessages: diamondPosts.length + diamondChats.length + diamondNotifications.length + diamondPublications.length,
-        removedReactions: diamondReactions.length,
-        removedWallPublications: diamondPublications.length,
-      });
+      // A busca por uma palavra genérica podia apagar mensagens não relacionadas
+      // em todos os cursos. Não exclua dados sem um plano auditável e homologado.
+      return Response.json({ error: 'Remoção global de diamantes desativada por segurança.' }, { status: 409 });
     }
     if (payload.action === 'adminGrantContributionAward') {
       const admin = await adminAuth(base44, payload);
@@ -131,44 +92,10 @@ export default async function(req) {
     }
     if (payload.action === 'adminSettleAugust2026') {
       await adminAuth(base44, payload);
-      const service = base44.asServiceRole.entities;
-      const monthRef = 'Agosto - 2026';
-      const [codes, tuitions] = await Promise.all([
-        service.AccessCode.list('-created_date', 10000),
-        service.Tuition.list('-month_ref', 10000),
-      ]);
-      const active = [...new Map(codes.filter((code) => code.is_active !== false && code.student_email).map((code) => [norm(code.student_email), code])).values()];
-      const selected = active.filter(isSelectedAugustContributor);
-      const matchedNames = new Set(selected.map(contributorName));
-      const missingNames = AUGUST_2026_CONTRIBUTORS.filter((name) => !matchedNames.has(name));
-      if (missingNames.length) return Response.json({ error: `Alunas não localizadas: ${missingNames.join(', ')}.` }, { status: 409 });
-      const duplicatedNames = AUGUST_2026_CONTRIBUTORS.filter((name) => selected.filter((code) => contributorName(code) === name).length > 1);
-      if (duplicatedNames.length) return Response.json({ error: `Há mais de um cadastro ativo para: ${duplicatedNames.join(', ')}. Revise os cadastros antes de sincronizar.` }, { status: 409 });
-      let tuitionRecordsCreated = 0; let settled = 0;
-      for (const code of active) {
-        const email = norm(code.student_email);
-        const matches = tuitions.filter((tuition) => {
-          const reference = String(tuition.month_ref || '').trim().toLowerCase();
-          return norm(tuition.student_email) === email && (reference === '2026-08' || (/agosto/.test(reference) && /2026/.test(reference)));
-        });
-        if (!matches.length) {
-          await service.Tuition.create({ student_email: email, student_name: code.profile_name || code.student_name || '', month_ref: monthRef, amount: 0, paid_amount: 0, paid_date: '2026-08-31', status: 'paid', notes: 'Contribuição voluntária encerrada sem débito.' });
-          tuitionRecordsCreated += 1;
-        } else {
-          for (const tuition of matches) {
-            if (tuition.status !== 'paid') {
-              await service.Tuition.update(tuition.id, { status: 'paid', paid_amount: Number(tuition.paid_amount) || 0, paid_date: tuition.paid_date || '2026-08-31' });
-              tuition.status = 'paid';
-              tuition.paid_amount = Number(tuition.paid_amount) || 0;
-              settled += 1;
-            }
-          }
-        }
-      }
-      let beginnerCrowns = 0;
-      const courses = new Set(active.map((code) => code.course || 'tcc'));
-      for (const course of courses) beginnerCrowns += (await syncAchievements(base44, { course }, course)).created;
-      return Response.json({ success: true, tuitionRecordsCreated, settled, beginnerCrowns, contributors: selected.map((code) => code.profile_name || code.student_name) });
+      // A rotina criava ou quitava mensalidades para todos os alunos e usava
+      // primeiro nome como vínculo. Preservar dados financeiros até haver um
+      // plano revisado, com identificação inequívoca e prévia auditável.
+      return Response.json({ error: 'Baixa global de mensalidades desativada por segurança.' }, { status: 409 });
     }
     if (payload.action === 'adminDeleteMessage') {
       await adminAuth(base44, payload);
