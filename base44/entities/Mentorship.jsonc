@@ -43,6 +43,11 @@
       ],
       "default": "tcc"
     },
+    "is_general": {
+      "type": "boolean",
+      "default": false,
+      "description": "Mentoria comum a participantes de qualquer curso"
+    },
     "module_number": {
       "type": "number",
       "minimum": 1,

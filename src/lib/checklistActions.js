@@ -3,6 +3,7 @@ import { base44 } from '@/api/base44Client';
 import { saveBlobWithPicker } from '@/lib/fileExport';
 import { BRAND_LEGAL_NAME } from '@/lib/brand';
 import { getStepGuide } from '@/lib/checklistGuide';
+import { checklistProgressKey } from '../../base44/shared/courseProgress.js';
 
 const ACTIVE_GUIDE_KEY = 'wr_active_checklist_guide';
 
@@ -55,9 +56,9 @@ export async function markChecklistItemDone({ session, moduleNumber, itemKey, qu
     throw new Error('Sessão do aluno não identificada.');
   }
 
-  await base44.functions.invoke('saveStudentRecord', {
+  const result = await base44.functions.invoke('saveStudentRecord', {
     action: 'lessonProgressUpsert',
-    lesson_id: `checklist:mod${moduleNumber}:${itemKey}`,
+    lesson_id: checklistProgressKey(session?.course || 'tcc', moduleNumber, itemKey),
     student_email: studentEmail,
     student_identifiers: studentIdentifiers,
     patch: {
@@ -65,6 +66,9 @@ export async function markChecklistItemDone({ session, moduleNumber, itemKey, qu
       comment: `Marcada como concluída pelo aluno no módulo ${moduleNumber}.`,
     },
   });
+  if (result?.data?.error || result?.data?.success === false) {
+    throw new Error(result.data.error || 'Não foi possível salvar a etapa.');
+  }
 
   if (queryClient) {
     await queryClient.invalidateQueries({ queryKey: ['student-learning-records', 'LessonProgress'] });

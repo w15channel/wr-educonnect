@@ -2,7 +2,6 @@ import React, { useMemo, useState, useRef } from 'react';
 import { useOutletContext } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
-import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import { useDisplayNameResolver } from '@/hooks/useOvercomingWall';
 import { Crown, Download, Calendar, RotateCcw, UserPlus, MessageCircle, BarChart3, Trash2, Activity, Send } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -14,6 +13,13 @@ import { toast } from 'sonner';
 import jsPDF from 'jspdf';
 import html2canvas from 'html2canvas';
 import { buildParticipationRanking } from '@/lib/participationUtils';
+import useRankingPodcasts from '@/hooks/useRankingPodcasts';
+import useRankingChallenges from '@/hooks/useRankingChallenges';
+import { loadSharedAreaRecords } from '@/lib/sharedAreaRecords';
+import { currentMonitorBatch, groupMonitorHistory, monitorEnrollments, newMonitorBatch } from '@/lib/monitorHistory';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
+import { adminApi } from '@/lib/adminApi';
+import { COMMUNITY_COURSES, communityDestinations, sendCommunityMessages } from '@/lib/communityScope';
 import { resolveStudentIdentity } from '@/lib/studentIdentity';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, WR_CERTIFICATE_LOGO } from '@/lib/brand';
 import { saveBlobWithPicker, shareBlob } from '@/lib/fileExport';
@@ -37,97 +43,108 @@ export default function Monitores() {
   const certRef = useRef(null);
   const { getDisplayName } = useDisplayNameResolver();
 
-  // Current course for filtering based on route (/adm/sex => SEX- / sexologia)
-  const { emails: courseEmails, course: routeCourse } = useCourseFilteredEmails();
-  const activeCourse = routeCourse || session?.course || 'tcc';
+  const activeCourse = session?.course || 'tcc';
+  const { data: rankingPodcasts = [], isLoading: podcastsLoading, error: podcastsError } = useRankingPodcasts(isTeacher ? null : activeCourse);
 
-  const { data: accessCodes = [] } = useQuery({
+  const { data: accessCodes = [], isLoading: codesLoading, error: codesError } = useQuery({
     queryKey: ['access-codes'],
     queryFn: () => base44.entities.AccessCode.list('-created_date', 2000),
   });
 
-  const { data: profiles = [] } = useQuery({
+  const { data: profiles = [], isLoading: profilesLoading, error: profilesError } = useQuery({
     queryKey: ['monitors-profiles'],
     queryFn: () => base44.entities.StudentProfile.list('-updated_date', 5000),
   });
 
-  const { data: lessons = [] } = useQuery({
-    queryKey: ['monitors-lessons', activeCourse],
-    queryFn: () => base44.entities.RecordedLesson.filter({ course: activeCourse }, 'order', 300),
+  const { data: lessons = [], isLoading: lessonsLoading, error: lessonsError } = useQuery({
+    queryKey: ['monitors-lessons', isTeacher ? 'geral' : activeCourse],
+    queryFn: () => isTeacher ? base44.entities.RecordedLesson.list('order', 1000)
+      : filterCourseRecords(base44.entities.RecordedLesson, activeCourse, {}, 'order', 300),
   });
-  const { data: lessonProgresses = [] } = useQuery({
+  const { data: lessonProgresses = [], isLoading: progressLoading, error: progressError } = useQuery({
     queryKey: ['monitors-lesson-progress'],
     queryFn: () => base44.entities.LessonProgress.list('-created_date', 3000),
   });
-  const { data: tasks = [] } = useQuery({
-    queryKey: ['monitors-tasks', activeCourse],
-    queryFn: () => base44.entities.Task.filter({ course: activeCourse }, '-created_date', 300),
+  const { data: tasks = [], isLoading: tasksLoading, error: tasksError } = useQuery({
+    queryKey: ['monitors-tasks', isTeacher ? 'geral' : activeCourse],
+    queryFn: () => isTeacher ? base44.entities.Task.list('-created_date', 1000)
+      : filterCourseRecords(base44.entities.Task, activeCourse, {}, '-created_date', 300),
   });
-  const { data: taskSubmissions = [] } = useQuery({
+  const { data: taskSubmissions = [], isLoading: submissionsLoading, error: submissionsError } = useQuery({
     queryKey: ['monitors-task-subs'],
     queryFn: () => base44.entities.TaskSubmission.list('-created_date', 2000),
   });
-  const { data: exams = [] } = useQuery({
-    queryKey: ['monitors-exams', activeCourse],
-    queryFn: () => base44.entities.Exam.filter({ course: activeCourse }, '-created_date', 300),
+  const { data: exams = [], isLoading: examsLoading, error: examsError } = useQuery({
+    queryKey: ['monitors-exams', isTeacher ? 'geral' : activeCourse],
+    queryFn: () => isTeacher ? base44.entities.Exam.list('-created_date', 1000)
+      : filterCourseRecords(base44.entities.Exam, activeCourse, {}, '-created_date', 300),
   });
-  const { data: examSubmissions = [] } = useQuery({
-    queryKey: ['monitors-exam-subs', activeCourse],
-    queryFn: () => base44.entities.ExamSubmission.filter({ course: activeCourse }, '-submitted_at', 2000),
+  const { data: examSubmissions = [], isLoading: examSubsLoading, error: examSubsError } = useQuery({
+    queryKey: ['monitors-exam-subs', isTeacher ? 'geral' : activeCourse, exams.map((exam) => exam.id)],
+    queryFn: () => isTeacher ? base44.entities.ExamSubmission.list('-submitted_at', 2000)
+      : filterByParentIds(base44.entities.ExamSubmission, 'exam_id', exams.map((exam) => exam.id), {}, '-submitted_at', 2000),
+    enabled: isTeacher || exams.length > 0,
   });
-  const { data: forumPosts = [] } = useQuery({
-    queryKey: ['monitors-forum-posts', activeCourse],
-    queryFn: () => base44.entities.ForumPost.filter({ course: activeCourse }, '-created_date', 1500),
+  const { data: forumPosts = [], isLoading: postsLoading, error: postsError } = useQuery({
+    queryKey: ['monitors-forum-posts', isTeacher ? 'geral' : activeCourse],
+    queryFn: () => isTeacher ? base44.entities.ForumPost.list('-created_date', 1500)
+      : filterCourseRecords(base44.entities.ForumPost, activeCourse, {}, '-created_date', 1500),
   });
-  const { data: forumReplies = [] } = useQuery({
+  const { data: forumReplies = [], isLoading: repliesLoading, error: repliesError } = useQuery({
     queryKey: ['monitors-forum-replies'],
     queryFn: () => base44.entities.ForumReply.list('-created_date', 2000),
   });
-  const { data: mentorships = [] } = useQuery({
-    queryKey: ['monitors-mentorships', activeCourse],
-    queryFn: () => base44.entities.Mentorship.filter({ course: activeCourse }, '-date', 500),
+  const { data: mentorships = [], isLoading: mentorshipsLoading, error: mentorshipsError } = useQuery({
+    queryKey: ['monitors-mentorships', isTeacher ? 'geral' : activeCourse],
+    queryFn: () => loadSharedAreaRecords(base44.entities.Mentorship, { course: activeCourse, isAdmin: isTeacher, sort: '-date', limit: 500 }),
   });
-  const { data: therapistPairings = [] } = useQuery({
+  const { data: therapistPairings = [], isLoading: pairingsLoading, error: pairingsError } = useQuery({
     queryKey: ['monitors-pairings'],
     queryFn: () => base44.entities.TherapistPairing.list('-pairing_date', 500),
   });
-  const { data: challengeResponses = [] } = useQuery({
-    queryKey: ['monitors-challenges', activeCourse],
-    queryFn: () => base44.entities.DailyChallengeResponse.filter({ course: activeCourse }, '-date', 3000),
-  });
+  const { dailyChallenges, challengeResponses, isLoading: challengesLoading, error: challengesError } = useRankingChallenges(isTeacher ? null : activeCourse);
 
 
 
 
-  const { data: monitorHistory = [] } = useQuery({
-    queryKey: ['monitor-history'],
-    queryFn: () => base44.entities.MonitorHistory.list('-period_start', 100),
+  const { data: monitorHistory = [], isLoading: historyLoading, error: historyError } = useQuery({
+    queryKey: ['monitor-history', isTeacher ? 'geral' : activeCourse],
+    queryFn: async () => {
+      const courses = isTeacher ? COMMUNITY_COURSES.map(({ id }) => id) : [activeCourse];
+      const groups = await Promise.all(courses.map((course) => filterCourseRecords(base44.entities.MonitorHistory, course, {}, '-period_start', 100)));
+      return groups.flat();
+    },
   });
 
 
   const { data: monitorChat = [] } = useQuery({
-    queryKey: ['monitor-chat', activeCourse],
-    queryFn: () => base44.entities.ChatMessage.filter({ session_id: `monitor-room-${activeCourse}` }, '-created_date', 200),
+    queryKey: ['monitor-chat', isTeacher ? 'geral' : activeCourse],
+    queryFn: async () => {
+      const courses = isTeacher ? COMMUNITY_COURSES.map(({ id }) => id) : [activeCourse];
+      const groups = await Promise.all(courses.map((course) => base44.entities.ChatMessage.filter({ session_id: `monitor-room-${course}` }, '-created_date', 200)));
+      return groups.flat().sort((a, b) => String(b.created_date || '').localeCompare(String(a.created_date || '')));
+    },
     refetchInterval: 5000,
   });
 
   const [chatMessage, setChatMessage] = useState('');
+  const [chatDestination, setChatDestination] = useState('all');
 
-  // Monitores são definidos e reiniciados manualmente pelo administrador,
-  // sem nenhum ciclo automático baseado em tempo. O "período atual" é sempre
-  // o lote mais recente definido para esta turma.
-  const courseHistory = monitorHistory.filter(
-    m => m.course === activeCourse || (!m.course && activeCourse === 'tcc')
-  );
-  const latestPeriodStart = courseHistory.reduce(
-    (max, m) => (!max || m.period_start > max ? m.period_start : max),
-    null
-  );
-  const currentMonitors = latestPeriodStart
-    ? courseHistory.filter(m => m.period_start === latestPeriodStart)
-    : [];
-  const periodStart = latestPeriodStart || format(new Date(), 'yyyy-MM-dd');
-  const periodEnd = currentMonitors[0]?.period_end || periodStart;
+  // Não definir monitores com um ranking incompleto nem tratar uma falha ao
+  // carregar o histórico como se não existisse lote anterior.
+  const selectionLoading = [podcastsLoading, codesLoading, profilesLoading, lessonsLoading, progressLoading, tasksLoading,
+    submissionsLoading, examsLoading, examSubsLoading, postsLoading, repliesLoading, mentorshipsLoading, pairingsLoading,
+    challengesLoading, historyLoading].some(Boolean);
+  const selectionError = [podcastsError, codesError, profilesError, lessonsError, progressError, tasksError,
+    submissionsError, examsError, examSubsError, postsError, repliesError, mentorshipsError, pairingsError,
+    challengesError, historyError].some(Boolean);
+
+  // O ADM vê o último lote de cada turma; os alunos mantêm sua turma original.
+  const courseHistory = monitorHistory;
+  const currentMonitors = currentMonitorBatch(courseHistory, isTeacher ? null : activeCourse);
+  const currentIds = new Set(currentMonitors.map((item) => item.id));
+  const historyGroups = groupMonitorHistory(courseHistory);
+  const periodStart = currentMonitors[0]?.period_start || format(new Date(), 'yyyy-MM-dd');
 
   const ranking = useMemo(
     () =>
@@ -136,6 +153,7 @@ export default function Monitores() {
         profiles,
         {
           lessons,
+          podcasts: rankingPodcasts,
           lessonProgresses,
           tasks,
           taskSubmissions,
@@ -146,13 +164,15 @@ export default function Monitores() {
           mentorships,
           therapistPairings,
           challengeResponses,
+          dailyChallenges,
         },
-        { course: activeCourse }
+        { course: isTeacher ? null : activeCourse }
       ),
     [
       accessCodes,
       profiles,
       lessons,
+      rankingPodcasts,
       lessonProgresses,
       tasks,
       taskSubmissions,
@@ -163,10 +183,13 @@ export default function Monitores() {
       mentorships,
       therapistPairings,
       challengeResponses,
+      dailyChallenges,
+      isTeacher,
       activeCourse,
     ]
   );
   const topMonitors = ranking.slice(0, 3);
+  const rankingAmbiguous = ranking.some((entry) => entry.manualParticipationsAmbiguous);
 
   const currentMonitorEmails = new Set(currentMonitors.map(m => m.student_email));
   const canUseMonitorChat = isTeacher || currentMonitorEmails.has(session?.email);
@@ -181,53 +204,60 @@ export default function Monitores() {
   const getCodeByEmail = (email) => accessCodes.find(c => c.student_email === email);
 
   const handleDefineMonitors = async (forceReset = false) => {
-    if (currentMonitors.length > 0 && !forceReset) {
-      toast.info('Monitores deste período já foram definidos. Use "Resetar" para redefinir.');
+    if (defining || selectionLoading || selectionError || rankingAmbiguous) return;
+    if (topMonitors.length === 0) {
+      toast.error('Nenhum aluno encontrado no ranking.');
       return;
     }
-    if (topMonitors.length === 0) {
-      toast.error('Nenhum aluno encontrado nesta turma.');
+    const enrollments = monitorEnrollments(topMonitors, accessCodes);
+    const foundEmails = new Set(enrollments.map(({ entry }) => String(entry.email).trim().toLowerCase()));
+    if (topMonitors.some(({ email }) => !foundEmails.has(String(email || '').trim().toLowerCase()))) {
+      toast.error('Não foi encontrada matrícula ativa para todos os selecionados.');
       return;
+    }
+    const affectedCourses = new Set(enrollments.map(({ course }) => course));
+    if (!forceReset) {
+      const hasExisting = currentMonitors.some((item) => affectedCourses.has(item.course || 'tcc'));
+      const message = hasExisting
+        ? 'Já existem monitores em uma das turmas selecionadas. Registrar um novo lote sem apagar o histórico?'
+        : 'Registrar os primeiros colocados como monitores nas turmas das suas matrículas ativas?';
+      if (!window.confirm(message)) return;
     }
     setDefining(true);
     try {
-      // Delete existing if resetting
-      if (forceReset && currentMonitors.length > 0) {
-        for (const m of currentMonitors) {
-          await base44.entities.MonitorHistory.delete(m.id);
-        }
-      }
-      // Data em que o administrador definiu manualmente os monitores (sem ciclo automático)
+      // Um novo lote substitui a seleção anterior apenas nas turmas presentes,
+      // preservando todos os registros e certificados anteriores.
+      const batch = newMonitorBatch();
       const newPeriodStart = format(new Date(), 'yyyy-MM-dd');
       const newPeriodEnd = format(addDays(new Date(), 6), 'yyyy-MM-dd');
-      for (let i = 0; i < topMonitors.length; i++) {
-        const r = topMonitors[i];
-        const code = accessCodes.find(c => c.student_email === r.email);
-        const profile = profiles.find(p => p.student_email === r.email);
-        await base44.entities.MonitorHistory.create({
-          student_email: r.email,
+      for (const { entry, code, course, rankPosition } of enrollments) {
+        const profile = profiles.find(p => String(p.student_email || '').trim().toLowerCase() === String(entry.email || '').trim().toLowerCase());
+        await adminApi.create('MonitorHistory', {
+          student_email: entry.email,
           student_name: resolveStudentIdentity(code, profile).name,
           period_start: newPeriodStart,
           period_end: newPeriodEnd,
-          rank_position: i + 1,
-          course: activeCourse,
+          rank_position: rankPosition,
+          course,
+          ...batch,
         });
       }
-      await queryClient.invalidateQueries({ queryKey: ['monitor-history'] });
-      toast.success(`✅ Monitores da turma ${activeCourse.toUpperCase()} definidos!`);
+      toast.success('✅ Novo lote de monitores registrado!');
     } catch (e) {
-      toast.error('Erro: ' + (e?.message || 'tente novamente'));
+      toast.error(`Não foi possível concluir o lote. Confira o histórico antes de tentar novamente: ${e?.message || 'tente novamente.'}`);
     } finally {
+      await queryClient.invalidateQueries({ queryKey: ['monitor-history'] });
       setDefining(false);
     }
   };
 
   const handleReset = async () => {
+    if (defining || selectionLoading || selectionError || rankingAmbiguous) return;
     if (currentMonitors.length === 0) {
       await handleDefineMonitors(false);
       return;
     }
-    await handleDefineMonitors(true);
+    if (window.confirm('Definir novo lote para as turmas dos selecionados? Outras turmas, históricos e certificados serão preservados.')) await handleDefineMonitors(true);
   };
 
   const getStudentInfo = (email) => {
@@ -285,29 +315,35 @@ export default function Monitores() {
   };
 
   const handleDeleteHistory = async (id) => {
-    if (!isTeacher) return;
-    await base44.entities.MonitorHistory.delete(id);
-    await queryClient.invalidateQueries({ queryKey: ['monitor-history'] });
-    toast.success('Entrada do histórico removida.');
+    if (!isTeacher || !window.confirm('Excluir este registro? O certificado associado a ele deixará de funcionar.')) return;
+    try {
+      await adminApi.delete('MonitorHistory', id);
+      await queryClient.invalidateQueries({ queryKey: ['monitor-history'] });
+      toast.success('Entrada do histórico removida.');
+    } catch (error) {
+      toast.error(error?.message || 'Não foi possível excluir o registro.');
+    }
   };
 
   const handleSendChat = async () => {
     if (!chatMessage.trim()) return;
     try {
-      await base44.entities.ChatMessage.create({
-        session_id: `monitor-room-${activeCourse}`,
+      const destinations = isTeacher ? communityDestinations(chatDestination, activeCourse) : [activeCourse];
+      await sendCommunityMessages(destinations, (course) => base44.entities.ChatMessage.create({
+        session_id: `monitor-room-${course}`,
         author_name: session?.full_name || session?.name || session?.email || 'Monitor',
         author_email: session?.email || '',
         content: chatMessage.trim(),
-      });
+      }));
       setChatMessage('');
-      await queryClient.invalidateQueries({ queryKey: ['monitor-chat', activeCourse] });
     } catch (e) {
-      toast.error('Falha ao enviar mensagem no chat.');
+      toast.error(e?.message || 'Falha ao enviar mensagem no chat.');
+    } finally {
+      await queryClient.invalidateQueries({ queryKey: ['monitor-chat'] });
     }
   };
 
-  const courseLabel = { tcc: 'TC', psicanalise: 'Psicanálise', sexologia: 'Sexologia' }[activeCourse] || activeCourse;
+  const courseLabel = isTeacher ? 'geral' : (COMMUNITY_COURSES.find((course) => course.id === activeCourse)?.title || activeCourse);
 
   return (
     <div className="app-page app-page--narrow space-y-5 animate-fade-in-up">
@@ -317,26 +353,30 @@ export default function Monitores() {
             <Crown size={22} className="text-yellow-500" /> Monitores do Período
           </h2>
           <p className="text-sm text-muted-foreground mt-0.5">
-            Turma {courseLabel} · {currentMonitors.length > 0
-              ? `Definidos manualmente em ${format(new Date(periodStart + 'T00:00:00'), 'dd/MM/yyyy', { locale: ptBR })}`
+            {isTeacher ? 'Último lote de cada curso' : `Turma ${courseLabel}`} · {currentMonitors.length > 0
+              ? (isTeacher ? `${currentMonitors.length} monitores atuais` : `Definidos manualmente em ${format(new Date(periodStart + 'T00:00:00'), 'dd/MM/yyyy', { locale: ptBR })}`)
               : 'Nenhum monitor definido ainda'}
           </p>
         </div>
         {isTeacher && (
           <div className="flex gap-2 flex-wrap">
             {currentMonitors.length > 0 && (
-              <Button variant="outline" onClick={handleReset} disabled={defining} className="gap-2">
+              <Button variant="outline" onClick={handleReset} disabled={defining || selectionLoading || selectionError || rankingAmbiguous} className="gap-2">
                 <RotateCcw size={14} className={defining ? 'animate-spin' : ''} />
-                Resetar e Redefinir
+                Definir novo lote
               </Button>
             )}
-            <Button onClick={() => handleDefineMonitors(false)} disabled={defining} className="gap-2">
+            <Button onClick={() => handleDefineMonitors(false)} disabled={defining || selectionLoading || selectionError || rankingAmbiguous} className="gap-2">
               <UserPlus size={15} className={defining ? 'animate-pulse' : ''} />
-              {defining ? 'Definindo...' : currentMonitors.length > 0 ? 'Já Definido' : 'Definir Monitores'}
+              {defining ? 'Definindo...' : 'Definir Monitores'}
             </Button>
           </div>
         )}
       </div>
+
+      {isTeacher && selectionLoading && <p role="status" className="text-sm text-muted-foreground">Carregando ranking e histórico de monitores...</p>}
+      {isTeacher && selectionError && <p role="alert" className="text-sm text-destructive">Não foi possível carregar todos os dados para definir os monitores. <button type="button" className="underline" onClick={() => queryClient.invalidateQueries()}>Tentar novamente</button></p>}
+      {isTeacher && rankingAmbiguous && <p role="alert" className="text-sm text-destructive">Há ajustes manuais conflitantes ou sem atribuição segura ao ranking geral. Revise os perfis antes de definir monitores.</p>}
 
       {/* Critérios */}
       {isTeacher && (
@@ -350,7 +390,7 @@ export default function Monitores() {
       )}
 
       {/* Monitores atuais */}
-      {currentMonitors.length === 0 ? (
+      {historyLoading ? <p role="status" className="text-sm text-muted-foreground">Carregando monitores...</p> : historyError ? <p role="alert" className="text-sm text-destructive">Não foi possível carregar o histórico de monitores.</p> : currentMonitors.length === 0 ? (
         <div className="bg-card rounded-2xl border border-border p-10 text-center">
           <Crown size={40} className="mx-auto mb-3 text-yellow-400 opacity-40" />
           <p className="font-semibold text-muted-foreground">Nenhum monitor definido no momento</p>
@@ -360,7 +400,7 @@ export default function Monitores() {
         </div>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          {currentMonitors.sort((a, b) => a.rank_position - b.rank_position).map(m => {
+          {[...currentMonitors].sort((a, b) => a.rank_position - b.rank_position).map(m => {
             const info = getStudentInfo(m.student_email);
             const isMe = m.student_email === session?.email;
             return (
@@ -374,6 +414,7 @@ export default function Monitores() {
                 )}
                 <div>
                   <p className="font-bold text-sm text-foreground">{info.name}</p>
+                  {isTeacher && <p className="text-xs text-muted-foreground mb-1">{COMMUNITY_COURSES.find((course) => course.id === (m.course || 'tcc'))?.title || m.course}</p>}
                   <MonitorBadge rank={m.rank_position} />
                   <p className="text-xs text-muted-foreground mt-1.5 flex items-center justify-center gap-1">
                     <Activity size={11} className="text-primary" />
@@ -398,24 +439,24 @@ export default function Monitores() {
             <Calendar size={15} className="text-primary" /> Histórico de Monitores — Turma {courseLabel}
           </h3>
           <div className="space-y-2">
-            {[...new Set(courseHistory.map(m => m.period_start))].sort((a, b) => b.localeCompare(a)).map(period => {
-              const group = courseHistory.filter(m => m.period_start === period).sort((a, b) => a.rank_position - b.rank_position);
-              const isCurrent = period === periodStart;
+            {historyGroups.map(({ key, course, date, records }) => {
+              const isCurrent = records.some((record) => currentIds.has(record.id));
               return (
-                <div key={period} className={`rounded-xl p-3 ${isCurrent ? 'bg-primary/5 border border-primary/20' : 'bg-secondary/40'}`}>
+                <div key={key} className={`rounded-xl p-3 ${isCurrent ? 'bg-primary/5 border border-primary/20' : 'bg-secondary/40'}`}>
                   <p className="text-xs font-bold text-muted-foreground mb-2 flex items-center gap-2">
                     {isCurrent && <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />}
-                    Período: {format(new Date(period + 'T00:00:00'), 'dd/MM/yyyy')}
+                    Período: {format(new Date(date + 'T00:00:00'), 'dd/MM/yyyy')}
+                    {isTeacher && ` · ${COMMUNITY_COURSES.find((item) => item.id === course)?.title || course}`}
                     {isCurrent && <span className="text-green-600 font-bold">· Atual</span>}
                   </p>
                   <div className="flex flex-wrap gap-2">
-                    {group.map(m => (
+                    {[...records].sort((a, b) => a.rank_position - b.rank_position).map(m => (
                       <div key={m.id} className="flex items-center gap-1.5 bg-card px-2.5 py-1.5 rounded-lg border border-border text-xs">
                         <Crown size={10} className="text-yellow-500" />
                         <span className="font-semibold">{getDisplayName(m.student_email) || m.student_name}</span>
                         <span className="text-muted-foreground">#{m.rank_position}</span>
                         {isTeacher && (
-                          <button onClick={() => handleDeleteHistory(m.id)} className="text-red-500 hover:text-red-700">
+                          <button aria-label="Excluir registro de monitoria" onClick={() => handleDeleteHistory(m.id)} className="text-red-500 hover:text-red-700">
                             <Trash2 size={12} />
                           </button>
                         )}
@@ -435,8 +476,9 @@ export default function Monitores() {
           <div className="space-y-2">
             {weeklyReport.length === 0 && <p className="text-xs text-muted-foreground">Sem monitores ativos no momento.</p>}
             {weeklyReport.map(item => (
-              <div key={item.student_email} className="rounded-xl border border-border p-3 bg-secondary/20">
+              <div key={item.id} className="rounded-xl border border-border p-3 bg-secondary/20">
                 <p className="text-sm font-semibold">{getDisplayName(item.student_email) || item.student_name}</p>
+                {isTeacher && <p className="text-xs text-muted-foreground">{COMMUNITY_COURSES.find((course) => course.id === (item.course || 'tcc'))?.title || item.course}</p>}
                 <p className="text-xs text-muted-foreground">Total de atividades realizadas: {item.interactions}</p>
               </div>
             ))}
@@ -448,9 +490,16 @@ export default function Monitores() {
         <div className="bg-card rounded-2xl border border-border p-5">
           <h3 className="font-bold text-sm flex items-center gap-2 mb-3"><MessageCircle size={14} className="text-primary" /> Chat de Monitores (tempo real)</h3>
           <p className="text-xs text-muted-foreground mb-3">Canal privado para troca de boas práticas entre monitores.</p>
+          {isTeacher && <label className="mb-3 flex items-center gap-2 text-xs text-muted-foreground">Enviar para:
+            <select aria-label="Destino da mensagem de monitoria" className="rounded-md border border-border bg-background px-2 py-1 text-foreground" value={chatDestination} onChange={(event) => setChatDestination(event.target.value)}>
+              <option value="all">Todos os cursos</option>
+              {COMMUNITY_COURSES.map((course) => <option key={course.id} value={course.id}>{course.title}</option>)}
+            </select>
+          </label>}
           <div className="max-h-56 overflow-y-auto space-y-2 border rounded-xl p-3 bg-secondary/10">
             {[...monitorChat].reverse().map(msg => (
               <div key={msg.id} className="text-xs">
+                {isTeacher && <span className="text-muted-foreground">[{COMMUNITY_COURSES.find((course) => msg.session_id === `monitor-room-${course.id}`)?.title || 'Turma'}] </span>}
                 <span className="font-semibold text-foreground">{getDisplayName(msg.author_email) || msg.author_name || msg.author_email}: </span>
                 <span className="text-muted-foreground">{msg.content}</span>
               </div>

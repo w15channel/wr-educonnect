@@ -1,19 +1,15 @@
 /**
- * adminApi — wrapper para operações CRUD que requerem autenticação.
- * Usa a função backend `adminSave` com asServiceRole para contornar o RLS
- * que exige autenticação nativa do Base44 (incompatível com o auth customizado do app).
- *
- * Níveis de permissão:
- *   • admin   — controle irrestrito (criar, atualizar, excluir, listar)
- *   • teacher — leitura + criar/atualizar conteúdo (sem excluir)
- *   • student — sem acesso (usa entidades públicas do SDK)
+ * adminApi — wrapper de operações privilegiadas. A sessão local só orienta a
+ * interface: `adminSave` exige administrador autenticado no Base44 e ignora
+ * o e-mail declarado como prova. Professores por código precisam de um fluxo
+ * de autorização próprio; até lá estas chamadas recebem 403.
  */
 import { base44 } from '@/api/base44Client';
 import { getSession } from '@/lib/customAuth';
 
 /**
- * Retorna o email do operador autenticado (admin OU teacher).
- * Usado para operações de criação e atualização.
+ * Retorna o e-mail da sessão apresentada na interface (admin OU teacher).
+ * Não comprova autorização: o backend verifica a identidade nativa.
  */
 function getOperatorEmail() {
   const session = getSession();
@@ -24,8 +20,8 @@ function getOperatorEmail() {
 }
 
 /**
- * Retorna o email do admin autenticado.
- * Usado para operações destrutivas (excluir) — restritas a admin.
+ * Exige uma sessão local de admin para oferecer exclusão na interface.
+ * A decisão de autorização continua sendo do backend.
  */
 function getAdminEmail() {
   const session = getSession();
@@ -65,8 +61,14 @@ export const adminApi = {
   create: (entity, data) => adminSave({ action: 'create', entity, data }),
   update: (entity, id, data) => adminSave({ action: 'update', entity, id, data }),
   delete: (entity, id) => adminSave({ action: 'delete', entity, id }),
-  list: (entity, { filter, sort_by, limit } = {}) =>
+  list: (entity, /** @type {{ filter?: object, sort_by?: string, limit?: number }} */ { filter, sort_by, limit } = {}) =>
     adminSave({ action: 'list', entity, filter, sort_by, limit }).then(r => (r && Array.isArray(r.records)) ? r.records : []),
+  // Para operações de revisão que não podem confundir resposta inválida com lista vazia.
+  listStrict: (entity, /** @type {{ filter?: object, sort_by?: string, limit?: number }} */ { filter, sort_by, limit } = {}) =>
+    adminSave({ action: 'list', entity, filter, sort_by, limit }).then((response) => {
+      if (!Array.isArray(response.records)) throw new Error('Resposta inválida: a lista de registros não foi retornada.');
+      return response.records;
+    }),
 
   // ── BookChapter helpers ──────────────────────────────────────────────
   // Atalhos para a entidade BookChapter usados pela apostila.

@@ -2,8 +2,7 @@ import React, { useState } from 'react';
 import { useOutletContext, useNavigate } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
-import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
-import { DollarSign, Plus, CheckCircle, XCircle, AlertCircle, Trash2, CreditCard, Users, ChevronDown, ChevronUp, Gem, FileDown, RotateCcw, ArrowUpDown } from 'lucide-react';
+import { DollarSign, Plus, CheckCircle, XCircle, AlertCircle, Trash2, CreditCard, Users, ChevronDown, ChevronUp, Gem, FileDown, ArrowUpDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
@@ -27,7 +26,6 @@ export default function Tuitions() {
   const navigate = useNavigate();
   const isAdmin = session?.role === 'admin';
   const queryClient = useQueryClient();
-  const { emails: courseEmails, course: routeCourse, codePrefix } = useCourseFilteredEmails();
   const [showForm, setShowForm] = useState(false);
   const [showBulk, setShowBulk] = useState(false);
   const [form, setForm] = useState({ student_email: '', student_name: '', month_ref: '', amount: '', due_date: '', status: 'pending', notes: '' });
@@ -42,7 +40,7 @@ export default function Tuitions() {
   const [awardTuition, setAwardTuition] = useState(null);
 
   const { data: tuitions = [], isLoading } = useQuery({
-    queryKey: ['tuitions'],
+    queryKey: ['tuitions', isAdmin ? 'admin' : session?.email],
     queryFn: () => isAdmin
       ? base44.entities.Tuition.list('-month_ref', 500)
       : base44.entities.Tuition.filter({ student_email: session?.email }, '-month_ref', 50),
@@ -55,11 +53,9 @@ export default function Tuitions() {
     enabled: isAdmin,
   });
 
-  // Todos os alunos ativos da turma atual: /sex/ exibe apenas códigos SEX-
+  // A administração financeira é comum a todos os cursos.
   const allStudents = codes
     .filter(c => c.is_active !== false)
-    .filter(c => codePrefix ? (c.code || '').startsWith(codePrefix) : true)
-    .filter(c => courseEmails ? courseEmails.has(c.student_email || '') || !c.student_email : true)
     .map(c => ({
       key: c.student_email || c.code,
       email: c.student_email || '',
@@ -68,8 +64,7 @@ export default function Tuitions() {
     }))
     .filter((s, i, arr) => arr.findIndex(x => x.key === s.key) === i); // dedup
 
-  const allowedStudentKeys = new Set(allStudents.flatMap(s => [s.key, s.email]).filter(Boolean));
-  const visibleTuitions = isAdmin ? tuitions.filter(t => allowedStudentKeys.has(t.student_email)) : tuitions;
+  const visibleTuitions = tuitions;
 
   const createMutation = useMutation({
     mutationFn: (data) => base44.entities.Tuition.create(data),
@@ -107,7 +102,7 @@ export default function Tuitions() {
 
   const shareMutation = useMutation({
     mutationFn: (tuition) => base44.functions.invoke('manageOvercomingWall', {
-      action: 'adminGrantContributionAward', tuition_id: tuition.id, admin_email: session?.email, course: routeCourse || session?.course || 'tcc',
+      action: 'adminGrantContributionAward', tuition_id: tuition.id, admin_email: session?.email,
     }),
     onSuccess: (response) => {
       queryClient.invalidateQueries({ queryKey: ['tuitions'] });
@@ -118,17 +113,6 @@ export default function Tuitions() {
       toast.success(response.data?.duplicate ? 'Este Diamante já havia sido atribuído.' : 'Diamante atribuído individualmente!');
     },
     onError: (error) => toast.error(error?.message || 'Não foi possível conceder o diamante.'),
-  });
-
-  const resetAwardsMutation = useMutation({
-    mutationFn: () => base44.functions.invoke('manageOvercomingWall', { action: 'adminResetContributionAwards', admin_email: session?.email }),
-    onSuccess: (response) => {
-      queryClient.invalidateQueries({ queryKey: ['tuitions'] });
-      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-achievements'] });
-      queryClient.invalidateQueries({ queryKey: ['class-contribution-awards'] });
-      toast.success(`${response.data?.removedDiamonds || 0} diamante(s) e ${response.data?.removedMessages || 0} mensagem(ns) removidos.`);
-    },
-    onError: (error) => toast.error(error?.message || 'Não foi possível remover os diamantes.'),
   });
 
   const [defaultTemplateUrl, setDefaultTemplateUrl] = useState(null);
@@ -454,21 +438,6 @@ export default function Tuitions() {
               </div>
             );
           })}
-        </div>
-      )}
-
-      {/* Zona de ação destrutiva — separada visualmente das ações principais
-          (checklist mobile do repositório: ações destrutivas com cor/borda próprias) */}
-      {isAdmin && (
-        <div className="flex justify-end pt-1">
-          <Button
-            variant="outline"
-            className="gap-2 h-10 sm:h-9 text-sm border-destructive/30 text-destructive hover:bg-destructive/10 hover:text-destructive"
-            onClick={() => window.confirm('Remover TODOS os Diamantes da Contribuição, mensagens e reações relacionadas? Esta ação não pode ser desfeita.') && resetAwardsMutation.mutate()}
-            disabled={resetAwardsMutation.isPending}
-          >
-            <RotateCcw size={15} /> {resetAwardsMutation.isPending ? 'Removendo...' : 'Remover todos os diamantes'}
-          </Button>
         </div>
       )}
 

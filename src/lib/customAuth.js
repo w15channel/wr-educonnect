@@ -51,15 +51,6 @@ export function isStudentSession() {
   return s?.role === 'student';
 }
 
-// Simple reversible hash (not for real security, just obfuscation)
-export function hashPassword(password) {
-  return btoa(unescape(encodeURIComponent(password + '_educonnect')));
-}
-
-export function verifyPassword(password, hash) {
-  return hashPassword(password) === hash;
-}
-
 // Returns current timestamp in ISO format adjusted to GMT-3 (Brasília)
 export function nowBRT() {
   const now = new Date();
@@ -68,10 +59,10 @@ export function nowBRT() {
   return brt.toISOString().replace('Z', '-03:00');
 }
 
-// Generate a random access code with course prefix: EDU/SEX/PSI-XXXX-XXXX (EDU remains the legacy prefix for TC)
+// Prefixos por curso; EDU mantém a compatibilidade dos códigos de TC.
 export function generateCode(course = 'tcc') {
   const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
   const seg = (n) => Array.from({ length: n }, () => chars[Math.floor(Math.random() * chars.length)]).join('');
-  const prefix = course === 'psicanalise' ? 'PSI' : course === 'sexologia' ? 'SEX' : 'EDU';
+  const prefix = { psicanalise: 'PSI', sexologia: 'SEX', 'aconselhamento-familiar': 'FAM' }[course] || 'EDU';
   return `${prefix}-${seg(4)}-${seg(4)}`;
 }

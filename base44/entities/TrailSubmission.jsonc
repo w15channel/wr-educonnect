@@ -19,7 +19,8 @@
       "enum": [
         "tcc",
         "psicanalise",
-        "sexologia"
+        "sexologia",
+        "aconselhamento-familiar"
       ],
       "default": "tcc"
     },

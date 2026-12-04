@@ -3,6 +3,7 @@ import { useOutletContext } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
+import { filterCourseRecords } from '@/lib/courseScope';
 import useModuleReleaseSchedule from '@/hooks/useModuleReleaseSchedule';
 import { CalendarDays, Plus, Trash2, ChevronLeft, ChevronRight, Clock } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -45,8 +46,10 @@ export default function Calendar() {
   const activeCourse = routeCourse || userCourse || 'tcc';
 
   const { data: tasks = [] } = useQuery({
+    // Eventos do calendário são gerais; os prazos embutidos ainda são
+    // conteúdo de tarefas e pertencem exclusivamente ao curso acessado.
     queryKey: ['tasks-calendar', activeCourse],
-    queryFn: () => base44.entities.Task.filter({ course: activeCourse }, '-created_date', 200),
+    queryFn: () => filterCourseRecords(base44.entities.Task, activeCourse, {}, '-created_date', 200),
   });
 
   const createMutation = useMutation({

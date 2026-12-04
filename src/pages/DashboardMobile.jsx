@@ -12,12 +12,17 @@ import React, { useState, useMemo } from 'react';
 import { useOutletContext, useNavigate, useLocation } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
+import { loadVisibleAnnouncements } from '@/lib/announcementVisibility';
 import {
   FileText, Users, Trophy, Activity, Bell, BookOpen, TrendingUp, RefreshCw
 } from 'lucide-react';
 import { format } from 'date-fns';
 import { ptBR } from 'date-fns/locale';
 import { buildParticipationRanking } from '@/lib/participationUtils';
+import useRankingPodcasts from '@/hooks/useRankingPodcasts';
+import useRankingChallenges from '@/hooks/useRankingChallenges';
+import { loadSharedAreaRecords } from '@/lib/sharedAreaRecords';
 import { getAvatarPrefixedName, getInitials, buildProfileMap } from '@/lib/avatarUtils';
 import { toast } from 'sonner';
 import useApostilaModuleUnlocks from '@/hooks/useApostilaModuleUnlocks';
@@ -40,6 +45,7 @@ export default function DashboardMobile() {
   const scoped = (p) => prefix + p;
   const isTeacher = session?.role === 'admin';
   const userCourse = session?.course;
+  const { data: rankingPodcasts = [] } = useRankingPodcasts(isTeacher ? null : userCourse || 'tcc');
   const [refreshing, setRefreshing] = useState(false);
 
   const firstName = (session?.name || 'Usuário').split(' ')[0];
@@ -47,14 +53,13 @@ export default function DashboardMobile() {
   const greeting = hour < 12 ? 'Bom dia' : hour < 18 ? 'Boa tarde' : 'Boa noite';
 
   const { data: tasks = [] } = useQuery({
-    queryKey: ['tasks', userCourse],
-    queryFn: () => userCourse
-      ? base44.entities.Task.filter({ course: userCourse }, '-created_date', 200)
-      : base44.entities.Task.list('-created_date', 200),
+    queryKey: ['mobile-current-tasks', userCourse || 'tcc'],
+    queryFn: () => filterCourseRecords(base44.entities.Task, userCourse || 'tcc', {}, '-created_date', 300),
+    enabled: !isTeacher,
   });
 
   const { data: submissions = [] } = useQuery({
-    queryKey: ['submissions'],
+    queryKey: ['mobile-submissions', isTeacher ? 'admin' : session?.email || session?.code],
     queryFn: () => base44.entities.TaskSubmission.filter(
       isTeacher ? {} : { student_email: session?.email || '' },
       '-created_date',
@@ -71,44 +76,47 @@ export default function DashboardMobile() {
     queryKey: ['mobile-all-lesson-progress'],
     queryFn: () => base44.entities.LessonProgress.list('-created_date', 3000),
   });
+  const { data: rankingLessons = [] } = useQuery({
+    queryKey: ['mobile-ranking-lessons', 'geral'],
+    queryFn: () => base44.entities.RecordedLesson.list('order', 1000),
+    enabled: isTeacher,
+  });
+  const { data: rankingTasks = [] } = useQuery({
+    queryKey: ['mobile-ranking-tasks', 'geral'],
+    queryFn: () => base44.entities.Task.list('-created_date', 1000),
+    enabled: isTeacher,
+  });
   const { data: allExams = [] } = useQuery({
-    queryKey: ['mobile-all-exams', userCourse],
-    queryFn: () => userCourse
-      ? base44.entities.Exam.filter({ course: userCourse }, '-created_date', 300)
-      : base44.entities.Exam.list('-created_date', 300),
+    queryKey: ['mobile-all-exams', isTeacher ? 'geral' : userCourse || 'all'],
+    queryFn: () => isTeacher
+      ? base44.entities.Exam.list('-created_date', 1000)
+      : filterCourseRecords(base44.entities.Exam, userCourse || 'tcc', {}, '-created_date', 300),
   });
   const { data: allExamSubmissions = [] } = useQuery({
-    queryKey: ['mobile-all-exam-subs', userCourse],
-    queryFn: () => userCourse
-      ? base44.entities.ExamSubmission.filter({ course: userCourse }, '-submitted_at', 2000)
-      : base44.entities.ExamSubmission.list('-submitted_at', 2000),
+    queryKey: ['mobile-all-exam-subs', isTeacher ? 'geral' : userCourse || 'tcc', allExams.map((exam) => exam.id)],
+    queryFn: () => isTeacher ? base44.entities.ExamSubmission.list('-submitted_at', 2000)
+      : filterByParentIds(base44.entities.ExamSubmission, 'exam_id', allExams.map((exam) => exam.id), {}, '-submitted_at', 2000),
+    enabled: isTeacher || allExams.length > 0,
   });
   const { data: allForumPosts = [] } = useQuery({
-    queryKey: ['mobile-all-forum-posts', userCourse],
-    queryFn: () => userCourse
-      ? base44.entities.ForumPost.filter({ course: userCourse }, '-created_date', 1500)
-      : base44.entities.ForumPost.list('-created_date', 1500),
+    queryKey: ['mobile-all-forum-posts', isTeacher ? 'geral' : userCourse || 'all'],
+    queryFn: () => isTeacher
+      ? base44.entities.ForumPost.list('-created_date', 1500)
+      : filterCourseRecords(base44.entities.ForumPost, userCourse || 'tcc', {}, '-created_date', 1500),
   });
   const { data: allForumReplies = [] } = useQuery({
     queryKey: ['mobile-all-forum-replies'],
     queryFn: () => base44.entities.ForumReply.list('-created_date', 2000),
   });
   const { data: allMentorships = [] } = useQuery({
-    queryKey: ['mobile-all-mentorships', userCourse],
-    queryFn: () => userCourse
-      ? base44.entities.Mentorship.filter({ course: userCourse }, '-date', 500)
-      : base44.entities.Mentorship.list('-date', 500),
+    queryKey: ['mobile-all-mentorships', isTeacher ? 'geral' : userCourse || 'all'],
+    queryFn: () => loadSharedAreaRecords(base44.entities.Mentorship, { course: userCourse || 'tcc', isAdmin: isTeacher, sort: '-date', limit: 500 }),
   });
   const { data: allPairings = [] } = useQuery({
     queryKey: ['mobile-all-pairings'],
     queryFn: () => base44.entities.TherapistPairing.list('-pairing_date', 500),
   });
-  const { data: allChallenges = [] } = useQuery({
-    queryKey: ['mobile-all-challenges', userCourse],
-    queryFn: () => userCourse
-      ? base44.entities.DailyChallengeResponse.filter({ course: userCourse }, '-date', 3000)
-      : base44.entities.DailyChallengeResponse.list('-date', 3000),
-  });
+  const { dailyChallenges, challengeResponses: allChallenges } = useRankingChallenges(isTeacher ? null : userCourse || 'tcc');
 
   const { data: publishedScores = [] } = useQuery({
     queryKey: ['student-profiles-score-overview'],
@@ -123,10 +131,9 @@ export default function DashboardMobile() {
   const profileMap = useMemo(() => buildProfileMap(publishedScores), [publishedScores]);
 
   const { data: lessons = [] } = useQuery({
-    queryKey: ['lessons', userCourse],
-    queryFn: () => userCourse
-      ? base44.entities.RecordedLesson.filter({ course: userCourse }, 'order', 200)
-      : base44.entities.RecordedLesson.list('order', 200),
+    queryKey: ['mobile-current-lessons', userCourse || 'tcc'],
+    queryFn: () => filterCourseRecords(base44.entities.RecordedLesson, userCourse || 'tcc', {}, 'order', 300),
+    enabled: !isTeacher,
   });
 
   const { data: progresses = [] } = useQuery({
@@ -138,8 +145,8 @@ export default function DashboardMobile() {
   const { moduleUnlocked } = useApostilaModuleUnlocks(userCourse, session);
 
   const { data: announcements = [] } = useQuery({
-    queryKey: ['announcements'],
-    queryFn: () => base44.entities.Announcement.list('-created_date', 5),
+    queryKey: ['visible-announcements', isTeacher ? 'admin' : session?.email, isTeacher ? 'geral' : userCourse || 'tcc', 20],
+    queryFn: () => loadVisibleAnnouncements(base44.entities.Announcement, { email: session?.email, course: userCourse || 'tcc', isAdmin: isTeacher, limit: 20 }),
   });
 
   const visibleTasks = isTeacher ? tasks : tasks.filter((task) => !task.is_hidden);
@@ -149,26 +156,23 @@ export default function DashboardMobile() {
     ? submissions.filter(s => s.status === 'submitted').length
     : visibleTasks.filter(t => isTaskAvailable(t, moduleUnlocked) && !submissions.find(s => s.task_id === t.id)).length;
 
-  const studentCount = accessCodes.filter(c => {
-    if (!c.is_active) return false;
-    if (!userCourse) return true;
-    return c.course === userCourse || (userCourse === 'tcc' && !c.course);
-  }).length;
+  const studentCount = isTeacher
+    ? new Set(accessCodes.filter((c) => c.is_active && c.student_email).map((c) => c.student_email.trim().toLowerCase())).size
+    : accessCodes.filter((c) => c.is_active && (!userCourse || c.course === userCourse || (userCourse === 'tcc' && !c.course))).length;
 
   const watchedCount = progresses.filter(p => p.watched && visibleLessons.some((lesson) => lesson.id === p.lesson_id)).length;
   const progressPct = visibleLessons.length > 0 ? Math.round(watchedCount / visibleLessons.length * 100) : 0;
 
-  const COURSE_PREFIX = { tcc: 'EDU-', psicanalise: 'PSI-', sexologia: 'SEX-' };
-  const expectedPrefix = COURSE_PREFIX[userCourse];
   const visibleRanking = useMemo(
     () =>
       buildParticipationRanking(
         accessCodes,
         publishedScores,
         {
-          lessons,
+          lessons: isTeacher ? rankingLessons : lessons,
+          podcasts: rankingPodcasts,
           lessonProgresses: allLessonProgresses,
-          tasks,
+          tasks: isTeacher ? rankingTasks : tasks,
           taskSubmissions: allTaskSubmissions,
           exams: allExams,
           examSubmissions: allExamSubmissions,
@@ -177,14 +181,18 @@ export default function DashboardMobile() {
           mentorships: allMentorships,
           therapistPairings: allPairings,
           challengeResponses: allChallenges,
+          dailyChallenges,
         },
-        { course: userCourse || 'tcc', codePrefix: expectedPrefix }
+        { course: isTeacher ? null : userCourse || 'tcc' }
       ),
     [
       accessCodes,
       publishedScores,
+      rankingLessons,
+      rankingPodcasts,
       lessons,
       allLessonProgresses,
+      rankingTasks,
       tasks,
       allTaskSubmissions,
       allExams,
@@ -194,8 +202,9 @@ export default function DashboardMobile() {
       allMentorships,
       allPairings,
       allChallenges,
+      dailyChallenges,
+      isTeacher,
       userCourse,
-      expectedPrefix,
     ]
   );
   const myRank = visibleRanking.findIndex(r => String(r.email || '').toLowerCase() === String(session?.email || '').toLowerCase()) + 1;
@@ -243,8 +252,8 @@ export default function DashboardMobile() {
             path: isTeacher ? '/students' : '/pontuacao-geral',
           },
           {
-            label: isTeacher ? 'Aulas' : 'Aulas Assistidas',
-            value: isTeacher ? lessons.length : `${watchedCount}/${visibleLessons.length}`,
+            label: isTeacher ? 'Aulas (todos os cursos)' : 'Aulas Assistidas',
+            value: isTeacher ? rankingLessons.length : `${watchedCount}/${visibleLessons.length}`,
             icon: BookOpen,
             color: 'bg-purple-500/15',
             iconColor: 'text-purple-400',
@@ -380,9 +389,9 @@ export default function DashboardMobile() {
             <button onClick={() => navigate(scoped('/lessons'))} className="w-full flex items-center justify-between py-2.5 px-3 rounded-xl bg-[#0a0c18] active:scale-[0.98] transition-all">
               <div className="flex items-center gap-2.5">
                 <BookOpen size={15} className="text-purple-400" />
-                <span className="text-[12px] font-light text-[#e8dfc8]/70">Total de aulas</span>
+                <span className="text-[12px] font-light text-[#e8dfc8]/70">Aulas de todos os cursos</span>
               </div>
-              <span className="text-sm font-light text-[#d4b96a]">{lessons.length}</span>
+              <span className="text-sm font-light text-[#d4b96a]">{rankingLessons.length}</span>
             </button>
           </div>
         </div>

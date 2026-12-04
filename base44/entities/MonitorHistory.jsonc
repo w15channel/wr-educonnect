@@ -24,12 +24,22 @@
       "type": "number",
       "description": "Posição no ranking (1, 2 ou 3)"
     },
+    "batch_id": {
+      "type": "string",
+      "description": "Identifica um lote de monitoria sem apagar o histórico"
+    },
+    "batch_created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Data e hora em que o lote foi definido"
+    },
     "course": {
       "type": "string",
       "enum": [
         "tcc",
         "psicanalise",
-        "sexologia"
+        "sexologia",
+        "aconselhamento-familiar"
       ],
       "default": "tcc",
       "description": "Turma/curso do monitor"

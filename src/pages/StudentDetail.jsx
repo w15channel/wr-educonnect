@@ -2,6 +2,9 @@ import React from 'react';
 import { useParams, useNavigate, useOutletContext, useLocation } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { belongsToCourse } from '@/lib/courseScope';
+import { countStudentParticipations } from '@/lib/participationUtils';
+import { fetchAllEntityRecords } from '../../base44/shared/scoreCache.js';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import { ChevronLeft, CalendarDays, Phone, CheckCircle, XCircle, MessageCircle, Mail, BookOpen, Award } from 'lucide-react';
 import { format } from 'date-fns';
@@ -25,7 +28,7 @@ export default function StudentDetail() {
   const navigate = useNavigate();
   const location = useLocation();
   const { user: session } = useOutletContext() || {};
-  const { emails: courseEmails, codePrefix } = useCourseFilteredEmails();
+  const { course: routeCourse } = useCourseFilteredEmails(session);
 
   // Derive role prefix (/adm or /student) without slug
   const rolePrefix = (() => {
@@ -34,20 +37,27 @@ export default function StudentDetail() {
     return '';
   })();
 
-  const { data: codes = [] } = useQuery({
-    queryKey: ['access-codes'],
-    queryFn: () => base44.entities.AccessCode.list('-created_date', 2000),
+  const { data: code, isLoading: loadingCode, isError: codeError, refetch: reloadCode } = useQuery({
+    queryKey: ['access-codes', 'student-detail', id],
+    queryFn: () => base44.entities.AccessCode.get(id),
+    enabled: !!id,
   });
 
-  // Derive code early so student-specific queries can use the email
-  const code = codes.find(c => c.id === id);
   const studentEmail = code?.student_email || null;
+  const isAdmin = session?.role === 'admin';
+  const canViewCode = code && (isAdmin || belongsToCourse(code, routeCourse || session?.course || 'tcc'));
 
-  // ── Student-specific query (was loading 500 global submissions and filtering client-side) ──
-  const { data: allSubmissions = [] } = useQuery({
-    queryKey: ['task-submissions', studentEmail],
-    queryFn: () => base44.entities.TaskSubmission.filter({ student_email: studentEmail }, '-created_date', 200),
-    enabled: !!studentEmail,
+  // O histórico de entregas pode usar e-mails com caixa/espaços diferentes e
+  // não traz curso confiável. Conte por e-mail normalizado e tarefa-pai.
+  const { data: taskSources, isLoading: tasksLoading, error: tasksError } = useQuery({
+    queryKey: ['student-detail-task-sources'],
+    queryFn: async () => {
+      const [tasks, taskSubmissions] = await Promise.all([
+        fetchAllEntityRecords(base44.entities.Task), fetchAllEntityRecords(base44.entities.TaskSubmission),
+      ]);
+      return { tasks, taskSubmissions };
+    },
+    enabled: !!canViewCode && !!studentEmail,
   });
 
   const { data: studentProfiles = [] } = useQuery({
@@ -55,14 +65,19 @@ export default function StudentDetail() {
     queryFn: () => base44.entities.StudentProfile.list('-created_date', 10000),
   });
 
-  const { data: tuitions = [] } = useQuery({
-    queryKey: ['tuitions'],
-    queryFn: () => base44.entities.Tuition.list('-month_ref', 500),
+  const { data: tuitions = [], isLoading: tuitionLoading, isError: tuitionError } = useQuery({
+    queryKey: ['tuitions', 'student-detail'],
+    queryFn: () => fetchAllEntityRecords(base44.entities.Tuition, '-month_ref'),
+    enabled: !!canViewCode && !!studentEmail,
   });
 
-  // Admin: always allow; student: restrict to own course
-  const isAdmin = session?.role === 'admin';
-  const canViewCode = code && (isAdmin || !codePrefix || ((code.code || '').startsWith(codePrefix) && (!courseEmails || courseEmails.has(code.student_email || ''))));
+  if (loadingCode) {
+    return <div className="p-6 text-sm text-muted-foreground">Carregando matrícula...</div>;
+  }
+
+  if (codeError) {
+    return <div role="alert" className="p-6 text-sm text-destructive">Não foi possível carregar a matrícula. <button type="button" className="underline" onClick={() => reloadCode()}>Tentar novamente</button></div>;
+  }
 
   if (!code || !canViewCode) {
     return (
@@ -73,9 +88,12 @@ export default function StudentDetail() {
     );
   }
 
-  const profile = studentProfiles.find(p => p.student_email === code.student_email);
-  const subs = allSubmissions;
-  const studentTuitions = tuitions.filter(t => t.student_email === code.student_email);
+  const normalizedEmail = String(studentEmail || '').trim().toLowerCase();
+  const profile = normalizedEmail ? studentProfiles.find(p => String(p.student_email || '').trim().toLowerCase() === normalizedEmail) : null;
+  const submissionCount = taskSources && studentEmail
+    ? countStudentParticipations(studentEmail, taskSources, { course: code.course || 'tcc' }).tasks
+    : null;
+  const studentTuitions = normalizedEmail ? tuitions.filter(t => String(t.student_email || '').trim().toLowerCase() === normalizedEmail) : [];
 
   const displayName = code.profile_name || code.student_name || 'Sem nome';
   const avatarColor = code.profile_avatar_color || profile?.avatar_color || '#5b5ef4';
@@ -207,8 +225,9 @@ export default function StudentDetail() {
           {/* Stats */}
           <div className="grid grid-cols-2 gap-3">
             <div className="bg-primary/5 rounded-xl p-3 text-center border border-primary/10">
-              <p className="text-2xl font-black text-primary">{subs.length}</p>
-              <p className="text-[10px] text-muted-foreground font-semibold">Tarefas Entregues</p>
+              <p className="text-2xl font-black text-primary">{tasksLoading ? '…' : tasksError || submissionCount === null ? '—' : submissionCount}</p>
+              <p className="text-[10px] text-muted-foreground font-semibold">Tarefas Entregues nesta matrícula</p>
+              {tasksError && <p role="alert" className="text-xs text-destructive">Não foi possível carregar as atividades.</p>}
             </div>
             <div className="bg-emerald-500/10 rounded-xl p-3 text-center border border-emerald-500/20">
               <p className="text-lg font-black text-emerald-600">💎 Ativo</p>
@@ -221,8 +240,15 @@ export default function StudentDetail() {
             <p className="text-sm font-bold text-foreground mb-2 flex items-center gap-1.5">
               <Award size={14} /> Mensalidades
             </p>
-            {studentTuitions.length === 0 ? (
-              <p className="text-sm text-muted-foreground">Nenhuma mensalidade lançada.</p>
+            <p className="text-xs text-muted-foreground mb-2">Vinculadas ao e-mail; o curso da mensalidade não está identificado.</p>
+            {!normalizedEmail ? (
+              <p className="text-sm text-muted-foreground">Matrícula sem e-mail; não é possível localizar mensalidades.</p>
+            ) : tuitionLoading ? (
+              <p className="text-sm text-muted-foreground">Carregando mensalidades...</p>
+            ) : tuitionError ? (
+              <p role="alert" className="text-sm text-destructive">Não foi possível carregar as mensalidades.</p>
+            ) : studentTuitions.length === 0 ? (
+              <p className="text-sm text-muted-foreground">Nenhuma mensalidade lançada para este e-mail.</p>
             ) : (
               <div className="space-y-1.5 max-h-48 overflow-y-auto">
                 {studentTuitions.map(t => {

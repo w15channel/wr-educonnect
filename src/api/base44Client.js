@@ -51,6 +51,10 @@ function sortChapterRecords(records, sortBy = 'order', limit) {
   return Number.isFinite(count) && count > 0 ? records.slice(0, count) : records;
 }
 
+// Direct access is needed when a caller must distinguish legacy BookChapter
+// records from their course-specific store and surface read failures.
+export const rawBase44Entities = client.entities;
+
 const entitiesProxy = new Proxy(client.entities, {
   get(target, property, receiver) {
     const entity = Reflect.get(target, property, receiver);

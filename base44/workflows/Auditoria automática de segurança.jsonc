@@ -1,6 +1,6 @@
 {
   "name": "Auditoria autom\u00e1tica de seguran\u00e7a",
-  "description": "Verifica automaticamente RLS e autentica\u00e7\u00e3o cr\u00edtica do app 5 vezes ao dia",
+  "description": "Relatório de pontuação somente de leitura. O agendamento exige administrador autenticado no Base44 e ainda precisa ser validado; RLS e autorização não são verificadas.",
   "trigger": {
     "condition": null,
     "config": {

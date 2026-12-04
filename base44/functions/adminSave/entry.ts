@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
+import { isNativeAdmin } from '../../shared/adminReport.js';
 
 // Entidades permitidas para operações admin
 const ADMIN_ENTITIES = new Set([
@@ -8,17 +9,10 @@ const ADMIN_ENTITIES = new Set([
   'TCBookChapter', 'FamilyBookChapter', 'PsychoanalysisBookChapter', 'SexologyBookChapter',
   'TrailActivity', 'TaskSubmission', 'TherapistPairing',
   'CertificateRecord', 'Tuition', 'SiteImprovementRequest',
-  'Notification', 'DailyChallenge', 'AdminCredential',
+  'Notification', 'DailyChallenge',
   'DailyChallengeResponse', 'ForumPost', 'ForumReply', 'LessonProgress',
   'LiveAttendance', 'ChatMessage', 'Exam', 'Mentorship', 'MentorshipReflection',
-  'WallPublication', 'Podcast',
-]);
-
-// Entidades que teacher/suporte podem criar e atualizar (sem excluir)
-const TEACHER_ENTITIES = new Set([
-  'RecordedLesson', 'Task', 'LiveSession', 'Announcement',
-  'Exam', 'BookChapter', 'TCBookChapter', 'FamilyBookChapter',
-  'PsychoanalysisBookChapter', 'SexologyBookChapter', 'CalendarEvent', 'Podcast',
+  'WallPublication', 'Podcast', 'Achievement',
 ]);
 
 const COURSE_CHAPTER_ENTITIES = {
@@ -66,40 +60,16 @@ Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
     const payload = await req.json().catch(() => ({}));
-    const { action, entity, data, id, admin_email } = payload;
+    const { action, entity, data, id } = payload;
 
-    if (!admin_email) {
-      return Response.json({ error: 'admin_email obrigatório.' }, { status: 403 });
+    // A sessão local, um e-mail declarado ou um perfil em AccessCode não
+    // comprovam identidade. Professores por código precisam de um fluxo seguro
+    // próprio antes de voltar a usar operações privilegiadas deste handler.
+    if (!(await isNativeAdmin(base44))) {
+      return Response.json({ error: 'Acesso restrito a administradores autenticados no Base44. Perfis por código precisam de autorização própria.' }, { status: 403 });
     }
 
-    const normEmail = String(admin_email || '').trim().toLowerCase();
-
-    // ── Validação de identidade ────────────────────────────────────────
-    const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-    const isAdmin = credentials.some(c => String(c.email || '').trim().toLowerCase() === normEmail);
-
-    let isTeacher = false;
-    if (!isAdmin) {
-      const codes = await base44.asServiceRole.entities.AccessCode.filter(
-        { student_email: normEmail }, '-created_date', 10
-      );
-      isTeacher = codes.some(c =>
-        c.is_active !== false &&
-        ['teacher', 'support', 'admin', 'management'].includes(c.profile_category)
-      );
-    }
-
-    if (!isAdmin && !isTeacher) {
-      return Response.json({ error: 'Acesso não autorizado.' }, { status: 403 });
-    }
-
-    if (action === 'delete' && !isAdmin) {
-      return Response.json({ error: 'Exclusão restrita ao administrador.' }, { status: 403 });
-    }
-
-    const isWriteOperation = ['create', 'update', 'upsertBookChapter', 'syncBookChapters'].includes(action);
-    const allowedEntities = (isWriteOperation && !isAdmin) ? TEACHER_ENTITIES : ADMIN_ENTITIES;
-    if (!entity || !allowedEntities.has(entity)) {
+    if (!entity || !ADMIN_ENTITIES.has(entity)) {
       return Response.json({ error: `Entidade '${entity}' não permitida para este perfil.` }, { status: 400 });
     }
 

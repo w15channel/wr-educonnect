@@ -1,8 +1,9 @@
-import React, { useState, useCallback, useMemo } from 'react';
+import React, { useState, useCallback, useMemo, useRef, useEffect } from 'react';
 import { useNavigate, useOutletContext } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { DragDropContext, Droppable, Draggable } from '@hello-pangea/dnd';
 import { base44 } from '@/api/base44Client';
+import { filterCourseRecords } from '@/lib/courseScope';
 import { adminApi } from '@/lib/adminApi';
 import { sortBySequence } from '@/lib/sequenceUtils';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
@@ -16,29 +17,36 @@ import { Textarea } from '@/components/ui/textarea';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from '@/components/ui/select';
 import { toast } from 'sonner';
-import { MOD1 } from '@/lib/apostila/mod1';
-import { MOD2 } from '@/lib/apostila/mod2';
-import { MOD3 } from '@/lib/apostila/mod3';
-import { MOD4 } from '@/lib/apostila/mod4';
-import { MOD5 } from '@/lib/apostila/mod5';
-import { MOD6 } from '@/lib/apostila/mod6';
-import { MOD7 } from '@/lib/apostila/mod7';
-import { MOD8 } from '@/lib/apostila/mod8';
-import { MOD9 } from '@/lib/apostila/mod9';
-import { MOD10 } from '@/lib/apostila/mod10';
 import VideoPlayer from '@/components/video/VideoPlayer';
 import { isTextLongEnough, insufficientTextMessage } from '@/lib/minTextLength';
 import useApostilaModuleUnlocks from '@/hooks/useApostilaModuleUnlocks';
+import { getCuratedVideoLessons } from '@/lib/lessonVideos';
+import {
+  buildCuratedVideoImportPlan, buildTcVideoRestorePlan, findCuratedLessonConflicts,
+  lessonIdentityKey, tcVideoRestorePlanFingerprint,
+} from '@/lib/lessonVideoImport';
+import { buildTcVideoRemovalPlan, tcVideoRemovalPlanFingerprint } from '@/lib/tcVideoRemoval';
+import {
+  chapterOptionLabel,
+  courseModuleLabel,
+  lessonCoursePresentation,
+  moduleCompletionStorageKey,
+  readModuleCompletions,
+} from '@/lib/lessonCoursePresentation';
 
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbycd1dcbc1UTonX4c_-z9Xa4tpJpR7UE6h_uZjWBMXnOlxdKz89PZwaIfUUNwSxkPB3/exec';
 const EMPTY_FORM = { title: '', description: '', lesson_type: 'video_external', video_url: '', external_url: '', text_content: '', thumbnail_url: '', duration: '', material_links: '', research_links: '', module_type: 'apostila', module_number: '', apostila_chapter_id: '', apostila_lesson_id: '' };
 const LESSONS_PER_MODULE = 5;
 const MODULE_COUNT = 10;
-// localStorage key for completed modules per student+course
-const moduleCompKey = (email, course) => `wr_mod_completions_${course}_${email}`;
-
-const APOSTILA_CHAPTERS = [MOD1, MOD2, MOD3, MOD4, MOD5, MOD6, MOD7, MOD8, MOD9, MOD10];
-
+const ADMIN_LESSON_LIST_LIMIT = 1000;
+// A detecção de aulas de TC em outro curso acompanha a apostila inteira,
+// não apenas os módulos que têm vídeos ativos no catálogo.
+const TC_WORKBOOK_IDENTITIES = new Set(lessonCoursePresentation('tcc').chapters.flatMap((chapter) => (
+  chapter.lessons.map((lesson) => lessonIdentityKey({ apostila_chapter_id: chapter.id, apostila_lesson_id: lesson.id }))
+)));
+const countTcLessonsInPsychoanalysis = (course, lessons) => course === 'psicanalise'
+  ? lessons.filter((lesson) => TC_WORKBOOK_IDENTITIES.has(lessonIdentityKey(lesson))).length
+  : 0;
 const MODULE_TYPE_CONFIG = {
   apostila:     { label: 'Módulo da Apostila', desc: 'Vinculado a um dos 10 módulos da apostila' },
   tutorial:     { label: 'Tutorial', desc: 'Como usar a plataforma' },
@@ -72,6 +80,15 @@ const LESSON_TYPE_CONFIG = {
 
 export default function Lessons() {
   const { user: session } = useOutletContext();
+  const { course: routeCourse } = useCourseFilteredEmails(session);
+  const userCourse = routeCourse || session?.course || 'tcc';
+  // Reset forms, selected videos, celebrations and local state when either
+  // the active course or the user changes, without a stale intermediate view.
+  const scope = JSON.stringify([userCourse, session?.email || '', session?.code || '']);
+  return <CourseLessons key={scope} session={session} userCourse={userCourse} />;
+}
+
+function CourseLessons({ session, userCourse }) {
   const isTeacher = session?.role === 'admin';
   const queryClient = useQueryClient();
   const navigate = useNavigate();
@@ -88,6 +105,22 @@ export default function Lessons() {
   const [uploadFile, setUploadFile] = useState({});
   const [showModuleEditor, setShowModuleEditor] = useState(false);
   const [moduleEditorState, setModuleEditorState] = useState([]);
+  const [importingVideos, setImportingVideos] = useState(false);
+  const [removingTcVideos, setRemovingTcVideos] = useState(false);
+  const [tcRemovalPlan, setTcRemovalPlan] = useState(null);
+  const [tcRestorePlan, setTcRestorePlan] = useState(null);
+  const importInFlight = useRef(false);
+  const removalInFlight = useRef(false);
+  const mounted = useRef(false);
+  useEffect(() => {
+    mounted.current = true;
+    return () => { mounted.current = false; };
+  }, []);
+
+  const { chapters: apostilaChapters, heading, subtitle } = useMemo(
+    () => lessonCoursePresentation(userCourse), [userCourse],
+  );
+  const curatedVideos = useMemo(() => getCuratedVideoLessons(userCourse), [userCourse]);
 
   // A tela cheia (botão "Girar tela") e todos os demais controles agora ficam
   // dentro do <VideoPlayer>, que é o player integrado da plataforma.
@@ -95,26 +128,19 @@ export default function Lessons() {
     if (!open) setSelectedVideo(null);
   }, []);
 
-  // Module completion state (persisted to localStorage)
-  const [celebrationModule, setCelebrationModule] = useState(null); // { index, name }
+  // CourseLessons is remounted with a new key when course or identity changes.
+  const completionKey = moduleCompletionStorageKey(session?.email || session?.code || 'guest', userCourse);
+  const [celebrationModule, setCelebrationModule] = useState(null);
   const [celebrating, setCelebrating] = useState(false);
-  const [moduleCompletions, setModuleCompletions] = useState(() => {
-    const key = moduleCompKey(session?.email || session?.code || 'guest', session?.course || 'tcc');
-    try {
-      const raw = localStorage.getItem(key);
-      return raw ? new Set(JSON.parse(raw)) : new Set();
-    } catch { return new Set(); }
-  });
+  const [moduleCompletions, setModuleCompletions] = useState(() => readModuleCompletions(completionKey));
 
-  const { course: routeCourse } = useCourseFilteredEmails();
-  const userCourse = routeCourse || session?.course || 'tcc';
   // Liberação progressiva: um módulo só abre após todas as atividades do anterior
   // serem cumpridas e a prova daquele módulo ser finalizada.
   const { moduleUnlocked } = useApostilaModuleUnlocks(userCourse, session);
 
-  const { data: lessons = [], isLoading } = useQuery({
+  const { data: lessons = [], isLoading, isError: lessonsError, refetch: reloadLessons } = useQuery({
     queryKey: ['lessons', userCourse],
-    queryFn: () => base44.entities.RecordedLesson.filter({ course: userCourse }, 'order', 200),
+    queryFn: () => filterCourseRecords(base44.entities.RecordedLesson, userCourse, {}, 'order', 200),
   });
   const { data: unlockRules = [] } = useQuery({
     queryKey: ['unlock-rules-lessons', userCourse],
@@ -142,7 +168,7 @@ export default function Lessons() {
   const lessonScores = [];
 
   const createMutation = useMutation({
-    mutationFn: (data) => adminApi.create('RecordedLesson', data),
+    mutationFn: (/** @type {Record<string, unknown>} */ data) => adminApi.create('RecordedLesson', data),
     onSuccess: () => { queryClient.invalidateQueries({ queryKey: ['lessons'] }); setShowForm(false); setForm(EMPTY_FORM); toast.success('Aula criada!'); },
     onError: (error) => toast.error(`Erro ao criar aula: ${error.message || 'tente novamente.'}`),
   });
@@ -272,10 +298,10 @@ export default function Lessons() {
   };
 
   const handlePickApostilaLesson = (chapterId, lessonId) => {
-    const chapter = APOSTILA_CHAPTERS.find((c) => c.id === chapterId);
+    const chapter = apostilaChapters.find((c) => c.id === chapterId);
     const apostilaLesson = chapter?.lessons.find((l) => l.id === lessonId);
     if (!chapter || !apostilaLesson) return;
-    const chapterIndex = APOSTILA_CHAPTERS.findIndex((c) => c.id === chapterId);
+    const chapterIndex = apostilaChapters.findIndex((c) => c.id === chapterId);
     setForm((prev) => ({
       ...prev,
       title: apostilaLesson.title,
@@ -304,14 +330,215 @@ export default function Lessons() {
     else createMutation.mutate({ ...buildLessonPayload(), order: lessons.length + 1 });
   };
 
+  // Releia o servidor antes de planejar: o cache pode estar velho. Em TC,
+  // a consulta administrativa é sem filtro de curso para não depender do
+  // tratamento de campos legados ausentes em $in; os planos filtram o curso
+  // em memória. Mesmo assim, paginação/caps do servidor não foram validados
+  // em produção: o responsável deve conferir a lista retornada manualmente.
+  const readAdminLessons = async () => {
+    const current = userCourse === 'tcc'
+      ? await adminApi.listStrict('RecordedLesson', { sort_by: 'order', limit: ADMIN_LESSON_LIST_LIMIT })
+      : await adminApi.list('RecordedLesson', {
+        filter: { course: userCourse }, sort_by: 'order', limit: ADMIN_LESSON_LIST_LIMIT,
+      });
+    if (!Array.isArray(current)) throw new Error('A lista de aulas retornada é inválida.');
+    if (current.length >= ADMIN_LESSON_LIST_LIMIT) {
+      throw new Error('A consulta atingiu o limite de aulas. Revise os registros manualmente antes de continuar.');
+    }
+    return current;
+  };
+
+  // Importação dos demais cursos. A restauração de TC usa uma prévia própria,
+  // sem criação de aulas ou substituição de título e descrição.
+  const handleImportCuratedVideos = async () => {
+    if (!isTeacher || userCourse === 'tcc' || !curatedVideos.length || isLoading || lessonsError || tcRemovalPlan || tcRestorePlan || importInFlight.current || removalInFlight.current) return;
+    importInFlight.current = true;
+    setImportingVideos(true);
+    try {
+      const current = await readAdminLessons();
+      if (!mounted.current) return;
+      const conflicts = findCuratedLessonConflicts(userCourse, current);
+      if (conflicts.length) {
+        toast.error(`${conflicts.length} vínculo(s) de aula duplicado(s) ou sem identificador. Revise-os antes de importar.`);
+        return;
+      }
+      const { toCreate, toUpdate } = buildCuratedVideoImportPlan(userCourse, current);
+      if (toCreate.length === 0 && toUpdate.length === 0) {
+        toast.info('Todas as aulas curadas deste curso já estão cadastradas — nada a importar.');
+        return;
+      }
+      const lines = [];
+      if (toCreate.length > 0) lines.push(`• ${toCreate.length} aula(s) nova(s) será(ão) publicada(s) com disponibilidade pública.`);
+      if (userCourse === 'psicanalise') {
+        lines.push('• Aulas já cadastradas e suas edições serão preservadas.');
+        const legacyTcCount = countTcLessonsInPsychoanalysis(userCourse, current);
+        if (legacyTcCount) lines.push(`• Atenção: ${legacyTcCount} aula(s) antiga(s) vinculada(s) a TC continuarão neste curso até revisão manual.`);
+      }
+      if (toUpdate.length > 0) {
+        lines.push(`• ${toUpdate.length} vídeo(s) será(ão) atualizado(s).`);
+      }
+      const action = `Importar vídeos curados de ${heading.replace(/^Aulas de /, '')}`;
+      if (!window.confirm(`${action} (YouTube)?\n\n${lines.join('\n')}`)) return;
+      for (const { payload } of toCreate) {
+        if (!mounted.current) return;
+        await adminApi.create('RecordedLesson', payload);
+      }
+      for (const { existing, payload } of toUpdate) {
+        if (!mounted.current) return;
+        await adminApi.update('RecordedLesson', existing.id, payload);
+      }
+      const parts = [];
+      if (toCreate.length > 0) parts.push(`${toCreate.length} publicada(s)`);
+      if (toUpdate.length > 0) parts.push(`${toUpdate.length} vídeo(s) atualizado(s)`);
+      toast.success(`Vídeos curados sincronizados: ${parts.join(' + ')}.`);
+    } catch (error) {
+      toast.error(`Erro na importação: ${error.message || 'tente novamente.'} Alterações já concluídas permanecem; reveja o plano antes de tentar novamente.`);
+    } finally {
+      // Mesmo uma falha pode ter criado parte das aulas.
+      queryClient.invalidateQueries({ queryKey: ['lessons', userCourse] });
+      importInFlight.current = false;
+      if (mounted.current) setImportingVideos(false);
+    }
+  };
+
+  // A restauração de TC não cria registros e preserva todos os campos além
+  // do link e de uma eventual miniatura automática do vídeo anterior.
+  const handleReviewTcVideoRestore = async () => {
+    if (!isTeacher || userCourse !== 'tcc' || isLoading || lessonsError || tcRemovalPlan || tcRestorePlan || importInFlight.current || removalInFlight.current) return;
+    importInFlight.current = true;
+    setImportingVideos(true);
+    try {
+      const current = await readAdminLessons();
+      if (!mounted.current) return;
+      const plan = buildTcVideoRestorePlan(current);
+      if (!plan.toUpdate.length && !plan.needsReview.length) {
+        toast.info('Os cinco vídeos originais já constam nos registros retornados. Confira a visualização para os alunos.');
+        return;
+      }
+      setTcRestorePlan(plan);
+    } catch (error) {
+      toast.error(`Não foi possível preparar a restauração: ${error.message || 'tente novamente.'}`);
+    } finally {
+      importInFlight.current = false;
+      if (mounted.current) setImportingVideos(false);
+    }
+  };
+
+  const handleConfirmTcVideoRestore = async () => {
+    if (!isTeacher || userCourse !== 'tcc' || !tcRestorePlan?.toUpdate.length || importInFlight.current || removalInFlight.current) return;
+    importInFlight.current = true;
+    setImportingVideos(true);
+    let completed = 0;
+    try {
+      const current = await readAdminLessons();
+      if (!mounted.current) return;
+      const freshPlan = buildTcVideoRestorePlan(current);
+      if (tcVideoRestorePlanFingerprint(freshPlan) !== tcVideoRestorePlanFingerprint(tcRestorePlan)) {
+        setTcRestorePlan(freshPlan);
+        toast.error('As aulas mudaram desde a prévia. Revise a nova lista antes de confirmar.');
+        return;
+      }
+      for (const { existing, payload } of freshPlan.toUpdate) {
+        if (!mounted.current) return;
+        await adminApi.update('RecordedLesson', existing.id, payload);
+        completed += 1;
+      }
+      if (!mounted.current) return;
+      setTcRestorePlan(null);
+      const pending = freshPlan.needsReview.length
+        ? ` ${freshPlan.needsReview.length} item(ns) ainda requer(em) revisão manual.`
+        : '';
+      toast.success(`${completed} atualização(ões) confirmada(s) pelo servidor.${pending} Confira as aulas e a reprodução.`);
+    } catch (error) {
+      if (mounted.current) {
+        setTcRestorePlan(null);
+        toast.error(`Restauração interrompida após ${completed} confirmação(ões): ${error.message || 'erro de comunicação.'} Pode haver alterações parciais; abra uma nova prévia antes de tentar novamente.`);
+      }
+    } finally {
+      queryClient.invalidateQueries({ queryKey: ['lessons', userCourse] });
+      importInFlight.current = false;
+      if (mounted.current) setImportingVideos(false);
+    }
+  };
+
+  // A retirada é deliberadamente manual: a prévia não grava nada e o
+  // administrador precisa confirmar o conjunto encontrado na consulta.
+  const handleReviewTcVideoRemoval = async () => {
+    if (!isTeacher || userCourse !== 'tcc' || isLoading || lessonsError || tcRestorePlan || tcRemovalPlan || importInFlight.current || removalInFlight.current) return;
+    removalInFlight.current = true;
+    setRemovingTcVideos(true);
+    try {
+      const current = await readAdminLessons();
+      if (!mounted.current) return;
+      const plan = buildTcVideoRemovalPlan(current);
+      if (!plan.toClear.length && !plan.needsReview.length) {
+        toast.info('Nenhum link de vídeo dos módulos 2 a 10 foi identificado nesta consulta.');
+        return;
+      }
+      setTcRemovalPlan(plan);
+    } catch (error) {
+      toast.error(`Não foi possível preparar a revisão: ${error.message || 'tente novamente.'}`);
+    } finally {
+      removalInFlight.current = false;
+      if (mounted.current) setRemovingTcVideos(false);
+    }
+  };
+
+  const handleConfirmTcVideoRemoval = async () => {
+    if (!isTeacher || userCourse !== 'tcc' || !tcRemovalPlan?.toClear.length || importInFlight.current || removalInFlight.current) return;
+    removalInFlight.current = true;
+    setRemovingTcVideos(true);
+    let completed = 0;
+    try {
+      // Verifique novamente após a prévia. Os updates não são transacionais:
+      // outra alteração concorrente ainda é possível depois desta leitura.
+      const current = await readAdminLessons();
+      if (!mounted.current) return;
+      const freshPlan = buildTcVideoRemovalPlan(current);
+      if (tcVideoRemovalPlanFingerprint(freshPlan) !== tcVideoRemovalPlanFingerprint(tcRemovalPlan)) {
+        setTcRemovalPlan(freshPlan);
+        toast.error('As aulas mudaram desde a prévia. Revise a nova lista antes de confirmar.');
+        return;
+      }
+      for (const { existing, payload } of freshPlan.toClear) {
+        if (!mounted.current) return;
+        await adminApi.update('RecordedLesson', existing.id, payload);
+        completed += 1;
+      }
+      if (!mounted.current) return;
+      setTcRemovalPlan(null);
+      const pending = freshPlan.needsReview.length
+        ? ` ${freshPlan.needsReview.length} item(ns) ainda requer(em) revisão manual.`
+        : '';
+      toast.success(`${completed} link(s) de vídeo retirado(s).${pending}`);
+    } catch (error) {
+      if (mounted.current) {
+        setTcRemovalPlan(null);
+        toast.error(`Retirada interrompida após ${completed} confirmação(ões): ${error.message || 'erro de comunicação.'} Pode haver alterações parciais; abra uma nova prévia antes de tentar novamente.`);
+      }
+    } finally {
+      queryClient.invalidateQueries({ queryKey: ['lessons', userCourse] });
+      removalInFlight.current = false;
+      if (mounted.current) setRemovingTcVideos(false);
+    }
+  };
+
   const handleCompleteModule = useCallback((moduleIndex) => {
-    const key = moduleCompKey(session?.email || session?.code || 'guest', userCourse);
     const next = new Set(moduleCompletions);
     next.add(moduleIndex);
     setModuleCompletions(next);
-    localStorage.setItem(key, JSON.stringify([...next]));
-    setCelebrationModule({ index: moduleIndex });
-  }, [moduleCompletions, session, userCourse]);
+    try {
+      localStorage.setItem(completionKey, JSON.stringify([...next]));
+    } catch {
+      toast.error('Não foi possível salvar a conclusão neste dispositivo.');
+    }
+    setCelebrationModule({
+      index: moduleIndex,
+      name: courseModuleLabel(userCourse, apostilaChapters, moduleIndex),
+      course: userCourse,
+      completionKey,
+    });
+  }, [moduleCompletions, completionKey, userCourse, apostilaChapters]);
 
   const buildModuleDraftFromLessons = useCallback((sourceLessons) => {
     const grouped = Array.from({ length: MODULE_COUNT }, (_, index) => ({ moduleNumber: index + 1, lessons: [] }));
@@ -377,14 +604,15 @@ export default function Lessons() {
   return (
     <div className="app-page app-page--wide animate-fade-in-up">
       {/* Celebration overlay */}
-      {celebrationModule !== null && (
+      {celebrationModule?.completionKey === completionKey && (
         <ModuleCompletionCelebration
           module={celebrationModule}
           session={session}
+          course={celebrationModule.course}
           onClose={() => setCelebrationModule(null)}
         />
       )}
-      {celebrating && <ParticipationCelebration session={session} achievement={{ kind: 'lesson', message: 'concluiu uma nova aula.' }} message="Aula concluída! Continue assim! 🎉" onClose={() => setCelebrating(false)} />}
+      {celebrating && <ParticipationCelebration session={{ ...session, course: userCourse }} achievement={{ kind: 'lesson', message: 'concluiu uma nova aula.' }} message="Aula concluída! Continue assim! 🎉" onClose={() => setCelebrating(false)} />}
 
       {/* Video modal — player integrado da plataforma */}
       <Dialog open={!!selectedVideo} onOpenChange={handleVideoDialogChange}>
@@ -393,11 +621,19 @@ export default function Lessons() {
             <h3 className="font-bold text-foreground">{selectedVideo?.title}</h3>
           </div>
           {selectedVideo && (
-            <VideoPlayer
-              url={selectedVideo.video_url}
-              title={selectedVideo.title}
-              poster={selectedVideo.thumbnail_url || ''}
-            />
+            <>
+              <VideoPlayer
+                url={selectedVideo.video_url}
+                title={selectedVideo.title}
+                poster={selectedVideo.thumbnail_url || ''}
+              />
+              {selectedVideo.description && (
+                <div className="px-4 py-3 border-t border-border bg-secondary/20">
+                  <p className="text-xs font-black tracking-wide text-muted-foreground mb-1.5">SOBRE ESTE VÍDEO</p>
+                  <p className="text-sm text-foreground/80 leading-relaxed">{selectedVideo.description}</p>
+                </div>
+              )}
+            </>
           )}
         </DialogContent>
       </Dialog>
@@ -405,8 +641,8 @@ export default function Lessons() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-5 gap-3">
         <div>
-          <h2 className="text-xl lg:text-2xl font-bold text-foreground">Aulas de Terapia Comportamental</h2>
-          <p className="text-muted-foreground text-sm mt-0.5">10 módulos · 50 aulas · Estude no seu ritmo</p>
+          <h2 className="text-xl lg:text-2xl font-bold text-foreground">{heading}</h2>
+          <p className="text-muted-foreground text-sm mt-0.5">{subtitle}</p>
         </div>
         {isTeacher && (
           <div className="flex gap-2 flex-wrap">
@@ -414,6 +650,17 @@ export default function Lessons() {
             <Button variant="outline" className="h-9 text-sm" onClick={openModuleEditor}>
               Organizar módulos
             </Button>
+            <Button variant="outline" className="h-9 text-sm" onClick={userCourse === 'tcc' ? handleReviewTcVideoRestore : handleImportCuratedVideos}
+              disabled={importingVideos || removingTcVideos || !!tcRemovalPlan || !!tcRestorePlan || isLoading || lessonsError || !curatedVideos.length}
+              title={userCourse === 'tcc' ? 'Revisa a restauração dos cinco vídeos originais do módulo 1' : curatedVideos.length ? 'Importa os vídeos curados do curso ativo' : 'Ainda não há vídeos curados para este curso'}>
+              <Video size={15} /> {importingVideos ? 'Consultando…' : userCourse === 'tcc' ? 'Revisar restauração dos vídeos originais do módulo 1' : 'Importar vídeos (aulas curadas)'}
+            </Button>
+            {userCourse === 'tcc' && (
+              <Button variant="outline" className="h-9 text-sm" onClick={handleReviewTcVideoRemoval}
+                disabled={importingVideos || removingTcVideos || !!tcRemovalPlan || !!tcRestorePlan || isLoading || lessonsError}>
+                {removingTcVideos ? 'Consultando…' : 'Revisar retirada dos vídeos dos módulos 2 a 10'}
+              </Button>
+            )}
             <Dialog open={showForm} onOpenChange={(v) => { setShowForm(v); if (!v) { setEditingLesson(null); setForm(EMPTY_FORM); } }}>
               <DialogTrigger asChild>
                 <Button className="gap-2 h-9 text-sm"><Plus size={15} /> Nova Aula</Button>
@@ -461,8 +708,8 @@ export default function Lessons() {
                           <Select value={form.module_number ? String(form.module_number) : ''} onValueChange={v => setForm(prev => ({ ...prev, module_number: Number(v) }))}>
                             <SelectTrigger><SelectValue placeholder="Selecione o módulo" /></SelectTrigger>
                             <SelectContent>
-                              {APOSTILA_CHAPTERS.map((c, i) => (
-                                <SelectItem key={c.id} value={String(i + 1)}>Módulo {i + 1} — {c.title.replace(/^Módulo \d+\s*—\s*/, '')}</SelectItem>
+                              {apostilaChapters.map((c, i) => (
+                                <SelectItem key={c.id} value={String(i + 1)}>{chapterOptionLabel(c)}</SelectItem>
                               ))}
                             </SelectContent>
                           </Select>
@@ -475,7 +722,7 @@ export default function Lessons() {
                           >
                             <SelectTrigger><SelectValue placeholder="Selecione uma aula da apostila" /></SelectTrigger>
                             <SelectContent>
-                              {APOSTILA_CHAPTERS.map((c) => (
+                              {apostilaChapters.map((c) => (
                                 c.lessons.map((l) => (
                                   <SelectItem key={l.id} value={`${c.id}::${l.id}`}>{l.title}</SelectItem>
                                 ))
@@ -512,7 +759,104 @@ export default function Lessons() {
         )}
       </div>
 
+      <Dialog open={!!tcRestorePlan} onOpenChange={(open) => { if (!open && !importingVideos) setTcRestorePlan(null); }}>
+        <DialogContent className="max-w-3xl max-h-[85vh] overflow-y-auto">
+          <DialogHeader><DialogTitle>Revisar restauração — módulo 1 de Terapia Comportamental</DialogTitle></DialogHeader>
+          <div className="space-y-4 text-sm">
+            <p>
+              Somente os links das aulas existentes e identificadas abaixo serão restaurados. Miniaturas automáticas do vídeo anterior serão atualizadas;
+              títulos, descrições, tipos, materiais, ordem, visibilidade e progresso serão preservados. Nenhuma aula será criada.
+            </p>
+            <p className="text-muted-foreground">
+              Confira os registros retornados: a consulta pode não representar todos os dados do servidor.
+              A operação é sequencial e não transacional; se houver interrupção, abra uma nova prévia.
+            </p>
+            <div>
+              <p className="font-bold">{tcRestorePlan?.toUpdate.length || 0} link(s) para restaurar</p>
+              <ul className="mt-2 space-y-2">
+                {tcRestorePlan?.toUpdate.map(({ existing, seed }) => (
+                  <li key={seed.apostila_lesson_id} className="rounded-lg border border-border p-2">
+                    <span className="font-semibold">{seed.apostila_lesson_id} — {existing.title || seed.title}</span>
+                    <span className="block break-all text-xs text-muted-foreground">Atual: {existing.video_url || '(vazio)'}</span>
+                    <span className="block break-all text-xs text-muted-foreground">Original: {seed.video_url}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {!!tcRestorePlan?.alreadyCorrect.length && (
+              <p className="text-muted-foreground">
+                Já correspondem ao vídeo original: {tcRestorePlan.alreadyCorrect.map(({ seed }) => seed.apostila_lesson_id).join(', ')}.
+              </p>
+            )}
+            {!!tcRestorePlan?.needsReview.length && (
+              <div role="alert" className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-amber-900">
+                <p className="font-bold">{tcRestorePlan.needsReview.length} item(ns) requer(em) revisão manual</p>
+                <ul className="mt-2 space-y-1">
+                  {tcRestorePlan.needsReview.map(({ seed, reason }, index) => (
+                    <li key={`${seed.apostila_lesson_id}-${reason}-${index}`}>{seed.apostila_lesson_id}: {reason}.</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            <div className="flex flex-wrap justify-end gap-2">
+              <Button variant="outline" disabled={importingVideos} onClick={() => setTcRestorePlan(null)}>Cancelar</Button>
+              <Button disabled={importingVideos || !tcRestorePlan?.toUpdate.length} onClick={handleConfirmTcVideoRestore}>
+                {importingVideos ? 'Restaurando…' : 'Confirmar restauração dos links listados'}
+              </Button>
+            </div>
+          </div>
+        </DialogContent>
+      </Dialog>
+
+      <Dialog open={!!tcRemovalPlan} onOpenChange={(open) => { if (!open && !removingTcVideos) setTcRemovalPlan(null); }}>
+        <DialogContent className="max-w-3xl max-h-[85vh] overflow-y-auto">
+          <DialogHeader><DialogTitle>Revisar retirada de vídeos — Terapia Comportamental</DialogTitle></DialogHeader>
+          <div className="space-y-4 text-sm">
+            <p>
+              Serão retirados somente os links de vídeo identificados nos módulos 2 a 10 de TC e as miniaturas automáticas correspondentes.
+              Aulas, apostila, progresso, resumos, materiais, ordem e outros cursos serão preservados.
+            </p>
+            <p className="text-muted-foreground">
+              Confira a lista: ela reflete apenas os registros retornados pela consulta. A operação é sequencial, não é uma transação;
+              se for interrompida, abra uma nova prévia. Links de materiais externos e vínculos ambíguos precisam de revisão manual.
+            </p>
+            <div>
+              <p className="font-bold">{tcRemovalPlan?.toClear.length || 0} link(s) identificado(s) para retirada</p>
+              <ul className="mt-2 space-y-2">
+                {tcRemovalPlan?.toClear.map(({ existing, moduleNumber }) => (
+                  <li key={existing.id} className="rounded-lg border border-border p-2">
+                    <span className="font-semibold">Módulo {moduleNumber} — {existing.title || 'Aula sem título'}</span>
+                    <span className="block break-all text-xs text-muted-foreground">{existing.video_url}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {!!tcRemovalPlan?.needsReview.length && (
+              <div role="alert" className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-amber-900">
+                <p className="font-bold">{tcRemovalPlan.needsReview.length} item(ns) requer(em) revisão manual</p>
+                <ul className="mt-2 space-y-1">
+                  {tcRemovalPlan.needsReview.map(({ existing, reason }, index) => (
+                    <li key={`${existing?.id || 'sem-id'}-${reason}-${index}`}>{existing?.title || 'Aula sem título'}: {reason}.</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            <div className="flex flex-wrap justify-end gap-2">
+              <Button variant="outline" disabled={removingTcVideos} onClick={() => setTcRemovalPlan(null)}>Cancelar</Button>
+              <Button disabled={removingTcVideos || !tcRemovalPlan?.toClear.length} onClick={handleConfirmTcVideoRemoval}>
+                {removingTcVideos ? 'Retirando…' : 'Confirmar retirada dos links listados'}
+              </Button>
+            </div>
+          </div>
+        </DialogContent>
+      </Dialog>
+
       {isTeacher && <p className="text-xs text-muted-foreground mb-3">Liberação automática por módulo, conforme as datas do calendário, preservando os acessos já concedidos.</p>}
+      {isTeacher && countTcLessonsInPsychoanalysis(userCourse, lessons) > 0 && (
+        <p role="alert" className="text-sm text-amber-700 bg-amber-50 border border-amber-200 rounded-xl p-3 mb-4">
+          Existem aulas vinculadas à apostila de TC neste curso. Elas não serão alteradas automaticamente; revise-as antes da publicação.
+        </p>
+      )}
 
       {/* Progress bar (student only) */}
       {!isTeacher && visibleLessons.length > 0 && (
@@ -540,6 +884,11 @@ export default function Lessons() {
       {/* Module list */}
       {isLoading ? (
         <div className="space-y-3">{[1, 2, 3].map(i => <div key={i} className="bg-card rounded-2xl border border-border animate-pulse h-20" />)}</div>
+      ) : lessonsError ? (
+        <div className="text-center py-20 text-muted-foreground">
+          <p className="text-lg font-semibold">Não foi possível carregar as aulas deste curso.</p>
+          <Button variant="outline" className="mt-3" onClick={() => reloadLessons()}>Tentar novamente</Button>
+        </div>
       ) : visibleLessons.length === 0 ? (
         <div className="text-center py-20 text-muted-foreground">
           <Play size={48} className="mx-auto mb-4 opacity-20" />
@@ -550,8 +899,9 @@ export default function Lessons() {
         <div className="space-y-4">
           {moduleEntries.map((moduleEntry) => (
             <ModuleBlock
-              key={moduleEntry.moduleNumber}
+              key={`${userCourse}-${moduleEntry.moduleNumber}`}
               moduleIndex={moduleEntry.moduleIndex}
+              moduleLabel={courseModuleLabel(userCourse, apostilaChapters, moduleEntry.moduleIndex)}
               lessons={moduleEntry.lessons}
               isTeacher={isTeacher}
               progresses={progresses}

@@ -37,6 +37,11 @@
       "default": "tcc",
       "description": "Curso ao qual o aviso pertence"
     },
+    "is_general": {
+      "type": "boolean",
+      "default": false,
+      "description": "Comunicado geral disponível em todos os cursos"
+    },
     "recipient_email": {
       "type": "string",
       "description": "Email do destinat\u00e1rio espec\u00edfico, quando o aviso for individual"
@@ -44,6 +49,11 @@
     "certificate_monitor_id": {
       "type": "string",
       "description": "ID do certificado de monitor vinculado"
+    },
+    "certificate_request_status": {
+      "type": "string",
+      "enum": ["pending", "resolved", "archived"],
+      "description": "Situação da solicitação de certificado, sem apagar o histórico"
     }
   },
   "required": [

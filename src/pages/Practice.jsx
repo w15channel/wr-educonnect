@@ -6,6 +6,8 @@ import { ptBR } from 'date-fns/locale';
 import { CalendarDays, CheckCircle2, Clock3, HandHeart, Pencil, Plus, Sparkles, Star, Trash2, Users } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { adminApi } from '@/lib/adminApi';
+import { loadSharedAreaRecords } from '@/lib/sharedAreaRecords';
+import { studentIdentifiers } from '@/lib/courseScope';
 import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
@@ -15,7 +17,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Textarea } from '@/components/ui/textarea';
 import { toast } from 'sonner';
 
-const EMPTY = { date: new Date().toISOString().slice(0, 10), theme: '', objective: '', practices: '', facilitator: '', duration_minutes: 60, admin_notes: '', participant_emails: [], module_number: 1 };
+const EMPTY = { date: new Date().toISOString().slice(0, 10), theme: '', objective: '', practices: '', facilitator: '', duration_minutes: /** @type {number | string} */ (60), admin_notes: '', participant_emails: [], module_number: 1 };
 const emailOf = value => String(value || '').trim().toLowerCase();
 
 export default function Practice() {
@@ -23,6 +25,8 @@ export default function Practice() {
   const isAdmin = user?.role === 'admin';
   const course = user?.course || 'tcc';
   const email = emailOf(user?.email || user?.code);
+  const identifiers = studentIdentifiers(user);
+  const normalizedIdentifiers = new Set(identifiers.map(emailOf));
   const queryClient = useQueryClient();
   const [open, setOpen] = useState(false);
   const [form, setForm] = useState(EMPTY);
@@ -30,16 +34,26 @@ export default function Practice() {
   const [reflectionFor, setReflectionFor] = useState(null);
   const [reflection, setReflection] = useState({ experience: '', insights: '', application: '', rating: 5 });
 
-  const { data: mentorships = [], isLoading } = useQuery({ queryKey: ['mentorships'], queryFn: () => base44.entities.Mentorship.list('-date', 300) });
-  const { data: reflections = [] } = useQuery({ queryKey: ['mentorship-reflections'], queryFn: () => base44.entities.MentorshipReflection.list('-created_date', 500) });
+  const { data: mentorships = [], isLoading, isError, refetch } = useQuery({
+    queryKey: ['mentorships', isAdmin ? 'admin' : course, isAdmin ? 'all' : identifiers],
+    queryFn: () => loadSharedAreaRecords(base44.entities.Mentorship, {
+      course, isAdmin, filter: { participant_emails: { $in: identifiers } }, sort: '-date', limit: 300,
+    }),
+    enabled: isAdmin || !!email,
+  });
+  const { data: reflections = [] } = useQuery({ queryKey: ['mentorship-reflections', isAdmin ? 'admin' : identifiers], queryFn: () => isAdmin
+    ? base44.entities.MentorshipReflection.list('-created_date', 500)
+    : base44.entities.MentorshipReflection.filter({ student_email: { $in: identifiers } }, '-created_date', 500), enabled: isAdmin || identifiers.length > 0 });
   const { data: codes = [] } = useQuery({ queryKey: ['practice-students'], queryFn: () => base44.entities.AccessCode.list('student_name', 500), enabled: isAdmin });
-  const students = useMemo(() => codes.filter(c => c.student_email && (c.course === course || (course === 'tcc' && !c.course))), [codes, course]);
-  const visible = mentorships.filter(m => (m.course || 'tcc') === course && (isAdmin || (m.participant_emails || []).map(emailOf).includes(email)));
+  const students = useMemo(() => codes.filter((c) => c.student_email && c.is_active !== false)
+    .filter((code, index, all) => all.findIndex((item) => emailOf(item.student_email) === emailOf(code.student_email)) === index), [codes]);
+  const visible = mentorships.filter((m) => isAdmin || ((m.is_general === true || (m.course || 'tcc') === course)
+    && (m.participant_emails || []).some((value) => normalizedIdentifiers.has(emailOf(value)))));
 
   const create = useMutation({
-    mutationFn: async data => {
+    mutationFn: async (/** @type {typeof EMPTY} */ data) => {
       const selected = students.filter(s => data.participant_emails.includes(s.student_email));
-      const payload = { ...data, duration_minutes: Number(data.duration_minutes), module_number: Number(data.module_number), course, status: 'realizada', participant_names: selected.map(s => s.profile_name || s.student_name || s.student_email) };
+      const payload = { ...data, duration_minutes: Number(data.duration_minutes), module_number: Number(data.module_number), course: 'tcc', is_general: true, status: 'realizada', participant_names: selected.map(s => s.profile_name || s.student_name || s.student_email) };
       const response = await adminApi.create('Mentorship', payload);
       return response.record || response;
     },
@@ -48,7 +62,7 @@ export default function Practice() {
   });
 
   const update = useMutation({
-    mutationFn: async data => {
+    mutationFn: async (/** @type {typeof EMPTY} */ data) => {
       const selected = students.filter(s => data.participant_emails.includes(s.student_email));
       const payload = { ...data, duration_minutes: Number(data.duration_minutes), module_number: Number(data.module_number), participant_names: selected.map(s => s.profile_name || s.student_name || s.student_email) };
       await adminApi.update('Mentorship', editing.id, payload);
@@ -67,13 +81,15 @@ export default function Practice() {
       await Promise.all(related.map(r => adminApi.delete('MentorshipReflection', r.id)));
       await adminApi.delete('Mentorship', mentorship.id);
     },
-    onSuccess: () => { queryClient.invalidateQueries({ queryKey: ['mentorships'] }); queryClient.invalidateQueries({ queryKey: ['mentorship-reflections'] }); toast.success('Mentoria removida.'); },
+    onSuccess: () => toast.success('Mentoria removida.'),
+    onError: () => toast.error('A exclusão pode ter sido parcial. Confira a mentoria e as reflexões antes de tentar novamente.'),
+    onSettled: () => { queryClient.invalidateQueries({ queryKey: ['mentorships'] }); queryClient.invalidateQueries({ queryKey: ['mentorship-reflections'] }); },
   });
 
   const saveReflection = useMutation({
     mutationFn: async data => {
-      const existing = reflections.find(r => r.mentorship_id === reflectionFor.id && emailOf(r.student_email) === email);
-      const payload = { ...data, mentorship_id: reflectionFor.id, student_email: email, student_name: user?.full_name || user?.name || '', is_private: true };
+      const existing = reflections.find(r => r.mentorship_id === reflectionFor.id && normalizedIdentifiers.has(emailOf(r.student_email)));
+      const payload = { ...data, mentorship_id: reflectionFor.id, student_email: existing?.student_email || email, student_name: user?.full_name || user?.name || '', is_private: true };
       return existing ? base44.entities.MentorshipReflection.update(existing.id, payload) : base44.entities.MentorshipReflection.create(payload);
     },
     onSuccess: () => { queryClient.invalidateQueries({ queryKey: ['mentorship-reflections'] }); setReflectionFor(null); toast.success('Sua reflexão foi salva com privacidade.'); },
@@ -82,7 +98,7 @@ export default function Practice() {
 
   const toggleStudent = studentEmail => setForm(current => ({ ...current, participant_emails: current.participant_emails.includes(studentEmail) ? current.participant_emails.filter(e => e !== studentEmail) : [...current.participant_emails, studentEmail] }));
   const openReflection = mentorship => {
-    const saved = reflections.find(r => r.mentorship_id === mentorship.id && emailOf(r.student_email) === email);
+    const saved = reflections.find(r => r.mentorship_id === mentorship.id && normalizedIdentifiers.has(emailOf(r.student_email)));
     setReflection(saved ? { experience: saved.experience || '', insights: saved.insights || '', application: saved.application || '', rating: saved.rating || 5 } : { experience: '', insights: '', application: '', rating: 5 });
     setReflectionFor(mentorship);
   };
@@ -106,7 +122,7 @@ export default function Practice() {
       </div><Button className="mt-5 w-full" disabled={!form.theme.trim() || !form.date || !form.module_number || !form.participant_emails.length || create.isPending || update.isPending} onClick={()=>editing ? update.mutate(form) : create.mutate(form)}>{create.isPending || update.isPending ? 'Salvando...' : editing ? 'Salvar alterações' : 'Concluir e registrar participantes'}</Button></DialogContent></Dialog>}</div>
     </section>
 
-    {isLoading ? <p className="text-sm text-muted-foreground">Carregando mentorias...</p> : visible.length === 0 ? <div className="rounded-2xl border border-dashed p-10 text-center"><Sparkles className="mx-auto mb-3 text-muted-foreground"/><p className="font-semibold">Nenhuma mentoria registrada</p><p className="text-sm text-muted-foreground">Os encontros realizados aparecerão aqui.</p></div> : <div className="grid gap-4">{visible.map(m => { const own = reflections.find(r=>r.mentorship_id===m.id && emailOf(r.student_email)===email); const count = reflections.filter(r=>r.mentorship_id===m.id).length; return <article key={m.id} className="rounded-2xl border bg-card p-5 shadow-sm"><div className="flex items-start justify-between gap-3"><div><div className="mb-2 flex flex-wrap gap-2 text-xs text-muted-foreground"><span className="flex items-center gap-1"><CalendarDays size={13}/>{format(new Date(`${m.date}T12:00:00`),'dd MMM yyyy',{locale:ptBR})}</span><span className="flex items-center gap-1"><Clock3 size={13}/>{m.duration_minutes || 60} min</span><span className="flex items-center gap-1"><Users size={13}/>{(m.participant_emails||[]).length} participantes</span></div><h2 className="text-lg font-bold">{m.theme}</h2>{m.facilitator && <p className="text-sm text-muted-foreground">Facilitação: {m.facilitator}</p>}</div>{isAdmin && <Button variant="ghost" size="icon" className="text-destructive" onClick={()=>confirm('Excluir esta mentoria?')&&remove.mutate(m)}><Trash2 size={16}/></Button>}</div>
+    {isLoading ? <p className="text-sm text-muted-foreground">Carregando mentorias...</p> : isError ? <p role="alert" className="text-sm text-destructive">Não foi possível carregar as mentorias. <button type="button" className="underline" onClick={() => refetch()}>Tentar novamente</button></p> : visible.length === 0 ? <div className="rounded-2xl border border-dashed p-10 text-center"><Sparkles className="mx-auto mb-3 text-muted-foreground"/><p className="font-semibold">Nenhuma mentoria registrada</p><p className="text-sm text-muted-foreground">Os encontros realizados aparecerão aqui.</p></div> : <div className="grid gap-4">{visible.map(m => { const own = reflections.find(r=>r.mentorship_id===m.id && normalizedIdentifiers.has(emailOf(r.student_email))); const count = reflections.filter(r=>r.mentorship_id===m.id).length; return <article key={m.id} className="rounded-2xl border bg-card p-5 shadow-sm"><div className="flex items-start justify-between gap-3"><div><div className="mb-2 flex flex-wrap gap-2 text-xs text-muted-foreground"><span className="flex items-center gap-1"><CalendarDays size={13}/>{format(new Date(`${m.date}T12:00:00`),'dd MMM yyyy',{locale:ptBR})}</span><span className="flex items-center gap-1"><Clock3 size={13}/>{m.duration_minutes || 60} min</span><span className="flex items-center gap-1"><Users size={13}/>{(m.participant_emails||[]).length} participantes</span></div><h2 className="text-lg font-bold">{m.theme}</h2>{m.facilitator && <p className="text-sm text-muted-foreground">Facilitação: {m.facilitator}</p>}</div>{isAdmin && <Button variant="ghost" size="icon" className="text-destructive" onClick={()=>confirm('Excluir esta mentoria e suas reflexões?')&&remove.mutate(m)}><Trash2 size={16}/></Button>}</div>
       {(m.objective || m.practices) && <div className="mt-4 grid gap-3 sm:grid-cols-2">{m.objective&&<div className="rounded-xl bg-secondary/50 p-3"><p className="text-xs font-bold uppercase text-muted-foreground">Objetivo</p><p className="mt-1 text-sm">{m.objective}</p></div>}{m.practices&&<div className="rounded-xl bg-secondary/50 p-3"><p className="text-xs font-bold uppercase text-muted-foreground">Práticas</p><p className="mt-1 text-sm">{m.practices}</p></div>}</div>}
       <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-4"><span className="flex items-center gap-1.5 text-sm font-semibold text-emerald-500"><CheckCircle2 size={16}/> Participação registrada · Módulo {m.module_number || 'não definido'}</span>{isAdmin ? <div className="flex items-center gap-2"><span className="text-xs text-muted-foreground">{count} reflexão(ões)</span><Button variant="outline" size="sm" className="gap-1" onClick={()=>openEdit(m)}><Pencil size={13}/> Editar</Button></div> : <Button variant={own?'outline':'default'} size="sm" onClick={()=>openReflection(m)}>{own?'Editar minha reflexão':'Registrar minha experiência'}</Button>}</div>
       {isAdmin && m.admin_notes && <p className="mt-3 rounded-lg bg-amber-500/10 p-2 text-xs text-amber-600"><strong>Nota administrativa:</strong> {m.admin_notes}</p>}

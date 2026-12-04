@@ -12,13 +12,14 @@ function progressLesson(progress: any, moduleNumber: number) {
 }
 
 function currentModules(unlocks: any[]) {
-  const byEmail = new Map<string, number>();
+  const byEnrollment = new Map<string, number>();
   for (const unlock of unlocks) {
     const email = norm(unlock.student_email);
+    const key = `${unlock.course || 'tcc'}:${email}`;
     const moduleNumber = Number(unlock.module_number) || 1;
-    if (email && moduleNumber > (byEmail.get(email) || 1)) byEmail.set(email, moduleNumber);
+    if (email && moduleNumber > (byEnrollment.get(key) || 1)) byEnrollment.set(key, moduleNumber);
   }
-  return byEmail;
+  return byEnrollment;
 }
 
 function chooseLesson(moduleNumber: number, students: any[], progressByEmail: Map<string, any[]>, day: string) {
@@ -58,7 +59,7 @@ export async function generateLunaModuleChallenges(base44: any, today: string) {
   const groups = new Map<string, any[]>();
   for (const student of accessCodes.filter((item) => item.is_active !== false && item.student_email && item.profile_category !== 'admin')) {
     const course = student.course || 'tcc';
-    const moduleNumber = modules.get(norm(student.student_email)) || 1;
+    const moduleNumber = modules.get(`${course}:${norm(student.student_email)}`) || 1;
     const key = `${course}:${moduleNumber}`;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key)!.push(student);
@@ -69,7 +70,9 @@ export async function generateLunaModuleChallenges(base44: any, today: string) {
   for (const [key, students] of groups) {
     const [course, moduleText] = key.split(':');
     const moduleNumber = Number(moduleText);
-    if (existing.some((item) => item.course === course && Number(item.module_number) === moduleNumber)) { skipped.push(key); continue; }
+    // Registros antigos sem curso ou módulo pertencem ao primeiro módulo de TC.
+    // São considerados existentes para não criar uma segunda ofensiva sobre eles.
+    if (existing.some((item) => (item.course || 'tcc') === course && Number(item.module_number || 1) === moduleNumber)) { skipped.push(key); continue; }
     const lesson = chooseLesson(moduleNumber, students, progressByEmail, today);
     try {
       const questions = buildCohortQuestions(lesson, today, course);

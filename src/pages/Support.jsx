@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { useOutletContext, useNavigate } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
-import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import { LifeBuoy, Sparkles, ArrowRight, Clock, Loader2, CheckCircle2, ChevronDown } from 'lucide-react';
 import { toast } from 'sonner';
 import SupportTicketCard from '@/components/support/SupportTicketCard';
@@ -63,16 +62,14 @@ export default function Support() {
   const isTeacher = session?.role === 'admin';
   const navigate = useNavigate();
   const queryClient = useQueryClient();
-  const { course: routeCourse } = useCourseFilteredEmails();
-  const userCourse = routeCourse || session?.course || 'tcc';
-  const myId = session?.email || session?.code || '';
+  const myIds = [...new Set([session?.email, session?.code].filter(Boolean))];
 
   const { data: tickets = [], isLoading } = useQuery({
-    queryKey: ['support-tickets', userCourse, isTeacher ? 'all' : myId],
-    queryFn: async () => {
-      const records = await base44.entities.SupportTicket.filter({ course: userCourse }, '-created_date', 300);
-      return isTeacher ? records : records.filter((t) => t.student_email === myId);
-    },
+    queryKey: ['support-tickets', isTeacher ? 'all' : myIds],
+    queryFn: () => isTeacher
+      ? base44.entities.SupportTicket.list('-created_date', 300)
+      : base44.entities.SupportTicket.filter({ student_email: { $in: myIds } }, '-created_date', 300),
+    enabled: isTeacher || myIds.length > 0,
   });
 
   const invalidate = () => queryClient.invalidateQueries({ queryKey: ['support-tickets'] });

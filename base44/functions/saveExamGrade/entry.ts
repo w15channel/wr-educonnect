@@ -1,33 +1,17 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
 import { examScoreNote } from '../../shared/scoreMessages.ts';
+import { refreshScopedScoreCache } from '../../shared/scoreCache.js';
+import { isNativeAdmin } from '../../shared/adminReport.js';
 
 Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
-    const user = await base44.auth.me().catch(() => null);
+    if (!(await isNativeAdmin(base44))) {
+      return Response.json({ error: 'Acesso restrito a administradores autenticados no Base44.' }, { status: 403 });
+    }
 
     const payload = await req.json().catch(() => ({}));
-    const { exam_id, student_email, grade, feedback, admin_email } = payload;
-
-    // Auth: native admin role, AdminCredential, or AccessCode with admin/management profile
-    let isAdmin = user?.role === 'admin';
-    if (!isAdmin && admin_email) {
-      const normAdmin = String(admin_email).trim().toLowerCase();
-      const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-      isAdmin = credentials.some((c) => String(c.email || '').trim().toLowerCase() === normAdmin);
-      if (!isAdmin) {
-        const codes = await base44.asServiceRole.entities.AccessCode.filter(
-          { student_email: normAdmin }, '-created_date', 10
-        );
-        isAdmin = codes.some((c) =>
-          c.is_active !== false &&
-          ['admin', 'management'].includes(c.profile_category)
-        );
-      }
-    }
-    if (!isAdmin) {
-      return Response.json({ error: 'Forbidden: Admin access required' }, { status: 403 });
-    }
+    const { exam_id, student_email, grade, feedback } = payload;
 
     if (!exam_id || !student_email || grade === undefined) {
       return Response.json({ error: 'Dados inválidos' }, { status: 400 });
@@ -49,10 +33,11 @@ Deno.serve(async (req) => {
       category: 'exam',
       ref_id: `exam:${exam_id}`,
       ref_title: exam.title,
+      course: exam.course || 'tcc',
       score: 50,
       max_score: 50,
       verified: true,
-      notes: feedback || examScoreNote(exam_id, grade),
+      notes: feedback || matchingScore?.notes || examScoreNote(exam_id, grade),
     };
 
     if (matchingScore) {
@@ -61,12 +46,13 @@ Deno.serve(async (req) => {
       await base44.asServiceRole.entities.ScoreItem.create(scoreData);
     }
 
-    await base44.functions.invoke('populateScoreCache', { student_email });
+    const cache = await refreshScopedScoreCache(base44.asServiceRole.entities, student_email, exam.course || 'tcc');
 
     return Response.json({
       success: true,
-      message: 'Correção salva e pontuação atualizada',
+      message: cache.cache_synchronized ? 'Correção salva e pontuação atualizada' : 'Correção salva; cache pendente de conferência',
       score: scoreData.score,
+      ...cache,
     });
   } catch (error) {
     return Response.json({ error: error.message }, { status: 500 });

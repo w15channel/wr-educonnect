@@ -7,7 +7,7 @@
 import React, { useState } from 'react';
 import {
   CheckCircle, Circle, ChevronDown, ChevronUp, Play, FileText, Globe,
-  MessageSquare, Pencil, Trash2, FileDown, Link, Clock, Trophy, Eye, EyeOff
+  MessageSquare, Pencil, Trash2, FileDown, Link, Clock, Trophy, Eye, EyeOff, VideoOff
 } from 'lucide-react';
 import { MODULE_THEMES } from './ModuleCompletionCelebration';
 import { isTextLongEnough } from '@/lib/minTextLength';
@@ -22,6 +22,7 @@ const LESSON_TYPE_CONFIG = {
 
 export default function ModuleBlock({
   moduleIndex,         // 0-based
+  moduleLabel,         // título do módulo no curso ativo (null preserva TC)
   lessons,             // 5 lessons in this module
   isTeacher,
   progresses,
@@ -45,7 +46,8 @@ export default function ModuleBlock({
   moduleLocked = false, // módulo bloqueado até o anterior ser concluído + prova feita
   defaultOpen = false,  // abrir este módulo automaticamente (ex: vindo do checklist)
 }) {
-  const theme = MODULE_THEMES[moduleIndex % MODULE_THEMES.length];
+  const baseTheme = MODULE_THEMES[moduleIndex % MODULE_THEMES.length];
+  const theme = moduleLabel ? { ...baseTheme, label: moduleLabel } : baseTheme;
 
   const normalizeId = (v = '') => String(v || '').trim().toLowerCase();
   const getProgress = (lessonId) => progresses.find(p => p.lesson_id === lessonId && studentIdentifiers.includes(normalizeId(p.student_email)));
@@ -119,6 +121,9 @@ export default function ModuleBlock({
             const isExpanded = expandedLesson === lesson.id;
             const isWatched = prog?.watched;
             const isLocked = !isTeacher && moduleLocked;
+            const isVideoLesson = (lesson.lesson_type || 'video_external') === 'video_external';
+            const videoPending = isVideoLesson && !String(lesson.video_url || '').trim();
+            const canOpenVideo = isVideoLesson && !videoPending;
             const materialLinks = lesson.material_links ? lesson.material_links.split(',').map(l => l.trim()).filter(Boolean) : [];
 
             if (isLocked) return (
@@ -138,23 +143,25 @@ export default function ModuleBlock({
                 <div className="flex items-center gap-3 p-3 sm:p-4">
                   {/* Thumbnail */}
                   <div
-                    className={`w-12 h-9 sm:w-20 sm:h-14 bg-muted rounded-xl overflow-hidden relative flex items-center justify-center shrink-0 ${lesson.lesson_type === 'video_external' ? 'cursor-pointer group' : 'cursor-default'}`}
+                    className={`w-12 h-9 sm:w-20 sm:h-14 bg-muted rounded-xl overflow-hidden relative flex items-center justify-center shrink-0 ${canOpenVideo ? 'cursor-pointer group' : 'cursor-default'}`}
                     style={{ minWidth: '3rem' }}
-                    onClick={() => lesson.lesson_type === 'video_external' && setSelectedVideo(lesson)}
+                    onClick={() => canOpenVideo && setSelectedVideo(lesson)}
                   >
-                    {lesson.thumbnail_url
+                    {lesson.thumbnail_url && !videoPending
                       ? <img src={lesson.thumbnail_url} alt={lesson.title} className="absolute inset-0 w-full h-full object-cover" />
                       : <div className={`absolute inset-0 bg-gradient-to-br ${theme.color} opacity-30`} />
                     }
                     <div className="relative w-7 h-7 rounded-full bg-white/90 flex items-center justify-center shadow-md z-10 group-hover:scale-110 transition-transform">
-                      {lesson.lesson_type === 'text_written'
-                        ? <FileText size={12} className="text-blue-500" />
-                        : lesson.lesson_type === 'content_external'
-                          ? <Globe size={12} className="text-green-500" />
-                          : <Play size={12} className="text-primary ml-0.5" />
+                      {videoPending
+                        ? <VideoOff size={12} className="text-muted-foreground" />
+                        : lesson.lesson_type === 'text_written'
+                          ? <FileText size={12} className="text-blue-500" />
+                          : lesson.lesson_type === 'content_external'
+                            ? <Globe size={12} className="text-green-500" />
+                            : <Play size={12} className="text-primary ml-0.5" />
                       }
                     </div>
-                    {lesson.duration && (
+                    {lesson.duration && !videoPending && (
                       <span className="absolute bottom-1 right-1 bg-black/70 text-white text-[9px] px-1 py-0.5 rounded z-10">{lesson.duration}</span>
                     )}
                   </div>
@@ -176,7 +183,12 @@ export default function ModuleBlock({
                           <EyeOff size={9} /> Oculta para alunos
                         </span>
                       )}
-                      {lesson.duration && (
+                      {videoPending && (
+                        <span role="status" className="text-[10px] text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full font-semibold">
+                          Vídeo em preparação
+                        </span>
+                      )}
+                      {lesson.duration && !videoPending && (
                         <span className="text-[10px] text-muted-foreground flex items-center gap-1">
                           <Clock size={9} /> {lesson.duration}
                         </span>

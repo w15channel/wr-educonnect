@@ -1,6 +1,7 @@
 import React from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterCourseRecords } from '@/lib/courseScope';
 import { toast } from 'sonner';
 import { KeyRound, Check, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -14,13 +15,13 @@ export default function ModuleUnlockPanel({ course = 'tcc', adminEmail = '' }) {
 
   const { data: requests = [], isLoading } = useQuery({
     queryKey: ['module-unlock-requests-admin', course],
-    queryFn: () => base44.entities.ModuleUnlockRequest.filter({ course, status: 'pending' }, '-created_date', 200),
+    queryFn: () => filterCourseRecords(base44.entities.ModuleUnlockRequest, course, { status: 'pending' }, '-created_date', 200),
   });
 
   const moduleRequests = requests.filter((request) => request.request_type !== 'exam');
 
   const resolveMutation = useMutation({
-    mutationFn: async ({ request, approve }) => {
+    mutationFn: async (/** @type {{ request: { id: string, student_email: string, student_name?: string, course?: string, module_number: number }, approve: boolean }} */ { request, approve }) => {
       if (approve) {
         await base44.entities.StudentModuleUnlock.create({
           student_email: request.student_email,
@@ -40,6 +41,8 @@ export default function ModuleUnlockPanel({ course = 'tcc', adminEmail = '' }) {
     onSuccess: (_data, variables) => {
       queryClient.invalidateQueries({ queryKey: ['module-unlock-requests-admin', course] });
       queryClient.invalidateQueries({ queryKey: ['ranking-module-unlocks'] });
+      queryClient.invalidateQueries({ queryKey: ['module-unlocks'] });
+      queryClient.invalidateQueries({ queryKey: ['ofensiva-module-unlocks'] });
       toast.success(variables.approve
         ? 'Módulo liberado para o aluno!'
         : 'Pedido recusado.');

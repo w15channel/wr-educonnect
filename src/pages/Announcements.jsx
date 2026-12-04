@@ -11,9 +11,10 @@ import { Textarea } from '@/components/ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import { format } from 'date-fns';
-import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
+import { loadVisibleAnnouncements } from '@/lib/announcementVisibility';
 import { ptBR } from 'date-fns/locale';
 import { linkifyText } from '@/lib/utils';
+import { toast } from 'sonner';
 
 const EMPTY_FORM = { title: '', content: '', type: 'info' };
 
@@ -59,20 +60,13 @@ export default function Announcements() {
     const stored = localStorage.getItem('wr-edu-read-announcements');
     return stored ? JSON.parse(stored) : [];
   });
-  const { course: routeCourse } = useCourseFilteredEmails();
-  const activeCourse = routeCourse || session?.course || 'tcc';
   const pathParts = location.pathname.split('/').filter(Boolean);
   const prefix = pathParts[0] && pathParts[1] ? `/${pathParts[0]}/${pathParts[1]}` : '';
 
-  const { data: allAnnouncements = [] } = useQuery({
-    queryKey: ['announcements-all'],
-    queryFn: () => base44.entities.Announcement.list('-created_date', 100),
-  });
-
-  const announcements = allAnnouncements.filter(a => {
-    const sameCourse = a.course === activeCourse || (!a.course && activeCourse === 'tcc');
-    const allowedRecipient = isTeacher || !a.recipient_email || a.recipient_email === session?.email;
-    return sameCourse && allowedRecipient;
+  const course = session?.course || 'tcc';
+  const { data: announcements = [], isLoading: loadingAnnouncements, isError: announcementsError, refetch: reloadAnnouncements } = useQuery({
+    queryKey: ['visible-announcements', isTeacher ? 'admin' : session?.email, isTeacher ? 'geral' : course, 100],
+    queryFn: () => loadVisibleAnnouncements(base44.entities.Announcement, { email: session?.email, course, isAdmin: isTeacher }),
   });
   const { data: testimonialQueue = [] } = useQuery({
     queryKey: ['testimonial-queue'],
@@ -80,29 +74,38 @@ export default function Announcements() {
     enabled: isTeacher,
   });
 
+  const invalidateAnnouncements = () => Promise.all([
+    queryClient.invalidateQueries({ queryKey: ['visible-announcements'] }),
+    queryClient.invalidateQueries({ queryKey: ['announcements'] }),
+    queryClient.invalidateQueries({ queryKey: ['overcoming-wall-institutional'] }),
+    queryClient.invalidateQueries({ queryKey: ['overcoming-wall-bootstrap'] }),
+  ]);
+
   const createMutation = useMutation({
-    mutationFn: (data) => adminApi.create('Announcement', { ...data, course: activeCourse }),
+    mutationFn: (/** @type {typeof EMPTY_FORM} */ data) => adminApi.create('Announcement', { ...data, is_general: true }),
     onSuccess: () => {
-      queryClient.invalidateQueries({ queryKey: ['announcements-all'] });
-      queryClient.invalidateQueries({ queryKey: ['announcements'] });
+      invalidateAnnouncements();
       setShowForm(false);
       setForm(EMPTY_FORM);
     },
+    onError: (error) => toast.error(error?.message || 'Não foi possível publicar o aviso.'),
   });
 
   const updateMutation = useMutation({
-    mutationFn: ({ id, data }) => adminApi.update('Announcement', id, data),
+    mutationFn: (/** @type {{ id: string, data: typeof EMPTY_FORM }} */ { id, data }) => adminApi.update('Announcement', id, data),
     onSuccess: () => {
-      queryClient.invalidateQueries({ queryKey: ['announcements-all'] });
+      invalidateAnnouncements();
       setShowForm(false);
       setEditingItem(null);
       setForm(EMPTY_FORM);
     },
+    onError: (error) => toast.error(error?.message || 'Não foi possível atualizar o aviso.'),
   });
 
   const deleteMutation = useMutation({
     mutationFn: (id) => adminApi.delete('Announcement', id),
-    onSuccess: () => queryClient.invalidateQueries({ queryKey: ['announcements-all'] }),
+    onSuccess: invalidateAnnouncements,
+    onError: (error) => toast.error(error?.message || 'Não foi possível excluir o aviso.'),
   });
   const approveTestimonialMutation = useMutation({
     mutationFn: ({ id, approved }) => base44.entities.Testimonial.update(id, { approved }),
@@ -120,7 +123,7 @@ export default function Announcements() {
   };
 
   const handleSave = () => {
-    if (editingItem) updateMutation.mutate({ id: editingItem.id, data: { ...form, course: activeCourse } });
+    if (editingItem) updateMutation.mutate({ id: editingItem.id, data: form });
     else createMutation.mutate(form);
   };
 
@@ -144,7 +147,7 @@ export default function Announcements() {
               </span>
             )}
           </div>
-          <p className="text-muted-foreground text-sm mt-0.5">Comunicados e lembretes da turma</p>
+          <p className="text-muted-foreground text-sm mt-0.5">{isTeacher ? 'Comunicados de todos os cursos e avisos gerais do portal' : 'Comunicados e lembretes disponíveis para você'}</p>
         </div>
         {isTeacher && (
           <Dialog open={showForm} onOpenChange={(v) => { setShowForm(v); if (!v) { setEditingItem(null); setForm(EMPTY_FORM); } }}>
@@ -164,7 +167,7 @@ export default function Announcements() {
                     <SelectItem value="urgent">🚨 Urgente</SelectItem>
                   </SelectContent>
                 </Select>
-                <Button onClick={handleSave} disabled={!form.content} className="w-full">
+                <Button onClick={handleSave} disabled={!form.content || createMutation.isPending || updateMutation.isPending} className="w-full">
                   {editingItem ? 'Salvar Alterações' : 'Publicar Aviso'}
                 </Button>
               </div>
@@ -173,7 +176,11 @@ export default function Announcements() {
         )}
       </div>
 
-      {announcements.length === 0 ? (
+      {loadingAnnouncements ? (
+        <p role="status" className="py-10 text-center text-sm text-muted-foreground">Carregando avisos...</p>
+      ) : announcementsError ? (
+        <p role="alert" className="py-10 text-center text-sm text-destructive">Não foi possível carregar os avisos. <button type="button" className="underline" onClick={() => reloadAnnouncements()}>Tentar novamente</button></p>
+      ) : announcements.length === 0 ? (
         <div className="text-center py-20 text-muted-foreground">
           <BellOff size={48} className="mx-auto mb-4 opacity-20" />
           <p className="text-lg font-semibold">Nenhum aviso publicado</p>

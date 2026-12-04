@@ -8,7 +8,7 @@ export default function ModuleTrophies({ completions = [], compact = false }) {
     <span className="inline-flex flex-wrap items-center gap-1" aria-label={`${completions.length} troféus de módulo`}>
       {completions.map((item) => {
         const trophy = trophyForModule(item.moduleNumber);
-        return <span key={item.moduleNumber} title={`Troféu do Módulo ${item.moduleNumber}`} className={`inline-flex items-center justify-center rounded-full border ${trophy.surface} ${compact ? 'h-5 w-5' : 'h-7 w-7'}`}><Trophy className={trophy.color} size={compact ? 12 : 15} /></span>;
+        return <span key={`${item.course || 'tcc'}:${item.moduleNumber}`} title={`Troféu do Módulo ${item.moduleNumber} · ${item.course || 'tcc'}`} className={`inline-flex items-center justify-center rounded-full border ${trophy.surface} ${compact ? 'h-5 w-5' : 'h-7 w-7'}`}><Trophy className={trophy.color} size={compact ? 12 : 15} /></span>;
       })}
     </span>
   );

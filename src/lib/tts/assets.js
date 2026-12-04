@@ -1,20 +1,23 @@
 // Assets do TTS in-browser e onde eles ficam hospedados.
 //
 // Os arquivos vivem VERSIONADOS no próprio repositório, em public/tts-assets/
-// (commit dcb7147). Em produção o app os baixa de
-// raw.githubusercontent.com (commit pinado, URL estável para sempre); em
-// desenvolvimento o Vite serve a pasta public/tts-assets diretamente
-// (VITE_TTS_ASSET_BASE="/tts-assets"). Após o primeiro download os bytes
-// ficam no IndexedDB do dispositivo.
+// (commit dcb7147). Sem configuração, o app tenta baixá-los de
+// raw.githubusercontent.com no commit pinado. Um commit fixo não garante
+// acesso: o raw depende da visibilidade do repositório, que pode mudar.
+// O Vite pode servir public/tts-assets com VITE_TTS_ASSET_BASE="/tts-assets",
+// mas a hospedagem e os downloads devem ser validados antes de publicar.
+// Após o primeiro download os bytes ficam no IndexedDB do dispositivo.
 //
-// O runtime do ORT (ort-wasm-simd-threaded.*) também está em public/tts-assets:
-// o app importa `onnxruntime-web/wasm` (EP WASM puro) e, em runtime, o ORT
-// busca os próprios arquivos a partir de ASSET_BASE (cache HTTP).
+// O runtime do ORT (ort-wasm-simd-threaded.wasm, ~14,8 MB) também está em
+// public/tts-assets e vai para o IndexedDB no download: o app entrega o
+// binário diretamente ao ORT (env.wasm.wasmBinary) e a PRIMEIRA síntese
+// funciona offline. Quem tem download antigo (sem o kernel no IDB) segue
+// no caminho anterior — o ORT busca de ASSET_BASE (cache HTTP).
 //
 // Por que raw.githubusercontent.com e não um GitHub Release? O modelo FP16
 // validado (163 MB) passou a ser distribuído dividido em 3 partes, cada uma
-// abaixo do limite de 100 MB do git — assim a distribuição acontece com
-// zero intervenção manual (nada de upload de release).
+// abaixo do limite de 100 MB do git. A distribuição por raw dependia da
+// visibilidade do repositório; planeje um endereço alternativo antes do corte.
 
 const ASSET_BASE_COMMIT = 'dcb714724139c58801c830c134acffde56f191a1';
 
@@ -29,12 +32,15 @@ export const ASSET_BASE = (
 /**
  * Manifesto dos assets baixados no IndexedDB: nome lógico → arquivo em
  * public/tts-assets + tamanho exato (usado para validar o download).
- * Tamanhos em bytes. (Os arquivos do runtime ORT NÃO estão aqui: o ORT
- * busca os próprios a partir de ASSET_BASE em runtime.)
+ * Tamanhos em bytes.
  *
  * O modelo de voz é o Kokoro-82M FP16 validado, dividido em 3 partes
  * (A: entrada→encoder/decodificador, B: decodificador→features,
  * C: HiFi-GAN→waveform). Cada parte tem menos de 100 MB, o limite do git.
+ *
+ * `ortWasm` é o kernel do runtime ORT: opcional para a voz existir
+ * (sem ele o ORT busca de ASSET_BASE), mas baixa junto para a primeira
+ * síntese funcionar offline (wasmBinary).
  */
 export const ASSETS = {
   modelA: { file: 'kokoro-partA.onnx', size: 56905643, label: 'Modelo de voz — parte A (Kokoro-82M)' },
@@ -44,6 +50,7 @@ export const ASSETS = {
   espeakWasm: { file: 'espeak-ng.wasm', size: 305592, label: 'Conversor texto→fonemas' },
   espeakManifest: { file: 'espeak-manifest.json', size: 9015, label: 'Conversor texto→fonemas' },
   espeakData: { file: 'espeak-data.data', size: 5634073, label: 'Conversor texto→fonemas' },
+  ortWasm: { file: 'ort-wasm-simd-threaded.wasm', size: 14848852, label: 'Runtime ORT — kernels WASM (offline)' },
 };
 
 /** Total de bytes baixados na primeira vez. */
@@ -56,7 +63,7 @@ export function assetUrl(name) {
   return `${ASSET_BASE}/${asset.file}`;
 }
 
-/** Formata bytes para exibição ("162 MB", "5,9 MB"). */
+/** Formata bytes para exibição ("176 MB", "5,9 MB"). */
 export function formatBytes(bytes) {
   if (!Number.isFinite(bytes) || bytes <= 0) return '0 MB';
   if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(1).replace('.', ',')} MB`;

@@ -1,25 +1,19 @@
 import React, { useMemo, useState } from 'react';
 import { useOutletContext } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { ArrowLeft, CheckCircle, MessageSquare, Search, Shuffle, Sparkles } from 'lucide-react';
+import { ArrowLeft, CheckCircle, MessageSquare, Search, Sparkles } from 'lucide-react';
 import { toast } from 'sonner';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
 import { adminApi } from '@/lib/adminApi';
-import { LESSON_FEEDBACK_OPTIONS, randomLessonFeedback } from '@/lib/lessonFeedback';
 import { sortBySequence } from '@/lib/sequenceUtils';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
 
 function AnswerCard({ progress, lesson }) {
   const queryClient = useQueryClient();
-  const [feedback, setFeedback] = useState(randomLessonFeedback());
-
   const saveMutation = useMutation({
-    mutationFn: async () => {
-      if (!feedback.trim()) throw new Error('Escreva uma devolutiva para publicar.');
-      return adminApi.update('LessonProgress', progress.id, { watched: true });
-    },
+    mutationFn: () => adminApi.update('LessonProgress', progress.id, { watched: true }),
     onSuccess: async () => {
       await queryClient.invalidateQueries({ queryKey: ['lesson-answers-progress'] });
       toast.success('Participação validada para o aluno.');
@@ -57,13 +51,9 @@ function AnswerCard({ progress, lesson }) {
       </div>
 
       <div className="mt-4 pt-4 border-t border-border">
-        <div className="flex items-center justify-between gap-2">
-          <label className="text-xs font-semibold text-muted-foreground" htmlFor={`feedback-${progress.id}`}>Observação pedagógica</label>
-          <button type="button" onClick={() => setFeedback(randomLessonFeedback())} className="inline-flex items-center gap-1 text-[11px] font-bold text-primary hover:underline">
-            <Shuffle size={11} /> Sortear outra resposta
-          </button>
-        </div>
-        <Textarea id={`feedback-${progress.id}`} value={feedback} onChange={(event) => setFeedback(event.target.value)} rows={3} className="mt-1 text-sm" />
+        <p className="text-xs text-muted-foreground">
+          Esta ação apenas confirma a participação. Esta tela ainda não salva nem envia observações pedagógicas.
+        </p>
         <Button onClick={() => saveMutation.mutate()} disabled={saveMutation.isPending} size="sm" className="w-full mt-2">
           {saveMutation.isPending ? 'Validando...' : 'Confirmar participação'}
         </Button>
@@ -73,22 +63,26 @@ function AnswerCard({ progress, lesson }) {
 }
 
 export default function LessonAnswers() {
-  const { user: session } = useOutletContext();
+  const { user: session } = /** @type {{ user: { course?: string | null } | null }} */ (useOutletContext());
+  const course = session?.course || 'tcc';
+  return <CourseLessonAnswers key={course} course={course} />;
+}
+
+function CourseLessonAnswers({ course }) {
   const [search, setSearch] = useState('');
   const [lessonFilter, setLessonFilter] = useState(() => new URLSearchParams(window.location.search).get('lesson') || 'all');
-  const course = session?.course || 'tcc';
 
   const { data: lessons = [], isLoading: lessonsLoading } = useQuery({
     queryKey: ['lesson-answers-lessons', course],
-    queryFn: () => base44.entities.RecordedLesson.filter({ course }, 'order', 200),
+    queryFn: () => filterCourseRecords(base44.entities.RecordedLesson, course, {}, 'order', 200),
   });
   const { data: progresses = [], isLoading: progressLoading } = useQuery({
-    queryKey: ['lesson-answers-progress'],
-    queryFn: () => base44.entities.LessonProgress.list('-created_date', 5000),
+    queryKey: ['lesson-answers-progress', course, lessons.map((lesson) => lesson.id)],
+    queryFn: () => filterByParentIds(base44.entities.LessonProgress, 'lesson_id', lessons.map((lesson) => lesson.id), {}, '-created_date', 5000),
+    enabled: lessons.length > 0,
   });
   const orderedLessons = useMemo(() => sortBySequence(lessons), [lessons]);
   const lessonById = useMemo(() => new Map(orderedLessons.map((lesson) => [lesson.id, lesson])), [orderedLessons]);
-  const scoreByAnswer = useMemo(() => new Map(), []);
   const answers = progresses.filter((progress) => {
     if (!lessonById.has(progress.lesson_id) || (!progress.summary && !progress.comment)) return false;
     if (lessonFilter !== 'all' && progress.lesson_id !== lessonFilter) return false;
@@ -107,15 +101,14 @@ export default function LessonAnswers() {
         <div className="flex items-start gap-3">
           <div className="w-11 h-11 rounded-2xl bg-purple-600 text-white flex items-center justify-center shadow-lg shadow-purple-500/20"><Sparkles size={20} /></div>
           <div>
-            <p className="text-xs uppercase tracking-[0.18em] font-black text-purple-600">Central de devolutivas</p>
-            <h1 className="text-2xl font-black text-foreground mt-1">Notas e feedback das aulas</h1>
-            <p className="text-sm text-muted-foreground mt-1">Avalie as opiniões e os resumos dos alunos em um espaço exclusivo.</p>
+            <p className="text-xs uppercase tracking-[0.18em] font-black text-purple-600">Acompanhamento das aulas</p>
+            <h1 className="text-2xl font-black text-foreground mt-1">Participações nas aulas</h1>
+            <p className="text-sm text-muted-foreground mt-1">Acompanhe os comentários e os resumos dos alunos em um espaço exclusivo.</p>
           </div>
         </div>
         <div className="flex flex-wrap gap-2 mt-5 text-xs font-bold">
           <span className="rounded-full bg-card border border-border px-3 py-1.5">{answers.length} resposta(s)</span>
-          <span className="rounded-full bg-amber-50 border border-amber-200 text-amber-700 px-3 py-1.5">{pendingCount} aguardando avaliação</span>
-          <span className="rounded-full bg-purple-50 border border-purple-200 text-purple-700 px-3 py-1.5">{LESSON_FEEDBACK_OPTIONS.length} feedbacks sugeridos</span>
+          <span className="rounded-full bg-amber-50 border border-amber-200 text-amber-700 px-3 py-1.5">{pendingCount} aguardando confirmação</span>
         </div>
       </section>
 
@@ -132,7 +125,7 @@ export default function LessonAnswers() {
       ) : answers.length === 0 ? (
         <div className="py-16 text-center rounded-2xl border border-dashed border-border text-muted-foreground"><MessageSquare size={40} className="mx-auto mb-3 opacity-25" /><p className="font-bold">Nenhuma resposta encontrada.</p><p className="text-sm mt-1">Novos resumos e comentários aparecerão aqui.</p></div>
       ) : (
-        <div className="space-y-4">{answers.map((progress) => <AnswerCard key={progress.id} progress={progress} lesson={lessonById.get(progress.lesson_id)} scoreItem={scoreByAnswer.get(`${progress.student_email}::${progress.lesson_id}`)} reviewerEmail={session?.email} />)}</div>
+        <div className="space-y-4">{answers.map((progress) => <AnswerCard key={progress.id} progress={progress} lesson={lessonById.get(progress.lesson_id)} />)}</div>
       )}
     </main>
   );

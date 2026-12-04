@@ -4,7 +4,6 @@ import { base44 } from '@/api/base44Client';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Send, ArrowLeft, Smile, Minus, Square, X, Share2 } from 'lucide-react';
 import { toast } from 'sonner';
-import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import StudentProfileCard from '@/components/shared/StudentProfileCard';
 import VoiceDictationButton from '@/components/shared/VoiceDictationButton';
 import { getDMSessionId, LUNA_DM_EMAIL, LUNA_DM_NAME } from '@/lib/lunaDM';
@@ -31,21 +30,24 @@ export default function DirectMessage() {
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const [text, setText] = useState('');
+  const [sending, setSending] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
   const bottomRef = useRef(null);
-  const { emails: courseEmails, codePrefix } = useCourseFilteredEmails(session);
-  const usesCodeSession = !!(session?.code || session?.codeId);
+  const isAdmin = session?.role === 'admin';
+  const usesCodeSession = !isAdmin && !!(session?.code || session?.codeId);
+  const activeCourse = session?.course || 'tcc';
 
-  const { data: codes = [] } = useQuery({
+  const { data: codes = [], isLoading: loadingContacts, error: contactsError, refetch: reloadContacts } = useQuery({
     queryKey: usesCodeSession
-      ? ['overcoming-wall-bootstrap', session?.course || 'tcc', session?.email]
+      ? ['overcoming-wall-bootstrap', session?.course || 'tcc', session?.email, session?.codeId || session?.code]
       : ['access-codes', session?.email],
     queryFn: async () => {
-      if (!usesCodeSession) return { accessCodes: await base44.entities.AccessCode.list('-created_date', 200) };
+      if (!usesCodeSession) return { accessCodes: await base44.entities.AccessCode.list('-created_date', 2000) };
       const response = await base44.functions.invoke('manageOvercomingWall', {
         action: 'bootstrap', course: session?.course || 'tcc', actor_email: session?.email,
         access_code: session?.code, access_code_id: session?.codeId,
       });
+      if (response.data?.error || response.data?.success === false) throw new Error(response.data.error || 'Falha ao carregar contatos.');
       return response.data;
     },
     select: (data) => data?.accessCodes || [],
@@ -60,15 +62,23 @@ export default function DirectMessage() {
     enabled: !usesCodeSession,
   });
 
+  const normalizedTargetEmail = String(decodeURIComponent(targetEmail || '')).trim().toLowerCase();
+  const targetCode = codes.find(c => String(c.student_email || '').trim().toLowerCase() === normalizedTargetEmail
+    && (isAdmin || (c.course || 'tcc') === activeCourse));
+  const canMessageTarget = normalizedTargetEmail === LUNA_DM_EMAIL || Boolean(targetCode);
   const sessionId = session?.email ? getDMSessionId(session.email, decodeURIComponent(targetEmail)) : null;
 
-  const { data: messages = [] } = useQuery({
+  const { data: messages = [], isLoading: loadingMessages, error: messagesError, refetch: reloadMessages } = useQuery({
     queryKey: ['dm', sessionId],
     queryFn: async () => {
-      const response = await base44.functions.invoke('saveStudentRecord', { action: 'listChatMessages', session_id: sessionId });
+      const response = await base44.functions.invoke('saveStudentRecord', {
+        action: 'listChatMessages', session_id: sessionId, peer_email: targetCode?.student_email || normalizedTargetEmail,
+        actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
+      });
+      if (response.data?.error || response.data?.success === false) throw new Error(response.data.error || 'Falha ao carregar mensagens.');
       return response.data?.records || [];
     },
-    enabled: !!sessionId,
+    enabled: !!sessionId && canMessageTarget && (!loadingContacts || normalizedTargetEmail === LUNA_DM_EMAIL),
     refetchInterval: 3000,
   });
 
@@ -88,9 +98,10 @@ export default function DirectMessage() {
 
   const getTargetInfo = () => {
     const dec = decodeURIComponent(targetEmail);
-    if (dec === LUNA_DM_EMAIL) return { email: dec, name: LUNA_DM_NAME, nickname: 'Sua assistente na WR-EDU', color: '#d97706', photo: null, online: true, lastSeen: new Date() };
+    if (normalizedTargetEmail === LUNA_DM_EMAIL) return { email: dec, name: LUNA_DM_NAME, nickname: 'Sua assistente na WR-EDU', color: '#d97706', photo: null, online: true, lastSeen: new Date() };
     const normalizedTarget = dec.trim().toLowerCase();
-    const code = codes.find(c => String(c.student_email || '').trim().toLowerCase() === normalizedTarget);
+    const code = codes.find(c => String(c.student_email || '').trim().toLowerCase() === normalizedTarget
+      && (isAdmin || (c.course || 'tcc') === activeCourse));
     const profile = profiles.find(p => [p.student_email, p.email].some(email => String(email || '').trim().toLowerCase() === normalizedTarget));
     const lastSeen = code?.last_seen_at ? new Date(code.last_seen_at) : null;
     const online = code?.is_online && lastSeen && Date.now() - lastSeen.getTime() < 90000;
@@ -117,17 +128,9 @@ export default function DirectMessage() {
   };
   const statusText = target.online ? 'Online agora' : formatLastSeen(target.lastSeen);
   const normalizedSessionEmail = String(session?.email || '').trim().toLowerCase();
-  const normalizedTargetEmail = String(target.email || '').trim().toLowerCase();
   const myCode = codes.find(c => String(c.student_email || '').trim().toLowerCase() === normalizedSessionEmail);
   const myColor = myCode?.profile_avatar_color || '#f97316';
   const CHAT_EMOJIS = ['😊','😂','😍','🥰','😭','😤','🤔','😅','🙏','❤️','🔥','✨','👏','🎉','💪','😎'];
-  const targetCode = codes.find(c => String(c.student_email || '').trim().toLowerCase() === normalizedTargetEmail);
-  const normalizedCourseEmails = courseEmails && new Set([...courseEmails].map(email => String(email).trim().toLowerCase()));
-  const sameCourse = !session?.course || targetCode?.course === session.course || (session.course === 'tcc' && !targetCode?.course);
-  const canMessageTarget = normalizedTargetEmail === LUNA_DM_EMAIL || Boolean(targetCode
-    && sameCourse
-    && (!codePrefix || String(targetCode.code || '').toUpperCase().startsWith(codePrefix))
-    && (!normalizedCourseEmails || normalizedCourseEmails.has(normalizedTargetEmail)));
 
   const shareMessageExternal = async (msg) => {
     const author = msg.author_name || 'Aluno';
@@ -149,32 +152,50 @@ export default function DirectMessage() {
   };
 
   const sendMessage = async () => {
-    if (!text.trim() || !sessionId) return;
+    if (!text.trim() || !sessionId || !canMessageTarget || sending) return;
     const msg = text.trim();
-    setText('');
-    await base44.functions.invoke('saveStudentRecord', {
-      action: 'create',
-      entity: 'ChatMessage',
-      data: {
-        session_id: sessionId,
-        author_name: session?.name || 'Eu',
-        author_email: session?.email || '',
-        content: msg,
-        is_hand_raised: false,
-      },
-    });
-    queryClient.invalidateQueries({ queryKey: ['dm', sessionId] });
+    setSending(true);
+    try {
+      const response = await base44.functions.invoke('saveStudentRecord', {
+        action: 'create',
+        entity: 'ChatMessage',
+        peer_email: targetCode?.student_email || normalizedTargetEmail,
+        actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
+        data: {
+          session_id: sessionId,
+          author_name: session?.name || 'Eu',
+          author_email: session?.email || '',
+          content: msg,
+          is_hand_raised: false,
+        },
+      });
+      if (response.data?.error || response.data?.success === false) throw new Error(response.data.error || 'Falha ao enviar mensagem.');
+      setText((current) => current.trim() === msg ? '' : current);
+      await queryClient.invalidateQueries({ queryKey: ['dm', sessionId] });
+    } catch (error) {
+      toast.error(error?.message || 'Não foi possível enviar a mensagem.');
+    } finally {
+      setSending(false);
+    }
   };
 
   const handleKey = (e) => {
     if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendMessage(); }
   };
 
+  if (loadingContacts && normalizedTargetEmail !== LUNA_DM_EMAIL) {
+    return <div role="status" className="p-6 text-center text-muted-foreground">Carregando contato...</div>;
+  }
+
+  if (contactsError && normalizedTargetEmail !== LUNA_DM_EMAIL) {
+    return <div role="alert" className="p-6 text-center text-destructive">Não foi possível carregar os contatos. <button type="button" className="underline" onClick={() => reloadContacts()}>Tentar novamente</button></div>;
+  }
+
   if (!canMessageTarget) {
     return (
       <div className="p-6 text-center text-muted-foreground">
         <button onClick={() => navigate('../chat')} className="text-primary text-sm hover:underline mb-4">← Voltar ao chat geral</button>
-        <p>Este aluno não pertence à turma atual.</p>
+        <p>Este contato não está disponível.</p>
       </div>
     );
   }
@@ -214,7 +235,7 @@ export default function DirectMessage() {
 
         <div className="h-[calc(100%-8rem)] flex flex-col bg-background dark:bg-black">
           <div className="flex-1 overflow-y-auto px-4 py-3 space-y-1 bg-background dark:bg-black">
-            {messages.length === 0 && (
+            {loadingMessages ? <p role="status" className="p-4 text-center text-sm text-muted-foreground">Carregando mensagens...</p> : messagesError ? <p role="alert" className="p-4 text-center text-sm text-destructive">Não foi possível carregar as mensagens. <button type="button" className="underline" onClick={() => reloadMessages()}>Tentar novamente</button></p> : messages.length === 0 && (
               <div className="flex flex-col items-center justify-center h-full gap-2 text-center text-muted-foreground">
                 <MSNAvatar color={target.color} size={58} />
                 <p className="font-bold text-foreground dark:text-white">Inicie a conversa com {target.name}!</p>
@@ -260,7 +281,7 @@ export default function DirectMessage() {
               <VoiceDictationButton value={text} onChange={setText} />
               <button
                 onClick={sendMessage}
-                disabled={!text.trim()}
+                disabled={!text.trim() || sending}
                 className="h-9 px-4 rounded bg-rose-500 text-white text-sm font-semibold hover:bg-rose-600 disabled:opacity-50"
               >
                 <Send size={14} className="inline mr-1"/>Enviar

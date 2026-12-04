@@ -1,4 +1,17 @@
-const psychoanalysisCurriculum = [
+import mod1 from '../../lib/apostila/psicanalise/mod1.js';
+import mod2 from '../../lib/apostila/psicanalise/mod2.js';
+import mod3 from '../../lib/apostila/psicanalise/mod3.js';
+import mod4 from '../../lib/apostila/psicanalise/mod4.js';
+import mod5 from '../../lib/apostila/psicanalise/mod5.js';
+import mod6 from '../../lib/apostila/psicanalise/mod6.js';
+import mod7 from '../../lib/apostila/psicanalise/mod7.js';
+import mod8 from '../../lib/apostila/psicanalise/mod8.js';
+import mod9 from '../../lib/apostila/psicanalise/mod9.js';
+import mod10 from '../../lib/apostila/psicanalise/mod10.js';
+
+// As descrições originais identificam registros antigos que apenas salvaram o
+// conteúdo provisório. A ordem e os títulos também preservam os IDs de progresso.
+export const legacyPsychoanalysisCurriculum = [
   ['Origens e fundamentos da psicanálise', [
     ['O surgimento da psicanálise', 'A psicanálise surgiu no final do século XIX como uma investigação dos processos psíquicos e do sofrimento humano.'],
     ['Freud e o contexto histórico', 'As ideias de Freud se desenvolveram em diálogo com a medicina, a cultura e os debates de seu tempo.'],
@@ -70,4 +83,12 @@ const psychoanalysisCurriculum = [
     ['Formação continuada', 'O desenvolvimento profissional inclui leitura crítica, supervisão e atualização permanente.'],
   ]],
 ];
+
+const workbookContents = [mod1, mod2, mod3, mod4, mod5, mod6, mod7, mod8, mod9, mod10];
+
+const psychoanalysisCurriculum = legacyPsychoanalysisCurriculum.map(([subtitle, lessons], moduleIndex) => [
+  subtitle,
+  lessons.map(([title], lessonIndex) => [title, workbookContents[moduleIndex][lessonIndex]]),
+]);
+
 export default psychoanalysisCurriculum;

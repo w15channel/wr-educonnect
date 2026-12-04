@@ -6,7 +6,7 @@ import { ClickableStudent } from '@/components/shared/StudentProfileCard';
 import { useQueryClient, useQuery } from '@tanstack/react-query';
 import useProfessorAutoReactions from '@/hooks/useProfessorAutoReactions';
 import { toast } from 'sonner';
-import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
+import { COMMUNITY_COURSES, communitySessionId, courseForCommunitySession } from '@/lib/communityScope';
 import { getAvatarPrefixedName } from '@/lib/avatarUtils';
 import { resolveStudentIdentity } from '@/lib/studentIdentity';
 import { adminApi } from '@/lib/adminApi';
@@ -20,7 +20,7 @@ import ChatReactions from '@/components/chat/ChatReactions';
 import ChatContacts from '@/components/chat/ChatContacts';
 import ChatComposer from '@/components/chat/ChatComposer';
 import VoiceDictationButton from '@/components/shared/VoiceDictationButton';
-import { getDMSessionId, isLunaDistribution, LUNA_DM_EMAIL, LUNA_DM_NAME } from '@/lib/lunaDM';
+import { getDMSessionId, getDMOtherParticipant, isLunaDistribution, LUNA_DM_EMAIL, LUNA_DM_NAME } from '@/lib/lunaDM';
 
 const WALL_EMOJIS = ['🙂', '😉', '😄', '😛', '😮', '😢', '😎', '❤️', '💔', '👍', '👎', '☕', '🍕', '😴', '🌹', '🥀', '💋', '👏', '💪', '✨', '🎉', '🌟', '🎓', '🚀'];
 
@@ -28,8 +28,6 @@ const MSN_LOGO_URL = 'https://media.base44.com/images/public/69f55577840a3c93cee
 const ATTENTION_PREFIX = '[MSN_ATTENTION]';
 
 const MSN_COLORS = ['#4f6edc', '#0a7ad1', '#9a59c5', '#de4f8b', '#f2a327', '#17a589'];
-
-const DM_PREFIX = 'dm_';
 
 // ── Controle de leitura das conversas particulares ──────────────────────────
 // Persiste em localStorage um mapa sessionId → timestamp da última leitura.
@@ -100,11 +98,8 @@ function AdminDMConversations({ session, students }) {
     queryKey: ['admin-dm-messages', adminEmail],
     queryFn: async () => {
       const msgs = await base44.entities.ChatMessage.list('-created_date', 2000);
-      const lowerAdmin = adminEmail.toLowerCase();
-      return msgs.filter(m =>
-        m.session_id?.startsWith(DM_PREFIX) &&
-        (m.session_id?.toLowerCase().includes(lowerAdmin) || m.session_id?.toLowerCase().includes(LUNA_DM_EMAIL))
-      );
+      return msgs.filter((msg) => getDMOtherParticipant(msg.session_id, adminEmail)
+        || getDMOtherParticipant(msg.session_id, LUNA_DM_EMAIL));
     },
     refetchInterval: 5000,
   });
@@ -503,11 +498,11 @@ export default function ClassChat() {
   const [replyTarget, setReplyTarget] = useState(null);
   const [replyText, setReplyText] = useState('');
   const [notificationsEnabled, setNotificationsEnabled] = useState(() => typeof Notification !== 'undefined' && Notification.permission === 'granted');
+  const [destination, setDestination] = useState('all');
   const lastAttentionRef = useRef(null);
 
-  const { emails: courseEmails, course: routeCourse, codePrefix } = useCourseFilteredEmails(session);
-  const userCourse = routeCourse || session?.course || 'tcc';
-  const CHAT_SESSION = `class_chat_${userCourse}`;
+  const userCourse = session?.course || 'tcc';
+  const CHAT_SESSION = communitySessionId(userCourse);
 
   const wall = useOvercomingWall({ course: userCourse, session });
   const messages = wall.messages;
@@ -520,7 +515,7 @@ export default function ClassChat() {
 
   useProfessorAutoReactions({ enabled: isAdmin, session, feed: wall.feed, reactions: wallReactions });
 
-  const courseLabel = userCourse === 'tcc' ? 'TC' : userCourse.toUpperCase();
+  const courseLabel = isAdmin ? 'Comunidade WR' : (COMMUNITY_COURSES.find((course) => course.id === userCourse)?.title || userCourse);
 
   const playAttention = () => {
     document.body.classList.add('msn-attention-shake');
@@ -550,19 +545,19 @@ export default function ClassChat() {
     if (last.is_hand_raised && last.author_email !== session?.email && last.content?.startsWith(ATTENTION_PREFIX)) {
       lastAttentionRef.current = last.id;
       playAttention();
-      if (Notification.permission === 'granted') {
+      if (typeof Notification !== 'undefined' && Notification.permission === 'granted') {
         new Notification('EDU Live Messenger', { body: last.content.replace(ATTENTION_PREFIX, '').trim(), icon: MSN_LOGO_URL });
       }
     }
   }, [messages, session?.email]);
 
   useEffect(() => {
-    if (session?.code || session?.codeId) return;
+    if (!isAdmin && (session?.code || session?.codeId)) return;
     const unsub = base44.entities.ChatMessage.subscribe((event) => {
-      if (event.data?.session_id === CHAT_SESSION) wall.refreshMessages();
+      if (event.data?.session_id === CHAT_SESSION || (isAdmin && courseForCommunitySession(event.data?.session_id))) wall.refreshMessages();
     });
     return unsub;
-  }, [CHAT_SESSION, session?.code, session?.codeId]);
+  }, [CHAT_SESSION, isAdmin, session?.code, session?.codeId]);
 
   useEffect(() => {
     if (!session?.code && !session?.codeId) return;
@@ -583,11 +578,15 @@ export default function ClassChat() {
 
   const dmBase = location.pathname.endsWith('/chat') ? location.pathname.slice(0, -5) : location.pathname;
 
-  const sendMessage = async (content, isSticker = false) => {
+  const sendMessage = async (content) => {
     if (!content.trim()) return;
-    setText('');
-    setShowPicker(false);
-    await wall.sendMessageMutation.mutateAsync(content);
+    try {
+      await wall.sendMessageMutation.mutateAsync(isAdmin ? { content, destination } : content);
+      setText('');
+      setShowPicker(false);
+    } catch (error) {
+      toast.error(error?.message || 'Não foi possível publicar a mensagem.');
+    }
   };
 
   const startEditing = (message) => {
@@ -621,7 +620,7 @@ export default function ClassChat() {
     setSharingMessageId(item.id);
     try {
       await adminApi.create('WallPublication', {
-        course: userCourse,
+        course: courseForCommunitySession(item.session_id) || item.course || userCourse,
         source_type: sourceType,
         source_id: item.id,
         title: sourceType === 'achievement' ? 'Conquista da turma' : 'Destaque da comunidade',
@@ -630,7 +629,8 @@ export default function ClassChat() {
         published_by: session?.email,
         published_at: new Date().toISOString(),
       });
-      await queryClient.invalidateQueries({ queryKey: ['overcoming-wall-institutional', userCourse] });
+      await queryClient.invalidateQueries({ queryKey: ['overcoming-wall-institutional'] });
+      await queryClient.invalidateQueries({ queryKey: ['overcoming-wall-bootstrap'] });
       toast.success(`${sourceType === 'achievement' ? 'Conquista' : 'Publicação'} encaminhada ao mural da dashboard dos alunos!`);
     } catch (error) {
       toast.error(error?.message || 'Não foi possível compartilhar a publicação.');
@@ -678,17 +678,15 @@ export default function ClassChat() {
 
   const lunaContact = { id: 'luna-dm', student_email: LUNA_DM_EMAIL, profile_name: LUNA_DM_NAME, profile_avatar_emoji: 'owl', is_active: true, is_online: true, last_seen_at: new Date().toISOString() };
   const studentContacts = codes.filter(c => c.student_email && c.student_email !== session?.email && c.is_active !== false)
-    .filter(c => codePrefix ? (c.code || '').startsWith(codePrefix) : true)
-    .filter(c => courseEmails ? courseEmails.has(c.student_email) : !userCourse || c.course === userCourse);
+    .filter((code) => isAdmin || (code.course || 'tcc') === userCourse)
+    .filter((code, index, all) => all.findIndex((item) => String(item.student_email || '').toLowerCase() === String(code.student_email).toLowerCase()) === index);
   const otherStudents = [lunaContact, ...studentContacts]
     .filter(c => {
       const resolved = wall.getStudentName(c.student_email);
       const name = resolved !== 'Um aluno da turma' ? resolved : (c.profile_name || c.student_name || c.student_email || '');
       return name.toLowerCase().includes(dmSearch.toLowerCase());
     });
-  const adminDMStudents = studentContacts
-    .filter(c => codePrefix ? (c.code || '').startsWith(codePrefix) : true)
-    .filter(c => courseEmails ? courseEmails.has(c.student_email) : !userCourse || c.course === userCourse);
+  const adminDMStudents = studentContacts;
   const onlineStudents = otherStudents.filter(isStudentOnline);
   const awayStudents = otherStudents.filter(c => !isStudentOnline(c))
     .slice()
@@ -734,7 +732,8 @@ export default function ClassChat() {
     const enabled = permission === 'granted';
     setNotificationsEnabled(enabled);
     const myCode = codes.find(c => c.student_email === session?.email);
-    if (myCode?.id) await base44.entities.AccessCode.update(myCode.id, { site_notifications_enabled: enabled });
+    const ownCodeId = session?.codeId || (myCode?.id && !String(myCode.id).startsWith('contact:') ? myCode.id : null);
+    if (ownCodeId) await base44.entities.AccessCode.update(ownCodeId, { site_notifications_enabled: enabled });
     if (enabled) new Notification('EDU Live Messenger', { body: 'Notificações ativadas neste aparelho.', icon: MSN_LOGO_URL });
   };
 
@@ -747,15 +746,23 @@ export default function ClassChat() {
         <div className="flex min-h-0 flex-1 overflow-hidden">
           {activeTab === 'geral' && <>
             <section aria-label="Mural de Superação" className="flex min-h-0 min-w-0 flex-1 flex-col">
-              <div className="shrink-0 border-b border-border bg-secondary/30 px-4 py-2.5 text-xs leading-relaxed text-muted-foreground"><strong className="font-semibold text-foreground">Inspire a turma.</strong> Compartilhe uma conquista, uma palavra de força ou um passo importante da sua jornada.</div>
+              <div className="shrink-0 border-b border-border bg-secondary/30 px-4 py-2.5 text-xs leading-relaxed text-muted-foreground"><strong className="font-semibold text-foreground">Inspire a turma.</strong> {isAdmin ? 'Histórico reunido de todos os cursos, sem mover as mensagens originais.' : 'Compartilhe uma conquista, uma palavra de força ou um passo importante da sua jornada.'}</div>
+              {isAdmin && <label className="flex flex-wrap items-center gap-2 border-b border-border px-4 py-2 text-xs text-muted-foreground">Enviar nova mensagem para:
+                <select aria-label="Destino da mensagem" className="rounded-md border border-border bg-background px-2 py-1 text-foreground" value={destination} onChange={(event) => setDestination(event.target.value)}>
+                  <option value="all">Todos os cursos</option>
+                  {COMMUNITY_COURSES.map((course) => <option key={course.id} value={course.id}>{course.title}</option>)}
+                </select>
+              </label>}
               <div className="min-h-0 flex-1 space-y-3 overflow-y-auto p-3 sm:p-4">
                 {pinnedHighlights.length > 0 && <div className="flex items-center gap-2 rounded-lg border border-primary/25 bg-primary/10 px-3 py-2 text-xs font-medium text-foreground"><Pin size={14} className="shrink-0 text-primary"/>Lembretes importantes · fixados por até 7 dias</div>}
-                {wallFeed.length === 0 ? <p className="px-3 py-8 text-center text-sm leading-relaxed text-muted-foreground">Seja a primeira pessoa a compartilhar uma mensagem de superação.</p> : wallFeed.map((msg) => {
+                {wall.isLoading ? <p role="status" className="px-3 py-8 text-center text-sm text-muted-foreground">Carregando mural...</p> : wall.error ? <div role="alert" className="px-3 py-8 text-center text-sm text-destructive">Não foi possível carregar o mural. <button type="button" className="underline" onClick={wall.refreshMessages}>Tentar novamente</button></div> : wallFeed.length === 0 ? <p className="px-3 py-8 text-center text-sm leading-relaxed text-muted-foreground">Seja a primeira pessoa a compartilhar uma mensagem de superação.</p> : wallFeed.map((msg) => {
                   const isPinned = pinnedHighlights.includes(msg);
                   const readButton = isPinned && !isAdmin ? <button type="button" onClick={() => wall.markHighlightReadMutation.mutate(highlightKey(msg))} disabled={wall.markHighlightReadMutation.isPending} className="inline-flex items-center gap-1.5 rounded-lg border border-primary/30 bg-primary/10 px-3 py-2 text-xs font-medium text-foreground hover:bg-primary/20 disabled:opacity-50" aria-label="Marcar lembrete como lido e desafixar"><CheckCheck size={14}/>Marcar como lido</button> : null;
                   if (['personal', 'notification', 'institutional', 'achievement'].includes(msg.feedType)) return <ChatFeedNotice key={msg.id} msg={msg} isPinned={isPinned} readButton={readButton} isAdmin={isAdmin} shared={sharedPublications.some((post) => post.source_type === 'achievement' && post.source_id === msg.id)} sharing={sharingMessageId === msg.id} onShare={shareToWall} monitorMention={monitorMention} reactions={msg.feedType === 'achievement' ? reactionButtons(msg, 'achievement', msg.studentEmail, msg.mentionedEmails) : null}/>;
                   const profile = getProfile(msg.author_email);
-                  return <ChatMessageItem key={msg.id} msg={msg} isMe={msg.author_email === session?.email} isAdmin={isAdmin} name={getAvatarPrefixedName(profile.name || msg.author_name, profile.emoji)} email={msg.author_email} time={formatBRT(msg.created_date)} onEdit={startEditing} onDelete={deleteMessage} onShare={shareToWall} onShareExternal={shareMessageExternal} sharing={sharingMessageId === msg.id} shared={sharedPublications.some((post) => post.source_type === 'chat' && post.source_id === msg.id)} reactions={reactionButtons(msg, 'publication', msg.author_email)}/>;
+                  const messageCourse = courseForCommunitySession(msg.session_id);
+                  const sourceLabel = isAdmin && messageCourse ? ` · ${COMMUNITY_COURSES.find((course) => course.id === messageCourse)?.title || messageCourse}` : '';
+                  return <ChatMessageItem key={msg.id} msg={msg} isMe={msg.author_email === session?.email} isAdmin={isAdmin} name={getAvatarPrefixedName(profile.name || msg.author_name, profile.emoji)} email={msg.author_email} time={`${formatBRT(msg.created_date)}${sourceLabel}`} onEdit={startEditing} onDelete={deleteMessage} onShare={shareToWall} onShareExternal={shareMessageExternal} sharing={sharingMessageId === msg.id} shared={sharedPublications.some((post) => post.source_type === 'chat' && post.source_id === msg.id)} reactions={reactionButtons(msg, 'publication', msg.author_email)}/>;
                 })}
               </div>
               <ChatComposer text={text} setText={setText} showPicker={showPicker} setShowPicker={setShowPicker} emojis={WALL_EMOJIS} onSend={sendMessage} sending={wall.sendMessageMutation.isPending} editingMessage={editingMessage} editText={editText} setEditText={setEditText} onSaveEdit={saveEdit} onCancelEdit={() => setEditingMessage(null)}/>

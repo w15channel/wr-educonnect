@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { getSession, setSession as persistSession, clearSession } from '@/lib/customAuth';
 import { base44 } from '@/api/base44Client';
+import { queryClientInstance } from '@/lib/query-client';
 
 const CustomAuthContext = createContext();
 
@@ -38,33 +39,31 @@ async function loginFromAccessLink() {
   }
 }
 
-/**
- * Verifica se o usuário retornou do fluxo de Google OAuth do Base44.
- * Se autenticado via Google, valida o email contra AdminCredential via
- * siteLogin (mode: 'admin_google') e cria a sessão admin.
- *
- * Esta função só é chamada quando NÃO há sessão existente — portanto
- * não afeta alunos que já estão logados via código de acesso.
- */
+/** A sessão local administrativa só é exibida após validação nativa no backend. */
 async function checkGoogleAuth() {
+  let user;
   try {
-    const user = await base44.auth.me();
-    if (!user || !user.email) return null;
-
-    const response = await base44.functions.invoke('siteLogin', { mode: 'admin_google' });
-    if (response?.data?.session) {
-      persistSession(response.data.session, { remember: true });
-      return response.data.session;
-    }
-  } catch {
-    // Não autenticado via Google OAuth — segue fluxo normal
+    user = await base44.auth.me();
+  } catch (error) {
+    const status = error?.status || error?.response?.status;
+    return { session: null, error: status === 401 || status === 403 ? null : 'Não foi possível confirmar a autenticação administrativa. Tente novamente.' };
   }
-  return null;
+  if (!user?.email) return { session: null, error: null };
+
+  try {
+    const response = await base44.functions.invoke('siteLogin', { mode: 'admin_google' });
+    const session = response?.data?.session;
+    if (session?.role === 'admin' && session.email) return { session, error: null };
+    return { session: null, error: 'Não foi possível confirmar o papel de administrador no Base44.' };
+  } catch (error) {
+    return { session: null, error: error?.response?.data?.error || 'Não foi possível confirmar o papel de administrador no Base44. Tente novamente.' };
+  }
 }
 
 export function CustomAuthProvider({ children }) {
   const [session, setSession] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [adminLoginError, setAdminLoginError] = useState('');
 
   useEffect(() => {
     (async () => {
@@ -76,32 +75,55 @@ export function CustomAuthProvider({ children }) {
         return;
       }
 
-      // 2. Verifica sessão existente (localStorage/sessionStorage)
+      // 2. Sessões de aluno continuam usando o fluxo por código existente.
+      // Uma sessão admin antiga não é prova de que o token ainda é válido.
       const existing = getSession();
-      if (existing) {
+      if (existing && existing.role !== 'admin') {
         setSession(existing);
         setLoading(false);
         return;
       }
 
-      // 3. Sem sessão — verifica se retornou do Google OAuth (admin)
-      const googleSession = await checkGoogleAuth();
-      setSession(googleSession);
+      // 3. Retorno do Google ou sessão admin armazenada: revalidar no servidor.
+      const result = await checkGoogleAuth();
+      if (result.session) {
+        const sameAdmin = String(existing?.email || '').trim().toLowerCase() === String(result.session.email).trim().toLowerCase();
+        const verified = { ...result.session, course: sameAdmin ? existing?.course || null : null };
+        queryClientInstance.clear();
+        persistSession(verified, { remember: true });
+        setSession(verified);
+      } else {
+        if (existing?.role === 'admin') {
+          clearSession();
+          queryClientInstance.clear();
+        }
+        setAdminLoginError(result.error || (existing?.role === 'admin' ? 'Sua sessão administrativa não pôde ser confirmada. Entre novamente com Google.' : ''));
+        setSession(null);
+      }
       setLoading(false);
     })();
   }, []);
 
   const login = () => {
+    // A mesma chave de consulta pode ter sido preenchida pela sessão anterior.
+    // Esvazie o cache antes de trocar pessoa, função ou matrícula.
+    queryClientInstance.clear();
+    setAdminLoginError('');
     setSession(getSession());
   };
 
   const logout = () => {
     clearSession();
+    queryClientInstance.clear();
+    setAdminLoginError('');
     setSession(null);
+    // Também encerra o token/cookie nativo; caso contrário um reload poderia
+    // restaurar automaticamente a sessão administrativa anterior.
+    if (session?.role === 'admin') base44.auth.logout('/');
   };
 
   return (
-    <CustomAuthContext.Provider value={{ session, loading, login, logout, isAdmin: session?.role === 'admin', isStudent: session?.role !== 'admin' }}>
+    <CustomAuthContext.Provider value={{ session, loading, login, logout, adminLoginError, isAdmin: session?.role === 'admin', isStudent: session?.role !== 'admin' }}>
       {children}
     </CustomAuthContext.Provider>
   );

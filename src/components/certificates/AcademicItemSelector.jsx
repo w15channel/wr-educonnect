@@ -68,6 +68,7 @@ export default function AcademicItemSelector({ studentEmail, course, onSelection
       .then(([scoreItems, lessons, tasks, pairings, challengeResponses, challenges, moduleClosures]) => {
         const { rows: allRows } = buildStudentAcademicData({
           studentEmail,
+          course,
           scoreItems,
           lessons,
           tasks,

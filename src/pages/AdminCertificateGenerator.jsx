@@ -30,6 +30,7 @@ import { useCustomAuth } from '@/lib/CustomAuthContext';
 import CertificateFront from '@/components/certificates/CertificateFront';
 import CertificateBack from '@/components/certificates/CertificateBack';
 import { formatDuration, parseDurationToMinutes } from '@/lib/durationUtils';
+import { certificateEnrollmentStatus, newCertificateVerificationCode, normalizeCertificateCode, saveCertificateRecord } from '@/lib/certificateRecords';
 import {
   CERTIFICATE_STYLES,
   generateCertificateBackground,
@@ -76,6 +77,7 @@ export const COURSE_LABELS = {
   tcc: 'Formacao Profissional em Terapia TC',
   psicanalise: 'Formacao Profissional em Psicanalise Freudiana',
   sexologia: 'Formacao Profissional em Sexologia Integrativa',
+  'aconselhamento-familiar': 'Formação Profissional em Aconselhamento Familiar',
 };
 
 const COURSE_TEMPLATES = {
@@ -93,6 +95,11 @@ const COURSE_TEMPLATES = {
     courseName: 'Formação Profissional em Sexologia Integrativa',
     gratificationText: 'É com imensa satisfação que certificamos que',
     bodyText: 'concluiu com êxito o curso de Formação Profissional em Sexologia Integrativa, cumprindo todos os requisitos pedagógicos, avaliações e carga horária estabelecidos pela instituição.',
+  },
+  'aconselhamento-familiar': {
+    courseName: 'Formação Profissional em Aconselhamento Familiar',
+    gratificationText: 'É com imensa satisfação que certificamos que',
+    bodyText: 'concluiu com êxito o curso de Formação Profissional em Aconselhamento Familiar, cumprindo todos os requisitos pedagógicos, avaliações e carga horária estabelecidos pela instituição.',
   },
 };
 
@@ -161,7 +168,7 @@ function randomToken(length = 4) {
 }
 
 export function makeVerifCode() {
-  return `WR-${String(new Date().getFullYear()).slice(-2)}-${randomToken(5)}`;
+  return newCertificateVerificationCode();
 }
 
 export function todayPtBr() {
@@ -174,7 +181,7 @@ export function sanitizeFileName(value) {
 }
 
 export function normalizeCode(value) {
-  return String(value || '').trim().toUpperCase().replace(/[–—−]/g, '-').replace(/\s+/g, '').replace(/[^A-Z0-9-]/g, '');
+  return normalizeCertificateCode(value);
 }
 
 export function makeVerifUrl(code) {
@@ -268,6 +275,7 @@ export default function AdminCertificateGenerator() {
   const [students, setStudents] = useState([]);
   const [studentKey, setStudentKey] = useState('');
   const [savedId, setSavedId] = useState(null);
+  const [savedCourse, setSavedCourse] = useState('');
   const [isGenerating, setIsGenerating] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
   const [isRescuing, setIsRescuing] = useState(false);
@@ -346,7 +354,8 @@ export default function AdminCertificateGenerator() {
   const loadPendingRequests = useCallback(async () => {
     try {
       const records = await base44.entities.Announcement.filter({ type: 'info' }, '-created_date', 200);
-      const requests = records.filter(r => (r.title || '').startsWith('Solicitação de Certificado'));
+      const requests = records.filter(r => (r.title || '').startsWith('Solicitação de Certificado')
+        && !['resolved', 'archived'].includes(r.certificate_request_status));
       setPendingRequests(requests);
     } catch { /* silent */ }
   }, []);
@@ -354,20 +363,38 @@ export default function AdminCertificateGenerator() {
   useEffect(() => { loadPendingRequests(); }, [loadPendingRequests]);
 
   const fillStudent = (student) => {
-    if (!student) { setSelectedStudent(null); return; }
+    if (!student) {
+      setSelectedStudent(null);
+      setSavedId(null);
+      setSavedCourse('');
+      setCert(createEmptyCert(getCourseName(session?.course)));
+      setSelectorKey((key) => key + 1);
+      return;
+    }
 
     const cleanAccessCode = normalizeCode(student.code);
-    const studentCodeSuffix = cleanAccessCode.replace(/[^A-Z0-9]/g, '').slice(-5) || randomToken(5);
-    const uniqueCode = `WR-${String(new Date().getFullYear()).slice(-2)}-${studentCodeSuffix}`;
-    const course = student.course || session?.course || 'tcc';
+    // O código de autenticidade é público; nunca incorporar credenciais nele.
+    const uniqueCode = makeVerifCode();
+    const course = student.course || 'tcc';
     const studentEmail = cleanText(student.student_email);
     const template = COURSE_TEMPLATES[course] || {};
+    const empty = createEmptyCert();
 
     setCert((previous) => ({
       ...previous,
-      studentName: cleanText(student.student_name || student.profile_name) || previous.studentName,
-      studentEmail: studentEmail || previous.studentEmail,
-      studentAccessCode: cleanAccessCode || previous.studentAccessCode,
+      // Nunca herdar dados acadêmicos ou identificadores de outro aluno.
+      studentDocument: '',
+      honorTitle: '',
+      honorDescription: '',
+      totalHours: empty.totalHours,
+      totalMinutes: empty.totalMinutes,
+      averageGrade: empty.averageGrade,
+      classes: empty.classes,
+      // Nunca herdar identificadores do aluno anterior quando a nova
+      // matrícula tem algum campo vazio.
+      studentName: cleanText(student.student_name || student.profile_name),
+      studentEmail,
+      studentAccessCode: cleanAccessCode,
       courseName: template.courseName || getCourseName(course, previous.courseName),
       gratificationText: template.gratificationText || previous.gratificationText,
       bodyText: template.bodyText || previous.bodyText,
@@ -375,14 +402,17 @@ export default function AdminCertificateGenerator() {
       issueDate: todayPtBr(),
     }));
     setSavedId(null);
+    setSavedCourse('');
     setSelectedStudent(studentEmail ? { email: studentEmail, course } : null);
     setSelectorKey((key) => key + 1);
   };
 
   const resolveRequest = async (request) => {
     const emailMatch = (request.content || '').match(/E-mail: (.+)/);
-    const email = emailMatch?.[1]?.trim() || '';
-    const student = students.find(s => s.student_email === email);
+    const email = (emailMatch?.[1] || '').trim().toLowerCase();
+    const requestCourse = request.course || 'tcc';
+    const student = students.find((s) => String(s.student_email || '').trim().toLowerCase() === email
+      && (s.course || 'tcc') === requestCourse);
     if (student) {
       fillStudent(student);
       setStudentKey(getStudentOptionValue(student));
@@ -394,31 +424,39 @@ export default function AdminCertificateGenerator() {
   };
 
   const dismissRequest = async (request) => {
-    await base44.entities.Announcement.delete(request.id).catch(() => {});
-    setPendingRequests(prev => prev.filter(r => r.id !== request.id));
-    toast.success('Solicitação arquivada.');
+    if (!window.confirm('Arquivar esta solicitação sem apagar seu histórico?')) return;
+    try {
+      await base44.entities.Announcement.update(request.id, { certificate_request_status: 'archived', recipient_email: 'admin' });
+      setPendingRequests(prev => prev.filter(r => r.id !== request.id));
+      toast.success('Solicitação arquivada.');
+    } catch (error) {
+      toast.error('Não foi possível arquivar a solicitação: ' + (error.message || 'tente novamente.'));
+    }
   };
 
   const calculateEligibility = async () => {
     setIsLoadingEligibility(true);
     try {
       const allCerts = await base44.entities.CertificateRecord.list('-created_date', 5000);
-      const certEmails = new Set(allCerts.map(c => (c.student_email || '').toLowerCase()));
+      const seenEnrollments = new Set();
+      const courseStudents = students.filter((student) => {
+        if (student.is_active === false || !student.student_email
+          || ['admin', 'management', 'support', 'teacher'].includes(student.profile_category)) return false;
+        const key = `${String(student.student_email).trim().toLowerCase()}|${student.course || 'tcc'}`;
+        if (seenEnrollments.has(key)) return false;
+        seenEnrollments.add(key);
+        return true;
+      });
 
-      const courseStudents = students.filter(s =>
-        s.is_active !== false &&
-        s.student_email &&
-        (s.course === session?.course || (!s.course && (session?.course || 'tcc') === 'tcc'))
-      );
-
-      const result = courseStudents.map(s => {
-        const hasCert = certEmails.has((s.student_email || '').toLowerCase());
-        const pontuacao = Number(s.pontuacao_estudos) || 0;
+      const result = courseStudents.map((student) => {
+        const certificateStatus = certificateEnrollmentStatus(allCerts, student);
+        const pontuacao = Number(student.pontuacao_estudos) || 0;
         return {
-          student: s,
-          hasCertificate: hasCert,
+          student,
+          certificateStatus,
+          hasCertificate: certificateStatus === 'issued',
           pontuacao,
-          eligible: !hasCert && pontuacao > 0,
+          eligible: certificateStatus === 'none' && pontuacao > 0,
         };
       }).sort((a, b) => b.pontuacao - a.pontuacao);
 
@@ -436,10 +474,12 @@ export default function AdminCertificateGenerator() {
       toast.info('Nenhum aluno elegível sem certificado para emitir.');
       return;
     }
+    if (!window.confirm(`Emitir certificados para ${toEmit.length} matrícula(s) elegível(is) de todos os cursos?`)) return;
 
     setIsBatchEmitting(true);
     setBatchProgress({ current: 0, total: toEmit.length, currentName: '' });
     let successCount = 0;
+    let skippedCount = 0;
     let errorCount = 0;
 
     for (let i = 0; i < toEmit.length; i++) {
@@ -449,10 +489,9 @@ export default function AdminCertificateGenerator() {
 
       try {
         const studentEmail = cleanText(student.student_email).toLowerCase();
-        const course = student.course || session?.course || 'tcc';
+        const course = student.course || 'tcc';
         const template = COURSE_TEMPLATES[course] || {};
-        const studentCodeSuffix = normalizeCode(student.code).replace(/[^A-Z0-9]/g, '').slice(-5) || randomToken(5);
-        const uniqueCode = `WR-${String(new Date().getFullYear()).slice(-2)}-${studentCodeSuffix}`;
+        const uniqueCode = makeVerifCode();
 
         const payload = {
           verification_code: uniqueCode,
@@ -474,12 +513,17 @@ export default function AdminCertificateGenerator() {
           is_available_to_student: true,
         };
 
-        const existing = await base44.entities.CertificateRecord.filter({ student_email: studentEmail });
-        if (existing?.[0]) {
-          await base44.entities.CertificateRecord.update(existing[0].id, payload);
-        } else {
-          await base44.entities.CertificateRecord.create(payload);
-        }
+        // Reconsulta imediatamente antes da emissão: nunca sobrescreve um
+        // diploma de outra matrícula nem decide a origem de um legado ambíguo.
+        const [byEmail, byCode] = await Promise.all([
+          base44.entities.CertificateRecord.filter({ student_email: studentEmail }),
+          payload.student_access_code ? base44.entities.CertificateRecord.filter({ student_access_code: payload.student_access_code }) : Promise.resolve([]),
+        ]);
+        const status = certificateEnrollmentStatus([...byEmail, ...byCode], student);
+        if (status === 'issued') { skippedCount++; continue; }
+        if (status === 'ambiguous') throw new Error('Certificado antigo sem curso exige revisão manual.');
+        // O servidor também reconsulta e verifica variantes do código público.
+        await saveCertificateRecord(base44.functions, payload);
         successCount++;
       } catch (error) {
         console.error('[Certificados] Erro na emissão em lote:', error);
@@ -490,7 +534,8 @@ export default function AdminCertificateGenerator() {
     setIsBatchEmitting(false);
     setBatchProgress({ current: 0, total: 0, currentName: '' });
     if (successCount > 0) toast.success(`${successCount} certificado(s) emitido(s) com sucesso!`);
-    if (errorCount > 0) toast.error(`${errorCount} erro(s) durante a emissão.`);
+    if (skippedCount > 0) toast.info(`${skippedCount} matrícula(s) já tinham certificado e foram preservadas.`);
+    if (errorCount > 0) toast.error(`${errorCount} certificado(s) exigem revisão ou falharam na emissão. Confira antes de tentar novamente.`);
 
     calculateEligibility();
   };
@@ -581,7 +626,7 @@ export default function AdminCertificateGenerator() {
         student_email: cleanText(cert.studentEmail).toLowerCase(),
         student_access_code: normalizeCode(cert.studentAccessCode),
         course_name: cleanText(cert.courseName),
-        course_slug: matchedStudent?.course || session?.course || '',
+        course_slug: savedId ? savedCourse : (matchedStudent ? (matchedStudent.course || 'tcc') : (session?.course || '')),
         description: cleanText(cert.bodyText),
         coordinator_name: 'William Ribeiro S.',
         honor_title: cleanText(cert.honorTitle),
@@ -595,26 +640,35 @@ export default function AdminCertificateGenerator() {
         is_available_to_student: true,
       };
 
-      let record;
-      if (savedId) {
-        record = await base44.entities.CertificateRecord.update(savedId, payload);
-      } else {
-        const existing = await base44.entities.CertificateRecord.filter({ verification_code: payload.verification_code });
-        record = existing?.[0]
-          ? await base44.entities.CertificateRecord.update(existing[0].id, payload)
-          : await base44.entities.CertificateRecord.create(payload);
+      if (!savedId && payload.student_email && payload.course_slug) {
+        const [byEmail, byCode] = await Promise.all([
+          base44.entities.CertificateRecord.filter({ student_email: payload.student_email }),
+          payload.student_access_code ? base44.entities.CertificateRecord.filter({ student_access_code: payload.student_access_code }) : Promise.resolve([]),
+        ]);
+        const status = certificateEnrollmentStatus([...byEmail, ...byCode], {
+          student_email: payload.student_email, code: payload.student_access_code, course: payload.course_slug,
+        });
+        if (status === 'issued') throw new Error('Esta matrícula já possui certificado. Resgate o registro existente para editá-lo.');
+        if (status === 'ambiguous') throw new Error('Certificado antigo sem curso exige revisão manual antes de emitir.');
       }
+      const record = await saveCertificateRecord(base44.functions, payload, savedId);
 
       setSavedId(record?.id || savedId);
+      setSavedCourse(payload.course_slug);
 
       const studentEmail = payload.student_email;
       if (studentEmail) {
-        const studentRequests = pendingRequests.filter(r => (r.content || '').includes(studentEmail));
-        for (const req of studentRequests) {
-          await base44.entities.Announcement.delete(req.id).catch(() => {});
-        }
-        if (studentRequests.length > 0) {
-          setPendingRequests(prev => prev.filter(r => !studentRequests.some(sr => sr.id === r.id)));
+        const studentRequests = pendingRequests.filter((request) => {
+          const requestEmail = (request.content || '').match(/E-mail: (.+)/)?.[1]?.trim().toLowerCase();
+          return payload.course_slug && requestEmail === studentEmail && (request.course || 'tcc') === payload.course_slug;
+        });
+        const resolved = await Promise.allSettled(studentRequests.map((req) => base44.entities.Announcement.update(req.id, {
+          certificate_request_status: 'resolved', recipient_email: 'admin',
+        })));
+        const resolvedIds = new Set(studentRequests.filter((_, index) => resolved[index].status === 'fulfilled').map((req) => req.id));
+        if (resolvedIds.size) setPendingRequests(prev => prev.filter((req) => !resolvedIds.has(req.id)));
+        if (resolved.some((result) => result.status === 'rejected')) {
+          toast.error('Certificado salvo, mas algumas solicitações não puderam ser atualizadas. Confira a lista antes de tentar novamente.');
         }
 
         await base44.entities.Announcement.create({
@@ -643,11 +697,26 @@ export default function AdminCertificateGenerator() {
       const email = cleanText(cert.studentEmail).toLowerCase();
       let records = [];
       if (code) records = await base44.entities.CertificateRecord.filter({ verification_code: code });
+      const foundByVerification = records.length > 0;
       if (!records.length && email) records = await base44.entities.CertificateRecord.filter({ student_email: email });
-      if (!records[0]) { toast.info('Nenhum certificado encontrado.'); return; }
+      if (records.length > 1 && !foundByVerification) {
+        const enrollment = students.find((student) => getStudentOptionValue(student) === studentKey);
+        if (enrollment) {
+          const matching = records.filter((item) => certificateEnrollmentStatus([item], enrollment) === 'issued');
+          if (matching.length === 1) records = matching;
+        }
+      }
+      if (!records.length) { toast.info('Nenhum certificado encontrado.'); return; }
+      if (records.length > 1) { toast.error('Há mais de um certificado. Informe o código de autenticidade para escolher qual resgatar.'); return; }
 
       const record = records[0];
+      const matchingStudent = students.find((student) => normalizeCode(student.code) && normalizeCode(student.code) === normalizeCode(record.student_access_code))
+        || (record.course_slug && students.find((student) => String(student.student_email || '').trim().toLowerCase() === String(record.student_email || '').trim().toLowerCase()
+          && (student.course || 'tcc') === record.course_slug));
+      setStudentKey(matchingStudent ? getStudentOptionValue(matchingStudent) : '');
+      setSelectedStudent(matchingStudent?.student_email ? { email: matchingStudent.student_email, course: matchingStudent.course || 'tcc' } : null);
       setSavedId(record.id);
+      setSavedCourse(record.course_slug || '');
       setCert({
         ...createEmptyCert(record.course_name || getCourseName(session?.course)),
         studentName: record.student_name || '',
@@ -1001,7 +1070,7 @@ export default function AdminCertificateGenerator() {
           <div className="flex items-center justify-between mb-4">
             <div>
               <h3 className="text-sm font-black text-foreground">Alunos e Elegibilidade</h3>
-              <p className="text-xs text-muted-foreground">Verifique quais alunos podem receber certificado e emita em lote.</p>
+              <p className="text-xs text-muted-foreground">Verifique matrículas de todos os cursos e emita em lote. Certificados antigos sem origem identificada exigem revisão.</p>
             </div>
             <div className="flex gap-2">
               <button onClick={calculateEligibility} disabled={isLoadingEligibility} className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background px-3 py-1.5 text-xs font-bold hover:bg-secondary disabled:opacity-50">
@@ -1029,7 +1098,7 @@ export default function AdminCertificateGenerator() {
             <div className="text-center py-8 text-muted-foreground text-sm">Nenhum aluno encontrado. Clique em "Atualizar" para carregar.</div>
           ) : (
             <div className="space-y-1.5 max-h-[60vh] overflow-y-auto">
-              {eligibleStudents.map(({ student, hasCertificate, pontuacao, eligible }) => {
+              {eligibleStudents.map(({ student, hasCertificate, certificateStatus, eligible }) => {
                 const name = student.student_name || student.profile_name || student.student_email || '?';
                 return (
                   <div key={student.id} className={`flex items-center gap-3 p-2.5 rounded-lg border transition ${hasCertificate ? 'border-green-300 bg-green-50' : eligible ? 'border-amber-300 bg-amber-50' : 'border-border bg-background'}`}>
@@ -1038,10 +1107,12 @@ export default function AdminCertificateGenerator() {
                     </div>
                     <div className="flex-1 min-w-0">
                       <p className="font-bold text-xs text-foreground truncate">{name}</p>
-                      <p className="text-[10px] text-muted-foreground">{student.student_email}</p>
+                      <p className="text-[10px] text-muted-foreground">{student.student_email} · {COURSE_LABELS[student.course || 'tcc'] || student.course}</p>
                     </div>
                     {hasCertificate ? (
                       <span className="inline-flex items-center gap-1 text-[10px] font-bold text-green-600 bg-green-100 px-2 py-1 rounded-full"><CheckCircle2 size={10} /> Emitido</span>
+                    ) : certificateStatus === 'ambiguous' ? (
+                      <span className="text-[10px] font-bold text-amber-700">Revisar certificado antigo</span>
                     ) : eligible ? (
                       <button onClick={() => { fillStudent(student); setStudentKey(getStudentOptionValue(student)); setActivePanel('generator'); }} className="inline-flex items-center gap-1 text-[10px] font-bold text-amber-700 bg-amber-200 px-2 py-1 rounded-full hover:bg-amber-300 transition">
                         <Zap size={10} /> Emitir

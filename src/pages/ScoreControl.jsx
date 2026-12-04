@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { useOutletContext, useLocation, useNavigate } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
+import { filterByParentIds, filterCourseRecords } from '@/lib/courseScope';
 import {
   Trophy, Activity, Search, ArrowLeft, BookOpen, FileText, GraduationCap,
   MessageSquare, Users, HeartHandshake, Flame, CheckCircle, RotateCcw,
@@ -9,49 +10,62 @@ import {
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { buildParticipationRanking } from '@/lib/participationUtils';
+import { buildParticipationRanking, workbookProgressCourse } from '@/lib/participationUtils';
+import useRankingPodcasts from '@/hooks/useRankingPodcasts';
+import useRankingChallenges from '@/hooks/useRankingChallenges';
+import { loadSharedAreaRecords } from '@/lib/sharedAreaRecords';
 import { isExamPassed, resolveExamAccuracy } from '@/lib/autoCorrectionResponses';
 import { getAvatarPrefixedName, getInitials, resolveAvatarEmoji } from '@/lib/avatarUtils';
 import ModuleUnlockPanel from '@/components/scores/ModuleUnlockPanel';
 
 const COURSE_LABELS = {
-  tcc: 'TCC',
+  all: 'Todos',
+  tcc: 'TC',
   psicanalise: 'Psicanálise',
   sexologia: 'Sexologia',
+  'aconselhamento-familiar': 'Aconselhamento Familiar',
 };
 
 const normEmail = (v = '') => String(v || '').trim().toLowerCase();
 
-function StudentParticipationDetail({ entry, data, onBack }) {
+function StudentParticipationDetail({ entry, data, course, onBack }) {
   const email = normEmail(entry.email);
 
   const watchedLessons = useMemo(() => {
     const lessonMap = new Map((data.lessons || []).map((l) => [l.id, l]));
+    const podcastIds = new Set((data.podcasts || []).map((podcast) => podcast.id));
     return (data.lessonProgresses || [])
-      .filter((p) => p.watched && normEmail(p.student_email) === email && !String(p.lesson_id || '').startsWith('checklist:'))
+      .filter((p) => {
+        const id = String(p.lesson_id || '');
+        if (!p.watched || normEmail(p.student_email) !== email || id.startsWith('checklist:')) return false;
+        if (!course) return true;
+        if (id.startsWith('apostila:')) return workbookProgressCourse(id) === course;
+        if (id.startsWith('podcast:')) return podcastIds.has(id.slice('podcast:'.length));
+        return lessonMap.has(id);
+      })
       .map((p) => {
         const lid = String(p.lesson_id || '');
         if (lid.startsWith('apostila:')) return { id: p.id, title: `Apostila · ${lid.replace('apostila:', '').toUpperCase()}` };
         if (lid.startsWith('podcast:')) return { id: p.id, title: 'Episódio de Podcast concluído' };
         return { id: p.id, title: lessonMap.get(lid)?.title || 'Aula concluída' };
       });
-  }, [data.lessons, data.lessonProgresses, email]);
+  }, [data.lessons, data.podcasts, data.lessonProgresses, email, course]);
 
   const submittedTasks = useMemo(() => {
     const taskMap = new Map((data.tasks || []).map((t) => [t.id, t]));
     return (data.taskSubmissions || [])
-      .filter((s) => normEmail(s.student_email) === email)
+      .filter((s) => normEmail(s.student_email) === email && (!course || taskMap.has(s.task_id)))
       .map((s) => ({
         id: s.id,
         title: taskMap.get(s.task_id)?.title || 'Tarefa entregue',
         feedback: s.feedback,
       }));
-  }, [data.tasks, data.taskSubmissions, email]);
+  }, [data.tasks, data.taskSubmissions, email, course]);
 
   const studentExams = useMemo(() => {
     const examMap = new Map((data.exams || []).map((e) => [e.id, e]));
     return (data.examSubmissions || [])
-      .filter((s) => normEmail(s.student_email) === email)
+      .filter((s) => normEmail(s.student_email) === email && (!course || examMap.has(s.exam_id)))
       .map((s) => ({
         id: s.id,
         title: examMap.get(s.exam_id)?.title || 'Prova',
@@ -59,17 +73,18 @@ function StudentParticipationDetail({ entry, data, onBack }) {
         accuracy: resolveExamAccuracy(s),
         feedback: s.feedback,
       }));
-  }, [data.exams, data.examSubmissions, email]);
+  }, [data.exams, data.examSubmissions, email, course]);
 
   const forumItems = useMemo(() => {
+    const postIds = new Set((data.forumPosts || []).map((post) => post.id));
     const posts = (data.forumPosts || [])
       .filter((p) => normEmail(p.author_email) === email && p.author_role !== 'teacher')
       .map((p) => ({ id: p.id, title: p.title || 'Tópico na Sala de Debates', kind: 'Tópico' }));
     const replies = (data.forumReplies || [])
-      .filter((r) => normEmail(r.author_email) === email && r.author_role !== 'teacher')
+      .filter((r) => normEmail(r.author_email) === email && r.author_role !== 'teacher' && (!course || postIds.has(r.post_id)))
       .map((r) => ({ id: r.id, title: String(r.content || '').slice(0, 80) || 'Comentário em debate', kind: 'Comentário' }));
     return [...posts, ...replies];
-  }, [data.forumPosts, data.forumReplies, email]);
+  }, [data.forumPosts, data.forumReplies, email, course]);
 
   const therapistItems = useMemo(() => {
     const items = [];
@@ -254,11 +269,12 @@ export default function ScoreControl() {
   const location = useLocation();
   const navigate = useNavigate();
 
-  const [selectedCourse, setSelectedCourse] = useState(session?.course || 'tcc');
+  const [selectedCourse, setSelectedCourse] = useState('all');
   const [selectedModule, setSelectedModule] = useState('all');
   const [search, setSearch] = useState('');
 
-  const activeCourse = isTeacher ? selectedCourse : (session?.course || 'tcc');
+  const activeCourse = isTeacher ? (selectedCourse === 'all' ? null : selectedCourse) : (session?.course || 'tcc');
+  const { data: rankingPodcasts = [] } = useRankingPodcasts(activeCourse);
 
   const urlParams = new URLSearchParams(location.search);
   const detailEmail = urlParams.get('student');
@@ -275,7 +291,7 @@ export default function ScoreControl() {
 
   const { data: lessons = [] } = useQuery({
     queryKey: ['participation-lessons', activeCourse],
-    queryFn: () => base44.entities.RecordedLesson.filter({ course: activeCourse }, 'order', 300),
+    queryFn: () => activeCourse ? filterCourseRecords(base44.entities.RecordedLesson, activeCourse, {}, 'order', 300) : base44.entities.RecordedLesson.list('order', 1000),
   });
 
   const { data: lessonProgresses = [] } = useQuery({
@@ -285,7 +301,7 @@ export default function ScoreControl() {
 
   const { data: tasks = [] } = useQuery({
     queryKey: ['participation-tasks', activeCourse],
-    queryFn: () => base44.entities.Task.filter({ course: activeCourse }, '-created_date', 300),
+    queryFn: () => activeCourse ? filterCourseRecords(base44.entities.Task, activeCourse, {}, '-created_date', 300) : base44.entities.Task.list('-created_date', 1000),
   });
 
   const { data: taskSubmissions = [] } = useQuery({
@@ -295,17 +311,19 @@ export default function ScoreControl() {
 
   const { data: exams = [] } = useQuery({
     queryKey: ['participation-exams', activeCourse],
-    queryFn: () => base44.entities.Exam.filter({ course: activeCourse }, '-created_date', 300),
+    queryFn: () => activeCourse ? filterCourseRecords(base44.entities.Exam, activeCourse, {}, '-created_date', 300) : base44.entities.Exam.list('-created_date', 1000),
   });
 
   const { data: examSubmissions = [] } = useQuery({
-    queryKey: ['participation-exam-subs', activeCourse],
-    queryFn: () => base44.entities.ExamSubmission.filter({ course: activeCourse }, '-submitted_at', 2000),
+    queryKey: ['participation-exam-subs', !activeCourse ? 'geral' : activeCourse, exams.map((exam) => exam.id)],
+    queryFn: () => !activeCourse ? base44.entities.ExamSubmission.list('-submitted_at', 2000)
+      : filterByParentIds(base44.entities.ExamSubmission, 'exam_id', exams.map((exam) => exam.id), {}, '-submitted_at', 2000),
+    enabled: !activeCourse || exams.length > 0,
   });
 
   const { data: forumPosts = [] } = useQuery({
     queryKey: ['participation-forum-posts', activeCourse],
-    queryFn: () => base44.entities.ForumPost.filter({ course: activeCourse }, '-created_date', 1500),
+    queryFn: () => activeCourse ? filterCourseRecords(base44.entities.ForumPost, activeCourse, {}, '-created_date', 1500) : base44.entities.ForumPost.list('-created_date', 1500),
   });
 
   const { data: forumReplies = [] } = useQuery({
@@ -315,7 +333,7 @@ export default function ScoreControl() {
 
   const { data: mentorships = [] } = useQuery({
     queryKey: ['participation-mentorships', activeCourse],
-    queryFn: () => base44.entities.Mentorship.filter({ course: activeCourse }, '-date', 500),
+    queryFn: () => loadSharedAreaRecords(base44.entities.Mentorship, { course: activeCourse || 'tcc', isAdmin: !activeCourse, sort: '-date', limit: 500 }),
   });
 
   const { data: therapistPairings = [] } = useQuery({
@@ -323,19 +341,12 @@ export default function ScoreControl() {
     queryFn: () => base44.entities.TherapistPairing.list('-pairing_date', 500),
   });
 
-  const { data: challengeResponses = [] } = useQuery({
-    queryKey: ['participation-challenges', activeCourse],
-    queryFn: () => base44.entities.DailyChallengeResponse.filter({ course: activeCourse }, '-date', 3000),
-  });
-
-  const { data: dailyChallenges = [] } = useQuery({
-    queryKey: ['participation-daily-challenges', activeCourse],
-    queryFn: () => base44.entities.DailyChallenge.filter({ course: activeCourse }, '-date', 500),
-  });
+  const { dailyChallenges, challengeResponses } = useRankingChallenges(activeCourse);
 
   const activityData = useMemo(
     () => ({
       lessons,
+      podcasts: rankingPodcasts,
       lessonProgresses,
       tasks,
       taskSubmissions,
@@ -350,6 +361,7 @@ export default function ScoreControl() {
     }),
     [
       lessons,
+      rankingPodcasts,
       lessonProgresses,
       tasks,
       taskSubmissions,
@@ -392,6 +404,7 @@ export default function ScoreControl() {
         <StudentParticipationDetail
           entry={selectedEntry}
           data={activityData}
+          course={activeCourse}
           onBack={() => navigate(baseRoute)}
         />
       );
@@ -429,7 +442,7 @@ export default function ScoreControl() {
         )}
       </div>
 
-      {isTeacher && <ModuleUnlockPanel course={activeCourse} adminEmail={session?.email || ''} />}
+      {isTeacher && (activeCourse ? <ModuleUnlockPanel course={activeCourse} adminEmail={session?.email || ''} /> : <p className="text-xs text-muted-foreground">Selecione um curso acima para gerenciar as liberações de módulos.</p>)}
 
       {/* Filtro de escopo (Total Geral vs Módulo) + Busca */}
       <div className="flex flex-col sm:flex-row gap-2.5">
@@ -455,6 +468,8 @@ export default function ScoreControl() {
           ))}
         </select>
       </div>
+
+      {ranking.some((item) => item.manualParticipationsAmbiguous) && <p role="alert" className="text-sm text-destructive">Há ajustes manuais conflitantes ou sem atribuição segura a este ranking. Os valores calculados podem exigir revisão.</p>}
 
       {/* Lista de Ranking */}
       <div className="bg-card border border-border rounded-2xl overflow-hidden">

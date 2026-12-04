@@ -1,3 +1,10 @@
+-- ARQUIVO HISTÓRICO INATIVO — NÃO EXECUTAR COMO MIGRAÇÃO.
+-- O SQL abaixo sobrescreve avaliações manuais, mistura cursos pelo e-mail e
+-- pode zerar caches sem evidências. Está comentado para preservar a referência
+-- histórica; não é um plano seguro de migração ou recálculo.
+-- Regras de referência: aula 2, tarefa 5, prova/quiz 50, relato 10, live 0.
+-- Antes de qualquer operação remota: backup, revisão por matrícula e validação Base44.
+/*
 -- Recalcula e substitui pontuações publicadas conforme regra confirmada:
 -- aulas assistidas = 2,0; tarefas entregues = 5,0; provas = 50,0; sessões/relatos de terapeutas = 10,0.
 -- Execute a função recalculateScores após esta migração para recriar itens a partir das evidências.
@@ -109,3 +116,4 @@ WHERE sp.student_email IS NOT NULL
   AND NOT EXISTS (
     SELECT 1 FROM score_items si WHERE si.student_email = sp.student_email AND si.verified = TRUE
   );
+*/

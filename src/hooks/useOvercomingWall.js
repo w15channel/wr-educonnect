@@ -6,6 +6,11 @@ import { isLegacyMsnAction, isSinceOvercomingWallCutoff } from '@/lib/overcoming
 import { personalizeWallNotice } from '@/lib/wallPersonalization';
 import { buildProfileMap, resolveDisplayNameFromMaps } from '@/lib/avatarUtils';
 import { isContributionAwardFeatured, isContributionWallHighlight } from '@/lib/contributionAwards';
+import { COMMUNITY_COURSES, communityDestinations, communitySessionId, mergeCommunityMessages, sendCommunityMessages } from '@/lib/communityScope';
+import { loadVisibleAnnouncements } from '@/lib/announcementVisibility';
+import { loadSharedAreaRecords } from '@/lib/sharedAreaRecords';
+import { filterCourseRecords } from '@/lib/courseScope';
+import { challengeResponseCourse } from '../../base44/shared/courseProgress.js';
 
 const PIN_MARKER_RE = /^📌\[PIN:(\d{4}-\d{2}-\d{2})\]\s*/;
 const HIDDEN_MESSAGE_IDS = new Set(['6ab063a728f1f7bc98693119', '6ab064bde799f6a6819fa784']);
@@ -19,18 +24,23 @@ const HIDDEN_MESSAGE_IDS = new Set(['6ab063a728f1f7bc98693119', '6ab064bde799f6a
 export default function useOvercomingWall({ course, session, enabled = true }) {
   const queryClient = useQueryClient();
   const activeCourse = course || 'tcc';
-  const chatSessionId = `class_chat_${activeCourse}`;
+  const chatSessionId = communitySessionId(activeCourse);
   const on = enabled && !!activeCourse;
-  const customAccess = !!(session?.code || session?.codeId);
   const isAdmin = session?.role === 'admin';
+  // Uma sessão administrativa antiga pode carregar também um código. A
+  // presença dele não deve reduzir a visão administrativa à turma do código.
+  const customAccess = !isAdmin && !!(session?.code || session?.codeId);
+  const adminCommunity = isAdmin;
+  const messageQueryKey = adminCommunity ? ['overcoming-wall-messages', 'admin-geral'] : ['overcoming-wall-messages', chatSessionId];
 
-  const { data: secureWallData } = useQuery({
-    queryKey: ['overcoming-wall-bootstrap', activeCourse, session?.email],
+  const { data: secureWallData, isLoading: secureLoading, error: secureError } = useQuery({
+    queryKey: ['overcoming-wall-bootstrap', activeCourse, session?.email, session?.codeId || session?.code],
     queryFn: async () => {
       const response = await base44.functions.invoke('manageOvercomingWall', {
         action: 'bootstrap', course: activeCourse, actor_email: session?.email,
         access_code: session?.code, access_code_id: session?.codeId,
       });
+      if (response.data?.error || response.data?.success === false) throw new Error(response.data.error || 'Falha ao carregar o mural.');
       return response.data;
     },
     enabled: on && customAccess,
@@ -38,12 +48,13 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
     staleTime: 15000,
   });
 
-  const { data: accessCodes = secureWallData?.accessCodes || [] } = useQuery({
-    queryKey: ['access-codes'],
+  const { data: directAccessCodes = [] } = useQuery({
+    queryKey: ['overcoming-wall-access-codes', adminCommunity ? 'admin' : activeCourse],
     queryFn: () => base44.entities.AccessCode.list('-created_date', 2000),
     enabled: on && !customAccess,
     staleTime: 5 * 60000,
   });
+  const accessCodes = customAccess ? (secureWallData?.accessCodes || []) : directAccessCodes;
 
   const { data: studentProfiles = [] } = useQuery({
     queryKey: ['student-profiles-wall', activeCourse],
@@ -54,66 +65,84 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
 
   const profileMap = useMemo(() => buildProfileMap(studentProfiles), [studentProfiles]);
 
-  const { data: messages = secureWallData?.messages || [] } = useQuery({
-    queryKey: ['overcoming-wall-messages', chatSessionId],
+  const { data: directMessages = [], isLoading: messagesLoading, error: messagesError } = useQuery({
+    queryKey: messageQueryKey,
     queryFn: async () => {
-      const res = await base44.functions.invoke('saveStudentRecord', { action: 'listChatMessages', session_id: chatSessionId });
-      return res.data?.records || [];
+      const courses = adminCommunity ? COMMUNITY_COURSES.map(({ id }) => id) : [activeCourse];
+      const groups = await Promise.all(courses.map(async (item) => {
+        const res = await base44.functions.invoke('saveStudentRecord', {
+          action: 'listChatMessages', session_id: communitySessionId(item),
+          actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
+        });
+        if (res.data?.error || res.data?.success === false) throw new Error(res.data.error || 'Falha ao carregar mensagens.');
+        return res.data?.records || [];
+      }));
+      return mergeCommunityMessages(groups);
     },
     refetchInterval: 15000,
     staleTime: 10000,
     enabled: on && !customAccess,
   });
+  const messages = customAccess ? (secureWallData?.messages || []) : directMessages;
 
-  const { data: activityRecords = secureWallData?.activityRecords } = useQuery({
-    queryKey: ['overcoming-wall-activity', activeCourse],
+  const { data: directActivityRecords } = useQuery({
+    queryKey: ['overcoming-wall-activity', adminCommunity ? 'admin-geral' : activeCourse],
     queryFn: async () => {
       const lessonProgresses = await base44.entities.LessonProgress.list('-created_date', 400);
       const taskSubmissions = await base44.entities.TaskSubmission.list('-created_date', 300);
       const examSubmissions = await base44.entities.ExamSubmission.list('-submitted_at', 200);
       const challengeResponses = await base44.entities.DailyChallengeResponse.list('-created_date', 300);
+      const challengeDefinitions = await base44.entities.DailyChallenge.list('-created_date', 2000);
       const forumPosts = await base44.entities.ForumPost.list('-created_date', 300);
       const pairings = await base44.entities.TherapistPairing.list('-updated_date', 200);
       const lessons = await base44.entities.RecordedLesson.list('-created_date', 500);
       const tasks = await base44.entities.Task.list('-created_date', 300);
       const exams = await base44.entities.Exam.list('-created_date', 300);
-      return { lessonProgresses, taskSubmissions, examSubmissions, challengeResponses, forumPosts, pairings, lessons, tasks, exams };
+      return { lessonProgresses, taskSubmissions, examSubmissions, challengeResponses, challengeDefinitions, forumPosts, pairings, lessons, tasks, exams };
     },
     staleTime: 5 * 60000,
     enabled: on && !customAccess,
   });
+  const activityRecords = customAccess ? secureWallData?.activityRecords : directActivityRecords;
 
-  const { data: savedAchievements = secureWallData?.savedAchievements || [] } = useQuery({
-    queryKey: ['overcoming-wall-achievements', activeCourse],
-    queryFn: () => base44.entities.Achievement.filter({ course: activeCourse }, '-occurred_at', 200),
+  const { data: directAchievements = [] } = useQuery({
+    queryKey: ['overcoming-wall-achievements', adminCommunity ? 'geral' : activeCourse],
+    queryFn: () => adminCommunity
+      ? base44.entities.Achievement.list('-occurred_at', 200)
+      : base44.entities.Achievement.filter({ course: activeCourse }, '-occurred_at', 200),
     refetchInterval: 60000,
     staleTime: 30000,
     enabled: on && !customAccess,
   });
+  const savedAchievements = customAccess ? (secureWallData?.savedAchievements || []) : directAchievements;
 
-  const { data: institutionalRecords = secureWallData?.institutionalRecords } = useQuery({
-    queryKey: ['overcoming-wall-institutional', activeCourse],
+  const { data: directInstitutionalRecords } = useQuery({
+    queryKey: ['overcoming-wall-institutional', adminCommunity ? 'geral' : activeCourse, session?.email],
     queryFn: async () => {
-      const shared = await base44.entities.WallPublication.filter({ course: activeCourse }, '-published_at', 100);
-      const notices = await base44.entities.Announcement.filter({ course: activeCourse }, '-created_date', 100);
-      const liveSessions = await base44.entities.LiveSession.filter({ course: activeCourse }, '-scheduled_at', 100);
-      const calendarEvents = await base44.entities.CalendarEvent.list('-date', 200);
+      const [shared, notices, liveSessions, calendarEvents] = await Promise.all([
+        adminCommunity ? base44.entities.WallPublication.list('-published_at', 100) : base44.entities.WallPublication.filter({ course: activeCourse }, '-published_at', 100),
+        loadVisibleAnnouncements(base44.entities.Announcement, { email: session?.email, course: activeCourse, isAdmin: adminCommunity }),
+        loadSharedAreaRecords(base44.entities.LiveSession, { course: activeCourse, isAdmin: adminCommunity, sort: '-scheduled_at', limit: 100 }),
+        base44.entities.CalendarEvent.list('-date', 200),
+      ]);
       return { shared, notices, liveSessions, calendarEvents };
     },
     refetchInterval: 120000,
     staleTime: 60000,
     enabled: on && !customAccess,
   });
+  const institutionalRecords = customAccess ? secureWallData?.institutionalRecords : directInstitutionalRecords;
 
-  const { data: reactions = secureWallData?.reactions || [] } = useQuery({
+  const { data: directReactions = [] } = useQuery({
     queryKey: ['overcoming-wall-reactions'],
     queryFn: () => base44.entities.AchievementReaction.list('-created_date', 1500),
     refetchInterval: 30000,
     staleTime: 15000,
     enabled: on && !customAccess,
   });
+  const reactions = customAccess ? (secureWallData?.reactions || []) : directReactions;
 
-  const { data: notifications = secureWallData?.notifications || [] } = useQuery({
+  const { data: directNotifications = [] } = useQuery({
     queryKey: ['overcoming-wall-notifications', session?.email],
     queryFn: async () => {
       const records = await base44.entities.Notification.filter({ recipient_email: session.email }, '-created_date', 100);
@@ -121,8 +150,9 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
     },
     enabled: on && !customAccess && !!session?.email,
   });
+  const notifications = customAccess ? (secureWallData?.notifications || []) : directNotifications;
 
-  const { data: personalPosts = secureWallData?.personalPosts || [] } = useQuery({
+  const { data: directPersonalPosts = [] } = useQuery({
     queryKey: ['student-wall-posts', session?.email],
     queryFn: () => base44.entities.StudentWallPost.filter(
       { student_email: session.email.trim().toLowerCase() },
@@ -132,8 +162,9 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
     refetchInterval: 60000,
     enabled: on && !customAccess && session?.role !== 'admin' && !!session?.email,
   });
+  const personalPosts = customAccess ? (secureWallData?.personalPosts || []) : directPersonalPosts;
 
-  const { data: readReceipts = secureWallData?.readReceipts || [] } = useQuery({
+  const { data: directReadReceipts = [] } = useQuery({
     queryKey: ['overcoming-wall-reads', session?.email],
     queryFn: async () => {
       const response = await base44.functions.invoke('manageOvercomingWall', {
@@ -143,23 +174,29 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
     },
     enabled: false,
   });
+  const readReceipts = customAccess ? (secureWallData?.readReceipts || []) : directReadReceipts;
 
-  const { data: monitorHistory = secureWallData?.monitorHistory || [] } = useQuery({
-    queryKey: ['overcoming-wall-monitors', activeCourse],
-    queryFn: () => base44.entities.MonitorHistory.filter({ course: activeCourse }, '-period_start', 100),
+  const { data: directMonitorHistory = [] } = useQuery({
+    queryKey: ['overcoming-wall-monitors', adminCommunity ? 'geral' : activeCourse],
+    queryFn: () => adminCommunity
+      ? base44.entities.MonitorHistory.list('-period_start', 100)
+      : filterCourseRecords(base44.entities.MonitorHistory, activeCourse, {}, '-period_start', 100),
     enabled: on && !customAccess,
   });
+  const monitorHistory = customAccess ? (secureWallData?.monitorHistory || []) : directMonitorHistory;
 
   useEffect(() => {
-    if (!on || session?.code || session?.codeId) return;
+    if (!on || customAccess) return;
     return base44.entities.ChatMessage.subscribe(() => {
-      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages', chatSessionId] });
+      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages'] });
     });
-  }, [on, chatSessionId, queryClient, session?.code, session?.codeId]);
+  }, [on, queryClient, customAccess]);
 
-  const courseEmails = useMemo(
-    () => new Set(accessCodes.filter((code) => code.student_email && (code.course === activeCourse || (activeCourse === 'tcc' && !code.course))).map((code) => code.student_email)),
-    [accessCodes, activeCourse]
+  const communityEmails = useMemo(
+    () => new Set(accessCodes.filter((code) => code.student_email && code.is_active !== false
+      && (adminCommunity || (code.course || 'tcc') === activeCourse))
+      .map((code) => String(code.student_email).trim().toLowerCase())),
+    [accessCodes, activeCourse, adminCommunity],
   );
 
   const getStudentName = (email) => {
@@ -172,9 +209,12 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
     const lessonById = Object.fromEntries(activityRecords.lessons.map((item) => [item.id, item]));
     const taskById = Object.fromEntries(activityRecords.tasks.map((item) => [item.id, item]));
     const examById = Object.fromEntries(activityRecords.exams.map((item) => [item.id, item]));
-    const make = (record, kind, content, occurredAt, email = record.student_email) => ({
+    const challengeById = new Map((activityRecords.challengeDefinitions || []).map((item) => [item.id, item]));
+    const make = (record, kind, content, occurredAt, email = record.student_email, sourceCourse, isGeneral = false) => ({
       id: `achievement-${kind}-${record.id}`,
       feedType: 'achievement',
+      course: sourceCourse || record.course || (isGeneral ? null : 'tcc'),
+      isGeneral,
       studentEmail: email,
       studentName: getStudentName(email),
       mentionedEmails: [],
@@ -185,6 +225,7 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
     const persisted = savedAchievements.map((record) => ({
       id: record.id,
       feedType: 'achievement',
+      course: record.course || 'tcc',
       studentEmail: record.student_email,
       studentName: getStudentName(record.student_email),
       mentionedEmails: record.mentioned_emails || [],
@@ -200,26 +241,29 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
       ...persisted,
       ...activityRecords.lessonProgresses
         .filter((r) => r.watched && lessonById[r.lesson_id])
-        .map((r) => make(r, 'lesson', `concluiu a aula “${lessonById[r.lesson_id].title}”.`, r.updated_date || r.created_date)),
+        .map((r) => make(r, 'lesson', `concluiu a aula “${lessonById[r.lesson_id].title}”.`, r.updated_date || r.created_date, r.student_email, lessonById[r.lesson_id].course || 'tcc')),
       ...activityRecords.taskSubmissions
         .filter((r) => taskById[r.task_id])
-        .map((r) => make(r, 'task', `respondeu a tarefa “${taskById[r.task_id].title}”.`, r.submitted_at || r.created_date)),
+        .map((r) => make(r, 'task', `respondeu a tarefa “${taskById[r.task_id].title}”.`, r.submitted_at || r.created_date, r.student_email, taskById[r.task_id].course || 'tcc')),
       ...activityRecords.examSubmissions
         .filter((r) => examById[r.exam_id])
-        .map((r) => make(r, 'exam', `concluiu “${examById[r.exam_id].title}”.`, r.submitted_at || r.created_date)),
+        .map((r) => make(r, 'exam', `concluiu “${examById[r.exam_id].title}”.`, r.submitted_at || r.created_date, r.student_email, examById[r.exam_id].course || 'tcc')),
       ...activityRecords.challengeResponses
-        .map((r) => make(r, 'challenge', 'venceu mais uma etapa da ofensiva diária.', r.updated_date || r.created_date || r.date)),
+        .map((r) => ({ record: r, source: customAccess ? r.course : challengeResponseCourse(r, challengeById) }))
+        .filter(({ source }) => source)
+        .map(({ record, source }) => make(record, 'challenge', 'venceu mais uma etapa da ofensiva diária.', record.updated_date || record.created_date || record.date, record.student_email, source)),
       ...activityRecords.forumPosts
         .filter((r) => r.author_role !== 'teacher')
-        .map((r) => make(r, r.space === 'debates' ? 'debate' : 'forum', r.space === 'debates' ? 'participou da sala de debates.' : 'compartilhou conhecimento no fórum.', r.created_date, r.author_email)),
+        .map((r) => make(r, r.space === 'debates' ? 'debate' : 'forum', r.space === 'debates' ? 'participou da sala de debates.' : 'compartilhou conhecimento no fórum.', r.created_date, r.author_email, r.course || 'tcc')),
       ...activityRecords.pairings.flatMap((r) => [
-        r.therapist_submitted && make({ ...r, id: `${r.id}-therapist` }, 'report', 'concluiu seu relato como terapeuta da semana.', r.updated_date || r.created_date, r.therapist_email),
-        r.patient_submitted && make({ ...r, id: `${r.id}-patient` }, 'report', 'concluiu seu relato como paciente da semana.', r.updated_date || r.created_date, r.patient_email),
+        r.therapist_submitted && make({ ...r, id: `${r.id}-therapist` }, 'report', 'concluiu seu relato como terapeuta da semana.', r.updated_date || r.created_date, r.therapist_email, null, true),
+        r.patient_submitted && make({ ...r, id: `${r.id}-patient` }, 'report', 'concluiu seu relato como paciente da semana.', r.updated_date || r.created_date, r.patient_email, null, true),
       ].filter(Boolean)),
     ]
-      .filter((post) => courseEmails.has(post.studentEmail) && isSinceOvercomingWallCutoff(post.occurredAt))
-      .filter((post, index, posts) => posts.findIndex((c) => c.studentEmail === post.studentEmail && c.content === post.content) === index);
-  }, [activityRecords, savedAchievements, accessCodes, courseEmails, profileMap]);
+      .filter((post) => (adminCommunity || post.isGeneral || post.course === activeCourse)
+        && communityEmails.has(String(post.studentEmail || '').trim().toLowerCase()) && isSinceOvercomingWallCutoff(post.occurredAt))
+      .filter((post, index, posts) => posts.findIndex((c) => c.studentEmail === post.studentEmail && c.course === post.course && c.content === post.content) === index);
+  }, [activityRecords, savedAchievements, accessCodes, communityEmails, profileMap, adminCommunity, activeCourse, customAccess]);
 
   const institutionalPosts = useMemo(() => {
     if (!institutionalRecords) return [];
@@ -297,7 +341,7 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
       action: 'adminDeleteMessage', admin_email: session?.email, message_id: messageId,
     }),
     onSuccess: () => {
-      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages', chatSessionId] });
+      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages'] });
       toast.success('Mensagem excluída do mural.');
     },
     onError: (error) => toast.error(error?.message || 'Não foi possível excluir.'),
@@ -308,7 +352,7 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
       action: 'adminPinMessage', admin_email: session?.email, message_id: messageId, duration_days: durationDays,
     }),
     onSuccess: () => {
-      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages', chatSessionId] });
+      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages'] });
       toast.success('Publicação fixada no topo do mural.');
     },
     onError: (error) => toast.error(error?.message || 'Não foi possível fixar.'),
@@ -319,7 +363,7 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
       action: 'adminUnpinMessage', admin_email: session?.email, message_id: messageId,
     }),
     onSuccess: () => {
-      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages', chatSessionId] });
+      queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages'] });
       toast.success('Publicação desafixada.');
     },
     onError: (error) => toast.error(error?.message || 'Não foi possível desafixar.'),
@@ -341,21 +385,35 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
   });
 
   const sendMessageMutation = useMutation({
-    mutationFn: (content) => base44.functions.invoke('saveStudentRecord', {
-      action: 'create',
-      entity: 'ChatMessage',
-      data: {
-        session_id: chatSessionId,
-        author_name: session?.name || 'Aluno',
-        author_email: session?.email || session?.code || '',
-        content,
-        is_hand_raised: false,
-      },
-    }),
-    onSuccess: () => queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages', chatSessionId] }),
+    mutationFn: async (/** @type {string | { content: string, destination?: string }} */ value) => {
+      const content = typeof value === 'string' ? value : value?.content;
+      const destination = typeof value === 'string' ? activeCourse : value?.destination;
+      const courses = adminCommunity ? communityDestinations(destination, activeCourse) : [activeCourse];
+      return sendCommunityMessages(courses, (item) => base44.functions.invoke('saveStudentRecord', {
+        action: 'create',
+        entity: 'ChatMessage',
+        actor_email: session?.email, access_code: session?.code, access_code_id: session?.codeId,
+        data: {
+          session_id: communitySessionId(item),
+          author_name: session?.name || 'Aluno',
+          author_email: session?.email || session?.code || '',
+          content,
+          is_hand_raised: false,
+        },
+      }));
+    },
+    onSettled: async () => {
+      await Promise.all([
+        queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages'] }),
+        queryClient.invalidateQueries({ queryKey: ['overcoming-wall-bootstrap'] }),
+      ]);
+    },
   });
 
-  const refreshMessages = () => queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages', chatSessionId] });
+  const refreshMessages = () => {
+    queryClient.invalidateQueries({ queryKey: ['overcoming-wall-messages'] });
+    queryClient.invalidateQueries({ queryKey: ['overcoming-wall-bootstrap'] });
+  };
 
   const markHighlightReadMutation = useMutation({
     mutationFn: (highlight_key) => base44.functions.invoke('manageOvercomingWall', {
@@ -369,6 +427,8 @@ export default function useOvercomingWall({ course, session, enabled = true }) {
     chatSessionId,
     accessCodes,
     messages,
+    isLoading: on && (customAccess ? secureLoading : messagesLoading),
+    error: customAccess ? secureError : messagesError,
     feed,
     reactions,
     sharedPublications,

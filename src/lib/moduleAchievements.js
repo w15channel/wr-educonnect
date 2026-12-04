@@ -17,12 +17,13 @@ export const MODULE_TROPHIES = [
 export const trophyForModule = (moduleNumber) => MODULE_TROPHIES[Number(moduleNumber) - 1] || MODULE_TROPHIES[0];
 
 export function buildModuleCompletions(exams = [], submissions = []) {
-  const examModules = new Map(exams.map((exam) => [exam.id, parseModuleNumber(exam.module_ref)]));
+  const examById = new Map(exams.map((exam) => [exam.id, exam]));
   return submissions
     .filter((submission) => isExamPassed(submission))
     .map((submission) => ({
       ...submission,
-      moduleNumber: examModules.get(submission.exam_id),
+      moduleNumber: parseModuleNumber(examById.get(submission.exam_id)?.module_ref),
+      course: examById.get(submission.exam_id)?.course || 'tcc',
     }))
     .filter((item) => item.moduleNumber);
 }

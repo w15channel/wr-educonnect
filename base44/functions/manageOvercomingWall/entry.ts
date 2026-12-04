@@ -1,53 +1,26 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.44';
-import {
-  AUGUST_2026_CONTRIBUTORS,
-  contributorName,
-  isDiamondRecognitionPost,
-  isSelectedAugustContributor,
-} from '../../shared/augustContributionAwards.ts';
+import { syncAchievements } from '../../shared/wallAchievements.ts';
+import { challengeResponseCourse } from '../../shared/courseProgress.js';
+import { authenticateAccessCode } from '../../shared/accessCodeAuth.js';
+import { getNativeUser } from '../../shared/adminReport.js';
 
 const norm = (value) => String(value || '').trim().toLowerCase();
-const dateOf = (record) => record.updated_date || record.submitted_at || record.created_date || record.date || new Date().toISOString();
 
 const PIN_MARKER_RE = /^📌\[PIN:(\d{4}-\d{2}-\d{2})\]\s*/;
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 async function authenticatedUser(base44, payload) {
-  const claimedEmail = norm(payload.actor_email);
-  const code = String(payload.access_code || '').trim();
-  const codeId = String(payload.access_code_id || '').trim();
-  if (!code && !codeId) throw new Error('Acesso não autorizado.');
-  let access = codeId ? await base44.asServiceRole.entities.AccessCode.get(codeId).catch(() => null) : null;
-  if (!access && code) {
-    const byCode = await base44.asServiceRole.entities.AccessCode.filter({ code }, '-created_date', 5);
-    access = byCode.find((item) => item.code === code) || null;
-  }
-  if (!access || (code && access.code !== code) || access.is_active === false) throw new Error('Acesso não autorizado.');
-  const storedEmail = norm(access.student_email);
-  if (claimedEmail && storedEmail && storedEmail !== claimedEmail) throw new Error('Acesso não autorizado.');
-  const email = norm(access.student_email) || `access-code:${access.id}`;
-  return { email, name: access.profile_name || access.student_name, full_name: access.profile_name || access.student_name, course: access.course };
+  const user = await authenticateAccessCode(base44, payload);
+  if (!user) throw Object.assign(new Error('Acesso não autorizado.'), { status: 401 });
+  return user;
 }
 
 async function adminAuth(base44, payload) {
-  const user = await base44.auth.me().catch(() => null);
-  let isAdmin = user?.role === 'admin';
-  if (!isAdmin && payload.admin_email) {
-    const normAdmin = String(payload.admin_email).trim().toLowerCase();
-    const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-    isAdmin = credentials.some((c) => String(c.email || '').trim().toLowerCase() === normAdmin);
-    if (!isAdmin) {
-      const codes = await base44.asServiceRole.entities.AccessCode.filter(
-        { student_email: normAdmin }, '-created_date', 10
-      );
-      isAdmin = codes.some((c) =>
-        c.is_active !== false &&
-        ['admin', 'management'].includes(c.profile_category)
-      );
-    }
+  const user = await getNativeUser(base44);
+  if (user?.role !== 'admin') {
+    throw Object.assign(new Error('Acesso restrito a administradores autenticados no Base44.'), { status: 403 });
   }
-  if (!isAdmin) throw new Error('Acesso não autorizado.');
-  return { email: String(payload.admin_email || user?.email || '').trim().toLowerCase(), name: 'Admin', full_name: 'Admin', course: payload.course || 'tcc' };
+  return { email: norm(user.email), name: user.full_name || 'Admin', full_name: user.full_name || 'Admin', course: payload.course || 'tcc' };
 }
 
 async function resolveRecipients(base44, payload, targetType) {
@@ -73,77 +46,6 @@ async function resolveRecipients(base44, payload, targetType) {
   return { recipients: known ? [claimedOwner] : [] };
 }
 
-async function syncAchievements(base44, user, requestedCourse) {
-  const service = base44.asServiceRole.entities;
-  const course = requestedCourse || user.course || 'tcc';
-  const [codes, lessons, books, tasks, exams, progresses, submissions, examSubs, challenges, existing] = await Promise.all([
-    service.AccessCode.list('-created_date', 10000), service.RecordedLesson.list('order', 1000),
-    service.BookChapter.filter({ course }, 'order', 1000), service.Task.list('-created_date', 1000),
-    service.Exam.list('-created_date', 1000), service.LessonProgress.list('-updated_date', 10000),
-    service.TaskSubmission.list('-created_date', 10000), service.ExamSubmission.list('-submitted_at', 10000),
-    service.DailyChallengeResponse.list('-created_date', 10000), service.Achievement.list('-occurred_at', 20000),
-  ]);
-  const students = new Set(codes.filter((c) => c.student_email && (c.course === course || (course === 'tcc' && !c.course))).map((c) => norm(c.student_email)));
-  const lessonMap = new Map(lessons.map((x) => [x.id, x]));
-  const bookMap = new Map(books.map((x) => [`apostila:${x.chapter_id}:${x.lesson_id}`, x]));
-  const taskMap = new Map(tasks.map((x) => [x.id, x]));
-  const examMap = new Map(exams.map((x) => [x.id, x]));
-  const known = new Set(existing.map((x) => x.dedupe_key));
-  const candidates = [];
-  const add = (key, record, kind, message, title = '') => {
-    const email = norm(record.student_email);
-    if (!students.has(email) || known.has(key)) return;
-    known.add(key); candidates.push({ dedupe_key: key, student_email: email, course, kind, title, message, source_id: record.id, occurred_at: dateOf(record) });
-  };
-  for (const record of progresses.filter((x) => x.watched)) {
-    const video = lessonMap.get(record.lesson_id);
-    const book = bookMap.get(record.lesson_id);
-    if (video) add(`lesson:${record.id}`, record, 'lesson', `concluiu a aula “${video.title || 'Nova aula'}”.`, video.title);
-    if (book) add(`book:${record.student_email}:${record.lesson_id}`, record, 'book_lesson', `concluiu a aula “${book.lesson_title || book.title || 'Aula da apostila'}” na apostila.`, book.lesson_title || book.title);
-  }
-  // A primeira atividade concluída marca o início da jornada. Uma única coroa
-  // é mantida por aluno, mesmo se houver Aula 1 em vídeo e na apostila.
-  const firstVideoIds = new Set(lessons.filter((lesson) => Number(lesson.order) === 1 || /^aula\s*1\b/i.test(String(lesson.title || ''))).map((lesson) => lesson.id));
-  const firstBookIds = new Set(books.filter((lesson) => Number(lesson.lesson_id) === 1 || /^aula\s*1\b/i.test(String(lesson.lesson_title || lesson.title || ''))).map((lesson) => `apostila:${lesson.chapter_id}:${lesson.lesson_id}`));
-  for (const email of students) {
-    const initial = progresses.filter((progress) => norm(progress.student_email) === email && progress.watched && (firstVideoIds.has(progress.lesson_id) || firstBookIds.has(progress.lesson_id))).sort((a, b) => new Date(dateOf(a)) - new Date(dateOf(b)))[0];
-    if (initial) add(`beginner:${course}:${email}`, { ...initial, student_email: email }, 'beginner', 'concluiu a atividade inicial e conquistou a Coroa Bronze do Iniciante. 👑', 'Coroa Bronze do Iniciante');
-  }
-  for (const record of submissions) { const item = taskMap.get(record.task_id); if (item) add(`task:${record.id}`, record, 'task', `respondeu a tarefa “${item.title || 'Nova tarefa'}”.`, item.title); }
-  for (const record of examSubs.filter((r) => r.passed !== false)) { const item = examMap.get(record.exam_id); if (item) add(`exam:${record.id}`, record, 'exam', `foi aprovado(a) em “${item.title || 'uma avaliação'}”.`, item.title); }
-  for (const record of challenges) add(`challenge:${record.id}`, record, 'challenge', 'venceu mais uma etapa da ofensiva diária.');
-  const emailsWithDiamond = new Set(existing.filter((x) => x.kind === 'tuition').map((x) => norm(x.student_email)));
-  for (const email of students) {
-    if (emailsWithDiamond.has(email)) continue;
-    const key = `diamond:all-students:${course}:${email}`;
-    if (known.has(key)) continue;
-    known.add(key);
-    emailsWithDiamond.add(email);
-    const nowIso = new Date().toISOString();
-    candidates.push({
-      dedupe_key: key,
-      student_email: email,
-      course,
-      kind: 'tuition',
-      title: 'Diamante da Contribuição',
-      message: 'conquistou o Diamante da Contribuição por fazer parte e fortalecer nossa comunidade. 💎',
-      mentioned_emails: [email],
-      source_id: `diamond-all-${email}`,
-      occurred_at: nowIso,
-      student_feature_until: new Date(Date.now() + 15 * DAY_MS).toISOString(),
-      wall_highlight_until: new Date(Date.now() + 7 * DAY_MS).toISOString(),
-    });
-  }
-  const modules = new Map();
-  for (const book of books) { if (!modules.has(book.chapter_id)) modules.set(book.chapter_id, []); modules.get(book.chapter_id).push(book); }
-  for (const email of students) for (const [moduleId, moduleLessons] of modules) {
-    if (!moduleLessons.length || !moduleLessons.every((lesson) => progresses.some((p) => norm(p.student_email) === email && p.watched && p.lesson_id === `apostila:${lesson.chapter_id}:${lesson.lesson_id}`))) continue;
-    const latest = progresses.filter((p) => norm(p.student_email) === email && moduleLessons.some((l) => p.lesson_id === `apostila:${l.chapter_id}:${l.lesson_id}`)).sort((a,b) => new Date(dateOf(b)) - new Date(dateOf(a)))[0];
-    add(`module:${email}:${moduleId}`, { ...latest, student_email: email, id: moduleId }, 'module', `concluiu o ${moduleLessons[0].chapter_title || moduleId}.`, moduleLessons[0].chapter_title || moduleId);
-  }
-  for (const achievement of candidates) await service.Achievement.create(achievement);
-  return { created: candidates.length };
-}
 
 export default async function(req) {
   try {
@@ -152,42 +54,9 @@ export default async function(req) {
     // ── Admin actions (no access code required) ──────────────────────────
     if (payload.action === 'adminResetContributionAwards') {
       await adminAuth(base44, payload);
-      const service = base44.asServiceRole.entities;
-      const [achievements, personalPosts, chatMessages, tuitions, reactions, notifications, wallPublications] = await Promise.all([
-        service.Achievement.list('-occurred_at', 20000),
-        service.StudentWallPost.list('-published_at', 20000),
-        service.ChatMessage.list('-created_date', 20000),
-        service.Tuition.list('-month_ref', 20000),
-        service.AchievementReaction.list('-created_date', 20000),
-        service.Notification.list('-created_date', 20000),
-        service.WallPublication.list('-published_at', 20000),
-      ]);
-      const diamonds = achievements.filter((item) => item.kind === 'tuition');
-      const diamondIds = new Set(diamonds.map((item) => item.id));
-      const diamondCopy = (item) => /\bdiamante\b/i.test(`${item.title || ''} ${item.message || ''} ${item.content || ''}`);
-      const diamondPosts = personalPosts.filter((item) => isDiamondRecognitionPost(item) || diamondCopy(item));
-      const diamondChats = chatMessages.filter(diamondCopy);
-      const diamondReactions = reactions.filter((item) => item.target_type === 'achievement' && diamondIds.has(item.target_id));
-      const diamondNotifications = notifications.filter((item) => diamondIds.has(item.target_id) || diamondCopy(item));
-      const diamondPublications = wallPublications.filter((item) =>
-        (item.source_type === 'achievement' && diamondIds.has(item.source_id)) || diamondCopy(item)
-      );
-
-      for (const item of diamondReactions) await service.AchievementReaction.delete(item.id);
-      for (const item of diamondNotifications) await service.Notification.delete(item.id);
-      for (const item of diamondPublications) await service.WallPublication.delete(item.id);
-      for (const item of diamondPosts) await service.StudentWallPost.delete(item.id);
-      for (const item of diamondChats) await service.ChatMessage.delete(item.id);
-      for (const item of diamonds) await service.Achievement.delete(item.id);
-      for (const tuition of tuitions.filter((item) => item.wall_shared)) await service.Tuition.update(tuition.id, { wall_shared: false });
-
-      return Response.json({
-        success: true,
-        removedDiamonds: diamonds.length,
-        removedMessages: diamondPosts.length + diamondChats.length + diamondNotifications.length + diamondPublications.length,
-        removedReactions: diamondReactions.length,
-        removedWallPublications: diamondPublications.length,
-      });
+      // A busca por uma palavra genérica podia apagar mensagens não relacionadas
+      // em todos os cursos. Não exclua dados sem um plano auditável e homologado.
+      return Response.json({ error: 'Remoção global de diamantes desativada por segurança.' }, { status: 409 });
     }
     if (payload.action === 'adminGrantContributionAward') {
       const admin = await adminAuth(base44, payload);
@@ -223,50 +92,16 @@ export default async function(req) {
     }
     if (payload.action === 'adminSettleAugust2026') {
       await adminAuth(base44, payload);
-      const service = base44.asServiceRole.entities;
-      const monthRef = 'Agosto - 2026';
-      const [codes, tuitions] = await Promise.all([
-        service.AccessCode.list('-created_date', 10000),
-        service.Tuition.list('-month_ref', 10000),
-      ]);
-      const active = [...new Map(codes.filter((code) => code.is_active !== false && code.student_email).map((code) => [norm(code.student_email), code])).values()];
-      const selected = active.filter(isSelectedAugustContributor);
-      const matchedNames = new Set(selected.map(contributorName));
-      const missingNames = AUGUST_2026_CONTRIBUTORS.filter((name) => !matchedNames.has(name));
-      if (missingNames.length) return Response.json({ error: `Alunas não localizadas: ${missingNames.join(', ')}.` }, { status: 409 });
-      const duplicatedNames = AUGUST_2026_CONTRIBUTORS.filter((name) => selected.filter((code) => contributorName(code) === name).length > 1);
-      if (duplicatedNames.length) return Response.json({ error: `Há mais de um cadastro ativo para: ${duplicatedNames.join(', ')}. Revise os cadastros antes de sincronizar.` }, { status: 409 });
-      let tuitionRecordsCreated = 0; let settled = 0;
-      for (const code of active) {
-        const email = norm(code.student_email);
-        const matches = tuitions.filter((tuition) => {
-          const reference = String(tuition.month_ref || '').trim().toLowerCase();
-          return norm(tuition.student_email) === email && (reference === '2026-08' || (/agosto/.test(reference) && /2026/.test(reference)));
-        });
-        if (!matches.length) {
-          await service.Tuition.create({ student_email: email, student_name: code.profile_name || code.student_name || '', month_ref: monthRef, amount: 0, paid_amount: 0, paid_date: '2026-08-31', status: 'paid', notes: 'Contribuição voluntária encerrada sem débito.' });
-          tuitionRecordsCreated += 1;
-        } else {
-          for (const tuition of matches) {
-            if (tuition.status !== 'paid') {
-              await service.Tuition.update(tuition.id, { status: 'paid', paid_amount: Number(tuition.paid_amount) || 0, paid_date: tuition.paid_date || '2026-08-31' });
-              tuition.status = 'paid';
-              tuition.paid_amount = Number(tuition.paid_amount) || 0;
-              settled += 1;
-            }
-          }
-        }
-      }
-      let beginnerCrowns = 0;
-      const courses = new Set(active.map((code) => code.course || 'tcc'));
-      for (const course of courses) beginnerCrowns += (await syncAchievements(base44, { course }, course)).created;
-      return Response.json({ success: true, tuitionRecordsCreated, settled, beginnerCrowns, contributors: selected.map((code) => code.profile_name || code.student_name) });
+      // A rotina criava ou quitava mensalidades para todos os alunos e usava
+      // primeiro nome como vínculo. Preservar dados financeiros até haver um
+      // plano revisado, com identificação inequívoca e prévia auditável.
+      return Response.json({ error: 'Baixa global de mensalidades desativada por segurança.' }, { status: 409 });
     }
     if (payload.action === 'adminDeleteMessage') {
-      const admin = await adminAuth(base44, payload);
+      await adminAuth(base44, payload);
       const messageId = String(payload.message_id || '').trim();
       if (!messageId) return Response.json({ error: 'message_id obrigatório.' }, { status: 400 });
-      await base44.asServiceRole.entities.ChatMessage.delete(messageId).catch(() => {});
+      await base44.asServiceRole.entities.ChatMessage.delete(messageId);
       return Response.json({ success: true, deleted: messageId });
     }
     if (payload.action === 'adminPinMessage') {
@@ -298,28 +133,69 @@ export default async function(req) {
     if (payload.action === 'bootstrap') {
       const service = base44.asServiceRole.entities;
       const course = payload.course || user.course || 'tcc';
-      if (user.course && course !== user.course) return Response.json({ error: 'Curso não autorizado.' }, { status: 403 });
-      // O bootstrap é somente leitura e executa consultas independentes em paralelo.
-      // Sincronizações pesadas continuam disponíveis pela ação `sync`, sem
-      // bloquear cada abertura da dashboard.
-      const [allAccessCodes, messages, lessonProgresses, taskSubmissions, examSubmissions, challengeResponses, forumPosts, pairings, lessons, tasks, exams, savedAchievements, shared, notices, liveSessions, calendarEvents, reactions, allNotifications, personalPosts, readReceipts, monitorHistory] = await Promise.all([
+      if (course !== (user.course || 'tcc')) return Response.json({ error: 'Curso não autorizado.' }, { status: 403 });
+      const courseQuery = course === 'tcc' ? { $in: ['tcc', null, ''] } : course;
+      const noRecipient = { $in: [null, ''] };
+      const [allAccessCodes, messages, lessonProgresses, taskSubmissions, examSubmissions, challengeResponses, challengeDefinitions, forumPosts, pairings, lessons, tasks, exams, savedAchievements, shared, courseNotices, generalNotices, personalNotices, courseLiveSessions, generalLiveSessions, calendarEvents, reactions, allNotifications, personalPosts, readReceipts, monitorHistory] = await Promise.all([
         service.AccessCode.list('-created_date', 2000), service.ChatMessage.filter({ session_id: `class_chat_${course}` }, 'created_date', 150),
         service.LessonProgress.list('-created_date', 200), service.TaskSubmission.list('-created_date', 150), service.ExamSubmission.list('-submitted_at', 100),
-        service.DailyChallengeResponse.list('-created_date', 150), service.ForumPost.list('-created_date', 150), service.TherapistPairing.list('-updated_date', 100),
+        service.DailyChallengeResponse.list('-created_date', 150), service.DailyChallenge.list('-created_date', 2000), service.ForumPost.list('-created_date', 150), service.TherapistPairing.list('-updated_date', 100),
         service.RecordedLesson.list('-created_date', 500), service.Task.list('-created_date', 300), service.Exam.list('-created_date', 300),
-        service.Achievement.filter({ course }, '-occurred_at', 150), service.WallPublication.filter({ course }, '-published_at', 50),
-        service.Announcement.filter({ course }, '-created_date', 50), service.LiveSession.filter({ course }, '-scheduled_at', 50), service.CalendarEvent.list('-date', 100),
+        service.Achievement.filter({ course: courseQuery }, '-occurred_at', 150), service.WallPublication.filter({ course }, '-published_at', 50),
+        service.Announcement.filter({ course: courseQuery, recipient_email: noRecipient }, '-created_date', 50),
+        service.Announcement.filter({ is_general: true, recipient_email: noRecipient }, '-created_date', 50),
+        service.Announcement.filter({ recipient_email: user.email }, '-created_date', 50),
+        service.LiveSession.filter({ course: courseQuery }, '-scheduled_at', 50), service.LiveSession.filter({ is_general: true }, '-scheduled_at', 50), service.CalendarEvent.list('-date', 100),
         service.AchievementReaction.list('-created_date', 750), service.Notification.filter({ recipient_email: user.email }, '-created_date', 50),
         service.StudentWallPost.filter({ student_email: user.email }, '-published_at', 30), service.WallReadReceipt.filter({ reader_email: user.email }, '-read_at', 250),
-        service.MonitorHistory.filter({ course }, '-period_start', 50),
+        service.MonitorHistory.filter({ course: courseQuery }, '-period_start', 50),
       ]);
-      const accessCodes = allAccessCodes.filter((item) => item.course === course || (course === 'tcc' && !item.course));
+      const belongs = (item) => (item?.course || 'tcc') === course;
+      // Contatos desativados permanecem reconhecíveis para leitura de DMs antigas.
+      const courseCodes = allAccessCodes.filter((item) => belongs(item) && item.student_email);
+      const emails = new Set(courseCodes.map((item) => norm(item.student_email)));
+      // Nunca devolvemos códigos de acesso nem IDs de credencial de terceiros.
+      const accessCodes = courseCodes.map((item) => ({
+        id: `contact:${norm(item.student_email)}`, course: item.course || 'tcc', student_email: item.student_email,
+        student_name: item.student_name, profile_name: item.profile_name,
+        profile_photo_url: item.profile_photo_url, profile_avatar_color: item.profile_avatar_color,
+        profile_avatar_emoji: item.profile_avatar_emoji, is_active: item.is_active,
+        is_online: item.is_online, last_seen_at: item.last_seen_at,
+      }));
+      const courseLessons = lessons.filter(belongs);
+      const courseTasks = tasks.filter(belongs);
+      const courseExams = exams.filter(belongs);
+      const lessonIds = new Set(courseLessons.map((item) => item.id));
+      const taskIds = new Set(courseTasks.map((item) => item.id));
+      const examIds = new Set(courseExams.map((item) => item.id));
+      const challengeById = new Map(challengeDefinitions.map((item) => [item.id, item]));
+      const activityRecords = {
+        lessonProgresses: lessonProgresses.filter((item) => emails.has(norm(item.student_email)) && lessonIds.has(item.lesson_id)).map(({ id, student_email, lesson_id, watched, updated_date, created_date }) => ({ id, student_email, lesson_id, watched, updated_date, created_date })),
+        taskSubmissions: taskSubmissions.filter((item) => emails.has(norm(item.student_email)) && taskIds.has(item.task_id)).map(({ id, student_email, task_id, submitted_at, created_date }) => ({ id, student_email, task_id, submitted_at, created_date })),
+        examSubmissions: examSubmissions.filter((item) => emails.has(norm(item.student_email)) && examIds.has(item.exam_id)).map(({ id, student_email, exam_id, submitted_at, created_date }) => ({ id, student_email, exam_id, submitted_at, created_date })),
+        challengeResponses: challengeResponses.filter((item) => emails.has(norm(item.student_email)) && challengeResponseCourse(item, challengeById) === course).map(({ id, student_email, challenge_id, updated_date, created_date, date }) => ({ id, student_email, challenge_id, course, updated_date, created_date, date })),
+        // A origem é preservada mesmo após remover o conteúdo privado do post.
+        forumPosts: forumPosts.filter((item) => emails.has(norm(item.author_email)) && belongs(item)).map(({ id, author_email, author_role, space, created_date }) => ({ id, author_email, author_role, space, course, created_date })),
+        pairings: pairings.filter((item) => emails.has(norm(item.therapist_email)) || emails.has(norm(item.patient_email))).map(({ id, therapist_email, patient_email, therapist_submitted, patient_submitted, updated_date, created_date }) => ({ id, therapist_email, patient_email, therapist_submitted, patient_submitted, updated_date, created_date })),
+        lessons: courseLessons.map(({ id, title, course }) => ({ id, title, course })),
+        tasks: courseTasks.map(({ id, title, course }) => ({ id, title, course })),
+        exams: courseExams.map(({ id, title, course }) => ({ id, title, course })),
+      };
+      const notices = [...new Map([...courseNotices, ...generalNotices, ...personalNotices]
+        .filter((item) => item.type !== 'unlock_rule' && !String(item.title || '').startsWith('Solicitação de Certificado') && (item.recipient_email
+          ? norm(item.recipient_email) === user.email
+          : item.is_general === true || belongs(item)))
+        .map((item) => [item.id, item])).values()];
+      const liveSessions = [...new Map([...courseLiveSessions, ...generalLiveSessions]
+        .filter((item) => item.is_general === true || belongs(item)).map((item) => [item.id, item])).values()];
+      const visibleCalendar = calendarEvents.filter((item) => !item.student_email || norm(item.student_email) === user.email);
+      const visibleReactions = reactions.filter((item) => emails.has(norm(item.target_owner_email)));
       const notifications = allNotifications.filter((item) => item.type === 'wall_reaction' || item.type === 'wall_reply');
-      return Response.json({ success: true, accessCodes, messages, activityRecords: { lessonProgresses, taskSubmissions, examSubmissions, challengeResponses, forumPosts, pairings, lessons, tasks, exams }, savedAchievements, institutionalRecords: { shared, notices, liveSessions, calendarEvents }, reactions, notifications, personalPosts, readReceipts, monitorHistory });
+      return Response.json({ success: true, accessCodes, messages, activityRecords, savedAchievements: savedAchievements.filter(belongs), institutionalRecords: { shared, notices, liveSessions, calendarEvents: visibleCalendar }, reactions: visibleReactions, notifications, personalPosts, readReceipts, monitorHistory });
     }
     if (payload.action === 'profiles') {
       const service = base44.asServiceRole.entities;
-      const byCode = payload.access_code_id ? await service.StudentProfile.filter({ code_id: payload.access_code_id }, '-created_date', 20) : [];
+      const byCode = await service.StudentProfile.filter({ code_id: user.id }, '-created_date', 20);
       const byEmail = user.email ? await service.StudentProfile.filter({ student_email: user.email }, '-created_date', 20) : [];
       const records = [...byCode, ...byEmail].filter((item, index, all) => all.findIndex((candidate) => candidate.id === item.id) === index);
       return Response.json({ success: true, records });
@@ -336,8 +212,12 @@ export default async function(req) {
       if (!prior.length) await base44.asServiceRole.entities.WallReadReceipt.create({ dedupe_key: dedupeKey, reader_email: user.email, highlight_key: highlightKey, read_at: new Date().toISOString() });
       return Response.json({ success: true, duplicate: prior.length > 0 });
     }
-    if (payload.action === 'sync') return Response.json({ success: true, ...(await syncAchievements(base44, user, payload.course)) });
+    if (payload.action === 'sync') {
+      if (payload.course && payload.course !== (user.course || 'tcc')) return Response.json({ error: 'Curso não autorizado.' }, { status: 403 });
+      return Response.json({ success: true, ...(await syncAchievements(base44, user, payload.course)) });
+    }
     if (payload.action === 'publish') {
+      if (payload.course && payload.course !== (user.course || 'tcc')) return Response.json({ error: 'Curso não autorizado.' }, { status: 403 });
       const kind = String(payload.kind || 'achievement').trim().slice(0, 40);
       const title = String(payload.title || '').trim().slice(0, 160);
       const message = String(payload.message || '').trim().slice(0, 500);
@@ -400,5 +280,5 @@ export default async function(req) {
       return Response.json({ success: true });
     }
     return Response.json({ error: 'Ação inválida.' }, { status: 400 });
-  } catch (error) { return Response.json({ error: error.message || 'Erro interno.' }, { status: error.message === 'Acesso não autorizado.' ? 401 : 500 }); }
+  } catch (error) { return Response.json({ error: error.message || 'Erro interno.' }, { status: [401, 403].includes(error.status) ? error.status : 500 }); }
 }

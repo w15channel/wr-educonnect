@@ -25,7 +25,8 @@
       "enum": [
         "tcc",
         "psicanalise",
-        "sexologia"
+        "sexologia",
+        "aconselhamento-familiar"
       ],
       "default": "tcc",
       "description": "Curso ao qual a atividade pertence"

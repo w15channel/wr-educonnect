@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { useOutletContext } from 'react-router-dom';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
+import { filterCourseRecords } from '@/lib/courseScope';
 import { adminApi } from '@/lib/adminApi';
 import {
   Headphones,
@@ -37,8 +38,12 @@ const EMPTY_FORM = {
 
 export default function Podcasts() {
   const { user: session } = useOutletContext();
-  const isTeacher = session?.role === 'admin';
   const userCourse = session?.course || 'tcc';
+  return <CoursePodcasts key={userCourse} session={session} userCourse={userCourse} />;
+}
+
+function CoursePodcasts({ session, userCourse }) {
+  const isTeacher = session?.role === 'admin';
   const queryClient = useQueryClient();
 
   const [selectedModule, setSelectedModule] = useState('Todos');
@@ -51,7 +56,7 @@ export default function Podcasts() {
 
   const { data: podcasts = [], isLoading } = useQuery({
     queryKey: ['podcasts', userCourse],
-    queryFn: () => base44.entities.Podcast.filter({ course: userCourse }, 'order', 200),
+    queryFn: () => filterCourseRecords(base44.entities.Podcast, userCourse, {}, 'order', 200),
   });
 
   const { data: progresses = [] } = useStudentRecords('LessonProgress', session);

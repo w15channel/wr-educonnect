@@ -5,6 +5,10 @@ import {
   preserveOrGenerateFeedback,
   taskScoreNote,
 } from '../../shared/scoreMessages.ts';
+import { getNativeUser } from '../../shared/adminReport.js';
+import { authenticateAccessCode } from '../../shared/accessCodeAuth.js';
+import { authorizeChat, hasAmbiguousDirectMessages } from '../../shared/chatAccess.js';
+import { certificateCodeVariants, certificateEnrollmentStatus, findCertificatesByVerificationCode, findCertificatesForEnrollment, normalizeCertificateCode, publicCertificateRecord } from '../../shared/certificateVerification.js';
 
 const ALLOWED_ENTITIES = new Set([
   'ForumPost',
@@ -14,7 +18,6 @@ const ALLOWED_ENTITIES = new Set([
   'ExamSubmission',
   'LiveAttendance',
 ]);
-const CERTIFICATE_LIST_LIMIT = 5000;
 
 function norm(value) {
   return String(value || '').trim().toLowerCase();
@@ -105,70 +108,6 @@ function uniqueNormList(values = []) {
   return Array.from(new Set((values || []).map(norm).filter(Boolean)));
 }
 
-function normalizeVerificationCode(value) {
-  return String(value || '')
-    .trim()
-    .toUpperCase()
-    .replace(/[\u2013\u2014\u2212]/g, '-')
-    .replace(/\s+/g, '')
-    .replace(/[^A-Z0-9-]/g, '');
-}
-
-function certificateCodeVariants(value) {
-  const normalized = normalizeVerificationCode(value);
-  const compact = normalized.replace(/-/g, '');
-  const wrParts = normalized.match(/^WR-?(\d{2})-?(\d+)$/);
-  return Array.from(new Set([
-    normalized,
-    compact,
-    normalized.replace(/^WR(\d{2})(\d+)$/, 'WR-$1-$2'),
-    wrParts ? `WR-${wrParts[1]}-${wrParts[2]}` : '',
-    wrParts ? `WR${wrParts[1]}${wrParts[2]}` : '',
-    wrParts ? wrParts[2] : '',
-  ].filter(Boolean)));
-}
-
-async function findCertificateRecords(base44, payload = {}) {
-  const codes = certificateCodeVariants(payload.verification_code || payload.code);
-  const email = norm(payload.student_email || payload.email);
-  const accessCode = norm(payload.student_access_code || payload.access_code);
-
-  for (const code of codes) {
-    const records = await base44.asServiceRole.entities.CertificateRecord.filter({ verification_code: code }, '-created_date', 5);
-    if (records.length) return records;
-  }
-
-  if (email) {
-    const records = await base44.asServiceRole.entities.CertificateRecord.filter({ student_email: email }, '-created_date', 5);
-    if (records.length) return records;
-  }
-
-  if (accessCode) {
-    const records = await base44.asServiceRole.entities.CertificateRecord.filter({ student_access_code: accessCode }, '-created_date', 5);
-    if (records.length) return records;
-  }
-
-  if (codes.length || email || accessCode) {
-    const records = await base44.asServiceRole.entities.CertificateRecord.list('-created_date', CERTIFICATE_LIST_LIMIT);
-    const compactCodes = codes.map((code) => code.replace(/-/g, ''));
-    return records.filter((record) => {
-      const recordCode = normalizeVerificationCode(record.verification_code);
-      const recordCompactCode = recordCode.replace(/-/g, '');
-      const recordEmail = norm(record.student_email);
-      const recordAccessCode = norm(record.student_access_code);
-      return (
-        codes.includes(recordCode) ||
-        compactCodes.includes(recordCompactCode) ||
-        (recordCompactCode && compactCodes.some((code) => recordCompactCode.endsWith(code) || code.endsWith(recordCompactCode))) ||
-        (email && recordEmail === email) ||
-        (accessCode && recordAccessCode === accessCode)
-      );
-    }).slice(0, 5);
-  }
-
-  return [];
-}
-
 function cleanObject(obj = {}) {
   const out = {};
   for (const [key, value] of Object.entries(obj || {})) {
@@ -189,27 +128,15 @@ export default async function(req) {
     const action = payload.action;
 
     if (action === 'migrateAnnouncementsToDM') {
-      const user = await base44.auth.me().catch(() => null);
-      let isAdmin = user?.role === 'admin';
-      if (!isAdmin && payload.admin_email) {
-        const normAdmin = String(payload.admin_email).trim().toLowerCase();
-        const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-        isAdmin = credentials.some((c) => String(c.email || '').trim().toLowerCase() === normAdmin);
-        if (!isAdmin) {
-          const codes = await base44.asServiceRole.entities.AccessCode.filter(
-            { student_email: normAdmin }, '-created_date', 10
-          );
-          isAdmin = codes.some((c) =>
-            c.is_active !== false &&
-            ['admin', 'management'].includes(c.profile_category)
-          );
-        }
+      const user = await getNativeUser(base44);
+      if (user?.role !== 'admin') {
+        return Response.json({ error: 'Acesso restrito a administradores autenticados no Base44.' }, { status: 403 });
       }
-      if (!isAdmin) {
-        return Response.json({ error: 'Forbidden: Admin access required' }, { status: 403 });
+      if (payload.confirm_migration !== true) {
+        return Response.json({ error: 'A migração altera e exclui avisos; confirme com confirm_migration=true após revisar o impacto.' }, { status: 400 });
       }
 
-      const adminEmail = payload.admin_email || user?.email || '';
+      const adminEmail = norm(user.email);
       const lunaEmail = 'luna@wr-edu.internal';
       const lunaName = 'Luna · Assistente digital';
       const distributionId = `luna-migration-${Date.now()}`;
@@ -296,59 +223,73 @@ export default async function(req) {
     }
 
     if (action === 'certificateSearch') {
-      const records = await findCertificateRecords(base44, payload);
-      return Response.json({ success: true, records });
+      const code = payload.verification_code || payload.code;
+      if (!certificateCodeVariants(code).length) {
+        return Response.json({ error: 'Informe o código completo de autenticidade.' }, { status: 400 });
+      }
+      const records = await findCertificatesByVerificationCode(base44.asServiceRole.entities.CertificateRecord, code);
+      if (records.length > 1) {
+        return Response.json({ error: 'Há certificados com o mesmo código. A autenticidade precisa de revisão.' }, { status: 409 });
+      }
+      return Response.json({ success: true, records: records.map(publicCertificateRecord) });
     }
 
     if (action === 'certificateUpsert') {
+      const user = await getNativeUser(base44);
+      if (user?.role !== 'admin') {
+        return Response.json({ error: 'Acesso restrito a administradores autenticados no Base44.' }, { status: 403 });
+      }
       const data = cleanObject(payload.data || {});
-      const verificationCode = normalizeVerificationCode(data.verification_code);
+      const verificationCode = normalizeCertificateCode(data.verification_code);
       const studentName = String(data.student_name || '').trim();
-      if (!verificationCode || !studentName || !data.course_name) {
+      if (!certificateCodeVariants(data.verification_code).length || !studentName || !data.course_name) {
         return Response.json({ error: 'Código, aluno e curso são obrigatórios para salvar o certificado.' }, { status: 400 });
       }
 
+      const enrollment = { student_email: data.student_email, code: data.student_access_code, course: data.course_slug };
       data.verification_code = verificationCode;
+      data.student_name = studentName;
       data.student_email = norm(data.student_email);
       data.student_access_code = String(data.student_access_code || '').trim();
-
-      const records = payload.id
-        ? []
-        : await findCertificateRecords(base44, { verification_code: verificationCode });
-      const recordId = payload.id || records[0]?.id;
-      const record = recordId
-        ? await base44.asServiceRole.entities.CertificateRecord.update(recordId, data)
-        : await base44.asServiceRole.entities.CertificateRecord.create(data);
-
+      const store = base44.asServiceRole.entities.CertificateRecord;
+      const records = await findCertificatesByVerificationCode(store, verificationCode);
+      if (records.some((item) => !payload.id || item.id !== payload.id)) {
+        return Response.json({ error: 'Código de autenticidade já utilizado por outro certificado.' }, { status: 409 });
+      }
+      // Nas novas emissões, reconsulte por matrícula antes de gravar; uma
+      // edição explícita do registro resgatado não cria um novo diploma.
+      if (!payload.id && enrollment.student_email && enrollment.course) {
+        const existing = await findCertificatesForEnrollment(store, enrollment);
+        const status = certificateEnrollmentStatus(existing, enrollment);
+        if (status === 'issued') return Response.json({ error: 'Esta matrícula já possui certificado. Resgate o registro existente para editá-lo.' }, { status: 409 });
+        if (status === 'ambiguous') return Response.json({ error: 'Certificado antigo ou vínculo conflitante exige revisão manual antes de emitir.' }, { status: 409 });
+      }
+      // Consultas e gravação não são atômicas: emissões concorrentes exigem
+      // restrição de unicidade na plataforma e homologação em ambiente isolado.
+      const record = payload.id ? await store.update(payload.id, data) : await store.create(data);
       return Response.json({ success: true, record });
     }
 
     if (action === 'listChatMessages') {
-      const sessionId = payload.session_id;
+      const sessionId = String(payload.session_id || '').trim();
       if (!sessionId) return Response.json({ error: 'session_id obrigatório.' }, { status: 400 });
+      const authorization = await authorizeChat(base44, payload, sessionId);
+      if (authorization.error) return Response.json({ error: authorization.error }, { status: authorization.status });
       const records = await base44.asServiceRole.entities.ChatMessage.filter({ session_id: sessionId }, 'created_date', 300);
+      if (hasAmbiguousDirectMessages(records, authorization)) {
+        return Response.json({ error: 'A conversa contém autoria que não corresponde aos participantes. O histórico precisa de revisão.' }, { status: 409 });
+      }
       return Response.json({ success: true, records });
     }
 
     if (action === 'setPresence') {
-      const code = String(payload.access_code || '').trim();
-      const codeId = String(payload.access_code_id || '').trim();
-      const claimedEmail = norm(payload.student_email);
-      let access = codeId
-        ? await base44.asServiceRole.entities.AccessCode.get(codeId).catch(() => null)
-        : null;
-      if (!access && code) {
-        const matches = await base44.asServiceRole.entities.AccessCode.filter({ code }, '-created_date', 5);
-        access = matches.find((item) => item.code === code) || null;
-      }
-      if (!access || access.is_active === false || (code && access.code !== code) || (claimedEmail && norm(access.student_email) !== claimedEmail)) {
-        return Response.json({ error: 'Acesso não autorizado.' }, { status: 401 });
-      }
-      const record = await base44.asServiceRole.entities.AccessCode.update(access.id, {
+      const access = await authenticateAccessCode(base44, payload, { claimedEmailField: 'student_email' });
+      if (!access) return Response.json({ error: 'Acesso não autorizado. Entre novamente com seu código completo.' }, { status: 401 });
+      await base44.asServiceRole.entities.AccessCode.update(access.id, {
         is_online: payload.is_online === true,
         last_seen_at: new Date().toISOString(),
       });
-      return Response.json({ success: true, record });
+      return Response.json({ success: true });
     }
 
     if (action === 'create') {
@@ -357,6 +298,26 @@ export default async function(req) {
         return Response.json({ error: 'Área não permitida para salvamento.' }, { status: 400 });
       }
       const data = cleanObject(payload.data || {});
+
+      if (entity === 'ChatMessage') {
+        const sessionId = String(data.session_id || '').trim();
+        if (!sessionId || typeof data.content !== 'string' || !data.content.trim()) {
+          return Response.json({ error: 'Conversa e conteúdo são obrigatórios.' }, { status: 400 });
+        }
+        const authorization = await authorizeChat(base44, payload, sessionId);
+        if (authorization.error) return Response.json({ error: authorization.error }, { status: authorization.status });
+        // O aluno não pode declarar outro autor nem marcar uma mensagem como
+        // distribuição administrativa da Luna.
+        const message = authorization.role === 'admin' ? data : {
+          session_id: sessionId,
+          author_email: authorization.actor.email,
+          author_name: authorization.actor.name,
+          content: data.content,
+          is_hand_raised: data.is_hand_raised === true,
+        };
+        const record = await base44.asServiceRole.entities.ChatMessage.create(message);
+        return Response.json({ success: true, record });
+      }
 
       if (entity === 'TaskSubmission') {
         const taskId = data.task_id;
@@ -424,16 +385,27 @@ export default async function(req) {
     if (action === 'autoCorrectPending') {
       const identifiers = uniqueNormList([payload.student_email, ...(payload.student_identifiers || [])]);
       const filterByStudent = identifiers.length > 0;
+      const course = String(payload.course || '').trim();
+      if (!['tcc', 'psicanalise', 'sexologia', 'aconselhamento-familiar'].includes(course)) {
+        return Response.json({ error: 'Informe um curso válido para a autocorreção.' }, { status: 400 });
+      }
+      const service = base44.asServiceRole.entities;
 
-      const [taskSubs, examSubs] = await Promise.all([
-        base44.asServiceRole.entities.TaskSubmission.list('-updated_date', 2000),
-        base44.asServiceRole.entities.ExamSubmission.list('-submitted_at', 2000),
+      const [taskSubs, examSubs, tasks, exams] = await Promise.all([
+        service.TaskSubmission.list('-updated_date', 2000),
+        service.ExamSubmission.list('-submitted_at', 2000),
+        course ? service.Task.filter({ course: course === 'tcc' ? { $in: ['tcc', null, ''] } : course }, '-created_date', 1000) : [],
+        course ? service.Exam.filter({ course: course === 'tcc' ? { $in: ['tcc', null, ''] } : course }, '-created_date', 1000) : [],
       ]);
+      // A atividade, e não o campo legado da entrega, é a fonte de verdade.
+      const taskIds = new Set(tasks.filter((task) => (task.course || 'tcc') === course).map((task) => task.id));
+      const examIds = new Set(exams.filter((exam) => (exam.course || 'tcc') === course).map((exam) => exam.id));
 
       let correctedTasks = 0;
       let correctedExams = 0;
 
       for (const sub of taskSubs) {
+        if (course && !taskIds.has(sub.task_id)) continue;
         if (filterByStudent && !identifiers.includes(norm(sub.student_email))) continue;
         if (sub.status !== 'graded' || !sub.feedback) {
           const feedback = preserveOrGenerateFeedback(sub.feedback, null, taskScoreNote(sub.task_id, 0, Boolean(sub.quiz_answers?.length)));
@@ -443,6 +415,7 @@ export default async function(req) {
       }
 
       for (const exSub of examSubs) {
+        if (course && !examIds.has(exSub.exam_id)) continue;
         if (filterByStudent && !identifiers.includes(norm(exSub.student_email))) continue;
         if (exSub.status !== 'graded' || !exSub.feedback) {
           await evaluateAndSaveExamSubmission(base44, exSub);

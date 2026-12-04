@@ -27,6 +27,8 @@ import { MOD7 } from '@/lib/apostila/mod7';
 import { MOD8 } from '@/lib/apostila/mod8';
 import { MOD9 } from '@/lib/apostila/mod9';
 import { MOD10 } from '@/lib/apostila/mod10';
+import { COMMUNITY_COURSES } from '@/lib/communityScope';
+import { filterCourseRecords } from '@/lib/courseScope';
 
 // ─── Schema: 8 perguntas ──────────────────────────────────────────────────────
 // q1(0.1) q2(0.1) q3-baú(0.2) q4(0.1) q5(0.1) q6-baú(0.2) q7(0.1) q8(0.1) = 1.0
@@ -271,7 +273,9 @@ export default function Ofensivas() {
   const session = ctx.user || authSession;
   const isTeacher = session?.role === 'admin';
   const queryClient = useQueryClient();
-  const userCourse = session?.course || ctx.course || 'tcc';
+  const [adminCourse, setAdminCourse] = useState('all');
+  const [adminChallengeId, setAdminChallengeId] = useState('');
+  const userCourse = isTeacher ? (adminCourse === 'all' ? null : adminCourse) : session?.course || ctx.course || 'tcc';
 
   const today = format(new Date(), 'yyyy-MM-dd');
   const todayLabel = format(new Date(), "EEEE, dd 'de' MMMM", { locale: ptBR });
@@ -297,17 +301,21 @@ export default function Ofensivas() {
 
   // ── Fetch ────────────────────────────────────────────────────────────────
   const { data: challenges = [], isLoading } = useQuery({
-    queryKey: ['daily-challenge', userCourse, today],
-    queryFn: () => base44.entities.DailyChallenge.filter({ course: userCourse, date: today }, '-created_date', 30),
+    queryKey: ['daily-challenge', userCourse || 'geral', today],
+    queryFn: () => userCourse
+      ? filterCourseRecords(base44.entities.DailyChallenge, userCourse, { date: today }, '-created_date', 100)
+      : base44.entities.DailyChallenge.filter({ date: today }, '-created_date', 100),
     staleTime: 60000,
   });
   const { data: myModuleUnlocks = [] } = useQuery({
-    queryKey: ['ofensiva-module-unlocks', session?.email],
-    queryFn: () => base44.entities.StudentModuleUnlock.filter({ student_email: session?.email || '' }, '-unlocked_at', 20),
+    queryKey: ['ofensiva-module-unlocks', session?.email, userCourse],
+    queryFn: () => filterCourseRecords(base44.entities.StudentModuleUnlock, userCourse, { student_email: session?.email || '' }, '-unlocked_at', 100),
     enabled: !isTeacher && !!session?.email,
   });
-  const currentModuleNumber = myModuleUnlocks.reduce((highest, item) => Math.max(highest, Number(item.module_number) || 1), 1);
-  const challenge = isTeacher ? (challenges[0] || null) : (challenges.find((item) => Number(item.module_number || 1) === currentModuleNumber) || null);
+  const currentModuleNumber = myModuleUnlocks
+    .filter((item) => (item.course || 'tcc') === userCourse)
+    .reduce((highest, item) => Math.max(highest, Number(item.module_number) || 1), 1);
+  const challenge = isTeacher ? (challenges.find((item) => item.id === adminChallengeId) || challenges[0] || null) : (challenges.find((item) => Number(item.module_number || 1) === currentModuleNumber) || null);
 
   const { data: myResponse } = useQuery({
     queryKey: ['daily-response', challenge?.id, session?.email],
@@ -320,10 +328,8 @@ export default function Ofensivas() {
 
   const { data: recentResponses = [] } = useQuery({
     queryKey: ['all-my-responses', session?.email, userCourse],
-    queryFn: () => base44.entities.DailyChallengeResponse.filter(
-      { student_email: session?.email || '', course: userCourse },
-      '-created_date', 60
-    ),
+    queryFn: () => filterCourseRecords(base44.entities.DailyChallengeResponse, userCourse,
+      { student_email: session?.email || '' }, '-created_date', 60),
     enabled: !!session?.email && !isTeacher,
   });
 
@@ -334,8 +340,8 @@ export default function Ofensivas() {
   });
 
   const { data: allChallenges = [] } = useQuery({
-    queryKey: ['all-challenges', userCourse],
-    queryFn: () => base44.entities.DailyChallenge.filter({ course: userCourse }, '-created_date', 30),
+    queryKey: ['all-challenges', userCourse || 'geral'],
+    queryFn: () => userCourse ? filterCourseRecords(base44.entities.DailyChallenge, userCourse, {}, '-created_date', 30) : base44.entities.DailyChallenge.list('-created_date', 120),
     enabled: isTeacher,
   });
 
@@ -411,6 +417,10 @@ export default function Ofensivas() {
 
   // ── Admin generate ────────────────────────────────────────────────────────
   const handleGenerate = async (force = false) => {
+    if (!userCourse) {
+      toast.error('Selecione o curso de destino da ofensiva.');
+      return;
+    }
     setGenerating(true);
     try {
       const result = await base44.functions.invoke('createDailyChallenge', {
@@ -422,6 +432,7 @@ export default function Ofensivas() {
       });
       await queryClient.invalidateQueries({ queryKey: ['daily-challenge'] });
       const payload = result?.data || result || {};
+      if (payload.error) throw new Error(payload.error);
       const created = payload.created || 0;
       const updated = payload.updated || 0;
       const skipped = payload.skipped || 0;
@@ -497,18 +508,34 @@ export default function Ofensivas() {
         </div>
         {isTeacher && (
           <div className="flex gap-2">
-            <Button onClick={() => handleGenerate(false)} disabled={generating} size="sm" className="gap-1.5 bg-orange-500 hover:bg-orange-600 text-white shrink-0">
+            <Button onClick={() => handleGenerate(false)} disabled={generating || !userCourse} size="sm" className="gap-1.5 bg-orange-500 hover:bg-orange-600 text-white shrink-0">
               {generating ? <Loader2 size={13} className="animate-spin" /> : <Zap size={13} />}
               {challenge ? 'Gerar período' : 'Gerar'}
             </Button>
             {challenge && (
-              <Button onClick={() => handleGenerate(true)} disabled={generating} size="sm" variant="outline" className="shrink-0">
+              <Button onClick={() => handleGenerate(true)} disabled={generating || !userCourse} size="sm" variant="outline" className="shrink-0">
                 Regenerar período
               </Button>
             )}
           </div>
         )}
       </div>
+
+      {isTeacher && <div className="mb-4 space-y-2">
+        <label className="flex flex-wrap items-center gap-2 text-sm">Visualizar:
+          <select aria-label="Curso das ofensivas" value={adminCourse} onChange={(event) => { setAdminCourse(event.target.value); setAdminChallengeId(''); }} className="rounded-md border border-border bg-background px-2 py-1">
+            <option value="all">Todos os cursos</option>
+            {COMMUNITY_COURSES.map((course) => <option key={course.id} value={course.id}>{course.title}</option>)}
+          </select>
+        </label>
+        {userCourse && challenges.length > 1 && <label className="flex flex-wrap items-center gap-2 text-sm">Ofensiva de hoje:
+          <select aria-label="Ofensiva de hoje" value={challenge?.id || ''} onChange={(event) => setAdminChallengeId(event.target.value)} className="rounded-md border border-border bg-background px-2 py-1">
+            {challenges.map((item) => <option key={item.id} value={item.id}>Módulo {item.module_number || 1} · {item.lesson_ref || item.id}</option>)}
+          </select>
+        </label>}
+        {!userCourse ? <p className="text-xs text-muted-foreground">Selecione um curso para gerar ou regenerar ofensivas.</p> : <p className="text-xs text-muted-foreground">O gerador atual utiliza o banco de temas de TC, inclusive para outros cursos.</p>}
+        {!userCourse && challenges.length > 0 && <div className="rounded-xl border border-border p-3 text-xs">Ofensivas de hoje: {challenges.map((item) => `${COMMUNITY_COURSES.find((course) => course.id === (item.course || 'tcc'))?.title || item.course} · módulo ${item.module_number || 1}`).join(' | ')}</div>}
+      </div>}
 
       {/* No challenge */}
       {!challenge && (
@@ -517,14 +544,21 @@ export default function Ofensivas() {
           <p className="text-lg font-bold">Nenhuma ofensiva para hoje</p>
           {isTeacher ? (
             <div className="mt-4 space-y-4">
-              <p className="text-sm text-muted-foreground/70">Escolha o módulo, o tema e a duração. Ao gerar, o algoritmo compreende o conteúdo da aula e cria perguntas exclusivas do tema para cada dia do período.</p>
-              {generationControls}
+              {userCourse && <><p className="text-sm text-muted-foreground/70">Escolha o módulo, o tema e a duração. Ao gerar, o algoritmo cria perguntas do tema para cada dia do período.</p>{generationControls}</>}
             </div>
           ) : (
             <p className="text-sm mt-1 text-muted-foreground/70">A ofensiva será gerada automaticamente. Volte mais tarde!</p>
           )}
         </div>
       )}
+
+      {isTeacher && !userCourse && allChallenges.length > 0 && <div className="mb-4 rounded-2xl border border-border bg-card p-4">
+        <h3 className="mb-3 text-sm font-bold">Histórico geral</h3>
+        <div className="max-h-64 space-y-2 overflow-y-auto">{allChallenges.map((item) => <div key={item.id} className="flex flex-wrap justify-between gap-2 rounded-lg bg-secondary/30 p-2 text-xs">
+          <span>{item.date} · {COMMUNITY_COURSES.find((course) => course.id === (item.course || 'tcc'))?.title || item.course}</span>
+          <span>{item.lesson_ref || `Módulo ${item.module_number || 1}`}</span>
+        </div>)}</div>
+      </div>}
 
       {/* ── STUDENT VIEW ── */}
       {!isTeacher && challenge && (
@@ -656,7 +690,7 @@ export default function Ofensivas() {
       )}
 
       {/* ── TEACHER VIEW ── */}
-      {isTeacher && challenge && (
+      {isTeacher && challenge && userCourse && (
         <div className="space-y-4">
           <div className="bg-card border border-border rounded-2xl p-4">
             <div className="flex items-center justify-between mb-3">
@@ -692,7 +726,7 @@ export default function Ofensivas() {
 
           <div className="bg-card border border-border rounded-2xl p-4">
             <h3 className="font-bold text-sm mb-2">Próxima geração</h3>
-            <p className="text-xs text-muted-foreground mb-3">Selecione módulo, tema e duração. O botão "Gerar período" mantém dias já existentes; "Regenerar período" substitui as ofensivas do período.</p>
+            <p className="text-xs text-muted-foreground mb-3">Selecione módulo, tema e duração. "Gerar período" mantém dias existentes; "Regenerar período" altera apenas ofensivas sem respostas, preservando as já respondidas.</p>
             {generationControls}
           </div>
 
