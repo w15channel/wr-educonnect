@@ -5,7 +5,8 @@ import { base44 } from '@/api/base44Client';
 import { MessageCircle, Phone, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { format } from 'date-fns';
-import { getAvatarPrefixedName, getInitials, resolveAvatarEmoji } from '@/lib/avatarUtils';
+import { getAvatarPrefixedName, getInitials } from '@/lib/avatarUtils';
+import { resolveStudentIdentity } from '@/lib/studentIdentity';
 
 /**
  * Popup card that shows a student's profile summary.
@@ -50,16 +51,18 @@ export default function StudentProfileCard({ email, onClose }) {
       .then(r => { if (r.length > 0) setProfile(r[0]); });
   }, [email]);
 
-  const name = profile?.nickname || profile?.full_name || code?.profile_name || code?.student_name || email;
-  const publicName = getAvatarPrefixedName(name, profile?.avatar_emoji || code?.profile_avatar_emoji);
-  const photo = profile?.photo_url || code?.profile_photo_url || '';
-  const color = profile?.avatar_color || code?.profile_avatar_color || '#5b5ef4';
-  const avatarEmoji = resolveAvatarEmoji(profile?.avatar_emoji || code?.profile_avatar_emoji);
-  const bio = profile?.bio || code?.profile_bio || '';
-  const whatsapp = profile?.whatsapp || '';
-  const nickname = profile?.nickname || '';
-  const publicEmail = profile?.email || code?.student_email || email;
-  const birthDate = profile?.birth_date || '';
+  // Identidade unificada: StudentProfile como fonte primária, AccessCode como fallback
+  const identity = resolveStudentIdentity(code, profile);
+  const name = identity.name;
+  const publicName = getAvatarPrefixedName(name, identity.avatarValue);
+  const photo = identity.photoUrl;
+  const color = identity.avatarColor;
+  const avatarEmoji = identity.avatarEmoji;
+  const bio = identity.bio;
+  const whatsapp = identity.whatsapp;
+  const nickname = identity.nickname;
+  const publicEmail = identity.email || email;
+  const birthDate = identity.birthDate;
   const lastSeen = code?.last_seen_at ? new Date(code.last_seen_at) : null;
   const isOnline = code?.is_online && lastSeen && Date.now() - lastSeen.getTime() < 90000;
   const lastSeenText = isOnline ? 'Online agora' : lastSeen ? `Visto por último em ${lastSeen.toLocaleDateString('pt-BR')} às ${lastSeen.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}` : 'Visto por último indisponível';

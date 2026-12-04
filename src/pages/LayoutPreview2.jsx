@@ -9,19 +9,21 @@ import {
 import { base44 } from '@/api/base44Client';
 import { setSession } from '@/lib/customAuth';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, BRAND_SHORT_NAME, WR_PRIMARY_LOGO } from '@/lib/brand';
+import {
+  buildWhatsAppLink, WHATSAPP_DISPLAY, WHATSAPP_DEFAULT_MESSAGE,
+  INSTAGRAM_PROFILE_URL, SOCIAL_REEL_URL, SOCIAL_REEL_EMBED_URL,
+  ABED_CONSULTA_URL, AHDE_HOME_URL, AHDE_MEMBER_ID, AHDE_VERIFY_URL,
+  THERAPIST_UNIVERSITY_ID, THERAPIST_UNIVERSITY_VERIFY_URL,
+} from '@/lib/contacts';
 import FaqSection from '@/components/landing/FaqSection';
 import SocialInitiativeNotice from '@/components/landing/SocialInitiativeNotice';
 
 const MAX_RESERVATION_AI_QUESTIONS = 5;
-const RESERVATION_FINAL_MESSAGE = 'Obrigado! Já tenho as informações principais. Agora selecione a opção de enviar a reserva para o WhatsApp oficial. A mensagem será enviada pelo aplicativo WhatsApp; caso aconteça qualquer problema no envio, entre em contato com a equipe pelo WhatsApp 4199253-1598.';
+const RESERVATION_FINAL_MESSAGE = `Obrigado! Já tenho as informações principais. Agora selecione a opção de enviar a reserva para o WhatsApp oficial. A mensagem será enviada pelo aplicativo WhatsApp; caso aconteça qualquer problema no envio, entre em contato com a equipe pelo WhatsApp ${WHATSAPP_DISPLAY}.`;
 const SOCIAL_FINAL_MESSAGE = 'Obrigado. Agora escolha uma data e horário no calendário do mês vigente. Após o agendamento, em até 48 horas um atendente entrará em contato pelo WhatsApp para enviar o código Pix do atendimento social no valor de R$ 35,00 por consulta.';
 const OFFER_DURATION_MS = 48 * 60 * 60 * 1000;
 const SOCIAL_APPOINTMENT_PRICE = 35;
 const SOCIAL_TIME_SLOTS = ['09:00', '10:30', '14:00', '15:30', '19:00'];
-const INSTAGRAM_PROFILE_URL = 'https://www.instagram.com/wrterapia';
-const SOCIAL_REEL_URL = 'https://www.instagram.com/wrterapia/reel/DTvNvvoDHgd/';
-const SOCIAL_REEL_EMBED_URL = 'https://www.instagram.com/reel/DTvNvvoDHgd/embed';
-
 const HERO_IMAGES = [
 'https://media.base44.com/images/public/69f55577840a3c93cee191be/056bf6bba_176702773849222.jpg',
 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1400&q=85',
@@ -39,16 +41,16 @@ const CERTS = [
   title: 'Psicoterapeuta',
   institution: 'Faculdade Unypública',
   code: '267797-1-432-19012026071526',
-  extra: 'Registrado internacionalmente pela AHDE · ID: 00403THE',
-  verifyLink: 'https://www.ahde-global.org/lang/ptbr/terapeuta.php?search=00403THE',
+  extra: `Registrado internacionalmente pela AHDE · ID: ${AHDE_MEMBER_ID}`,
+  verifyLink: AHDE_VERIFY_URL,
   verifyLabel: 'Verificar via AHDE'
 },
 {
   title: 'Psicanalista Diplomado',
   institution: 'Faculdade Unifatec',
   code: 'eeee6d19-0d18-46c5-a657-3e6f5bfdb515',
-  extra: 'Registrado internacionalmente pela Therapist University · ID: CERT-1768040814293-CAZA86VTQ',
-  verifyLink: 'https://certificados.therapist.university/certificates/CERT-1768040814293-CAZA86VTQ',
+  extra: `Registrado internacionalmente pela Therapist University · ID: ${THERAPIST_UNIVERSITY_ID}`,
+  verifyLink: THERAPIST_UNIVERSITY_VERIFY_URL,
   verifyLabel: 'Verificar Certificado'
 },
 {
@@ -77,7 +79,7 @@ const CURRENT = [
 {
   title: `Gestor — ${BRAND_LEGAL_NAME}`,
   desc: `Gerencia o Curso Profissionalizante para Formação de Terapeutas pela ${BRAND_LEGAL_NAME}. Representado oficialmente junto à ABED.`,
-  link: 'https://www.abed.org.br/site/associados/consulta-associados-ativos/',
+  link: ABED_CONSULTA_URL,
   linkLabel: 'Consultar na ABED'
 },
 {
@@ -311,15 +313,15 @@ export default function LandingPage({ onLogin }) {
     setLeadMessages(nextMessages); setLeadInput('');
     if (answeredQuestions >= MAX_RESERVATION_AI_QUESTIONS) { setLeadMessages(prev => [...prev, { role: 'assistant', content: RESERVATION_FINAL_MESSAGE }]); return; }
     setLeadLoading(true);
-    const prompt = `Você é a IA de pré-reserva da ${BRAND_LEGAL_NAME}. Conduza um questionário curto em formato de chat para reserva antecipada do curso ${selectedCourse?.title}.\nFaça no máximo ${MAX_RESERVATION_AI_QUESTIONS} perguntas no total, uma pergunta por vez, até coletar: nome completo, WhatsApp, curso de interesse, objetivo profissional e melhor horário de contato.\nQuando os dados principais já estiverem presentes, ou quando alcançar o limite de ${MAX_RESERVATION_AI_QUESTIONS} perguntas, encerre o diálogo pedindo para a pessoa selecionar a opção de enviar a reserva ao WhatsApp oficial. Explique que a mensagem será enviada pelo aplicativo WhatsApp e que, caso haja qualquer problema no envio, ela deve entrar em contato com a equipe pelo WhatsApp 4199253-1598. Seja acolhedor, objetivo e use português do Brasil.\n\nHistórico:\n${nextMessages.map(m => `${m.role === 'user' ? 'Interessado' : 'IA'}: ${m.content}`).join('\n')}\n\nIA:`;
+    const prompt = `Você é a IA de pré-reserva da ${BRAND_LEGAL_NAME}. Conduza um questionário curto em formato de chat para reserva antecipada do curso ${selectedCourse?.title}.\nFaça no máximo ${MAX_RESERVATION_AI_QUESTIONS} perguntas no total, uma pergunta por vez, até coletar: nome completo, WhatsApp, curso de interesse, objetivo profissional e melhor horário de contato.\nQuando os dados principais já estiverem presentes, ou quando alcançar o limite de ${MAX_RESERVATION_AI_QUESTIONS} perguntas, encerre o diálogo pedindo para a pessoa selecionar a opção de enviar a reserva ao WhatsApp oficial. Explique que a mensagem será enviada pelo aplicativo WhatsApp e que, caso haja qualquer problema no envio, ela deve entrar em contato com a equipe pelo WhatsApp ${WHATSAPP_DISPLAY}. Seja acolhedor, objetivo e use português do Brasil.\n\nHistórico:\n${nextMessages.map(m => `${m.role === 'user' ? 'Interessado' : 'IA'}: ${m.content}`).join('\n')}\n\nIA:`;
     const response = await invokePollinations({ prompt });
     setLeadMessages(prev => [...prev, { role: 'assistant', content: response }]); setLeadLoading(false);
   };
 
   const sendReserveToWhatsApp = () => {
     const transcript = leadMessages.map(m => `${m.role === 'user' ? 'Interessado' : `IA ${BRAND_SHORT_NAME}`}: ${m.content}`).join('\n');
-    const summary = encodeURIComponent(`Olá! Quero reservar vaga antecipada.\nCurso: ${selectedCourse?.title}\n\nQuestionário em chat:\n${transcript}`);
-    window.open(`https://wa.me/5541992531598?text=${summary}`, '_blank'); setReserveOpen(false);
+    const summary = `Olá! Quero reservar vaga antecipada.\nCurso: ${selectedCourse?.title}\n\nQuestionário em chat:\n${transcript}`;
+    window.open(buildWhatsAppLink(summary), '_blank'); setReserveOpen(false);
   };
 
   const openSocialAppointment = () => {
@@ -754,14 +756,14 @@ export default function LandingPage({ onLogin }) {
 
             {/* Selos */}
             <div className="flex flex-wrap items-center justify-center gap-5 mt-6">
-              <a href="https://www.abed.org.br/site/associados/consulta-associados-ativos/" target="_blank" rel="noopener noreferrer"
+              <a href={ABED_CONSULTA_URL} target="_blank" rel="noopener noreferrer"
                 className="flex items-center gap-5 border px-8 py-5 transition-all group" style={{ borderColor: `${G}12` }}
                 onMouseEnter={e => e.currentTarget.style.borderColor = `${G}28`}
                 onMouseLeave={e => e.currentTarget.style.borderColor = `${G}12`}>
                 <img src="https://media.base44.com/images/public/69f55577840a3c93cee191be/fb3aaf448_LogotipoSOMOSASSOCIADOSABED-Branco.png" alt="ABED" className="h-16 object-contain opacity-50 group-hover:opacity-80 transition-opacity" />
                 <ExternalLink size={14} className="text-white/20 group-hover:text-white/50 transition-colors" />
               </a>
-              <a href="https://ahde-global.org/?lang=pt-br" target="_blank" rel="noopener noreferrer"
+              <a href={AHDE_HOME_URL} target="_blank" rel="noopener noreferrer"
                 className="flex items-center gap-3 border px-5 py-3 transition-all group" style={{ borderColor: `${G}12` }}
                 onMouseEnter={e => e.currentTarget.style.borderColor = `${G}28`}
                 onMouseLeave={e => e.currentTarget.style.borderColor = `${G}12`}>
@@ -772,7 +774,7 @@ export default function LandingPage({ onLogin }) {
                 <div className="h-6 w-px bg-white/10" />
                 <div className="text-left">
                   <p className="text-white/50 text-xs font-light">Membro Registrado</p>
-                  <p className="text-white/25 text-[10px] mt-0.5 font-light">ID: 00403THE</p>
+                  <p className="text-white/25 text-[10px] mt-0.5 font-light">ID: {AHDE_MEMBER_ID}</p>
                 </div>
                 <ExternalLink size={10} className="text-white/20 group-hover:text-white/50 transition-colors" />
               </a>
@@ -846,107 +848,6 @@ export default function LandingPage({ onLogin }) {
           iframe { max-width: 100%; }
         }
       `}</style>
-
-      {/* SEÇÃO REMOVIDA — cursos agora exibidos diretamente acima */}
-      {false && (
-      <section className="site-section" style={{ background: BG2 }}>
-        <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-16">
-            <SectionLabel>Em breve</SectionLabel>
-            <h2 className="text-4xl lg:text-5xl font-thin text-white tracking-[-0.01em]">Próximas <span className="font-light italic" style={{ color: G }}>Formações</span></h2>
-            <p className="text-white/35 mt-3 max-w-2xl mx-auto text-sm font-light">Garanta sua vaga antecipada com condição exclusiva: 50% de desconto na primeira mensalidade e 40% de desconto vitalício até o final do curso.</p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {[
-              {
-                title: 'PSICANALISTA DIPLOMADO',
-                subtitle: 'Formação Profissionalizante em Psicanálise',
-                originalPrice: 'R$ 450',
-                firstMonthPrice: 'R$ 225',
-                price: 'R$ 270',
-                period: '/mês até o fim do curso',
-                tag: 'Em breve · 2027',
-                slug: 'psi',
-                imgs: [
-                  'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80',
-                  'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80',
-                ],
-                highlights: [
-                  'Fundamentos da Psicanálise Freudiana e Lacaniana',
-                  'Prática clínica supervisionada',
-                  'Certificação profissional reconhecida',
-                  'Análise de sonhos e processos inconscientes',
-                  'Ingresso previsto para início de 2027',
-                ],
-              },
-              {
-                title: 'SEXÓLOGO INTEGRATIVO',
-                subtitle: 'Formação Profissionalizante em Sexologia',
-                originalPrice: 'R$ 450',
-                firstMonthPrice: 'R$ 225',
-                price: 'R$ 270',
-                period: '/mês até o fim do curso',
-                tag: 'Em breve · 2027',
-                slug: 'sex',
-                imgs: [
-                  'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80',
-                  'https://images.unsplash.com/photo-1609234656388-0ff363383899?w=800&q=80',
-                ],
-                highlights: [
-                  'Sexualidade humana com base científica',
-                  'Infidelidade conjugal e vícios comportamentais',
-                  'Abordagem integrativa e sistêmica',
-                  'Certificação nacional e internacional',
-                  'Ingresso previsto para meados de 2027',
-                ],
-              },
-            ].map((c, i) => (
-              <div key={i} className="border flex flex-col transition-all overflow-hidden" style={{ borderColor: `${G}20` }}>
-                {/* Imagem */}
-                <div className="relative h-44 overflow-hidden">
-                  <img src={c.imgs[0]} alt={c.title} className="w-full h-full object-cover object-center" />
-                  <div className="absolute inset-0" style={{ background: `linear-gradient(to top, ${BG3}, ${BG3}10)` }} />
-                  <div className="absolute top-3 left-3 border px-2.5 py-1 text-[9px] font-light uppercase tracking-[0.2em]" style={{ borderColor: `${G}50`, color: G, background: `${BG}cc` }}>
-                    {c.tag}
-                  </div>
-                </div>
-                {/* Conteúdo */}
-                <div className="p-5 flex flex-col flex-1" style={{ background: BG3 }}>
-                  <h3 className="font-light text-white text-sm uppercase tracking-[0.18em] mb-1">{c.title}</h3>
-                  <p className="text-white/30 text-xs leading-relaxed mb-4 font-light">{c.subtitle}</p>
-                  <div className="space-y-1.5 mb-5 flex-1">
-                    {c.highlights.map((h, j) => (
-                      <div key={j} className="flex items-center gap-2 text-xs text-white/35 font-light">
-                        <div className="w-1 h-1 shrink-0" style={{ background: `${G}80` }} />
-                        {h}
-                      </div>
-                    ))}
-                  </div>
-                  <div className="pt-4 border-t" style={{ borderColor: `${G}10` }}>
-                    <div className="mb-4">
-                      <p className="text-[10px] text-white/30 mb-0.5 font-light uppercase tracking-[0.15em]">Oferta de reserva antecipada</p>
-                      <p className="text-xs text-white/25 mb-0.5 font-light">Valor cheio: <span className="line-through">{c.originalPrice}</span></p>
-                      <p className="text-[11px] font-light mb-0.5" style={{ color: `${G}80` }}>Primeira mensalidade com 50%:</p>
-                      <p className="text-2xl font-thin text-white">{c.firstMonthPrice}</p>
-                      <p className="text-[11px] text-white/30 mt-2 font-light">Depois, 40% de desconto vitalício:</p>
-                      <p className="text-xl font-thin text-white">{c.price} <span className="text-xs font-light text-white/30">{c.period}</span></p>
-                    </div>
-                    <button
-                      onClick={() => openCourseReservation({ title: c.title })}
-                      className="w-full px-4 py-3 border text-[11px] font-medium uppercase tracking-[0.2em] flex items-center justify-center gap-2 transition-all"
-                      style={{ borderColor: `${G}60`, color: G }}
-                      onMouseEnter={e => { e.currentTarget.style.background = G; e.currentTarget.style.color = '#000'; }}
-                      onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.color = G; }}>
-                      <MessageCircle size={11} /> Reservar Vaga Antecipada
-                    </button>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-      )}
 
       {/* DEPOIMENTOS */}
       <section id="depoimentos" className="site-section" style={{ background: BG2 }}>
@@ -1188,7 +1089,7 @@ export default function LandingPage({ onLogin }) {
 
       {/* WHATSAPP FLOATING BUTTON */}
       <a
-        href="https://wa.me/5541992531598?text=Olá! Vim pelo site e gostaria de saber mais sobre as formações."
+        href={buildWhatsAppLink(WHATSAPP_DEFAULT_MESSAGE)}
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-[180] flex items-center gap-3 px-4 py-3 shadow-2xl transition-all hover:scale-105 active:scale-95"

@@ -11,12 +11,13 @@ import { toast } from 'sonner';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import jsPDF from 'jspdf';
 import html2canvas from 'html2canvas';
-import { formatScore, roundScore, capScore } from '@/lib/scoreUtils';
+import { roundScore, capScore } from '@/lib/scoreUtils';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, WR_CERTIFICATE_LOGO, WR_SIGNATURE_IMAGE } from '@/lib/brand';
 import { saveBlobWithPicker, shareBlob } from '@/lib/fileExport';
 import { buildStudentAcademicData } from '@/lib/buildStudentAcademicData';
 import { formatDuration } from '@/lib/durationUtils';
-import { resolveItemModule } from '@/lib/moduleAttribution';
+import { buildProfileMap } from '@/lib/avatarUtils';
+import { resolveStudentIdentity } from '@/lib/studentIdentity';
 import useModuleAccess from '@/hooks/useModuleAccess';
 
 const HISTORY_MODULES = Array.from({ length: 10 }, (_, index) => index + 1);
@@ -279,6 +280,8 @@ export default function HistoricoAcademico() {
   const studentCourse = activeCourse;
 
   const { data: codes = [] } = useQuery({ queryKey: ['access-codes'], queryFn: () => base44.entities.AccessCode.list('-created_date', 2000) });
+  const { data: profiles = [] } = useQuery({ queryKey: ['historico-student-profiles'], queryFn: () => base44.entities.StudentProfile.list('-updated_date', 5000) });
+  const profileMap = useMemo(() => buildProfileMap(profiles), [profiles]);
   const { data: lessons = [] } = useQuery({
     queryKey: ['lessons', studentCourse],
     queryFn: () => base44.entities.RecordedLesson.filter({ course: studentCourse }, 'order', 200),
@@ -332,13 +335,13 @@ export default function HistoricoAcademico() {
   useEffect(() => {
     if (!isTeacher && session?.email && codes.length > 0) {
       const myCode = codes.find(c => c.student_email === session.email);
-      const name = myCode?.profile_name || myCode?.student_name || session.email;
+      const identity = resolveStudentIdentity(myCode, profileMap.get(String(session.email).toLowerCase().trim()));
       const email = myCode?.student_email || session.email;
-      setSelectedStudent({ name, email, code: myCode });
+      setSelectedStudent({ name: identity.name, email, code: myCode });
       setShowDocument(false);
       setShowSelector(false);
     }
-  }, [isTeacher, session, codes]);
+  }, [isTeacher, session, codes, profileMap]);
 
   const { rows: allRows, availableRows, availableModuleList } = useMemo(() => {
     if (!selectedStudent) return { rows: [], availableRows: [], availableModuleList: [] };
@@ -626,9 +629,10 @@ export default function HistoricoAcademico() {
     if (activeCourse && !(c.course === activeCourse || (activeCourse === 'tcc' && !c.course))) return false;
     if (codePrefix && !(c.code || '').startsWith(codePrefix)) return false;
     if (courseEmails && !courseEmails.has(c.student_email || '')) return false;
+    const identityName = resolveStudentIdentity(c, profileMap.get(String(c.student_email || '').toLowerCase().trim())).name;
     return !search ||
+      identityName.toLowerCase().includes(search.toLowerCase()) ||
       (c.student_name || '').toLowerCase().includes(search.toLowerCase()) ||
-      (c.profile_name || '').toLowerCase().includes(search.toLowerCase()) ||
       (c.student_email || '').toLowerCase().includes(search.toLowerCase());
   });
 
@@ -652,10 +656,11 @@ export default function HistoricoAcademico() {
       <div className="space-y-2">
         {filtered.map(code => {
           const email = code.student_email || '';
-          const name = code.profile_name || code.student_name || 'Sem nome';
+          const identity = resolveStudentIdentity(code, profileMap.get(String(email).toLowerCase().trim()));
+          const name = identity.name;
           return (
             <div key={code.id} onClick={() => openSelector({ name, email, code })} className="bg-card rounded-2xl border border-border p-4 flex items-center gap-3 cursor-pointer hover:shadow-md hover:border-primary/30 transition-all">
-              <div className="w-10 h-10 rounded-full flex items-center justify-center font-bold text-xs text-white shrink-0" style={{ backgroundColor: code.profile_avatar_color || '#5b5ef4' }}>
+              <div className="w-10 h-10 rounded-full flex items-center justify-center font-bold text-xs text-white shrink-0" style={{ backgroundColor: identity.avatarColor }}>
                 {name.split(' ').map(n => n[0]).join('').slice(0, 2).toUpperCase()}
               </div>
               <div className="flex-1 min-w-0">

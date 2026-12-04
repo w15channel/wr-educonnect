@@ -1,0 +1,12 @@
+# Videoaulas de Psicanálise
+
+A seleção está em `src/lib/lessonVideos/psicanalise.js`: dez módulos, cinco vídeos por módulo, um associado a cada identificador e título da apostila. As URLs apontam para páginas públicas do YouTube; as durações registradas na pesquisa ficam entre 20 e 30 minutos e são armazenadas em `HH:MM:SS` para o cálculo de carga horária. Os vídeos são materiais de terceiros, complementares à apostila.
+
+## Publicação e revisão
+
+1. Antes de liberar o curso, revise os 50 vídeos no navegador: confirme reprodução incorporada e no YouTube, áudio em português, disponibilidade no Brasil, duração e adequação pedagógica. Algumas páginas indicam dublagem automática; título ou transcrição não comprovam o idioma efetivo do áudio. Links, permissões e disponibilidade podem mudar. Não houve reprodução integral dos vídeos durante esta seleção.
+2. Peça revisão de conteúdo, especialmente para as aulas históricas e as que tratam de trauma, gênero, atendimento infantil, risco e sigilo. A descrição de cada aula explicita os recortes e limites conhecidos. Algumas fontes são de psicologia ou assistência social, não regras gerais da prática psicanalítica; as orientações legais e de emergência devem ser conferidas nas fontes atuais e segundo a habilitação de cada profissional.
+3. Uma pessoa administradora autenticada deve selecionar **Psicanálise** no lobby, abrir **Aulas** e usar **Importar vídeos (aulas curadas)**. Após ler e confirmar o resumo, a importação cria no Base44 somente as aulas ausentes, públicas dentro do curso. Registros de Psicanálise que já tenham a mesma identidade de apostila não são alterados; edições, vídeos, ordem e visibilidade existentes são preservados. Para substituir um vídeo existente, edite a aula explicitamente.
+4. Confira os módulos, o player e a ordem no ambiente real. Caso existam aulas de TC importadas anteriormente com o curso `psicanalise`, elas não são apagadas nem alteradas automaticamente: revise-as manualmente. Uma falha pode deixar uma importação parcial; ao tentar novamente, a página consulta o servidor e planeja apenas o que falta. Como não há uma chave única transacional para essas aulas, evite importações simultâneas por duas pessoas administradoras.
+
+A seleção não modifica nem publica o curso de TC e não disponibiliza Psicanálise aos estudantes: o catálogo continua com `available: false`. Cursos sem seleção de vídeos não podem usar o botão de importação. A sincronização histórica de vídeos divergentes de TC foi preservada e continua exigindo confirmação.
