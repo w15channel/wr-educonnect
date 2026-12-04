@@ -10,6 +10,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { CheckSquare, Square, Loader2, BookOpen, ClipboardList, TestTube, Heart, Flame } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { buildStudentAcademicData } from '@/lib/buildStudentAcademicData';
+import { formatScore } from '@/lib/scoreUtils';
 import { formatDuration } from '@/lib/durationUtils';
 
 const CATEGORY_ICONS = {
@@ -89,7 +90,7 @@ export default function AcademicItemSelector({ studentEmail, course, onSelection
   useEffect(() => {
     const selectedRows = rows.filter(r => selectedItems.has(r.key));
     onSelectionChange({ selectedItems, rows, selectedRows });
-  }, [selectedItems, rows]);  
+  }, [selectedItems, rows]); // eslint-disable-line
 
   const toggle = useCallback((key) => {
     setSelectedItems(prev => {

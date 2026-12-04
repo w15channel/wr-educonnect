@@ -4,24 +4,26 @@ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { adminApi } from '@/lib/adminApi';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
-import { Heart, Shuffle, UserCheck, ClipboardList, Lock, CheckCircle2, Trash2, ArrowLeftRight, Send, Phone, Mail, Archive } from 'lucide-react';
+import { Heart, Shuffle, UserCheck, ClipboardList, Star, Lock, CheckCircle2, Trash2, ArrowLeftRight, Send, Phone, Mail, Archive } from 'lucide-react';
 import { ClickableStudent } from '@/components/shared/StudentProfileCard';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
+import { Slider } from '@/components/ui/slider';
 import { Badge } from '@/components/ui/badge';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { format } from 'date-fns';
 import { toast } from 'sonner';
-import { roundScore } from '@/lib/scoreUtils';
+import { formatScore, roundScore } from '@/lib/scoreUtils';
 import { sortBySequence } from '@/lib/sequenceUtils';
-import { resolveStudentIdentity } from '@/lib/studentIdentity';
+import { resolveAvatarEmoji } from '@/lib/avatarUtils';
 import RelatosMural from '@/components/therapist/RelatosMural';
 import ParticipationCelebration from '@/components/shared/ParticipationCelebration';
 import { publishToStudentWallBatch } from '@/lib/studentWallPost';
 import { buildScoreBalancedPairings, getLatestPairingDate, getStudentPendingReports, isActiveStudent, normalizeStudentEmail } from '@/lib/therapistPairings';
 import { visiblePairingsForReportWall } from '@/lib/therapistReports';
+import { pickAutoCorrectionResponse } from '@/lib/autoCorrectionResponses';
 
 export default function TerapeutaDaSemana() {
   const { user: session } = useOutletContext();
@@ -230,13 +232,11 @@ export default function TerapeutaDaSemana() {
     const normalizedEmail = normalizeStudentEmail(email);
     const code = accessCodes.find(c => normalizeStudentEmail(c.student_email) === normalizedEmail);
     const profile = studentProfiles.find(p => normalizeStudentEmail(p.student_email) === normalizedEmail);
-    // Identidade unificada: StudentProfile como fonte primária, AccessCode como fallback
-    const identity = resolveStudentIdentity(code, profile);
     return {
-      name: identity.name,
-      photo: identity.photoUrl,
-      color: identity.avatarColor,
-      avatarEmoji: identity.avatarEmoji,
+      name: profile?.nickname || code?.profile_name || code?.student_name || email,
+      photo: code?.profile_photo_url || profile?.photo_url || '',
+      color: code?.profile_avatar_color || profile?.avatar_color || '#5b5ef4',
+      avatarEmoji: resolveAvatarEmoji(code?.profile_avatar_emoji),
     };
   };
 

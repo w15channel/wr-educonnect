@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
 @import './styles/wr-edu-theme.css';
 @import './styles/wr-site.css';
-@import './styles/wr-video-player.css';
 
 @tailwind base;
 @tailwind components;

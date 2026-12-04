@@ -223,20 +223,28 @@ export default function Tuitions() {
 
   return (
     <div className="app-page app-page--narrow space-y-4 animate-fade-in-up">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div className="flex items-center justify-between gap-3">
         <div>
           <h2 className="text-xl lg:text-2xl font-bold text-foreground">Mensalidades</h2>
           <p className="text-muted-foreground text-sm mt-0.5">{isAdmin ? 'Gerencie pagamentos dos alunos' : 'Histórico de mensalidades'}</p>
         </div>
         {isAdmin && (
-          <div className="flex flex-wrap gap-2 sm:justify-end">
-            <Button variant="outline" className="gap-2 h-10 sm:h-9 text-sm" onClick={() => setShowBulk(v => !v)}>
+          <div className="flex gap-2 flex-wrap">
+            <Button
+              variant="outline"
+              className="gap-2 h-9 text-sm text-destructive hover:text-destructive"
+              onClick={() => window.confirm('Remover TODOS os Diamantes da Contribuição, mensagens e reações relacionadas? Esta ação não pode ser desfeita.') && resetAwardsMutation.mutate()}
+              disabled={resetAwardsMutation.isPending}
+            >
+              <RotateCcw size={15} /> {resetAwardsMutation.isPending ? 'Removendo...' : 'Remover todos os diamantes'}
+            </Button>
+            <Button variant="outline" className="gap-2 h-9 text-sm" onClick={() => setShowBulk(v => !v)}>
               <Users size={15} /> Lançamento em Massa
               {showBulk ? <ChevronUp size={13} /> : <ChevronDown size={13} />}
             </Button>
           <Dialog open={showForm} onOpenChange={setShowForm}>
             <DialogTrigger asChild>
-              <Button className="gap-2 h-10 sm:h-9 text-sm"><Plus size={15} /> Lançar Individual</Button>
+              <Button className="gap-2 h-9 text-sm"><Plus size={15} /> Lançar Individual</Button>
             </DialogTrigger>
             <DialogContent>
               <DialogHeader><DialogTitle>Nova Mensalidade</DialogTitle></DialogHeader>
@@ -355,14 +363,14 @@ export default function Tuitions() {
       {isAdmin && (
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2" aria-label="Filtros e classificação de alunos">
           <Select value={selectedStudent} onValueChange={setSelectedStudent}>
-            <SelectTrigger className="h-10 sm:h-9 text-sm"><SelectValue placeholder="Filtrar por aluno" /></SelectTrigger>
+            <SelectTrigger className="h-9 text-sm"><SelectValue placeholder="Filtrar por aluno" /></SelectTrigger>
             <SelectContent>
               <SelectItem value="all">Todos os alunos</SelectItem>
               {sortedStudents.map(s => <SelectItem key={s.key} value={s.key}>{s.name}</SelectItem>)}
             </SelectContent>
           </Select>
           <Select value={sortBy} onValueChange={setSortBy}>
-            <SelectTrigger className="h-10 sm:h-9 text-sm"><span className="flex items-center gap-2"><ArrowUpDown size={14} /><SelectValue /></span></SelectTrigger>
+            <SelectTrigger className="h-9 text-sm"><span className="flex items-center gap-2"><ArrowUpDown size={14} /><SelectValue /></span></SelectTrigger>
             <SelectContent>
               <SelectItem value="alphabetical">Ordem alfabética</SelectItem>
               <SelectItem value="amount">Maior valor de mensalidade</SelectItem>
@@ -387,7 +395,7 @@ export default function Tuitions() {
             const cfg = STATUS_CONFIG[t.status] || STATUS_CONFIG.pending;
             const StatusIcon = cfg.icon;
             return (
-              <div key={t.id} className={`bg-card rounded-2xl border p-4 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 ${t.status === 'overdue' ? 'border-red-500/20' : t.status === 'paid' ? 'border-green-500/20' : 'border-border'}`}>
+              <div key={t.id} className={`bg-card rounded-2xl border p-4 flex items-center gap-3 flex-wrap ${t.status === 'overdue' ? 'border-red-500/20' : t.status === 'paid' ? 'border-green-500/20' : 'border-border'}`}>
                 <div className="flex-1 min-w-0">
                   {isAdmin && <p className="font-bold text-sm text-foreground">{t.student_name || t.student_email}</p>}
                   <div className="flex items-center gap-2 flex-wrap mt-0.5">
@@ -397,13 +405,13 @@ export default function Tuitions() {
                   </div>
                   {t.notes && <p className="text-xs text-muted-foreground mt-1">{t.notes}</p>}
                 </div>
-                <div className="flex flex-wrap items-center gap-2 sm:shrink-0">
+                <div className="flex items-center gap-2 shrink-0">
                   {isAdmin ? (
                     <Select value={t.status} onValueChange={v => {
                       if (v === 'paid') { setPayDialogTuition(t); setPayAmountInput(String(t.paid_amount ?? t.amount ?? '')); return; }
                       updateMutation.mutate({ id: t.id, data: { status: v } });
                     }}>
-                      <SelectTrigger className={`w-36 h-10 sm:h-8 text-xs border rounded-xl ${cfg.badge}`}>
+                      <SelectTrigger className={`w-36 h-8 text-xs border rounded-xl ${cfg.badge}`}>
                         <SelectValue />
                       </SelectTrigger>
                       <SelectContent>
@@ -423,7 +431,7 @@ export default function Tuitions() {
                     </div>
                   )}
                   {t.status === 'paid' && (
-                    <button onClick={() => handleIssueReceipt(t)} disabled={issuingReceiptId === t.id} className="p-2 sm:p-1.5 text-muted-foreground hover:text-primary transition-colors disabled:opacity-50" title="Gerar recibo artístico em PNG">
+                    <button onClick={() => handleIssueReceipt(t)} disabled={issuingReceiptId === t.id} className="p-1.5 text-muted-foreground hover:text-primary transition-colors disabled:opacity-50" title="Gerar recibo artístico em PNG">
                       {issuingReceiptId === t.id ? <span className="block w-3.5 h-3.5 rounded-full border-2 border-primary/30 border-t-primary animate-spin" /> : <FileDown size={14} />}
                     </button>
                   )}
@@ -439,11 +447,7 @@ export default function Tuitions() {
                     )
                   )}
                   {isAdmin && (
-                    <button
-                      onClick={() => window.confirm('Excluir esta mensalidade? Esta ação não pode ser desfeita.') && deleteMutation.mutate(t.id)}
-                      className="p-2 sm:p-1.5 text-muted-foreground hover:text-destructive transition-colors"
-                      title="Excluir mensalidade"
-                    >
+                    <button onClick={() => deleteMutation.mutate(t.id)} className="text-muted-foreground hover:text-destructive transition-colors p-1.5">
                       <Trash2 size={14} />
                     </button>
                   )}
@@ -454,21 +458,6 @@ export default function Tuitions() {
               </div>
             );
           })}
-        </div>
-      )}
-
-      {/* Zona de ação destrutiva — separada visualmente das ações principais
-          (checklist mobile do repositório: ações destrutivas com cor/borda próprias) */}
-      {isAdmin && (
-        <div className="flex justify-end pt-1">
-          <Button
-            variant="outline"
-            className="gap-2 h-10 sm:h-9 text-sm border-destructive/30 text-destructive hover:bg-destructive/10 hover:text-destructive"
-            onClick={() => window.confirm('Remover TODOS os Diamantes da Contribuição, mensagens e reações relacionadas? Esta ação não pode ser desfeita.') && resetAwardsMutation.mutate()}
-            disabled={resetAwardsMutation.isPending}
-          >
-            <RotateCcw size={15} /> {resetAwardsMutation.isPending ? 'Removendo...' : 'Remover todos os diamantes'}
-          </Button>
         </div>
       )}
 

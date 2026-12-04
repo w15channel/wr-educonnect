@@ -1,7 +1,6 @@
 import React from 'react';
 import { Shield, CheckCircle, AlertTriangle, ExternalLink, ArrowLeft, Scale, Award, DollarSign } from 'lucide-react';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, WR_PRIMARY_LOGO } from '@/lib/brand';
-import { ABED_CONSULTA_URL, AHDE_HOME_URL } from '@/lib/contacts';
 
 const ABED_WHITE = 'https://media.base44.com/images/public/69f55577840a3c93cee191be/fb3aaf448_LogotipoSOMOSASSOCIADOSABED-Branco.png';
 
@@ -49,7 +48,7 @@ export default function PoliticaDeTrabalho() {
                   A filiação associativa é informada para fins de transparência institucional. A consulta pública de associados deve ser realizada diretamente no canal oficial da entidade. CNPJ {BRAND_CNPJ}.
                 </p>
               </div>
-              <a href={ABED_CONSULTA_URL} target="_blank" rel="noopener noreferrer"
+              <a href="https://www.abed.org.br/site/associados/consulta-associados-ativos/" target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-[#5b5ef4] text-xs font-semibold hover:opacity-80 transition-opacity">
                 <ExternalLink size={11} /> Consultar Associados Ativos
               </a>
@@ -68,7 +67,7 @@ export default function PoliticaDeTrabalho() {
                   Informações sobre registros, associações e critérios de atuação devem ser verificadas diretamente nos canais oficiais da entidade responsável.
                 </p>
               </div>
-              <a href={AHDE_HOME_URL} target="_blank" rel="noopener noreferrer"
+              <a href="https://ahde-global.org/?lang=pt-br" target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-[#1db89e] text-xs font-semibold hover:opacity-80 transition-opacity">
                 <ExternalLink size={11} /> Verificar Registro AHDE
               </a>

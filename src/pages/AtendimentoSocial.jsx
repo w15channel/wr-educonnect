@@ -1,7 +1,6 @@
 import React from 'react';
 import { ArrowLeft, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { buildWhatsAppLink } from '@/lib/contacts';
 
 const G = '#d4b96a';
 const BG = '#07080f';
@@ -47,7 +46,7 @@ export default function AtendimentoSocial() {
               ))}
             </div>
 
-            <a href={buildWhatsAppLink()} target="_blank" rel="noopener noreferrer"
+            <a href="https://wa.me/5541992531598" target="_blank" rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 border px-7 py-3 text-xs uppercase tracking-[0.2em] font-medium transition-all"
               style={{ borderColor: `${G}60`, color: G }}>
               <MessageCircle size={13} /> Falar com atendimento social

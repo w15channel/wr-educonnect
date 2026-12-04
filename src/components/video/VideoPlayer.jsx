@@ -608,10 +608,6 @@ export default function VideoPlayer({
   return (
     <div ref={containerRef} className={containerClass}>
       <div className="wr-video-surface">
-        {/* Palco rotacionável: recebe mídia + overlays; o CSS gira este
-            bloco 90° no modo "girar tela" em retrato (fallback sem
-            fullscreen nativo). */}
-        <div className="wr-video-stage">
         {source.kind === 'file' && (
           <video
             ref={videoRef}
@@ -689,7 +685,6 @@ export default function VideoPlayer({
             <Minimize2 size={18} />
           </button>
         )}
-        </div>
       </div>
 
       {/* Embeds sem API (inclusive Drive) preservam os controles nativos. */}
@@ -734,7 +729,7 @@ export default function VideoPlayer({
             onBlur={commitSeek}
             aria-label="Linha do tempo do vídeo"
             className="wr-video-range flex-1 disabled:opacity-40"
-            style={{ '--wr-video-range': rangeBackground(progressPct) }}
+            style={{ background: rangeBackground(progressPct) }}
           />
           <span className="w-11 shrink-0 text-right text-[11px] font-semibold tabular-nums text-white/70">
             {formatTime(duration)}
@@ -769,7 +764,7 @@ export default function VideoPlayer({
               onChange={(e) => handleVolume(Number(e.target.value))}
               aria-label="Volume"
               className="wr-video-range w-16 disabled:opacity-40 sm:w-20"
-              style={{ '--wr-video-range': rangeBackground(volumePct) }}
+              style={{ background: rangeBackground(volumePct) }}
             />
           </div>
 

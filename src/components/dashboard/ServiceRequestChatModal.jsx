@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { X, Send, MessageCircle } from 'lucide-react';
-import { WHATSAPP_NUMBER } from '@/lib/contacts';
 
 const HOURLY_RATE = 45;
+const WHATSAPP_NUMBER = '5541992531598';
 
 const QUESTIONS = [
   { key: 'name', label: 'Qual é o seu nome completo?' },

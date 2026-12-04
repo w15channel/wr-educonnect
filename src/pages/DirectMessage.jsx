@@ -8,7 +8,6 @@ import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
 import StudentProfileCard from '@/components/shared/StudentProfileCard';
 import VoiceDictationButton from '@/components/shared/VoiceDictationButton';
 import { getDMSessionId, LUNA_DM_EMAIL, LUNA_DM_NAME } from '@/lib/lunaDM';
-import { resolveStudentIdentity } from '@/lib/studentIdentity';
 
 const DM_PREFIX = 'dm_';
 const MSN_LOGO_URL = 'https://media.base44.com/images/public/69f55577840a3c93cee191be/10fc0b060_pngegg.png';
@@ -94,14 +93,12 @@ export default function DirectMessage() {
     const profile = profiles.find(p => [p.student_email, p.email].some(email => String(email || '').trim().toLowerCase() === normalizedTarget));
     const lastSeen = code?.last_seen_at ? new Date(code.last_seen_at) : null;
     const online = code?.is_online && lastSeen && Date.now() - lastSeen.getTime() < 90000;
-    // Identidade unificada: StudentProfile como fonte primária, AccessCode como fallback
-    const identity = resolveStudentIdentity(code, profile);
     return {
       email: dec,
-      name: identity.name,
-      nickname: identity.nickname,
-      color: identity.avatarColor,
-      photo: identity.photoUrl,
+      name: profile?.nickname || code?.profile_name || profile?.full_name || code?.student_name || dec,
+      nickname: profile?.nickname || '',
+      color: code?.profile_avatar_color || profile?.avatar_color || '#3b82f6',
+      photo: code?.profile_photo_url || profile?.photo_url,
       online,
       lastSeen,
     };

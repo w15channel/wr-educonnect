@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { Check, Share2 } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
-import { moduleSharePayload } from '@/lib/lessonCoursePresentation';
 
 // Module names aligned with Apostila themes
 export const MODULE_THEMES = [
@@ -51,9 +50,8 @@ export function fireCelebrationConfetti() {
   fire(0.1, { spread: 120, startVelocity: 45 });
 }
 
-export default function ModuleCompletionCelebration({ module: mod, onClose, session, course }) {
-  const baseTheme = MODULE_THEMES[(mod?.index ?? 0) % MODULE_THEMES.length];
-  const theme = mod?.name ? { ...baseTheme, label: mod.name } : baseTheme;
+export default function ModuleCompletionCelebration({ module: mod, onClose, session }) {
+  const theme = MODULE_THEMES[(mod?.index ?? 0) % MODULE_THEMES.length];
   const [shareState, setShareState] = useState('idle');
 
   useEffect(() => {
@@ -69,10 +67,10 @@ export default function ModuleCompletionCelebration({ module: mod, onClose, sess
     if (!session?.email || !session?.code || shareState === 'sharing' || shareState === 'shared') return;
     setShareState('sharing');
     try {
-      await base44.functions.invoke(
-        'manageOvercomingWall',
-        moduleSharePayload(session, course, mod?.index ?? 0, theme.label),
-      );
+      await base44.functions.invoke('manageOvercomingWall', {
+        action: 'publish', actor_email: session.email, access_code: session.code, course: session.course || 'tcc',
+        kind: 'module', title: theme.label, message: `concluiu o módulo “${theme.label}”.`, source_id: `module:${mod?.index ?? theme.id}`,
+      });
       setShareState('shared');
     } catch (_) { setShareState('error'); }
   };

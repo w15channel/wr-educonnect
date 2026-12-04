@@ -3,8 +3,9 @@ import { useParams, useNavigate, useOutletContext, useLocation } from 'react-rou
 import { useQuery } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
-import { ChevronLeft, CalendarDays, Phone, CheckCircle, XCircle, MessageCircle, Mail, BookOpen, Award } from 'lucide-react';
+import { ChevronLeft, CalendarDays, Phone, CheckCircle, XCircle, MessageCircle, Mail, BookOpen, Award, Star } from 'lucide-react';
 import { format } from 'date-fns';
+import { formatScore, roundScore } from '@/lib/scoreUtils';
 import { Button } from '@/components/ui/button';
 import { getAvatarPrefixedName, getInitials, resolveAvatarEmoji } from '@/lib/avatarUtils';
 

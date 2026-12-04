@@ -83,7 +83,7 @@ export default function Checklist() {
   // A corujinha fala a etapa atual sempre que o aluno muda de marco.
   useEffect(() => {
     if (script) voice.speak(script);
-     
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [script, voice.enabled]);
 
   // Ida: sai do checklist com checklist=<módulo>&checklistItem=<key> e grava no

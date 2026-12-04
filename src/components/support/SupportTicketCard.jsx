@@ -64,11 +64,11 @@ export default function SupportTicketCard({ ticket, isTeacher, onRespond, onChan
           </div>
           <Input value={editTitle} onChange={(e) => setEditTitle(e.target.value)} placeholder="Assunto" className="text-sm" />
           <Textarea value={editDescription} onChange={(e) => setEditDescription(e.target.value)} rows={4} placeholder="Descrição do problema" className="text-sm resize-none" />
-          <div className="flex flex-col-reverse sm:flex-row gap-2 sm:justify-end">
-            <Button size="sm" variant="outline" className="h-10 sm:h-8 text-xs w-full sm:w-auto" onClick={() => setIsEditing(false)}>
+          <div className="flex gap-2 justify-end">
+            <Button size="sm" variant="outline" className="h-8 text-xs" onClick={() => setIsEditing(false)}>
               <X size={14} className="mr-1" /> Cancelar
             </Button>
-            <Button size="sm" className="h-10 sm:h-8 text-xs w-full sm:w-auto" disabled={!editTitle.trim() || !editDescription.trim()} onClick={saveEdit}>
+            <Button size="sm" className="h-8 text-xs" disabled={!editTitle.trim() || !editDescription.trim()} onClick={saveEdit}>
               <Save size={14} className="mr-1" /> Salvar
             </Button>
           </div>
@@ -79,8 +79,8 @@ export default function SupportTicketCard({ ticket, isTeacher, onRespond, onChan
 
   return (
     <div className="bg-card rounded-2xl border border-border p-4">
-      <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-2">
-        <div className="min-w-0 flex-1 basis-48">
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0 flex-1">
           <p className="font-bold text-sm text-foreground">{ticket.title}</p>
           <p className="text-[11px] text-muted-foreground mt-0.5">
             {ticket.category || 'Outro assunto'}
@@ -92,10 +92,10 @@ export default function SupportTicketCard({ ticket, isTeacher, onRespond, onChan
           <span className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-1 rounded-full border ${meta.className}`}>
             <Icon size={10} /> {meta.label}
           </span>
-          <button type="button" onClick={startEdit} title="Editar chamado" className="rounded-lg p-2 sm:p-1.5 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground">
+          <button type="button" onClick={startEdit} title="Editar chamado" className="rounded-lg p-1.5 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground">
             <Pencil size={14} />
           </button>
-          <button type="button" onClick={handleDelete} title="Excluir chamado" className="rounded-lg p-2 sm:p-1.5 text-muted-foreground transition-colors hover:bg-destructive/10 hover:text-destructive">
+          <button type="button" onClick={handleDelete} title="Excluir chamado" className="rounded-lg p-1.5 text-muted-foreground transition-colors hover:bg-destructive/10 hover:text-destructive">
             <Trash2 size={14} />
           </button>
         </div>
@@ -113,11 +113,10 @@ export default function SupportTicketCard({ ticket, isTeacher, onRespond, onChan
       {isTeacher && (
         <div className="mt-3 space-y-2">
           <Textarea value={reply} onChange={(e) => setReply(e.target.value)} rows={3} placeholder="Resposta para o aluno..." className="text-sm resize-none" />
-          {/* Mobile: ações empilham em largura total com área de toque de 40px */}
-          <div className="flex flex-col sm:flex-row gap-2 sm:justify-end">
-            <Button size="sm" variant="outline" className="h-10 sm:h-8 text-xs w-full sm:w-auto" onClick={() => onChangeStatus(ticket.id, 'in_progress')}>Em atendimento</Button>
-            <Button size="sm" variant="outline" className="h-10 sm:h-8 text-xs w-full sm:w-auto" onClick={() => onChangeStatus(ticket.id, 'resolved')}>Marcar resolvido</Button>
-            <Button size="sm" className="h-10 sm:h-8 text-xs w-full sm:w-auto" disabled={!reply.trim()} onClick={() => onRespond(ticket.id, reply.trim())}>Enviar resposta</Button>
+          <div className="flex flex-wrap gap-2 justify-end">
+            <Button size="sm" variant="outline" className="h-8 text-xs" onClick={() => onChangeStatus(ticket.id, 'in_progress')}>Em atendimento</Button>
+            <Button size="sm" variant="outline" className="h-8 text-xs" onClick={() => onChangeStatus(ticket.id, 'resolved')}>Marcar resolvido</Button>
+            <Button size="sm" className="h-8 text-xs" disabled={!reply.trim()} onClick={() => onRespond(ticket.id, reply.trim())}>Enviar resposta</Button>
           </div>
         </div>
       )}

@@ -309,14 +309,14 @@ export default function Tasks({ mode = 'tasks' }) {
               <Button
                 variant="outline"
                 onClick={() => setShowAIGenerator(true)}
-                className="gap-2 h-10 sm:h-9 text-sm shrink-0 border-violet-500/40 text-violet-400 hover:bg-violet-500/10 hover:text-violet-300"
+                className="gap-2 h-9 text-sm shrink-0 border-violet-500/40 text-violet-400 hover:bg-violet-500/10 hover:text-violet-300"
               >
                 <Sparkles size={14} /> Gerar com IA
               </Button>
             )}
           <Dialog open={showForm} onOpenChange={v => { setShowForm(v); if (!v) { setEditingTask(null); setForm(EMPTY_FORM); } }}>
             <DialogTrigger asChild>
-              <Button className="gap-2 h-10 sm:h-9 text-sm shrink-0"><Plus size={15} /> {mode === 'tests' ? 'Nova Prova Manual' : 'Nova Tarefa'}</Button>
+              <Button className="gap-2 h-9 text-sm shrink-0"><Plus size={15} /> {mode === 'tests' ? 'Nova Prova Manual' : 'Nova Tarefa'}</Button>
             </DialogTrigger>
             <DialogContent className="max-w-lg">
               <DialogHeader><DialogTitle>{editingTask ? 'Editar Tarefa' : 'Nova Tarefa'}</DialogTitle></DialogHeader>
@@ -413,7 +413,7 @@ export default function Tasks({ mode = 'tasks' }) {
             return (
               <div key={task.id} className={`bg-card rounded-2xl border shadow-sm overflow-hidden transition-all ${isDone ? 'border-green-200' : 'border-border hover:shadow-md'} ${isTeacher && task.is_hidden ? 'opacity-60' : ''}`}>
                 <div
-                  className="flex flex-wrap items-center gap-3 p-4 cursor-pointer select-none"
+                  className="flex items-center gap-3 p-4 cursor-pointer select-none"
                   onClick={() => !isTeacher && setExpandedId(isExpanded ? null : task.id)}
                 >
                   <div className={`w-10 h-10 rounded-full flex items-center justify-center shrink-0 font-bold text-sm border-2 ${isDone ? 'bg-green-500 border-green-400 text-white' : 'bg-secondary border-border text-foreground'}`}>
@@ -444,22 +444,17 @@ export default function Tasks({ mode = 'tasks' }) {
                   {!isTeacher && <div className="shrink-0 text-muted-foreground">{isExpanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}</div>}
 
                   {isTeacher && (
-                    // Mobile: linha de ações desce para a 2ª linha (evita espremer o título)
-                    <div className="flex gap-1 shrink-0 w-full justify-end sm:w-auto">
-                      <button onClick={e => { e.stopPropagation(); navigate(`/adm/tasks/answer?task=${encodeURIComponent(task.id)}`); }} className="p-2 sm:p-1.5 text-muted-foreground hover:text-primary rounded-lg text-xs border border-border">Entregas</button>
-                      <button onClick={e => { e.stopPropagation(); task.type === 'quiz' ? navigate(`${prefix}/tasks/builder/${task.id}`) : openEdit(task); }} className="p-2 sm:p-1.5 text-muted-foreground hover:text-primary rounded-lg" title="Editar tarefa"><Pencil size={13} /></button>
+                    <div className="flex gap-1 shrink-0">
+                      <button onClick={e => { e.stopPropagation(); navigate(`/adm/tasks/answer?task=${encodeURIComponent(task.id)}`); }} className="p-2 text-muted-foreground hover:text-primary rounded-lg text-xs border border-border">Entregas</button>
+                      <button onClick={e => { e.stopPropagation(); task.type === 'quiz' ? navigate(`${prefix}/tasks/builder/${task.id}`) : openEdit(task); }} className="p-2 text-muted-foreground hover:text-primary rounded-lg"><Pencil size={13} /></button>
                       <button
                         onClick={e => { e.stopPropagation(); toggleVisibilityMutation.mutate({ id: task.id, isHidden: !task.is_hidden }); }}
-                        className={`p-2 sm:p-1.5 rounded-lg ${task.is_hidden ? 'text-red-600 hover:text-red-700' : 'text-green-600 hover:text-green-700'}`}
+                        className={`p-2 rounded-lg ${task.is_hidden ? 'text-red-600 hover:text-red-700' : 'text-green-600 hover:text-green-700'}`}
                         title={task.is_hidden ? 'Mostrar para alunos' : 'Ocultar para alunos'}
                       >
                         {task.is_hidden ? <EyeOff size={13} /> : <Eye size={13} />}
                       </button>
-                      <button
-                        onClick={e => { e.stopPropagation(); if (window.confirm('Excluir esta tarefa? As entregas já realizadas permanecem registradas no histórico dos alunos. Esta ação não pode ser desfeita.')) deleteMutation.mutate(task.id); }}
-                        className="p-2 sm:p-1.5 text-muted-foreground hover:text-destructive rounded-lg"
-                        title="Excluir tarefa"
-                      ><Trash2 size={13} /></button>
+                      <button onClick={e => { e.stopPropagation(); deleteMutation.mutate(task.id); }} className="p-2 text-muted-foreground hover:text-destructive rounded-lg"><Trash2 size={13} /></button>
                     </div>
                   )}
                 </div>

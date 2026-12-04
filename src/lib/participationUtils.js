@@ -8,8 +8,7 @@
  * (quem realizou mais atividades fica no topo).
  */
 import { isExamPassed } from '@/lib/autoCorrectionResponses';
-import { resolveDisplayNameFromMaps, buildProfileMap } from '@/lib/avatarUtils';
-import { resolveStudentIdentity } from '@/lib/studentIdentity';
+import { resolveDisplayNameFromMaps, buildProfileMap, resolveAvatarEmoji } from '@/lib/avatarUtils';
 
 const normEmail = (v = '') => String(v || '').trim().toLowerCase();
 
@@ -237,8 +236,6 @@ export function buildParticipationRanking(
         c.student_name ||
         email;
 
-      // Identidade de exibição unificada (StudentProfile → fallback AccessCode)
-      const identity = resolveStudentIdentity(c, profile);
       return {
         code: c,
         profile,
@@ -251,9 +248,9 @@ export function buildParticipationRanking(
         manualParticipationsActive: manualActive,
         stats,
         enrolledAt: c.created_date ? new Date(c.created_date).getTime() : Number.MAX_SAFE_INTEGER,
-        avatarColor: identity.avatarColor,
-        photoUrl: identity.photoUrl,
-        avatarEmoji: identity.avatarEmoji,
+        avatarColor: profile?.avatar_color || c.profile_avatar_color || '#5b5ef4',
+        photoUrl: profile?.photo_url || c.profile_photo_url || '',
+        avatarEmoji: resolveAvatarEmoji(profile?.avatar_emoji || c.profile_avatar_emoji),
       };
     })
     .sort((a, b) => {

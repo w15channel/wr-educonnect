@@ -22,7 +22,6 @@ const LESSON_TYPE_CONFIG = {
 
 export default function ModuleBlock({
   moduleIndex,         // 0-based
-  moduleLabel,         // título do módulo no curso ativo (null preserva TC)
   lessons,             // 5 lessons in this module
   isTeacher,
   progresses,
@@ -46,8 +45,7 @@ export default function ModuleBlock({
   moduleLocked = false, // módulo bloqueado até o anterior ser concluído + prova feita
   defaultOpen = false,  // abrir este módulo automaticamente (ex: vindo do checklist)
 }) {
-  const baseTheme = MODULE_THEMES[moduleIndex % MODULE_THEMES.length];
-  const theme = moduleLabel ? { ...baseTheme, label: moduleLabel } : baseTheme;
+  const theme = MODULE_THEMES[moduleIndex % MODULE_THEMES.length];
 
   const normalizeId = (v = '') => String(v || '').trim().toLowerCase();
   const getProgress = (lessonId) => progresses.find(p => p.lesson_id === lessonId && studentIdentifiers.includes(normalizeId(p.student_email)));

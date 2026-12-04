@@ -4,7 +4,7 @@ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { base44 } from '@/api/base44Client';
 import { generateCode } from '@/lib/customAuth';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
-import { Users, Search, Eye, CheckCircle, XCircle, RefreshCw, SlidersHorizontal, Trash2, Pencil } from 'lucide-react';
+import { Users, Search, Eye, CheckCircle, XCircle, RefreshCw, SlidersHorizontal, Zap, Trash2, Pencil } from 'lucide-react';
 import StudentQuickEdit from '@/components/admin/StudentQuickEdit';
 import { functionLabel } from '@/lib/profileRoles';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from '@/components/ui/dialog';
@@ -12,6 +12,7 @@ import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { toast } from 'sonner';
+import { formatScore, roundScore } from '@/lib/scoreUtils';
 
 function FunctionBadge({ code }) {
   return (

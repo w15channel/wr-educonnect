@@ -17,7 +17,6 @@ import {
   Zap
 } from 'lucide-react';
 import { BRAND_LEGAL_NAME, WR_PRIMARY_LOGO } from '@/lib/brand';
-import { buildWhatsAppLink } from '@/lib/contacts';
 import SocialInitiativeNotice from '@/components/landing/SocialInitiativeNotice';
 
 const courses = [
@@ -76,8 +75,7 @@ const methodology = [
 ];
 
 export default function CourseSyllabus() {
-  // Texto bruto — buildWhatsAppLink já aplica o encodeURIComponent
-  const whatsappText = 'Olá! Vi a ementa dos cursos e quero garantir a matrícula antecipada com bolsa de 30%.';
+  const whatsappText = encodeURIComponent('Olá! Vi a ementa dos cursos e quero garantir a matrícula antecipada com bolsa de 30%.');
 
   return (
     <div className="min-h-screen bg-[#080b14] text-white overflow-hidden">
@@ -117,7 +115,7 @@ export default function CourseSyllabus() {
                 <a href="#ementas" className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#5b5ef4] to-[#1db89e] text-white font-black px-7 py-4 rounded-2xl shadow-2xl shadow-[#5b5ef4]/30 hover:opacity-95 transition-all">
                   Ver conteúdos abordados <ChevronRight size={18} />
                 </a>
-                <a href={buildWhatsAppLink(whatsappText)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-white/8 border border-white/12 text-white font-bold px-7 py-4 rounded-2xl hover:bg-white/12 transition-all">
+                <a href={`https://wa.me/5541992531598?text=${whatsappText}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-white/8 border border-white/12 text-white font-bold px-7 py-4 rounded-2xl hover:bg-white/12 transition-all">
                   <MessageCircle size={17} /> Quero minha bolsa
                 </a>
               </div>
@@ -205,7 +203,7 @@ export default function CourseSyllabus() {
                       ))}
                     </div>
                     <SocialInitiativeNotice compact className="mt-6" />
-                    <a href={buildWhatsAppLink(`Olá! Quero saber mais sobre o curso ${course.title} e a matrícula antecipada com bolsa de 30%.`)} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-black text-sm text-white bg-gradient-to-r from-[#5b5ef4] to-[#1db89e] hover:opacity-95 transition-all">
+                    <a href={`https://wa.me/5541992531598?text=${encodeURIComponent(`Olá! Quero saber mais sobre o curso ${course.title} e a matrícula antecipada com bolsa de 30%.`)}`} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-black text-sm text-white bg-gradient-to-r from-[#5b5ef4] to-[#1db89e] hover:opacity-95 transition-all">
                       Reservar oportunidade <ChevronRight size={16} />
                     </a>
                   </div>
@@ -222,7 +220,7 @@ export default function CourseSyllabus() {
             <p className="text-white/60 text-lg leading-relaxed mb-8">
               A bolsa de matrícula antecipada existe para quem decide se posicionar agora. Garanta sua vaga, conheça a turma e comece sua jornada com direção, prática e acompanhamento.
             </p>
-            <a href={buildWhatsAppLink(whatsappText)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#5b5ef4] to-[#1db89e] text-white font-black px-9 py-4 rounded-2xl shadow-2xl shadow-[#5b5ef4]/35 hover:opacity-95 transition-all">
+            <a href={`https://wa.me/5541992531598?text=${whatsappText}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#5b5ef4] to-[#1db89e] text-white font-black px-9 py-4 rounded-2xl shadow-2xl shadow-[#5b5ef4]/35 hover:opacity-95 transition-all">
               Quero garantir minha matrícula antecipada <MessageCircle size={18} />
             </a>
           </div>

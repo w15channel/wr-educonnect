@@ -4,7 +4,7 @@ import { base44 } from '@/api/base44Client';
 import { adminApi } from '@/lib/adminApi';
 import { useCustomAuth } from '@/lib/CustomAuthContext';
 import { useLocation } from 'react-router-dom';
-import { BookOpen, ChevronDown, ChevronRight, Edit2, Save, X, GraduationCap, Award, FileText, CheckCircle, BookMarked, Type, AlignLeft, Play, Pause, Square, SkipBack, SkipForward, Volume2, Lock, Flame, Wand2, Sparkles, Loader2 } from 'lucide-react';
+import { BookOpen, ChevronDown, ChevronRight, Edit2, Save, X, GraduationCap, Award, FileText, CheckCircle, BookMarked, Type, AlignLeft, Play, Pause, Square, SkipBack, SkipForward, Volume2, Lock, Flame, Wand2 } from 'lucide-react';
 import NextStepLink from '@/components/shared/NextStepLink';
 import useApostilaModuleUnlocks from '@/hooks/useApostilaModuleUnlocks';
 import useStudentRecords from '@/hooks/useStudentRecords';
@@ -15,9 +15,7 @@ import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
 import ApostilaPrintModal from '@/components/apostila/ApostilaPrintModal';
 import ChapterRewriteModal from '@/components/apostila/ChapterRewriteModal';
-import LocalVoiceButton from '@/components/apostila/LocalVoiceButton';
-import ModuleBatchGenerator from '@/components/apostila/ModuleBatchGenerator';
-import { createReadingVoiceAudio, prefetchReadingVoice, releaseReadingVoiceAudio } from '@/lib/readingVoice';
+import { createBase44VoiceAudio, releaseBase44VoiceAudio } from '@/lib/base44Voice';
 import { MOD1 } from '@/lib/apostila/mod1';
 import { MOD2 } from '@/lib/apostila/mod2';
 import { MOD3 } from '@/lib/apostila/mod3';
@@ -28,7 +26,6 @@ import { MOD7 } from '@/lib/apostila/mod7';
 import { MOD8 } from '@/lib/apostila/mod8';
 import { MOD9 } from '@/lib/apostila/mod9';
 import { MOD10 } from '@/lib/apostila/mod10';
-import { resolveLessonContent } from '@/lib/apostila/resolveLessonContent';
 
 import courseWorkbookChapters from '@/components/courses/courseWorkbookChapters';
 import { PORTAL_COURSES } from '@/components/courses/portalCourses';
@@ -189,10 +186,9 @@ export default function Apostila() {
   const [editContent, setEditContent] = useState('');
   const [printLesson, setPrintLesson] = useState(null);
   const [rewriteOpen, setRewriteOpen] = useState(false);
-  const [batchGeneratorOpen, setBatchGeneratorOpen] = useState(false);
   const [celebrating, setCelebrating] = useState(false);
   const [celebrationMsg, setCelebrationMsg] = useState('');
-  const [reader, setReader] = useState({ lessonKey: null, paragraphIndex: 0, wordIndex: 0, rate: 1, isPlaying: false, nativeFallback: false, preparing: false });
+  const [reader, setReader] = useState({ lessonKey: null, paragraphIndex: 0, wordIndex: 0, rate: 1, isPlaying: false, nativeFallback: false });
   const utteranceRef = useRef(null);
   const readerAudioRef = useRef(null);
   const readerRef = useRef(reader);
@@ -213,7 +209,7 @@ export default function Apostila() {
   useEffect(() => () => {
     if (readerAudioRef.current) {
       readerAudioRef.current.pause();
-      releaseReadingVoiceAudio(readerAudioRef.current);
+      releaseBase44VoiceAudio(readerAudioRef.current);
     }
     if (typeof window !== 'undefined' && window.speechSynthesis) {
       window.speechSynthesis.cancel();
@@ -300,7 +296,7 @@ export default function Apostila() {
     ...chapter,
     lessons: chapter.lessons.map((lesson) => {
       const savedLesson = savedLessonByKey.get(`${chapter.id}__${lesson.id}`);
-      const rawContent = resolveLessonContent(lesson, savedLesson);
+      const rawContent = savedLesson?.content ?? lesson.content ?? '';
       return {
         ...lesson,
         title: savedLesson?.title || lesson.title,
@@ -327,7 +323,7 @@ export default function Apostila() {
     readerSessionRef.current += 1;
     if (readerAudioRef.current) {
       readerAudioRef.current.pause();
-      releaseReadingVoiceAudio(readerAudioRef.current);
+      releaseBase44VoiceAudio(readerAudioRef.current);
       readerAudioRef.current = null;
     }
     window.speechSynthesis?.cancel();
@@ -339,7 +335,6 @@ export default function Apostila() {
       wordIndex: 0,
       isPlaying: false,
       nativeFallback: false,
-      preparing: false,
     }));
   };
 
@@ -371,7 +366,7 @@ export default function Apostila() {
       intentionalStopRef.current = true;
       if (readerAudioRef.current) {
         readerAudioRef.current.pause();
-        releaseReadingVoiceAudio(readerAudioRef.current);
+        releaseBase44VoiceAudio(readerAudioRef.current);
         readerAudioRef.current = null;
       }
       window.speechSynthesis?.cancel();
@@ -434,30 +429,26 @@ export default function Apostila() {
         toast.error('Não foi possível continuar a leitura em voz alta.');
       };
       utteranceRef.current = utterance;
-      setReader((current) => ({ ...current, lessonKey, paragraphIndex, wordIndex: 0, rate, isPlaying: true, nativeFallback: true, preparing: false }));
+      setReader((current) => ({ ...current, lessonKey, paragraphIndex, wordIndex: 0, rate, isPlaying: true, nativeFallback: true }));
       window.speechSynthesis.speak(utterance);
     };
 
-    setReader((current) => ({ ...current, lessonKey, paragraphIndex, wordIndex: 0, rate, isPlaying: true, nativeFallback: false, preparing: true }));
+    setReader((current) => ({ ...current, lessonKey, paragraphIndex, wordIndex: 0, rate, isPlaying: true, nativeFallback: false }));
 
-    // Nossa voz feminina da apostila (gerada no backend e cacheada no
-    // dispositivo). Sem serviço disponível, o leitor usa a voz nativa.
+    // Reutiliza áudio existente; sem cache, lê no dispositivo sem geração paga.
     try {
-      const audio = await createReadingVoiceAudio(text, rate);
+      const audio = await createBase44VoiceAudio(text, { force: true });
       if (!audio) {
         if (readerSessionRef.current === sessionId) startNativeFallback();
         return;
       }
       const latestReader = readerRef.current;
       if (readerSessionRef.current !== sessionId || latestReader.lessonKey !== lessonKey || !latestReader.isPlaying) {
-        releaseReadingVoiceAudio(audio);
+        releaseBase44VoiceAudio(audio);
         return;
       }
-      // A velocidade já está no `audio` (playbackRate = rate / genRate,
-      // definido pelo readingVoice): no backend genRate é 1; na voz local
-      // o modelo já gerou o áudio na velocidade pedida.
+      audio.playbackRate = rate;
       readerAudioRef.current = audio;
-      setReader((current) => ({ ...current, preparing: false }));
 
       // Track which paragraph is being read based on audio progress
       audio.ontimeupdate = () => {
@@ -485,29 +476,18 @@ export default function Apostila() {
       const fallbackOnce = () => {
         if (fallbackStarted || readerSessionRef.current !== sessionId) return;
         fallbackStarted = true;
-        releaseReadingVoiceAudio(audio);
+        releaseBase44VoiceAudio(audio);
         readerAudioRef.current = null;
         startNativeFallback();
       };
       audio.onended = () => {
-        releaseReadingVoiceAudio(audio);
+        releaseBase44VoiceAudio(audio);
         readerAudioRef.current = null;
         advance();
       };
       audio.onerror = fallbackOnce;
       await audio.play();
-
-      // Já com o bloco atual tocando, buscamos o próximo para a leitura
-      // continuar sem pausa (fica pronto no cache do dispositivo).
-      if (blockEnd < paragraphs.length) {
-        const nextText = paragraphs.slice(blockEnd, Math.min(blockEnd + READER_BLOCK_SIZE, paragraphs.length)).join('\n\n');
-        prefetchReadingVoice(nextText, rate);
-      }
     } catch {
-      if (readerAudioRef.current) {
-        releaseReadingVoiceAudio(readerAudioRef.current);
-        readerAudioRef.current = null;
-      }
       if (readerSessionRef.current === sessionId) startNativeFallback();
     }
   };
@@ -556,12 +536,7 @@ export default function Apostila() {
   const changeReaderRate = (lessonKey, rate) => {
     setReader((current) => ({ ...current, lessonKey, rate }));
     if (reader.lessonKey === lessonKey && readerAudioRef.current) {
-      // A velocidade em tempo real ajusta o playbackRate em relação à
-      // velocidade em que o áudio foi GERADO (readingVoiceGenRate): no
-      // backend é 1 (comportamento anterior); na voz local o modelo já
-      // embutiu a velocidade original, então a fórmula compensa.
-      const audio = readerAudioRef.current;
-      audio.playbackRate = rate / (audio.readingVoiceGenRate || 1);
+      readerAudioRef.current.playbackRate = rate;
     } else if (reader.lessonKey === lessonKey && reader.isPlaying) {
       speakParagraph(lessonKey, reader.paragraphIndex, rate);
     }
@@ -573,8 +548,7 @@ export default function Apostila() {
       const chapter = DEFAULT_CHAPTERS[chapterIndex];
       const lessonIndex = chapter?.lessons.findIndex((lesson) => lesson.id === lessonId) ?? -1;
       const defaultLesson = lessonIndex >= 0 ? chapter.lessons[lessonIndex] : null;
-      const existingLesson = savedLessonByKey.get(`${chapterId}__${lessonId}`)
-        || (await base44.entities.BookChapter.filter({ book_id: APOSTILA_BOOK_ID, chapter_id: chapterId, lesson_id: lessonId }, 'order', 1))?.[0];
+      const existingLesson = savedLessonByKey.get(`${chapterId}__${lessonId}`);
       const storedContent = existingLesson?.content === content && existingLesson?.content_url
         ? { content: existingLesson.content_storage === 'file' ? '' : content, content_url: existingLesson.content_url, content_storage: existingLesson.content_storage }
         : await buildStoredContentPayload(chapterId, lessonId, content);
@@ -616,13 +590,6 @@ export default function Apostila() {
     saveMutation.mutate({ chapterId, lessonId, content }, { onSuccess: () => setRewriteOpen(false) });
   };
 
-  const handleBatchPublish = async (lessons) => {
-    const results = [];
-    for (const lesson of lessons) results.push(await saveMutation.mutateAsync(lesson));
-    await queryClient.invalidateQueries({ queryKey: ['apostila-lessons', APOSTILA_BOOK_ID] });
-    return results;
-  };
-
   const totalLessons = chapters.reduce((total, chapter) => total + chapter.lessons.length, 0);
   const totalRead = readLessons.size;
 
@@ -630,7 +597,6 @@ export default function Apostila() {
     <div className="app-page max-w-4xl mx-auto space-y-6 animate-fade-in-up pb-24">
       {celebrating && <ParticipationCelebration session={session} achievement={{ kind: 'book_lesson', message: 'concluiu uma aula na apostila.' }} message={celebrationMsg} onClose={() => setCelebrating(false)} />}
       {printLesson && <ApostilaPrintModal lesson={printLesson.lesson} chapterTitle={printLesson.chapterTitle} onClose={() => setPrintLesson(null)} />}
-      {batchGeneratorOpen && isAdmin && <ModuleBatchGenerator chapters={chapters} courseTitle={course === 'tcc' ? null : courseInfo?.qualification} onClose={() => setBatchGeneratorOpen(false)} onPublish={handleBatchPublish} saving={saveMutation.isPending} />}
       {rewriteOpen && isAdmin && <ChapterRewriteModal chapters={chapters} courseTitle={course === 'tcc' ? null : courseInfo?.qualification} onClose={() => setRewriteOpen(false)} onSave={handleRewriteSave} saving={saveMutation.isPending} />}
 
       <div className="rounded-2xl bg-gradient-to-br from-emerald-900/40 to-teal-900/30 border border-emerald-500/20 p-6">
@@ -648,7 +614,7 @@ export default function Apostila() {
               <div className="flex items-center gap-1.5 text-xs text-muted-foreground bg-secondary/50 px-3 py-1.5 rounded-full"><Award size={12} className="text-amber-400" />Formação Profissional</div>
               {!isAdmin && <div className="flex items-center gap-1.5 text-xs text-muted-foreground bg-emerald-500/10 border border-emerald-500/20 px-3 py-1.5 rounded-full"><BookMarked size={12} className="text-emerald-400" />{totalRead}/{totalLessons} lidas</div>}
             </div>
-            {isAdmin && <div className="mt-3 flex flex-wrap gap-2"><Button size="sm" onClick={() => setRewriteOpen(true)} className="gap-1.5 bg-gradient-to-r from-violet-500 to-purple-700 text-white hover:opacity-90"><Wand2 size={13} /> Reescrever capítulo</Button><Button size="sm" variant="outline" onClick={() => setBatchGeneratorOpen(true)} className="gap-1.5"><Sparkles size={13} /> Gerar módulo completo (5 aulas)</Button></div>}
+            {isAdmin && <div className="mt-3"><Button size="sm" onClick={() => setRewriteOpen(true)} className="gap-1.5 bg-gradient-to-r from-violet-500 to-purple-700 text-white hover:opacity-90"><Wand2 size={13} /> Reescrever capítulo</Button></div>}
           </div>
         </div>
         {course === 'tcc' && <div className="mt-5 pt-5 border-t border-emerald-500/15">
@@ -706,16 +672,7 @@ export default function Apostila() {
                     return (
                       <div key={lesson.id}>
                         <button
-                          onClick={() => {
-                            if (readerActive) stopReader();
-                            const opening = !isOpen;
-                            setOpenLesson(isOpen ? null : key);
-                            // Antecedendo a primeira leitura: o 1º bloco já
-                            // está sendo gerado enquanto o aluno abre o texto.
-                            if (opening && lessonParagraphs.length) {
-                              prefetchReadingVoice(lessonParagraphs.slice(0, READER_BLOCK_SIZE).join('\n\n'), reader.rate);
-                            }
-                          }}
+                          onClick={() => { if (readerActive) stopReader(); setOpenLesson(isOpen ? null : key); }}
                           className={`w-full flex items-center justify-between px-5 py-3.5 hover:bg-secondary/30 transition-colors text-left ${isRead ? 'bg-emerald-500/5' : ''}`}
                         >
                           <div className="flex items-center gap-3 min-w-0 flex-1">
@@ -748,16 +705,15 @@ export default function Apostila() {
                               <div className="space-y-3">
                                 <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/10 p-3">
                                   <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                                    <div className="flex items-center gap-2 text-sm font-semibold text-emerald-300"><Volume2 size={16} />Leitor da apostila <span className="text-[10px] font-bold uppercase tracking-wide text-emerald-300/90 bg-emerald-500/10 border border-emerald-500/25 px-2 py-0.5 rounded-full">Voz feminina WR-EDU</span> <span className="text-xs font-normal text-muted-foreground">Parágrafo {Math.min(currentParagraph, lessonParagraphs.length || 1)}/{lessonParagraphs.length || 1}</span></div>
+                                    <div className="flex items-center gap-2 text-sm font-semibold text-emerald-300"><Volume2 size={16} />Leitor da apostila <span className="text-xs font-normal text-muted-foreground">Parágrafo {Math.min(currentParagraph, lessonParagraphs.length || 1)}/{lessonParagraphs.length || 1}</span></div>
                                     <div className="flex flex-wrap items-center gap-2">
-                                      <Button size="sm" variant="outline" onClick={() => toggleReaderPlayback(key)} disabled={!lessonParagraphs.length || (readerActive && reader.preparing)} className="gap-1.5">{readerActive && reader.preparing ? <><Loader2 size={13} className="animate-spin" /> Preparando…</> : readerActive && reader.isPlaying ? <><Pause size={13} /> Pausar</> : <><Play size={13} /> Play</>}</Button>
+                                      <Button size="sm" variant="outline" onClick={() => toggleReaderPlayback(key)} disabled={!lessonParagraphs.length} className="gap-1.5">{readerActive && reader.isPlaying ? <Pause size={13} /> : <Play size={13} />}{readerActive && reader.isPlaying ? 'Pausar' : 'Play'}</Button>
                                       <Button size="sm" variant="outline" onClick={() => stopReader(key)} disabled={!lessonParagraphs.length || !readerActive} className="gap-1.5"><Square size={13} /> Stop</Button>
                                       <Button size="sm" variant="outline" onClick={() => previousReaderParagraph(key)} disabled={!lessonParagraphs.length || !readerActive || reader.paragraphIndex === 0} className="gap-1.5"><SkipBack size={13} /> Voltar parágrafo</Button>
                                       <Button size="sm" variant="outline" onClick={() => skipReaderParagraph(key)} disabled={!lessonParagraphs.length} className="gap-1.5"><SkipForward size={13} /> Avançar parágrafo</Button>
                                       <div className="flex items-center gap-1 rounded-lg border border-border bg-background/70 p-1" aria-label="Velocidade de leitura">
                                         {READER_RATES.map((rate) => <button key={rate} type="button" onClick={() => changeReaderRate(key, rate)} className={`rounded-md px-2 py-1 text-xs font-bold transition-colors ${reader.rate === rate ? 'bg-emerald-500 text-white' : 'text-muted-foreground hover:bg-secondary'}`} aria-pressed={reader.rate === rate}>{rate.toFixed(1)}x</button>)}
                                       </div>
-                                      <LocalVoiceButton />
                                     </div>
                                   </div>
                                 </div>

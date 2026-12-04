@@ -7,8 +7,7 @@ import { useQueryClient, useQuery } from '@tanstack/react-query';
 import useProfessorAutoReactions from '@/hooks/useProfessorAutoReactions';
 import { toast } from 'sonner';
 import useCourseFilteredEmails from '@/hooks/useCourseFilteredEmails';
-import { getAvatarPrefixedName } from '@/lib/avatarUtils';
-import { resolveStudentIdentity } from '@/lib/studentIdentity';
+import { getAvatarPrefixedName, resolveAvatarEmoji } from '@/lib/avatarUtils';
 import { adminApi } from '@/lib/adminApi';
 import useOvercomingWall, { useDisplayNameResolver } from '@/hooks/useOvercomingWall';
 import { highlightKey, MONITOR_MEDALS, splitWeeklyHighlights } from '@/lib/chatHighlights';
@@ -78,7 +77,7 @@ function AdminDMConversations({ session, students }) {
   const [editText, setEditText] = useState('');
   const [historyActionPending, setHistoryActionPending] = useState(false);
   const bottomRef = useRef(null);
-  const { getDisplayName, profiles } = useDisplayNameResolver();
+  const { getDisplayName } = useDisplayNameResolver();
 
   const adminEmail = session?.email || '';
   const adminName = session?.name || 'Coordenação';
@@ -263,9 +262,8 @@ function AdminDMConversations({ session, students }) {
   };
 
   const getStudentName = (student) => {
-    const profile = profiles.find(p => p.student_email === student?.student_email);
-    const identity = resolveStudentIdentity(student, profile);
-    return getAvatarPrefixedName(identity.name, identity.avatarValue);
+    const name = getDisplayName(student?.student_email) || student?.profile_name || student?.student_name || student?.student_email || 'Aluno';
+    return getAvatarPrefixedName(name, student?.profile_avatar_emoji);
   };
 
   // Helper: verifica se uma conversa tem mensagens não lidas
@@ -661,11 +659,9 @@ export default function ClassChat() {
 
   const getProfile = (email) => {
     const code = codes.find(c => c.student_email === email);
-    const profile = wall.profileMap.get(String(email || '').trim().toLowerCase());
     const idx = Math.abs(email?.split('').reduce((a, c) => a + c.charCodeAt(0), 0) || 0) % MSN_COLORS.length;
     const resolvedName = wall.getStudentName(email);
-    const identity = resolveStudentIdentity(code, profile);
-    return { color: profile?.avatar_color || code?.profile_avatar_color || MSN_COLORS[idx], emoji: identity.avatarEmoji, photo: identity.photoUrl, name: resolvedName !== 'Um aluno da turma' ? resolvedName : (code?.profile_name || null) };
+    return { color: code?.profile_avatar_color || MSN_COLORS[idx], emoji: resolveAvatarEmoji(code?.profile_avatar_emoji), name: resolvedName !== 'Um aluno da turma' ? resolvedName : (code?.profile_name || null) };
   };
 
   const formatLastSeen = (dateStr) => {
@@ -712,10 +708,11 @@ export default function ClassChat() {
     const monitor = getMonitor(email, occurredAt);
     const medal = MONITOR_MEDALS[monitor?.rank_position];
     const profile = getProfile(email);
+    const code = codes.find((item) => String(item.student_email || '').trim().toLowerCase() === String(email || '').trim().toLowerCase());
     if (!medal) return null;
     return <ClickableStudent key={email} email={email} className="flex min-w-0 items-center gap-2 rounded-lg border border-border bg-secondary/40 p-2 text-foreground">
       <span className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full bg-muted">
-        {profile.photo ? <img src={profile.photo} alt="" className="h-full w-full rounded-full object-cover" /> : <span aria-hidden="true">{profile.emoji}</span>}
+        {code?.profile_photo_url ? <img src={code.profile_photo_url} alt="" className="h-full w-full rounded-full object-cover" /> : <span aria-hidden="true">{profile.emoji}</span>}
       </span>
       <span className="min-w-0"><span className="block truncate text-xs font-semibold">{profile.name || monitor.student_name || email}</span><span className="block text-xs text-muted-foreground">Monitor(a) · {medal.label}</span></span>
       <span className="text-base" aria-label={`Medalha de ${medal.label}`}>{medal.emoji}</span>
