@@ -53,7 +53,7 @@ describe('vídeos de Psicanálise', () => {
       expect(getCuratedVideoLessons(course)).toEqual([]);
       expect(buildCuratedVideoImportPlan(course, [])).toEqual({ toCreate: [], toUpdate: [] });
     }
-    expect(ALL_CURATED_VIDEO_LESSONS).toHaveLength(50);
+    expect(ALL_CURATED_VIDEO_LESSONS).toHaveLength(45);
     expect(ALL_CURATED_VIDEO_LESSONS.every((seed) => !seed.apostila_chapter_id.startsWith('psicanalise-'))).toBe(true);
     expect(PSYCHOANALYSIS_VIDEO_LESSONS.every((seed) => seed.apostila_chapter_id.startsWith('psicanalise-'))).toBe(true);
   });
@@ -106,7 +106,7 @@ describe('vídeos de Psicanálise', () => {
       title: 'Aula anterior', is_hidden: true, order: 7,
     }];
     const plan = buildCuratedVideoImportPlan('tcc', existing);
-    expect(plan.toCreate).toHaveLength(49);
+    expect(plan.toCreate).toHaveLength(44);
     expect(plan.toCreate[0].payload.order).toBe(8);
     expect(plan.toCreate.every(({ payload }) => payload.duration === '')).toBe(true);
     expect(plan.toUpdate).toHaveLength(1);

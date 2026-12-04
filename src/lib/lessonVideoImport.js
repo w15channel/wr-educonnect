@@ -36,7 +36,7 @@ export function lessonIdentityKey(lesson) {
  * Monta os payloads prontos para `adminApi.create('RecordedLesson', …)`
  * apenas das aulas do seed que AINDA NÃO existem.
  *
- * @param {Array} seedLessons   aulas do seed (lessonVideos/mod1.js)
+ * @param {Array} seedLessons   aulas do seed (lessonVideos/mod2.js, etc.)
  * @param {Array} existingLessons registros atuais do curso (do cache de
  *   lessons da página Aulas)
  * @param {{ course: string, startOrder: number }} opts

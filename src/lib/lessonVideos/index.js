@@ -1,7 +1,12 @@
 // Seeds de TC e de Psicanálise ficam separados: o importador deve sempre
 // selecionar pelo curso ativo, nunca usar o catálogo de TC como fallback.
+//
+// Módulo 1 de TC: sem seed curado. Os vídeos curados do Módulo 1 foram
+// removidos para restaurar o estado anterior à importação (commit 5596f21),
+// quando o Módulo 1 não tinha vídeos curados — apenas os registros que o
+// professor cadastrou manualmente. Assim a importação não cria nem
+// substitui aulas do Módulo 1. Os Módulos 2 a 10 permanecem inalterados.
 
-import { MODULE1_VIDEO_LESSONS } from './mod1.js';
 import { MODULE2_VIDEO_LESSONS } from './mod2.js';
 import { MODULE3_VIDEO_LESSONS } from './mod3.js';
 import { MODULE4_VIDEO_LESSONS } from './mod4.js';
@@ -14,7 +19,6 @@ import { MODULE10_VIDEO_LESSONS } from './mod10.js';
 import { PSYCHOANALYSIS_VIDEO_LESSONS } from './psicanalise.js';
 
 export {
-  MODULE1_VIDEO_LESSONS,
   MODULE2_VIDEO_LESSONS,
   MODULE3_VIDEO_LESSONS,
   MODULE4_VIDEO_LESSONS,
@@ -28,7 +32,6 @@ export {
 };
 
 export const ALL_CURATED_VIDEO_LESSONS = [
-  ...MODULE1_VIDEO_LESSONS,
   ...MODULE2_VIDEO_LESSONS,
   ...MODULE3_VIDEO_LESSONS,
   ...MODULE4_VIDEO_LESSONS,
