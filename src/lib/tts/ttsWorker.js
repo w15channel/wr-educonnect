@@ -55,6 +55,7 @@ export function createWorkerApi(postMessage) {
 // Rodando como worker dedicado? (WorkerGlobalScope existe só em worker;
 // na main thread e em Node o attach não acontece — o módulo pode ser
 // importado pelo teste sem efeito colateral.)
+/* global WorkerGlobalScope */
 const isWorkerContext =
   typeof WorkerGlobalScope !== 'undefined' && self instanceof WorkerGlobalScope;
 

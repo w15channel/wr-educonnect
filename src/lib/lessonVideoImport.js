@@ -150,8 +150,7 @@ export function buildCuratedVideoImportPlan(course, existingLessons = []) {
   const startOrder = Math.max(0, ...ownLessons.map((lesson) => Number(lesson?.order) || 0)) + 1;
   return {
     toCreate: buildLessonSeedPayloads(seedLessons, ownLessons, { course: normalizedCourse, startOrder }),
-    toUpdate: normalizedCourse === 'tcc'
-      ? buildLessonSeedUpdates(seedLessons, ownLessons, { course: normalizedCourse })
-      : [],
+    // Aulas já publicadas pertencem ao professor: a importação nunca as sobrescreve.
+    toUpdate: [],
   };
 }

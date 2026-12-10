@@ -98,7 +98,7 @@ describe('vídeos de Psicanálise', () => {
     expect(retry.toCreate.map(({ payload }) => payload.order)).toEqual(Array.from({ length: 38 }, (_, i) => i + 13));
   });
 
-  it('TC mantém seu comportamento de sincronização e duração vazia', () => {
+  it('TC cria só as ausentes, nunca sobrescreve publicadas e mantém duração vazia', () => {
     const seed = ALL_CURATED_VIDEO_LESSONS[0];
     const existing = [{
       id: 'tc-1', course: 'tcc', apostila_chapter_id: seed.apostila_chapter_id,
@@ -109,10 +109,7 @@ describe('vídeos de Psicanálise', () => {
     expect(plan.toCreate).toHaveLength(49);
     expect(plan.toCreate[0].payload.order).toBe(8);
     expect(plan.toCreate.every(({ payload }) => payload.duration === '')).toBe(true);
-    expect(plan.toUpdate).toHaveLength(1);
-    expect(plan.toUpdate[0].payload.video_url).toBe(seed.video_url);
-    expect(plan.toUpdate[0].payload).not.toHaveProperty('order');
-    expect(plan.toUpdate[0].payload).not.toHaveProperty('is_hidden');
+    expect(plan.toUpdate).toEqual([]);
   });
 
   it('não cria a mesma identidade duas vezes se um seed for repetido', () => {
