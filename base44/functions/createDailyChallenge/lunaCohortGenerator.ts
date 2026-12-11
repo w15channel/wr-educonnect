@@ -36,7 +36,7 @@ function chooseLesson(moduleNumber: number, students: any[], progressByEmail: Ma
 }
 
 export function buildCohortQuestions(lesson: any, today: string, course: string) {
-  // Banco pedagógico da apostila: mesmas oito questões e níveis de dificuldade,
+  // Banco pedagógico da apostila: 25 questões, cinco baús e níveis de dificuldade,
   // com variação determinística por aula, curso e dia, sem chamadas de IA.
   return buildQuestionsForLesson(lesson, 0, `${today}|${course}`)
     .map(({ id, text, hint }) => ({ id, text, hint }));
@@ -69,7 +69,7 @@ export async function generateLunaModuleChallenges(base44: any, today: string) {
   for (const [key, students] of groups) {
     const [course, moduleText] = key.split(':');
     const moduleNumber = Number(moduleText);
-    if (existing.some((item) => item.course === course && Number(item.module_number) === moduleNumber)) { skipped.push(key); continue; }
+    if (existing.some((item) => !item.student_key && item.course === course && Number(item.module_number) === moduleNumber)) { skipped.push(key); continue; }
     const lesson = chooseLesson(moduleNumber, students, progressByEmail, today);
     try {
       const questions = buildCohortQuestions(lesson, today, course);

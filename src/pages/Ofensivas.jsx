@@ -27,23 +27,23 @@ import { MOD7 } from '@/lib/apostila/mod7';
 import { MOD8 } from '@/lib/apostila/mod8';
 import { MOD9 } from '@/lib/apostila/mod9';
 import { MOD10 } from '@/lib/apostila/mod10';
+import courseWorkbookChapters from '@/components/courses/courseWorkbookChapters';
+import { buildOffensiveQuestions } from '@/lib/ofensivaQuestions';
+import PersonalOffensiveControls from '@/components/ofensivas/PersonalOffensiveControls';
+import { PORTAL_COURSES } from '@/components/courses/portalCourses';
 
-// ─── Schema: 8 perguntas ──────────────────────────────────────────────────────
-// q1(0.1) q2(0.1) q3-baú(0.2) q4(0.1) q5(0.1) q6-baú(0.2) q7(0.1) q8(0.1) = 1.0
-const QUESTION_SCHEMA = [
-  { id: 'q1', type: 'normal', points: 0.1, game: 'memory' },
-  { id: 'q2', type: 'normal', points: 0.1 },
-  { id: 'q3', type: 'chest',  points: 0.2 },
-  { id: 'q4', type: 'normal', points: 0.1 },
-  { id: 'q5', type: 'normal', points: 0.1, game: 'colors' },
-  { id: 'q6', type: 'chest',  points: 0.2 },
-  { id: 'q7', type: 'normal', points: 0.1 },
-  { id: 'q8', type: 'normal', points: 0.1 },
-];
-const TOTAL_POINTS = 1.0;
-
-// Zigzag X offsets for 8 nodes (px)
-const TRAIL_X = [0, 70, 0, -70, 0, 70, 0, -70];
+const TOTAL_POINTS = 25;
+const CHEST_STEPS = new Set([5, 10, 15, 20, 25]);
+const QUESTION_SCHEMA = Array.from({ length: TOTAL_POINTS }, (_, index) => {
+  const step = index + 1;
+  return {
+    id: `q${step}`,
+    type: CHEST_STEPS.has(step) ? 'chest' : 'normal',
+    points: 1,
+    ...(index === 0 ? { game: 'memory' } : index === 12 ? { game: 'colors' } : {}),
+  };
+});
+const TRAIL_X = Array.from({ length: TOTAL_POINTS }, (_, index) => [0, 70, 0, -70][index % 4]);
 
 // Streak bonuses
 const STREAK_BONUSES = [
@@ -195,7 +195,7 @@ function QuestionModal({ question, idx, isChest, points, answered, savedAnswer, 
             {isChest ? <span className="text-xl">🗝️</span> : <Flame size={16} className="text-orange-500" />}
             {isChest ? 'Baú do Saber' : `Pergunta ${idx + 1}`}
             <span className="ml-auto text-xs font-bold text-primary">
-              Etapa {idx + 1}/8
+              Etapa {idx + 1}/{TOTAL_POINTS}
             </span>
           </DialogTitle>
         </DialogHeader>
@@ -272,8 +272,19 @@ export default function Ofensivas() {
   const isTeacher = session?.role === 'admin';
   const queryClient = useQueryClient();
   const userCourse = session?.course || ctx.course || 'tcc';
+  const studentIdentifier = session?.email || session?.codeId || '';
+  const courseInfo = PORTAL_COURSES.find((item) => item.id === userCourse);
+  const courseModules = useMemo(() => userCourse === 'tcc'
+    ? APOSTILA_MODULES.map((module, index) => ({ ...module, moduleNumber: index + 1, label: module.title }))
+    : courseWorkbookChapters(userCourse).map((chapter, index) => ({
+      id: chapter.id,
+      title: chapter.title,
+      label: chapter.subtitle || chapter.title,
+      moduleNumber: index + 1,
+      lessons: chapter.lessons.map(({ id, title }) => ({ id, title })),
+    })), [userCourse]);
 
-  const today = format(new Date(), 'yyyy-MM-dd');
+  const today = new Date().toISOString().slice(0, 10);
   const todayLabel = format(new Date(), "EEEE, dd 'de' MMMM", { locale: ptBR });
 
   const [submitting, setSubmitting] = useState({});
@@ -286,45 +297,61 @@ export default function Ofensivas() {
   const [selectedLessonId, setSelectedLessonId] = useState(APOSTILA_MODULES[0].lessons[0].id);
   const [durationDays, setDurationDays] = useState(1);
 
-  const selectedModule = APOSTILA_MODULES.find(module => module.id === selectedModuleId) || APOSTILA_MODULES[0];
+  const selectedModule = courseModules.find(module => module.id === selectedModuleId) || courseModules[0] || APOSTILA_MODULES[0];
+  const selectedModuleNumber = selectedModule?.moduleNumber || 1;
   const selectedLesson = selectedModule.lessons.find(lesson => lesson.id === selectedLessonId) || selectedModule.lessons[0];
 
   useEffect(() => {
-    if (!selectedModule.lessons.some(lesson => lesson.id === selectedLessonId)) {
-      setSelectedLessonId(selectedModule.lessons[0].id);
+    if (!courseModules.some(module => module.id === selectedModuleId)) {
+      const firstModule = courseModules[0];
+      if (firstModule) {
+        setSelectedModuleId(firstModule.id);
+        setSelectedLessonId(firstModule.lessons[0]?.id || '');
+      }
+      return;
     }
-  }, [selectedModuleId, selectedLessonId, selectedModule.lessons]);
+    if (!selectedModule.lessons.some(lesson => lesson.id === selectedLessonId)) {
+      setSelectedLessonId(selectedModule.lessons[0]?.id || '');
+    }
+  }, [courseModules, selectedModuleId, selectedLessonId, selectedModule]);
 
   // ── Fetch ────────────────────────────────────────────────────────────────
-  const { data: challenges = [], isLoading } = useQuery({
-    queryKey: ['daily-challenge', userCourse, today],
-    queryFn: () => base44.entities.DailyChallenge.filter({ course: userCourse, date: today }, '-created_date', 30),
+  const { data: challenges = [], isLoading: loadingChallenges } = useQuery({
+    queryKey: ['daily-challenge-admin', userCourse, today],
+    queryFn: () => base44.entities.DailyChallenge.filter({ course: userCourse, date: today, student_key: { $exists: false } }, '-created_date', 30),
+    enabled: isTeacher,
     staleTime: 60000,
   });
-  const { data: myModuleUnlocks = [] } = useQuery({
-    queryKey: ['ofensiva-module-unlocks', session?.email],
-    queryFn: () => base44.entities.StudentModuleUnlock.filter({ student_email: session?.email || '' }, '-unlocked_at', 20),
-    enabled: !isTeacher && !!session?.email,
+  const { data: personalChallengeData, isLoading: loadingPersonalChallenge, refetch: reloadPersonalChallenge } = useQuery({
+    queryKey: ['student-offensive', session?.codeId, userCourse, today, selectedModuleNumber],
+    queryFn: async () => {
+      const response = await base44.functions.invoke('generateStudentOffensive', {
+        action: 'load', access_code: session?.code, course: userCourse, module_number: selectedModuleNumber,
+      });
+      return response?.data || {};
+    },
+    enabled: !isTeacher && !!session?.code && selectedModuleNumber > 0,
+    staleTime: 60000,
   });
-  const currentModuleNumber = myModuleUnlocks.reduce((highest, item) => Math.max(highest, Number(item.module_number) || 1), 1);
-  const challenge = isTeacher ? (challenges[0] || null) : (challenges.find((item) => Number(item.module_number || 1) === currentModuleNumber) || null);
+  const challenge = isTeacher ? (challenges[0] || null) : (personalChallengeData?.challenge || null);
+  const isLoading = isTeacher ? loadingChallenges : loadingPersonalChallenge;
 
   const { data: myResponse } = useQuery({
-    queryKey: ['daily-response', challenge?.id, session?.email],
+    queryKey: ['daily-response', challenge?.id, studentIdentifier],
     queryFn: () => base44.entities.DailyChallengeResponse.filter(
-      { challenge_id: challenge.id, student_email: session?.email || '' },
+      { challenge_id: challenge.id, student_email: studentIdentifier },
       '-created_date', 1
     ),
-    enabled: !!challenge?.id && !!session?.email,
+    enabled: !!challenge?.id && !!studentIdentifier,
   });
 
   const { data: recentResponses = [] } = useQuery({
-    queryKey: ['all-my-responses', session?.email, userCourse],
+    queryKey: ['all-my-responses', studentIdentifier, userCourse],
     queryFn: () => base44.entities.DailyChallengeResponse.filter(
-      { student_email: session?.email || '', course: userCourse },
+      { student_email: studentIdentifier, course: userCourse },
       '-created_date', 60
     ),
-    enabled: !!session?.email && !isTeacher,
+    enabled: !!studentIdentifier && !isTeacher,
   });
 
   const { data: allResponses = [] } = useQuery({
@@ -335,7 +362,7 @@ export default function Ofensivas() {
 
   const { data: allChallenges = [] } = useQuery({
     queryKey: ['all-challenges', userCourse],
-    queryFn: () => base44.entities.DailyChallenge.filter({ course: userCourse }, '-created_date', 30),
+    queryFn: () => base44.entities.DailyChallenge.filter({ course: userCourse, student_key: { $exists: false } }, '-created_date', 30),
     enabled: isTeacher,
   });
 
@@ -343,12 +370,12 @@ export default function Ofensivas() {
   const answeredMap = {};
   (myResponseRecord?.answers || []).forEach(a => { answeredMap[a.question_id] = a.answer; });
   const answeredCount = Object.keys(answeredMap).length;
-  const isComplete = answeredCount >= 8;
+  const isComplete = answeredCount >= TOTAL_POINTS;
 
   // ── Streak ───────────────────────────────────────────────────────────────
   const streak = useMemo(() => {
     const completedDates = new Set(
-      recentResponses.filter(r => (r.questions_answered || 0) >= 8).map(r => r.date)
+      recentResponses.filter((response) => (Number(response.questions_answered) || 0) >= (Number(response.total_questions) || 8)).map((response) => response.date)
     );
     let count = 0;
     let checkDate = new Date();
@@ -372,30 +399,24 @@ export default function Ofensivas() {
       const newCount = updatedAnswers.length;
 
       const questions = challenge?.questions || [];
-      let pts = 0;
-      updatedAnswers.forEach(a => {
-        const qIdx = questions.findIndex(q => q.id === a.question_id);
-        if (qIdx >= 0) pts += QUESTION_SCHEMA[qIdx]?.points ?? questions[qIdx]?.points ?? 0.1;
-      });
-      pts = Math.round(pts * 1000) / 1000;
 
       if (myResponseRecord) {
-        await base44.entities.DailyChallengeResponse.update(myResponseRecord.id, { answers: updatedAnswers, questions_answered: newCount, points_earned: 0 });
+        await base44.entities.DailyChallengeResponse.update(myResponseRecord.id, { answers: updatedAnswers, questions_answered: newCount, total_questions: questions.length, points_earned: 0 });
       } else {
         await base44.entities.DailyChallengeResponse.create({
           challenge_id: challenge.id, date: today, course: userCourse,
-          student_email: session?.email || '', student_name: session?.name || session?.full_name || '',
-          answers: updatedAnswers, questions_answered: newCount, points_earned: 0,
+          student_email: studentIdentifier, student_name: session?.name || session?.full_name || '',
+          answers: updatedAnswers, questions_answered: newCount, total_questions: questions.length, points_earned: 0,
         });
       }
 
       await queryClient.invalidateQueries({ queryKey: ['daily-response'] });
       await queryClient.invalidateQueries({ queryKey: ['all-my-responses'] });
 
-      toast.success(`🔥 Etapa ${newCount}/8 concluída!`);
+      toast.success(`🔥 Etapa ${newCount}/${TOTAL_POINTS} concluída!`);
       setActiveQuestion(null);
 
-      if (newCount >= 8) {
+      if (newCount >= TOTAL_POINTS) {
         setJustCompleted(true);
         setShowFireworks(true);
         const newStreak = streak + 1;
@@ -420,7 +441,7 @@ export default function Ofensivas() {
         lesson_id: selectedLesson?.id,
         duration_days: durationDays,
       });
-      await queryClient.invalidateQueries({ queryKey: ['daily-challenge'] });
+      await queryClient.invalidateQueries({ queryKey: ['daily-challenge-admin'] });
       const payload = result?.data || result || {};
       const created = payload.created || 0;
       const updated = payload.updated || 0;
@@ -429,6 +450,36 @@ export default function Ofensivas() {
       toast.success(`🔥 Ofensiva gerada${themeLabel}: ${created} criada(s), ${updated} atualizada(s), ${skipped} mantida(s).`);
     } catch (err) {
       toast.error('Erro: ' + (err?.response?.data?.error || err.message || 'tente novamente'));
+    } finally {
+      setGenerating(false);
+    }
+  };
+
+  const handleGeneratePersonal = async () => {
+    if (!session?.code || !selectedModule) return;
+    const moduleTitle = selectedModule.label || selectedModule.title;
+    const topics = selectedModule.lessons.slice(0, 5).map((lesson) => lesson.title);
+    const questions = buildOffensiveQuestions(moduleTitle, topics);
+    if (questions.length !== TOTAL_POINTS) {
+      toast.error('Este módulo precisa ter cinco temas para gerar a ofensiva.');
+      return;
+    }
+    setGenerating(true);
+    try {
+      const result = await base44.functions.invoke('generateStudentOffensive', {
+        action: 'generate',
+        access_code: session.code,
+        course: userCourse,
+        module_number: selectedModuleNumber,
+        module_title: moduleTitle,
+        questions,
+      });
+      await reloadPersonalChallenge();
+      window.base44NativeBridge?.haptics?.notification('success');
+      toast.success(result?.data?.created ? 'Sua ofensiva de 25 etapas está pronta.' : 'Ofensiva carregada. Continue de onde parou.');
+    } catch (err) {
+      window.base44NativeBridge?.haptics?.notification('error');
+      toast.error('Não foi possível gerar a ofensiva: ' + (err?.response?.data?.error || err.message || 'tente novamente'));
     } finally {
       setGenerating(false);
     }
@@ -448,8 +499,8 @@ export default function Ofensivas() {
           onChange={e => setSelectedModuleId(e.target.value)}
           className="h-10 rounded-xl border border-border bg-background px-3 text-sm font-semibold text-foreground outline-none focus:border-orange-400"
         >
-          {APOSTILA_MODULES.map(module => (
-            <option key={module.id} value={module.id}>{module.title}</option>
+          {courseModules.map(module => (
+            <option key={module.id} value={module.id}>{module.label}</option>
           ))}
         </select>
       </label>
@@ -478,7 +529,7 @@ export default function Ofensivas() {
         </select>
       </label>
       <p className="text-[11px] text-muted-foreground">
-        O gerador analisa o conteúdo da aula/módulo selecionado e cria 8 perguntas exclusivas do tema (fáceis: 1, 2, 4, 5, 7 e 8; medianas/baú: 3 e 6), sem consumo de créditos de IA. A duração cria uma ofensiva por dia a partir de hoje, variando as perguntas para não repetir.
+       O gerador cria 25 questões locais a partir do módulo selecionado, com cinco baús distribuídos pelo percurso e sem consumo de créditos de IA.
       </p>
     </div>
   );
@@ -510,6 +561,22 @@ export default function Ofensivas() {
         )}
       </div>
 
+      {!isTeacher && <PersonalOffensiveControls
+        courseTitle={courseInfo?.qualification || userCourse}
+        modules={courseModules}
+        selectedModuleId={selectedModuleId}
+        onModuleChange={(moduleId) => {
+          window.base44NativeBridge?.haptics?.selection();
+          setActiveQuestion(null);
+          setSelectedModuleId(moduleId);
+          const nextModule = courseModules.find((module) => module.id === moduleId);
+          setSelectedLessonId(nextModule?.lessons[0]?.id || '');
+        }}
+        onGenerate={handleGeneratePersonal}
+        generating={generating}
+        hasChallenge={Boolean(challenge)}
+      />}
+
       {/* No challenge */}
       {!challenge && (
         <div className="text-center py-12 px-4 text-muted-foreground bg-card border border-border rounded-2xl">
@@ -521,7 +588,7 @@ export default function Ofensivas() {
               {generationControls}
             </div>
           ) : (
-            <p className="text-sm mt-1 text-muted-foreground/70">A ofensiva será gerada automaticamente. Volte mais tarde!</p>
+            <p className="text-sm mt-1 text-muted-foreground/70">Escolha o módulo acima e gere sua ofensiva quando quiser.</p>
           )}
         </div>
       )}
@@ -554,14 +621,14 @@ export default function Ofensivas() {
           {isComplete && (
             <div className="bg-gradient-to-br from-yellow-500/15 to-amber-500/10 border border-yellow-400/30 rounded-2xl p-5 text-center mb-4">
               <div className="text-4xl mb-2">🏆</div>
-              <p className="font-black text-xl text-foreground">{justCompleted ? 'Parabéns! Ofensiva Completa! 🔥' : 'Ofensiva do Dia Concluída! ✅'}</p>
-              <p className="text-sm text-muted-foreground mt-1">Participação somada no ranking · Sequência: <span className="font-bold text-orange-500">{streak} dia{streak !== 1 ? 's' : ''} 🔥</span></p>
+              <p className="font-black text-xl text-foreground">{justCompleted ? 'Parabéns! Ofensiva Completa! 🔥' : 'Ofensiva concluída! ✅'}</p>
+              <p className="text-sm text-muted-foreground mt-1">25 pontos de avanço na trilha · Sequência: <span className="font-bold text-orange-500">{streak} dia{streak !== 1 ? 's' : ''} 🔥</span></p>
               {bonusEarned && (
                 <div className="mt-3 bg-yellow-500/20 border border-yellow-400/40 rounded-xl px-4 py-2 inline-block">
                   <p className="font-black text-yellow-500 text-sm">{bonusEarned.emoji} Marca de sequência: {bonusEarned.label}!</p>
                 </div>
               )}
-              <p className="text-xs text-muted-foreground mt-2">Volte amanhã para manter sua sequência!</p>
+              <p className="text-xs text-muted-foreground mt-2">Escolha outro módulo para continuar avançando na trilha.</p>
               <div className="mt-4 text-left">
                 <NextStepLink
                   to="/tasks"
@@ -599,10 +666,10 @@ export default function Ofensivas() {
                 ? null
                 : answeredCount === 0
                   ? 'Toque no primeiro desafio! 🔥'
-                  : `${8 - answeredCount} desafio${8 - answeredCount !== 1 ? 's' : ''} restante${8 - answeredCount !== 1 ? 's' : ''}`}
+                  : `${TOTAL_POINTS - answeredCount} desafio${TOTAL_POINTS - answeredCount !== 1 ? 's' : ''} restante${TOTAL_POINTS - answeredCount !== 1 ? 's' : ''}`}
             />
 
-            {questions.slice(0, 8).map((q, idx) => {
+            {questions.slice(0, TOTAL_POINTS).map((q, idx) => {
               const isAnswered = !!answeredMap[q.id];
               const isLocked = idx > 0 && !answeredMap[questions[idx - 1]?.id];
               const schema = QUESTION_SCHEMA[idx];
@@ -619,7 +686,7 @@ export default function Ofensivas() {
                     game={schema?.game}
                     onPress={() => setActiveQuestion(idx)}
                   />
-                  {idx < Math.min(questions.length, 8) - 1 && <Connector answered={isAnswered} />}
+                  {idx < Math.min(questions.length, TOTAL_POINTS) - 1 && <Connector answered={isAnswered} />}
                 </React.Fragment>
               );
             })}
@@ -704,7 +771,7 @@ export default function Ofensivas() {
                   <div key={r.id} className="flex items-center justify-between p-2.5 bg-secondary/40 rounded-xl text-xs">
                     <span className="font-semibold text-foreground truncate">{r.student_name || r.student_email}</span>
                     <div className="flex items-center gap-2 shrink-0">
-                      <span className="text-primary font-bold">{r.questions_answered || 0}/8 etapas</span>
+                      <span className="text-primary font-bold">{r.questions_answered || 0}/{challenge.questions?.length || TOTAL_POINTS} etapas</span>
                     </div>
                   </div>
                 ))}

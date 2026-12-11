@@ -42,17 +42,21 @@
     },
     "lesson_id": {
       "type": "string",
-      "description": "ID da aula de refer\u00eancia"
+      "description": "ID da aula ou do m\u00f3dulo de refer\u00eancia"
     },
     "module_number": {
       "type": "number",
       "minimum": 1,
       "maximum": 10,
-      "description": "M\u00f3dulo (1-10) ao qual a ofensiva pertence \u2014 usado no hist\u00f3rico acad\u00eamico"
+      "description": "M\u00f3dulo (1-10) ao qual a ofensiva pertence"
+    },
+    "student_key": {
+      "type": "string",
+      "description": "Chave derivada no servidor do c\u00f3digo de acesso para ofensivas individuais"
     },
     "questions": {
       "type": "array",
-      "description": "8 perguntas selecionadas para o dia com base no m\u00f3dulo e tema escolhidos",
+      "description": "25 quest\u00f5es do m\u00f3dulo, distribu\u00eddas em cinco temas e cinco ba\u00fas",
       "items": {
         "type": "object",
         "properties": {
@@ -70,7 +74,7 @@
     },
     "created_by_admin": {
       "type": "string",
-      "description": "Origem da gera\u00e7\u00e3o ou email do admin"
+      "description": "Origem da gera\u00e7\u00e3o ou email do administrador"
     }
   },
   "required": [

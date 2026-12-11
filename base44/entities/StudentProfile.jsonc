@@ -89,7 +89,15 @@
       "enum": [
         "tcc",
         "psicanalise",
-        "sexologia"
+        "sexologia",
+        "aconselhamento-familiar",
+        "cuidados-idosos",
+        "consultoria-teologica",
+        "preparatorio-noivos-namorados",
+        "criacao-educacao-filhos",
+        "relacionamento-casais",
+        "sexualidade-conjugal",
+        "novos-relacionamentos"
       ],
       "description": "Curso da posi\u00e7\u00e3o publicada na Dashboard"
     },

@@ -2,12 +2,12 @@
  * Gerador inteligente de ofensivas.
  *
  * Atua como uma "IA offline": compreende o tema da aula a partir do banco
- * de conhecimento extraído da apostila e monta 8 perguntas exclusivas,
+ * de conhecimento extraído da apostila e monta 25 perguntas exclusivas,
  * não genéricas, com variação por dia e dificuldade controlada.
  *
  * Dificuldade (schema da trilha):
- *  - Fáceis: q1, q2, q4, q5, q7, q8  (slots 0,1,3,4,6,7)
- *  - Medianas (baús): q3, q6         (slots 2,5)
+ *  - Fáceis: 20 etapas regulares
+ *  - Medianas (baús): etapas 5, 10, 15, 20 e 25
  */
 
 import {
@@ -37,8 +37,9 @@ type QuestionContext = {
   dayLabel: string;
 };
 
-const EASY_SLOTS = new Set([0, 1, 3, 4, 6, 7]);
-const MEDIUM_SLOTS = new Set([2, 5]);
+const QUESTION_COUNT = 25;
+const MEDIUM_SLOTS = new Set([4, 9, 14, 19, 24]);
+const EASY_SLOTS = new Set(Array.from({ length: QUESTION_COUNT }, (_, slot) => slot).filter((slot) => !MEDIUM_SLOTS.has(slot)));
 
 /** Mulberry32 — PRNG determinístico para variar sem repetir o padrão. */
 function mulberry32(seed: number) {
@@ -188,7 +189,7 @@ function buildContext(
         detail: `aplicar ${label} com presença e ética`,
       }));
 
-  // Prefer concepts still unused in this set of 8
+  // Prefer concepts still unused in this 25-question set
   const freshConcepts = concepts.filter((c) => !usedConcepts.has(c));
   const conceptPool = freshConcepts.length ? freshConcepts : concepts;
   const concept = pick(rng, conceptPool);
@@ -238,7 +239,7 @@ function selectTemplate(
 }
 
 /**
- * Gera 8 perguntas exclusivas para a aula/tema.
+ * Gera 25 perguntas exclusivas para a aula/tema.
  * @param dayOffset varia o conjunto ao gerar vários dias do mesmo tema
  * @param salt seed extra (ex.: data YYYY-MM-DD) para divergir entre gerações
  */
@@ -265,7 +266,7 @@ export function buildQuestionsForLesson(
     techniqueDetails: takeUnique(rng, knowledge.techniqueDetails, knowledge.techniqueDetails.length || 1),
   };
 
-  return Array.from({ length: 8 }, (_, slot) => {
+  return Array.from({ length: QUESTION_COUNT }, (_, slot) => {
     const isMedium = MEDIUM_SLOTS.has(slot);
     const difficulty: 'easy' | 'medium' = isMedium ? 'medium' : 'easy';
     const templates = isMedium ? MEDIUM_TEMPLATES : EASY_TEMPLATES;

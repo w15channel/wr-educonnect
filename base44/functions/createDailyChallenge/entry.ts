@@ -71,7 +71,7 @@ Deno.serve(async (req) => {
           lesson_ref: lesson_ref || null,
           lesson_id: lesson_id || null,
           module_number: moduleNumberFrom(payload?.module_number, payload?.module_id, lesson_id, lesson_ref),
-          questions: questions.slice(0, 8),
+          questions: questions.slice(0, 25),
         });
         return Response.json({ success: true, id: record.id });
       }
@@ -118,7 +118,7 @@ async function generateChallengeForCourse(
 
   for (let offset = 0; offset < safeDuration; offset += 1) {
     const date = addDays(today, offset);
-    const existing = await base44.asServiceRole.entities.DailyChallenge.filter({ course, date });
+    const existing = await base44.asServiceRole.entities.DailyChallenge.filter({ course, date, student_key: { $exists: false } });
     const questions = toStoredQuestions(
       buildQuestionsForLesson(knowledge, offset, `${date}|${course}`),
     );

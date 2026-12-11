@@ -64,7 +64,11 @@
     "questions_answered": {
       "type": "number",
       "default": 0,
-      "description": "Quantas perguntas respondidas (m\u00e1x 8)"
+      "description": "Quantas etapas foram respondidas"
+    },
+    "total_questions": {
+      "type": "number",
+      "description": "Total de etapas da ofensiva; ausente em registros antigos (8 etapas)"
     },
     "points_earned": {
       "type": "number",
