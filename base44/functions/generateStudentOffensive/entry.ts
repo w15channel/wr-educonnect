@@ -48,7 +48,7 @@ export default async function(req) {
 
     const course = access.course || 'tcc';
     const requestedCourse = String(payload.course || course);
-    if (requestedCourse !== course) return Response.json({ error: 'Este código não possui acesso a esse curso.' }, { status: 403 });
+    if (requestedCourse !== course && access.profile_category !== 'teacher') return Response.json({ error: 'Este código não possui acesso a esse curso.' }, { status: 403 });
     const moduleCount = COURSE_MODULE_COUNTS[course];
     if (!moduleCount) return Response.json({ error: 'Curso sem grade de ofensivas.' }, { status: 400 });
     const date = new Date().toISOString().slice(0, 10);
@@ -60,11 +60,19 @@ export default async function(req) {
       return Response.json({ error: 'Módulo inválido para este curso.' }, { status: 400 });
     }
 
-    const query = { student_key: studentKey, course, date, module_number: moduleNumber };
+    const query = { student_key: studentKey, course, module_number: moduleNumber };
     const existing = await challenges.filter(query, '-created_date', 1);
-    if (action === 'load') return Response.json({ success: true, challenge: existing[0] || null });
+    const currentChallenge = existing[0] || null;
+    const studentIdentifier = access.student_email || access.id;
+    const priorResponses = currentChallenge
+      ? await base44.asServiceRole.entities.DailyChallengeResponse.filter({ challenge_id: currentChallenge.id, student_email: studentIdentifier }, '-created_date', 1)
+      : [];
+    const priorResponse = priorResponses[0] || null;
+    const completed = Math.max(Number(priorResponse?.questions_answered) || 0, Array.isArray(priorResponse?.answers) ? priorResponse.answers.length : 0) >= 25;
+
+    if (action === 'load') return Response.json({ success: true, challenge: currentChallenge, completed });
     if (action !== 'generate') return Response.json({ error: 'Ação inválida.' }, { status: 400 });
-    if (existing[0]) return Response.json({ success: true, created: false, challenge: existing[0] });
+    if (currentChallenge && !completed) return Response.json({ success: true, created: false, challenge: currentChallenge, completed: false });
 
     const moduleTitle = String(payload.module_title || '').trim();
     const questions = normalizeQuestions(payload.questions);

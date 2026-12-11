@@ -2,7 +2,7 @@ import React from 'react';
 import { Loader2, Zap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
-export default function PersonalOffensiveControls({ courseTitle, modules, selectedModuleId, onModuleChange, onGenerate, generating, hasChallenge }) {
+export default function PersonalOffensiveControls({ courseTitle, modules, selectedModuleId, onModuleChange, onGenerate, generating, hasChallenge, completed }) {
   return (
     <section className="mb-4 rounded-2xl border border-orange-500/20 bg-card p-4">
       <p className="text-sm font-bold text-foreground">Minha ofensiva · {courseTitle}</p>
@@ -14,9 +14,9 @@ export default function PersonalOffensiveControls({ courseTitle, modules, select
       </label>
       <Button onClick={onGenerate} disabled={generating || modules.length === 0} size="sm" className="mt-3 w-full gap-2 bg-orange-500 text-white hover:bg-orange-600">
         {generating ? <Loader2 size={14} className="animate-spin" /> : <Zap size={14} />}
-        {generating ? 'Preparando sua ofensiva…' : hasChallenge ? 'Continuar neste módulo' : 'Gerar minha ofensiva'}
+        {generating ? 'Preparando sua ofensiva…' : completed ? 'Gerar nova ofensiva' : hasChallenge ? 'Continuar neste módulo' : 'Gerar minha ofensiva'}
       </Button>
-      <p className="mt-2 text-[11px] text-muted-foreground">25 etapas, 25 pontos de avanço e 5 baús. A geração usa o conteúdo do módulo sem chamadas de IA.</p>
+      <p className="mt-2 text-[11px] text-muted-foreground">25 etapas, 25 pontos e 5 baús. O progresso fica salvo até concluir; a geração não usa créditos de IA.</p>
     </section>
   );
 }

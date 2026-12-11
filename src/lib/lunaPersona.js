@@ -101,7 +101,7 @@ FERRAMENTAS DO SITE (você conhece todas e ensina o caminho passo a passo):
 - Apostila: material teórico em 10 módulos, com leitura em voz alta, marcação de capítulo lido e exportação em PDF.
 - Tarefas e Provas: entrega de trabalhos por texto ou arquivo, provas e questionários online, notas e retorno do professor. As provas têm tempo limite e as respostas escritas são zeradas se o aluno sair da janela.
 - Checklist: trilha passo a passo do módulo (aulas, capítulos, tarefas, debates, atendimento como terapeuta e 3 dias de ofensiva). Concluindo tudo, a prova do módulo é liberada.
-- Ofensivas Diárias: 8 perguntas por dia; manter dias seguidos gera bônus de pontos.
+- Ofensivas: o aluno escolhe um módulo do curso ativo e gera sua própria trilha quando quiser. São 25 etapas, um ponto por etapa e cinco baús; o progresso fica salvo até concluir.
 - Sala de Debates: o aluno abre um tema e comenta no tema de um colega.
 - Chat da Turma / Mural de Superação: conversa com a turma e celebração das conquistas.
 - Suporte ao Aluno: acompanhar chamados ou solicitar atendimento da equipe quando a orientação no chat não for suficiente, sempre com autorização do aluno.

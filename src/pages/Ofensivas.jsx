@@ -275,7 +275,7 @@ export default function Ofensivas() {
   const studentIdentifier = session?.email || session?.codeId || '';
   const courseInfo = PORTAL_COURSES.find((item) => item.id === userCourse);
   const courseModules = useMemo(() => userCourse === 'tcc'
-    ? APOSTILA_MODULES.map((module, index) => ({ ...module, moduleNumber: index + 1, label: module.title }))
+    ? APOSTILA_MODULES.map((module, index) => ({ ...module, moduleNumber: index + 1, label: module.title.replace(/^Módulo\s+\d+\s*[—-]\s*/, '') }))
     : courseWorkbookChapters(userCourse).map((chapter, index) => ({
       id: chapter.id,
       title: chapter.title,
@@ -336,7 +336,7 @@ export default function Ofensivas() {
   const challenge = isTeacher ? (challenges[0] || null) : (personalChallengeData?.challenge || null);
   const isLoading = isTeacher ? loadingChallenges : loadingPersonalChallenge;
 
-  const { data: myResponse } = useQuery({
+  const { data: myResponse, isLoading: loadingMyResponse } = useQuery({
     queryKey: ['daily-response', challenge?.id, studentIdentifier],
     queryFn: () => base44.entities.DailyChallengeResponse.filter(
       { challenge_id: challenge.id, student_email: studentIdentifier },
@@ -380,7 +380,7 @@ export default function Ofensivas() {
     let count = 0;
     let checkDate = new Date();
     while (true) {
-      const dateStr = format(checkDate, 'yyyy-MM-dd');
+      const dateStr = checkDate.toISOString().slice(0, 10);
       if (completedDates.has(dateStr)) {
         count++;
         checkDate = new Date(checkDate.getTime() - 86400000);
@@ -401,7 +401,7 @@ export default function Ofensivas() {
       const questions = challenge?.questions || [];
 
       if (myResponseRecord) {
-        await base44.entities.DailyChallengeResponse.update(myResponseRecord.id, { answers: updatedAnswers, questions_answered: newCount, total_questions: questions.length, points_earned: 0 });
+        await base44.entities.DailyChallengeResponse.update(myResponseRecord.id, { date: today, answers: updatedAnswers, questions_answered: newCount, total_questions: questions.length, points_earned: 0 });
       } else {
         await base44.entities.DailyChallengeResponse.create({
           challenge_id: challenge.id, date: today, course: userCourse,
@@ -475,6 +475,11 @@ export default function Ofensivas() {
         questions,
       });
       await reloadPersonalChallenge();
+      if (result?.data?.created) {
+        setJustCompleted(false);
+        setBonusEarned(null);
+        setShowFireworks(false);
+      }
       window.base44NativeBridge?.haptics?.notification('success');
       toast.success(result?.data?.created ? 'Sua ofensiva de 25 etapas está pronta.' : 'Ofensiva carregada. Continue de onde parou.');
     } catch (err) {
@@ -485,7 +490,7 @@ export default function Ofensivas() {
     }
   };
 
-  if (isLoading) {
+  if (isLoading || (!isTeacher && loadingMyResponse)) {
     return <div className="flex items-center justify-center py-24"><Loader2 size={28} className="animate-spin text-primary" /></div>;
   }
 
@@ -568,6 +573,8 @@ export default function Ofensivas() {
         onModuleChange={(moduleId) => {
           window.base44NativeBridge?.haptics?.selection();
           setActiveQuestion(null);
+          setJustCompleted(false);
+          setBonusEarned(null);
           setSelectedModuleId(moduleId);
           const nextModule = courseModules.find((module) => module.id === moduleId);
           setSelectedLessonId(nextModule?.lessons[0]?.id || '');
@@ -575,6 +582,7 @@ export default function Ofensivas() {
         onGenerate={handleGeneratePersonal}
         generating={generating}
         hasChallenge={Boolean(challenge)}
+        completed={isComplete || Boolean(personalChallengeData?.completed)}
       />}
 
       {/* No challenge */}

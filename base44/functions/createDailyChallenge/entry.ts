@@ -48,6 +48,8 @@ function toStoredQuestions(questions: ReturnType<typeof buildQuestionsForLesson>
 Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
+    const user = await base44.auth.me().catch((error) => (error.status === 401 ? null : Promise.reject(error)));
+    if (user?.role !== 'admin') return Response.json({ error: 'Apenas administradores podem gerar ofensivas compartilhadas.' }, { status: 403 });
     const rawPayload = await req.json().catch(() => ({}));
 
     // Check automation type on the RAW payload before normalization, since

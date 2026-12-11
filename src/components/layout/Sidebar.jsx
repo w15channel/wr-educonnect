@@ -295,7 +295,7 @@ export default function Sidebar({ session, mobileOpen: mobileOpenProp, onMobileC
     const submittedExams = new Set(examSubmissions.filter(submission => submission?.passed !== false).map(submission => submission?.exam_id).filter(Boolean));
     const latestChallenge = challenges[0];
     const response = latestChallenge && challengeResponses.find(challengeResponse => challengeResponse?.challenge_id === latestChallenge.id);
-    const challengeTotal = latestChallenge?.questions?.length || 8;
+    const challengeTotal = latestChallenge?.questions?.length || 25;
     const activeTherapistPending = pairings.filter(pairing => pairing && !pairing.therapist_submitted).length;
     const validTuitions = tuitions.filter(Boolean);
     const tuitionsPending = validTuitions.filter(tuition => tuition.status !== 'paid').length;

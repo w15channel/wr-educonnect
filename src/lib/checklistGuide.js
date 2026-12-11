@@ -86,10 +86,10 @@ export const STEP_GUIDE = {
     short: 'Ofensiva',
     what: 'Cumprir 3 dias de ofensiva',
     steps: [
-      'Toque no botão abaixo para abrir a Ofensiva do dia.',
-      'Responda as 8 perguntas da trilha, uma por vez.',
-      'Volte em outro dia e faça de novo.',
-      'São 3 dias diferentes, não precisam ser seguidos.',
+      'Escolha um módulo e gere sua própria Ofensiva no curso ativo.',
+      'Avance pelas 25 etapas, uma questão por vez; cada etapa vale um ponto e há cinco baús.',
+      'Seu progresso fica salvo até concluir a ofensiva.',
+      'Depois, complete ofensivas em 3 dias diferentes, que não precisam ser seguidos.'
     ],
   },
 };
