@@ -7,7 +7,7 @@ export default function PortalCourseCard({ course, isAdmin, staffAccess = false,
   const actionClass = 'inline-flex min-h-12 w-full items-center justify-between gap-3 rounded-lg border border-course/40 bg-course/10 px-4 py-3 text-sm font-semibold text-course hover:bg-course/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-course';
   return <article className={`${course.theme} flex h-full flex-col overflow-hidden rounded-2xl border border-course/30 bg-portal-surface`}>
     <div className="relative overflow-hidden bg-course/10">
-      {course.video ? <video src={course.video} muted loop playsInline autoPlay controls preload="metadata" aria-label={`Animação de apresentação: ${course.title}`} className="aspect-video w-full object-cover" /> : <div className="flex h-36 items-center justify-center"><Icon size={52} strokeWidth={1.2} className="text-course" aria-hidden="true" /></div>}
+      {course.video ? <video src={course.video} muted loop playsInline autoPlay controls preload="metadata" aria-label={`Vídeo de apresentação: ${course.title}`} className="aspect-video w-full object-cover" /> : <div className="flex h-36 items-center justify-center"><Icon size={52} strokeWidth={1.2} className="text-course" aria-hidden="true" /></div>}
       <span className="pointer-events-none absolute left-3 top-3 inline-flex items-center gap-2 rounded-full border border-course/30 bg-portal-background px-3 py-1.5 text-xs font-medium text-course">{!course.available && <Clock3 size={13} />}{course.available ? 'Disponível' : staffAccess ? 'Em preparação · acesso interno' : 'Em breve'}</span>
     </div>
     <div className="flex flex-1 flex-col p-6">
