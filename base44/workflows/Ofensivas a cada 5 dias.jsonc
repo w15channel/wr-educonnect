@@ -1,0 +1,50 @@
+{
+  "description": "Gera automaticamente novas ofensivas por curso e m\u00f3dulo a cada cinco dias.",
+  "definition": {
+    "document": {
+      "dsl": "1.0.0",
+      "name": "ofensivas_a_cada_cinco_dias",
+      "version": "1.0",
+      "namespace": "base44"
+    },
+    "do": [
+      {
+        "gerar_ofensivas": {
+          "call": "invoke_backend_function",
+          "with": {
+            "function_name": "createDailyChallenge",
+            "args": {
+              "automation": {
+                "type": "scheduled"
+              },
+              "mode": "luna_module_cohorts"
+            }
+          },
+          "then": "end",
+          "x-base44": {
+            "title": "Gerar novas ofensivas",
+            "description": "Execu\u00e7\u00e3o autom\u00e1tica a cada cinco dias"
+          }
+        }
+      }
+    ]
+  },
+  "name": "Ofensivas a cada 5 dias",
+  "trigger": {
+    "condition": null,
+    "config": {
+      "trigger_type": "scheduled",
+      "events": [],
+      "schedule_mode": "interval",
+      "cron_expression": null,
+      "one_time_date": null,
+      "timezone": "UTC",
+      "interval_value": 5,
+      "interval_unit": "days",
+      "interval_anchor": null,
+      "ends_type": "never",
+      "ends_on_date": null,
+      "ends_after_count": null
+    }
+  }
+}
