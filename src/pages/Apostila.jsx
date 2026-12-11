@@ -16,9 +16,8 @@ import { Input } from '@/components/ui/input';
 import { toast } from 'sonner';
 import ApostilaPrintModal from '@/components/apostila/ApostilaPrintModal';
 import ChapterRewriteModal from '@/components/apostila/ChapterRewriteModal';
-import LocalVoiceButton from '@/components/apostila/LocalVoiceButton';
 import ModuleBatchGenerator from '@/components/apostila/ModuleBatchGenerator';
-import { createReadingVoiceAudio, prefetchReadingVoice, releaseReadingVoiceAudio } from '@/lib/readingVoice';
+import { createReadingVoiceAudio, releaseReadingVoiceAudio } from '@/lib/readingVoice';
 import { MOD1 } from '@/lib/apostila/mod1';
 import { MOD2 } from '@/lib/apostila/mod2';
 import { MOD3 } from '@/lib/apostila/mod3';
@@ -128,11 +127,8 @@ const extractLessonParagraphs = (html = '') => {
 };
 
 const READER_RATES = [1, 1.5, 2];
-const READER_BLOCK_SIZE = 5;
 
-const getWordParts = (text = '') => text.match(/\S+|\s+/g) || [];
-
-function ReadingViewport({ paragraphs, activeParagraph, activeWord, isPlaying, nativeFallback, viewportRef }) {
+function ReadingViewport({ paragraphs, activeParagraph, viewportRef }) {
   return (
     <div
       ref={viewportRef}
@@ -141,7 +137,6 @@ function ReadingViewport({ paragraphs, activeParagraph, activeWord, isPlaying, n
       aria-label="Conteúdo da aula. Use a rolagem para continuar a leitura."
     >
       {paragraphs.map((paragraph, paragraphIndex) => {
-        let wordIndex = -1;
         const isParaActive = paragraphIndex === activeParagraph;
         return (
           <p
@@ -150,21 +145,7 @@ function ReadingViewport({ paragraphs, activeParagraph, activeWord, isPlaying, n
             className={isParaActive ? 'rounded-lg bg-emerald-500/20 px-2 py-1 ring-1 ring-emerald-500/30 transition-all duration-300' : undefined}
             aria-current={isParaActive ? 'true' : undefined}
           >
-            {getWordParts(paragraph).map((part, partIndex) => {
-              if (/^\s+$/.test(part)) return <React.Fragment key={partIndex}>{part}</React.Fragment>;
-              wordIndex += 1;
-              const isCurrentWord = nativeFallback && isParaActive && wordIndex === activeWord;
-              return (
-                <span
-                  key={partIndex}
-                  data-reader-word={isCurrentWord ? 'active' : undefined}
-                  className={isCurrentWord ? `apostila-karaoke-word${isPlaying ? ' is-speaking' : ''}` : undefined}
-                  aria-current={isCurrentWord ? 'true' : undefined}
-                >
-                  {part}
-                </span>
-              );
-            })}
+            {paragraph}
           </p>
         );
       })}
@@ -194,31 +175,31 @@ export default function Apostila() {
   const [batchGeneratorOpen, setBatchGeneratorOpen] = useState(false);
   const [celebrating, setCelebrating] = useState(false);
   const [celebrationMsg, setCelebrationMsg] = useState('');
-  const [reader, setReader] = useState({ lessonKey: null, paragraphIndex: 0, wordIndex: 0, rate: 1, isPlaying: false, nativeFallback: false, preparing: false });
-  const utteranceRef = useRef(null);
+  const [reader, setReader] = useState({ lessonKey: null, paragraphIndex: 0, rate: 1, isPlaying: false, preparing: false });
   const readerAudioRef = useRef(null);
   const readerRef = useRef(reader);
   const readerSessionRef = useRef(0);
-  const intentionalStopRef = useRef(false);
   const readerViewportRefs = useRef(new Map());
+  const updateReader = (update) => {
+    const nextState = typeof update === 'function' ? update(readerRef.current) : { ...readerRef.current, ...update };
+    readerRef.current = nextState;
+    setReader(nextState);
+  };
 
   useEffect(() => { readerRef.current = reader; }, [reader]);
 
   useEffect(() => {
     if (!reader.isPlaying || !reader.lessonKey) return;
     const viewport = readerViewportRefs.current.get(reader.lessonKey);
-    const activePart = viewport?.querySelector('[data-reader-word="active"]')
-      || viewport?.querySelector(`[data-reader-paragraph="${reader.paragraphIndex}"]`);
+    const activePart = viewport?.querySelector(`[data-reader-paragraph="${reader.paragraphIndex}"]`);
     activePart?.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
-  }, [reader.isPlaying, reader.lessonKey, reader.paragraphIndex, reader.wordIndex]);
+  }, [reader.isPlaying, reader.lessonKey, reader.paragraphIndex]);
 
   useEffect(() => () => {
     if (readerAudioRef.current) {
       readerAudioRef.current.pause();
       releaseReadingVoiceAudio(readerAudioRef.current);
-    }
-    if (typeof window !== 'undefined' && window.speechSynthesis) {
-      window.speechSynthesis.cancel();
+      readerAudioRef.current = null;
     }
   }, []);
 
@@ -324,193 +305,76 @@ export default function Apostila() {
     return Object.fromEntries(entries);
   }, [chapters]);
 
-  const stopReader = (lessonKey = readerRef.current.lessonKey) => {
-    intentionalStopRef.current = true;
+  const stopReader = () => {
     readerSessionRef.current += 1;
     if (readerAudioRef.current) {
       readerAudioRef.current.pause();
       releaseReadingVoiceAudio(readerAudioRef.current);
       readerAudioRef.current = null;
     }
-    window.speechSynthesis?.cancel();
-    utteranceRef.current = null;
-    setReader((current) => ({
-      ...current,
-      lessonKey: lessonKey || current.lessonKey,
-      paragraphIndex: 0,
-      wordIndex: 0,
-      isPlaying: false,
-      nativeFallback: false,
-      preparing: false,
-    }));
+    updateReader((current) => ({ ...current, lessonKey: null, paragraphIndex: 0, isPlaying: false, preparing: false }));
   };
 
   const speakParagraph = async (lessonKey, paragraphIndex, rate = readerRef.current.rate, options = {}) => {
-    if (typeof window === 'undefined') return;
-
     const paragraphs = paragraphsByLesson[lessonKey] || [];
-
-    // Build a block of up to READER_BLOCK_SIZE paragraphs for continuous reading
-    const blockEnd = Math.min(paragraphIndex + READER_BLOCK_SIZE, paragraphs.length);
-    const blockParagraphs = paragraphs.slice(paragraphIndex, blockEnd);
-    if (!blockParagraphs.length) {
-      stopReader(lessonKey);
-      return;
-    }
-    const text = blockParagraphs.join('\n\n');
-
-    // Track char offsets of each paragraph within the combined text for highlighting
-    const paragraphOffsets = [];
-    let _offset = 0;
-    for (const p of blockParagraphs) {
-      paragraphOffsets.push(_offset);
-      _offset += p.length + 2;
-    }
+    const text = paragraphs[paragraphIndex];
+    if (!text) return;
 
     const sessionId = options.sessionId ?? readerSessionRef.current + 1;
     readerSessionRef.current = sessionId;
-    if (!options.skipCancel) {
-      intentionalStopRef.current = true;
-      if (readerAudioRef.current) {
-        readerAudioRef.current.pause();
-        releaseReadingVoiceAudio(readerAudioRef.current);
-        readerAudioRef.current = null;
-      }
-      window.speechSynthesis?.cancel();
+    if (!options.skipCancel && readerAudioRef.current) {
+      readerAudioRef.current.pause();
+      releaseReadingVoiceAudio(readerAudioRef.current);
+      readerAudioRef.current = null;
     }
-    intentionalStopRef.current = false;
+
+    updateReader((current) => ({ ...current, lessonKey, paragraphIndex, rate, isPlaying: true, preparing: true }));
 
     const advance = () => {
       const current = readerRef.current;
       if (readerSessionRef.current !== sessionId || current.lessonKey !== lessonKey || !current.isPlaying) return;
-      if (blockEnd < paragraphs.length) {
-        setReader((state) => ({ ...state, paragraphIndex: blockEnd, wordIndex: 0, isPlaying: true }));
+      const nextParagraph = paragraphIndex + 1;
+      if (nextParagraph < paragraphs.length) {
+        updateReader((state) => ({ ...state, paragraphIndex: nextParagraph, isPlaying: true }));
         window.setTimeout(() => {
-          const latest = readerRef.current;
-          if (readerSessionRef.current === sessionId && latest.lessonKey === lessonKey && latest.isPlaying) {
-            speakParagraph(lessonKey, blockEnd, latest.rate, { skipCancel: true, sessionId });
+          if (readerSessionRef.current === sessionId && readerRef.current.isPlaying) {
+            speakParagraph(lessonKey, nextParagraph, readerRef.current.rate, { skipCancel: true, sessionId });
           }
         }, 80);
       } else {
-        setReader((state) => ({ ...state, paragraphIndex: 0, wordIndex: 0, isPlaying: false, nativeFallback: false }));
+        updateReader((state) => ({ ...state, lessonKey: null, paragraphIndex: 0, isPlaying: false, preparing: false }));
       }
     };
 
-    const startNativeFallback = () => {
-      if (readerSessionRef.current !== sessionId || !window.speechSynthesis) {
-        setReader((state) => ({ ...state, isPlaying: false }));
-        return;
-      }
-      const utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = 'pt-BR';
-      utterance.rate = rate;
-      utterance.pitch = 1.15;
-
-      // Precompute word starts for each paragraph in the block
-      const blockWordStarts = blockParagraphs.map((p) => [...p.matchAll(/\S+/g)].map((m) => m.index || 0));
-
-      utterance.onboundary = (event) => {
-        if (event.name && event.name !== 'word') return;
-        if (readerSessionRef.current !== sessionId) return;
-
-        // Find which paragraph in the block this charIndex belongs to
-        let relParaIndex = 0;
-        for (let i = paragraphOffsets.length - 1; i >= 0; i--) {
-          if (event.charIndex >= paragraphOffsets[i]) {
-            relParaIndex = i;
-            break;
-          }
-        }
-
-        const absoluteParaIndex = paragraphIndex + relParaIndex;
-        const relCharIndex = event.charIndex - paragraphOffsets[relParaIndex];
-        const wordStarts = blockWordStarts[relParaIndex] || [];
-        const nextWordIndex = Math.max(0, wordStarts.findLastIndex((start) => start <= relCharIndex));
-
-        setReader((state) => ({ ...state, paragraphIndex: absoluteParaIndex, wordIndex: nextWordIndex }));
-      };
-      utterance.onend = advance;
-      utterance.onerror = () => {
-        if (intentionalStopRef.current || readerSessionRef.current !== sessionId) return;
-        setReader((state) => ({ ...state, isPlaying: false }));
-        toast.error('Não foi possível continuar a leitura em voz alta.');
-      };
-      utteranceRef.current = utterance;
-      setReader((current) => ({ ...current, lessonKey, paragraphIndex, wordIndex: 0, rate, isPlaying: true, nativeFallback: true, preparing: false }));
-      window.speechSynthesis.speak(utterance);
-    };
-
-    setReader((current) => ({ ...current, lessonKey, paragraphIndex, wordIndex: 0, rate, isPlaying: true, nativeFallback: false, preparing: true }));
-
-    // Nossa voz feminina da apostila (gerada no backend e cacheada no
-    // dispositivo). Sem serviço disponível, o leitor usa a voz nativa.
     try {
-      const audio = await createReadingVoiceAudio(text, rate);
-      if (!audio) {
-        if (readerSessionRef.current === sessionId) startNativeFallback();
-        return;
-      }
+      const audio = await createReadingVoiceAudio(text, rate, { accessCode: session?.code, course });
       const latestReader = readerRef.current;
+      if (!audio) throw new Error('Este parágrafo não possui texto para narrar.');
       if (readerSessionRef.current !== sessionId || latestReader.lessonKey !== lessonKey || !latestReader.isPlaying) {
         releaseReadingVoiceAudio(audio);
         return;
       }
-      // A velocidade já está no `audio` (playbackRate = rate / genRate,
-      // definido pelo readingVoice): no backend genRate é 1; na voz local
-      // o modelo já gerou o áudio na velocidade pedida.
+
       readerAudioRef.current = audio;
-      setReader((current) => ({ ...current, preparing: false }));
-
-      // Track which paragraph is being read based on audio progress
-      audio.ontimeupdate = () => {
-        if (readerSessionRef.current !== sessionId) return;
-        if (!audio.duration || !isFinite(audio.duration)) return;
-        const progress = audio.currentTime / audio.duration;
-        const totalChars = text.length;
-        const currentChar = Math.floor(progress * totalChars);
-
-        let relParaIndex = 0;
-        for (let i = paragraphOffsets.length - 1; i >= 0; i--) {
-          if (currentChar >= paragraphOffsets[i]) {
-            relParaIndex = i;
-            break;
-          }
-        }
-
-        const absoluteParaIndex = paragraphIndex + relParaIndex;
-        if (absoluteParaIndex !== readerRef.current.paragraphIndex) {
-          setReader((state) => ({ ...state, paragraphIndex: absoluteParaIndex }));
-        }
-      };
-
-      let fallbackStarted = false;
-      const fallbackOnce = () => {
-        if (fallbackStarted || readerSessionRef.current !== sessionId) return;
-        fallbackStarted = true;
-        releaseReadingVoiceAudio(audio);
-        readerAudioRef.current = null;
-        startNativeFallback();
-      };
+      audio.playbackRate = latestReader.rate;
       audio.onended = () => {
         releaseReadingVoiceAudio(audio);
-        readerAudioRef.current = null;
+        if (readerAudioRef.current === audio) readerAudioRef.current = null;
         advance();
       };
-      audio.onerror = fallbackOnce;
+      audio.onerror = () => {
+        releaseReadingVoiceAudio(audio);
+        if (readerAudioRef.current === audio) readerAudioRef.current = null;
+        if (readerSessionRef.current !== sessionId) return;
+        updateReader((state) => ({ ...state, isPlaying: false, preparing: false }));
+        toast.error('Não foi possível reproduzir este parágrafo. Tente novamente.');
+      };
       await audio.play();
-
-      // Já com o bloco atual tocando, buscamos o próximo para a leitura
-      // continuar sem pausa (fica pronto no cache do dispositivo).
-      if (blockEnd < paragraphs.length) {
-        const nextText = paragraphs.slice(blockEnd, Math.min(blockEnd + READER_BLOCK_SIZE, paragraphs.length)).join('\n\n');
-        prefetchReadingVoice(nextText, rate);
-      }
-    } catch {
-      if (readerAudioRef.current) {
-        releaseReadingVoiceAudio(readerAudioRef.current);
-        readerAudioRef.current = null;
-      }
-      if (readerSessionRef.current === sessionId) startNativeFallback();
+      updateReader((current) => ({ ...current, preparing: false }));
+    } catch (error) {
+      if (readerSessionRef.current !== sessionId) return;
+      updateReader((current) => ({ ...current, isPlaying: false, preparing: false }));
+      toast.error(error?.response?.data?.error || error?.message || 'Não foi possível gerar a narração. Tente novamente.');
     }
   };
 
@@ -521,19 +385,14 @@ export default function Apostila() {
       return;
     }
     if (reader.lessonKey === lessonKey && reader.isPlaying) {
-      if (readerAudioRef.current) readerAudioRef.current.pause();
-      else window.speechSynthesis?.pause();
-      setReader((current) => ({ ...current, isPlaying: false }));
+      readerAudioRef.current?.pause();
+      updateReader((current) => ({ ...current, isPlaying: false }));
       return;
     }
     if (reader.lessonKey === lessonKey && readerAudioRef.current?.paused) {
-      readerAudioRef.current.play();
-      setReader((current) => ({ ...current, isPlaying: true }));
-      return;
-    }
-    if (reader.lessonKey === lessonKey && utteranceRef.current && window.speechSynthesis?.paused) {
-      window.speechSynthesis.resume();
-      setReader((current) => ({ ...current, isPlaying: true }));
+      readerAudioRef.current.play().then(() => {
+        updateReader((current) => ({ ...current, isPlaying: true }));
+      }).catch(() => toast.error('Toque em Play para continuar a narração.'));
       return;
     }
     speakParagraph(lessonKey, reader.lessonKey === lessonKey ? reader.paragraphIndex : 0, reader.rate);
@@ -543,7 +402,7 @@ export default function Apostila() {
     const paragraphs = paragraphsByLesson[lessonKey] || [];
     if (!paragraphs.length) return;
     const currentIndex = reader.lessonKey === lessonKey ? reader.paragraphIndex : 0;
-    const nextIndex = currentIndex + READER_BLOCK_SIZE;
+    const nextIndex = currentIndex + 1;
     speakParagraph(lessonKey, nextIndex >= paragraphs.length ? 0 : nextIndex, reader.rate);
   };
 
@@ -551,23 +410,40 @@ export default function Apostila() {
     const paragraphs = paragraphsByLesson[lessonKey] || [];
     if (!paragraphs.length) return;
     const currentIndex = reader.lessonKey === lessonKey ? reader.paragraphIndex : 0;
-    const prevIndex = Math.max(0, currentIndex - READER_BLOCK_SIZE);
+    const prevIndex = Math.max(0, currentIndex - 1);
     speakParagraph(lessonKey, prevIndex, reader.rate);
   };
 
   const changeReaderRate = (lessonKey, rate) => {
-    setReader((current) => ({ ...current, lessonKey, rate }));
+    updateReader((current) => ({ ...current, lessonKey, rate }));
     if (reader.lessonKey === lessonKey && readerAudioRef.current) {
-      // A velocidade em tempo real ajusta o playbackRate em relação à
-      // velocidade em que o áudio foi GERADO (readingVoiceGenRate): no
-      // backend é 1 (comportamento anterior); na voz local o modelo já
-      // embutiu a velocidade original, então a fórmula compensa.
-      const audio = readerAudioRef.current;
-      audio.playbackRate = rate / (audio.readingVoiceGenRate || 1);
-    } else if (reader.lessonKey === lessonKey && reader.isPlaying) {
-      speakParagraph(lessonKey, reader.paragraphIndex, rate);
+      readerAudioRef.current.playbackRate = rate;
     }
   };
+
+  useEffect(() => {
+    if (!reader.lessonKey || !('mediaSession' in navigator)) return;
+    const mediaSession = navigator.mediaSession;
+    const [chapterId, lessonId] = reader.lessonKey.split('__');
+    const lessonTitle = chapters.find((chapter) => chapter.id === chapterId)?.lessons.find((lesson) => lesson.id === lessonId)?.title || 'Apostila';
+    if (typeof window.MediaMetadata === 'function') {
+      mediaSession.metadata = new window.MediaMetadata({ title: lessonTitle, artist: 'WR-EDU', album: 'Leitor da apostila' });
+    }
+    mediaSession.playbackState = reader.isPlaying ? 'playing' : 'paused';
+    const actions = {
+      play: () => toggleReaderPlayback(reader.lessonKey),
+      pause: () => toggleReaderPlayback(reader.lessonKey),
+      stop: () => stopReader(),
+    };
+    Object.entries(actions).forEach(([action, handler]) => {
+      try { mediaSession.setActionHandler(action, handler); } catch {}
+    });
+    return () => {
+      Object.keys(actions).forEach((action) => {
+        try { mediaSession.setActionHandler(action, null); } catch {}
+      });
+    };
+  }, [reader.lessonKey, reader.isPlaying, chapters]);
 
   const saveMutation = useMutation({
     mutationFn: async ({ chapterId, lessonId, title, content }) => {
@@ -683,7 +559,6 @@ export default function Apostila() {
               <button
                 onClick={() => {
                   if (isLocked) { toast.info(loadingUnlocks ? 'Carregando liberações...' : 'Este módulo será liberado automaticamente na data prevista no calendário.'); return; }
-                  if (reader.lessonKey) stopReader();
                   setOpenChapter(isChapterOpen ? null : chapter.id);
                 }}
                 className={`w-full flex items-center justify-between p-5 transition-colors text-left ${isLocked ? 'cursor-not-allowed' : 'hover:bg-secondary/40'}`}
@@ -712,14 +587,7 @@ export default function Apostila() {
                       <div key={lesson.id}>
                         <button
                           onClick={() => {
-                            if (readerActive) stopReader();
-                            const opening = !isOpen;
                             setOpenLesson(isOpen ? null : key);
-                            // Antecedendo a primeira leitura: o 1º bloco já
-                            // está sendo gerado enquanto o aluno abre o texto.
-                            if (opening && lessonParagraphs.length) {
-                              prefetchReadingVoice(lessonParagraphs.slice(0, READER_BLOCK_SIZE).join('\n\n'), reader.rate);
-                            }
                           }}
                           className={`w-full flex items-center justify-between px-5 py-3.5 hover:bg-secondary/30 transition-colors text-left ${isRead ? 'bg-emerald-500/5' : ''}`}
                         >
@@ -763,12 +631,11 @@ export default function Apostila() {
                                       <div className="flex items-center gap-1 rounded-lg border border-border bg-background/70 p-1" aria-label="Velocidade de leitura">
                                         {READER_RATES.map((rate) => <button key={rate} type="button" onClick={() => changeReaderRate(key, rate)} className={`rounded-md px-2 py-1 text-xs font-bold transition-colors ${reader.rate === rate ? 'bg-emerald-500 text-white' : 'text-muted-foreground hover:bg-secondary'}`} aria-pressed={reader.rate === rate}>{rate.toFixed(1)}x</button>)}
                                       </div>
-                                      <LocalVoiceButton />
                                     </div>
                                   </div>
                                 </div>
                                 <div className={`rounded-xl border ${background} border-opacity-30 p-4`} style={{ borderColor: 'transparent', background: 'rgba(0,0,0,0.15)' }}>
-                                  <ReadingViewport paragraphs={lessonParagraphs.length ? lessonParagraphs : ['Conteúdo ainda não adicionado.']} activeParagraph={readerActive ? reader.paragraphIndex : -1} activeWord={readerActive ? reader.wordIndex : -1} isPlaying={readerActive && reader.isPlaying} nativeFallback={readerActive && reader.nativeFallback} viewportRef={(node) => { if (node) readerViewportRefs.current.set(key, node); else readerViewportRefs.current.delete(key); }} />
+                                  <ReadingViewport paragraphs={lessonParagraphs.length ? lessonParagraphs : ['Conteúdo ainda não adicionado.']} activeParagraph={readerActive ? reader.paragraphIndex : -1} viewportRef={(node) => { if (node) readerViewportRefs.current.set(key, node); else readerViewportRefs.current.delete(key); }} />
                                 </div>
                                 <div className="flex gap-2 flex-wrap items-center">
                                   <Button size="sm" variant="outline" onClick={() => setPrintLesson({ lesson, chapterTitle: chapter.title })} className="gap-1.5"><FileText size={13} /> Baixar PDF</Button>
