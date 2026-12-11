@@ -27,6 +27,7 @@ export default function CoursePreview() {
       {!course ? <h1 className="text-3xl font-semibold">Curso não encontrado</h1> : <>
         <section className="rounded-2xl border border-course/30 bg-course/10 p-6 sm:p-10">
           <Icon size={56} strokeWidth={1.2} className="text-course" aria-hidden="true" />
+          {course.introVideo && <video src={course.introVideo} muted loop playsInline autoPlay controls preload="metadata" aria-label={`Animação de apresentação: ${course.title}`} className="mt-6 aspect-video w-full max-w-3xl rounded-xl object-cover" />}
           <p className="mt-6 flex items-center gap-2 text-sm font-semibold text-course"><Clock3 size={16} /> Em breve estará disponível</p>
           <h1 className="mt-4 max-w-3xl text-3xl font-semibold leading-tight sm:text-4xl">{course.qualification}</h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-portal-muted">{course.description}</p>

@@ -16,12 +16,26 @@
   --course-family: 158 48% 62%;
   --course-analysis: 265 72% 78%;
   --course-sexology: 340 70% 77%;
+  --course-elderly: 155 45% 62%;
+  --course-theology: 265 72% 78%;
+  --course-premarital: 25 65% 64%;
+  --course-parenting: 205 72% 70%;
+  --course-couples: 345 60% 72%;
+  --course-conjugal-sexuality: 320 57% 72%;
+  --course-restarting: 40 72% 66%;
 }
 .portal-shell { --course-accent: var(--course-tcc); }
 .course-tcc { --course-accent: var(--course-tcc); }
 .course-family { --course-accent: var(--course-family); }
 .course-analysis { --course-accent: var(--course-analysis); }
 .course-sexology { --course-accent: var(--course-sexology); }
+.course-elderly { --course-accent: var(--course-elderly); }
+.course-theology { --course-accent: var(--course-theology); }
+.course-premarital { --course-accent: var(--course-premarital); }
+.course-parenting { --course-accent: var(--course-parenting); }
+.course-couples { --course-accent: var(--course-couples); }
+.course-conjugal-sexuality { --course-accent: var(--course-conjugal-sexuality); }
+.course-restarting { --course-accent: var(--course-restarting); }
 .course-workspace:not(.course-tcc) {
   --primary: var(--course-accent);
   --ring: var(--course-accent);
