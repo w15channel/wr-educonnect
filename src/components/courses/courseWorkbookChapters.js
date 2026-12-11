@@ -1,6 +1,7 @@
 import familyCurriculum from '@/components/courses/familyCurriculum';
 import psychoanalysisCurriculum, { legacyPsychoanalysisCurriculum } from '@/components/courses/psychoanalysisCurriculum';
 import sexualityCurriculum from '@/components/courses/sexualityCurriculum';
+import { PORTAL_COURSES } from '@/components/courses/portalCourses';
 
 const curricula = {
   'aconselhamento-familiar': familyCurriculum,
@@ -8,7 +9,29 @@ const curricula = {
   sexologia: sexualityCurriculum,
 };
 
+function emptyCourseWorkbook(course) {
+  return Array.from({ length: 10 }, (_, moduleIndex) => {
+    const moduleNumber = moduleIndex + 1;
+    return {
+      id: `${course}-mod${moduleNumber}`,
+      title: `Módulo ${moduleNumber}`,
+      subtitle: 'Conteúdo em preparação',
+      colorLight: 'text-course',
+      bgLight: 'bg-course/10',
+      lessons: Array.from({ length: 5 }, (_, lessonIndex) => {
+        const lessonNumber = lessonIndex + 1;
+        return {
+          id: lessonIndex === 0 ? `${course}-aula${moduleNumber}` : `${course}-mod${moduleNumber}-aula${lessonNumber}`,
+          title: `Aula ${lessonNumber}`,
+          content: '',
+        };
+      }),
+    };
+  });
+}
+
 export default function courseWorkbookChapters(course) {
+  if (!curricula[course] && PORTAL_COURSES.some((item) => item.id === course)) return emptyCourseWorkbook(course);
   return (curricula[course] || []).map(([subtitle, lessons], index) => ({
     id: `${course}-mod${index + 1}`,
     title: `Módulo ${index + 1}`,

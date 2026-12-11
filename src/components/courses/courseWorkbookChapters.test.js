@@ -120,4 +120,13 @@ describe('apostila de Psicanálise', () => {
     expect(sexuality[0].lessons[0]).not.toHaveProperty('previousDefaultContent');
     expect(courseWorkbookChapters('curso-inexistente')).toEqual([]);
   });
+
+  it('prepara dez módulos vazios e cinquenta aulas editáveis para os novos cursos', () => {
+    for (const course of ['cuidados-idosos', 'consultoria-teologica', 'preparatorio-noivos-namorados', 'criacao-educacao-filhos', 'relacionamento-casais', 'sexualidade-conjugal', 'novos-relacionamentos']) {
+      const chapters = courseWorkbookChapters(course);
+      expect(chapters).toHaveLength(10);
+      expect(chapters.every((chapter) => chapter.lessons.length === 5)).toBe(true);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content === '')).toBe(true);
+    }
+  });
 });

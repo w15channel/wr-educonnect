@@ -7,9 +7,12 @@
  * A IA gera as questões com base no texto completo do módulo.
  */
 import { invokePollinations } from '@/lib/pollinationsAI';
-import React, { useState } from 'react';
-import { useMutation, useQueryClient } from '@tanstack/react-query';
+import React, { useMemo, useState } from 'react';
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { base44 } from '@/api/base44Client';
 import { adminApi } from '@/lib/adminApi';
+import courseWorkbookChapters from '@/components/courses/courseWorkbookChapters';
+import { PORTAL_COURSES } from '@/components/courses/portalCourses';
 import {
   Sparkles, Loader2, ChevronLeft, GraduationCap,
   List, AlignLeft, CheckCircle, Calendar, Hash, FileText
@@ -35,11 +38,12 @@ const ALL_MODULES = [MOD1, MOD2, MOD3, MOD4, MOD5, MOD6, MOD7, MOD8, MOD9, MOD10
 // Build module content — limit to ~6000 chars per lesson to avoid LLM context overflow
 function buildModuleContent(mod) {
   const MAX_CHARS_PER_LESSON = 4000;
-  return mod.lessons.map(l => {
-    const content = l.content.length > MAX_CHARS_PER_LESSON
-      ? l.content.slice(0, MAX_CHARS_PER_LESSON) + '\n[...conteúdo resumido]'
-      : l.content;
-    return `=== ${l.title} ===\n\n${content}`;
+  return mod.lessons.map((lesson) => {
+    const content = lesson.content || '';
+    const excerpt = content.length > MAX_CHARS_PER_LESSON
+      ? `${content.slice(0, MAX_CHARS_PER_LESSON)}\n[...conteúdo resumido]`
+      : content;
+    return `=== ${lesson.title} ===\n\n${excerpt}`;
   }).join('\n\n---\n\n');
 }
 
@@ -48,6 +52,31 @@ const STEPS = ['Módulo', 'Configurações', 'Geração', 'Revisão'];
 
 export default function AIExamGenerator({ onBack, course }) {
   const queryClient = useQueryClient();
+  const activeCourse = course || 'tcc';
+  const { data: savedLessons = [], isLoading: loadingCourseContent, isError: courseContentError } = useQuery({
+    queryKey: ['exam-generator-book', activeCourse],
+    queryFn: async () => {
+      const records = await base44.entities.BookChapter.filter({ book_id: `apostila-${activeCourse}` }, 'order', 500);
+      return Promise.all((records || []).map(async (record) => {
+        if (!record.content_url) return record;
+        const response = await fetch(record.content_url);
+        if (!response.ok) throw new Error(`Não foi possível carregar o conteúdo salvo (${response.status}).`);
+        return { ...record, content: await response.text() };
+      }));
+    },
+  });
+  const moduleCatalog = useMemo(() => {
+    const defaults = activeCourse === 'tcc' ? ALL_MODULES : courseWorkbookChapters(activeCourse);
+    const savedByKey = new Map(savedLessons.map((lesson) => [`${lesson.chapter_id}__${lesson.lesson_id}`, lesson]));
+    return defaults.map((chapter) => ({
+      ...chapter,
+      lessons: chapter.lessons.map((lesson) => {
+        const saved = savedByKey.get(`${chapter.id}__${lesson.id}`);
+        return saved ? { ...lesson, title: saved.title || lesson.title, content: saved.content || lesson.content } : lesson;
+      }),
+    }));
+  }, [activeCourse, savedLessons]);
+  const courseTitle = PORTAL_COURSES.find((item) => item.id === activeCourse)?.qualification || 'Formação Profissional';
 
   const [step, setStep] = useState(0);
   const [selectedMod, setSelectedMod] = useState(null);
@@ -105,7 +134,7 @@ export default function AIExamGenerator({ onBack, course }) {
     const safeCount = Math.min(questionCount, 20);
     const sourceTitle = useCustomText ? 'Texto Personalizado' : selectedMod.title;
     const sourceContent = moduleContent;
-    const prompt = `Você é professor especialista em terapia comportamental. Crie EXATAMENTE ${safeCount} questões de prova com base no conteúdo abaixo.
+    const prompt = `Você é professor especialista em ${courseTitle}. Crie EXATAMENTE ${safeCount} questões de prova com base no conteúdo abaixo.
 
 REGRAS OBRIGATÓRIAS:
 1. Baseie-se SOMENTE no conteúdo fornecido.
@@ -296,10 +325,14 @@ ${sourceContent}`;
             </div>
           </div>
 
+          {loadingCourseContent && <p role="status" className="text-xs text-muted-foreground">Carregando o conteúdo salvo desta apostila…</p>}
+          {courseContentError && <p role="alert" className="text-xs text-destructive">Não foi possível carregar o conteúdo salvo da apostila; tente novamente ao reabrir o gerador.</p>}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-[400px] overflow-y-auto pr-2">
-            {ALL_MODULES.map(mod => (
-              <button
+            {moduleCatalog.map(mod => {
+              const hasContent = mod.lessons.some((lesson) => lesson.content?.replace(/<[^>]*>/g, '').trim());
+              return <button
                 key={mod.id}
+                disabled={loadingCourseContent || !hasContent}
                 onClick={() => handleSelectModule(mod)}
                 className="text-left bg-card border border-border rounded-2xl p-4 hover:border-primary/40 hover:shadow-md transition-all group"
               >
@@ -308,8 +341,9 @@ ${sourceContent}`;
                 </div>
                 <p className="font-black text-sm text-foreground leading-tight mb-1 group-hover:text-primary transition-colors">{mod.title}</p>
                 <p className="text-xs text-muted-foreground">{mod.lessons.length} aulas · {mod.subtitle}</p>
-              </button>
-            ))}
+                {!hasContent && <p className="mt-2 text-[10px] text-amber-500">Adicione conteúdo à apostila para gerar uma prova por módulo.</p>}
+              </button>;
+            })}
           </div>
         </div>
       )}

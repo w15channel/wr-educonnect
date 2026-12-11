@@ -15,7 +15,28 @@
       "enum": [
         "tcc",
         "psicanalise",
-        "sexologia"
+        "sexologia",
+        "aconselhamento-familiar",
+        "cuidados-idosos",
+        "consultoria-teologica",
+        "preparatorio-noivos-namorados",
+        "criacao-educacao-filhos",
+        "relacionamento-casais",
+        "sexualidade-conjugal",
+        "novos-relacionamentos"
+      ],
+      "enumColors": [
+        "blue",
+        "purple",
+        "pink",
+        "green",
+        "green",
+        "purple",
+        "pink",
+        "blue",
+        "pink",
+        "pink",
+        "purple"
       ],
       "default": "tcc"
     },

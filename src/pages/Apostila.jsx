@@ -12,6 +12,7 @@ import ReactQuill from 'react-quill';
 import 'react-quill/dist/quill.snow.css';
 import ParticipationCelebration from '@/components/shared/ParticipationCelebration';
 import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
 import { toast } from 'sonner';
 import ApostilaPrintModal from '@/components/apostila/ApostilaPrintModal';
 import ChapterRewriteModal from '@/components/apostila/ChapterRewriteModal';
@@ -186,6 +187,7 @@ export default function Apostila() {
   const [openChapter, setOpenChapter] = useState(() => (targetModuleNumber ? DEFAULT_CHAPTERS[targetModuleNumber - 1]?.id ?? null : null));
   const [openLesson, setOpenLesson] = useState(null);
   const [editingLesson, setEditingLesson] = useState(null);
+  const [editTitle, setEditTitle] = useState('');
   const [editContent, setEditContent] = useState('');
   const [printLesson, setPrintLesson] = useState(null);
   const [rewriteOpen, setRewriteOpen] = useState(false);
@@ -568,7 +570,7 @@ export default function Apostila() {
   };
 
   const saveMutation = useMutation({
-    mutationFn: async ({ chapterId, lessonId, content }) => {
+    mutationFn: async ({ chapterId, lessonId, title, content }) => {
       const chapterIndex = DEFAULT_CHAPTERS.findIndex((chapter) => chapter.id === chapterId);
       const chapter = DEFAULT_CHAPTERS[chapterIndex];
       const lessonIndex = chapter?.lessons.findIndex((lesson) => lesson.id === lessonId) ?? -1;
@@ -586,7 +588,8 @@ export default function Apostila() {
         chapter_id: chapterId,
         chapter_title: chapter?.title || '',
         lesson_id: lessonId,
-        title: defaultLesson?.title || 'Aula da apostila',
+        title: title?.trim() || existingLesson?.title || defaultLesson?.title || 'Aula da apostila',
+        lesson_title: title?.trim() || existingLesson?.lesson_title || existingLesson?.title || defaultLesson?.title || 'Aula da apostila',
         ...storedContent,
         order: (chapterIndex * 100) + (lessonIndex + 1),
       };
@@ -596,6 +599,7 @@ export default function Apostila() {
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['apostila-lessons', APOSTILA_BOOK_ID] });
       setEditingLesson(null);
+      setEditTitle('');
       toast.success('Conteúdo salvo com sucesso!');
     },
     onError: (error) => {
@@ -603,13 +607,14 @@ export default function Apostila() {
     },
   });
 
-  const handleEditLesson = (chapterId, lessonId, content) => {
+  const handleEditLesson = (chapterId, lessonId, content, title) => {
     setEditingLesson(`${chapterId}__${lessonId}`);
+    setEditTitle(title || '');
     setEditContent(getLessonHtml(content || ''));
   };
 
   const handleSaveLesson = (chapterId, lessonId) => {
-    saveMutation.mutate({ chapterId, lessonId, content: editContent });
+    saveMutation.mutate({ chapterId, lessonId, title: editTitle, content: editContent });
   };
 
   const handleRewriteSave = ({ chapterId, lessonId, content }) => {
@@ -730,6 +735,7 @@ export default function Apostila() {
                           <div className="px-5 pb-5 bg-secondary/10">
                             {isEditing ? (
                               <div className="space-y-3">
+                                <Input aria-label="Título da aula" placeholder="Título da aula" value={editTitle} onChange={(event) => setEditTitle(event.target.value)} />
                                 <div className="rounded-2xl border border-emerald-500/20 bg-slate-950/70 p-3 shadow-inner">
                                   <div className="mb-3 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
                                     <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 px-3 py-1 font-semibold text-emerald-300"><Edit2 size={12} /> Edição do conteúdo da apostila</span>
@@ -740,7 +746,7 @@ export default function Apostila() {
                                 </div>
                                 <div className="text-xs font-medium text-right text-muted-foreground">{editContent.replace(/<[^>]*>/g, '').length} caracteres de texto</div>
                                 <div className="flex gap-2">
-                                  <Button size="sm" onClick={() => handleSaveLesson(chapter.id, lesson.id)} disabled={saveMutation.isPending}><Save size={13} /> {saveMutation.isPending ? 'Salvando...' : 'Salvar'}</Button>
+                                  <Button size="sm" onClick={() => handleSaveLesson(chapter.id, lesson.id)} disabled={saveMutation.isPending || !editTitle.trim()}><Save size={13} /> {saveMutation.isPending ? 'Salvando...' : 'Salvar'}</Button>
                                   <Button size="sm" variant="outline" onClick={() => setEditingLesson(null)}><X size={13} /> Cancelar</Button>
                                 </div>
                               </div>
@@ -766,7 +772,7 @@ export default function Apostila() {
                                 </div>
                                 <div className="flex gap-2 flex-wrap items-center">
                                   <Button size="sm" variant="outline" onClick={() => setPrintLesson({ lesson, chapterTitle: chapter.title })} className="gap-1.5"><FileText size={13} /> Baixar PDF</Button>
-                                  {isAdmin && <Button size="sm" variant="outline" onClick={() => handleEditLesson(chapter.id, lesson.id, lesson.content)}><Edit2 size={13} /> Editar conteúdo</Button>}
+                                  {isAdmin && <Button size="sm" variant="outline" onClick={() => handleEditLesson(chapter.id, lesson.id, lesson.content, lesson.title)}><Edit2 size={13} /> Editar conteúdo</Button>}
                                   {!isAdmin && (isRead ? <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-xl"><CheckCircle size={13} /> Leitura concluída!</span> : <button disabled={!!savingReadKey || loadingReadProgress || !!readProgressError} onClick={() => markRead(chapter.id, lesson.id)} className="apostila-mark-read-button inline-flex items-center gap-1.5 text-xs font-bold text-primary bg-primary/10 border border-primary/20 px-3 py-1.5 rounded-xl hover:bg-primary/20 transition-all active:scale-95 disabled:opacity-50"><BookMarked size={13} /> {savingReadKey === key ? 'Salvando...' : 'Marcar como lida'}</button>)}
                                   {!isAdmin && !isDiplomaMode && <NextStepLink to="/ofensivas" icon={Flame} tone="orange" size="sm" title="Usar o conhecimento na Ofensiva" />}
                                 </div>

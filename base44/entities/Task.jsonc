@@ -24,13 +24,27 @@
         "tcc",
         "psicanalise",
         "sexologia",
-        "aconselhamento-familiar"
+        "aconselhamento-familiar",
+        "cuidados-idosos",
+        "consultoria-teologica",
+        "preparatorio-noivos-namorados",
+        "criacao-educacao-filhos",
+        "relacionamento-casais",
+        "sexualidade-conjugal",
+        "novos-relacionamentos"
       ],
       "enumColors": [
         "blue",
         "purple",
         "pink",
-        "green"
+        "green",
+        "green",
+        "purple",
+        "pink",
+        "blue",
+        "pink",
+        "pink",
+        "purple"
       ],
       "default": "tcc",
       "description": "Curso ao qual a tarefa pertence"
@@ -43,7 +57,7 @@
     "max_grade": {
       "type": "number",
       "default": 10,
-      "description": "Maximum grade for this task"
+      "description": "Maximum grade"
     },
     "quiz_questions": {
       "type": "array",
