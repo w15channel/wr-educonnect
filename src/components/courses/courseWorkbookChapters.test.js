@@ -117,7 +117,8 @@ describe('apostila de Psicanálise', () => {
     expect(family).toHaveLength(10);
     expect(family[0].subtitle).toBe('Fundamentos do Aconselhamento');
     expect(family[0].lessons[0].title).toBe('Aula 1 — Conceitos e fundamentos do aconselhamento');
-    expect(family[0].lessons[0].content).toBe('');
+    expect(family[0].lessons[0].content.split('\n')).toHaveLength(7);
+    expect(family[0].lessons[0].fallbackOnEmptyContent).toBe(true);
     expect(sexuality[0].lessons[0].content).toBe('A sexualidade envolve dimensões biológicas, psicológicas, relacionais, culturais e sociais ao longo da vida.');
     expect(family[0].lessons[0]).not.toHaveProperty('previousDefaultContent');
     expect(sexuality[0].lessons[0]).not.toHaveProperty('previousDefaultContent');
@@ -132,14 +133,14 @@ describe('apostila de Psicanálise', () => {
       expect(chapters).toHaveLength(10);
       expect(chapters.flatMap((chapter) => chapter.lessons)).toHaveLength(50);
       expect(chapters.every((chapter) => chapter.lessons.length === 5)).toBe(true);
-      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content === '')).toBe(true);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content.split('\n').length === 7 && lesson.fallbackOnEmptyContent)).toBe(true);
     }
     for (const course of educationalCourses) {
       const chapters = courseWorkbookChapters(course);
       expect(chapters).toHaveLength(5);
       expect(chapters.flatMap((chapter) => chapter.lessons)).toHaveLength(25);
       expect(chapters.every((chapter) => chapter.lessons.length === 5)).toBe(true);
-      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content === '')).toBe(true);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content.split('\n').length === 7 && lesson.fallbackOnEmptyContent)).toBe(true);
     }
   });
 
@@ -174,7 +175,7 @@ describe('apostila de Psicanálise', () => {
     ]);
     for (const chapters of [elderly, theology]) {
       expect(chapters.flatMap((chapter) => chapter.lessons)).toHaveLength(50);
-      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content === '')).toBe(true);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content.split('\n').length === 7 && lesson.fallbackOnEmptyContent)).toBe(true);
       expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => !/^Aula [1-5]$/.test(lesson.title))).toBe(true);
     }
     expect(elderly[0].lessons.map((lesson) => lesson.title)).toEqual([

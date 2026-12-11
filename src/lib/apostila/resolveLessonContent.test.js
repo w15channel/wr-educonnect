@@ -35,6 +35,13 @@ describe('resolução de conteúdo salvo na apostila', () => {
     customContents.forEach((content) => expect(resolveLessonContent(lesson, { content })).toBe(content));
   });
 
+  it('usa o texto inicial quando o registro do curso novo está vazio e preserva edições feitas', () => {
+    const familyLesson = courseWorkbookChapters('aconselhamento-familiar')[0].lessons[0];
+    expect(resolveLessonContent(familyLesson, { content: '' })).toBe(familyLesson.content);
+    expect(resolveLessonContent(familyLesson, { content: '   ' })).toBe(familyLesson.content);
+    expect(resolveLessonContent(familyLesson, { content: 'Texto editado pela equipe.' })).toBe('Texto editado pela equipe.');
+  });
+
   it('não altera a precedência de conteúdo salvo de outros cursos ou da apostila TC', () => {
     const familyLesson = courseWorkbookChapters('aconselhamento-familiar')[0].lessons[0];
     const tccLesson = { content: 'Conteúdo padrão TC' };

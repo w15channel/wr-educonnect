@@ -5,6 +5,7 @@ import elderlyCareCurriculum from '@/components/courses/elderlyCareCurriculum';
 import theologicalConsultingCurriculum from '@/components/courses/theologicalConsultingCurriculum';
 import educationalCurricula from '@/components/courses/educationalCurricula';
 import { PORTAL_COURSES } from '@/components/courses/portalCourses';
+import createLessonStarterContent from '@/components/courses/lessonStarterContent';
 
 const curricula = {
   ...educationalCurricula,
@@ -48,10 +49,13 @@ export default function courseWorkbookChapters(course) {
       const previousDefaultContent = course === 'psicanalise'
         ? legacyPsychoanalysisCurriculum[index]?.[1]?.[lessonIndex]?.[1]
         : undefined;
+      const starterContent = createLessonStarterContent(course, subtitle, title);
+      const useStarterContent = !String(content || '').trim() && Boolean(starterContent);
       return {
         id: lessonIndex === 0 ? `${course}-aula${index + 1}` : `${course}-mod${index + 1}-aula${lessonIndex + 1}`,
         title: `Aula ${lessonIndex + 1} — ${title}`,
-        content,
+        content: useStarterContent ? starterContent : (content || ''),
+        ...(useStarterContent ? { fallbackOnEmptyContent: true } : {}),
         ...(previousDefaultContent ? { previousDefaultContent } : {}),
       };
     }),
