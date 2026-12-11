@@ -39,7 +39,6 @@ const QUESTION_SCHEMA = Array.from({ length: TOTAL_POINTS }, (_, index) => {
   return {
     id: `q${step}`,
     type: CHEST_STEPS.has(step) ? 'chest' : 'normal',
-    points: 1,
     ...(index === 0 ? { game: 'memory' } : index === 12 ? { game: 'colors' } : {}),
   };
 });
@@ -124,7 +123,7 @@ function Fireworks({ onDone }) {
 }
 
 // ─── Trail Node ────────────────────────────────────────────────────────────────
-function TrailNode({ question, idx, answered, locked, isChest, onPress, points, game }) {
+function TrailNode({ question, idx, answered, locked, isChest, onPress, game }) {
   const offsetX = TRAIL_X[idx] ?? 0;
 
   if (isChest) {
@@ -183,7 +182,7 @@ function Connector({ answered }) {
 }
 
 // ─── Question Modal ────────────────────────────────────────────────────────────
-function QuestionModal({ question, idx, isChest, points, answered, savedAnswer, open, onClose, onSubmit, isPending }) {
+function QuestionModal({ question, idx, isChest, answered, savedAnswer, open, onClose, onSubmit, isPending }) {
   const [answer, setAnswer] = useState('');
   useEffect(() => { if (open) setAnswer(''); }, [open]);
 
@@ -397,16 +396,17 @@ export default function Ofensivas() {
       const currentAnswers = myResponseRecord?.answers || [];
       const updatedAnswers = [...currentAnswers.filter(a => a.question_id !== questionId), { question_id: questionId, answer }];
       const newCount = updatedAnswers.length;
+      const earnedPoints = newCount >= TOTAL_POINTS ? 1 : 0;
 
       const questions = challenge?.questions || [];
 
       if (myResponseRecord) {
-        await base44.entities.DailyChallengeResponse.update(myResponseRecord.id, { date: today, answers: updatedAnswers, questions_answered: newCount, total_questions: questions.length, points_earned: 0 });
+        await base44.entities.DailyChallengeResponse.update(myResponseRecord.id, { date: today, answers: updatedAnswers, questions_answered: newCount, total_questions: questions.length, points_earned: earnedPoints });
       } else {
         await base44.entities.DailyChallengeResponse.create({
           challenge_id: challenge.id, date: today, course: userCourse,
           student_email: studentIdentifier, student_name: session?.name || session?.full_name || '',
-          answers: updatedAnswers, questions_answered: newCount, total_questions: questions.length, points_earned: 0,
+          answers: updatedAnswers, questions_answered: newCount, total_questions: questions.length, points_earned: earnedPoints,
         });
       }
 
@@ -630,7 +630,7 @@ export default function Ofensivas() {
             <div className="bg-gradient-to-br from-yellow-500/15 to-amber-500/10 border border-yellow-400/30 rounded-2xl p-5 text-center mb-4">
               <div className="text-4xl mb-2">🏆</div>
               <p className="font-black text-xl text-foreground">{justCompleted ? 'Parabéns! Ofensiva Completa! 🔥' : 'Ofensiva concluída! ✅'}</p>
-              <p className="text-sm text-muted-foreground mt-1">25 pontos de avanço na trilha · Sequência: <span className="font-bold text-orange-500">{streak} dia{streak !== 1 ? 's' : ''} 🔥</span></p>
+              <p className="text-sm text-muted-foreground mt-1">25 etapas concluídas · <span className="font-bold text-primary">+1 ponto pela ofensiva</span> · Sequência: <span className="font-bold text-orange-500">{streak} dia{streak !== 1 ? 's' : ''} 🔥</span></p>
               {bonusEarned && (
                 <div className="mt-3 bg-yellow-500/20 border border-yellow-400/40 rounded-xl px-4 py-2 inline-block">
                   <p className="font-black text-yellow-500 text-sm">{bonusEarned.emoji} Marca de sequência: {bonusEarned.label}!</p>
@@ -659,7 +659,6 @@ export default function Ofensivas() {
                     <div className={`rounded-full flex items-center justify-center border-2 text-[10px] font-bold transition-all ${s.type === 'chest' ? 'w-9 h-9 rounded-xl' : 'w-7 h-7'} ${isAnswered ? 'bg-green-500 border-green-400 text-white' : 'bg-secondary border-border text-muted-foreground'}`}>
                       {isAnswered ? '✓' : s.type === 'chest' ? '🗝️' : i + 1}
                     </div>
-                    <span className={`text-[9px] font-bold ${s.type === 'chest' ? 'text-amber-400' : 'text-muted-foreground/60'}`}>{s.points}</span>
                   </div>
                 );
               })}
@@ -690,7 +689,6 @@ export default function Ofensivas() {
                     answered={isAnswered}
                     locked={isLocked}
                     isChest={schema?.type === 'chest'}
-                    points={schema?.points ?? q.points ?? 0.1}
                     game={schema?.game}
                     onPress={() => setActiveQuestion(idx)}
                   />
@@ -705,7 +703,6 @@ export default function Ofensivas() {
             <GameModal
               gameType={QUESTION_SCHEMA[activeQuestion].game}
               idx={activeQuestion}
-              points={QUESTION_SCHEMA[activeQuestion]?.points ?? 0.1}
               answered={!!answeredMap[questions[activeQuestion]?.id]}
               open={activeQuestion !== null}
               onClose={() => setActiveQuestion(null)}
@@ -718,7 +715,6 @@ export default function Ofensivas() {
               question={questions[activeQuestion]}
               idx={activeQuestion}
               isChest={QUESTION_SCHEMA[activeQuestion]?.type === 'chest'}
-              points={QUESTION_SCHEMA[activeQuestion]?.points ?? questions[activeQuestion]?.points ?? 0.1}
               answered={!!answeredMap[questions[activeQuestion]?.id]}
               savedAnswer={answeredMap[questions[activeQuestion]?.id]}
               open={activeQuestion !== null}

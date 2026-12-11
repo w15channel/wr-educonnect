@@ -16,7 +16,7 @@ export default function PersonalOffensiveControls({ courseTitle, modules, select
         {generating ? <Loader2 size={14} className="animate-spin" /> : <Zap size={14} />}
         {generating ? 'Preparando sua ofensiva…' : completed ? 'Gerar nova ofensiva' : hasChallenge ? 'Continuar neste módulo' : 'Gerar minha ofensiva'}
       </Button>
-      <p className="mt-2 text-[11px] text-muted-foreground">25 etapas, 25 pontos e 5 baús. O progresso fica salvo até concluir; a geração não usa créditos de IA.</p>
+      <p className="mt-2 text-[11px] text-muted-foreground">25 etapas, 5 baús e 1 ponto por ofensiva concluída. O progresso fica salvo até concluir; a geração não usa créditos de IA.</p>
     </section>
   );
 }

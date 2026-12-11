@@ -87,7 +87,7 @@ export const STEP_GUIDE = {
     what: 'Cumprir 3 dias de ofensiva',
     steps: [
       'Escolha um módulo e gere sua própria Ofensiva no curso ativo.',
-      'Avance pelas 25 etapas, uma questão por vez; cada etapa vale um ponto e há cinco baús.',
+      'Avance pelas 25 etapas, uma questão por vez; há cinco baús e a ofensiva concluída concede 1 ponto.',
       'Seu progresso fica salvo até concluir a ofensiva.',
       'Depois, complete ofensivas em 3 dias diferentes, que não precisam ser seguidos.'
     ],

@@ -285,12 +285,15 @@ export function buildStudentAcademicData({
       });
     });
 
-  // Ofensivas Diárias — participações realizadas (sem pontos)
+  // Ofensivas Diárias — 1 ponto por conclusão, sem pontuar etapas isoladas.
   challengeResponses
     .filter((r) => normEmail(r.student_email) === email && ((Number(r.questions_answered) || (r.answers || []).length) > 0))
     .forEach((r) => {
       const refId = `ofensiva:${r.challenge_id}:${r.student_email}`;
       const si = findScore('forum', refId) || findScore('ofensiva', refId);
+      const totalQuestions = Number(r.total_questions) || 8;
+      const answeredQuestions = Math.max(Number(r.questions_answered) || 0, Array.isArray(r.answers) ? r.answers.length : 0);
+      const offensiveScore = answeredQuestions >= totalQuestions ? 1 : 0;
       // A ofensiva herda o módulo registrado na geração do desafio.
       const challenge = challengeById.get(r.challenge_id);
       const challengeModule =
@@ -301,7 +304,7 @@ export function buildStudentAcademicData({
         key: `forum_${refId}`,
         category: 'Ofensiva Diária',
         title: `Ofensiva Diária (${r.date || 'data'})${challengeModule ? ` — Módulo ${challengeModule}` : ''}`,
-        score: roundScore(si?.score ?? r.points_earned),
+        score: offensiveScore,
         max: 1,
         minutes: ACTIVITY_MINUTES.ofensiva,
         hours: toHours(ACTIVITY_MINUTES.ofensiva),

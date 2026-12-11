@@ -9,7 +9,7 @@ const GAME_META = {
   colors: { title: 'Combine as Cores', emoji: '🎨' },
 };
 
-export default function GameModal({ gameType, idx, points, answered, open, onClose, onComplete, isPending }) {
+export default function GameModal({ gameType, idx, answered, open, onClose, onComplete, isPending }) {
   const meta = GAME_META[gameType] || GAME_META.memory;
 
   return (

@@ -9,6 +9,7 @@
 
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
 import { ofensivaScoreNote } from '../../shared/scoreMessages.ts';
+import { completedOffensivePoints } from '../../shared/offensiveScore.ts';
 
 const MAX_RANKING_POINTS = 100;
 
@@ -49,14 +50,14 @@ Deno.serve(async (req) => {
       return Response.json({ success: true, skipped: true, reason: 'no response data' });
     }
 
-    const { student_email, challenge_id, date, course, points_earned, questions_answered } = response;
+    const { student_email, challenge_id, date, course, questions_answered } = response;
+    const pts = completedOffensivePoints(response);
 
-    if (!student_email || !challenge_id || !points_earned || points_earned <= 0) {
-      return Response.json({ success: true, skipped: true, reason: 'no points to credit' });
+    if (!student_email || !challenge_id || pts <= 0) {
+      return Response.json({ success: true, skipped: true, reason: 'no completed offensive points to credit' });
     }
 
     const challenge = await base44.asServiceRole.entities.DailyChallenge.get(challenge_id).catch(() => null);
-    const pts = roundScore(points_earned);
     const refId = `ofensiva:${challenge_id}:${student_email}`;
 
     // Busca pelo ref_id independente da categoria: itens legados foram salvos

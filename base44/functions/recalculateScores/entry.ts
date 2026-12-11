@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
+import { completedOffensivePoints } from '../../shared/offensiveScore.ts';
 import {
   lessonScoreNote,
   taskScoreNote,
@@ -23,7 +24,7 @@ import {
 //                                   + 0.2 pts  if author is 2nd place
 //                                   + 0.3 pts  if author is 1st place
 // therapist_pairing   submitted eval +10.0 pts  (per role per pairing — therapist + patient separately)
-// ofensiva            points_earned  variable   (sum of DailyChallengeResponse.points_earned per day)
+// ofensiva            1.0 pt        per completed offensive
 // ═══════════════════════════════════════════════════════════════════════════════
 
 const COURSES = ['tcc', 'psicanalise', 'sexologia'];
@@ -284,7 +285,7 @@ Deno.serve(async (req) => {
       });
       challengeResponses.forEach((r) => {
         if (courseEmails.has(r.student_email) && sameCourse(r, course) && afterCutoff(r)) {
-          addBase(r.student_email, roundScore(r.points_earned || 0));
+          addBase(r.student_email, completedOffensivePoints(r));
         }
       });
 
@@ -464,7 +465,7 @@ Deno.serve(async (req) => {
       // Ofensivas Diárias
       const courseResponses = challengeResponses.filter((r) => courseEmails.has(r.student_email) && sameCourse(r, course));
       for (const r of courseResponses) {
-        const pts = roundScore(r.points_earned || 0);
+        const pts = completedOffensivePoints(r);
         if (pts <= 0) continue;
         const refId = `ofensiva:${r.challenge_id}:${r.student_email}`;
         queueScore({ studentEmail: r.student_email, category: 'forum', refId, refTitle: `Ofensiva Diária (${r.date || 'data'})`, score: pts, maxScore: 1.0, notes: ofensivaScoreNote(refId, pts, r.questions_answered || 0) });
@@ -541,7 +542,7 @@ Deno.serve(async (req) => {
         forum_post:                   { pts: '0.1–0.4', note: 'base 0.1 + bônus: +0.1 (3º), +0.2 (2º), +0.3 (1º lugar no ranking)' },
         forum_reply_to_colleague:     { pts: '0.1–0.4', note: 'base 0.1 + mesmo bônus de classificação' },
         therapist_week_submitted:     { pts: 10,    note: 'por relato enviado (como terapeuta OU paciente)' },
-        ofensiva_diaria:              { pts: '0–1', note: 'soma dos points_earned do DailyChallengeResponse do dia' },
+        ofensiva_diaria:              { pts: 1, note: 'por ofensiva concluída, no máximo 1 ponto por ofensiva' },
         monitor_cycle_days:           CYCLE_DAYS,
       },
       createdScores,
