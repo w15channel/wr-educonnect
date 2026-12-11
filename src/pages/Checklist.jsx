@@ -18,6 +18,7 @@ import ChecklistTrail from '@/components/checklist/ChecklistTrail';
 import OwlStepGuide from '@/components/checklist/OwlStepGuide';
 import ModuleCompletionCard from '@/components/checklist/ModuleCompletionCard';
 import { buildVoiceScript, buildFinishScript } from '@/lib/checklistGuide';
+import ProfileChecklistItem from '@/components/checklist/ProfileChecklistItem';
 import {
   resolveChecklistPrefix,
   saveActiveChecklistGuide,
@@ -31,6 +32,7 @@ export default function Checklist() {
   const queryClient = useQueryClient();
   const location = useLocation();
   const prefix = resolveChecklistPrefix(location.pathname);
+  const profilePath = isDiplomaMode ? '/degree/student/profile' : `${prefix}/profile`;
   const course = session?.course || 'tcc';
   const { modules, currentModule, isLoading, error, checklistAvailableModules } = useModuleChecklist({
     course,
@@ -160,6 +162,7 @@ export default function Checklist() {
 
   return (
     <div className="app-page max-w-2xl mx-auto animate-fade-in-up space-y-5">
+      <ProfileChecklistItem session={session} profilePath={profilePath} />
       <div className="flex items-center justify-between gap-3 flex-wrap">
         <div className="flex items-center gap-3 min-w-0">
           <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center shadow-lg shrink-0">

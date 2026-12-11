@@ -46,7 +46,7 @@ export default function useProfileCompletion(session) {
   const { data: profiles = [], isLoading, isSuccess } = useQuery({
     queryKey: ['profile-completion', codeId, session?.email, session?.code],
     queryFn: () => findStudentProfiles(session),
-    enabled: !!codeId && isStudent,
+    enabled: isStudent && (!!codeId || !!session?.email || !!session?.code),
     staleTime: 60000,
     refetchOnWindowFocus: true,
     placeholderData: undefined,
@@ -63,6 +63,7 @@ export default function useProfileCompletion(session) {
     values,
     missing,
     isLoading,
+    isError: !isSuccess && !isLoading && isStudent && (!!codeId || !!session?.email || !!session?.code),
     needsCompletion: isStudent && !!codeId && isSuccess && !isLoading && !alreadyDone && missing.length > 0,
   };
 }

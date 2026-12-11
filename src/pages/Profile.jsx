@@ -45,9 +45,12 @@ export default function Profile() {
 
 
   useEffect(() => {
-    if (!session?.codeId) return;
+    if (!session?.codeId && !session?.email) return;
+    const profileFilter = session?.codeId
+      ? { code_id: session.codeId }
+      : { student_email: String(session.email).trim().toLowerCase() };
 
-    base44.entities.StudentProfile.filter({ code_id: session.codeId }, '-created_date', 1)
+    base44.entities.StudentProfile.filter(profileFilter, '-created_date', 1)
       .then(profiles => {
         if (profiles.length > 0) {
           const p = profiles[0];
@@ -93,7 +96,10 @@ export default function Profile() {
           student_email: email,
         });
       }
-      const existing = await base44.entities.StudentProfile.filter({ code_id: session?.codeId }, '-created_date', 1);
+      const profileFilter = session?.codeId
+        ? { code_id: session.codeId }
+        : { student_email: String(session?.email || '').trim().toLowerCase() };
+      const existing = await base44.entities.StudentProfile.filter(profileFilter, '-created_date', 1);
       const profileData = {
         code_id: session?.codeId,
         student_email: session?.email || '',
@@ -114,6 +120,7 @@ export default function Profile() {
         await base44.entities.StudentProfile.create(profileData);
       }
       await invalidateStudentIdentity(queryClient);
+      await queryClient.invalidateQueries({ queryKey: ['profile-completion'] });
       toast.success('Perfil atualizado!');
       if (studyMode !== (session?.study_mode || 'diploma')) {
         window.location.assign(studyMode === 'interativa' ? '/student/dashboard' : '/degree/student/dashboard');
