@@ -1,12 +1,16 @@
 import familyCurriculum from '@/components/courses/familyCurriculum';
 import psychoanalysisCurriculum, { legacyPsychoanalysisCurriculum } from '@/components/courses/psychoanalysisCurriculum';
 import sexualityCurriculum from '@/components/courses/sexualityCurriculum';
+import elderlyCareCurriculum from '@/components/courses/elderlyCareCurriculum';
+import theologicalConsultingCurriculum from '@/components/courses/theologicalConsultingCurriculum';
 import { PORTAL_COURSES } from '@/components/courses/portalCourses';
 
 const curricula = {
   'aconselhamento-familiar': familyCurriculum,
   psicanalise: psychoanalysisCurriculum,
   sexologia: sexualityCurriculum,
+  'cuidados-idosos': elderlyCareCurriculum,
+  'consultoria-teologica': theologicalConsultingCurriculum,
 };
 
 function emptyCourseWorkbook(course) {

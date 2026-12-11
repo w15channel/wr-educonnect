@@ -129,4 +129,39 @@ describe('apostila de Psicanálise', () => {
       expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content === '')).toBe(true);
     }
   });
+
+  it('cadastra as grades recuperadas de Cuidados com Idosos e Consultoria Teológica', () => {
+    const elderly = courseWorkbookChapters('cuidados-idosos');
+    const theology = courseWorkbookChapters('consultoria-teologica');
+    expect(elderly.map((chapter) => chapter.subtitle)).toEqual([
+      'Fundamentos do Envelhecimento Humano', 'A Profissão de Cuidador de Idosos', 'Cuidados Básicos de Higiene e Conforto',
+      'Alimentação e Nutrição da Pessoa Idosa', 'Mobilidade e Cuidados Físicos', 'Saúde e Acompanhamento do Idoso',
+      'Saúde Mental e Cognição', 'Cuidados Especiais e Dependência', 'Família, Ambiente e Proteção', 'Prática Profissional do Cuidador',
+    ]);
+    expect(theology.map((chapter) => chapter.subtitle)).toEqual([
+      'Fundamentos da Teologia', 'Bíblia e Interpretação Bíblica', 'História das Tradições Cristãs',
+      'Doutrinas e Pensamento Teológico', 'Ética e Filosofia da Religião', 'Religião e Sociedade',
+      'Aconselhamento e Orientação Teológica', 'Comunicação e Ensino Teológico',
+      'Consultoria Teológica na Prática', 'Exercício Profissional e Desenvolvimento da Consultoria',
+    ]);
+    for (const chapters of [elderly, theology]) {
+      expect(chapters.flatMap((chapter) => chapter.lessons)).toHaveLength(50);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content === '')).toBe(true);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => !/^Aula [1-5]$/.test(lesson.title))).toBe(true);
+    }
+    expect(elderly[0].lessons.map((lesson) => lesson.title)).toEqual([
+      'Aula 1 — Conceitos e características do envelhecimento',
+      'Aula 2 — Alterações físicas e fisiológicas na terceira idade',
+      'Aula 3 — Alterações cognitivas e emocionais relacionadas à idade',
+      'Aula 4 — Aspectos sociais e familiares do envelhecimento',
+      'Aula 5 — Direitos, dignidade e valorização da pessoa idosa',
+    ]);
+    expect(theology[9].lessons.map((lesson) => lesson.title)).toEqual([
+      'Aula 1 — Organização dos serviços de consultoria teológica',
+      'Aula 2 — Atendimento individual e orientação institucional',
+      'Aula 3 — Ética, confidencialidade e responsabilidade profissional',
+      'Aula 4 — Elaboração de projetos e materiais de orientação',
+      'Aula 5 — Avaliação de casos e planejamento de atuação profissional',
+    ]);
+  });
 });

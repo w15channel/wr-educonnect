@@ -31,6 +31,9 @@ export default function CoursePreview() {
           <p className="mt-6 flex items-center gap-2 text-sm font-semibold text-course"><Clock3 size={16} /> Em breve estará disponível</p>
           <h1 className="mt-4 max-w-3xl text-3xl font-semibold leading-tight sm:text-4xl">{course.qualification}</h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-portal-muted">{course.description}</p>
+          {course.curriculumLabel && <p className="mt-3 text-sm font-semibold text-course">Grade: {course.curriculumLabel}</p>}
+          {course.curriculumNote && <p className="mt-1 text-xs leading-relaxed text-portal-muted">{course.curriculumNote}</p>}
+          {course.disclaimer && <aside className="mt-5 max-w-3xl rounded-xl border border-course/30 bg-portal-background/70 p-4 text-sm leading-relaxed text-portal-text" aria-label="Limites da formação"><span className="font-semibold text-course">Importante: </span>{course.disclaimer}</aside>}
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-portal-muted">Estamos preparando esta formação. Você poderá voltar pelo lobby com o mesmo cadastro e código de acesso, sem uma nova matrícula quando o curso for liberado.</p>
         </section>
         <section aria-labelledby="course-resources"><h2 id="course-resources" className="text-lg font-semibold">A mesma dinâmica, um novo tema</h2><p className="mt-2 text-sm text-portal-muted">Recursos previstos para a abertura do curso. As atividades ainda não estão disponíveis.</p>
