@@ -111,23 +111,51 @@ describe('apostila de Psicanálise', () => {
     expect(new Set(bodyParagraphs).size).toBe(bodyParagraphs.length);
   });
 
-  it('não altera os conteúdos nem adiciona descrições antigas aos outros cursos', () => {
+  it('usa a grade atualizada de aconselhamento e preserva os demais cursos', () => {
     const family = courseWorkbookChapters('aconselhamento-familiar');
     const sexuality = courseWorkbookChapters('sexologia');
-    expect(family[0].lessons[0].content).toBe('O aconselhamento é uma prática de escuta e orientação que reconhece a dignidade, a autonomia e o contexto de cada pessoa.');
+    expect(family).toHaveLength(10);
+    expect(family[0].subtitle).toBe('Fundamentos do Aconselhamento');
+    expect(family[0].lessons[0].title).toBe('Aula 1 — Conceitos e fundamentos do aconselhamento');
+    expect(family[0].lessons[0].content).toBe('');
     expect(sexuality[0].lessons[0].content).toBe('A sexualidade envolve dimensões biológicas, psicológicas, relacionais, culturais e sociais ao longo da vida.');
     expect(family[0].lessons[0]).not.toHaveProperty('previousDefaultContent');
     expect(sexuality[0].lessons[0]).not.toHaveProperty('previousDefaultContent');
     expect(courseWorkbookChapters('curso-inexistente')).toEqual([]);
   });
 
-  it('prepara dez módulos vazios e cinquenta aulas editáveis para os novos cursos', () => {
-    for (const course of ['cuidados-idosos', 'consultoria-teologica', 'preparatorio-noivos-namorados', 'criacao-educacao-filhos', 'relacionamento-casais', 'sexualidade-conjugal', 'novos-relacionamentos']) {
+  it('respeita a estrutura de cada grade e mantém os textos prontos para alimentação posterior', () => {
+    const professionalCourses = ['aconselhamento-familiar', 'cuidados-idosos', 'consultoria-teologica'];
+    const educationalCourses = ['preparatorio-noivos-namorados', 'criacao-educacao-filhos', 'relacionamento-casais', 'sexualidade-conjugal', 'novos-relacionamentos'];
+    for (const course of professionalCourses) {
       const chapters = courseWorkbookChapters(course);
       expect(chapters).toHaveLength(10);
+      expect(chapters.flatMap((chapter) => chapter.lessons)).toHaveLength(50);
       expect(chapters.every((chapter) => chapter.lessons.length === 5)).toBe(true);
       expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content === '')).toBe(true);
     }
+    for (const course of educationalCourses) {
+      const chapters = courseWorkbookChapters(course);
+      expect(chapters).toHaveLength(5);
+      expect(chapters.flatMap((chapter) => chapter.lessons)).toHaveLength(25);
+      expect(chapters.every((chapter) => chapter.lessons.length === 5)).toBe(true);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content === '')).toBe(true);
+    }
+  });
+
+  it('cadastra os cinco currículos educacionais com seus títulos oficiais de módulo', () => {
+    const expected = {
+      'preparatorio-noivos-namorados': ['O Início de uma História a Dois', 'Conhecendo um ao Outro em Profundidade', 'Sexualidade, Saúde e Transparência no Casamento', 'Finanças, Autonomia e Responsabilidades', 'Preparando a Construção de uma Vida em Comum'],
+      'criacao-educacao-filhos': ['Compreendendo a Infância e o Desenvolvimento', 'Educação, Limites e Disciplina', 'Inteligência Emocional e Comportamento', 'Família, Sociedade e Formação de Valores', 'Preparando as Próximas Gerações'],
+      'relacionamento-casais': ['A Dinâmica do Relacionamento', 'Comunicação e Conexão', 'Conflitos e Desafios Conjugais', 'Intimidade e Vida Compartilhada', 'Construindo um Relacionamento Duradouro'],
+      'sexualidade-conjugal': ['Sexualidade, Identidade e Intimidade', 'Diferenças, Preferências e Compatibilidade Sexual', 'Vícios, Compulsões e Comportamentos de Risco', 'Dificuldades e Desafios da Vida Sexual', 'Construindo uma Intimidade Saudável'],
+      'novos-relacionamentos': ['Três Caminhos, Um Novo Começo', 'Autoconfiança, Autoestima e Valorização Pessoal', 'Proteção Emocional e Reconhecimento de Manipulações', 'A Arte de Criar Vínculos e Influenciar Positivamente', 'Escolhas Conscientes e Construção de Novas Histórias'],
+    };
+    Object.entries(expected).forEach(([course, moduleTitles]) => {
+      const chapters = courseWorkbookChapters(course);
+      expect(chapters.map((chapter) => chapter.subtitle)).toEqual(moduleTitles);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.title.startsWith('Aula '))).toBe(true);
+    });
   });
 
   it('cadastra as grades recuperadas de Cuidados com Idosos e Consultoria Teológica', () => {

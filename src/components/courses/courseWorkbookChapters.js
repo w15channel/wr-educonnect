@@ -3,9 +3,11 @@ import psychoanalysisCurriculum, { legacyPsychoanalysisCurriculum } from '@/comp
 import sexualityCurriculum from '@/components/courses/sexualityCurriculum';
 import elderlyCareCurriculum from '@/components/courses/elderlyCareCurriculum';
 import theologicalConsultingCurriculum from '@/components/courses/theologicalConsultingCurriculum';
+import educationalCurricula from '@/components/courses/educationalCurricula';
 import { PORTAL_COURSES } from '@/components/courses/portalCourses';
 
 const curricula = {
+  ...educationalCurricula,
   'aconselhamento-familiar': familyCurriculum,
   psicanalise: psychoanalysisCurriculum,
   sexologia: sexualityCurriculum,

@@ -35,7 +35,7 @@ describe('apresentação da tela de aulas por curso', () => {
   it('outros cursos e curso desconhecido não recebem títulos de TC', () => {
     const family = lessonCoursePresentation('aconselhamento-familiar');
     const sex = lessonCoursePresentation('sexologia');
-    expect(family.heading).toBe('Aulas de Aconselhamento Familiar');
+    expect(family.heading).toBe('Aulas de Formação Profissional em Aconselhamento');
     expect(sex.heading).toBe('Aulas de Sexologia');
     expect(courseModuleLabel('sexologia', sex.chapters, 0)).toBe('Fundamentos da sexualidade integrativa');
     const unknown = lessonCoursePresentation('desconhecido');
