@@ -498,5 +498,10 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[2].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('novos-relacionamentos', 'Proteção Emocional e Reconhecimento de Manipulações', 'Vulnerabilidade emocional e pessoas que se aproveitam dela'),
     );
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[3].lessons[0].content).toMatch(/^COMUNICAÇÃO, LINGUAGEM CORPORAL E APRESENTAÇÃO PESSOAL/);
+    expect(chapters[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'A Arte de Criar Vínculos e Influenciar Positivamente', 'Comunicação, linguagem corporal e apresentação pessoal'),
+    );
   });
 });
