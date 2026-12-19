@@ -445,6 +445,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[3].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('relacionamento-casais', 'Intimidade e Vida Compartilhada', 'Afetividade e intimidade no relacionamento'),
     );
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[4].lessons[0].content).toMatch(/^AMOR, COMPROMISSO E MATURIDADE/);
+    expect(chapters[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('relacionamento-casais', 'Construindo um Relacionamento Duradouro', 'Amor, compromisso e maturidade'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
