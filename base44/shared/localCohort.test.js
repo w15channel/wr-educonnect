@@ -3,11 +3,11 @@ import { LESSON_KNOWLEDGE } from '../functions/createDailyChallenge/lessonKnowle
 import { buildCohortQuestions } from '../functions/createDailyChallenge/lunaCohortGenerator.ts';
 
 describe('Ofensiva por código, sem IA externa', () => {
-  it('gera oito questões completas para cada aula do banco', () => {
+  it('gera vinte e cinco questões completas para cada aula do banco', () => {
     for (const module of LESSON_KNOWLEDGE) {
       for (const lesson of module.lessons) {
         const questions = buildCohortQuestions(lesson, '2026-10-19', 'tcc');
-        expect(questions).toHaveLength(8);
+        expect(questions).toHaveLength(25);
         questions.forEach((question, index) => {
           expect(question.id).toBe(`q${index + 1}`);
           expect(question.text.length).toBeGreaterThan(20);
