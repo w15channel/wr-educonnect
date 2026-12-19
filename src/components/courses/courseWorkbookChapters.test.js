@@ -452,9 +452,17 @@ describe('apostila de Psicanálise', () => {
     );
   });
 
+  it('preenche os módulos publicados de sexualidade-conjugal e mantém o starter como previousDefaultContent', () => {
+    const chapters = courseWorkbookChapters('sexualidade-conjugal');
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[0].lessons[0].content).toMatch(/^FUNDAMENTOS DA SEXUALIDADE HUMANA E CONJUGAL/);
+    expect(chapters[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Sexualidade, Identidade e Intimidade', 'Fundamentos da sexualidade humana e conjugal'),
+    );
+  });
+
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
     const cases = [
-      ['sexualidade-conjugal', 'Sexualidade, Identidade e Intimidade', 'Fundamentos da sexualidade humana e conjugal'],
       ['novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'],
     ];
     for (const [course, moduleName, lessonName] of cases) {
