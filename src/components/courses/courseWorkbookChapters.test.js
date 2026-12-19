@@ -503,5 +503,10 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[3].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('novos-relacionamentos', 'A Arte de Criar Vínculos e Influenciar Positivamente', 'Comunicação, linguagem corporal e apresentação pessoal'),
     );
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[4].lessons[0].content).toMatch(/^IDENTIFICANDO COMPATIBILIDADE, VALORES E OBJETIVOS DE VIDA/);
+    expect(chapters[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'Escolhas Conscientes e Construção de Novas Histórias', 'Identificando compatibilidade, valores e objetivos de vida'),
+    );
   });
 });
