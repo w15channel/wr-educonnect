@@ -9,8 +9,8 @@ const validParagraph = Array.from({ length: 62 }, (_, index) => `palavra${index 
 beforeEach(() => {
   mocks.invokeLunaAI.mockReset();
   mocks.invokeLunaAI.mockImplementation(async ({ response_json_schema }) => {
-    const topicProperties = response_json_schema.properties.topics.items.properties;
-    if (topicProperties.focus) {
+    const schemaProperties = response_json_schema?.properties || {};
+    if (schemaProperties.topics) {
       return {
         topics: Array.from({ length: 6 }, (_, index) => ({
           title: `Tema ${index + 1}`,
