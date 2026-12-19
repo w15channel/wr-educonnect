@@ -435,6 +435,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[1].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('relacionamento-casais', 'Comunicação e Conexão', 'A importância da comunicação no casal'),
     );
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[2].lessons[0].content).toMatch(/^PRINCIPAIS CAUSAS DOS CONFLITOS CONJUGAIS/);
+    expect(chapters[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('relacionamento-casais', 'Conflitos e Desafios Conjugais', 'Principais causas dos conflitos conjugais'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
