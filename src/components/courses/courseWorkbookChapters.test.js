@@ -474,6 +474,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[3].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('sexualidade-conjugal', 'Dificuldades e Desafios da Vida Sexual', 'Redução do desejo e suas possíveis causas'),
     );
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[4].lessons[0].content).toMatch(/^CONFIANÇA, SEGURANÇA E RECIPROCIDADE NA VIDA SEXUAL/);
+    expect(chapters[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Construindo uma Intimidade Saudável', 'Confiança, segurança e reciprocidade na vida sexual'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
