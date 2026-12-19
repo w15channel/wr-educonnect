@@ -481,17 +481,32 @@ describe('apostila de Psicanálise', () => {
     );
   });
 
-  it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
-    const cases = [
-      ['novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'],
-    ];
-    for (const [course, moduleName, lessonName] of cases) {
-      const chapters = courseWorkbookChapters(course);
-      // Conteúdo ainda em produção: starter real de 7 linhas no conteúdo.
-      expect(chapters[0].lessons[0].content).toBe(
-        createLessonStarterContent(course, moduleName, lessonName),
-      );
-      expect(chapters[0].lessons[0].content.split('\n')).toHaveLength(7);
-    }
+  it('preenche os módulos publicados de novos-relacionamentos e mantém o starter como previousDefaultContent', () => {
+    const chapters = courseWorkbookChapters('novos-relacionamentos');
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[0].lessons[0].content).toMatch(/^SOLTEIROS: AUTOCONHECIMENTO, EXPECTATIVAS E PREPARAÇÃO PARA NOVAS EXPERIÊNCIAS AFETIVAS/);
+    expect(chapters[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'),
+    );
+    // Módulo 2 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[1].lessons[0].content).toMatch(/^DESENVOLVENDO AUTOCONFIANÇA INDEPENDENTEMENTE DA APARÊNCIA FÍSICA/);
+    expect(chapters[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'Autoconfiança, Autoestima e Valorização Pessoal', 'Desenvolvendo autoconfiança independentemente da aparência física'),
+    );
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[2].lessons[0].content).toMatch(/^VULNERABILIDADE EMOCIONAL E PESSOAS QUE SE APROVEITAM DELA/);
+    expect(chapters[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'Proteção Emocional e Reconhecimento de Manipulações', 'Vulnerabilidade emocional e pessoas que se aproveitam dela'),
+    );
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[3].lessons[0].content).toMatch(/^COMUNICAÇÃO, LINGUAGEM CORPORAL E APRESENTAÇÃO PESSOAL/);
+    expect(chapters[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'A Arte de Criar Vínculos e Influenciar Positivamente', 'Comunicação, linguagem corporal e apresentação pessoal'),
+    );
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[4].lessons[0].content).toMatch(/^IDENTIFICANDO COMPATIBILIDADE, VALORES E OBJETIVOS DE VIDA/);
+    expect(chapters[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'Escolhas Conscientes e Construção de Novas Histórias', 'Identificando compatibilidade, valores e objetivos de vida'),
+    );
   });
 });
