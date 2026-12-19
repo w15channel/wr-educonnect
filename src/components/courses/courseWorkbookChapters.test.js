@@ -394,12 +394,17 @@ describe('apostila de Psicanálise', () => {
     );
   });
 
-  it('preenche o módulo 1 de criacao-educacao-filhos e mantém o starter como previousDefaultContent', () => {
+  it('preenche os módulos publicados de criacao-educacao-filhos e mantém o starter como previousDefaultContent', () => {
     const chapters = courseWorkbookChapters('criacao-educacao-filhos');
     // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
     expect(chapters[0].lessons[0].content).toMatch(/^AS ETAPAS DO DESENVOLVIMENTO INFANTIL/);
     expect(chapters[0].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('criacao-educacao-filhos', 'Compreendendo a Infância e o Desenvolvimento', 'As etapas do desenvolvimento infantil'),
+    );
+    // Módulo 2 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[1].lessons[0].content).toMatch(/^EDUCAÇÃO FAMILIAR E RESPONSABILIDADE DOS PAIS/);
+    expect(chapters[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Educação, Limites e Disciplina', 'Educação familiar e responsabilidade dos pais'),
     );
   });
 
