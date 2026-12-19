@@ -406,6 +406,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[1].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('criacao-educacao-filhos', 'Educação, Limites e Disciplina', 'Educação familiar e responsabilidade dos pais'),
     );
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[2].lessons[0].content).toMatch(/^COMPREENDENDO AS EMOÇÕES INFANTIS/);
+    expect(chapters[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Inteligência Emocional e Comportamento', 'Compreendendo as emoções infantis'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
