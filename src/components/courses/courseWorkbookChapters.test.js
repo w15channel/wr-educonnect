@@ -416,6 +416,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[3].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('criacao-educacao-filhos', 'Família, Sociedade e Formação de Valores', 'A influência dos pais na formação dos filhos'),
     );
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[4].lessons[0].content).toMatch(/^EDUCAÇÃO PARA A AUTONOMIA E INDEPENDÊNCIA/);
+    expect(chapters[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Preparando as Próximas Gerações', 'Educação para a autonomia e independência'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
