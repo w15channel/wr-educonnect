@@ -423,9 +423,17 @@ describe('apostila de Psicanálise', () => {
     );
   });
 
+  it('preenche os módulos publicados de relacionamento-casais e mantém o starter como previousDefaultContent', () => {
+    const chapters = courseWorkbookChapters('relacionamento-casais');
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[0].lessons[0].content).toMatch(/^A CONSTRUÇÃO DA IDENTIDADE CONJUGAL/);
+    expect(chapters[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('relacionamento-casais', 'A Dinâmica do Relacionamento', 'A construção da identidade conjugal'),
+    );
+  });
+
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
     const cases = [
-      ['relacionamento-casais', 'A Dinâmica do Relacionamento', 'A construção da identidade conjugal'],
       ['sexualidade-conjugal', 'Sexualidade, Identidade e Intimidade', 'Fundamentos da sexualidade humana e conjugal'],
       ['novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'],
     ];
