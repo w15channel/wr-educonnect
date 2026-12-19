@@ -5,7 +5,7 @@ import { base44 } from '@/api/base44Client';
 import { adminApi } from '@/lib/adminApi';
 import {
   ClipboardList, CheckCircle, Plus, Pencil, Trash2, Play, Send, GraduationCap, FileText, ChevronDown, ChevronUp,
-  Trophy, Eye, EyeOff, Award, Sparkles
+  Trophy, Eye, EyeOff, Award, Sparkles, RefreshCw
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -208,6 +208,22 @@ export default function Tasks({ mode = 'tasks' }) {
     },
   });
 
+  // Cria apenas as tarefas que faltam nos módulos de cada curso, sem duplicar as existentes.
+  const syncTasksMutation = useMutation({
+    mutationFn: () => base44.functions.invoke('syncCourseTasks', { admin_email: user?.email || '' }),
+    onSuccess: (res) => {
+      const data = res?.data || res || {};
+      queryClient.invalidateQueries({ queryKey: ['tasks'] });
+      toast.success(data.message || 'Tarefas sincronizadas.');
+      const details = (data.courses || [])
+        .filter((item) => item.created > 0)
+        .map((item) => `${item.courseLabel}: +${item.created}`)
+        .join(' · ');
+      if (details) toast.info(details);
+    },
+    onError: (error) => toast.error(error?.message || 'Não foi possível sincronizar as tarefas.'),
+  });
+
   const { moduleUnlocked } = useApostilaModuleUnlocks(userCourse, user);
   const isTaskLocked = (task) => !isTeacher && task.module_number && !moduleUnlocked[Number(task.module_number) - 1];
 
@@ -312,6 +328,18 @@ export default function Tasks({ mode = 'tasks' }) {
                 className="gap-2 h-10 sm:h-9 text-sm shrink-0 border-violet-500/40 text-violet-400 hover:bg-violet-500/10 hover:text-violet-300"
               >
                 <Sparkles size={14} /> Gerar com IA
+              </Button>
+            )}
+            {mode !== 'tests' && (
+              <Button
+                variant="outline"
+                onClick={() => syncTasksMutation.mutate()}
+                disabled={syncTasksMutation.isLoading}
+                title="Verifica todos os cursos e cria somente as tarefas que faltam nos módulos da apostila"
+                className="gap-2 h-10 sm:h-9 text-sm shrink-0"
+              >
+                <RefreshCw size={14} className={syncTasksMutation.isLoading ? 'animate-spin' : ''} />
+                {syncTasksMutation.isLoading ? 'Sincronizando...' : 'Criar tarefas ausentes'}
               </Button>
             )}
           <Dialog open={showForm} onOpenChange={v => { setShowForm(v); if (!v) { setEditingTask(null); setForm(EMPTY_FORM); } }}>
