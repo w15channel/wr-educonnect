@@ -440,6 +440,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[2].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('relacionamento-casais', 'Conflitos e Desafios Conjugais', 'Principais causas dos conflitos conjugais'),
     );
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[3].lessons[0].content).toMatch(/^AFETIVIDADE E INTIMIDADE NO RELACIONAMENTO/);
+    expect(chapters[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('relacionamento-casais', 'Intimidade e Vida Compartilhada', 'Afetividade e intimidade no relacionamento'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
