@@ -423,10 +423,66 @@ describe('apostila de Psicanálise', () => {
     );
   });
 
+  it('preenche os módulos publicados de relacionamento-casais e mantém o starter como previousDefaultContent', () => {
+    const chapters = courseWorkbookChapters('relacionamento-casais');
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[0].lessons[0].content).toMatch(/^A CONSTRUÇÃO DA IDENTIDADE CONJUGAL/);
+    expect(chapters[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('relacionamento-casais', 'A Dinâmica do Relacionamento', 'A construção da identidade conjugal'),
+    );
+    // Módulo 2 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[1].lessons[0].content).toMatch(/^A IMPORTÂNCIA DA COMUNICAÇÃO NO CASAL/);
+    expect(chapters[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('relacionamento-casais', 'Comunicação e Conexão', 'A importância da comunicação no casal'),
+    );
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[2].lessons[0].content).toMatch(/^PRINCIPAIS CAUSAS DOS CONFLITOS CONJUGAIS/);
+    expect(chapters[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('relacionamento-casais', 'Conflitos e Desafios Conjugais', 'Principais causas dos conflitos conjugais'),
+    );
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[3].lessons[0].content).toMatch(/^AFETIVIDADE E INTIMIDADE NO RELACIONAMENTO/);
+    expect(chapters[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('relacionamento-casais', 'Intimidade e Vida Compartilhada', 'Afetividade e intimidade no relacionamento'),
+    );
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[4].lessons[0].content).toMatch(/^AMOR, COMPROMISSO E MATURIDADE/);
+    expect(chapters[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('relacionamento-casais', 'Construindo um Relacionamento Duradouro', 'Amor, compromisso e maturidade'),
+    );
+  });
+
+  it('preenche os módulos publicados de sexualidade-conjugal e mantém o starter como previousDefaultContent', () => {
+    const chapters = courseWorkbookChapters('sexualidade-conjugal');
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[0].lessons[0].content).toMatch(/^FUNDAMENTOS DA SEXUALIDADE HUMANA E CONJUGAL/);
+    expect(chapters[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Sexualidade, Identidade e Intimidade', 'Fundamentos da sexualidade humana e conjugal'),
+    );
+    // Módulo 2 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[1].lessons[0].content).toMatch(/^DIFERENÇAS INDIVIDUAIS NO DESEJO E NA SATISFAÇÃO SEXUAL/);
+    expect(chapters[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Diferenças, Preferências e Compatibilidade Sexual', 'Diferenças individuais no desejo e na satisfação sexual'),
+    );
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[2].lessons[0].content).toMatch(/^COMPREENENDO COMPORTAMENTOS SEXUAIS COMPULSIVOS E SUAS CONSEQUÊNCIAS/);
+    expect(chapters[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Vícios, Compulsões e Comportamentos de Risco', 'Compreendendo comportamentos sexuais compulsivos e suas consequências'),
+    );
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[3].lessons[0].content).toMatch(/^REDUÇÃO DO DESEJO E SUAS POSSÍVEIS CAUSAS/);
+    expect(chapters[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Dificuldades e Desafios da Vida Sexual', 'Redução do desejo e suas possíveis causas'),
+    );
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[4].lessons[0].content).toMatch(/^CONFIANÇA, SEGURANÇA E RECIPROCIDADE NA VIDA SEXUAL/);
+    expect(chapters[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Construindo uma Intimidade Saudável', 'Confiança, segurança e reciprocidade na vida sexual'),
+    );
+  });
+
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
     const cases = [
-      ['relacionamento-casais', 'A Dinâmica do Relacionamento', 'A construção da identidade conjugal'],
-      ['sexualidade-conjugal', 'Sexualidade, Identidade e Intimidade', 'Fundamentos da sexualidade humana e conjugal'],
       ['novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'],
     ];
     for (const [course, moduleName, lessonName] of cases) {
