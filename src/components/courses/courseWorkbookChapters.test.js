@@ -488,5 +488,10 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[0].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'),
     );
+    // Módulo 2 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[1].lessons[0].content).toMatch(/^DESENVOLVENDO AUTOCONFIANÇA INDEPENDENTEMENTE DA APARÊNCIA FÍSICA/);
+    expect(chapters[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'Autoconfiança, Autoestima e Valorização Pessoal', 'Desenvolvendo autoconfiança independentemente da aparência física'),
+    );
   });
 });
