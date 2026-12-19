@@ -459,6 +459,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[0].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('sexualidade-conjugal', 'Sexualidade, Identidade e Intimidade', 'Fundamentos da sexualidade humana e conjugal'),
     );
+    // Módulo 2 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[1].lessons[0].content).toMatch(/^DIFERENÇAS INDIVIDUAIS NO DESEJO E NA SATISFAÇÃO SEXUAL/);
+    expect(chapters[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Diferenças, Preferências e Compatibilidade Sexual', 'Diferenças individuais no desejo e na satisfação sexual'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
