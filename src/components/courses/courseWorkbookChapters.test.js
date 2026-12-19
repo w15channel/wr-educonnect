@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { parseLesson } from '@/lib/apostilaStructure';
 import courseWorkbookChapters from './courseWorkbookChapters.js';
+import createLessonStarterContent from './lessonStarterContent.js';
 import psychoanalysisCurriculum, { legacyPsychoanalysisCurriculum } from './psychoanalysisCurriculum.js';
+import { legacySexualityCurriculum } from './sexualityCurriculum.js';
 
 // Os títulos e a posição de cada aula determinam os IDs de progresso já existentes.
 const expectedModules = [
@@ -117,11 +119,86 @@ describe('apostila de Psicanálise', () => {
     expect(family).toHaveLength(10);
     expect(family[0].subtitle).toBe('Fundamentos do Aconselhamento');
     expect(family[0].lessons[0].title).toBe('Aula 1 — Conceitos e fundamentos do aconselhamento');
-    expect(family[0].lessons[0].content.split('\n')).toHaveLength(7);
+    // Módulo 1 publicado traz o texto completo; os demais mantêm o provisório.
+    expect(family[0].lessons[0].content).toMatch(/^CONCEITOS E FUNDAMENTOS DO ACONSELHAMENTO/);
+    expect(family[0].lessons[0].content).toContain('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano');
+    expect(family[0].lessons[0].content.split('\n').length).toBeGreaterThan(7);
     expect(family[0].lessons[0].fallbackOnEmptyContent).toBe(true);
-    expect(sexuality[0].lessons[0].content).toBe('A sexualidade envolve dimensões biológicas, psicológicas, relacionais, culturais e sociais ao longo da vida.');
-    expect(family[0].lessons[0]).not.toHaveProperty('previousDefaultContent');
-    expect(sexuality[0].lessons[0]).not.toHaveProperty('previousDefaultContent');
+    // Os trechos originais identificam registros antigos que salvaram apenas a
+    // descrição provisória e não devem esconder a apostila completa.
+    expect(sexuality[0].lessons[0].previousDefaultContent).toBe('A sexualidade envolve dimensões biológicas, psicológicas, relacionais, culturais e sociais ao longo da vida.');
+    // Os módulos publicados trazem o texto completo; os ainda não publicados
+    // mantêm o trecho provisório até a escrita correspondente.
+    // Todos os módulos publicados trazem o texto completo; o trecho provisório
+    // só aparece como referência histórica em previousDefaultContent.
+    [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].forEach((moduleIndex) => {
+      sexuality[moduleIndex].lessons.forEach((lesson, lessonIndex) => {
+        expect(lesson.fallbackOnEmptyContent, `sexologia m${moduleIndex + 1} a${lessonIndex + 1}`).toBe(true);
+        expect(lesson.content, `sexologia m${moduleIndex + 1} a${lessonIndex + 1}`).toContain('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano');
+        expect(lesson.content.split('\n').length).toBeGreaterThan(7);
+        expect(lesson.content).not.toBe(lesson.previousDefaultContent);
+      });
+    });
+    expect(sexuality[0].lessons[0].content).toMatch(/^SEXUALIDADE HUMANA E INTEGRALIDADE/);
+    expect(sexuality[1].lessons[0].content).toMatch(/^SEXUALIDADE EM PERSPECTIVA HISTÓRICA/);
+    expect(sexuality[1].lessons[0].previousDefaultContent).toBe('As formas de compreender e regular a sexualidade mudam entre épocas, sociedades e tradições.');
+    expect(sexuality[2].lessons[0].content).toMatch(/^TRADIÇÕES RELIGIOSAS CLÁSSICAS/);
+    expect(sexuality[2].lessons[0].previousDefaultContent).toBe('Diferentes tradições religiosas apresentam leituras históricas variadas sobre corpo, sexualidade e relações.');
+    expect(sexuality[3].lessons[0].content).toMatch(/^ANATOMIA REPRODUTIVA FEMININA/);
+    expect(sexuality[3].lessons[0].previousDefaultContent).toBe('O estudo introdutório apresenta estruturas da anatomia reprodutiva feminina e reconhece variações corporais.');
+    expect(sexuality[4].lessons[0].content).toMatch(/^ORIENTAÇÃO SEXUAL: CONCEITOS CIENTÍFICOS/);
+    expect(sexuality[4].lessons[0].previousDefaultContent).toBe('Orientação sexual diz respeito a padrões de atração e não é, por si, uma doença.');
+    expect(sexuality[5].lessons[0].content).toMatch(/^DESENVOLVIMENTO INFANTIL E CORPO/);
+    expect(sexuality[5].lessons[0].previousDefaultContent).toBe('A educação infantil sobre corpo e limites deve ser adequada à idade e promover segurança e respeito.');
+    expect(sexuality[6].lessons[0].content).toMatch(/^JUVENTUDE E CONSTRUÇÃO DE VÍNCULOS/);
+    expect(sexuality[6].lessons[0].previousDefaultContent).toBe('A juventude pode envolver descobertas e decisões relacionais que exigem informação, autonomia e respeito.');
+    expect(sexuality[7].lessons[0].content).toMatch(/^CONCEITOS E DIFERENCIAÇÕES/);
+    expect(sexuality[7].lessons[0].previousDefaultContent).toBe('Interesses sexuais atípicos não equivalem automaticamente a um transtorno; a avaliação depende de critérios clínicos e éticos.');
+    expect(sexuality[8].lessons[0].content).toMatch(/^ANATOMIA DO ASSOALHO PÉLVICO/);
+    expect(sexuality[8].lessons[0].previousDefaultContent).toBe('O assoalho pélvico participa de funções urinárias, intestinais e sexuais em diferentes corpos.');
+    expect(sexuality[9].lessons[0].content).toMatch(/^PLANEJAMENTO DE AULAS EM SEXUALIDADE/);
+    expect(sexuality[9].lessons[0].previousDefaultContent).toBe('O planejamento define objetivos, público, linguagem apropriada e fontes confiáveis.');
+    expect(family[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Fundamentos do Aconselhamento', 'Conceitos e fundamentos do aconselhamento'),
+    );
+    expect(family[0].lessons[0].content).not.toBe(family[0].lessons[0].previousDefaultContent);
+    expect(family[1].lessons[0].content).toMatch(/^ESTRUTURA E ORGANIZAÇÃO FAMILIAR/);
+    expect(family[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Família e Relações Humanas', 'Estrutura e organização familiar'),
+    );
+    expect(family[2].lessons[0].content).toMatch(/^FUNDAMENTOS DA ORIENTAÇÃO FAMILIAR/);
+    expect(family[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Aconselhamento Familiar', 'Fundamentos da orientação familiar'),
+    );
+    expect(family[3].lessons[0].content).toMatch(/^ETAPAS DO DESENVOLVIMENTO INFANTIL/);
+    expect(family[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Infância, Adolescência e Desenvolvimento', 'Etapas do desenvolvimento infantil'),
+    );
+    expect(family[4].lessons[0].content).toMatch(/^FUNDAMENTOS DO ESTATUTO DA CRIANÇA E DO ADOLESCENTE/);
+    expect(family[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Direitos da Criança e do Adolescente', 'Fundamentos do Estatuto da Criança e do Adolescente (ECA)'),
+    );
+    expect(family[5].lessons[0].content).toMatch(/^ORIGEM, NATUREZA E FINALIDADE DO CONSELHO TUTELAR/);
+    expect(family[5].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Conselho Tutelar: Estrutura e Atribuições', 'Origem, natureza e finalidade do Conselho Tutelar'),
+    );
+    expect(family[6].lessons[0].content).toMatch(/^IDENTIFICAÇÃO DE SINAIS DE NEGLIGÊNCIA E ABANDONO/);
+    expect(family[6].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Identificação e Atendimento de Situações de Violação de Direitos', 'Identificação de sinais de negligência e abandono'),
+    );
+    expect(family[7].lessons[0].content).toMatch(/^SISTEMA DE GARANTIA DOS DIREITOS/);
+    expect(family[7].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Rede de Proteção e Políticas Públicas', 'Sistema de Garantia dos Direitos da Criança e do Adolescente'),
+    );
+    expect(family[8].lessons[0].content).toMatch(/^TÉCNICAS DE ESCUTA E ACOLHIMENTO/);
+    expect(family[8].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Mediação, Comunicação e Acolhimento', 'Técnicas de escuta e acolhimento familiar'),
+    );
+    expect(family[9].lessons[0].content).toMatch(/^ORGANIZAÇÃO DO ATENDIMENTO/);
+    expect(family[9].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('aconselhamento-familiar', 'Prática Profissional e Estudos de Caso', 'Organização do atendimento e acompanhamento familiar'),
+    );
+    // Aconselhamento familiar: os 10 módulos estão publicados.
     expect(courseWorkbookChapters('curso-inexistente')).toEqual([]);
   });
 
@@ -133,14 +210,34 @@ describe('apostila de Psicanálise', () => {
       expect(chapters).toHaveLength(10);
       expect(chapters.flatMap((chapter) => chapter.lessons)).toHaveLength(50);
       expect(chapters.every((chapter) => chapter.lessons.length === 5)).toBe(true);
-      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content.split('\n').length === 7 && lesson.fallbackOnEmptyContent)).toBe(true);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.fallbackOnEmptyContent)).toBe(true);
+      // Aulas ainda não publicadas mantêm o texto provisório (7 linhas); as
+      // publicadas de aconselhamento-familiar (módulo 1) trazem o texto completo.
+      const unpublished = chapters.flatMap((chapter) => chapter.lessons).filter((lesson) => !lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'));
+      if (course === 'aconselhamento-familiar') {
+        expect(chapters[0].lessons.every((lesson) => lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'))).toBe(true);
+        expect(chapters[1].lessons.every((lesson) => lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'))).toBe(true);
+        expect(chapters[2].lessons.every((lesson) => lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'))).toBe(true);
+        expect(chapters[3].lessons.every((lesson) => lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'))).toBe(true);
+        expect(chapters[4].lessons.every((lesson) => lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'))).toBe(true);
+        expect(chapters[5].lessons.every((lesson) => lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'))).toBe(true);
+        expect(chapters[6].lessons.every((lesson) => lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'))).toBe(true);
+        expect(chapters[7].lessons.every((lesson) => lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'))).toBe(true);
+        expect(unpublished.every((lesson) => lesson.content.split('\n').length === 7)).toBe(true);
+      } else {
+        expect(unpublished.every((lesson) => lesson.content.split('\n').length === 7)).toBe(true);
+      }
     }
     for (const course of educationalCourses) {
       const chapters = courseWorkbookChapters(course);
       expect(chapters).toHaveLength(5);
       expect(chapters.flatMap((chapter) => chapter.lessons)).toHaveLength(25);
       expect(chapters.every((chapter) => chapter.lessons.length === 5)).toBe(true);
-      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content.split('\n').length === 7 && lesson.fallbackOnEmptyContent)).toBe(true);
+      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.fallbackOnEmptyContent)).toBe(true);
+      // Aulas ainda não publicadas mantêm o texto provisório (7 linhas); as
+      // publicadas (módulo 1 de preparatorio-noivos-namorados) trazem o texto completo.
+      const unpublished = chapters.flatMap((chapter) => chapter.lessons).filter((lesson) => !lesson.content.includes('Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano'));
+      expect(unpublished.every((lesson) => lesson.content.split('\n').length === 7)).toBe(true);
     }
   });
 
@@ -175,8 +272,11 @@ describe('apostila de Psicanálise', () => {
     ]);
     for (const chapters of [elderly, theology]) {
       expect(chapters.flatMap((chapter) => chapter.lessons)).toHaveLength(50);
-      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => lesson.content.split('\n').length === 7 && lesson.fallbackOnEmptyContent)).toBe(true);
-      expect(chapters.flatMap((chapter) => chapter.lessons).every((lesson) => !/^Aula [1-5]$/.test(lesson.title))).toBe(true);
+      const lessons = chapters.flatMap((chapter) => chapter.lessons);
+      expect(lessons.every((lesson) => lesson.fallbackOnEmptyContent)).toBe(true);
+      expect(lessons.filter((lesson) => !lesson.content.includes('Prof. William')).every((lesson) => lesson.content.split('\n').length === 7)).toBe(true);
+      expect(lessons.filter((lesson) => lesson.content.includes('Prof. William')).every((lesson) => lesson.content.split('\n').length > 7)).toBe(true);
+      expect(lessons.every((lesson) => !/^Aula [1-5]$/.test(lesson.title))).toBe(true);
     }
     expect(elderly[0].lessons.map((lesson) => lesson.title)).toEqual([
       'Aula 1 — Conceitos e características do envelhecimento',
@@ -185,6 +285,47 @@ describe('apostila de Psicanálise', () => {
       'Aula 4 — Aspectos sociais e familiares do envelhecimento',
       'Aula 5 — Direitos, dignidade e valorização da pessoa idosa',
     ]);
+    // Módulo 1 de cuidados-idosos publicado: texto completo e preservação do provisório.
+    expect(elderly[0].lessons[0].content).toMatch(/^CONCEITOS E CARACTERÍSTICAS DO ENVELHECIMENTO/);
+    expect(elderly[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'Fundamentos do Envelhecimento Humano', 'Conceitos e características do envelhecimento'),
+    );
+    expect(elderly[1].lessons[0].content).toMatch(/^ATRIBUIÇÕES E RESPONSABILIDADES/);
+    expect(elderly[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'A Profissão de Cuidador de Idosos', 'Atribuições e responsabilidades do cuidador'),
+    );
+    expect(elderly[2].lessons[0].content).toMatch(/^HIGIENE PESSOAL E CUIDADOS CORPORAIS/);
+    expect(elderly[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'Cuidados Básicos de Higiene e Conforto', 'Higiene pessoal e cuidados corporais'),
+    );
+    expect(elderly[3].lessons[0].content).toMatch(/^NECESSIDADES NUTRICIONAIS/);
+    expect(elderly[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'Alimentação e Nutrição da Pessoa Idosa', 'Necessidades nutricionais durante o envelhecimento'),
+    );
+    expect(elderly[4].lessons[0].content).toMatch(/^MOBILIDADE E LIMITAÇÕES FÍSICAS/);
+    expect(elderly[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'Mobilidade e Cuidados Físicos', 'Mobilidade e limitações físicas na terceira idade'),
+    );
+    expect(elderly[5].lessons[0].content).toMatch(/^PRINCIPAIS ALTERAÇÕES DE SAÚDE/);
+    expect(elderly[5].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'Saúde e Acompanhamento do Idoso', 'Principais alterações de saúde na terceira idade'),
+    );
+    expect(elderly[6].lessons[0].content).toMatch(/^SAÚDE EMOCIONAL E QUALIDADE DE VIDA/);
+    expect(elderly[6].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'Saúde Mental e Cognição', 'Saúde emocional e qualidade de vida na terceira idade'),
+    );
+    expect(elderly[7].lessons[0].content).toMatch(/^CUIDADOS COM IDOSOS COM LIMITAÇÕES FUNCIONAIS/);
+    expect(elderly[7].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'Cuidados Especiais e Dependência', 'Cuidados com idosos com limitações funcionais'),
+    );
+    expect(elderly[8].lessons[0].content).toMatch(/^RELAÇÃO ENTRE CUIDADOR, PESSOA IDOSA E FAMÍLIA/);
+    expect(elderly[8].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'Família, Ambiente e Proteção', 'Relação entre cuidador, pessoa idosa e família'),
+    );
+    expect(elderly[9].lessons[0].content).toMatch(/^ORGANIZAÇÃO DA ROTINA DE CUIDADOS/);
+    expect(elderly[9].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('cuidados-idosos', 'Prática Profissional do Cuidador', 'Organização da rotina de cuidados'),
+    );
     expect(theology[9].lessons.map((lesson) => lesson.title)).toEqual([
       'Aula 1 — Organização dos serviços de consultoria teológica',
       'Aula 2 — Atendimento individual e orientação institucional',
@@ -192,5 +333,109 @@ describe('apostila de Psicanálise', () => {
       'Aula 4 — Elaboração de projetos e materiais de orientação',
       'Aula 5 — Avaliação de casos e planejamento de atuação profissional',
     ]);
+  });
+
+  it('tem apostila de teologia publicada (módulos 1-10)', () => {
+    const theological = courseWorkbookChapters('consultoria-teologica');
+    expect(theological[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('consultoria-teologica', 'Fundamentos da Teologia', 'Conceito, origem e desenvolvimento da Teologia'),
+    );
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[0].lessons[0].content).toMatch(/^CONCEITO, ORIGEM E DESENVOLVIMENTO DA TEOLOGIA/);
+    // Módulo 2 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[1].lessons[0].content).toMatch(/^FORMAÇÃO HISTÓRICA E ORGANIZAÇÃO DA BÍBLIA/);
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[2].lessons[0].content).toMatch(/^ORIGEM E EXPANSÃO DO CRISTIANISMO/);
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[3].lessons[0].content).toMatch(/^DOUTRINA DE DEUS E ATRIBUTOS DIVINOS/);
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[4].lessons[0].content).toMatch(/^FUNDAMENTOS DA ÉTICA RELIGIOSA/);
+    // Módulo 6 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[5].lessons[0].content).toMatch(/^SOCIOLOGIA DA RELIGIÃO/);
+    // Módulo 7 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[6].lessons[0].content).toMatch(/^FUNDAMENTOS DO ACONSELHAMENTO PASTORAL/);
+    // Módulo 8 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[7].lessons[0].content).toMatch(/^FUNDAMENTOS DA COMUNICAÇÃO RELIGIOSA/);
+    // Módulo 9 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[8].lessons[0].content).toMatch(/^IDENTIFICAÇÃO DAS NECESSIDADES DO PÚBLICO ATENDIDO/);
+    // Módulo 10 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(theological[9].lessons[0].content).toMatch(/^ORGANIZAÇÃO DOS SERVIÇOS DE CONSULTORIA TEOLÓGICA/);
+    expect(theological[9].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('consultoria-teologica', 'Exercício Profissional e Desenvolvimento da Consultoria', 'Organização dos serviços de consultoria teológica'),
+    );
+  });
+
+  it('preenche os módulos publicados de preparatorio-noivos-namorados e mantém o starter como previousDefaultContent', () => {
+    const chapters = courseWorkbookChapters('preparatorio-noivos-namorados');
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[0].lessons[0].content).toMatch(/^O SIGNIFICADO DE CONSTRUIR UMA VIDA A DOIS/);
+    expect(chapters[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('preparatorio-noivos-namorados', 'O Início de uma História a Dois', 'O significado de construir uma vida a dois'),
+    );
+    // Módulo 2 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[1].lessons[0].content).toMatch(/^PERSONALIDADES, VALORES E PRINCÍPIOS INDIVIDUAIS/);
+    expect(chapters[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('preparatorio-noivos-namorados', 'Conhecendo um ao Outro em Profundidade', 'Personalidades, valores e princípios individuais'),
+    );
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[2].lessons[0].content).toMatch(/^SEXUALIDADE, DESEJOS, EXPECTATIVAS E COMPATIBILIDADE CONJUGAL/);
+    expect(chapters[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('preparatorio-noivos-namorados', 'Sexualidade, Saúde e Transparência no Casamento', 'Sexualidade, desejos, expectativas e compatibilidade conjugal'),
+    );
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[3].lessons[0].content).toMatch(/^EDUCAÇÃO FINANCEIRA E ORGANIZAÇÃO DO ORÇAMENTO FAMILIAR/);
+    expect(chapters[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('preparatorio-noivos-namorados', 'Finanças, Autonomia e Responsabilidades', 'Educação financeira e organização do orçamento familiar'),
+    );
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[4].lessons[0].content).toMatch(/^O CASAMENTO COMO COMPROMISSO E CONSTRUÇÃO COTIDIANA/);
+    expect(chapters[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('preparatorio-noivos-namorados', 'Preparando a Construção de uma Vida em Comum', 'O casamento como compromisso e construção cotidiana'),
+    );
+  });
+
+  it('preenche os módulos publicados de criacao-educacao-filhos e mantém o starter como previousDefaultContent', () => {
+    const chapters = courseWorkbookChapters('criacao-educacao-filhos');
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[0].lessons[0].content).toMatch(/^AS ETAPAS DO DESENVOLVIMENTO INFANTIL/);
+    expect(chapters[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Compreendendo a Infância e o Desenvolvimento', 'As etapas do desenvolvimento infantil'),
+    );
+    // Módulo 2 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[1].lessons[0].content).toMatch(/^EDUCAÇÃO FAMILIAR E RESPONSABILIDADE DOS PAIS/);
+    expect(chapters[1].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Educação, Limites e Disciplina', 'Educação familiar e responsabilidade dos pais'),
+    );
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[2].lessons[0].content).toMatch(/^COMPREENDENDO AS EMOÇÕES INFANTIS/);
+    expect(chapters[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Inteligência Emocional e Comportamento', 'Compreendendo as emoções infantis'),
+    );
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[3].lessons[0].content).toMatch(/^A INFLUÊNCIA DOS PAIS NA FORMAÇÃO DOS FILHOS/);
+    expect(chapters[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Família, Sociedade e Formação de Valores', 'A influência dos pais na formação dos filhos'),
+    );
+    // Módulo 5 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[4].lessons[0].content).toMatch(/^EDUCAÇÃO PARA A AUTONOMIA E INDEPENDÊNCIA/);
+    expect(chapters[4].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Preparando as Próximas Gerações', 'Educação para a autonomia e independência'),
+    );
+  });
+
+  it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
+    const cases = [
+      ['relacionamento-casais', 'A Dinâmica do Relacionamento', 'A construção da identidade conjugal'],
+      ['sexualidade-conjugal', 'Sexualidade, Identidade e Intimidade', 'Fundamentos da sexualidade humana e conjugal'],
+      ['novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'],
+    ];
+    for (const [course, moduleName, lessonName] of cases) {
+      const chapters = courseWorkbookChapters(course);
+      // Conteúdo ainda em produção: starter real de 7 linhas no conteúdo.
+      expect(chapters[0].lessons[0].content).toBe(
+        createLessonStarterContent(course, moduleName, lessonName),
+      );
+      expect(chapters[0].lessons[0].content.split('\n')).toHaveLength(7);
+    }
   });
 });

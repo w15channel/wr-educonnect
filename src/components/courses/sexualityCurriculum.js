@@ -1,4 +1,4 @@
-const sexualityCurriculum = [
+export const legacySexualityCurriculum = [
   ['Fundamentos da sexualidade integrativa', [
     ['Sexualidade humana e integralidade', 'A sexualidade envolve dimensões biológicas, psicológicas, relacionais, culturais e sociais ao longo da vida.'],
     ['Saúde sexual e direitos', 'Saúde sexual envolve bem-estar, informação, respeito, consentimento e acesso a cuidados apropriados.'],
@@ -70,4 +70,29 @@ const sexualityCurriculum = [
     ['Avaliação e atualização profissional', 'A revisão das atividades e a atualização em evidências favorecem uma educação responsável.'],
   ]],
 ];
+import mod1 from '../../lib/apostila/sexologia/mod1.js';
+import mod2 from '../../lib/apostila/sexologia/mod2.js';
+import mod3 from '../../lib/apostila/sexologia/mod3.js';
+import mod4 from '../../lib/apostila/sexologia/mod4.js';
+import mod5 from '../../lib/apostila/sexologia/mod5.js';
+import mod6 from '../../lib/apostila/sexologia/mod6.js';
+import mod7 from '../../lib/apostila/sexologia/mod7.js';
+import mod8 from '../../lib/apostila/sexologia/mod8.js';
+import mod9 from '../../lib/apostila/sexologia/mod9.js';
+import mod10 from '../../lib/apostila/sexologia/mod10.js';
+
+// Os trechos originais identificam registros antigos que salvaram apenas a
+// descrição provisória; eles não devem esconder a apostila completa.
+const workbookContents = [mod1, mod2, mod3, mod4, mod5, mod6, mod7, mod8, mod9, mod10];
+
+const sexualityCurriculum = legacySexualityCurriculum.map(([subtitle, lessons], moduleIndex) => [
+  subtitle,
+  lessons.map(([title, excerpt], lessonIndex) => {
+    const content = workbookContents[moduleIndex]?.[lessonIndex];
+    // Módulos ainda em desenvolvimento mantêm o trecho provisório até a
+    // publicação do texto completo correspondente em lib/apostila/sexologia.
+    return [title, String(content || '').trim() ? content : excerpt];
+  }),
+]);
+
 export default sexualityCurriculum;

@@ -1,4 +1,16 @@
-const elderlyCareCurriculum = [
+import mod1 from '@/lib/apostila/idosos/mod1';
+import mod2 from '@/lib/apostila/idosos/mod2';
+import mod3 from '@/lib/apostila/idosos/mod3';
+import mod4 from '@/lib/apostila/idosos/mod4';
+import mod5 from '@/lib/apostila/idosos/mod5';
+import mod6 from '@/lib/apostila/idosos/mod6';
+import mod7 from '@/lib/apostila/idosos/mod7';
+import mod8 from '@/lib/apostila/idosos/mod8';
+import mod9 from '@/lib/apostila/idosos/mod9';
+import mod10 from '@/lib/apostila/idosos/mod10';
+
+// Grade legada (títulos) — o conteúdo completo das aulas vem da apostila.
+const legacyElderlyCareCurriculum = [
   ['Fundamentos do Envelhecimento Humano', [
     ['Conceitos e características do envelhecimento', ''],
     ['Alterações físicas e fisiológicas na terceira idade', ''],
@@ -70,5 +82,12 @@ const elderlyCareCurriculum = [
     ['Mercado de trabalho e desenvolvimento da carreira', ''],
   ]],
 ];
+
+const workbookContents = [mod1, mod2, mod3, mod4, mod5, mod6, mod7, mod8, mod9, mod10];
+
+const elderlyCareCurriculum = legacyElderlyCareCurriculum.map(([subtitle, lessons], moduleIndex) => [
+  subtitle,
+  lessons.map(([title], lessonIndex) => [title, workbookContents[moduleIndex]?.[lessonIndex] || '']),
+]);
 
 export default elderlyCareCurriculum;

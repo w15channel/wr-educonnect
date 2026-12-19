@@ -1,6 +1,6 @@
 import familyCurriculum from '@/components/courses/familyCurriculum';
 import psychoanalysisCurriculum, { legacyPsychoanalysisCurriculum } from '@/components/courses/psychoanalysisCurriculum';
-import sexualityCurriculum from '@/components/courses/sexualityCurriculum';
+import sexualityCurriculum, { legacySexualityCurriculum } from '@/components/courses/sexualityCurriculum';
 import elderlyCareCurriculum from '@/components/courses/elderlyCareCurriculum';
 import theologicalConsultingCurriculum from '@/components/courses/theologicalConsultingCurriculum';
 import educationalCurricula from '@/components/courses/educationalCurricula';
@@ -46,16 +46,26 @@ export default function courseWorkbookChapters(course) {
     colorLight: 'text-course',
     bgLight: 'bg-course/10',
     lessons: lessons.map(([title, content], lessonIndex) => {
+      const starterContent = createLessonStarterContent(course, subtitle, title);
+      const filled = Boolean(String(content || '').trim());
+      const useStarterContent = !filled && Boolean(starterContent);
+      // Um registro salvo vazio não deve esconder a apostila nova; para a
+      // Psicanálise vale o comportamento testado: a edição vazia é preservada.
+      const fallbackOnEmptyContent = course !== 'psicanalise' && (useStarterContent || filled);
+      // Registros antigos que salvaram apenas o texto provisório não devem
+      // esconder a apostila completa publicada depois.
       const previousDefaultContent = course === 'psicanalise'
         ? legacyPsychoanalysisCurriculum[index]?.[1]?.[lessonIndex]?.[1]
-        : undefined;
-      const starterContent = createLessonStarterContent(course, subtitle, title);
-      const useStarterContent = !String(content || '').trim() && Boolean(starterContent);
+        : course === 'sexologia'
+          ? legacySexualityCurriculum[index]?.[1]?.[lessonIndex]?.[1]
+          : filled && starterContent
+            ? starterContent
+            : undefined;
       return {
         id: lessonIndex === 0 ? `${course}-aula${index + 1}` : `${course}-mod${index + 1}-aula${lessonIndex + 1}`,
         title: `Aula ${lessonIndex + 1} — ${title}`,
         content: useStarterContent ? starterContent : (content || ''),
-        ...(useStarterContent ? { fallbackOnEmptyContent: true } : {}),
+        ...(fallbackOnEmptyContent ? { fallbackOnEmptyContent: true } : {}),
         ...(previousDefaultContent ? { previousDefaultContent } : {}),
       };
     }),

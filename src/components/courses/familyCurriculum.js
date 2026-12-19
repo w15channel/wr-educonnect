@@ -1,4 +1,19 @@
-const familyCurriculum = [
+// Currículo de Aconselhamento Familiar. Os títulos e aulas são a fonte de
+// verdade do curso; os textos completos vivem em src/lib/apostila/familia/
+// e são preenchidos módulo a módulo. Enquanto um módulo não é publicado, o
+// conteúdo provisório (lessonStarterContent) segue em uso.
+import mod1 from '@/lib/apostila/familia/mod1';
+import mod2 from '@/lib/apostila/familia/mod2';
+import mod3 from '@/lib/apostila/familia/mod3';
+import mod4 from '@/lib/apostila/familia/mod4';
+import mod5 from '@/lib/apostila/familia/mod5';
+import mod6 from '@/lib/apostila/familia/mod6';
+import mod7 from '@/lib/apostila/familia/mod7';
+import mod8 from '@/lib/apostila/familia/mod8';
+import mod9 from '@/lib/apostila/familia/mod9';
+import mod10 from '@/lib/apostila/familia/mod10';
+
+export const legacyFamilyCurriculum = [
   ['Fundamentos do Aconselhamento', [
     ['Conceitos e fundamentos do aconselhamento', ''],
     ['O papel do conselheiro na sociedade', ''],
@@ -70,4 +85,15 @@ const familyCurriculum = [
     ['Ética, limites institucionais e desenvolvimento profissional', ''],
   ]],
 ];
+
+const workbookContents = [mod1, mod2, mod3, mod4, mod5, mod6, mod7, mod8, mod9, mod10];
+
+const familyCurriculum = legacyFamilyCurriculum.map(([subtitle, lessons], moduleIndex) => [
+  subtitle,
+  lessons.map(([title, excerpt], lessonIndex) => {
+    const content = workbookContents[moduleIndex]?.[lessonIndex];
+    return [title, String(content || '').trim() ? content : excerpt];
+  }),
+]);
+
 export default familyCurriculum;
