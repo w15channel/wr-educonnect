@@ -394,9 +394,17 @@ describe('apostila de Psicanálise', () => {
     );
   });
 
+  it('preenche o módulo 1 de criacao-educacao-filhos e mantém o starter como previousDefaultContent', () => {
+    const chapters = courseWorkbookChapters('criacao-educacao-filhos');
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[0].lessons[0].content).toMatch(/^AS ETAPAS DO DESENVOLVIMENTO INFANTIL/);
+    expect(chapters[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Compreendendo a Infância e o Desenvolvimento', 'As etapas do desenvolvimento infantil'),
+    );
+  });
+
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
     const cases = [
-      ['criacao-educacao-filhos', 'Compreendendo a Infância e o Desenvolvimento', 'As etapas do desenvolvimento infantil'],
       ['relacionamento-casais', 'A Dinâmica do Relacionamento', 'A construção da identidade conjugal'],
       ['sexualidade-conjugal', 'Sexualidade, Identidade e Intimidade', 'Fundamentos da sexualidade humana e conjugal'],
       ['novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'],
