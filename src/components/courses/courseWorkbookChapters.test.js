@@ -493,5 +493,10 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[1].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('novos-relacionamentos', 'Autoconfiança, Autoestima e Valorização Pessoal', 'Desenvolvendo autoconfiança independentemente da aparência física'),
     );
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[2].lessons[0].content).toMatch(/^VULNERABILIDADE EMOCIONAL E PESSOAS QUE SE APROVEITAM DELA/);
+    expect(chapters[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'Proteção Emocional e Reconhecimento de Manipulações', 'Vulnerabilidade emocional e pessoas que se aproveitam dela'),
+    );
   });
 });
