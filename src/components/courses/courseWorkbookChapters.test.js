@@ -464,6 +464,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[1].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('sexualidade-conjugal', 'Diferenças, Preferências e Compatibilidade Sexual', 'Diferenças individuais no desejo e na satisfação sexual'),
     );
+    // Módulo 3 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[2].lessons[0].content).toMatch(/^COMPREENENDO COMPORTAMENTOS SEXUAIS COMPULSIVOS E SUAS CONSEQUÊNCIAS/);
+    expect(chapters[2].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Vícios, Compulsões e Comportamentos de Risco', 'Compreendendo comportamentos sexuais compulsivos e suas consequências'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
