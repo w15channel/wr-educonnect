@@ -481,17 +481,12 @@ describe('apostila de Psicanálise', () => {
     );
   });
 
-  it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
-    const cases = [
-      ['novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'],
-    ];
-    for (const [course, moduleName, lessonName] of cases) {
-      const chapters = courseWorkbookChapters(course);
-      // Conteúdo ainda em produção: starter real de 7 linhas no conteúdo.
-      expect(chapters[0].lessons[0].content).toBe(
-        createLessonStarterContent(course, moduleName, lessonName),
-      );
-      expect(chapters[0].lessons[0].content.split('\n')).toHaveLength(7);
-    }
+  it('preenche os módulos publicados de novos-relacionamentos e mantém o starter como previousDefaultContent', () => {
+    const chapters = courseWorkbookChapters('novos-relacionamentos');
+    // Módulo 1 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[0].lessons[0].content).toMatch(/^SOLTEIROS: AUTOCONHECIMENTO, EXPECTATIVAS E PREPARAÇÃO PARA NOVAS EXPERIÊNCIAS AFETIVAS/);
+    expect(chapters[0].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('novos-relacionamentos', 'Três Caminhos, Um Novo Começo', 'Solteiros: autoconhecimento, expectativas e preparação para novas experiências afetivas'),
+    );
   });
 });
