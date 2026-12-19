@@ -469,6 +469,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[2].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('sexualidade-conjugal', 'Vícios, Compulsões e Comportamentos de Risco', 'Compreendendo comportamentos sexuais compulsivos e suas consequências'),
     );
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[3].lessons[0].content).toMatch(/^REDUÇÃO DO DESEJO E SUAS POSSÍVEIS CAUSAS/);
+    expect(chapters[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('sexualidade-conjugal', 'Dificuldades e Desafios da Vida Sexual', 'Redução do desejo e suas possíveis causas'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
