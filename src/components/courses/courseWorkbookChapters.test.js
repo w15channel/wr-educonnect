@@ -411,6 +411,11 @@ describe('apostila de Psicanálise', () => {
     expect(chapters[2].lessons[0].previousDefaultContent).toBe(
       createLessonStarterContent('criacao-educacao-filhos', 'Inteligência Emocional e Comportamento', 'Compreendendo as emoções infantis'),
     );
+    // Módulo 4 preenchido: título da aula 1 em maiúsculas no WR-EDU header.
+    expect(chapters[3].lessons[0].content).toMatch(/^A INFLUÊNCIA DOS PAIS NA FORMAÇÃO DOS FILHOS/);
+    expect(chapters[3].lessons[0].previousDefaultContent).toBe(
+      createLessonStarterContent('criacao-educacao-filhos', 'Família, Sociedade e Formação de Valores', 'A influência dos pais na formação dos filhos'),
+    );
   });
 
   it('tem apostilas educacionais com starter real (módulo 1 dos cursos em produção)', () => {
