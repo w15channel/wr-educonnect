@@ -3,6 +3,7 @@
 // textos completos vivem em src/lib/apostila/... e são preenchidos módulo a
 // módulo. Enquanto um módulo não é publicado, o conteúdo provisório
 // (lessonStarterContent) segue em uso.
+import TRG_MOD1 from '@/lib/apostila/trg/mod1';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -1038,7 +1039,9 @@ function toCurriculum(shape, moduleContents = []) {
 // Cada curso ganha conteúdo completo à medida que os módulos são publicados:
 //   import TRG_MOD1 from '@/lib/apostila/trg/mod1';
 //   lessonContents['terapia-trg'] = [TRG_MOD1, ...]
-const lessonContents = {};
+const lessonContents = {
+  'terapia-trg': [TRG_MOD1],
+};
 
 function buildCurricula(shape) {
   return Object.fromEntries(
