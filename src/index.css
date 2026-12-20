@@ -23,6 +23,25 @@
   --course-couples: 345 60% 72%;
   --course-conjugal-sexuality: 320 57% 72%;
   --course-restarting: 40 72% 66%;
+  --course-trg: 210 65% 68%;
+  --course-logotherapy: 285 55% 72%;
+  --course-hypnosis: 260 60% 70%;
+  --course-storytelling: 20 70% 68%;
+  --course-dbt: 190 60% 65%;
+  --course-act: 170 55% 62%;
+  --course-aba: 130 45% 62%;
+  --course-mindfulness: 150 40% 62%;
+  --course-neuroscience: 230 65% 72%;
+  --course-publicspeaking: 355 70% 70%;
+  --course-finance: 45 70% 62%;
+  --course-selfesteem: 320 65% 72%;
+  --course-emotions: 200 70% 68%;
+  --course-habits: 25 70% 65%;
+  --course-assertive: 280 60% 72%;
+  --course-study: 215 65% 70%;
+  --course-sleep: 250 55% 72%;
+  --course-leadership: 145 50% 62%;
+  --course-creativity: 300 65% 72%;
 }
 .portal-shell { --course-accent: var(--course-tcc); }
 .course-tcc { --course-accent: var(--course-tcc); }
@@ -36,6 +55,25 @@
 .course-couples { --course-accent: var(--course-couples); }
 .course-conjugal-sexuality { --course-accent: var(--course-conjugal-sexuality); }
 .course-restarting { --course-accent: var(--course-restarting); }
+.course-trg { --course-accent: var(--course-trg); }
+.course-logotherapy { --course-accent: var(--course-logotherapy); }
+.course-hypnosis { --course-accent: var(--course-hypnosis); }
+.course-storytelling { --course-accent: var(--course-storytelling); }
+.course-dbt { --course-accent: var(--course-dbt); }
+.course-act { --course-accent: var(--course-act); }
+.course-aba { --course-accent: var(--course-aba); }
+.course-mindfulness { --course-accent: var(--course-mindfulness); }
+.course-neuroscience { --course-accent: var(--course-neuroscience); }
+.course-publicspeaking { --course-accent: var(--course-publicspeaking); }
+.course-finance { --course-accent: var(--course-finance); }
+.course-selfesteem { --course-accent: var(--course-selfesteem); }
+.course-emotions { --course-accent: var(--course-emotions); }
+.course-habits { --course-accent: var(--course-habits); }
+.course-assertive { --course-accent: var(--course-assertive); }
+.course-study { --course-accent: var(--course-study); }
+.course-sleep { --course-accent: var(--course-sleep); }
+.course-leadership { --course-accent: var(--course-leadership); }
+.course-creativity { --course-accent: var(--course-creativity); }
 .course-workspace:not(.course-tcc) {
   --primary: var(--course-accent);
   --ring: var(--course-accent);
