@@ -6,9 +6,15 @@ import theologicalConsultingCurriculum from '@/components/courses/theologicalCon
 import educationalCurricula from '@/components/courses/educationalCurricula';
 import { PORTAL_COURSES } from '@/components/courses/portalCourses';
 import createLessonStarterContent from '@/components/courses/lessonStarterContent';
+import {
+  behavioralEducationalCurricula,
+  behavioralProfissionalCurricula,
+} from '@/components/courses/behavioralCurricula';
 
 const curricula = {
   ...educationalCurricula,
+  ...behavioralProfissionalCurricula,
+  ...behavioralEducationalCurricula,
   'aconselhamento-familiar': familyCurriculum,
   psicanalise: psychoanalysisCurriculum,
   sexologia: sexualityCurriculum,
