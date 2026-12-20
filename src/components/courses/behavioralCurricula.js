@@ -63,6 +63,16 @@ import ACT_MOD7 from '@/lib/apostila/act/mod7';
 import ACT_MOD8 from '@/lib/apostila/act/mod8';
 import ACT_MOD9 from '@/lib/apostila/act/mod9';
 import ACT_MOD10 from '@/lib/apostila/act/mod10';
+import ABA_MOD1 from '@/lib/apostila/aba/mod1';
+import ABA_MOD2 from '@/lib/apostila/aba/mod2';
+import ABA_MOD3 from '@/lib/apostila/aba/mod3';
+import ABA_MOD4 from '@/lib/apostila/aba/mod4';
+import ABA_MOD5 from '@/lib/apostila/aba/mod5';
+import ABA_MOD6 from '@/lib/apostila/aba/mod6';
+import ABA_MOD7 from '@/lib/apostila/aba/mod7';
+import ABA_MOD8 from '@/lib/apostila/aba/mod8';
+import ABA_MOD9 from '@/lib/apostila/aba/mod9';
+import ABA_MOD10 from '@/lib/apostila/aba/mod10';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -1105,6 +1115,7 @@ const lessonContents = {
   'contacao-terapeutica': [CONT_MOD1, CONT_MOD2, CONT_MOD3, CONT_MOD4, CONT_MOD5, CONT_MOD6, CONT_MOD7, CONT_MOD8, CONT_MOD9, CONT_MOD10],
   'terapia-dialitica': [DBT_MOD1, DBT_MOD2, DBT_MOD3, DBT_MOD4, DBT_MOD5, DBT_MOD6, DBT_MOD7, DBT_MOD8, DBT_MOD9, DBT_MOD10],
   'terapia-aceitacao-compromisso': [ACT_MOD1, ACT_MOD2, ACT_MOD3, ACT_MOD4, ACT_MOD5, ACT_MOD6, ACT_MOD7, ACT_MOD8, ACT_MOD9, ACT_MOD10],
+  'analise-comportamento-aplicada': [ABA_MOD1, ABA_MOD2, ABA_MOD3, ABA_MOD4, ABA_MOD5, ABA_MOD6, ABA_MOD7, ABA_MOD8, ABA_MOD9, ABA_MOD10],
 };
 
 function buildCurricula(shape) {
