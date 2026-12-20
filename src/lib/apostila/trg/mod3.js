@@ -226,6 +226,8 @@ O recuo é decisão técnica ativa. Quando os sinais de atenção aparecem, o tr
 
 O risco suicida merece destaque por sua gravidade. Perguntar diretamente sobre ideação, plano e meios é dever técnico — perguntar não induz, e silêncio não protege. Diante de risco, aciona-se a rede de urgência, comunica-se os limites do sigilo e mantém-se apoio até a transferência de cuidado. Protocolos institucionais e serviços de emergência são os caminhos.
 
+O profissional também observa em si sinais de que algo não vai bem: desconforto crescente diante do caso, vontade de forçar avanços, dificuldade de manter os limites do enquadre. Esses sinais não são fraqueza; são informações de que o caso pede supervisão ou reavaliação. Reconhecer os próprios sinais de atenção é parte dos critérios — e protege a pessoa de um trabalho conduzido sob pressão inconsciente.
+
 A atenção também se volta para sinais sutis: desistência crescente, desconfiança da pessoa, rupturas repetidas na aliança, piora funcional durante o trabalho. Esses sinais pedem reavaliação do plano — técnica, ritmo, adequação. Trabalho que piora sem retorno precisa ser repensado, não insistido.
 
 4. RISCO, URGÊNCIA E REDE
@@ -280,6 +282,8 @@ As metas específicas organizam o percurso: o que será trabalhado primeiro, com
 Os recursos e métodos previstos completam o plano: quais recursos de regulação serão fortalecidos, quais memórias serão priorizadas, que formas de acompanhamento serão usados, que ajustes estão previstos. Explicitar métodos é transparência técnica — e permite revisar decisões com base no que foi combinado.
 
 Os limites e contingências fecham o plano: o que fazer diante de crise, quando recuar, quando encaminhar, como reavaliar. Planos que não prevêem dificuldades quebram na primeira dificuldade; planos que as prevêem atravessam tempestades. Prever não é pessimismo; é responsabilidade.
+
+Os recursos da pessoa também entram no plano como ferramentas explícitas: quais âncoras serão usadas em sessões difíceis, quais sinais indicam necessidade de pausa, quais práticas de apoio serão mantidas entre encontros. Um plano que prevê os recursos que sustentam o trabalho não depende apenas da força de vontade — depende de estrutura. E estrutura, no cuidado do trauma, é sinônimo de segurança.
 
 3. METAS OBSERVÁVEIS E NEGOCIADAS
 
