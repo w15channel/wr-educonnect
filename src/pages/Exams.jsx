@@ -5,7 +5,7 @@ import { base44 } from '@/api/base44Client';
 import { adminApi } from '@/lib/adminApi';
 import {
   GraduationCap, CheckCircle, Pencil, Trash2, Play, RotateCcw,
-  ChevronDown, ChevronUp, Trophy, Eye, Award, Sparkles, AlertCircle, Edit, EyeOff
+  ChevronDown, ChevronUp, Trophy, Eye, Award, Sparkles, AlertCircle, Edit, EyeOff, RefreshCw
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -166,6 +166,21 @@ export default function Exams() {
     },
   });
 
+  const syncExamsMutation = useMutation({
+    mutationFn: () => base44.functions.invoke('syncCourseExams', { admin_email: session?.email || '' }),
+    onSuccess: (res) => {
+      const data = res?.data || res || {};
+      queryClient.invalidateQueries({ queryKey: ['exams'] });
+      toast.success(data.message || 'Provas sincronizadas.');
+      const details = (data.courses || [])
+        .filter((item) => item.created > 0)
+        .map((item) => `${item.courseLabel}: +${item.created}`)
+        .join(' · ');
+      if (details) toast.info(details);
+    },
+    onError: (error) => toast.error(error?.message || 'Não foi possível sincronizar as provas.'),
+  });
+
   const totalApproved = visibleExams.filter((e) => isExamPassed(submissionByExamId[e.id])).length;
 
   if (showAIGenerator) {
@@ -219,6 +234,15 @@ export default function Exams() {
 
         {isTeacher && (
           <div className="flex gap-2 flex-wrap">
+            <Button
+              onClick={() => syncExamsMutation.mutate()}
+              disabled={syncExamsMutation.isLoading}
+              title="Verifica todos os cursos e cria somente as provas que faltam nos módulos da apostila"
+              className="gap-2 h-9 text-sm shrink-0"
+            >
+              <RefreshCw size={14} className={syncExamsMutation.isLoading ? 'animate-spin' : ''} />
+              {syncExamsMutation.isLoading ? 'Sincronizando...' : 'Criar provas ausentes'}
+            </Button>
             <select
               value={selectedStudent}
               onChange={(e) => setSelectedStudent(e.target.value)}

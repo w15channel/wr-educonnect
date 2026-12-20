@@ -134,6 +134,11 @@ const EDUCATIONAL_MODULES: Record<string, ModuleTaskBlueprint[]> = {
   ],
 };
 
+/** Metadados brutos (subtítulo, aulas e roteiro) dos módulos de cada curso — usados também pelas provas. */
+export function courseModuleMeta(course: string): ModuleTaskBlueprint[] {
+  return PROFESSIONAL_MODULES[course] || EDUCATIONAL_MODULES[course] || [];
+}
+
 function buildDescription(module: ModuleTaskBlueprint, moduleNumber: number): string {
   const lessonList = module.lessons.map((lesson) => `• ${lesson}`).join('\n');
   return [
