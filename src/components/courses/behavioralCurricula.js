@@ -9,6 +9,7 @@ import TRG_MOD3 from '@/lib/apostila/trg/mod3';
 import TRG_MOD4 from '@/lib/apostila/trg/mod4';
 import TRG_MOD5 from '@/lib/apostila/trg/mod5';
 import TRG_MOD6 from '@/lib/apostila/trg/mod6';
+import TRG_MOD7 from '@/lib/apostila/trg/mod7';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -1045,7 +1046,7 @@ function toCurriculum(shape, moduleContents = []) {
 //   import TRG_MOD1 from '@/lib/apostila/trg/mod1';
 //   lessonContents['terapia-trg'] = [TRG_MOD1, ...]
 const lessonContents = {
-  'terapia-trg': [TRG_MOD1, TRG_MOD2, TRG_MOD3, TRG_MOD4, TRG_MOD5, TRG_MOD6],
+  'terapia-trg': [TRG_MOD1, TRG_MOD2, TRG_MOD3, TRG_MOD4, TRG_MOD5, TRG_MOD6, TRG_MOD7],
 };
 
 function buildCurricula(shape) {
