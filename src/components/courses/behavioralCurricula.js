@@ -53,6 +53,16 @@ import DBT_MOD7 from '@/lib/apostila/dbt/mod7';
 import DBT_MOD8 from '@/lib/apostila/dbt/mod8';
 import DBT_MOD9 from '@/lib/apostila/dbt/mod9';
 import DBT_MOD10 from '@/lib/apostila/dbt/mod10';
+import ACT_MOD1 from '@/lib/apostila/act/mod1';
+import ACT_MOD2 from '@/lib/apostila/act/mod2';
+import ACT_MOD3 from '@/lib/apostila/act/mod3';
+import ACT_MOD4 from '@/lib/apostila/act/mod4';
+import ACT_MOD5 from '@/lib/apostila/act/mod5';
+import ACT_MOD6 from '@/lib/apostila/act/mod6';
+import ACT_MOD7 from '@/lib/apostila/act/mod7';
+import ACT_MOD8 from '@/lib/apostila/act/mod8';
+import ACT_MOD9 from '@/lib/apostila/act/mod9';
+import ACT_MOD10 from '@/lib/apostila/act/mod10';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -1094,6 +1104,7 @@ const lessonContents = {
   'hipnoterapia-mentalista': [HIP_MOD1, HIP_MOD2, HIP_MOD3, HIP_MOD4, HIP_MOD5, HIP_MOD6, HIP_MOD7, HIP_MOD8, HIP_MOD9, HIP_MOD10],
   'contacao-terapeutica': [CONT_MOD1, CONT_MOD2, CONT_MOD3, CONT_MOD4, CONT_MOD5, CONT_MOD6, CONT_MOD7, CONT_MOD8, CONT_MOD9, CONT_MOD10],
   'terapia-dialitica': [DBT_MOD1, DBT_MOD2, DBT_MOD3, DBT_MOD4, DBT_MOD5, DBT_MOD6, DBT_MOD7, DBT_MOD8, DBT_MOD9, DBT_MOD10],
+  'terapia-aceitacao-compromisso': [ACT_MOD1, ACT_MOD2, ACT_MOD3, ACT_MOD4, ACT_MOD5, ACT_MOD6, ACT_MOD7, ACT_MOD8, ACT_MOD9, ACT_MOD10],
 };
 
 function buildCurricula(shape) {
