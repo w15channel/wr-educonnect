@@ -23,6 +23,16 @@ import LOGO_MOD7 from '@/lib/apostila/logoterapia/mod7';
 import LOGO_MOD8 from '@/lib/apostila/logoterapia/mod8';
 import LOGO_MOD9 from '@/lib/apostila/logoterapia/mod9';
 import LOGO_MOD10 from '@/lib/apostila/logoterapia/mod10';
+import HIP_MOD1 from '@/lib/apostila/hipnoterapia/mod1';
+import HIP_MOD2 from '@/lib/apostila/hipnoterapia/mod2';
+import HIP_MOD3 from '@/lib/apostila/hipnoterapia/mod3';
+import HIP_MOD4 from '@/lib/apostila/hipnoterapia/mod4';
+import HIP_MOD5 from '@/lib/apostila/hipnoterapia/mod5';
+import HIP_MOD6 from '@/lib/apostila/hipnoterapia/mod6';
+import HIP_MOD7 from '@/lib/apostila/hipnoterapia/mod7';
+import HIP_MOD8 from '@/lib/apostila/hipnoterapia/mod8';
+import HIP_MOD9 from '@/lib/apostila/hipnoterapia/mod9';
+import HIP_MOD10 from '@/lib/apostila/hipnoterapia/mod10';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -1061,6 +1071,7 @@ function toCurriculum(shape, moduleContents = []) {
 const lessonContents = {
   'terapia-trg': [TRG_MOD1, TRG_MOD2, TRG_MOD3, TRG_MOD4, TRG_MOD5, TRG_MOD6, TRG_MOD7, TRG_MOD8, TRG_MOD9, TRG_MOD10],
   logoterapia: [LOGO_MOD1, LOGO_MOD2, LOGO_MOD3, LOGO_MOD4, LOGO_MOD5, LOGO_MOD6, LOGO_MOD7, LOGO_MOD8, LOGO_MOD9, LOGO_MOD10],
+  'hipnoterapia-mentalista': [HIP_MOD1, HIP_MOD2, HIP_MOD3, HIP_MOD4, HIP_MOD5, HIP_MOD6, HIP_MOD7, HIP_MOD8, HIP_MOD9, HIP_MOD10],
 };
 
 function buildCurricula(shape) {
