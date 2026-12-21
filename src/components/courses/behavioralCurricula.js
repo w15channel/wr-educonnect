@@ -83,6 +83,16 @@ import MIND_MOD7 from '@/lib/apostila/mindfulness/mod7';
 import MIND_MOD8 from '@/lib/apostila/mindfulness/mod8';
 import MIND_MOD9 from '@/lib/apostila/mindfulness/mod9';
 import MIND_MOD10 from '@/lib/apostila/mindfulness/mod10';
+import NEURO_MOD1 from '@/lib/apostila/neurociencia/mod1';
+import NEURO_MOD2 from '@/lib/apostila/neurociencia/mod2';
+import NEURO_MOD3 from '@/lib/apostila/neurociencia/mod3';
+import NEURO_MOD4 from '@/lib/apostila/neurociencia/mod4';
+import NEURO_MOD5 from '@/lib/apostila/neurociencia/mod5';
+import NEURO_MOD6 from '@/lib/apostila/neurociencia/mod6';
+import NEURO_MOD7 from '@/lib/apostila/neurociencia/mod7';
+import NEURO_MOD8 from '@/lib/apostila/neurociencia/mod8';
+import NEURO_MOD9 from '@/lib/apostila/neurociencia/mod9';
+import NEURO_MOD10 from '@/lib/apostila/neurociencia/mod10';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -1127,6 +1137,7 @@ const lessonContents = {
   'terapia-aceitacao-compromisso': [ACT_MOD1, ACT_MOD2, ACT_MOD3, ACT_MOD4, ACT_MOD5, ACT_MOD6, ACT_MOD7, ACT_MOD8, ACT_MOD9, ACT_MOD10],
   'analise-comportamento-aplicada': [ABA_MOD1, ABA_MOD2, ABA_MOD3, ABA_MOD4, ABA_MOD5, ABA_MOD6, ABA_MOD7, ABA_MOD8, ABA_MOD9, ABA_MOD10],
   'mindfulness-regulacao-emocional': [MIND_MOD1, MIND_MOD2, MIND_MOD3, MIND_MOD4, MIND_MOD5, MIND_MOD6, MIND_MOD7, MIND_MOD8, MIND_MOD9, MIND_MOD10],
+  'neurociencia-comportamental': [NEURO_MOD1, NEURO_MOD2, NEURO_MOD3, NEURO_MOD4, NEURO_MOD5, NEURO_MOD6, NEURO_MOD7, NEURO_MOD8, NEURO_MOD9, NEURO_MOD10],
 };
 
 function buildCurricula(shape) {
