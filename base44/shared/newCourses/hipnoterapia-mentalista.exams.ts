@@ -1,0 +1,136 @@
+// Provas por módulo — hipnoterapia-mentalista (19 novos cursos, lote 2).
+
+import type { ModuleExamBank } from '../courseExams.ts';
+
+export const exams: ModuleExamBank[] = [
+  { choice: [
+    { q: 'A hipnose, do ponto de vista científico contemporâneo, é melhor descrita como:', o: ['Sono comandado', 'Estado de atenção focada e envolvimento imaginativo com modulação da percepção', 'Perda total de consciência', 'Fenômeno sobrenatural'], c: 1 },
+    { q: 'A sugestão hipnótica atua principalmente por meio de:', o: ['Força física', 'Atenção, expectativa e linguagem', 'Substâncias químicas', 'Pressão social'], c: 1 },
+    { q: 'O efeito placebo e a expectativa de melhora:', o: ['São fraudes sempre', 'Componentes legítimos da resposta terapêutica, a serem usados com ética', 'Devem ser ignorados', 'Substituem intervenções específicas'], c: 1 },
+    { q: 'A neurociência da hipnose indica:', o: ['Ausência de correlatos cerebrais', 'Modulação de redes atencionais e de percepção', 'Ativação exclusiva do sono', 'Efeitos impossíveis de estudar'], c: 1 },
+    { q: 'Sobre mitos da hipnose (sono, controle alheio, cura milagrosa), é correto afirmar:', o: ['São confirmados pela ciência', 'São desmentidos pelas evidências e comprometem a prática responsável', 'São inofensivos', 'Devem ser reforçados no atendimento'], c: 1 },
+  ], text: [
+    { q: 'Diferencie história, mitos e evidências científicas sobre a hipnose.' },
+    { q: 'Explique os mecanismos de atenção e modulação da percepção envolvidos na hipnose.' },
+    { q: 'Analise os mecanismos e efeitos da sugestão em contextos terapêuticos.' },
+    { q: 'Discuta o papel da expectativa e do placebo na resposta terapêutica.' },
+    { q: 'Apresente os principais achados da neurociência sobre a hipnose.' },
+  ] },
+  { choice: [
+    { q: 'A absorção refere-se a:', o: ['Perda de consciência', 'Envolvimento profundo com experiências internas ou externas', 'Distúrbio de atenção', 'Estado de sono'], c: 1 },
+    { q: 'O relaxamento fisiológico bem conduzido baseia-se em:', o: ['Ordens de controle absoluto', 'Regulação respiratória, muscular e atencional com base científica', 'Supressão de emoções', 'Estimulação constante'], c: 1 },
+    { q: 'A imaginação guiada deve incluir sempre:', o: ['Roteiros copiados sem adaptação', 'Consentimento, linguagem segura e retorno ao presente', 'Improviso completo', 'Sugestões de risco'], c: 1 },
+    { q: 'A linguagem influente é ética quando:', o: ['Oculta intenções', 'É transparente, preserva autonomia e beneficia a pessoa', 'Explora vulnerabilidades', 'Promete resultados garantidos'], c: 1 },
+    { q: 'O treino atencional:', o: ['É inútil segundo as evidências', 'É uma habilidade que se desenvolve com prática orientada', 'Elimina qualquer transtorno', 'Substitui avaliação clínica'], c: 1 },
+  ], text: [
+    { q: 'Diferencie absorção, atenção plena e estados alterados de consciência.' },
+    { q: 'Descreva técnicas de relaxamento e regulação fisiológica com seus fundamentos.' },
+    { q: 'Construa um roteiro seguro de imaginação guiada e explique seus cuidados.' },
+    { q: 'Analise o uso ético da linguagem influente e da comunicação persuasiva.' },
+    { q: 'Proponha um programa breve de treino de foco e controle atencional.' },
+  ] },
+  { choice: [
+    { q: 'O consentimento informado em sessões com hipnose deve:', o: ['Ser obtido uma única vez e nunca mais', 'Ser processo contínuo, com informações claras e direito de interrupção', 'Ser dispensado', 'Ser dado apenas por familiares'], c: 1 },
+    { q: 'As técnicas de indução devem ser:', o: ['Aplicadas de forma padronizada a todos', 'Selecionadas e adaptadas conforme a pessoa e o contexto', 'Escolhidas aleatoriamente', 'Evitadas por completo'], c: 1 },
+    { q: 'O aprofundamento do estado hipnótico tem como objetivo:', o: ['Exibir técnica', 'Sustentar condições de resposta às intervenções', 'Atingir profundidade máxima sempre', 'Dormir a pessoa'], c: 1 },
+    { q: 'As sugestões terapêuticas devem ser:', o: ['Negativas e ambíguas', 'Claras, positivas, adequadas aos valores da pessoa', 'Contrárias à vontade do cliente', 'Padronizadas sem escuta'], c: 1 },
+    { q: 'O desligamento e a integração ao final da sessão são importantes porque:', o: ['São formalidades', 'Asseguram retorno confortável e consolidam a experiência', 'Podem ser omitidos', 'São apenas rituais'], c: 1 },
+  ], text: [
+    { q: 'Descreva a preparação, o enquadre e o consentimento de uma sessão com hipnose.' },
+    { q: 'Compare ao menos três técnicas de indução, com indicações e cuidados.' },
+    { q: 'Explique o aprofundamento e a manutenção do estado hipnótico em sessão.' },
+    { q: 'Analise a formulação de sugestões terapêuticas e a linguagem utilizada.' },
+    { q: 'Detalhe o desligamento e a integração da experiência ao final da sessão.' },
+  ] },
+  { choice: [
+    { q: 'O manejo de dor com hipnose deve ser:', o: ['Substituto do tratamento médico', 'Complementar, com limites éticos claros e articulação com a equipe de saúde', 'Aplicado sem avaliação', 'Baseado em promessas de cura'], c: 1 },
+    { q: 'Em ansiedade e estresse leve, o relaxamento:', o: ['É ineficaz', 'Tem evidência de benefício, com critérios de encaminhamento quando necessário', 'Substitui qualquer acompanhamento', 'É indicado para casos graves apenas'], c: 1 },
+    { q: 'Sobre hábitos, desempenho e aprendizagem, a hipnose:', o: ['Substitui prática e estudo', 'Pode facilitar foco e confiança, mas não substitui treino real', 'Garante sucesso', 'É desprovida de evidências'], c: 1 },
+    { q: 'A preparação para procedimentos médicos com hipnose:', o: ['Substitui anestesia', 'É uma das aplicações mais bem-sustentadas, com articulação com a equipe', 'É proibida', 'Dispensa consentimento'], c: 1 },
+    { q: 'Os limites de aplicação em saúde incluem:', o: ['Uso em qualquer situação', 'Contraindicações, critérios de encaminhamento e cuidados com vulneráveis', 'Apenas preferência do cliente', 'Nenhuma restrição'], c: 1 },
+  ], text: [
+    { q: 'Proponha um plano de manejo complementar de dor com hipnose e seus limites éticos.' },
+    { q: 'Descreva o uso de relaxamento no manejo de ansiedade e estresse leve.' },
+    { q: 'Analise a aplicação de hipnose em hábitos, desempenho e aprendizagem.' },
+    { q: 'Detalhe a preparação de pessoa para procedimento médico com técnicas hipnóticas.' },
+    { q: 'Discuta limites de aplicação e critérios de encaminhamento em saúde.' },
+  ] },
+  { choice: [
+    { q: 'O mentalismo como arte apoia-se em:', o: ['Poderes sobrenaturais', 'Mecanismos psicológicos reais: atenção, sugestão e viéses cognitivos', 'Fraude necessária', 'Hipnose exclusivamente'], c: 1 },
+    { q: 'A leitura de contexto responsável distingue-se de "leitura de pensamento" porque:', o: ['Promete acertos absolutos', 'Trabalha com hipóteses observacionais sujeitas a erro e respeito à privacidade', 'Explora crenças', 'Dispensa ética'], c: 1 },
+    { q: 'A comunicação persuasiva responsável exige:', o: ['Ocultação de intenções', 'Transparência, veracidade e respeito à autonomia', 'Apelo ao medo', 'Pressão constante'], c: 1 },
+    { q: 'Demonstrações de hipnose em palco devem:', o: ['Expor participantes', 'Consentimento ativo, linguagem honesta e encerramento que desfaz impressões falsas', 'Vender poderes místicos', 'Ignorar vulneráveis'], c: 1 },
+    { q: 'A integridade profissional em áreas de expectativa inflada é:', o: ['Secundária', 'O ativo mais valioso e o sustento da confiança pública', 'Incompatível com marketing', 'Opcional'], c: 1 },
+  ], text: [
+    { q: 'Analise o mentalismo entre arte, ciência e ética.' },
+    { q: 'Descreva um exercício responsável de percepção e leitura de contexto.' },
+    { q: 'Elabore um código de comunicação persuasiva responsável.' },
+    { q: 'Discuta os limites éticos de shows e demonstrações de hipnose em palco.' },
+    { q: 'Explique como construir uma prática baseada em transparência e integridade.' },
+  ] },
+  { choice: [
+    { q: 'O consentimento informado é ético quando:', o: ['É genérico e rápido', 'Informa riscos, limites e alternativas, com direito de interrupção', 'É obtido sob pressão', 'Dispensa explicações'], c: 1 },
+    { q: 'As falsas memórias podem ser induzidas por:', o: ['Perguntas dirigidas e sugestões inadequadas durante a hipnose', 'Escuta neutra', 'Linguagem não diretiva', 'Consentimento informado'], c: 0 },
+    { q: 'Com populações vulneráveis, o princípio da precaução implica:', o: ['Aplicar sempre', 'Reduzir riscos, adaptar procedimentos e recusar aplicações inseguras', 'Ignorar contraindicações', 'Dispensar responsáveis'], c: 1 },
+    { q: 'A publicidade ética de serviços com hipnose deve:', o: ['Prometer curas', 'Descrever competências e limites com honestidade', 'Explorar medos', 'Usar depoimentos fabricados'], c: 1 },
+    { q: 'Conhecer contraindicações e limites legais serve para:', o: ['Restringir artificialmente a atuação', 'Atuar com segurança e encaminhar responsávelmente', 'Evitar formação', 'Aumentar honorários'], c: 1 },
+  ], text: [
+    { q: 'Elabore as cláusulas essenciais de um consentimento informado para hipnose.' },
+    { q: 'Analise os riscos de falsas memórias e sugestão inadequada em hipnose.' },
+    { q: 'Descreva cuidados específicos para populações vulneráveis.' },
+    { q: 'Produza um exemplo de publicidade ética e justifique suas escolhas.' },
+    { q: 'Mapeie contraindicações e limites legais da atuação com hipnose.' },
+  ] },
+  { choice: [
+    { q: 'A sugestão e o condicionamento relacionam-se da seguinte forma:', o: ['São fenômenos independentes', 'Mecanismos de aprendizagem que se combinam na condução de hipnose', 'São sinônimos', 'Não têm base científica'], c: 1 },
+    { q: 'A mudança de hábitos com apoio de hipnose é mais eficaz quando:', o: ['Substitui análise funcional', 'Integra-se a ciência do comportamento e a reestruturação ambiental', 'É aplicada isoladamente', 'Promete resultados imediatos'], c: 1 },
+    { q: 'A autoeficácia fortalece-se por meio de:', o: ['Promessas vazias', 'Experiências de domínio graduais e expectativas realistas', 'Críticas constantes', 'Evitação de desafios'], c: 1 },
+    { q: 'A regulação emocional em contexto hipnótico busca:', o: ['Suprimir emoções', 'Ampliar repertórios de resposta e autocontrole com consciência', 'Controlar terceiros', 'Eliminar sentimentos'], c: 1 },
+    { q: 'A avaliação de resultados é importante porque:', o: ['É burocracia', 'Verifica eficácia, orienta ajustes e sustenta prática baseada em evidências', 'Dispensa registros', 'Substitui a escuta clínica'], c: 1 },
+  ], text: [
+    { q: 'Relacione condicionamento, aprendizagem e sugestão na prática hipnótica.' },
+    { q: 'Proponha uma intervenção de mudança de hábitos com hipnose e ciência do comportamento.' },
+    { q: 'Explique como trabalhar autoeficácia e expectativa de melhora com ética.' },
+    { q: 'Descreva um protocolo de regulação emocional e autocontrole com apoio de hipnose.' },
+    { q: 'Monte um protocolo de avaliação de resultados para acompanhamentos.' },
+  ] },
+  { choice: [
+    { q: 'No caso estresse e insônia, a hipnose atua como:', o: ['Tratamento único garantido', 'Recurso complementar com higiene do sono e avaliação quando necessária', 'Contraindicada sempre', 'Substituto médico'], c: 1 },
+    { q: 'No caso hábitos e desempenho, o papel da hipnose é:', o: ['Criar superpoderes', 'Facilitar foco e confiança, integrada a treino real', 'Substituir preparação', 'Garantir aprovação'], c: 1 },
+    { q: 'No caso dor e manejo de sintomas, o profissional deve:', o: ['Prometer cura', 'Articular com a equipe de saúde e trabalhar com expectativas realistas', 'Suspender medicação', 'Ignorar limites'], c: 1 },
+    { q: 'Comunicar limites e expectativas aos clientes é importante porque:', o: ['Afasta clientes', 'Previne frustrações e constrói confiança profissional', 'É formalidade', 'Indica insegurança'], c: 1 },
+    { q: 'O planejamento de sessões deve:', o: ['Engessar o processo', 'Dar estrutura e flexibilidade para atender à pessoa real', 'Ser improvisado sempre', 'Ser idêntico para todos'], c: 1 },
+  ], text: [
+    { q: 'Desenvolva um estudo de caso sobre estresse e insônia com hipnose complementar.' },
+    { q: 'Desenvolva um estudo de caso sobre hábitos e desempenho com apoio de hipnose.' },
+    { q: 'Desenvolva um estudo de caso sobre dor e manejo de sintomas, com limites éticos.' },
+    { q: 'Elabore um roteiro de comunicação de limites e expectativas a clientes.' },
+    { q: 'Apresente o planejamento de um ciclo completo de sessões de acompanhamento.' },
+  ] },
+  { choice: [
+    { q: 'A pesquisa em hipnose hoje investiga principalmente:', o: ['Fenômenos sobrenaturais', 'Neurociência, eficácia por aplicação e mecanismos cognitivos', 'Apenas histórias de casos', 'Nada com rigor'], c: 1 },
+    { q: 'A leitura crítica de estudos exige avaliar:', o: ['Apenas conclusões', 'Desenho, amostra, medidas, vieses e limitações', 'O país de origem', 'O título do artigo'], c: 1 },
+    { q: 'A atualização profissional continuada é:', o: ['Opcional', 'Compromisso ético em área que evolui com a ciência', 'Exigida só no início', 'Substituída por prática'], c: 1 },
+    { q: 'A integração com outras abordagens é responsável quando:', o: ['Mistura tudo sem critério', 'Respeita compatibilidade, coerência e transparecia com a pessoa', 'Anula a identidade profissional', 'Dispensa evidências'], c: 1 },
+    { q: 'As boas práticas baseadas em evidências em hipnose incluem:', o: ['Protocolos fixos sem revisão', 'Consentimento, transparência, limites e avaliação contínua de resultados', 'Uso irrestrito', 'Promessas de eficácia'], c: 1 },
+  ], text: [
+    { q: 'Apresente o estado da arte da pesquisa em hipnose.' },
+    { q: 'Realize uma leitura crítica de um estudo sobre hipnose.' },
+    { q: 'Elabore seu plano de atualização profissional continuada.' },
+    { q: 'Analise a integração responsável da hipnose com outras abordagens.' },
+    { q: 'Consolide boas práticas baseadas em evidências para sua atuação.' },
+  ] },
+  { choice: [
+    { q: 'A supervisão profissional na prática com hipnose:', o: ['É dispensável', 'Qualifica a atuação, protege a ética e sustenta o profissional', 'É sinal de fraqueza', 'Substitui registros'], c: 1 },
+    { q: 'A documentação e os registros profissionais servem para:', o: ['Apenas burocracia', 'Continuidade do cuidado, proteção das partes e qualidade técnica', 'Compartilhamento livre', 'Publicidade'], c: 1 },
+    { q: 'A derivação e o trabalho em rede são importantes porque:', o: ['Reduzem a responsabilidade', 'Ampliam o cuidado e evitam lacunas e riscos de atuação isolada', 'São sinal de incompetência', 'São obrigatórios sempre'], c: 1 },
+    { q: 'O estudo de caso integrador final tem como função:', o: ['Avaliar memorização', 'Demonstrar integração de conhecimentos técnicos e éticos na prática', 'Substituir a prova', 'Produzir divulgação'], c: 1 },
+    { q: 'O compromisso ético profissional consolidado no fim do curso deve:', o: ['Ser esquecido', 'Ser escrito, revisado e praticado como compromisso permanente', 'Ser genérico', 'Depender de terceiros'], c: 1 },
+  ], text: [
+    { q: 'Descreva como estruturar supervisão e ciclo de feedback na prática com hipnose.' },
+    { q: 'Organize um sistema de documentação e registros profissionais.' },
+    { q: 'Proponha um plano de derivação e trabalho em rede.' },
+    { q: 'Apresente o estudo de caso integrador final do curso.' },
+    { q: 'Redija seu compromisso ético e planejamento de próximos passos profissionais.' },
+  ] },
+];

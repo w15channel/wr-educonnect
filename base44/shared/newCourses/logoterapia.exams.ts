@@ -1,0 +1,136 @@
+// Provas por módulo — logoterapia (19 novos cursos, lote 2).
+
+import type { ModuleExamBank } from '../courseExams.ts';
+
+export const exams: ModuleExamBank[] = [
+  { choice: [
+    { q: 'A vontade de sentido, em Frankl, é concebida como:', o: ['Desejo secundário de prazer', 'Motivação humana fundamental de buscar significado e propósito', 'Construto exclusivamente religioso', 'Consequência de necessidades materiais atendidas'], c: 1 },
+    { q: 'A análise existencial caracteriza-se por:', o: ['Investigação do inconsciente desde a infância', 'Reflexão sobre a existência humana, liberdade, responsabilidade e sentido', 'Protocolos rígidos de condicionamento', 'Diagnóstico de personalidade por testes'], c: 1 },
+    { q: 'Sobre a atuação logoterápica, é correto afirmar:', o: ['Ela substitui qualquer tratamento médico', 'Ela tem escopo próprio e limites, com encaminhamentos quando necessário', 'Ela é desprovida de fundamentação ética', 'Ela impõe valores existenciais aos pacientes'], c: 1 },
+    { q: 'A relação da logoterapia com outras abordagens é melhor descrita como:', o: ['Superioridade absoluta sobre todas', 'Diálogo possível com diferenças conceituais próprias', 'Identidade total com a psicanálise', 'Incompatibilidade com qualquer pesquisa científica'], c: 1 },
+    { q: 'A dimensão noética do ser humano refere-se a:', o: ['Funções biológicas básicas', 'Espiritualidade como prática religiosa obrigatória', 'Dimensão de sentido, valores e consciência', 'Competências sociais apenas'], c: 2 },
+  ], text: [
+    { q: 'Explique a vontade de sentido como motivação humana e suas implicações clínicas.' },
+    { q: 'Apresente os pressupostos da análise existencial e sua relevância para a prática profissional.' },
+    { q: 'Compare a logoterapia com outra abordagem psicológica, destacando diferenças e possíveis diálogos.' },
+    { q: 'Discuta os limites éticos da atuação logoterápica e quando encaminhar é necessário.' },
+    { q: 'Descreva a trajetória de Viktor Frankl e sua influência na construção da logoterapia.' },
+  ] },
+  { choice: [
+    { q: 'A concepção biopsicossocial e noética do ser humano implica:', o: ['Reduzir a pessoa a fatores biológicos', 'Considerar as dimensões corporal, psicológica, social e de sentido integradas', 'Ignorar o contexto social', 'Valorizar apenas a subjetividade'], c: 1 },
+    { q: 'A liberdade de vontade na análise existencial significa:', o: ['Ausência total de condicionantes', 'Capacidade de assumir atitude diante das condicionantes da existência', 'Poder de controlar eventos externos', 'Indiferença às consequências'], c: 1 },
+    { q: 'A solidão existencial é descrita como:', o: ['Doença mental', 'Dimensão incontornável da condição humana, distinta de isolamento social', 'Sintoma de depressão', 'Consequência de má socialização'], c: 1 },
+    { q: 'A finitude e a consciência da morte na análise existencial:', o: ['Devem ser evitadas em qualquer conversa', 'Organizam a experiência de sentido e merecem acolhimento responsável', 'São temas exclusivos da religião', 'Não têm relação com escolhas de vida'], c: 1 },
+    { q: 'Valor, significado e escolha relacionam-se da seguinte forma:', o: ['Escolhas são aleatórias e não expressam valores', 'A escolha consciente de valores confere significado à experiência', 'Valores são impostos pelo terapeuta', 'Significado independe da conduta'], c: 1 },
+  ], text: [
+    { q: 'Analise as dimensões biopsicossocial e noética do ser humano e sua aplicação clínica.' },
+    { q: 'Discuta liberdade e responsabilidade na perspectiva existencial, com exemplos.' },
+    { q: 'Diferencie solidão existencial de isolamento social e proponha cuidados adequados.' },
+    { q: 'Explique como a consciência da finitude se relaciona com a construção de sentido.' },
+    { q: 'Descreva como valores e significado orientam escolhas humanas na análise existencial.' },
+  ] },
+  { choice: [
+    { q: 'A pesquisa sobre sentido de vida indica associações com:', o: ['Maior bem-estar, saúde mental e engajamento', 'Piora consistente do humor', 'Isolamento social obrigatório', 'Ausência de efeitos observáveis'], c: 0 },
+    { q: 'O sofrimento inevitável, na perspectiva existencial, é:', o: ['Justificativa para resignação passiva', 'Situação que pode ser enfrentada com atitude de sentido', 'Motivo para abandonar qualquer cuidado', 'Fenômeno sem relevância psicológica'], c: 1 },
+    { q: 'A culpa existencial distingue-se da culpa neurótica por referir-se a:', o: ['Medos irracionais sem base', 'Valores, responsabilidade e possibilidades de autotranscendência', 'Transtornos de ansiedade exclusivamente', 'Pressões sociais apenas'], c: 1 },
+    { q: 'O vazio existencial manifesta-se frequentemente por:', o: ['Euforia constante', 'Tédio crônico, apatia e sensação de falta de propósito', 'Hiperatividade produtiva apenas', 'Ausência total de questões de sentido'], c: 1 },
+    { q: 'O crescimento pós-traumático deve ser compreendido como:', o: ['Obrigatório após qualquer trauma', 'Processo possível e singular, nunca exigido da pessoa', 'Substituto de tratamento clínico', 'Medida exclusiva de resiliência fixa'], c: 1 },
+  ], text: [
+    { q: 'Apresente o conceito de sentido da vida e os achados principais da pesquisa sobre o tema.' },
+    { q: 'Discuta a atitude diante do sofrimento inevitável na perspectiva existencial.' },
+    { q: 'Diferencie culpa existencial de culpa neurótica e proponha caminhos de superação.' },
+    { q: 'Descreva o vazio existencial, seus sinais e possibilidades de cuidado.' },
+    { q: 'Analise criticamente o conceito de crescimento pós-traumático à luz das evidências.' },
+  ] },
+  { choice: [
+    { q: 'A escuta existencial caracteriza-se por:', o: ['Interpretações rápidas e diretas', 'Acolhimento da dimensão de sentido da experiência com presença e sem pressa', 'Aplicação de roteiros fechados', 'Foco exclusivo em sintomas'], c: 1 },
+    { q: 'A derreflexão consiste em:', o: ['Introspecção exaustiva', 'Deslocamento da autoobservação excessiva para o envolvimento com a vida e valores', 'Supressão de pensamentos', 'Registro metódico de eventos'], c: 1 },
+    { q: 'A atitude paradoxal é uma técnica que:', o: ['Impõe ordens contraditórias sem explicação', 'Utiliza a intenção deliberada para modificar expectativas e respostas sintomáticas', 'Substitui todo o processo terapêutico', 'É indicada para qualquer caso sem critérios'], c: 1 },
+    { q: 'O diálogo socrático em logoterapia busca principalmente:', o: ['Vencer a pessoa com argumentos', 'Levar a pessoa a examinar seus próprios valores e premissas', 'Fornecer respostas prontas', 'Evitar temas existenciais'], c: 1 },
+    { q: 'Os exercícios de descoberta de sentido devem ser:', o: ['Padronizados para todos os públicos', 'Adaptados ao contexto e conduzidos com formação e sensibilidade', 'Aplicados sem acompanhamento', 'Considerados curas imediatas'], c: 1 },
+  ], text: [
+    { q: 'Descreva a escuta existencial e sua aplicação na relação logoterápica.' },
+    { q: 'Explique intencionalidade e derreflexão como recursos de intervenção.' },
+    { q: 'Discuta o uso clínico da atitude paradoxal, suas indicações e cuidados.' },
+    { q: 'Descreva a condução de um diálogo socrático de elucidação de valores.' },
+    { q: 'Crie um exercício de descoberta de sentido adaptado a um contexto específico.' },
+  ] },
+  { choice: [
+    { q: 'Os valores criativos referem-se a:', o: ['Experimentar prazeres', 'Criar, realizar e contribuir por meio do trabalho e da ação', 'Postura diante do sofrimento', 'Crenças religiosas apenas'], c: 1 },
+    { q: 'Os valores de experiência incluem:', o: ['Receber o mundo por meio da beleza, do amor e da verdade', 'Produzir bens materiais', 'Suprimir emoções', 'Cumprir normas sociais'], c: 0 },
+    { q: 'Os valores de atitude expressam-se quando:', o: ['A pessoa modifica a situação', 'A pessoa assume postura digna diante do incontornável', 'A pessoa evita qualquer sofrimento', 'A pessoa delega decisões'], c: 1 },
+    { q: 'O engajamento em metas e projetos contribui para o sentido porque:', o: ['Garante resultados sempre', 'Direciona a existência para valores escolhidos e responsabilidade assumida', 'Substitui relações humanas', 'Elimina dúvidas existenciais'], c: 1 },
+    { q: 'O trabalho como via de sentido é favorecido quando:', o: ['É apenas fonte de renda', 'Conecta-se a valores, contribuição e vocação percebida', 'Exige dedicação exclusiva', 'Dispensa qualquer realização pessoal'], c: 1 },
+  ], text: [
+    { q: 'Explique os valores criativos e sua relação com trabalho e realização.' },
+    { q: 'Descreva os valores de experiência com exemplos cotidianos.' },
+    { q: 'Analise os valores de atitude diante de situações incontornáveis.' },
+    { q: 'Discuta a importância de metas, projetos e engajamento para a vida com sentido.' },
+    { q: 'Reflicta sobre trabalho, vocação e realização na perspectiva logoterápica.' },
+  ] },
+  { choice: [
+    { q: 'O amor na análise existencial é compreendido como:', o: ['Apenas sentimento romântico', 'Encontro com a singularidade do outro e via de transcendência', 'Posse e controle', 'Dependência emocional'], c: 1 },
+    { q: 'A família como espaço de sentido é favorecida por:', o: ['Rituais, diálogo e reconhecimento mútuo', 'Autoritarismo rígido', 'Ausência de comunicação', 'Padronização de papéis'], c: 0 },
+    { q: 'A escuta do sentido na prática profissional exige:', o: ['Respostas filosóficas imediatas', 'Presença, formação e sensibilidade para questões existenciais', 'Evitar temas profundos', 'Aplicação de testes padronizados'], c: 1 },
+    { q: 'O manejo de conflitos com respeito à liberdade implica:', o: ['Impor soluções', 'Reconhecer o outro como sujeito e buscar acordos possíveis', 'Ignorar divergências', 'Romper vínculos imediatamente'], c: 1 },
+    { q: 'A comunicação que reconhece o outro baseia-se em:', o: ['Rótulos e generalizações', 'Escuta, validação e tratamento da pessoa como sujeito singular', 'Ordens diretas', 'Silêncio permanente'], c: 1 },
+  ], text: [
+    { q: 'Analise o conceito de amor e encontro na perspectiva existencial.' },
+    { q: 'Proponha uma intervenção voltada à dimensão de sentido nos vínculos familiares.' },
+    { q: 'Descreva a prática da escuta do sentido em atendimento profissional.' },
+    { q: 'Discuta conflitos e limites no respeito à liberdade do outro.' },
+    { q: 'Elabore orientações para uma comunicação que reconhece o outro.' },
+  ] },
+  { choice: [
+    { q: 'A autoconsciência saudável na análise existencial implica:', o: ['Ruminação constante', 'Observação lúcida da própria experiência sem fusão com ela', 'Supressão de pensamentos', 'Autocrítica severa'], c: 1 },
+    { q: 'O autodistanciamento é descrito como:', o: ['Frieza emocional', 'Capacidade de tomar distância reflexiva das próprias experiências', 'Isolamento social', 'Negligência consigo'], c: 1 },
+    { q: 'A consciência de valores e crenças contribui para:', o: ['Rigidez comportamental', 'Escolhas coerentes e vida com maior sentido percebido', 'Indiferença moral', 'Padronização cultural'], c: 1 },
+    { q: 'Medos e ansiedade, na ótica existencial, relacionam-se à liberdade porque:', o: ['A liberdade os elimina', 'Escolhas autênticas podem ser feitas mesmo diante de medos', 'Medos indicam falta de sentido sempre', 'A ansiedade impede qualquer mudança'], c: 1 },
+    { q: 'A autorresponsabilidade na análise existencial significa:', o: ['Culpar-se por tudo', 'Responder pela própria existência dentro das condicionantes reais', 'Negar influências externas', 'Depender de aprovação alheia'], c: 1 },
+  ], text: [
+    { q: 'Explique autoconsciência e autodistanciamento e sua importância clínica.' },
+    { q: 'Descreva como a consciência de valores e crenças orienta escolhas.' },
+    { q: 'Analise a relação entre medos, ansiedade e liberdade existencial.' },
+    { q: 'Discuta os sentidos do cotidiano: trabalho, espera e encontro.' },
+    { q: 'Relacione autorresponsabilidade e autorrealização na vida cotidiana.' },
+  ] },
+  { choice: [
+    { q: 'A logoterapia no contexto clínico atua principalmente como:', o: ['Substituta de qualquer psicoterapia', 'Abordagem focada na dimensão de sentido, com escopo e limites próprios', 'Recurso exclusivo para crises', 'Método sem evidências'], c: 1 },
+    { q: 'A aplicação em educação é útil para:', o: ['Impor valores aos estudantes', 'Desenvolver autoconhecimento, responsabilidade e projeto de vida', 'Substituir conteúdos escolares', 'Eliminar dificuldades de aprendizagem'], c: 1 },
+    { q: 'Em organizações, a logoterapia contribui para:', o: ['Aumentar a jornada de trabalho', 'Sentido no trabalho, engajamento e liderança coerente', 'Substituir políticas de recursos humanos', 'Reduzir salários'], c: 1 },
+    { q: 'Em cuidados paliativos, a logoterapia busca:', o: ['Prometer curas', 'Acolher sentido, dignidade e despedidas com presença', 'Evitar temas de finitude', 'Substituir cuidados médicos'], c: 1 },
+    { q: 'A saúde mental preventiva com base existencial foca em:', o: ['Tratamento de quadros graves apenas', 'Fortalecimento de sentido, pertencimento e recursos para a vida', 'Medicalização de situações normais', 'Isolamento de grupos de risco'], c: 1 },
+  ], text: [
+    { q: 'Delimite a atuação da logoterapia no contexto clínico contemporâneo.' },
+    { q: 'Proponha um projeto de logoterapia aplicada à educação.' },
+    { q: 'Analise a aplicação da logoterapia em organizações e liderança.' },
+    { q: 'Discuta o papel da logoterapia em cuidados paliativos e luto.' },
+    { q: 'Explique como a logoterapia contribui para a saúde mental preventiva.' },
+  ] },
+  { choice: [
+    { q: 'A pesquisa em sentido de vida utiliza principalmente:', o: ['Apenas relatos anedóticos', 'Instrumentos validados e desenhos científicos diversos', 'Estudos sem metodologia', 'Opiniões de especialistas apenas'], c: 1 },
+    { q: 'Instrumentos de avaliação de sentido devem ser:', o: ['Aplicados sem formação', 'Validados, aplicados e interpretados com qualificação profissional', 'Substituídos por intuição', 'Usados como rótulos diagnósticos'], c: 1 },
+    { q: 'As evidências em logoterapia são melhor descritas como:', o: ['Inexistentes', 'Crescentes, com limitações e necessidade de mais pesquisas', 'Completas e definitivas', 'Irrelevantes para a prática'], c: 1 },
+    { q: 'O estudo de caso com raciocínio prático explicitado é valioso porque:', o: ['Mostra apenas acertos', 'Torna visíveis decisões e hipóteses, promovendo aprendizado crítico', 'Substitui a teoria', 'Evita discussão de erros'], c: 1 },
+    { q: 'A leitura crítica da literatura exige:', o: ['Aceitação acrítica de resultados', 'Avaliação de método, amostra, vieses e limitações', 'Foco apenas em conclusões', 'Dependência de resumos'], c: 1 },
+  ], text: [
+    { q: 'Apresente os principais achados da pesquisa sobre sentido de vida e bem-estar.' },
+    { q: 'Descreva instrumentos de avaliação de sentido e seus cuidados de uso.' },
+    { q: 'Avalie criticamente o estado atual das evidências em logoterapia.' },
+    { q: 'Elabore um estudo de caso com raciocínio logoterápico explicitado.' },
+    { q: 'Discuta a importância da leitura crítica da literatura para a prática.' },
+  ] },
+  { choice: [
+    { q: 'A apresentação de casos supervisionados tem como função principal:', o: ['Avaliação memorística', 'Integração de conhecimentos e amadurecimento do raciocínio clínico', 'Substituir a supervisão', 'Produção de material promocional'], c: 1 },
+    { q: 'O planejamento de intervenções deve considerar:', o: ['Roteiros fixos', 'Objetivos, técnicas, indicadores e flexibilidade diante da pessoa', 'Apenas a disponibilidade do profissional', 'Somente preferências do paciente'], c: 1 },
+    { q: 'A ética e os limites na prática logoterápica incluem:', o: ['Escopo de competência e critérios de encaminhamento', 'Sigilo absoluto sem exceções', 'Imposição de valores', 'Promessas de resultados'], c: 0 },
+    { q: 'A supervisão continuada é importante porque:', o: ['É exigida apenas na formação', 'Qualifica a prática, protege a ética e sustenta o profissional', 'Indica insegurança', 'Dispensa registros'], c: 1 },
+    { q: 'A integração existencial profissional resulta em:', o: ['Formação técnica apenas', 'Prática coerente que articula técnica, sentido e responsabilidade', 'Rigidez de condutas', 'Abandono de estudos'], c: 1 },
+  ], text: [
+    { q: 'Descreva a preparação e a apresentação de um caso supervisionado em logoterapia.' },
+    { q: 'Elabore um plano de intervenção logoterápica completo para um caso fictício.' },
+    { q: 'Discuta ética, limites e encaminhamentos na atuação logoterápica.' },
+    { q: 'Apresente um plano de supervisão e desenvolvimento profissional continuado.' },
+    { q: 'Faça uma síntese da sua integração existencial profissional e próximos passos.' },
+  ] },
+];
