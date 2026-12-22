@@ -4,7 +4,7 @@
   "properties": {
     "book_id": {
       "type": "string",
-      "description": "ID da apostila de Criatividade e Solu\u00e7\u00e3o de Problemas"
+      "description": "ID da apostila de Descubra sua Pr\u00f3pria Beleza"
     },
     "author_email": {
       "type": "string",

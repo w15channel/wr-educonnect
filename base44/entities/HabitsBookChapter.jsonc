@@ -4,7 +4,7 @@
   "properties": {
     "book_id": {
       "type": "string",
-      "description": "ID da apostila de H\u00e1bitos e Produtividade"
+      "description": "ID da apostila de Como Influenciar Pessoas"
     },
     "author_email": {
       "type": "string",
