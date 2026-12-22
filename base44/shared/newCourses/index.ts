@@ -19,6 +19,10 @@ export interface NewCourseEntry {
 
 import { tasks as trgTasks } from './terapia-trg.tasks.ts';
 import { exams as trgExams } from './terapia-trg.exams.ts';
+import { tasks as logoTasks } from './logoterapia.tasks.ts';
+import { exams as logoExams } from './logoterapia.exams.ts';
+import { tasks as hipnoTasks } from './hipnoterapia-mentalista.tasks.ts';
+import { exams as hipnoExams } from './hipnoterapia-mentalista.exams.ts';
 
 export const NEW_COURSES: NewCourseEntry[] = [
   {
@@ -27,5 +31,19 @@ export const NEW_COURSES: NewCourseEntry[] = [
     division: 'profissionalizantes',
     tasks: trgTasks,
     exams: trgExams,
+  },
+  {
+    course: 'logoterapia',
+    courseLabel: 'Logoterapia e Análise Existencial',
+    division: 'profissionalizantes',
+    tasks: logoTasks,
+    exams: logoExams,
+  },
+  {
+    course: 'hipnoterapia-mentalista',
+    courseLabel: 'Hipnoterapia Mentalista',
+    division: 'profissionalizantes',
+    tasks: hipnoTasks,
+    exams: hipnoExams,
   },
 ];
