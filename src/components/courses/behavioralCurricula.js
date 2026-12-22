@@ -93,6 +93,16 @@ import NEURO_MOD7 from '@/lib/apostila/neurociencia/mod7';
 import NEURO_MOD8 from '@/lib/apostila/neurociencia/mod8';
 import NEURO_MOD9 from '@/lib/apostila/neurociencia/mod9';
 import NEURO_MOD10 from '@/lib/apostila/neurociencia/mod10';
+import FALAR_MOD1 from '@/lib/apostila/educacionais/falar-em-publico/mod1';
+import FALAR_MOD2 from '@/lib/apostila/educacionais/falar-em-publico/mod2';
+import FALAR_MOD3 from '@/lib/apostila/educacionais/falar-em-publico/mod3';
+import FALAR_MOD4 from '@/lib/apostila/educacionais/falar-em-publico/mod4';
+import FALAR_MOD5 from '@/lib/apostila/educacionais/falar-em-publico/mod5';
+import FIN_MOD1 from '@/lib/apostila/educacionais/financas-familia/mod1';
+import FIN_MOD2 from '@/lib/apostila/educacionais/financas-familia/mod2';
+import FIN_MOD3 from '@/lib/apostila/educacionais/financas-familia/mod3';
+import FIN_MOD4 from '@/lib/apostila/educacionais/financas-familia/mod4';
+import FIN_MOD5 from '@/lib/apostila/educacionais/financas-familia/mod5';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -858,77 +868,77 @@ const EDU_SHAPE = {
     ]],
   ],
   'gestao-emocional-estresse': [
-    ['O mundo das emoções', [
-      'Para que servem as emoções',
-      'Nomear o que se sente',
-      'Emoções boas e ruins? vamos repensar',
-      'O corpo sinaliza',
-      'Emoções no dia a dia',
+    ['Entender seus relacionamentos', [
+      'O que é um vínculo saudável',
+      'Como os desgastes começam',
+      'Sua parte sem culpa',
+      'Palavras que machucam, palavras que curam',
+      'O que dá para mudar agora',
     ]],
-    ['Estresse de perto', [
-      'O que é estresse (e para que existe)',
-      'Sinais de alerta do corpo',
-      'Estresse crônico e saúde',
-      'Seus gatilhos pessoais',
-      'Medir para manejar',
+    ['Restaurar o que foi desgastado', [
+      'Reconhecer o estrago feito',
+      'Conversas de reparação',
+      'Pedir desculpas de verdade',
+      'Perdoar sem se expor',
+      'Pequenos gestos que reconstruem',
     ]],
-    ['Estratégias de regulação', [
-      'Respirar e acalmar',
-      'Pausas que restauram',
-      'Reorganizar pensamentos',
-      'Movimento e sono',
-      'Apoio social',
+    ['Reconhecer relações destrutivas', [
+      'Sinais de alerta',
+      'Controle, medo e manipulação',
+      'Dependência emocional',
+      'A culpa que vira prisão',
+      'Quando buscar ajuda',
     ]],
-    ['Resiliência cotidiana', [
-      'Adversidade e crescimento',
-      'Flexibilidade psicológica',
-      'Humor, gratidão e perspectiva',
-      'Recomeços são possíveis',
-      'Construir resiliência em família',
+    ['Se proteger e recomeçar', [
+      'Planejar uma saída segura',
+      'Rede de apoio: você não está sozinho',
+      'Vergonha, medo e recomeço',
+      'Cuidar de si depois da ruptura',
+      'Proteger crianças e adolescentes',
     ]],
-    ['Vida com mais equilíbrio', [
-      'Limites e sobrecarga',
-      'Trabalho, descanso e prazer',
-      'Tela, notícias e ansiedade',
-      'Quando buscar ajuda profissional',
-      'Seu plano de equilíbrio',
+    ['Construir vínculos saudáveis', [
+      'Respeito como base',
+      'Limites claros e firmes',
+      'Comunicação honesta no dia a dia',
+      'Amizades e comunidade',
+      'Escolher bem as suas companhias',
     ]],
   ],
   'habitos-produtividade': [
-    ['A ciência dos hábitos', [
-      'Como os hábitos se formam',
-      'Gatilhos, rotinas e recompensas',
-      'Motivação e consistência',
-      'Hábitos pequenos, mudanças grandes',
-      'Conhecer seus próprios padrões',
+    ['O que é influenciar', [
+      'Influenciar não é manipular',
+      'Confiança: a base de tudo',
+      'Exemplo vale mais que discurso',
+      'O que está ao seu alcance',
+      'Influência com ética',
     ]],
-    ['Construindo hábitos', [
-      'Escolher o que mudar',
-      'O plano dos trinta dias',
-      'Um ambiente que ajuda',
-      'Quedas e recaídas',
-      'Celebrar progressos',
+    ['Conectar antes de convencer', [
+      'Escutar de verdade',
+      'O que importa para o outro',
+      'Empatia prática',
+      'Falar a língua de cada pessoa',
+      'Relacionamentos que sustentam',
     ]],
-    ['Rotina e energia', [
-      'Os ritmos de energia ao longo do dia',
-      'Manhãs, noites e transições',
-      'Sono, alimentação e movimento',
-      'Pausas inteligentes',
-      'Uma rotina realista (não perfeita)',
+    ['Comunicação que convence', [
+      'Histórias que movem pessoas',
+      'Clareza e simplicidade',
+      'Pedidos bem feitos',
+      'Timing e contexto',
+      'Voz e corpo que convencem',
     ]],
-    ['Foco e produtividade', [
-      'Atenção em tempos de distração',
-      'Uma coisa de cada vez',
-      'Planejar a semana',
-      'Dizer não e priorizar',
-      'Ferramentas simples de organização',
+    ['Influência no dia a dia', [
+      'Família e filhos',
+      'Trabalho e reuniões',
+      'Amizades e comunidade',
+      'Redes sociais com consciência',
+      'Impasses e discordâncias',
     ]],
-    ['Produtividade com saúde', [
-      'Produtividade não é esgotamento',
-      'Prazos e pressão',
-      'Trabalho profundo e descanso',
-      'Delegar e colaborar',
-      'Seu sistema pessoal sustentável',
+    ['Influência com responsabilidade', [
+      'Pressão x persuasão',
+      'Dizer não e ouvir um não',
+      'Influência que liberta',
+      'Quando você é influenciado',
+      'Sua marca pessoal',
     ]],
   ],
   'comunicacao-assertiva': [
@@ -969,77 +979,77 @@ const EDU_SHAPE = {
     ]],
   ],
   'tecnicas-estudo-aprendizagem': [
-    ['Aprender de verdade', [
-      'Como o cérebro aprende',
-      'A ilusão de saber: reler não basta',
-      'Atenção e concentração',
-      'Motivação e disciplina',
-      'Conhecer seu próprio estilo de estudo',
+    ['O que o corpo fala', [
+      'Expressões que todos entendem',
+      'Postura e gestos do dia a dia',
+      'O silêncio também comunica',
+      'Corpo e cultura',
+      'Observar sem julgar',
     ]],
-    ['Técnicas que funcionam', [
-      'Prática de recuperação: testar-se',
-      'Repetição espaçada',
-      'Estudo intercalado',
-      'Anotações que ajudam',
-      'Resumos, mapas e esquemas',
+    ['O rosto: mapa das emoções', [
+      'Sorrisos verdadeiros e falsos',
+      'Olhos e sobrancelhas',
+      'Microexpressões no cotidiano',
+      'O rosto em fotos e reuniões',
+      'Exercícios de observação',
     ]],
-    ['Organizar os estudos', [
-      'Planejar a semana de estudo',
-      'Ambiente e materiais',
-      'Metas e sessões de estudo',
-      'Prazos e revisões',
-      'Ferramentas digitais úteis',
+    ['Gestos, postura e distância', [
+      'Braços e mãos: o que revelam',
+      'Como você está sentado',
+      'O espaço entre as pessoas',
+      'Cumprimentos e apertos de mão',
+      'Gestos que atrapalham a mensagem',
     ]],
-    ['Foco e resistência', [
-      'Técnica do pomodoro e variações',
-      'Procrastinação: entender para vencer',
-      'Estresse de provas',
-      'Sono e desempenho',
-      'Pausas e recuperação',
+    ['Ler contextos e pessoas', [
+      'O corpo no trabalho',
+      'Corpo nos relacionamentos',
+      'Desconforto e mentira: cuidados',
+      'Quando o corpo contradiz as palavras',
+      'Ler com respeito e discrição',
     ]],
-    ['Aprender ao longo da vida', [
-      'Estudar com trabalho e família',
-      'Leitura eficiente',
-      'Escrever e produzir textos',
-      'Aprender idiomas e novas habilidades',
-      'Seu plano de aprendizagem contínua',
+    ['Comunicar-se com o corpo', [
+      'Sua presença',
+      'Olhar, voz e postura',
+      'Corpo em apresentações',
+      'Na câmera e no celular',
+      'Praticar todos os dias',
     ]],
   ],
   'sono-qualidade-vida': [
-    ['Entendendo o sono', [
-      'Para que dormimos',
-      'O relógio biológico',
-      'Ciclos e fases do sono',
-      'Quanto sono você precisa',
-      'Sonhos, memória e aprendizagem',
+    ['Envelhecer é natural', [
+      'O corpo muda e isso é normal',
+      'O que a idade traz de bom',
+      'Mitos sobre envelhecer',
+      'Suas histórias valem ouro',
+      'Comparar-se menos',
     ]],
-    ['O que atrapalha', [
-      'Telas e luz noturna',
-      'Cafeína, álcool e alimentação',
-      'Estresse e pensamentos noturnos',
-      'Ruído, temperatura e colchão',
-      'Trabalho em turnos e mudanças de fuso',
+    ['Os sentimentos dessa fase', [
+      'Tristeza, saudade e mudança',
+      'Medos comuns desta fase',
+      'Seu valor não tem prazo de validade',
+      'Lutos de cada fase da vida',
+      'Pedir ajuda sem vergonha',
     ]],
-    ['Higiene do sono', [
-      'Rotina de dormir e acordar',
-      'Ritual noturno',
-      'O ambiente do quarto',
-      'Cochilos: quando ajudam',
-      'Erros comuns ao tentar dormir melhor',
+    ['Cuidar do corpo que muda', [
+      'Movimento e energia',
+      'Sono e alimentação',
+      'Check-ups e cuidados preventivos',
+      'Afeto e sexualidade',
+      'Limites e possibilidades',
     ]],
-    ['Sono e saúde', [
-      'Sono e humor',
-      'Sono e imunidade',
-      'Sono e peso',
-      'Sono e desempenho',
-      'Crianças, adolescentes e idosos',
+    ['Relações e novos papéis', [
+      'Família e filhos adultos',
+      'Amizades que nutrem',
+      'Solidão e companhia',
+      'Ser avô ou avó',
+      'Novos papéis sociais',
     ]],
-    ['Dormir bem para viver bem', [
-      'Insônia: quando buscar ajuda',
-      'Sono e relações',
-      'Viagens e mudanças de rotina',
-      'Mitos sobre o sono',
-      'Seu plano de sono',
+    ['Um futuro com sentido', [
+      'Planos e sonhos possíveis',
+      'Trabalhar, estudar, criar',
+      'Propósito e paz interior',
+      'Deixar um legado',
+      'Viver o presente',
     ]],
   ],
   'lideranca-equipes': [
@@ -1080,40 +1090,40 @@ const EDU_SHAPE = {
     ]],
   ],
   'criatividade-solucao-problemas': [
-    ['Criatividade em todos', [
-      'Mitos sobre criatividade',
-      'Como a mente cria',
-      'Curiosidade e observação',
-      'Bloqueios criativos',
-      'Ambientes que estimulam',
+    ['Beleza além do espelho', [
+      'O que a sociedade vende como beleza',
+      'Suas características únicas',
+      'Autoimagem x realidade',
+      'Beleza em todas as idades',
+      'Começar por dentro',
     ]],
-    ['Pensar melhor', [
-      'Pensamento divergente e convergente',
-      'Questionar suposições',
-      'Perspectivas diferentes',
-      'Analogias e conexões',
-      'Pensamento visual',
+    ['Conhecer sua imagem', [
+      'Espelho com gentileza',
+      'Fotos e redes sociais',
+      'Roupas que são suas',
+      'Cores e estilos que combinam',
+      'O que faz bem a você',
     ]],
-    ['Resolver problemas', [
-      'Definir o problema certo',
-      'Levantar possibilidades',
-      'Escolher e testar',
-      'Decidir com incerteza',
-      'Aprender com o que não deu certo',
+    ['Autocuidado com prazer', [
+      'Rotinas simples de cuidado',
+      'Pele, cabelo e saúde',
+      'Descanso e movimento',
+      'Cuidar sem exageros',
+      'Cuidado como respeito próprio',
     ]],
-    ['Criatividade aplicada', [
-      'Inovação no trabalho',
-      'Criatividade em casa',
-      'Crianças e criatividade',
-      'Criatividade em grupo',
-      'Ferramentas e métodos',
+    ['Segurança e presença', [
+      'Postura e olhar',
+      'Voz e sorriso',
+      'Comparar-se menos',
+      'Elogios e críticas',
+      'Sua beleza em movimento',
     ]],
-    ['Manter a chama', [
-      'Rotinas criativas',
-      'Projeto pessoal criativo',
-      'Críticas e feedback',
-      'Criatividade e bem-estar',
-      'Seu caderno de ideias',
+    ['Sua beleza no mundo', [
+      'Beleza no trabalho',
+      'Fotos e ocasiões especiais',
+      'Envelhecer com beleza',
+      'Inspirar outras pessoas',
+      'A beleza de ser você',
     ]],
   ],
 };
@@ -1129,6 +1139,8 @@ function toCurriculum(shape, moduleContents = []) {
 //   import TRG_MOD1 from '@/lib/apostila/trg/mod1';
 //   lessonContents['terapia-trg'] = [TRG_MOD1, ...]
 const lessonContents = {
+  'falar-em-publico': [FALAR_MOD1, FALAR_MOD2, FALAR_MOD3, FALAR_MOD4, FALAR_MOD5],
+  'financas-familia': [FIN_MOD1, FIN_MOD2, FIN_MOD3, FIN_MOD4, FIN_MOD5],
   'terapia-trg': [TRG_MOD1, TRG_MOD2, TRG_MOD3, TRG_MOD4, TRG_MOD5, TRG_MOD6, TRG_MOD7, TRG_MOD8, TRG_MOD9, TRG_MOD10],
   logoterapia: [LOGO_MOD1, LOGO_MOD2, LOGO_MOD3, LOGO_MOD4, LOGO_MOD5, LOGO_MOD6, LOGO_MOD7, LOGO_MOD8, LOGO_MOD9, LOGO_MOD10],
   'hipnoterapia-mentalista': [HIP_MOD1, HIP_MOD2, HIP_MOD3, HIP_MOD4, HIP_MOD5, HIP_MOD6, HIP_MOD7, HIP_MOD8, HIP_MOD9, HIP_MOD10],

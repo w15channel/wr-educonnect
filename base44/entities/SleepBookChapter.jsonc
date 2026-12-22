@@ -4,7 +4,7 @@
   "properties": {
     "book_id": {
       "type": "string",
-      "description": "ID da apostila de Sono e Qualidade de Vida"
+      "description": "ID da apostila de Como Aceitar que Est\u00e1 Envelhecendo"
     },
     "author_email": {
       "type": "string",
