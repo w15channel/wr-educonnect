@@ -6,6 +6,7 @@
 // possuem prova (mesmo curso + módulo) nunca são duplicados.
 
 import { courseModuleMeta } from './courseTasks.ts';
+import { NEW_COURSES } from './newCourses/index.ts';
 
 export interface ExamQuestionBlueprint {
   question: string;
@@ -29,9 +30,9 @@ export const EXAM_MAX_GRADE = 40;
 export const EXAM_CHOICE_COUNT = 5;
 export const EXAM_TEXT_COUNT = 5;
 
-interface ChoiceQ { q: string; o: [string, string, string, string]; c: number }
-interface TextQ { q: string }
-interface ModuleExamBank { choice: ChoiceQ[]; text: TextQ[] }
+export interface ChoiceQ { q: string; o: [string, string, string, string]; c: number }
+export interface TextQ { q: string }
+export interface ModuleExamBank { choice: ChoiceQ[]; text: TextQ[] }
 
 const EXAM_BANK: Record<string, ModuleExamBank[]> = {
   tcc: [
@@ -1188,8 +1189,15 @@ function buildExamDescription(moduleNumber: number, subtitle: string, lessons: s
 
 export function courseExamBlueprints(): CourseExamBlueprint[] {
   const out: CourseExamBlueprint[] = [];
-  for (const { course, courseLabel } of COURSE_ORDER) {
-    const bank = EXAM_BANK[course] || [];
+  const newExamBank: Record<string, ModuleExamBank[]> = Object.fromEntries(
+    NEW_COURSES.filter((entry) => entry.exams.length).map((entry) => [entry.course, entry.exams]),
+  );
+  const allOrder = [
+    ...COURSE_ORDER,
+    ...NEW_COURSES.map((entry) => ({ course: entry.course, courseLabel: entry.courseLabel })),
+  ];
+  for (const { course, courseLabel } of allOrder) {
+    const bank = EXAM_BANK[course] || newExamBank[course] || [];
     const meta = courseModuleMeta(course);
     bank.forEach((module, index) => {
       const moduleNumber = index + 1;

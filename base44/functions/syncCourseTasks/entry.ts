@@ -34,10 +34,12 @@ export default async function (req: Request): Promise<Response> {
     }
 
     const blueprints = courseTaskBlueprints();
+    const existingTaskTitles = new Set<string>();
     const existingTasks: any[] = await base44.asServiceRole.entities.Task.list('-created_date', 1000).catch(() => []);
 
     const byCourse = new Map<string, any[]>();
     for (const task of existingTasks) {
+      if (task?.type !== 'quiz' && task?.title) existingTaskTitles.add(String(task.title).trim().toLowerCase());
       const key = String(task?.course || '').trim().toLowerCase();
       if (!byCourse.has(key)) byCourse.set(key, []);
       byCourse.get(key)!.push(task);
@@ -62,12 +64,9 @@ export default async function (req: Request): Promise<Response> {
         return item;
       })();
 
-      const alreadyThere = courseTasks.some((task) =>
-        task.type !== 'quiz' && Number(task.module_number) === blueprint.module_number
-      );
-
-      if (alreadyThere) {
-        line.skippedModules.push(blueprint.module_number);
+      const titleKey = blueprint.title.trim().toLowerCase();
+      if (existingTaskTitles.has(titleKey)) {
+        if (!line.skippedModules.includes(blueprint.module_number)) line.skippedModules.push(blueprint.module_number);
         continue;
       }
 
@@ -80,8 +79,9 @@ export default async function (req: Request): Promise<Response> {
         max_grade: blueprint.max_grade,
         is_hidden: false,
       });
+      existingTaskTitles.add(titleKey);
       line.created += 1;
-      line.filledModules.push(blueprint.module_number);
+      if (!line.filledModules.includes(blueprint.module_number)) line.filledModules.push(blueprint.module_number);
       createdTotal += 1;
     }
 

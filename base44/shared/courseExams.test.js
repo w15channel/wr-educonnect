@@ -1,24 +1,36 @@
 import { describe, expect, it } from 'vitest';
 import { courseExamBlueprints, EXAM_MAX_GRADE, EXAM_CHOICE_COUNT, EXAM_TEXT_COUNT } from './courseExams.ts';
-import { courseTaskBlueprints } from './courseTasks.ts';
+import { courseTaskBlueprints, courseModuleMeta } from './courseTasks.ts';
+import { NEW_COURSES } from './newCourses/index.ts';
 
-const PROFESSIONAL = ['tcc', 'psicanalise', 'sexologia', 'aconselhamento-familiar', 'cuidados-idosos', 'consultoria-teologica'];
-const EDUCATIONAL = ['preparatorio-noivos-namorados', 'criacao-educacao-filhos', 'relacionamento-casais', 'sexualidade-conjugal', 'novos-relacionamentos'];
+const OLD_PROFESSIONAL = ['tcc', 'psicanalise', 'sexologia', 'aconselhamento-familiar', 'cuidados-idosos', 'consultoria-teologica'];
+const OLD_EDUCATIONAL = ['preparatorio-noivos-namorados', 'criacao-educacao-filhos', 'relacionamento-casais', 'sexualidade-conjugal', 'novos-relacionamentos'];
+const OLD_COURSES = [...OLD_PROFESSIONAL, ...OLD_EDUCATIONAL];
+const NEW_COURSE_IDS = NEW_COURSES.map((entry) => entry.course);
 
 describe('provas-base por curso e módulo', () => {
   const blueprints = courseExamBlueprints();
 
-  it('cobre os onze cursos com uma prova por módulo', () => {
-    expect(blueprints).toHaveLength(85);
-    for (const course of PROFESSIONAL) {
-      const exams = blueprints.filter((item) => item.course === course);
+  it('cobre os onze cursos antigos com uma prova por módulo e completa os novos progressivamente', () => {
+    const old = blueprints.filter((item) => OLD_COURSES.includes(item.course));
+    expect(old).toHaveLength(85);
+    for (const course of OLD_PROFESSIONAL) {
+      const exams = old.filter((item) => item.course === course);
       expect(exams, course).toHaveLength(10);
       expect(exams.map((item) => item.module_number), course).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
     }
-    for (const course of EDUCATIONAL) {
-      const exams = blueprints.filter((item) => item.course === course);
+    for (const course of OLD_EDUCATIONAL) {
+      const exams = old.filter((item) => item.course === course);
       expect(exams, course).toHaveLength(5);
       expect(exams.map((item) => item.module_number), course).toEqual([1, 2, 3, 4, 5]);
+    }
+    // Novos cursos: quando possuem provas cadastradas, cobrem todos os módulos da meta.
+    for (const course of NEW_COURSE_IDS) {
+      const exams = blueprints.filter((item) => item.course === course);
+      const meta = courseModuleMeta(course);
+      if (exams.length === 0) continue; // lote de provas ainda não publicado
+      expect(exams, course).toHaveLength(meta.length);
+      expect(exams.map((item) => item.module_number), course).toEqual(meta.map((_, i) => i + 1));
     }
   });
 
@@ -63,7 +75,7 @@ describe('provas-base por curso e módulo', () => {
         }
       });
     });
-    expect(seenQuestions.size).toBe(85 * (EXAM_CHOICE_COUNT + EXAM_TEXT_COUNT));
+    expect(seenQuestions.size).toBe(blueprints.length * (EXAM_CHOICE_COUNT + EXAM_TEXT_COUNT));
   });
 
   it('descreve a prova com os conteúdos do módulo correspondente', () => {
