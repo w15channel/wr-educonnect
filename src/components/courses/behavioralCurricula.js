@@ -133,6 +133,16 @@ import GES_MOD2 from '@/lib/apostila/educacionais/gestao-emocional-estresse/mod2
 import GES_MOD3 from '@/lib/apostila/educacionais/gestao-emocional-estresse/mod3';
 import GES_MOD4 from '@/lib/apostila/educacionais/gestao-emocional-estresse/mod4';
 import GES_MOD5 from '@/lib/apostila/educacionais/gestao-emocional-estresse/mod5';
+import SON_MOD1 from '@/lib/apostila/educacionais/sono-qualidade-vida/mod1';
+import SON_MOD2 from '@/lib/apostila/educacionais/sono-qualidade-vida/mod2';
+import SON_MOD3 from '@/lib/apostila/educacionais/sono-qualidade-vida/mod3';
+import SON_MOD4 from '@/lib/apostila/educacionais/sono-qualidade-vida/mod4';
+import SON_MOD5 from '@/lib/apostila/educacionais/sono-qualidade-vida/mod5';
+import CRI_MOD1 from '@/lib/apostila/educacionais/criatividade-solucao-problemas/mod1';
+import CRI_MOD2 from '@/lib/apostila/educacionais/criatividade-solucao-problemas/mod2';
+import CRI_MOD3 from '@/lib/apostila/educacionais/criatividade-solucao-problemas/mod3';
+import CRI_MOD4 from '@/lib/apostila/educacionais/criatividade-solucao-problemas/mod4';
+import CRI_MOD5 from '@/lib/apostila/educacionais/criatividade-solucao-problemas/mod5';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -1177,6 +1187,8 @@ const lessonContents = {
   'tecnicas-estudo-aprendizagem': [TEC_MOD1, TEC_MOD2, TEC_MOD3, TEC_MOD4, TEC_MOD5],
   'habitos-produtividade': [HAB_MOD1, HAB_MOD2, HAB_MOD3, HAB_MOD4, HAB_MOD5],
   'gestao-emocional-estresse': [GES_MOD1, GES_MOD2, GES_MOD3, GES_MOD4, GES_MOD5],
+  'sono-qualidade-vida': [SON_MOD1, SON_MOD2, SON_MOD3, SON_MOD4, SON_MOD5],
+  'criatividade-solucao-problemas': [CRI_MOD1, CRI_MOD2, CRI_MOD3, CRI_MOD4, CRI_MOD5],
   'terapia-trg': [TRG_MOD1, TRG_MOD2, TRG_MOD3, TRG_MOD4, TRG_MOD5, TRG_MOD6, TRG_MOD7, TRG_MOD8, TRG_MOD9, TRG_MOD10],
   logoterapia: [LOGO_MOD1, LOGO_MOD2, LOGO_MOD3, LOGO_MOD4, LOGO_MOD5, LOGO_MOD6, LOGO_MOD7, LOGO_MOD8, LOGO_MOD9, LOGO_MOD10],
   'hipnoterapia-mentalista': [HIP_MOD1, HIP_MOD2, HIP_MOD3, HIP_MOD4, HIP_MOD5, HIP_MOD6, HIP_MOD7, HIP_MOD8, HIP_MOD9, HIP_MOD10],
