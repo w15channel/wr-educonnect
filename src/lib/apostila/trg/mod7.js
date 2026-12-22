@@ -98,7 +98,7 @@ A escuta mantém a dupla consciência — dor e suporte simultâneos. A pessoa f
 
 Os registros da escuta preservam o essencial sem burocratizar. Notas sobre temas, padrões, reações, mudanças — registros que orientam sem transformar a sessão em ditado. Escutar bem e registrar bem não são opostos: registros cuidadosos são continuação da escuta. Documentar é preservar o fio do trabalho.
 
-4. PERGUNTAS QUE ABRIM, PERGUNTAS QUE FECHAM
+4. PERGUNTAS QUE ABREM, PERGUNTAS QUE FECHAM
 
 As perguntas são instrumentos de escuta. Perguntas abertas — "como foi isso para você?", "o que aconteceu por dentro?" — expandem a exploração; perguntas fechadas — "foi em 2019?", "era seu pai?" — confirmam dados. O repertório clínico usa as duas — com intenção. Saber perguntar é saber conduzir.
 
@@ -122,7 +122,7 @@ A devolutiva sobre o processo — "você notou como hoje foi diferente?" — con
 
 A escuta profunda, cultivada na clínica, se estende à vida. Pessoas que aprendem a escutar — a si mesmas e aos outros — constroem relações mais ricas e decisões mais alinhadas. A escuta é competência humana transversal — e o trabalho clínico que a treina forma pessoas melhores dentro e fora da sessão.
 
-Os profissionais que escutam bem descrevem a escuta como o coração do próprio ofício — mais que qualquer técnica, a qualidade da presença escutante. Essa convicção, compartilhada por mestres de diversas abordagens, orienta esta formação: técnicas refinas dentro de uma presença que escuta.
+Os profissionais que escutam bem descrevem a escuta como o coração do próprio ofício — mais que qualquer técnica, a qualidade da presença escutante. Essa convicção, compartilhada por mestres de diversas abordagens, orienta esta formação: técnicas refinadas dentro de uma presença que escuta.
 
 Esta aula fechou a escuta e a validação. A próxima trata da comunicação não violenta na prática clínica — a linguagem que limita sem ferir, que acolhe sem se perder, que comunica o difícil com clareza e cuidado. Com a escuta como base e a comunicação como expressão, a relação terapêutica se completa como instrumento de transformação.`,
 `COMUNICAÇÃO NÃO VIOLENTA NA PRÁTICA CLÍNICA
@@ -131,7 +131,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. A LINGUAGEM QUE NÃO FERE
 
-A comunicação não violenta (CNV), desenvolvida por Marshall Rosenberg, propõe uma linguagem que expressa sem culpar, ouve sem se defender e resolve conflitos sem dominar. Na prática clínica, ela é mais que método — é postura: tratar cada pessoa — e cada parte da pessoa — com dignidade mesmo nos momentos difíceis. A linguagem que não ferre é o instrumento cotidiano dessa postura.
+A comunicação não violenta (CNV), desenvolvida por Marshall Rosenberg, propõe uma linguagem que expressa sem culpar, ouve sem se defender e resolve conflitos sem dominar. Na prática clínica, ela é mais que método — é postura: tratar cada pessoa — e cada parte da pessoa — com dignidade mesmo nos momentos difíceis. A linguagem que não fere é o instrumento cotidiano dessa postura.
 
 Os quatro componentes da CNV têm aplicação clínica direta. Observação — descrever sem avaliar: "quando isso acontece" em vez de "sempre você". Sentimento — nomear o que se sente: "isso me entristece". Necessidade — identificar o que importa: "preciso de clareza". Pedido — formular o que se pede: "posso te perguntar mais?". A estrutura organiza comunicações difíceis — com clareza e respeito.
 
@@ -196,7 +196,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 A humildade cultural é a disposição de reconhecer os próprios limites de compreensão do outro e de se posicionar como aprendiz da experiência alheia. Na prática clínica, ela se traduz em curiosidade respeitosa — perguntar em vez de presumir; verificar em vez de generalizar. Profissionais com humildade cultural cometem menos erros de leitura — e constroem alianças mais fortes.
 
-Os erros de leitura cultural são comuns e custosos. Interpretar comportamentos culturais como sintomas; impor valores como universais; presumir semelhanças onde há diferenças significativos — cada erro mina a confiança e distorce a avaliação. A humildade cultural é a correção preventiva desses erros — e é uma competência que se treina, não um dom.
+Os erros de leitura cultural são comuns e custosos. Interpretar comportamentos culturais como sintomas; impor valores como universais; presumir semelhanças onde há diferenças significativas — cada erro mina a confiança e distorce a avaliação. A humildade cultural é a correção preventiva desses erros — e é uma competência que se treina, não um dom.
 
 O autoconhecimento cultural é o primeiro passo. Reconhecer os próprios valores, pressupostos e vieses culturais — de onde venho, o que considero normal, o que julgo desejável — dá ao profissional a consciência necessária para não projetá-los. Ninguém é culturalmente neutro — e admitir isso é honestidade profissional.
 
