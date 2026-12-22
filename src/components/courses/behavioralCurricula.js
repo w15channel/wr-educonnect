@@ -103,6 +103,21 @@ import FIN_MOD2 from '@/lib/apostila/educacionais/financas-familia/mod2';
 import FIN_MOD3 from '@/lib/apostila/educacionais/financas-familia/mod3';
 import FIN_MOD4 from '@/lib/apostila/educacionais/financas-familia/mod4';
 import FIN_MOD5 from '@/lib/apostila/educacionais/financas-familia/mod5';
+import AUTO_MOD1 from '@/lib/apostila/educacionais/autoestima-autoimagem/mod1';
+import AUTO_MOD2 from '@/lib/apostila/educacionais/autoestima-autoimagem/mod2';
+import AUTO_MOD3 from '@/lib/apostila/educacionais/autoestima-autoimagem/mod3';
+import AUTO_MOD4 from '@/lib/apostila/educacionais/autoestima-autoimagem/mod4';
+import AUTO_MOD5 from '@/lib/apostila/educacionais/autoestima-autoimagem/mod5';
+import COM_MOD1 from '@/lib/apostila/educacionais/comunicacao-assertiva/mod1';
+import COM_MOD2 from '@/lib/apostila/educacionais/comunicacao-assertiva/mod2';
+import COM_MOD3 from '@/lib/apostila/educacionais/comunicacao-assertiva/mod3';
+import COM_MOD4 from '@/lib/apostila/educacionais/comunicacao-assertiva/mod4';
+import COM_MOD5 from '@/lib/apostila/educacionais/comunicacao-assertiva/mod5';
+import LID_MOD1 from '@/lib/apostila/educacionais/lideranca-equipes/mod1';
+import LID_MOD2 from '@/lib/apostila/educacionais/lideranca-equipes/mod2';
+import LID_MOD3 from '@/lib/apostila/educacionais/lideranca-equipes/mod3';
+import LID_MOD4 from '@/lib/apostila/educacionais/lideranca-equipes/mod4';
+import LID_MOD5 from '@/lib/apostila/educacionais/lideranca-equipes/mod5';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -1141,6 +1156,9 @@ function toCurriculum(shape, moduleContents = []) {
 const lessonContents = {
   'falar-em-publico': [FALAR_MOD1, FALAR_MOD2, FALAR_MOD3, FALAR_MOD4, FALAR_MOD5],
   'financas-familia': [FIN_MOD1, FIN_MOD2, FIN_MOD3, FIN_MOD4, FIN_MOD5],
+  'autoestima-autoimagem': [AUTO_MOD1, AUTO_MOD2, AUTO_MOD3, AUTO_MOD4, AUTO_MOD5],
+  'comunicacao-assertiva': [COM_MOD1, COM_MOD2, COM_MOD3, COM_MOD4, COM_MOD5],
+  'lideranca-equipes': [LID_MOD1, LID_MOD2, LID_MOD3, LID_MOD4, LID_MOD5],
   'terapia-trg': [TRG_MOD1, TRG_MOD2, TRG_MOD3, TRG_MOD4, TRG_MOD5, TRG_MOD6, TRG_MOD7, TRG_MOD8, TRG_MOD9, TRG_MOD10],
   logoterapia: [LOGO_MOD1, LOGO_MOD2, LOGO_MOD3, LOGO_MOD4, LOGO_MOD5, LOGO_MOD6, LOGO_MOD7, LOGO_MOD8, LOGO_MOD9, LOGO_MOD10],
   'hipnoterapia-mentalista': [HIP_MOD1, HIP_MOD2, HIP_MOD3, HIP_MOD4, HIP_MOD5, HIP_MOD6, HIP_MOD7, HIP_MOD8, HIP_MOD9, HIP_MOD10],
