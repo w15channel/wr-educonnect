@@ -29,7 +29,7 @@ Na prática do reprocessamento, memórias de vínculo merecem atenção especial
 
 Os efeitos do trauma precoce se expressam de formas próprias em cada fase. Em bebês e crianças pequenas: regressões, irritabilidade, mudanças no sono e na alimentação, medo de separação intenso. Em crianças em idade escolar: dificuldades de concentração, sintomas corporais, retraimento ou agressividade, queda no desempenho. Em adolescentes: automutilação, uso de substâncias, comportamentos de risco, crises de identidade, conflitos intensos.
 
-Cada uma dessas expressões é linguagem. A criança que "desobedece" pode estar comunicando medo; o adolescente que "se coloca em risco" pode estar reencenando padrões que não consegue nomear. Ler comportamentos como comunicações — e não como defeitos — é a inversão de perspectiva que esta formação sustenta. Trás para a prática uma pergunta nova: o que este comportamento está tentando dizer?
+Cada uma dessas expressões é linguagem. A criança que "desobedece" pode estar comunicando medo; o adolescente que "se coloca em risco" pode estar reencenando padrões que não consegue nomear. Ler comportamentos como comunicações — e não como defeitos — é a inversão de perspectiva que esta formação sustenta. Traz para a prática uma pergunta nova: o que este comportamento está tentando dizer?
 
 A avaliação desenvolvimentista pergunta por marcos: quando os sintomas começaram, o que acontecia na vida, como se organizaram ao longo do tempo, o que mudou em cada transição. Essa linha do tempo funcional — não apenas cronológica — revela conexões que a avaliação de sintomas isolados nunca mostra. Traumas precoces deixam rastros em trajetórias inteiras.
 
@@ -39,7 +39,7 @@ A avaliação desenvolvimentista pergunta por marcos: quando os sintomas começa
 
 Traumas precoces não tratados ecoam pela vida adulta — e os estudos longitudinais o demonstram com consistência. Maiores riscos de transtornos de saúde mental, de doenças cardiovasculares e metabólicas, de dificuldades relacionais e de menor funcionamento ocupacional aparecem em coortes expostas a adversidades na infância, em diferentes países e contextos. Os dados são sóbrios — e finalmente estão orientando políticas de prevenção.
 
-Os ecos relacionais merecem destaque. Adultos com traumas precoscios frequentemente repetem padrões — escolhas de parceiros perigosos, dificuldades de confiança, hipervigilância em conflitos, medo de abandono que sabotam intimidade. Não por fatalismo, mas por expectativas aprendidas operando automaticamente. Reconhecer a origem desses padrões é o primeiro passo para interrompê-los.
+Os ecos relacionais merecem destaque. Adultos com traumas precoces frequentemente repetem padrões — escolhas de parceiros perigosos, dificuldades de confiança, hipervigilância em conflitos, medo de abandono que sabotam intimidade. Não por fatalismo, mas por expectativas aprendidas operando automaticamente. Reconhecer a origem desses padrões é o primeiro passo para interrompê-los.
 
 Os ecos identitários são profundos: crenças de defeito, sensação de ser diferente dos outros, vergonha crônica de si mesmo. Essas camadas identitárias — que este módulo aprofundará adiante — são o que torna traumas precoces tão abrangentes: atingem não apenas o que a pessoa vive, mas o que a pessoa acredita ser. Trabalhar identidade é trabalho de reprocessamento.
 
@@ -98,7 +98,7 @@ Os ciclos de controle produzem padrões psicológicos específicos — apego ao 
 
 O trabalho com sobreviventes de violência doméstica é trabalho de rede. Serviços de proteção, saúde, assistência social, moradia e trabalho — articular a rede amplia as opções de saída e sustentação. O profissional conhece a rede, respeita o tempo das decisões da pessoa e não pressiona escolhas que só ela pode fazer. Autonomia violada se reconstrói com autonomia respeitada.
 
-4. BULLING, ASSÉDIO E VIOLÊNCIA INSTITUCIONAL
+4. BULLYING, ASSÉDIO E VIOLÊNCIA INSTITUCIONAL
 
 Traumas repetidos também ocorrem em instituições — escolas, organizações, comunidades. O bullying prolongado, o assédio moral ou sexual, culturas institucionais de humilhação produzem traumas acumulados frequentemente minimizados: "era só brincadeira", "sempre foi assim". A minimização agrava o dano — invalida a experiência e impede o cuidado. Nomear a violência pelo que é é intervenção de primeira linha.
 

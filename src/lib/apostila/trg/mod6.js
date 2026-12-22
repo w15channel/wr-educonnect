@@ -80,7 +80,7 @@ A regulação fisiológica se treina como se treina qualquer capacidade: com pr�
 
 2. JANELA DE TOLERÂNCIA NA PRÁTICA DIÁRIA
 
-A janela de tolerance — a faixa de ativação em que se processa experiência sem se desorganizar — é o conceito operacional central desta aula. Dentro da janela, sente-se e funciona-se; acima dela, hiperativação — agitação, pânico, reatividade; abaixo dela, hipoativação — embotamento, desligamento, paralisia. Saber onde se está na janela é o primeiro passo da autorregulação.
+A janela de tolerância — a faixa de ativação em que se processa experiência sem se desorganizar — é o conceito operacional central desta aula. Dentro da janela, sente-se e funciona-se; acima dela, hiperativação — agitação, pânico, reatividade; abaixo dela, hipoativação — embotamento, desligamento, paralisia. Saber onde se está na janela é o primeiro passo da autorregulação.
 
 O mapa da janela se constrói com a pessoa. Identificar sinais pessoais de hiperativação — pensamentos acelerados, inquietação, irritabilidade — e de hipoativação — desânimo, fadiga pesada, sensação de ausência — cria um vocabulário compartilhado de estados. Esse vocabulário permite comunicação precisa durante o trabalho: "estou saindo da janela", "preciso reduzir". Precisão de linguagem é precisão de cuidado.
 
@@ -210,7 +210,7 @@ O sono é a ferramenta de recuperação mais poderosa que existe — e frequente
 
 Os distúrbios de sono no trauma são consistentes: insônia de conciliação, despertares frequentes, pesadelos, sono não reparador. Cada um tem mecanismos — hiperativação noturna, memórias ativadas, ritmos desregulados — e cada um tem intervenções. Higiene do sono, rituais noturnos, manejo de pesadelos, ajustes ambientais — o repertório de sono é amplo e eficaz.
 
-Os pesanellos merecem manejo específico. Técnicas de reescrita de sonhos, imagens de segurança pré-sono, acordar e ancorar após pesadelos — intervenções que reduzem a frequência e o impacto dos pesadelos traumáticos. Pesadelos bem manejados perdem o poder de estragar noites — e noites preservadas sustentam dias melhores. O trabalho noturno faz parte do trabalho diurno.
+Os pesadelos merecem manejo específico. Técnicas de reescrita de sonhos, imagens de segurança pré-sono, acordar e ancorar após pesadelos — intervenções que reduzem a frequência e o impacto dos pesadelos traumáticos. Pesadelos bem manejados perdem o poder de estragar noites — e noites preservadas sustentam dias melhores. O trabalho noturno faz parte do trabalho diurno.
 
 Quando os distúrbios de sono persistem apesar das intervenções, o encaminhamento médico se faz necessário — insônia crônica e apneias têm tratamentos específicos. O profissional reconhece os limites do próprio alcance e articula o cuidado médico. Sono é saúde — e cuidar de sono é cuidado interdisciplinar.
 
