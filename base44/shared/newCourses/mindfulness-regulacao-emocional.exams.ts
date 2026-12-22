@@ -1,0 +1,136 @@
+// Provas por módulo — mindfulness-regulacao-emocional (19 novos cursos, lote 5).
+
+import type { ModuleExamBank } from '../courseExams.ts';
+
+export const exams: ModuleExamBank[] = [
+  { choice: [
+    { q: 'O mindfulness aplicado em contextos clínicos caracteriza-se por:', o: ['Prática religiosa obrigatória', 'Atenção ao presente com curiosidade e abertura, em formato secular baseado em evidências', 'Técnica de relaxamento apenas', 'Estado hipnótico'], c: 1 },
+    { q: 'Atenção, consciência e presença relacionam-se da seguinte forma:', o: ['São sinônimos', 'São processos distintos e complementares: foco, percepção da experiência e contato com o momento', 'São etapas do sono', 'São traços fixos'], c: 1 },
+    { q: 'O piloto automático refere-se a:', o: ['Doença', 'Execução de ações com pouca consciência, estudada na pesquisa sobre mente vagante', 'Concentração profunda', 'Distúrbio de atenção'], c: 1 },
+    { q: 'Sobre as evidências de mindfulness, é correto afirmar que:', o: ['Comprovam curas milagrosas', 'São promissoras com efeitos moderados e limitações metodológicas reconhecidas', 'São inexistentes', 'Valem para qualquer condição'], c: 1 },
+    { q: 'A prática inicial de postura e respiração deve:', o: ['Forçar respiração profunda', 'Usar convites, respiração natural e adaptações ao corpo', 'Ser longa desde o início', 'Exigir posição de lótus'], c: 1 },
+  ], text: [
+    { q: 'Explique a relação entre tradição contemplativa e ciência no mindfulness.' },
+    { q: 'Diferencie atenção, consciência e presença.' },
+    { q: 'Descreva o mapeamento de piloto automático e distração em diário.' },
+    { q: 'Dimensione o que as evidências científicas mostram sobre mindfulness.' },
+    { q: 'Desenhe uma prática inicial de postura e respiração.' },
+  ] },
+  { choice: [
+    { q: 'A resposta de estresse agudo é:', o: ['Sempre patológica', 'Adaptativa de curta duração; o estresse crônico é o problema de saúde', 'Inexistente', 'Apenas psicológica'], c: 1 },
+    { q: 'A janela de tolerância descreve:', o: ['Limiar de dor', 'Faixa de ativação em que a pessoa se regula bem, entre hiper e hipoativação', 'Intervalo de atenção', 'Tolerância a frustração'], c: 1 },
+    { q: 'Entre as estratégias de regulação emocional, o mindfulness se aproxima de:', o: ['Supressão', 'Aceitação e reavaliação experiencial', 'Evitação', 'Controle externo'], c: 1 },
+    { q: 'A relação entre estresse e saúde é sustentada por:', o: ['Folclore', 'Evidências epidemiológicas e experimentais, com mecanismos em estudo', 'Crenças populares', 'Marketing'], c: 1 },
+    { q: 'Inserir práticas de regulação no cotidiano é favorecido por:', o: ['Metas rígidas', 'Ancoragem em hábitos, metas graduais e acompanhamento sem autocobrança', 'Práticas longas', 'Perfeccionismo'], c: 1 },
+  ], text: [
+    { q: 'Explique a fisiologia do estresse com base científica.' },
+    { q: 'Aplique a janela de tolerância em avaliação de caso.' },
+    { q: 'Relacione processos de regulação emocional e mindfulness.' },
+    { q: 'Analise estresse e saúde com base em evidências.' },
+    { q: 'Elabore um plano realista de práticas de regulação no cotidiano.' },
+  ] },
+  { choice: [
+    { q: 'O MBSR é um programa que:', o: ['Tem 4 semanas', 'Estrutura 8 semanas com práticas formais, informais e retiro, com evidências de redução de estresse', 'É terapia cognitiva', 'Trata apenas dor'], c: 1 },
+    { q: 'O MBCT tem indicação principal para:', o: ['Transtornos psicóticos', 'Prevenção de recaídas depressivas em pessoas com histórico', 'Ansiedade apenas', 'Bem-estar geral'], c: 1 },
+    { q: 'Adaptações de programas estruturados devem:', o: ['Descaracterizar o modelo', 'Preservar componentes ativos e documentar cada alteração', 'Reduzir duração sem critério', 'Ser improvisadas'], c: 1 },
+    { q: 'Práticas guiadas de qualidade exigem:', o: ['Linguagem de comando', 'Ritmo, pausas, cuidados e linguagem de convite', 'Música obrigatória', 'Improviso'], c: 1 },
+    { q: 'A avaliação de progresso em programas de mindfulness combina:', o: ['Apenas autorrelato', 'Instrumentos validados, medidas de contexto, prática e percepção', 'Apenas práticas', 'Observação apenas'], c: 1 },
+  ], text: [
+    { q: 'Descreva a estrutura do MBSR e suas evidências.' },
+    { q: 'Analise o MBCT na prevenção de recaídas depressivas.' },
+    { q: 'Proponha adaptações de programa a um contexto específico.' },
+    { q: 'Produza dois roteiros de práticas guiadas.' },
+    { q: 'Elabore um plano de avaliação de progresso em programa de mindfulness.' },
+  ] },
+  { choice: [
+    { q: 'Abrangência emocional na prática de mindfulness significa:', o: ['Suprimir emoções', 'Disposição a acolher emoções difíceis sem evitação excessiva', 'Intensidade emocional', 'Indiferença'], c: 1 },
+    { q: 'A autocompaixão, segundo as pesquisas, inclui:', o: ['Indulgência', 'Bondade consigo, humanidade compartilhada e atenção plena ao sofrimento', 'Autocobrança', 'Isolamento'], c: 1 },
+    { q: 'A ruminação é melhor abordada quando:', o: ['Reprimida', 'Reconhecida e desengajada por contato sensorial e reorientação', 'Analiticamente explorada sempre', 'Ignorada'], c: 1 },
+    { q: 'Sobre mindfulness e ansiedade, as evidências indicam:', o: ['Cura garantida', 'Efeitos moderados; outras intervenções podem ser preferíveis', 'Nenhum efeito', 'Piora constante'], c: 1 },
+    { q: 'A seleção de práticas para emoções difíceis deve considerar:', o: ['Padrão único', 'Nível de ativação (hiper ou hipo) e perfil da pessoa', 'Preferência do facilitador', 'Moda'], c: 1 },
+  ], text: [
+    { q: 'Descreva um plano de trabalho de abrangência emocional.' },
+    { q: 'Desenvolva um módulo de autocompaixão com base em evidências.' },
+    { q: 'Elabore um plano de redução de ruminação com atenção plena.' },
+    { q: 'Discuta o manejo de medo e ansiedade com abordagem informada.' },
+    { q: 'Organize práticas para emoções difíceis por perfil.' },
+  ] },
+  { choice: [
+    { q: 'O escaneamento corporal é uma prática de:', o: ['Relaxamento forçado', 'Varredura atencional pelas sensações corporais com linguagem de convite', 'Diagnóstico físico', 'Exercício'], c: 1 },
+    { q: 'O movimento consciente em programas de mindfulness:', o: ['Substitui exercício físico', 'Integra atenção interoceptiva ao movimento, com adaptações de acessibilidade', 'É ioga religiosa', 'É opcional e sem evidências'], c: 1 },
+    { q: 'Sobre sono e mindfulness, sabe-se que:', o: ['Substitui tratamento de insônia', 'Pode auxiliar qualidade percebida, integrado à higiene do sono', 'É contraindicado', 'Cura apneia'], c: 1 },
+    { q: 'A alimentação consciente deve:', o: ['Restrigir dietas', 'Trabalhar atenção a fome, saciedade e experiência, sem reforçar culpas', 'Substituir nutricionista', 'Ser obrigatória'], c: 1 },
+    { q: 'A integração corpo-mente em plano de prática é favorecida por:', o: ['Práticas isoladas', 'Combinação progressiva de práticas corporais, atencionais e emocionais', 'Metas estéticas', 'Improviso'], c: 1 },
+  ], text: [
+    { q: 'Elabore um roteiro seguro de escaneamento corporal.' },
+    { q: 'Descreva movimento consciente e suas evidências.' },
+    { q: 'Relacione sono e prática de atenção plena em um plano.' },
+    { q: 'Aplicação de alimentação consciente com critérios responsáveis.' },
+    { q: 'Construa um plano de integração corpo-mente de oito semanas.' },
+  ] },
+  { choice: [
+    { q: 'A escuta atenta em contextos relacionais envolve:', o: ['Preparar respostas', 'Atenção plena ao interlocutor, suspensão de julgamento e verificação de compreensão', 'Conselhos rápidos', 'Silêncio total'], c: 1 },
+    { q: 'A comunicação não reativa caracteriza-se por:', o: ['Passividade', 'Pausa, descrição sem acusação e pedido claro', 'Controle do outro', 'Evitação de conflitos'], c: 1 },
+    { q: 'O uso de presença em conflitos exige:', o: ['Resolver tudo na hora', 'Autorregulação, escuta e limites do que é mediação', 'Autoridade', 'Silêncio'], c: 1 },
+    { q: 'A compaixão, segundo as pesquisas, distingue-se de empatia exaustiva porque:', o: ['É igual', 'Inclui cuidado ativo com regulação, sem absorção do sofrimento', 'É mais intensa', 'Não tem base científica'], c: 1 },
+    { q: 'Práticas relacionais baseadas em atenção plena são adequadas quando:', o: ['Substituem terapia de casal', 'Trabalham comunicação e presença com limites de escopo claros', 'São obrigatórias', 'Evitam conflitos'], c: 1 },
+  ], text: [
+    { q: 'Desenvolva um módulo de treino de escuta atenta.' },
+    { q: 'Elabore um plano de comunicação não reativa.' },
+    { q: 'Proponha um protocolo de presença em conflitos.' },
+    { q: 'Analise compaixão e vínculos com base em evidências.' },
+    { q: 'Desenhe práticas relacionais com limites éticos claros.' },
+  ] },
+  { choice: [
+    { q: 'Programas de mindfulness em trabalho devem evitar:', o: ['Práticas breves', 'Promessas de produtividade e culpabilização de trabalhadores', 'Avaliação', 'Formação'], c: 1 },
+    { q: 'Em educação, programas de mindfulness são:', o: ['Terapia em sala', 'Intervenções educacionais com encaminhamento de demandas clínicas', 'Substitutos de pedagogia', 'Avaliações'], c: 1 },
+    { q: 'Em saúde, o uso de mindfulness para profissionais busca principalmente:', o: ['Aumentar jornada', 'Prevenção de desgaste e regulação em contextos de pressão', 'Diagnóstico', 'Substituir supervisão'], c: 1 },
+    { q: 'Em esportes e desempenho, mindfulness contribui por:', o: ['Aumentar força', 'Foco atencional e regulação emocional, com efeitos moderados', 'Substituir treino', 'Garantir vitórias'], c: 1 },
+    { q: 'Adaptações da atenção plena a contextos diversos devem:', o: ['Padronizar tudo', 'Ajustar linguagem e práticas preservando mecanismos de ação', 'Abandonar programas', 'Ser improvisadas'], c: 1 },
+  ], text: [
+    { q: 'Elabore um programa de mindfulness para contexto de trabalho.' },
+    { q: 'Proponha um programa educacional de atenção plena.' },
+    { q: 'Descreva uso de mindfulness em saúde (profissionais e pacientes).' },
+    { q: 'Aplicação em esportes e desempenho com expectativas realistas.' },
+    { q: 'Elabore critérios de adaptação a diferentes contextos.' },
+  ] },
+  { choice: [
+    { q: 'A condução de práticas guiadas exige do facilitador:', o: ['Performance', 'Preparação, ritmo, pausas, linguagem de convite e encerramento gradual', 'Improviso', 'Leitura de roteiro'], c: 1 },
+    { q: 'A linguagem do facilitador deve ser:', o: ['Impositiva', 'Inclusiva, secular e convidativa', 'Técnica e densa', 'Espiritual'], c: 1 },
+    { q: 'Grupos de prática sustentáveis são favorecidos por:', o: ['Rituais religiosos', 'Estrutura consistente, acordos e linguagem secular de abertura e fechamento', 'Improviso', 'Público aberto'], c: 1 },
+    { q: 'A segurança na facilitação exige atenção a:', o: ['Apenas conforto físico', 'Vulnerabilidades, reações adversas e limites de escopo', 'Número de inscritos', 'Horários'], c: 1 },
+    { q: 'Os critérios de encaminhamento servem para:', o: ['Afastar clientes', 'Identificar demandas que exigem saúde mental ou médica especializada', 'Reduzir responsabilidade', 'Aumentar rede'], c: 1 },
+  ], text: [
+    { q: 'Descreva a condução profissional de práticas guiadas.' },
+    { q: 'Analise linguagem e presença do facilitador.' },
+    { q: 'Elabore o planejamento de um grupo regular de prática.' },
+    { q: 'Redija um protocolo de segurança e limites na facilitação.' },
+    { q: 'Defina critérios de encaminhamento para facilitadores.' },
+  ] },
+  { choice: [
+    { q: 'A pesquisa em mindfulness caracteriza-se por:', o: ['Certezas consolidadas', 'Crescimento, debates metodológicos e lacunas reconhecidas', 'Ausência de estudos', 'Métodos únicos'], c: 1 },
+    { q: 'Instrumentos de avaliação de mindfulness têm como limitação comum:', o: ['Preço', 'Autorrelato e viés de desejo social', 'Extensão', 'Idioma'], c: 1 },
+    { q: 'A leitura crítica de estudos de mindfulness exige avaliar:', o: ['Apenas conclusões', 'Definição adotada, grupo controle, medidas, vieses e validade externa', 'Autoria', 'Periódico'], c: 1 },
+    { q: 'A atualização continuada em mindfulness é:', o: ['Opcional', 'Compromisso profissional em campo em evolução', 'Apenas inicial', 'Substituída por prática'], c: 1 },
+    { q: 'Boas práticas de mindfulness com base em evidências implicam:', o: ['Protocolos fixos', 'Condutas com força de evidência declarada, segurança e auditoria', 'Apenas experiência', 'Promessas'], c: 1 },
+  ], text: [
+    { q: 'Sintetize o estado da arte da pesquisa em mindfulness.' },
+    { q: 'Selecione instrumentos de avaliação para programas de mindfulness.' },
+    { q: 'Realize a leitura crítica de dois estudos sobre mindfulness.' },
+    { q: 'Monte seu plano de atualização continuada.' },
+    { q: 'Consolide boas práticas de mindfulness para sua atuação.' },
+  ] },
+  { choice: [
+    { q: 'O plano pessoal de prática do facilitador é importante porque:', o: ['É exigência', 'Sustenta autenticidade, segurança e compreensão experiencial', 'Substitui formação', 'É opcional'], c: 1 },
+    { q: 'O estudo de caso em facilitação de mindfulness deve explicitar:', o: ['Apenas resultados', 'Escolhas de práticas, justificativas, dificuldades e ajustes', 'Identidade dos participantes', 'Apenas teoria'], c: 1 },
+    { q: 'A supervisão em facilitação de mindfulness busca:', o: ['Avaliar facilitadores', 'Segurança, fidelidade a programas e desenvolvimento de competências', 'Controlar grupos', 'Substituir estudos'], c: 1 },
+    { q: 'O compromisso ético do facilitador inclui:', o: ['Apenas sigilo', 'Secularismo respeitoso, honestidade sobre evidências, segurança e encaminhamentos', 'Promessas espirituais', 'Marketing'], c: 1 },
+    { q: 'A integração final da formação em mindfulness resulta em:', o: ['Certificação', 'Prática coerente que articula ciência, facilitação e ética', 'Rigidez', 'Fim dos estudos'], c: 1 },
+  ], text: [
+    { q: 'Elabore seu plano pessoal de prática sustentável.' },
+    { q: 'Apresente um estudo de caso em facilitação de mindfulness.' },
+    { q: 'Estruture seu plano de supervisão profissional.' },
+    { q: 'Redija seu compromisso ético para facilitação de mindfulness.' },
+    { q: 'Defina seus próximos passos de integração profissional.' },
+  ] },
+];
