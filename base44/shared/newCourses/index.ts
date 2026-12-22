@@ -41,6 +41,14 @@ import { tasks as finTasks } from './financas-familia.tasks.ts';
 import { exams as finExams } from './financas-familia.exams.ts';
 import { tasks as autoTasks } from './autoestima-autoimagem.tasks.ts';
 import { exams as autoExams } from './autoestima-autoimagem.exams.ts';
+import { tasks as gestTasks } from './gestao-emocional-estresse.tasks.ts';
+import { exams as gestExams } from './gestao-emocional-estresse.exams.ts';
+import { tasks as habTasks } from './habitos-produtividade.tasks.ts';
+import { exams as habExams } from './habitos-produtividade.exams.ts';
+import { tasks as comTasks } from './comunicacao-assertiva.tasks.ts';
+import { exams as comExams } from './comunicacao-assertiva.exams.ts';
+import { tasks as tecTasks } from './tecnicas-estudo-aprendizagem.tasks.ts';
+import { exams as tecExams } from './tecnicas-estudo-aprendizagem.exams.ts';
 
 export const NEW_COURSES: NewCourseEntry[] = [
   {
@@ -126,5 +134,33 @@ export const NEW_COURSES: NewCourseEntry[] = [
     division: 'educacionais',
     tasks: autoTasks,
     exams: autoExams,
+  },
+  {
+    course: 'gestao-emocional-estresse',
+    courseLabel: 'Gestão Emocional e Estresse',
+    division: 'educacionais',
+    tasks: gestTasks,
+    exams: gestExams,
+  },
+  {
+    course: 'habitos-produtividade',
+    courseLabel: 'Hábitos e Produtividade',
+    division: 'educacionais',
+    tasks: habTasks,
+    exams: habExams,
+  },
+  {
+    course: 'comunicacao-assertiva',
+    courseLabel: 'Comunicação Assertiva',
+    division: 'educacionais',
+    tasks: comTasks,
+    exams: comExams,
+  },
+  {
+    course: 'tecnicas-estudo-aprendizagem',
+    courseLabel: 'Técnicas de Estudo e Aprendizagem',
+    division: 'educacionais',
+    tasks: tecTasks,
+    exams: tecExams,
   },
 ];
