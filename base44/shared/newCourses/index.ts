@@ -23,6 +23,10 @@ import { tasks as logoTasks } from './logoterapia.tasks.ts';
 import { exams as logoExams } from './logoterapia.exams.ts';
 import { tasks as hipnoTasks } from './hipnoterapia-mentalista.tasks.ts';
 import { exams as hipnoExams } from './hipnoterapia-mentalista.exams.ts';
+import { tasks as contTasks } from './contacao-terapeutica.tasks.ts';
+import { exams as contExams } from './contacao-terapeutica.exams.ts';
+import { tasks as dbtTasks } from './terapia-dialitica.tasks.ts';
+import { exams as dbtExams } from './terapia-dialitica.exams.ts';
 
 export const NEW_COURSES: NewCourseEntry[] = [
   {
@@ -45,5 +49,19 @@ export const NEW_COURSES: NewCourseEntry[] = [
     division: 'profissionalizantes',
     tasks: hipnoTasks,
     exams: hipnoExams,
+  },
+  {
+    course: 'contacao-terapeutica',
+    courseLabel: 'Contação de Histórias Terapêutica',
+    division: 'profissionalizantes',
+    tasks: contTasks,
+    exams: contExams,
+  },
+  {
+    course: 'terapia-dialitica',
+    courseLabel: 'Terapia Dialética Comportamental (DBT)',
+    division: 'profissionalizantes',
+    tasks: dbtTasks,
+    exams: dbtExams,
   },
 ];
