@@ -1,0 +1,136 @@
+// Provas por módulo — analise-comportamento-aplicada (19 novos cursos, lote 4).
+
+import type { ModuleExamBank } from '../courseExams.ts';
+
+export const exams: ModuleExamBank[] = [
+  { choice: [
+    { q: 'A análise do comportamento estuda o comportamento humano como:', o: ['Expressão de estruturas mentais', 'Evento selecionado por contingências e influenciado pelo ambiente e história', 'Fenômeno biológico apenas', 'Fato cultural apenas'], c: 1 },
+    { q: 'Comportamento respondente difere do operante porque:', o: ['É voluntário', 'É eliciado por estímulos precedentes, enquanto o operante é selecionado por consequências', 'Não é aprendido', 'É mais complexo'], c: 1 },
+    { q: 'Sobre punição, é correto afirmar que:', o: ['É o procedimento de primeira escolha', 'Tem efeitos colaterais documentados e deve ser evitada em favor de alternativas', 'Elimina o comportamento sempre', 'É isenta de questões éticas'], c: 1 },
+    { q: 'A generalização de mudanças:', o: ['Ocorre automaticamente', 'Precisa ser planejada desde o início com múltiplos contextos e estímulos', 'É impossível', 'Depende apenas de motivação'], c: 1 },
+    { q: 'A ética na análise do comportamento exige:', o: ['Resultados acima de tudo', 'Consentimento, procedimentos menos restritivos e proteção de vulneráveis', 'Sigilo absoluto', 'Liberdade total de técnicas'], c: 1 },
+  ], text: [
+    { q: 'Explique os princípios que regem o comportamento humano na análise do comportamento.' },
+    { q: 'Diferencie comportamento respondente e operante com exemplos.' },
+    { q: 'Analise reforçamento e punição com cuidados éticos.' },
+    { q: 'Descreva como planejar generalização e manutenção de mudanças.' },
+    { q: 'Redija princípios éticos para a aplicação da análise do comportamento.' },
+  ] },
+  { choice: [
+    { q: 'A análise funcional busca identificar:', o: ['Causas mentais', 'Variáveis ambientais e contingências que mantêm o comportamento', 'Diagnósticos', 'Traços de personalidade'], c: 1 },
+    { q: 'Registros e observação confiáveis exigem:', o: ['Improviso', 'Definição operacional, treino de observadores e fidedignidade', 'Memória dos envolvidos', 'Apenas tecnologia'], c: 1 },
+    { q: 'O desenho experimental em análise funcional:', o: ['É sempre obrigatório', 'Testa hipóteses funcionais com controle de variáveis, dentro de limites éticos', 'Substitui a entrevista', 'É proibido com crianças'], c: 1 },
+    { q: 'Uma hipótese funcional é válida quando:', o: ['Soa plausível', 'Gera previsões testáveis confirmadas por dados', 'É aceita pela família', 'Vem de manual'], c: 1 },
+    { q: 'O planejamento de intervenções a partir de hipótese funcional requer:', o: ['Protocolos fixos', 'Coerência entre função identificada e procedimento, com monitoramento contínuo', 'Improviso clínico', 'Apenas reforçamento'], c: 1 },
+  ], text: [
+    { q: 'Mapeie variáveis ambientais em um caso de comportamento-problema.' },
+    { q: 'Construa um sistema de registro e observação confiável.' },
+    { q: 'Desenhe uma análise funcional com controle experimental cuidadoso.' },
+    { q: 'Formule hipóteses funcionais verificáveis para um comportamento.' },
+    { q: 'Elabore um plano de intervenção derivado de hipótese funcional.' },
+  ] },
+  { choice: [
+    { q: 'Definição operacional de comportamento deve ser:', o: ['Subjetiva', 'Observável, mensurável e aplicável por diferentes observadores', 'Curta apenas', 'Baseada em intenções'], c: 1 },
+    { q: 'Fidedignidade entre avaliadores serve para:', o: ['Avaliar avaliadores', 'Garantir consistência da medida e qualidade dos dados', 'Substituir treino', 'Burocracia'], c: 1 },
+    { q: 'A seleção de alvos prioritários considera:', o: ['Apenas preferência do profissional', 'Segurança, impacto funcional, desenvolvimento e valores da família', 'Apenas diagnóstico', 'Ordem alfabética'], c: 1 },
+    { q: 'A linha de base permite:', o: ['Adiar intervenção', 'Avaliar efeito real da intervenção comparando tendências prévias', 'Diagnosticar', 'Medir apenas sintomas'], c: 1 },
+    { q: 'A avaliação continuada de resultados é importante porque:', o: ['É exigência legal apenas', 'Sustenta decisões baseadas em dados e melhoria de serviços', 'Substitui supervisão', 'Aumenta honorários'], c: 1 },
+  ], text: [
+    { q: 'Produza definições operacionais de cinco comportamentos.' },
+    { q: 'Elabore um plano de garantia de fidedignidade de medição.' },
+    { q: 'Descreva um processo de seleção de alvos prioritários.' },
+    { q: 'Explique linha de base e monitoramento de progresso.' },
+    { q: 'Implante um sistema de avaliação continuada de resultados.' },
+  ] },
+  { choice: [
+    { q: 'O reforçamento diferencial consiste em:', o: ['Reforçar tudo', 'Reforçar comportamentos desejados e extinguir indesejados de forma planejada', 'Punir indesejados', 'Reforçar aleatoriamente'], c: 1 },
+    { q: 'Modelagem e encadeamento são procedimentos de:', o: ['Extinção', 'Ensino de repertórios complexos por aproximações sucessivas e passos objetivos', 'Punição', 'Avaliação'], c: 1 },
+    { q: 'A transferência de controle é necessária porque:', o: ['Prompts devem permanecer', 'Respostas precisam passar ao controle de estímulos naturais', 'Auxílio acelera sempre', 'Controle artificial é suficiente'], c: 1 },
+    { q: 'O treino de habilidades eficaz inclui:', o: ['Apenas instrução verbal', 'Avaliação do repertório, ensino, prática, feedback e generalização', 'Apenas modelagem', 'Observação livre'], c: 1 },
+    { q: 'No manejo de comportamentos desafiantes, a prioridade é:', o: ['Contenção física', 'Prevenção, ensino de alternativas e reforçamento diferencial, com dignidade', 'Punição', 'Isolamento'], c: 1 },
+  ], text: [
+    { q: 'Selecione procedimentos de reforçamento para diferentes objetivos.' },
+    { q: 'Desenvolva um plano de modelagem e encadeamento.' },
+    { q: 'Explique controle de estímulos e transferência de controle.' },
+    { q: 'Desenhe um programa completo de treino de habilidades.' },
+    { q: 'Elabore um plano de manejo de comportamentos desafiantes com dignidade.' },
+  ] },
+  { choice: [
+    { q: 'Em educação, a análise do comportamento contribui por:', o: ['Substituir professores', 'Avaliação funcional, ensino de repertórios e apoio a contingências em sala', 'Diagnósticos', 'Currículos'], c: 1 },
+    { q: 'Em saúde, a análise do comportamento atua em:', o: ['Tratamentos médicos', 'Adesão a tratamentos e comportamentos de saúde, em colaboração com a equipe', 'Diagnóstico clínico', 'Prescrição'], c: 1 },
+    { q: 'Em organizações, intervenções comportamentais devem:', o: ['Manipular trabalhadores', 'Redesenhar contingências com participação e salvaguardas éticas', 'Aumentar metas', 'Eliminar feedback'], c: 1 },
+    { q: 'Em esportes e desempenho, o trabalho comportamental foca em:', o: ['Psicoterapia de atletas', 'Treino de repertórios, feedback e manejo de contingências', 'Diagnóstico psicológico', 'Competição'], c: 1 },
+    { q: 'Em contextos comunitários, o profissional deve atuar como:', o: ['Especialista externo', 'Parceiro, com participação local e evitando estigmatização', 'Gestor', 'Pesquisador apenas'], c: 1 },
+  ], text: [
+    { q: 'Proponha aplicação da análise do comportamento em educação.' },
+    { q: 'Elabore um plano de atuação comportamental em saúde.' },
+    { q: 'Descreva um projeto de análise do comportamento organizacional.' },
+    { q: 'Apresente aplicação em esportes e desempenho.' },
+    { q: 'Proponha um programa para contexto comunitário.' },
+  ] },
+  { choice: [
+    { q: 'O automonitoramento contribui para a autorregulação quando:', o: ['Vira autocobrança', 'É simples, sustentável e usado para ajustes sem julgamento', 'É obrigatório', 'Substitui objetivos'], c: 1 },
+    { q: 'O controle de estímulos no cotidiano envolve:', o: ['Apenas lembretes', 'Redesenho ambiental com estímulos facilitadores e redução de impedidores', 'Força de vontade', 'Controle externo'], c: 1 },
+    { q: 'O contrato comportamental é mais eficaz quando:', o: ['É imposto', 'É negociado com participação, critérios claros e consequências proporcionais', 'Não tem revisão', 'Uma parte define'], c: 1 },
+    { q: 'A prevenção de recaídas distingue:', o: ['Falha e fracasso', 'Lapso (evento isolado) e recaída (retorno do padrão)', 'Sucesso e insucesso', 'Diagnóstico e prognóstico'], c: 1 },
+    { q: 'A generalização para a vida diária exige:', o: ['Esperar que ocorra', 'Treino em contextos variados e envolvimento do contexto', 'Apenas sessões', 'Tecnologia'], c: 1 },
+  ], text: [
+    { q: 'Desenvolva um programa de automonitoramento para um hábito.' },
+    { q: 'Proponha um plano de controle de estímulos no cotidiano.' },
+    { q: 'Elabore um contrato comportamental completo.' },
+    { q: 'Planeje prevenção de recaídas para mudança de comportamento.' },
+    { q: 'Descreva como promover generalização para a vida diária.' },
+  ] },
+  { choice: [
+    { q: 'A orientação de pais baseada em evidências inclui:', o: ['Culpar pais', 'Psicoeducação, ensino de contingências e apoio sem julgamento', 'Rigidez', 'Apenas punições'], c: 1 },
+    { q: 'O treino de habilidades sociais eficaz envolve:', o: ['Apenas teoria', 'Avaliação, ensino, prática com feedback e generalização', 'Observação', 'Grupos grandes'], c: 1 },
+    { q: 'Selecionar intervenções baseadas em evidências exige:', o: ['Moda', 'Avaliar suporte de pesquisa, aplicabilidade e limites', 'Experiência apenas', 'Preço'], c: 1 },
+    { q: 'O trabalho em rede intersetorial é favorecido por:', o: ['Ações isoladas', 'Papéis definidos, comunicação com proteção de dados e cuidado compartilhado', 'Silos institucionais', 'Informalidade'], c: 1 },
+    { q: 'A adaptação cultural de procedimentos deve:', o: ['Padronizar tudo', 'Ajustar forma preservando mecanismos, com avaliação cultural', 'Ignorar cultura', 'Abandonar procedimentos'], c: 1 },
+  ], text: [
+    { q: 'Elabore um programa de orientação de pais e cuidadores.' },
+    { q: 'Desenhe um programa de treino de habilidades sociais.' },
+    { q: 'Construa um guia de seleção de intervenções baseadas em evidências.' },
+    { q: 'Proponha um plano de trabalho em rede intersetorial.' },
+    { q: 'Discuta adaptação cultural de procedimentos comportamentais.' },
+  ] },
+  { choice: [
+    { q: 'O método científico aplicado ao comportamento exige:', o: ['Opinião de especialistas', 'Pergunta testável, definição operacional, dados e conclusão limitada', 'Senso comum', 'Apenas intuição'], c: 1 },
+    { q: 'Desenhos experimentais de linha de base múltipla são úteis porque:', o: ['São simples de analisar', 'Avaliam efeito com controle sem retirar intervenção', 'Sempre são usados', 'Dispensam dados'], c: 1 },
+    { q: 'A análise visual de dados comportamentais considera:', o: ['Apenas médias', 'Nível, tendência e variabilidade entre fases', 'Apenas picos', 'Correlações'], c: 1 },
+    { q: 'A leitura crítica de estudos da área deve avaliar:', o: ['Apenas resultados', 'Definições, fidedignidade, desenho, controle e generalização', 'Autoria', 'Revista'], c: 1 },
+    { q: 'A divulgação científica responsável deve:', o: ['Simplificar sem precisão', 'Dimensionar evidências e evitar promessas de cura', 'Impressionar', 'Evitar controvérsias'], c: 1 },
+  ], text: [
+    { q: 'Aplique o método científico ao estudo de um comportamento.' },
+    { q: 'Elabore dois desenhos experimentais simples.' },
+    { q: 'Analise dados comportamentais de um caso fictício.' },
+    { q: 'Realize a leitura crítica de estudos em análise do comportamento.' },
+    { q: 'Produza um material de divulgação científica responsável.' },
+  ] },
+  { choice: [
+    { q: 'A supervisão em análise do comportamento protege clientes ao:', o: ['Controlar terapeutas', 'Garantir fidelidade a procedimentos, ética e qualificação técnica', 'Substituir formação', 'Avaliar desempenho apenas'], c: 1 },
+    { q: 'O desenvolvimento de competências é favorecido por:', o: ['Experiência apenas', 'Matriz de competências, autoavaliação e atividades formativas dirigidas', 'Tempo de carreira', 'Títulos'], c: 1 },
+    { q: 'O feedback eficaz de desempenho é:', o: ['Geral e raro', 'Específico, baseado em dados e orientado a ação', 'Punitivo', 'Opcional'], c: 1 },
+    { q: 'A atualização continuada em análise do comportamento é:', o: ['Dispensável', 'Compromisso técnico-científico permanente', 'Apenas inicial', 'Substituída por prática'], c: 1 },
+    { q: 'Comunidades de prática produtivas caracterizam-se por:', o: ['Opinião sem base', 'Discussão com evidências, respeito e colaboração', 'Competição', 'Isolamento'], c: 1 },
+  ], text: [
+    { q: 'Estruture um plano de supervisão em análise do comportamento.' },
+    { q: 'Elabore seu plano de desenvolvimento de competências técnicas.' },
+    { q: 'Implante um sistema de feedback e avaliação de desempenho.' },
+    { q: 'Monte um plano de atualização continuada na área.' },
+    { q: 'Descreva como participar de comunidades de prática produtivas.' },
+  ] },
+  { choice: [
+    { q: 'Diante de pressão institucional por resultados rápidos, a resposta ética é:', o: ['Aceitar metas', 'Documentar limites, recusar procedimentos inadequados e buscar supervisão', 'Acelerar procedimentos', 'Silenciar'], c: 1 },
+    { q: 'A garantia de direitos e dignidade inclui:', o: ['Apenas consentimento', 'Consentimento, assentimento, privacidade e procedimentos menos restritivos', 'Apenas sigilo', 'Registros'], c: 1 },
+    { q: 'O estudo de caso em análise do comportamento deve apresentar:', o: ['Apenas resultados', 'Definições, dados, análise funcional, intervenção e limitações', 'Apenas relatos', 'Gráficos apenas'], c: 1 },
+    { q: 'O planejamento de prática profissional responsável inclui:', o: ['Apenas honorários', 'Escopo, fluxos, documentação, encaminhamentos e qualidade', 'Marketing', 'Apenas agenda'], c: 1 },
+    { q: 'A integração final da formação busca:', o: ['Certificação', 'Síntese de fundamentos, prática e ética com próximos passos definidos', 'Revisão teórica', 'Encerramento'], c: 1 },
+  ], text: [
+    { q: 'Aplique códigos de ética a casos-limite da área.' },
+    { q: 'Elabore um protocolo de garantia de direitos e dignidade.' },
+    { q: 'Apresente um estudo de caso em análise do comportamento.' },
+    { q: 'Planeje sua prática profissional responsável.' },
+    { q: 'Consolide seus aprendizados e defina próximos passos.' },
+  ] },
+];
