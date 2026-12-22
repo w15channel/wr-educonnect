@@ -118,6 +118,21 @@ import LID_MOD2 from '@/lib/apostila/educacionais/lideranca-equipes/mod2';
 import LID_MOD3 from '@/lib/apostila/educacionais/lideranca-equipes/mod3';
 import LID_MOD4 from '@/lib/apostila/educacionais/lideranca-equipes/mod4';
 import LID_MOD5 from '@/lib/apostila/educacionais/lideranca-equipes/mod5';
+import TEC_MOD1 from '@/lib/apostila/educacionais/tecnicas-estudo-aprendizagem/mod1';
+import TEC_MOD2 from '@/lib/apostila/educacionais/tecnicas-estudo-aprendizagem/mod2';
+import TEC_MOD3 from '@/lib/apostila/educacionais/tecnicas-estudo-aprendizagem/mod3';
+import TEC_MOD4 from '@/lib/apostila/educacionais/tecnicas-estudo-aprendizagem/mod4';
+import TEC_MOD5 from '@/lib/apostila/educacionais/tecnicas-estudo-aprendizagem/mod5';
+import HAB_MOD1 from '@/lib/apostila/educacionais/habitos-produtividade/mod1';
+import HAB_MOD2 from '@/lib/apostila/educacionais/habitos-produtividade/mod2';
+import HAB_MOD3 from '@/lib/apostila/educacionais/habitos-produtividade/mod3';
+import HAB_MOD4 from '@/lib/apostila/educacionais/habitos-produtividade/mod4';
+import HAB_MOD5 from '@/lib/apostila/educacionais/habitos-produtividade/mod5';
+import GES_MOD1 from '@/lib/apostila/educacionais/gestao-emocional-estresse/mod1';
+import GES_MOD2 from '@/lib/apostila/educacionais/gestao-emocional-estresse/mod2';
+import GES_MOD3 from '@/lib/apostila/educacionais/gestao-emocional-estresse/mod3';
+import GES_MOD4 from '@/lib/apostila/educacionais/gestao-emocional-estresse/mod4';
+import GES_MOD5 from '@/lib/apostila/educacionais/gestao-emocional-estresse/mod5';
 
 const PROF_SHAPE = {
   'terapia-trg': [
@@ -1159,6 +1174,9 @@ const lessonContents = {
   'autoestima-autoimagem': [AUTO_MOD1, AUTO_MOD2, AUTO_MOD3, AUTO_MOD4, AUTO_MOD5],
   'comunicacao-assertiva': [COM_MOD1, COM_MOD2, COM_MOD3, COM_MOD4, COM_MOD5],
   'lideranca-equipes': [LID_MOD1, LID_MOD2, LID_MOD3, LID_MOD4, LID_MOD5],
+  'tecnicas-estudo-aprendizagem': [TEC_MOD1, TEC_MOD2, TEC_MOD3, TEC_MOD4, TEC_MOD5],
+  'habitos-produtividade': [HAB_MOD1, HAB_MOD2, HAB_MOD3, HAB_MOD4, HAB_MOD5],
+  'gestao-emocional-estresse': [GES_MOD1, GES_MOD2, GES_MOD3, GES_MOD4, GES_MOD5],
   'terapia-trg': [TRG_MOD1, TRG_MOD2, TRG_MOD3, TRG_MOD4, TRG_MOD5, TRG_MOD6, TRG_MOD7, TRG_MOD8, TRG_MOD9, TRG_MOD10],
   logoterapia: [LOGO_MOD1, LOGO_MOD2, LOGO_MOD3, LOGO_MOD4, LOGO_MOD5, LOGO_MOD6, LOGO_MOD7, LOGO_MOD8, LOGO_MOD9, LOGO_MOD10],
   'hipnoterapia-mentalista': [HIP_MOD1, HIP_MOD2, HIP_MOD3, HIP_MOD4, HIP_MOD5, HIP_MOD6, HIP_MOD7, HIP_MOD8, HIP_MOD9, HIP_MOD10],
