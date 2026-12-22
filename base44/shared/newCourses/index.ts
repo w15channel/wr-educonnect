@@ -35,6 +35,12 @@ import { tasks as mindTasks } from './mindfulness-regulacao-emocional.tasks.ts';
 import { exams as mindExams } from './mindfulness-regulacao-emocional.exams.ts';
 import { tasks as neuroTasks } from './neurociencia-comportamental.tasks.ts';
 import { exams as neuroExams } from './neurociencia-comportamental.exams.ts';
+import { tasks as falarTasks } from './falar-em-publico.tasks.ts';
+import { exams as falarExams } from './falar-em-publico.exams.ts';
+import { tasks as finTasks } from './financas-familia.tasks.ts';
+import { exams as finExams } from './financas-familia.exams.ts';
+import { tasks as autoTasks } from './autoestima-autoimagem.tasks.ts';
+import { exams as autoExams } from './autoestima-autoimagem.exams.ts';
 
 export const NEW_COURSES: NewCourseEntry[] = [
   {
@@ -99,5 +105,26 @@ export const NEW_COURSES: NewCourseEntry[] = [
     division: 'profissionalizantes',
     tasks: neuroTasks,
     exams: neuroExams,
+  },
+  {
+    course: 'falar-em-publico',
+    courseLabel: 'Falar em Público',
+    division: 'educacionais',
+    tasks: falarTasks,
+    exams: falarExams,
+  },
+  {
+    course: 'financas-familia',
+    courseLabel: 'Finanças da Família',
+    division: 'educacionais',
+    tasks: finTasks,
+    exams: finExams,
+  },
+  {
+    course: 'autoestima-autoimagem',
+    courseLabel: 'Autoestima e Autoimagem',
+    division: 'educacionais',
+    tasks: autoTasks,
+    exams: autoExams,
   },
 ];
