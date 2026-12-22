@@ -6,8 +6,11 @@
 export interface ModuleTaskBlueprint {
   subtitle: string;
   lessons: string[];
-  brief: string;
+  brief?: string;
+  tasks?: { title: string; brief: string }[];
 }
+
+import { NEW_COURSES } from './newCourses/index.ts';
 
 export interface CourseTaskBlueprint {
   course: string;
@@ -20,6 +23,10 @@ export interface CourseTaskBlueprint {
 }
 
 const UPLOAD_MAX_GRADE = 6;
+
+const NEW_COURSE_MODULES: Record<string, ModuleTaskBlueprint[]> = Object.fromEntries(
+  NEW_COURSES.map((entry) => [entry.course, entry.tasks]),
+);
 
 const PROFESSIONAL_MODULES: Record<string, ModuleTaskBlueprint[]> = {
   tcc: [
@@ -136,33 +143,42 @@ const EDUCATIONAL_MODULES: Record<string, ModuleTaskBlueprint[]> = {
 
 /** Metadados brutos (subtítulo, aulas e roteiro) dos módulos de cada curso — usados também pelas provas. */
 export function courseModuleMeta(course: string): ModuleTaskBlueprint[] {
-  return PROFESSIONAL_MODULES[course] || EDUCATIONAL_MODULES[course] || [];
+  return PROFESSIONAL_MODULES[course] || EDUCATIONAL_MODULES[course] || NEW_COURSE_MODULES[course] || [];
 }
 
-function buildDescription(module: ModuleTaskBlueprint, moduleNumber: number): string {
+function buildDescription(module: ModuleTaskBlueprint, moduleNumber: number, brief: string, taskTitle: string | null = null): string {
   const lessonList = module.lessons.map((lesson) => `• ${lesson}`).join('\n');
   return [
-    `Trabalho prático do Módulo ${moduleNumber} — ${module.subtitle}.`,
+    taskTitle
+      ? `${taskTitle} — Módulo ${moduleNumber} — ${module.subtitle}.`
+      : `Trabalho prático do Módulo ${moduleNumber} — ${module.subtitle}.`,
     `Conteúdos de referência da apostila:\n${lessonList}`,
-    `Atividade: ${module.brief}`,
+    `Atividade: ${brief}`,
     'Envie o material produzido (texto de até 5 páginas, áudio, vídeo ou documento organizado) demonstrando que você estudou as aulas deste módulo e sabe aplicar o que aprendeu.',
   ].join('\n\n');
 }
 
 function buildCourseBlueprints(course: string, courseLabel: string, modules: ModuleTaskBlueprint[], division: 'profissionalizantes' | 'educacionais'): CourseTaskBlueprint[] {
-  return modules.map((module, index) => {
+  const out: CourseTaskBlueprint[] = [];
+  modules.forEach((module, index) => {
     const moduleNumber = index + 1;
     const prefix = division === 'educacionais' ? 'Atividade do Módulo' : 'Trabalho do Módulo';
-    return {
-      course,
-      courseLabel,
-      module_number: moduleNumber,
-      title: `${prefix} ${moduleNumber} — ${module.subtitle}`,
-      description: buildDescription(module, moduleNumber),
-      type: 'upload',
-      max_grade: UPLOAD_MAX_GRADE,
-    };
+    const items = module.tasks?.length
+      ? module.tasks.map((task) => ({ title: `${prefix} ${moduleNumber} — ${task.title}`, brief: task.brief, taskTitle: `${prefix} ${moduleNumber} — ${task.title}` }))
+      : [{ title: `${prefix} ${moduleNumber} — ${module.subtitle}`, brief: module.brief || '', taskTitle: null }];
+    items.forEach((item) => {
+      out.push({
+        course,
+        courseLabel,
+        module_number: moduleNumber,
+        title: item.title,
+        description: buildDescription(module, moduleNumber, item.brief, item.taskTitle),
+        type: 'upload',
+        max_grade: UPLOAD_MAX_GRADE,
+      });
+    });
   });
+  return out;
 }
 
 export function courseTaskBlueprints(): CourseTaskBlueprint[] {
@@ -178,5 +194,6 @@ export function courseTaskBlueprints(): CourseTaskBlueprint[] {
     ...buildCourseBlueprints('relacionamento-casais', 'Curso de Relacionamento para Casais', EDUCATIONAL_MODULES['relacionamento-casais'], 'educacionais'),
     ...buildCourseBlueprints('sexualidade-conjugal', 'Curso de Sexualidade Conjugal', EDUCATIONAL_MODULES['sexualidade-conjugal'], 'educacionais'),
     ...buildCourseBlueprints('novos-relacionamentos', 'Curso de Preparação para Novos Relacionamentos', EDUCATIONAL_MODULES['novos-relacionamentos'], 'educacionais'),
+    ...NEW_COURSES.map((entry) => buildCourseBlueprints(entry.course, entry.courseLabel, entry.tasks, entry.division)).flat(),
   ];
 }
