@@ -27,6 +27,10 @@ import { tasks as contTasks } from './contacao-terapeutica.tasks.ts';
 import { exams as contExams } from './contacao-terapeutica.exams.ts';
 import { tasks as dbtTasks } from './terapia-dialitica.tasks.ts';
 import { exams as dbtExams } from './terapia-dialitica.exams.ts';
+import { tasks as actTasks } from './terapia-aceitacao-compromisso.tasks.ts';
+import { exams as actExams } from './terapia-aceitacao-compromisso.exams.ts';
+import { tasks as abaTasks } from './analise-comportamento-aplicada.tasks.ts';
+import { exams as abaExams } from './analise-comportamento-aplicada.exams.ts';
 
 export const NEW_COURSES: NewCourseEntry[] = [
   {
@@ -63,5 +67,19 @@ export const NEW_COURSES: NewCourseEntry[] = [
     division: 'profissionalizantes',
     tasks: dbtTasks,
     exams: dbtExams,
+  },
+  {
+    course: 'terapia-aceitacao-compromisso',
+    courseLabel: 'Terapia de Aceitação e Compromisso (ACT)',
+    division: 'profissionalizantes',
+    tasks: actTasks,
+    exams: actExams,
+  },
+  {
+    course: 'analise-comportamento-aplicada',
+    courseLabel: 'Análise do Comportamento Aplicada (ABA)',
+    division: 'profissionalizantes',
+    tasks: abaTasks,
+    exams: abaExams,
   },
 ];
