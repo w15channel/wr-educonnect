@@ -31,6 +31,10 @@ import { tasks as actTasks } from './terapia-aceitacao-compromisso.tasks.ts';
 import { exams as actExams } from './terapia-aceitacao-compromisso.exams.ts';
 import { tasks as abaTasks } from './analise-comportamento-aplicada.tasks.ts';
 import { exams as abaExams } from './analise-comportamento-aplicada.exams.ts';
+import { tasks as mindTasks } from './mindfulness-regulacao-emocional.tasks.ts';
+import { exams as mindExams } from './mindfulness-regulacao-emocional.exams.ts';
+import { tasks as neuroTasks } from './neurociencia-comportamental.tasks.ts';
+import { exams as neuroExams } from './neurociencia-comportamental.exams.ts';
 
 export const NEW_COURSES: NewCourseEntry[] = [
   {
@@ -81,5 +85,19 @@ export const NEW_COURSES: NewCourseEntry[] = [
     division: 'profissionalizantes',
     tasks: abaTasks,
     exams: abaExams,
+  },
+  {
+    course: 'mindfulness-regulacao-emocional',
+    courseLabel: 'Mindfulness e Regulação Emocional',
+    division: 'profissionalizantes',
+    tasks: mindTasks,
+    exams: mindExams,
+  },
+  {
+    course: 'neurociencia-comportamental',
+    courseLabel: 'Neurociência Comportamental',
+    division: 'profissionalizantes',
+    tasks: neuroTasks,
+    exams: neuroExams,
   },
 ];
