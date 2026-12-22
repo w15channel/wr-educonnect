@@ -49,6 +49,12 @@ import { tasks as comTasks } from './comunicacao-assertiva.tasks.ts';
 import { exams as comExams } from './comunicacao-assertiva.exams.ts';
 import { tasks as tecTasks } from './tecnicas-estudo-aprendizagem.tasks.ts';
 import { exams as tecExams } from './tecnicas-estudo-aprendizagem.exams.ts';
+import { tasks as sonoTasks } from './sono-qualidade-vida.tasks.ts';
+import { exams as sonoExams } from './sono-qualidade-vida.exams.ts';
+import { tasks as lidTasks } from './lideranca-equipes.tasks.ts';
+import { exams as lidExams } from './lideranca-equipes.exams.ts';
+import { tasks as criTasks } from './criatividade-solucao-problemas.tasks.ts';
+import { exams as criExams } from './criatividade-solucao-problemas.exams.ts';
 
 export const NEW_COURSES: NewCourseEntry[] = [
   {
@@ -162,5 +168,26 @@ export const NEW_COURSES: NewCourseEntry[] = [
     division: 'educacionais',
     tasks: tecTasks,
     exams: tecExams,
+  },
+  {
+    course: 'sono-qualidade-vida',
+    courseLabel: 'Sono e Qualidade de Vida',
+    division: 'educacionais',
+    tasks: sonoTasks,
+    exams: sonoExams,
+  },
+  {
+    course: 'lideranca-equipes',
+    courseLabel: 'Liderança e Equipes',
+    division: 'educacionais',
+    tasks: lidTasks,
+    exams: lidExams,
+  },
+  {
+    course: 'criatividade-solucao-problemas',
+    courseLabel: 'Criatividade e Solução de Problemas',
+    division: 'educacionais',
+    tasks: criTasks,
+    exams: criExams,
   },
 ];
