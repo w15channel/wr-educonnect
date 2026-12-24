@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
+import { requireStaff, authFailure } from '../../shared/sessionAuth.ts';
 
 const MAX_RANKING_POINTS = 100;
 
@@ -26,25 +27,26 @@ function rankingScore(item) {
   return item?.score;
 }
 
-async function updateStudentCache(base44, email, total, studyTotal, profiles, accessCodes, users) {
+// Monta as alterações de um aluno sem gravar nada: as gravações são reunidas
+// e enviadas em lote, para não consumir a cota compartilhada do portal com
+// centenas de requisições individuais enquanto outras pessoas navegam.
+function studentCacheChanges(email, total, studyTotal, profiles, accessCodes, users) {
   const pontuacaoTotal = capRankingScore(total);
   const pontuacaoEstudos = roundScore(studyTotal);
-  const profileMatches = profiles.filter((profile) => profile.student_email === email);
-  for (const profile of profileMatches) {
-    await base44.asServiceRole.entities.StudentProfile.update(profile.id, {
-      pontuacao_total: pontuacaoTotal,
-      pontuacao_estudos: pontuacaoEstudos,
-      points: pontuacaoTotal,
-    });
-  }
+  const scores = { pontuacao_total: pontuacaoTotal, pontuacao_estudos: pontuacaoEstudos };
+  return {
+    profiles: profiles.filter((profile) => profile.student_email === email)
+      .map((profile) => ({ id: profile.id, ...scores, points: pontuacaoTotal })),
+    codes: accessCodes.filter((code) => code.student_email === email)
+      .map((code) => ({ id: code.id, ...scores })),
+    users: users.filter((item) => item.email === email)
+      .map((item) => ({ id: item.id, ...scores })),
+  };
+}
 
-  const codeMatches = accessCodes.filter((code) => code.student_email === email);
-  for (const code of codeMatches) {
-    await base44.asServiceRole.entities.AccessCode.update(code.id, { pontuacao_total: pontuacaoTotal, pontuacao_estudos: pontuacaoEstudos });
-  }
-
-  for (const user of users.filter((item) => item.email === email)) {
-    await base44.asServiceRole.entities.User.update(user.id, { pontuacao_total: pontuacaoTotal, pontuacao_estudos: pontuacaoEstudos });
+async function flushChanges(entity, changes) {
+  for (let offset = 0; offset < changes.length; offset += 500) {
+    await entity.bulkUpdate(changes.slice(offset, offset + 500));
   }
 }
 
@@ -52,30 +54,18 @@ Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
     const payload = await req.json().catch(() => ({}));
-    const isAutomation = payload?.automation?.type === 'scheduled';
-    const currentUser = await base44.auth.me().catch(() => null);
-
     const targetEmail = payload?.student_email || payload?.email || null;
 
-    // Auth: native admin, automation, owner student, AdminCredential, or AccessCode with admin/management profile
-    let isAuthorized = isAutomation || currentUser?.role === 'admin' || (targetEmail && targetEmail === currentUser?.email);
-    if (!isAuthorized && payload?.admin_email) {
-      const normAdmin = String(payload.admin_email).trim().toLowerCase();
-      const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-      isAuthorized = credentials.some((c) => String(c.email || '').trim().toLowerCase() === normAdmin);
-      if (!isAuthorized) {
-        const codes = await base44.asServiceRole.entities.AccessCode.filter(
-          { student_email: normAdmin }, '-created_date', 10
-        );
-        isAuthorized = codes.some((c) =>
-          c.is_active !== false &&
-          ['admin', 'management'].includes(c.profile_category)
-        );
-      }
+    // Auth: sessão real de administrador ou código de acesso da equipe.
+    // O antigo atalho por `automation.type` foi removido: era apenas um texto
+    // no corpo da requisição e liberava reescrever a pontuação de todos.
+    let caller;
+    try {
+      caller = await requireStaff(base44, payload);
+    } catch (authError) {
+      return authFailure(authError);
     }
-    if (!isAuthorized) {
-      return Response.json({ error: 'Forbidden: only admins or the owner student can update this cache' }, { status: 403 });
-    }
+    void caller;
 
     const [scoreItems, accessCodes, profiles, users] = await Promise.all([
       targetEmail
@@ -124,9 +114,18 @@ Deno.serve(async (req) => {
           ...users.map((user) => user.email).filter(Boolean),
         ])];
 
+    const profileChanges = [];
+    const codeChanges = [];
+    const userChanges = [];
     for (const email of emails) {
-      await updateStudentCache(base44, email, totals.get(email) || 0, studyTotals.get(email) || 0, profiles, accessCodes, users);
+      const changes = studentCacheChanges(email, totals.get(email) || 0, studyTotals.get(email) || 0, profiles, accessCodes, users);
+      profileChanges.push(...changes.profiles);
+      codeChanges.push(...changes.codes);
+      userChanges.push(...changes.users);
     }
+    await flushChanges(base44.asServiceRole.entities.StudentProfile, profileChanges);
+    await flushChanges(base44.asServiceRole.entities.AccessCode, codeChanges);
+    await flushChanges(base44.asServiceRole.entities.User, userChanges);
 
     return Response.json({ success: true, updatedStudents: emails.length, student_email: targetEmail, totals: Object.fromEntries(totals), studyTotals: Object.fromEntries(studyTotals) });
   } catch (error) {

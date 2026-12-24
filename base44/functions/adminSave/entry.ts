@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
+import { requireStaff, authFailure } from '../../shared/sessionAuth.ts';
 
 // Entidades permitidas para operações admin
 const ADMIN_ENTITIES = new Set([
@@ -66,32 +67,18 @@ Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
     const payload = await req.json().catch(() => ({}));
-    const { action, entity, data, id, admin_email } = payload;
+    const { action, entity, data, id } = payload;
 
-    if (!admin_email) {
-      return Response.json({ error: 'admin_email obrigatório.' }, { status: 403 });
+    // ── Validação de identidade no servidor ────────────────────────────
+    // A identidade vem da sessão real ou do código de acesso conferido aqui,
+    // nunca do e-mail que o cliente envia no corpo da requisição.
+    let caller;
+    try {
+      caller = await requireStaff(base44, payload);
+    } catch (authError) {
+      return authFailure(authError);
     }
-
-    const normEmail = String(admin_email || '').trim().toLowerCase();
-
-    // ── Validação de identidade ────────────────────────────────────────
-    const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-    const isAdmin = credentials.some(c => String(c.email || '').trim().toLowerCase() === normEmail);
-
-    let isTeacher = false;
-    if (!isAdmin) {
-      const codes = await base44.asServiceRole.entities.AccessCode.filter(
-        { student_email: normEmail }, '-created_date', 10
-      );
-      isTeacher = codes.some(c =>
-        c.is_active !== false &&
-        ['teacher', 'support', 'admin', 'management'].includes(c.profile_category)
-      );
-    }
-
-    if (!isAdmin && !isTeacher) {
-      return Response.json({ error: 'Acesso não autorizado.' }, { status: 403 });
-    }
+    const isAdmin = caller.role === 'admin';
 
     if (action === 'delete' && !isAdmin) {
       return Response.json({ error: 'Exclusão restrita ao administrador.' }, { status: 403 });

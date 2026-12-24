@@ -1,5 +1,6 @@
 import { createClient } from '@base44/sdk';
 import { appParams } from '@/lib/app-params';
+import { getSession } from '@/lib/customAuth';
 
 const { appId, token, functionsVersion, appBaseUrl } = appParams;
 const client = createClient({
@@ -105,9 +106,30 @@ const entitiesProxy = new Proxy(client.entities, {
   },
 });
 
+// Toda chamada de função leva o código de acesso desta sessão. O servidor
+// confere esse código por conta própria para saber quem está chamando, então
+// cada aluno e cada professor só alcança os próprios dados, mesmo com todos
+// usando o portal ao mesmo tempo.
+const functionsProxy = new Proxy(client.functions, {
+  get(target, property, receiver) {
+    const value = Reflect.get(target, property, receiver);
+    if (property !== 'invoke' || typeof value !== 'function') {
+      return typeof value === 'function' ? value.bind(target) : value;
+    }
+    return (name, payload = {}) => {
+      const session = getSession();
+      const withIdentity = session?.code
+        ? { ...payload, access_code: session.code, access_code_id: session.codeId }
+        : payload;
+      return value.call(target, name, withIdentity);
+    };
+  },
+});
+
 export const base44 = new Proxy(client, {
   get(target, property, receiver) {
     if (property === 'entities') return entitiesProxy;
+    if (property === 'functions') return functionsProxy;
     const value = Reflect.get(target, property, receiver);
     return typeof value === 'function' ? value.bind(target) : value;
   },
