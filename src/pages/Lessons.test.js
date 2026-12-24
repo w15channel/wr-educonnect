@@ -138,7 +138,7 @@ describe('tela Aulas: curso ativo e importação', () => {
   it('usa o curso da rota e o formulário oferece somente sua apostila', async () => {
     let renderer;
     await act(async () => { renderer = TestRenderer.create(React.createElement(Lessons)); });
-    expect(JSON.stringify(renderer.toJSON())).toContain('Aulas de Psicanálise');
+    expect(JSON.stringify(renderer.toJSON())).toContain('Aulas de Curso Profissionalizante de Método Psicanalítico');
     expect(buttonWithText(renderer.root, 'Importar vídeos').props.disabled).toBe(false);
 
     await act(async () => { buttonWithText(renderer.root, 'Nova Aula').props.onClick(); });
@@ -154,7 +154,7 @@ describe('tela Aulas: curso ativo e importação', () => {
     // Alterar curso desmonta o formulário anterior e não leva edições para TC.
     state.routeCourse = 'tcc';
     await act(async () => { renderer.update(React.createElement(Lessons)); });
-    expect(JSON.stringify(renderer.toJSON())).toContain('Aulas de Terapia Comportamental');
+    expect(JSON.stringify(renderer.toJSON())).toContain('Aulas de Curso Profissionalizante de Terapia Comportamental');
     expect(renderer.root.findAllByType('select')).toHaveLength(0);
     await act(async () => { buttonWithText(renderer.root, 'Nova Aula').props.onClick(); });
     expect(renderer.root.findAllByType('option').some((option) => option.props.value === 'mod1::mod1-a1')).toBe(true);
