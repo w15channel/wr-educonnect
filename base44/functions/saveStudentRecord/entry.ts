@@ -283,8 +283,11 @@ export default async function(req) {
         return Response.json({ error: 'Dados do aluno ou da aula ausentes.' }, { status: 400 });
       }
 
-      const records = await base44.asServiceRole.entities.LessonProgress.list('-updated_date', 5000);
-      const existing = records.find((item) => item.lesson_id === lessonId && identifiers.includes(norm(item.student_email)));
+      // Consulta pela aula em vez de varrer o histórico inteiro: a leitura cai
+      // de milhares de registros para algumas dezenas e não disputa a cota
+      // compartilhada enquanto outros alunos navegam.
+      const records = await base44.asServiceRole.entities.LessonProgress.filter({ lesson_id: lessonId }, '-updated_date', 200);
+      const existing = records.find((item) => identifiers.includes(norm(item.student_email)));
       const canonicalStudentEmail = studentEmail || identifiers[0];
       const data = cleanObject({ lesson_id: lessonId, student_email: canonicalStudentEmail, ...payload.patch });
 
@@ -373,8 +376,8 @@ export default async function(req) {
         });
 
         if (taskId && identifiers.length > 0) {
-          const records = await base44.asServiceRole.entities.TaskSubmission.list('-updated_date', 5000);
-          const existing = records.find((item) => item.task_id === taskId && identifiers.includes(norm(item.student_email)));
+          const records = await base44.asServiceRole.entities.TaskSubmission.filter({ task_id: taskId }, '-updated_date', 200);
+          const existing = records.find((item) => identifiers.includes(norm(item.student_email)));
           if (existing) {
             const merged = cleanObject({
               ...existing,
@@ -396,9 +399,9 @@ export default async function(req) {
         let record = null;
 
         if (examId && identifiers.length > 0) {
-          const records = await base44.asServiceRole.entities.ExamSubmission.list('-submitted_at', 3000);
+          const records = await base44.asServiceRole.entities.ExamSubmission.filter({ exam_id: examId }, '-submitted_at', 200);
           const existing = records.find(
-            (item) => item.exam_id === examId && identifiers.includes(norm(item.student_email)),
+            (item) => identifiers.includes(norm(item.student_email)),
           );
           if (existing) {
             record = await base44.asServiceRole.entities.ExamSubmission.update(
@@ -425,10 +428,16 @@ export default async function(req) {
       const identifiers = uniqueNormList([payload.student_email, ...(payload.student_identifiers || [])]);
       const filterByStudent = identifiers.length > 0;
 
-      const [taskSubs, examSubs] = await Promise.all([
-        base44.asServiceRole.entities.TaskSubmission.list('-updated_date', 2000),
-        base44.asServiceRole.entities.ExamSubmission.list('-submitted_at', 2000),
-      ]);
+      // Quando a correção é de um aluno, busca só as entregas dele.
+      const [taskSubs, examSubs] = filterByStudent
+        ? await Promise.all([
+            base44.asServiceRole.entities.TaskSubmission.filter({ student_email: identifiers[0] }, '-updated_date', 500),
+            base44.asServiceRole.entities.ExamSubmission.filter({ student_email: identifiers[0] }, '-submitted_at', 500),
+          ])
+        : await Promise.all([
+            base44.asServiceRole.entities.TaskSubmission.list('-updated_date', 2000),
+            base44.asServiceRole.entities.ExamSubmission.list('-submitted_at', 2000),
+          ]);
 
       let correctedTasks = 0;
       let correctedExams = 0;
