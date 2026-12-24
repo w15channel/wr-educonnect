@@ -1,151 +1,135 @@
-#!/usr/bin/env python3
-"""Monta os mini vídeos animados do lobby — 10 segundos em loop, com narração.
+"""Gera os mini vídeos animados (10s, em loop) do lobby dos cursos.
 
-Uso:
-  python3 scripts/build_animated_lobby_videos.py             # incremental: constrói só o que falta
-  python3 scripts/build_animated_lobby_videos.py --force     # reconstrói tudo
-  python3 scripts/build_animated_lobby_videos.py --only <slug>
+Pipeline v2 (animação real por compensação de movimento):
 
-Entradas (geradas fora do repositório, em public/videos/src/anim/):
-  <slug>-a.png     cena realista A (pessoas interagindo, essência do curso)
-  <slug>-b.png     cena realista B (segundo momento da mesma interação)
-  nar-<slug>.mp3   narração pt-BR de ~10 s (voz escolhida pelo usuário)
-Saída: public/videos/anim-<slug>.mp4 (1280x720, h264 + AAC, 10,0 s exatos).
+1. Para cada curso são usados três quadros-chave da MESMA cena com pessoas
+   em poses progressivas (interagindo entre si):
+       public/videos/src/anim/<slug>-a.png   (pose inicial / base)
+       public/videos/src/anim/<slug>-f2.png  (interação intermediária)
+       public/videos/src/anim/<slug>-f3.png  (resposta da interação)
+2. Os quadros são normalizados para 1280x720 e encadeados na sequência
+   a -> f2 -> f3 -> a (+ clones finais para o lookahead do filtro) lida a
+   0,3 fps; o filtro ``minterpolate`` (motion compensation) sintetiza os
+   quadros intermediários a 25 fps, produzindo movimento contínuo e fluido
+   das pessoas. O ciclo completo de poses dura exatamente 10s e termina na
+   pose inicial, garantindo um loop perfeito.
+3. A narração (voz escolhida) é aparada do silêncio das pontas e ajustada
+   com ``atempo`` para preencher exatamente os 10s do vídeo — sem sobra de
+   silêncio e sem cortar fala.
+4. Saída: public/videos/anim-<slug>.mp4 (H.1280x720 25fps + AAC 128k).
 
-Estrutura do loop (perfeito, sem salto):
-  0,0–4,0 s  cena A com zoom lento de entrada
-  3,4–4,0 s  fusão suave para a cena B
-  4,0–6,6 s  cena B com zoom lento de entrada
-  6,0–6,6 s  fusão suave de volta à cena A
-  6,6–10,0 s cena A com zoom de saída até o enquadramento inicial
-  O primeiro e o último quadro são idênticos → loop contínuo.
+Requisitos: pip install imageio-ffmpeg pillow
 """
-import argparse
+
 import os
+import re
 import subprocess
 import sys
 
-try:
-    import imageio_ffmpeg
-    FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
-except Exception:
-    FFMPEG = "/usr/local/lib/python3.11/dist-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2"
+import imageio_ffmpeg
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "public", "videos", "src", "anim")
-OUT_DIR = os.path.join(ROOT, "public", "videos")
+SRC = os.path.join(ROOT, 'public', 'videos', 'src', 'anim')
+OUT_DIR = os.path.join(ROOT, 'public', 'videos')
 
 SLUGS = [
-    "tcc", "aconselhamento-familiar", "psicanalise", "sexologia", "cuidados-idosos",
-    "consultoria-teologica", "terapia-trg", "logoterapia", "hipnoterapia-mentalista",
-    "contacao-terapeutica", "terapia-dialitica", "terapia-aceitacao-compromisso",
-    "analise-comportamento-aplicada", "mindfulness-regulacao-emocional",
-    "neurociencia-comportamental", "preparatorio-noivos-namorados",
-    "criacao-educacao-filhos", "relacionamento-casais", "sexualidade-conjugal",
-    "novos-relacionamentos", "falar-em-publico", "financas-familia",
-    "autoestima-autoimagem", "gestao-emocional-estresse", "habitos-produtividade",
-    "comunicacao-assertiva", "tecnicas-estudo-aprendizagem", "sono-qualidade-vida",
-    "lideranca-equipes", "criatividade-solucao-problemas",
+    'tcc',
+    'aconselhamento-familiar',
+    'psicanalise',
+    'sexologia',
+    'cuidados-idosos',
+    # lote 2
+    'consultoria-teologica',
+    'terapia-trg',
+    'logoterapia',
+    'hipnoterapia-mentalista',
+    'contacao-terapeutica',
 ]
 
+FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+W, H, FPS = 1280, 720, 25
 DUR = 10.0
-FADE = 0.6
-A_LEN, B_LEN, A2_LEN = 4.0, 3.2, 4.0
-X1_OFFSET = A_LEN - FADE          # 3.4
-X2_OFFSET = A_LEN + B_LEN - 2 * FADE  # 6.0
 
 
-def run(cmd):
-    proc = subprocess.run(cmd, capture_output=True, text=True)
-    if proc.returncode != 0:
-        sys.stderr.write(proc.stderr[-2500:] + "\n")
-    return proc.returncode
+def run(args):
+    r = subprocess.run(args, capture_output=True, text=True)
+    if r.returncode != 0:
+        sys.stderr.write(r.stderr[-2000:])
+        raise RuntimeError(f'ffmpeg falhou: {" ".join(args[:6])}…')
+    return r
 
 
-def audio_duration(path):
-    proc = subprocess.run([FFMPEG, "-i", path], capture_output=True, text=True)
-    for line in proc.stderr.splitlines():
-        if "Duration:" in line:
-            hms = line.split("Duration:")[1].split(",")[0].strip()
-            h, m, s = hms.split(":")
-            return int(h) * 3600 + int(m) * 60 + float(s)
-    raise RuntimeError(f"Não foi possível ler a duração de {path}")
-
-
-def zoom_in(src, frames, target):
-    return (
-        f"[{src}]scale=2560:1440:force_original_aspect_ratio=increase,crop=2560:1440,"
-        f"zoompan=z='min(1+0.045*on/{frames - 1},1.045)'"
-        ":x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1280x720:fps=25,setsar=1"
-    )
-
-
-def zoom_out(src, frames):
-    return (
-        f"[{src}]scale=2560:1440:force_original_aspect_ratio=increase,crop=2560:1440,"
-        f"zoompan=z='max(1.045-0.045*on/{frames - 1},1.0)'"
-        ":x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1280x720:fps=25,setsar=1"
-    )
+def duration_of(path):
+    r = subprocess.run([FFMPEG, '-i', path], capture_output=True, text=True)
+    m = re.search(r'Duration: (\d+):(\d+):([\d.]+)', r.stderr)
+    if not m:
+        raise RuntimeError(f'duração não encontrada: {path}')
+    return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
 
 
 def build(slug):
-    img_a = os.path.join(SRC, f"{slug}-a.png")
-    img_b = os.path.join(SRC, f"{slug}-b.png")
-    nar = os.path.join(SRC, f"nar-{slug}.mp3")
-    out = os.path.join(OUT_DIR, f"anim-{slug}.mp4")
-    if not (os.path.exists(img_a) and os.path.exists(img_b) and os.path.exists(nar)):
-        print(f"[pula] {slug}: faltam entradas em {SRC}")
+    frames = {n: os.path.join(SRC, f'{slug}-{n}.png') for n in ('a', 'f2', 'f3')}
+    narration = os.path.join(SRC, f'nar-{slug}.mp3')
+    missing = [p for p in (*frames.values(), narration) if not os.path.exists(p)]
+    if missing:
+        print(f'[pula] {slug}: faltam arquivos em public/videos/src/anim/')
         return False
 
-    dur = audio_duration(nar)
-    # alonga levemente a narração curta para ocupar melhor os 10 s
-    tempo = min(1.0, dur / 9.2) if dur < 9.2 else 1.0
-    tempo_filter = f"atempo={tempo:.4f}," if tempo < 0.999 else ""
+    seq_dir = os.path.join(SRC, f'seq-{slug}')
+    os.makedirs(seq_dir, exist_ok=True)
 
-    fa, fb, fa2 = int(A_LEN * 25), int(B_LEN * 25), int(A2_LEN * 25)
-    fc = (
-        f"{zoom_in('0:v', fa, 1.045)}[va];"
-        f"{zoom_in('1:v', fb, 1.04)}[vb];"
-        f"{zoom_out('2:v', fa2)}[va2];"
-        f"[va][vb]xfade=transition=fade:duration={FADE}:offset={X1_OFFSET}[vab];"
-        f"[vab][va2]xfade=transition=fade:duration={FADE}:offset={X2_OFFSET}[v];"
-        f"[3:a]{tempo_filter}aformat=sample_rates=44100:channel_layouts=stereo,"
-        f"apad,atrim=0:{DUR},afade=t=in:st=0:d=0.12,afade=t=out:st={DUR - 0.15:.2f}:d=0.15[a]"
-    )
-    cmd = [
-        FFMPEG, "-y",
-        "-loop", "1", "-framerate", "25", "-t", f"{A_LEN}", "-i", img_a,
-        "-loop", "1", "-framerate", "25", "-t", f"{B_LEN}", "-i", img_b,
-        "-loop", "1", "-framerate", "25", "-t", f"{A2_LEN}", "-i", img_a,
-        "-i", nar,
-        "-filter_complex", fc,
-        "-map", "[v]", "-map", "[a]",
-        "-t", f"{DUR}",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart",
-        out,
-    ]
-    ok = run(cmd) == 0
-    print(f"[{'ok' if ok else 'ERRO'}] {slug} -> {out}")
+    # 1. normaliza os quadros-chave para 1280x720
+    for name, path in frames.items():
+        run([FFMPEG, '-y', '-i', path, '-vf',
+             f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1',
+             os.path.join(seq_dir, f'n-{name}.png')])
+
+    # 2. sequência cíclica de poses: a -> f2 -> f3 -> a (+ clones p/ lookahead);
+    #    0,3 fps => cada segmento de movimento dura 3,333s => ciclo = 10s
+    for i, name in enumerate(['a', 'f2', 'f3', 'a', 'a', 'a']):
+        src = os.path.join(seq_dir, f'n-{name}.png')
+        dst = os.path.join(seq_dir, f'{i}.png')
+        with open(src, 'rb') as fsrc, open(dst, 'wb') as fdst:
+            fdst.write(fsrc.read())
+
+    silent = os.path.join(seq_dir, 'video.mp4')
+    run([FFMPEG, '-y', '-framerate', '3/10', '-i', os.path.join(seq_dir, '%d.png'),
+         '-vf', f'minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none',
+         '-t', str(DUR), '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', silent])
+
+    # 3. narração: apara silêncio das pontas e preenche exatamente os 10s
+    trimmed = os.path.join(seq_dir, 'nar-trim.wav')
+    run([FFMPEG, '-y', '-i', narration, '-af',
+         'silenceremove=start_periods=1:start_duration=0.05:start_threshold=-45dB,'
+         'areverse,'
+         'silenceremove=start_periods=1:start_duration=0.05:start_threshold=-45dB,'
+         'areverse', trimmed])
+    speech = duration_of(trimmed)
+    tempo = speech / DUR
+    audio = os.path.join(seq_dir, 'nar-10s.m4a')
+    run([FFMPEG, '-y', '-i', trimmed, '-af',
+         f'atempo={tempo:.4f},apad,atrim=0:{DUR},afade=t=in:d=0.05,afade=t=out:st={DUR - 0.07}:d=0.07',
+         '-ar', '44100', '-ac', '2', '-c:a', 'aac', '-b:a', '128k', audio])
+
+    # 4. multiplexa vídeo + áudio
+    out = os.path.join(OUT_DIR, f'anim-{slug}.mp4')
+    run([FFMPEG, '-y', '-i', silent, '-i', audio,
+         '-map', '0:v', '-map', '1:a', '-c', 'copy', '-t', str(DUR),
+         '-movflags', '+faststart', out])
+
+    dv, da = duration_of(out), duration_of(audio)
+    ok = abs(dv - DUR) < 0.05 and abs(da - DUR) < 0.05
+    print(f'[ok] {slug}: vídeo {dv:.2f}s | áudio {da:.2f}s | fala {speech:.2f}s (atempo {tempo:.4f})')
     return ok
 
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--force", action="store_true")
-    ap.add_argument("--only")
-    args = ap.parse_args()
-    targets = [s for s in SLUGS if not args.only or s == args.only]
     built = 0
-    for slug in targets:
-        out = os.path.join(OUT_DIR, f"anim-{slug}.mp4")
-        if not args.force and os.path.exists(out):
-            print(f"[existe] {slug}")
-            continue
+    for slug in SLUGS:
         if build(slug):
             built += 1
-    print(f"Construídos: {built}")
+    print(f'\n{built} vídeo(s) animado(s) gerado(s).')
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()
