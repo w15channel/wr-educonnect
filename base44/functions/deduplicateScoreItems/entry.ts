@@ -11,6 +11,7 @@
  */
 
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
+import { requireStaff, authFailure } from '../../shared/sessionAuth.ts';
 
 function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
@@ -52,27 +53,11 @@ Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
     const payload = await req.json().catch(() => ({}));
-    const isAutomation = ['scheduled', 'entity'].includes(payload?.automation?.type);
-    const user = await base44.auth.me().catch(() => null);
-
-    // Auth: native admin, automation, AdminCredential, or AccessCode with admin/management profile
-    let isAdmin = isAutomation || user?.role === 'admin';
-    if (!isAdmin && payload?.admin_email) {
-      const normAdmin = String(payload.admin_email).trim().toLowerCase();
-      const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-      isAdmin = credentials.some((c) => String(c.email || '').trim().toLowerCase() === normAdmin);
-      if (!isAdmin) {
-        const codes = await base44.asServiceRole.entities.AccessCode.filter(
-          { student_email: normAdmin }, '-created_date', 10
-        );
-        isAdmin = codes.some((c) =>
-          c.is_active !== false &&
-          ['admin', 'management'].includes(c.profile_category)
-        );
-      }
-    }
-    if (!isAdmin) {
-      return Response.json({ error: 'Forbidden: Admin access required' }, { status: 403 });
+    // Auth: identidade conferida no servidor, sem atalho por texto no corpo.
+    try {
+      await requireStaff(base44, payload);
+    } catch (authError) {
+      return authFailure(authError);
     }
 
     const dryRun = payload?.dry_run === true;

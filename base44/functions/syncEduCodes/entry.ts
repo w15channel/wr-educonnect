@@ -1,17 +1,17 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.25';
+import { requireStaff, authFailure } from '../../shared/sessionAuth.ts';
 
 Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
     const payload = await req.json().catch(() => ({}));
-    const adminEmail = String(payload?.admin_email || '').trim().toLowerCase();
 
-    if (adminEmail) {
-      const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-      const isKnownAdmin = credentials.some((item) => String(item.email || '').trim().toLowerCase() === adminEmail);
-      if (!isKnownAdmin) {
-        return Response.json({ error: 'Acesso negado para sincronizar códigos da turma TC.' }, { status: 403 });
-      }
+    // Auth: antes, uma chamada sem `admin_email` executava a atualização em
+    // massa de graça. Agora a identidade é conferida no servidor.
+    try {
+      await requireStaff(base44, payload);
+    } catch (authError) {
+      return authFailure(authError);
     }
 
     const codes = await base44.asServiceRole.entities.AccessCode.list('-created_date', 1000);

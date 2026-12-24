@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.25';
+import { requireAdmin, authFailure } from '../../shared/sessionAuth.ts';
 
 const DEBATE_POST_IDS = [
   '6a0155d81b863811f925d97a',
@@ -16,6 +17,12 @@ function fallbackCourse(course) {
 Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
+    // Manutenção única: só a administração, com sessão real, pode reescrever o fórum.
+    try {
+      await requireAdmin(base44);
+    } catch (authError) {
+      return authFailure(authError);
+    }
     const posts = await base44.asServiceRole.entities.ForumPost.list('-created_date', 5000);
     const replies = await base44.asServiceRole.entities.ForumReply.list('-created_date', 10000);
 
