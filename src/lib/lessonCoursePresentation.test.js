@@ -13,7 +13,7 @@ import {
 describe('apresentação da tela de aulas por curso', () => {
   it('mantém a apostila, o cabeçalho e os rótulos legados de TC', () => {
     const tc = lessonCoursePresentation('tcc');
-    expect(tc.heading).toBe('Aulas de Terapia Comportamental');
+    expect(tc.heading).toBe('Aulas de Curso Profissionalizante de Terapia Comportamental');
     expect(tc.subtitle).toBe('10 módulos · 50 aulas · Estude no seu ritmo');
     expect(tc.chapters[0]).toBe(MOD1);
     expect(chapterOptionLabel(tc.chapters[0])).toBe(MOD1.title);
@@ -22,7 +22,7 @@ describe('apresentação da tela de aulas por curso', () => {
 
   it('usa os capítulos e nomes de Psicanálise nos seletores e módulos', () => {
     const psi = lessonCoursePresentation('psicanalise');
-    expect(psi.heading).toBe('Aulas de Psicanálise');
+    expect(psi.heading).toBe('Aulas de Curso Profissionalizante de Método Psicanalítico');
     expect(psi.subtitle).toBe('10 módulos · 50 aulas · Estude no seu ritmo');
     expect(psi.chapters).toEqual(courseWorkbookChapters('psicanalise'));
     expect(chapterOptionLabel(psi.chapters[0])).toBe('Módulo 1 — Origens e fundamentos da psicanálise');
@@ -35,8 +35,8 @@ describe('apresentação da tela de aulas por curso', () => {
   it('outros cursos e curso desconhecido não recebem títulos de TC', () => {
     const family = lessonCoursePresentation('aconselhamento-familiar');
     const sex = lessonCoursePresentation('sexologia');
-    expect(family.heading).toBe('Aulas de Formação Profissional em Aconselhamento');
-    expect(sex.heading).toBe('Aulas de Sexologia');
+    expect(family.heading).toBe('Aulas de Curso Profissionalizante de Aconselhamento Familiar');
+    expect(sex.heading).toBe('Aulas de Curso Profissionalizante de Sexualidade Integrativa');
     expect(courseModuleLabel('sexologia', sex.chapters, 0)).toBe('Fundamentos da sexualidade integrativa');
     const unknown = lessonCoursePresentation('desconhecido');
     expect(unknown.heading).toBe('Aulas');

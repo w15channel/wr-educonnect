@@ -38,3 +38,6 @@ base44/.app.jsonc
 # de validação.
 release-assets/
 .tts-proto/
+
+# Intermediários dos vídeos do lobby (imagens e narrações brutas)
+public/videos/src/

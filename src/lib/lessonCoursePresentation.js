@@ -19,7 +19,7 @@ export function lessonCoursePresentation(course) {
   const courseTitle = PORTAL_COURSES.find((item) => item.id === course)?.title;
   return {
     chapters,
-    heading: course === 'tcc' ? 'Aulas de Terapia Comportamental' : courseTitle ? `Aulas de ${courseTitle}` : 'Aulas',
+    heading: courseTitle ? `Aulas de ${courseTitle}` : 'Aulas',
     subtitle: chapters.length
       ? `${chapters.length} módulos · ${chapters.reduce((count, chapter) => count + chapter.lessons.length, 0)} aulas · Estude no seu ritmo`
       : 'Estude no seu ritmo',
