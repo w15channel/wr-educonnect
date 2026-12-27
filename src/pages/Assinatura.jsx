@@ -10,6 +10,7 @@ import SocialInitiativeNotice from '@/components/landing/SocialInitiativeNotice'
 import ShareButtons from '@/components/share/ShareButtons';
 import NeedsPicker from '@/components/assinatura/NeedsPicker';
 import { NEEDS } from '@/components/assinatura/needsCatalog';
+import { COURSE_PITCHES } from '@/components/assinatura/coursePitches';
 import { absoluteUrl, OFFER_SHARE_TEXT } from '@/lib/shareLinks';
 
 const G = '#d4b96a';
@@ -17,6 +18,21 @@ const BG = '#08080a';
 const BG3 = '#101014';
 const SYLLABUS = buildCourseSyllabus();
 const SUBSCRIBE_MESSAGE = 'Olá! Quero assinar o acesso a todos os cursos por R$ 50,00 mensais.';
+
+const TABS = [
+  {
+    id: 'profissionalizantes',
+    kicker: 'Para trabalhar e atender',
+    label: 'Aprenda a sua nova profissão',
+    description: 'Formações técnicas com apostila, provas, prática orientada e certificação.',
+  },
+  {
+    id: 'educacionais',
+    kicker: 'Para viver melhor',
+    label: 'Descubra uma nova versão sua para a vida',
+    description: 'Cursos para relacionamentos, família, emoções, comunicação e carreira.',
+  },
+];
 
 const INCLUDED = [
   { title: 'Todos os cursos liberados', text: 'Mais de 30 formações com uma única assinatura — sem pagar por curso.' },
@@ -27,6 +43,7 @@ const INCLUDED = [
 
 export default function Assinatura() {
   const [needId, setNeedId] = useState(null);
+  const [tab, setTab] = useState('profissionalizantes');
   const shareUrl = absoluteUrl('/assinatura');
 
   useEffect(() => {
@@ -36,13 +53,20 @@ export default function Assinatura() {
   }, []);
 
   const selectedNeed = NEEDS.find((need) => need.id === needId) || null;
-  const visibleCourses = selectedNeed
-    ? SYLLABUS.filter((course) => selectedNeed.courseIds.includes(course.id))
-    : SYLLABUS;
+  const activeTab = TABS.find((item) => item.id === tab) || TABS[0];
+  const visibleCourses = SYLLABUS.filter(
+    (course) => course.division === tab && (!selectedNeed || selectedNeed.courseIds.includes(course.id)),
+  );
 
   const handleSelectNeed = (id) => {
     setNeedId(id);
-    if (!id) return;
+    const need = NEEDS.find((item) => item.id === id);
+    if (need) {
+      const professional = need.courseIds.filter(
+        (courseId) => SYLLABUS.find((course) => course.id === courseId)?.division === 'profissionalizantes',
+      ).length;
+      setTab(professional * 2 >= need.courseIds.length ? 'profissionalizantes' : 'educacionais');
+    }
     requestAnimationFrame(() => {
       document.getElementById('cursos')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
@@ -152,13 +176,37 @@ export default function Assinatura() {
         {/* CURSOS */}
         <section id="cursos" className="px-6 py-16 lg:px-20">
           <div className="mx-auto max-w-6xl">
+            <div className="mb-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {TABS.map((item) => {
+                const active = tab === item.id;
+                const count = SYLLABUS.filter((course) => course.division === item.id).length;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => setTab(item.id)}
+                    aria-pressed={active}
+                    className="border p-5 text-left transition-all"
+                    style={active
+                      ? { borderColor: G, background: `${G}14` }
+                      : { borderColor: `${G}18`, background: 'rgba(255,255,255,0.02)' }}
+                  >
+                    <p className="text-[9px] font-light uppercase tracking-[0.22em]" style={{ color: active ? G : `${G}80` }}>{item.kicker}</p>
+                    <p className="mt-2 text-lg font-light leading-snug text-white">{item.label}</p>
+                    <p className="mt-2 text-[11.5px] font-light leading-relaxed text-white/40">{item.description}</p>
+                    <p className="mt-3 text-[10px] font-light uppercase tracking-[0.16em]" style={{ color: `${G}80` }}>{count} cursos</p>
+                  </button>
+                );
+              })}
+            </div>
+
             <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
               <div>
                 <p className="text-[9px] font-light uppercase tracking-[0.24em]" style={{ color: `${G}90` }}>
-                  {selectedNeed ? selectedNeed.stage : 'Catálogo completo'}
+                  {selectedNeed ? `Filtro: ${selectedNeed.stage}` : activeTab.kicker}
                 </p>
                 <h2 className="mt-3 text-3xl font-thin tracking-[-0.01em] sm:text-4xl">
-                  {selectedNeed ? selectedNeed.title : 'Todos os cursos da assinatura'}
+                  {selectedNeed ? selectedNeed.title : activeTab.label}
                 </h2>
                 {selectedNeed && (
                   <p className="mt-3 max-w-2xl text-sm font-light leading-relaxed text-white/45">{selectedNeed.detail}</p>
@@ -176,6 +224,12 @@ export default function Assinatura() {
               </div>
             </div>
 
+            {visibleCourses.length === 0 && (
+              <p className="border p-6 text-sm font-light text-white/45" style={{ borderColor: `${G}18` }}>
+                Nenhum curso desta opção corresponde à necessidade escolhida. Troque de opção acima ou veja todos os cursos.
+              </p>
+            )}
+
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
               {visibleCourses.map((course) => (
                 <article key={course.id} className="flex flex-col border p-5" style={{ borderColor: `${G}16`, background: `linear-gradient(180deg, ${BG3}, #0b0b0e)` }}>
@@ -184,7 +238,8 @@ export default function Assinatura() {
                   <p className="mt-2 text-[11.5px] font-light leading-relaxed text-white/40">{course.qualification}</p>
                   <div className="mt-3 border-l pl-3" style={{ borderColor: `${G}35` }}>
                     <p className="text-[8.5px] font-light uppercase tracking-[0.2em] text-white/30">Abordagem</p>
-                    <p className="mt-1.5 text-[11.5px] font-light leading-relaxed text-white/55">{course.description}</p>
+                    <p className="mt-1.5 text-[12px] leading-snug text-white/85">{COURSE_PITCHES[course.id]?.headline || course.qualification}</p>
+                    <p className="mt-1.5 text-[11.5px] font-light leading-relaxed text-white/55">{COURSE_PITCHES[course.id]?.pitch || course.description}</p>
                   </div>
                   <p className="mt-3 text-[10px] font-light uppercase tracking-[0.16em]" style={{ color: `${G}80` }}>
                     {course.moduleCount} módulos · {course.lessonCount} aulas
