@@ -40,6 +40,14 @@ export default function Assinatura() {
     ? SYLLABUS.filter((course) => selectedNeed.courseIds.includes(course.id))
     : SYLLABUS;
 
+  const handleSelectNeed = (id) => {
+    setNeedId(id);
+    if (!id) return;
+    requestAnimationFrame(() => {
+      document.getElementById('cursos')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  };
+
   return (
     <div className="min-h-screen overflow-hidden text-white" style={{ background: BG }}>
       <div className="pointer-events-none absolute inset-0" style={{ background: `radial-gradient(circle at top left, ${G}18, transparent 45%)` }} />
@@ -131,13 +139,13 @@ export default function Assinatura() {
         <section id="necessidades" className="border-y px-6 py-16 lg:px-20" style={{ borderColor: `${G}14`, background: '#0a0a0d' }}>
           <div className="mx-auto max-w-6xl">
             <div className="mb-8 max-w-2xl">
-              <p className="text-[9px] font-light uppercase tracking-[0.24em]" style={{ color: `${G}90` }}>Comece pelo que você precisa</p>
-              <h2 className="mt-3 text-3xl font-thin tracking-[-0.01em] sm:text-4xl">Qual é a sua necessidade hoje?</h2>
+              <p className="text-[9px] font-light uppercase tracking-[0.24em]" style={{ color: `${G}90` }}>Fale como você está vivendo</p>
+              <h2 className="mt-3 text-3xl font-thin tracking-[-0.01em] sm:text-4xl">Qual destas frases é a sua hoje?</h2>
               <p className="mt-3 text-sm font-light leading-relaxed text-white/45">
-                Escolha o que mais se parece com o seu momento. Mostramos os cursos indicados para essa necessidade — todos já incluídos na assinatura.
+                Escolha a que mais parece com o seu momento. Em um clique abrimos os cursos indicados, com o resumo da abordagem de cada um — todos já incluídos na assinatura.
               </p>
             </div>
-            <NeedsPicker selected={needId} onSelect={setNeedId} />
+            <NeedsPicker selected={needId} onSelect={handleSelectNeed} />
           </div>
         </section>
 
@@ -147,11 +155,14 @@ export default function Assinatura() {
             <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
               <div>
                 <p className="text-[9px] font-light uppercase tracking-[0.24em]" style={{ color: `${G}90` }}>
-                  {selectedNeed ? 'Indicados para você' : 'Catálogo completo'}
+                  {selectedNeed ? selectedNeed.stage : 'Catálogo completo'}
                 </p>
                 <h2 className="mt-3 text-3xl font-thin tracking-[-0.01em] sm:text-4xl">
-                  {selectedNeed ? selectedNeed.label : 'Todos os cursos da assinatura'}
+                  {selectedNeed ? selectedNeed.title : 'Todos os cursos da assinatura'}
                 </h2>
+                {selectedNeed && (
+                  <p className="mt-3 max-w-2xl text-sm font-light leading-relaxed text-white/45">{selectedNeed.detail}</p>
+                )}
               </div>
               <div className="flex items-center gap-3">
                 <span className="border px-3 py-2 text-[10px] font-light uppercase tracking-[0.18em] text-white/50" style={{ borderColor: `${G}18` }}>
@@ -171,6 +182,10 @@ export default function Assinatura() {
                   <span className="h-px w-10" style={{ background: course.accent }} />
                   <h3 className="mt-3 text-[13px] font-light uppercase leading-snug tracking-[0.14em] text-white">{course.title}</h3>
                   <p className="mt-2 text-[11.5px] font-light leading-relaxed text-white/40">{course.qualification}</p>
+                  <div className="mt-3 border-l pl-3" style={{ borderColor: `${G}35` }}>
+                    <p className="text-[8.5px] font-light uppercase tracking-[0.2em] text-white/30">Abordagem</p>
+                    <p className="mt-1.5 text-[11.5px] font-light leading-relaxed text-white/55">{course.description}</p>
+                  </div>
                   <p className="mt-3 text-[10px] font-light uppercase tracking-[0.16em]" style={{ color: `${G}80` }}>
                     {course.moduleCount} módulos · {course.lessonCount} aulas
                   </p>
