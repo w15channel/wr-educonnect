@@ -18,6 +18,7 @@ import {
 import FaqSection from '@/components/landing/FaqSection';
 import SocialInitiativeNotice from '@/components/landing/SocialInitiativeNotice';
 import CoursePlanBanners from '@/components/landing/CoursePlanBanners';
+import ShareBalloons from '@/components/landing/ShareBalloons';
 
 const MAX_RESERVATION_AI_QUESTIONS = 5;
 const RESERVATION_FINAL_MESSAGE = `Obrigado! Já tenho as informações principais. Agora selecione a opção de enviar a reserva para o WhatsApp oficial. A mensagem será enviada pelo aplicativo WhatsApp; caso aconteça qualquer problema no envio, entre em contato com a equipe pelo WhatsApp ${WHATSAPP_DISPLAY}.`;
@@ -1090,6 +1091,9 @@ export default function LandingPage({ onLogin }) {
           </div>
         </div>
       )}
+
+      {/* BALÕES DE COMPARTILHAMENTO */}
+      <ShareBalloons />
 
       {/* WHATSAPP FLOATING BUTTON */}
       <a

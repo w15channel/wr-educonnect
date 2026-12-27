@@ -1,5 +1,6 @@
 import React from 'react';
-import { Check, GraduationCap, Users } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Check, ChevronRight, GraduationCap, Users } from 'lucide-react';
 import { PORTAL_COURSES } from '@/components/courses/portalCourses';
 
 const G = '#d4b96a';
@@ -58,6 +59,13 @@ export default function CoursePlanBanners() {
                 </div>
               ))}
             </div>
+            <Link
+              to="/assinatura"
+              className="mt-4 flex items-center justify-center gap-2 border py-2.5 text-[10px] font-light uppercase tracking-[0.16em] text-white/55 transition-colors hover:text-white"
+              style={{ borderColor: `${G}22` }}
+            >
+              Conhecer a assinatura <ChevronRight size={12} />
+            </Link>
           </div>
         </div>
       </div>
