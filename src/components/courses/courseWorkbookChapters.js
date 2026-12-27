@@ -22,6 +22,8 @@ const curricula = {
   'consultoria-teologica': theologicalConsultingCurriculum,
 };
 
+export const COURSE_CURRICULA = curricula;
+
 function emptyCourseWorkbook(course) {
   return Array.from({ length: 10 }, (_, moduleIndex) => {
     const moduleNumber = moduleIndex + 1;
