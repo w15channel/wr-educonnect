@@ -186,7 +186,21 @@ Também é importante revisar a tarefa na sessão seguinte. Pergunte: conseguira
 
 A intervenção se torna efetiva quando a conversa estruturada transforma a casa em laboratório protegido de escuta, presença e autorregulação. O casal que pratica a técnica regularmente desenvolve habilidades que se generalizam para conversas não estruturadas. Aos poucos, o padrão de escutar antes de responder, parafrasear antes de contra-atacar e pausar antes de escalonar se torna parte do repertório comunicacional do casal de forma que produz mudança duradoura na qualidade da relação conjugal de ambos os parceiros que compõem o casal que está sendo atendido profissionalmente de forma ética e clinicamente responsável.
 
-Em síntese, a conversa estruturada para casa é técnica simples que treina habilidades comunicacionais que o casal não pratica no padrão automático. O terapeuta que prescreve a tarefa com clareza, revisa na sessão seguinte e usa o feedback para ajustar oferece ao casal ferramenta que estende o trabalho terapêutico para além do consultório. Quando o casal pratica a técnica regularmente, a casa se transforma em laboratório de escuta e presença que produz mudança significativa e duradoura na relação conjual.`,
+Em síntese, a conversa estruturada para casa é técnica simples que treina habilidades comunicacionais que o casal não pratica no padrão automático. O terapeuta que prescreve a tarefa com clareza, revisa na sessão seguinte e usa o feedback para ajustar oferece ao casal ferramenta que estende o trabalho terapêutico para além do consultório. Quando o casal pratica a técnica regularmente, a casa se transforma em laboratório de escuta e presença que produz mudança significativa e duradoura na relação conjual.
+
+6. O QUE FAZER QUANDO O CICLO VOLTA DEPOIS DA MELHORA
+
+A recaída no ciclo de conflito não significa que o trabalho falhou; significa que o padrão antigo ainda tem força e que a mudança precisa de reforço. Casais costumam voltar ao ciclo em semanas de cansaço, dinheiro curto ou pressão familiar, quando as habilidades treinadas deixam de ser lembradas. O terapeuta que antecipa isso reduz a vergonha do casal inteiro.
+
+Um plano de manutenção escrito na sessão, com os sinais de alerta que o casal reconhece, funciona melhor do que conselhos genéricos. Cada parceiro aponta o que costuma fazer quando o ciclo começa, o tom de voz, a frase de ataque e o gesto de saída, e combina um pedido de pausa que ambos aceitem sem humilhação. Esse contrato devolve ao casal o controle perdido.
+
+A revisão periódica também protege o terapeuta de duas armadilhas comuns: acreditar que o caso está resolvido cedo demais ou manter o casal em terapia por tempo indeterminado. Sessões de acompanhamento espaçadas, a cada mês ou dois, permitem verificar se as habilidades continuam vivas e ajustar a frequência conforme a estabilidade que o casal demonstra na rotina. Isso evita dependência e sustenta autonomia.
+
+Quando o ciclo retorna com força, o terapeuta retoma o mapa construído no início em vez de recomeçar do zero. Retomar o mapa lembra ao casal que já houve mudança real e que o repertório existe, mesmo que esteja temporariamente fora de uso. Essa continuidade narrativa é terapêutica: ela sustenta identidade de casal competente, não de casal fracassado e culpado.
+
+Vale também investigar o que mudou no contexto de vida do casal, porque conflitos reacendem quando aparece um novo estressor: um filho, uma demissão, uma mudança de cidade ou o adoecimento de um parente. O ciclo antigo volta porque a demanda aumentou e os recursos ainda não foram ampliados. Ajustar o plano a essa nova realidade é mais útil do que reforçar a técnica antiga.
+
+Por fim, o terapeuta precisa nomear o próprio limite: há casais em que o padrão de conflito está sustentado por violência, dependência química ou transtorno grave, e nenhuma técnica de comunicação resolve isso sozinha. Reconhecer esse limite, encaminhar quando necessário e manter o cuidado ético protege o casal, o profissional e a credibilidade do trabalho clínico que está sendo realizado.`,
     },
     {
       id: 'mod10-a3',
