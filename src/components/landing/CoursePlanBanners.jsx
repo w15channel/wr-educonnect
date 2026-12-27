@@ -34,12 +34,14 @@ export default function CoursePlanBanners() {
         <span className="pointer-events-none absolute inset-x-0 top-0 h-px" style={{ background: `linear-gradient(90deg, transparent, ${G}, transparent)` }} />
         <div className="flex flex-col items-center gap-7 text-center lg:flex-row lg:items-center lg:justify-between lg:text-left">
           <div className="max-w-xl">
-            <p className="text-[9px] font-light uppercase tracking-[0.3em]" style={{ color: `${G}90` }}>Assinatura única</p>
-            <p className="mt-3 text-[26px] font-thin leading-tight text-white sm:text-3xl">
-              Mensalidade de <span className="font-light" style={{ color: G }}>R$ 350,00</span>
-            </p>
-            <p className="mt-2 text-[13.5px] font-light leading-relaxed text-white/60">
-              Pela <strong className="font-medium text-white/85">contribuição voluntária mínima de R$ 50,00</strong>, você assina mais de 30 cursos para concluir no seu ritmo.
+            <p className="text-[9px] font-light uppercase tracking-[0.3em]" style={{ color: `${G}90` }}>Promoção por tempo limitado</p>
+            <div className="mt-3 flex flex-wrap items-baseline justify-center gap-x-3 gap-y-1 lg:justify-start">
+              <span className="text-lg font-light text-white/35 line-through">R$ 350,00</span>
+              <span className="text-[30px] font-thin leading-none sm:text-4xl" style={{ color: G }}>R$ 50,00</span>
+              <span className="text-[12px] font-light text-white/40">por mês</span>
+            </div>
+            <p className="mt-3 text-[13.5px] font-light leading-relaxed text-white/60">
+              Pela <strong className="font-medium text-white/85">contribuição voluntária mínima de R$ 50,00 por mês</strong>, você assina mais de 30 cursos para concluir no seu ritmo.
             </p>
             <p className="mt-2 text-[11.5px] font-light leading-relaxed text-white/35">
               Uma assinatura, todos os cursos liberados — sem cobrança por curso e sem prazo para terminar.

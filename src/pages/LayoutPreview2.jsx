@@ -113,7 +113,7 @@ const COURSES = [
     'Credenciamento internacional como terapeuta',
     'Plataforma centralizada de conteúdos',
     'Apostila digital para estudo contínuo',
-    'Ingresso em Setembro/2026',
+    'Ingresso em 2027',
   ]
 },
 {
@@ -137,7 +137,7 @@ const COURSES = [
     'Credenciamento internacional como terapeuta',
     'Plataforma centralizada de conteúdos',
     'Apostila digital para estudo contínuo',
-    'Ingresso em Setembro/2026',
+    'Ingresso em 2027',
   ]
 },
 {
@@ -161,7 +161,7 @@ const COURSES = [
     'Credenciamento internacional como terapeuta',
     'Plataforma centralizada de conteúdos',
     'Apostila digital para estudo contínuo',
-    'Ingresso em Setembro/2026',
+    'Ingresso em 2027',
   ]
 }];
 
@@ -576,7 +576,7 @@ export default function LandingPage({ onLogin }) {
                     </div>
                     <div>
                       <p className="text-white/70 font-light text-xs uppercase tracking-[0.2em]">Próxima turma</p>
-                      <p className="text-xs font-light tracking-wide" style={{ color: `${G}70` }}>Setembro/2026 · Vagas limitadas</p>
+                      <p className="text-xs font-light tracking-wide" style={{ color: `${G}70` }}>2027 · Vagas limitadas</p>
                     </div>
                   </div>
                 </div>
