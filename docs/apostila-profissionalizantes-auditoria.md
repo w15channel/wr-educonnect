@@ -104,4 +104,4 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   mod10 (aulas 1 e 5) e terapia dialética mod10 reescritas; curso
   registrado na trava permanente.
   Mindfulness e regulação emocional em andamento
-  (mods 1–2, 10/50, ainda não registrada na trava).
+  (mods 1–4, 20/50, ainda não registrada na trava).
