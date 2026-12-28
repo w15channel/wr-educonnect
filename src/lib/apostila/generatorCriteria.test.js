@@ -108,6 +108,7 @@ const READY_COURSES = [
   'terapia-dialitica',
   'terapia-aceitacao-compromisso',
   'analise-comportamento-aplicada',
+  'mindfulness-regulacao-emocional',
 ];
 
 function workbookLessons(courseId) {
