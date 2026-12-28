@@ -25,9 +25,10 @@ import { MOD10 } from './mod10';
 // - parágrafos únicos dentro do conjunto registrado.
 // Registro: TC completa (mod6-a1..a4 reescritos em 2026-12-24, pois repetiam
 // parágrafos entre tópicos) e os cursos completos aconselhamento-familiar,
-// sexologia, cuidados-idosos, consultoria-teologica e terapia-trg.
-// Psicanálise (legado) e os cursos em formato reduzido entram quando forem
-// expandidos para o critério completo.
+// psicanalise, sexologia, cuidados-idosos, consultoria-teologica,
+// terapia-trg e logoterapia.
+// Os demais cursos em formato reduzido entram quando forem expandidos
+// para o critério completo.
 
 // Espelho das constantes de ApostilaPrintModal.jsx (layout + fitTopicToPage).
 const PAGE_W = 595.28;
@@ -100,6 +101,7 @@ const READY_COURSES = [
   'cuidados-idosos',
   'consultoria-teologica',
   'terapia-trg',
+  'logoterapia',
 ];
 
 function workbookLessons(courseId) {

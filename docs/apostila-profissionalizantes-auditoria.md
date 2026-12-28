@@ -86,5 +86,5 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   aulas), que exigem texto autoral integral, pois hoje têm apenas título +
   1 parágrafo curto por aula. Método: `scripts/build_reduced.py` (cabeçalho +
   6 tópicos novos, preservando a descrição original como 1º parágrafo do
-  tópico 1) + normalização. Logoterapia mods 1–7 concluídos e normalizados
-  (35/50, ainda não registrado na trava até completar o curso).
+  tópico 1) + normalização. Logoterapia concluída (50/50) e registrada na
+  trava permanente — 400 aulas prontas registradas (TC + 7 cursos ×50).
