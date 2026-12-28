@@ -75,14 +75,15 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   normalizado — **50/50 aulas** registradas. A expansão foi feita aula a aula
   com o script `scripts/splice_psicanalise.py` (complementos por tópico lidos
   de arquivos de texto) seguido da normalização com `normalize_apostila.py`.
-- Total no registro de prontas: **700 aulas** (todas com PDF de 1 tópico por
+- Total no registro de prontas: **750 aulas** (todas com PDF de 1 tópico por
   página na fonte-base, verificado pelo teste permanente).
 - Normalização (lote TC mod2–10 + 5 cursos): 1.600 frases descartadas de
   tópicos acima de 390 palavras e 4.158 frases complementares em tópicos
   abaixo de 360, todas registradas nos logs do script; ajustes finos de PDF
   (guarda de altura por caracteres + sinônimos curtos em 1 tópico) incluídos.
-- Restante: expansão do curso restante em formato reduzido (neurociência — 50 aulas), que exigem texto autoral integral,
-  pois hoje têm apenas título + 1 parágrafo curto por aula. Método:
+- Restante: nenhum. Os 15 cursos Profissionalizantes (750 aulas) estão
+  expandidos, normalizados e registrados na trava permanente. A expansão
+  dos cursos em formato reduzido usou texto autoral integral via
   `scripts/build_reduced.py` (cabeçalho + 6 tópicos novos, preservando a
   descrição original como 1º parágrafo do tópico 1) + normalização.
   Logoterapia concluída (50/50) e registrada na trava permanente.
@@ -105,5 +106,6 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   Mindfulness e regulação emocional completa
   (50/50) — mods 9–10 concluídos; curso registrado na trava
   permanente.
-  Neurociência comportamental em andamento
-  (mods 1–8, 40/50, ainda não registrada na trava).
+  Neurociência comportamental completa
+  (50/50) — mods 9–10 concluídos; curso registrado na trava
+  permanente.

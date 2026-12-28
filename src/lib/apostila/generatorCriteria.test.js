@@ -109,6 +109,7 @@ const READY_COURSES = [
   'terapia-aceitacao-compromisso',
   'analise-comportamento-aplicada',
   'mindfulness-regulacao-emocional',
+  'neurociencia-comportamental',
 ];
 
 function workbookLessons(courseId) {
