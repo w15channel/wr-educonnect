@@ -84,4 +84,7 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
 - Restante: expansão dos 8 cursos em formato reduzido (logoterapia,
   hipnoterapia, contação, dbt, act, aba, mindfulness, neurociência — 400
   aulas), que exigem texto autoral integral, pois hoje têm apenas título +
-  1 parágrafo curto por aula.
+  1 parágrafo curto por aula. Método: `scripts/build_reduced.py` (cabeçalho +
+  6 tópicos novos, preservando a descrição original como 1º parágrafo do
+  tópico 1) + normalização. Logoterapia mod1 concluído e normalizado
+  (5/50, ainda não registrado na trava até completar o curso).
