@@ -105,6 +105,7 @@ const READY_COURSES = [
   'logoterapia',
   'hipnoterapia-mentalista',
   'contacao-terapeutica',
+  'terapia-dialitica',
 ];
 
 function workbookLessons(courseId) {

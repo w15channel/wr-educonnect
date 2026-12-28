@@ -165,7 +165,7 @@ de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, r
 
 6. ATIVIDADE E LEITURA
 
-Formule um objetivo concreto triplo para um personagem fictício de estudo e esporte: cada objetivo como cena datada, com gatilho, resposta atual e verificação. As três cenas devem cabe na rotina real descrita do personagem. Desenhe depois o ensaio mental completo das três cenas: a sequência de cada uma, o canal da pessoa que a sustenta e as âncoras pós-hipnóticas correspondentes.
+Formule um objetivo concreto triplo para um personagem fictício de estudo e esporte: cada objetivo como cena datada, com gatilho, resposta atual e verificação. As três cenas devem caber na rotina real descrita do personagem. Desenhe depois o ensaio mental completo das três cenas: a sequência de cada uma, o canal da pessoa que a sustenta e as âncoras pós-hipnóticas correspondentes.
 
 O desenho deve declarar o treino real que consolida cada ensaio. Em seguida, tome uma estagnação fictícia qualquer do caso e produza seu diagnóstico completo: as quatro causas consideradas, a evidência que sustenta a escolhida e o ajuste correspondente. O diagnóstico deve terminar como decisão registrada. Por último, redija um parágrafo sobre metas proporcionais na rotina real, declarando a verificação de tamanho
 
