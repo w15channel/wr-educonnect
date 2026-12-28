@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
+import { requireStaff, authFailure } from '../../shared/sessionAuth.ts';
 
 /**
  * Marca uma lista de ScoreItems como pertencentes a um módulo (1-10).
@@ -9,24 +10,14 @@ Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
     const payload = await req.json().catch(() => ({}));
-    const { admin_email, module_number, score_item_ids } = payload;
+    const { module_number, score_item_ids } = payload;
 
-    const normEmail = String(admin_email || '').trim().toLowerCase();
-    if (!normEmail) return Response.json({ error: 'admin_email obrigatório.' }, { status: 403 });
-
-    const credentials = await base44.asServiceRole.entities.AdminCredential.list('-updated_date', 100);
-    let isValidAdmin = credentials.some((c) => String(c.email || '').trim().toLowerCase() === normEmail);
-    // Fallback: verifica AccessCode com profile_category admin/management (mesmo critério do adminSave)
-    if (!isValidAdmin) {
-      const codes = await base44.asServiceRole.entities.AccessCode.filter(
-        { student_email: normEmail }, '-created_date', 10
-      );
-      isValidAdmin = codes.some((c) =>
-        c.is_active !== false &&
-        ['admin', 'management'].includes(c.profile_category)
-      );
+    // Auth: identidade conferida no servidor, nunca pelo e-mail do corpo.
+    try {
+      await requireStaff(base44, payload);
+    } catch (authError) {
+      return authFailure(authError);
     }
-    if (!isValidAdmin) return Response.json({ error: 'Acesso não autorizado.' }, { status: 403 });
 
     const moduleNumber = Number(module_number);
     if (!Number.isFinite(moduleNumber) || moduleNumber < 1 || moduleNumber > 10) {

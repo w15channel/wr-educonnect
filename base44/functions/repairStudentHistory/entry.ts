@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.25';
+import { requireStaff, authFailure } from '../../shared/sessionAuth.ts';
 
 function normalizeTitle(value = '') {
   return String(value || '')
@@ -40,6 +41,12 @@ Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
     const payload = await req.json().catch(() => ({}));
+    // Reparo de histórico: restrito à equipe com credencial conferida aqui.
+    try {
+      await requireStaff(base44, payload);
+    } catch (authError) {
+      return authFailure(authError);
+    }
     const course = payload.course || 'tcc';
 
     const lessons = sortByOrder(await base44.asServiceRole.entities.RecordedLesson.filter({ course }, 'order', 1000));

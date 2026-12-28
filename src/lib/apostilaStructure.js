@@ -47,16 +47,31 @@ export function parseLesson(text = '') {
   const blocks = String(text)
     .replace(/\r\n?/g, '\n')
     .split(/\n\s*\n/)
-    .map((block) => block.split('\n').map((line) => line.trim()).filter(Boolean).join(' '))
-    .filter(Boolean);
+    .map((block) => block.split('\n').map((line) => line.trim()).filter(Boolean))
+    .filter((lines) => lines.length > 0);
 
-  for (const block of blocks) {
-    const headingMatch = block.match(TOPIC_TITLE);
-    const isHeading = headingMatch
-      && countWords(headingMatch[2]) <= 16
-      && headingMatch[2] === headingMatch[2].toLocaleUpperCase('pt-BR');
-    if (isHeading) {
-      topics.push({ title: headingMatch[2].trim(), paragraphs: [] });
+  const headingOf = (value) => {
+    const match = String(value || '').match(TOPIC_TITLE);
+    if (!match || countWords(match[2]) > 16) return null;
+    if (match[2] !== match[2].toLocaleUpperCase('pt-BR')) return null;
+    return match[2].trim();
+  };
+
+  for (const lines of blocks) {
+    // Título do tópico na própria linha, mesmo quando o texto vem logo abaixo
+    // sem a linha em branco — formato usado em parte da apostila TC.
+    const firstLineHeading = headingOf(lines[0]);
+    if (firstLineHeading) {
+      topics.push({ title: firstLineHeading, paragraphs: [] });
+      if (lines.length > 1) {
+        topics[topics.length - 1].paragraphs.push(normalizeParagraph(lines.slice(1).join(' ')));
+      }
+      continue;
+    }
+    const block = lines.join(' ');
+    const heading = headingOf(block);
+    if (heading) {
+      topics.push({ title: heading, paragraphs: [] });
       continue;
     }
     if (!topics.length) continue; // Ignora as três linhas do cabeçalho institucional.

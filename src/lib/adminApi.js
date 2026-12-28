@@ -12,34 +12,23 @@ import { base44 } from '@/api/base44Client';
 import { getSession } from '@/lib/customAuth';
 
 /**
- * Retorna o email do operador autenticado (admin OU teacher).
- * Usado para operações de criação e atualização.
+ * Credencial da sessão enviada ao servidor. É ela que prova quem está
+ * operando: o e-mail guardado no navegador não serve como identidade.
  */
-function getOperatorEmail() {
+function getSessionIdentity() {
   const session = getSession();
-  if (!session?.email || !['admin', 'teacher'].includes(session?.role)) {
-    throw new Error('Usuário não autenticado ou sem permissão.');
-  }
-  return session.email;
-}
-
-/**
- * Retorna o email do admin autenticado.
- * Usado para operações destrutivas (excluir) — restritas a admin.
- */
-function getAdminEmail() {
-  const session = getSession();
-  if (session?.role !== 'admin' || !session?.email) {
-    throw new Error('Operação restrita ao administrador.');
-  }
-  return session.email;
+  return session?.code ? { access_code: session.code, access_code_id: session.codeId } : {};
 }
 
 async function adminSave(params) {
-  const admin_email = params.action === 'delete' ? getAdminEmail() : getOperatorEmail();
+  const session = getSession();
+  const canOperate = session?.email && ['admin', 'teacher'].includes(session?.role);
+  if (!canOperate) {
+    throw new Error(params.action === 'delete' ? 'Operação restrita ao administrador.' : 'Usuário não autenticado ou sem permissão.');
+  }
   let res;
   try {
-    res = await base44.functions.invoke('adminSave', { ...params, admin_email });
+    res = await base44.functions.invoke('adminSave', { ...params, ...getSessionIdentity() });
   } catch (error) {
     throw new Error(error?.response?.data?.error || error?.message || 'Erro desconhecido no adminSave');
   }

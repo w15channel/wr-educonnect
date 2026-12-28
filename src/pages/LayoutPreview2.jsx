@@ -17,6 +17,8 @@ import {
 } from '@/lib/contacts';
 import FaqSection from '@/components/landing/FaqSection';
 import SocialInitiativeNotice from '@/components/landing/SocialInitiativeNotice';
+import CoursePlanBanners from '@/components/landing/CoursePlanBanners';
+import ShareBalloons from '@/components/landing/ShareBalloons';
 
 const MAX_RESERVATION_AI_QUESTIONS = 5;
 const RESERVATION_FINAL_MESSAGE = `Obrigado! Já tenho as informações principais. Agora selecione a opção de enviar a reserva para o WhatsApp oficial. A mensagem será enviada pelo aplicativo WhatsApp; caso aconteça qualquer problema no envio, entre em contato com a equipe pelo WhatsApp ${WHATSAPP_DISPLAY}.`;
@@ -112,7 +114,7 @@ const COURSES = [
     'Credenciamento internacional como terapeuta',
     'Plataforma centralizada de conteúdos',
     'Apostila digital para estudo contínuo',
-    'Ingresso em Setembro/2026',
+    'Ingresso em 2027',
   ]
 },
 {
@@ -136,7 +138,7 @@ const COURSES = [
     'Credenciamento internacional como terapeuta',
     'Plataforma centralizada de conteúdos',
     'Apostila digital para estudo contínuo',
-    'Ingresso em Setembro/2026',
+    'Ingresso em 2027',
   ]
 },
 {
@@ -160,7 +162,7 @@ const COURSES = [
     'Credenciamento internacional como terapeuta',
     'Plataforma centralizada de conteúdos',
     'Apostila digital para estudo contínuo',
-    'Ingresso em Setembro/2026',
+    'Ingresso em 2027',
   ]
 }];
 
@@ -575,7 +577,7 @@ export default function LandingPage({ onLogin }) {
                     </div>
                     <div>
                       <p className="text-white/70 font-light text-xs uppercase tracking-[0.2em]">Próxima turma</p>
-                      <p className="text-xs font-light tracking-wide" style={{ color: `${G}70` }}>Setembro/2026 · Vagas limitadas</p>
+                      <p className="text-xs font-light tracking-wide" style={{ color: `${G}70` }}>2027 · Vagas limitadas</p>
                     </div>
                   </div>
                 </div>
@@ -733,6 +735,9 @@ export default function LandingPage({ onLogin }) {
             <h2 className="text-4xl lg:text-5xl font-thin text-white tracking-[-0.01em]">Oferta de Matrícula<span className="block font-light italic" style={{ color: G }}>Antecipada</span></h2>
             <p className="text-white/35 mt-3 max-w-2xl mx-auto text-sm font-light">Entre na primeira turma com condição exclusiva: 50% de desconto na primeira mensalidade e 40% de desconto mantido até o final do curso.</p>
             <SocialInitiativeNotice className="mx-auto mt-6 max-w-3xl text-left" />
+
+            {/* Assinatura única + divisões do catálogo */}
+            <CoursePlanBanners />
 
             {/* Timer oferta */}
             <div className="site-card relative mx-auto mt-9 max-w-2xl overflow-hidden p-6 sm:p-7">
@@ -1086,6 +1091,9 @@ export default function LandingPage({ onLogin }) {
           </div>
         </div>
       )}
+
+      {/* BALÕES DE COMPARTILHAMENTO */}
+      <ShareBalloons />
 
       {/* WHATSAPP FLOATING BUTTON */}
       <a

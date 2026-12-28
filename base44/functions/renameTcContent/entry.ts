@@ -1,4 +1,5 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.25';
+import { requireAdmin, authFailure } from '../../shared/sessionAuth.ts';
 
 function replaceCourseTerms(value) {
   if (typeof value !== 'string') return value;
@@ -27,6 +28,12 @@ function buildUpdates(record, fields) {
 Deno.serve(async (req) => {
   try {
     const base44 = createClientFromRequest(req);
+    // Limpeza de textos legados: restrita à administração com sessão real.
+    try {
+      await requireAdmin(base44);
+    } catch (authError) {
+      return authFailure(authError);
+    }
     const lessons = await base44.asServiceRole.entities.RecordedLesson.filter({ course: 'tcc' }, '-created_date', 1000);
     const tasks = await base44.asServiceRole.entities.Task.filter({ course: 'tcc' }, '-created_date', 1000);
 

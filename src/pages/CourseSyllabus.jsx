@@ -19,53 +19,13 @@ import {
 import { BRAND_LEGAL_NAME, WR_PRIMARY_LOGO } from '@/lib/brand';
 import { buildWhatsAppLink } from '@/lib/contacts';
 import SocialInitiativeNotice from '@/components/landing/SocialInitiativeNotice';
+import { buildCourseSyllabus } from '@/lib/courseSyllabus';
 
-const courses = [
-  {
-    id: 'tc',
-    title: 'TERAPEUTA TC',
-    subtitle: 'Curso Profissionalizante em Terapia Comportamental',
-    accent: '#5b5ef4',
-    promise: 'Aprenda a conduzir atendimentos com leitura comportamental, estrutura prática e segurança desde as primeiras aulas.',
-    modules: [
-      'Fundamentos da Terapia Comportamental e ética do atendimento',
-      'Análise funcional do comportamento e identificação de padrões',
-      'Escuta terapêutica, acolhimento e postura profissional',
-      'Técnicas de intervenção comportamental aplicadas à prática',
-      'Construção de plano terapêutico e acompanhamento de evolução',
-      'Estudos de caso, supervisão e simulações de atendimento'
-    ]
-  },
-  {
-    id: 'psicanalise',
-    title: 'PSICANALISTA FREUDIANO',
-    subtitle: 'Curso Profissionalizante em Métodos Psicanalíticos',
-    accent: '#1db89e',
-    promise: 'Entre na profundidade do método freudiano com linguagem acessível, prática orientada e aplicação clínica responsável.',
-    modules: [
-      'Introdução à psicanálise freudiana e seus conceitos centrais',
-      'Inconsciente, mecanismos de defesa, transferência e resistência',
-      'Escuta psicanalítica e construção do vínculo terapêutico',
-      'Interpretação, associação livre e manejo clínico inicial',
-      'Sexualidade, desenvolvimento psíquico e conflitos emocionais',
-      'Discussão de casos e aplicação do método em situações reais'
-    ]
-  },
-  {
-    id: 'sexologia',
-    title: 'SEXÓLOGO(A)',
-    subtitle: 'Curso Profissionalizante em Sexualidade Humana',
-    accent: '#a855f7',
-    promise: 'Desenvolva uma atuação madura, ética e acolhedora para lidar com temas sensíveis da sexualidade humana.',
-    modules: [
-      'Fundamentos da sexualidade humana e diversidade afetivo-sexual',
-      'Ética, sigilo, limites de atuação e acolhimento sem julgamento',
-      'Desejo, prazer, vínculos, comunicação e conflitos conjugais',
-      'Queixas sexuais frequentes e encaminhamentos responsáveis',
-      'Infidelidade, vícios, bloqueios emocionais e sofrimento relacional',
-      'Estudos de caso e prática de condução terapêutica integrativa'
-    ]
-  }
+const courses = buildCourseSyllabus();
+
+const DIVISIONS = [
+  { id: 'profissionalizantes', label: 'Cursos Profissionalizantes' },
+  { id: 'educacionais', label: 'Cursos Educacionais' },
 ];
 
 const methodology = [
@@ -188,30 +148,64 @@ export default function CourseSyllabus() {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-              {courses.map((course) => (
-                <article key={course.id} id={course.id} className="bg-[#0d1120] border border-white/10 rounded-[2rem] overflow-hidden hover:-translate-y-1 hover:border-white/20 transition-all duration-300">
-                  <div className="h-2" style={{ backgroundColor: course.accent }} />
-                  <div className="p-6 flex flex-col min-h-full">
-                    <h3 className="text-2xl font-black mb-2">{course.title}</h3>
-                    <p className="text-white/50 text-sm leading-relaxed mb-5">{course.subtitle}</p>
-                    <p className="text-white/75 text-sm leading-relaxed bg-white/[0.045] border border-white/8 rounded-2xl p-4 mb-5">{course.promise}</p>
-                    <div className="space-y-3 flex-1">
-                      {course.modules.map((module) => (
-                        <div key={module} className="flex items-start gap-3">
-                          <span className="w-2 h-2 rounded-full shrink-0 mt-2" style={{ backgroundColor: course.accent }} />
-                          <p className="text-white/58 text-sm leading-relaxed">{module}</p>
-                        </div>
-                      ))}
-                    </div>
-                    <SocialInitiativeNotice compact className="mt-6" />
-                    <a href={buildWhatsAppLink(`Olá! Quero saber mais sobre o curso ${course.title} e a matrícula antecipada com bolsa de 30%.`)} target="_blank" rel="noopener noreferrer" className="mt-7 inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-black text-sm text-white bg-gradient-to-r from-[#5b5ef4] to-[#1db89e] hover:opacity-95 transition-all">
-                      Reservar oportunidade <ChevronRight size={16} />
-                    </a>
+            {DIVISIONS.map((division) => {
+              const divisionCourses = courses.filter((course) => course.division === division.id);
+              return (
+                <div key={division.id} className="mb-16 last:mb-0">
+                  <div className="mb-6 flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
+                    <h3 className="text-2xl font-black">{division.label}</h3>
+                    <span className="rounded-full bg-white/8 px-3 py-1 text-xs font-bold text-white/60">
+                      {divisionCourses.length} cursos
+                    </span>
                   </div>
-                </article>
-              ))}
-            </div>
+
+                  <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    {divisionCourses.map((course) => (
+                      <article key={course.id} id={course.id} className="bg-[#0d1120] border border-white/10 rounded-[2rem] overflow-hidden hover:border-white/20 transition-all duration-300">
+                        <div className="h-2" style={{ backgroundColor: course.accent }} />
+                        <div className="p-6 flex flex-col min-h-full">
+                          <h4 className="text-xl font-black mb-2">{course.title}</h4>
+                          <p className="text-white/50 text-sm leading-relaxed">{course.qualification}</p>
+                          <p className="mt-3 text-[11px] font-black uppercase tracking-widest" style={{ color: course.accent }}>
+                            {course.moduleCount} módulos · {course.lessonCount} aulas
+                          </p>
+                          <p className="text-white/60 text-sm leading-relaxed bg-white/[0.045] border border-white/8 rounded-2xl p-4 mt-4 mb-5">{course.description}</p>
+
+                          <div className="space-y-2 flex-1">
+                            {course.modules.length === 0 ? (
+                              <p className="text-white/40 text-sm">Conteúdo em preparação.</p>
+                            ) : course.modules.map((module, moduleIndex) => (
+                              <details key={moduleIndex} className="group rounded-2xl border border-white/8 bg-white/[0.03] px-4 py-3">
+                                <summary className="flex cursor-pointer list-none items-start gap-2.5 text-sm font-bold text-white/80">
+                                  <span className="shrink-0 font-mono text-[11px]" style={{ color: course.accent }}>
+                                    M{moduleIndex + 1}
+                                  </span>
+                                  <span className="flex-1 leading-snug">{module.title}</span>
+                                  <ChevronRight size={14} className="mt-0.5 shrink-0 text-white/25 transition-transform group-open:rotate-90" />
+                                </summary>
+                                <ul className="mt-3 space-y-1.5 border-t border-white/8 pt-3">
+                                  {module.lessons.map((lesson, lessonIndex) => (
+                                    <li key={lessonIndex} className="flex gap-2 text-[13px] leading-relaxed text-white/55">
+                                      <span className="text-white/25">•</span>
+                                      <span>{lesson}</span>
+                                    </li>
+                                  ))}
+                                </ul>
+                              </details>
+                            ))}
+                          </div>
+
+                          <SocialInitiativeNotice compact className="mt-6" />
+                          <a href={buildWhatsAppLink(`Olá! Quero saber mais sobre o curso ${course.title} e a matrícula antecipada com bolsa de 30%.`)} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-black text-sm text-white bg-gradient-to-r from-[#5b5ef4] to-[#1db89e] hover:opacity-95 transition-all">
+                            Reservar oportunidade <ChevronRight size={16} />
+                          </a>
+                        </div>
+                      </article>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </section>
 

@@ -69,6 +69,7 @@ const AdminCertificateGenerator = lazy(() => import('./pages/AdminCertificateGen
 const AtendimentoSocial = lazy(() => import('./pages/AtendimentoSocial'));
 const Practice = lazy(() => import('./pages/Practice'));
 const CertificateVerifier = lazy(() => import('./pages/CertificateVerifier'));
+const Assinatura = lazy(() => import('./pages/Assinatura'));
 
 // Fallback de carregamento alinhado à identidade do portal (dark + dourado).
 function PageLoader({ label = `Carregando ${BRAND_LEGAL_NAME}` }) {
@@ -179,6 +180,7 @@ const AuthenticatedApp = () => {
     else if (pathname === '/wr-tec') page = <WRTec />;
     else if (pathname === '/atendimento-social') page = <AtendimentoSocial />;
     else if (pathname === '/validar-certificado') page = <CertificateVerifier />;
+    else if (pathname === '/assinatura') page = <Assinatura />;
     else page = <LandingPage onLogin={handleLogin} />;
     return (
       <Suspense fallback={<PageLoader />}>
@@ -282,6 +284,7 @@ const AuthenticatedApp = () => {
         <Route path="/wr-tec" element={<WRTec />} />
         <Route path="/atendimento-social" element={<AtendimentoSocial />} />
         <Route path="/validar-certificado" element={<CertificateVerifier />} />
+        <Route path="/assinatura" element={<Assinatura />} />
         <Route path="/termos" element={<TermosDeUso />} />
         <Route path="/privacidade" element={<PoliticaDePrivacidade />} />
         <Route path="*" element={<PageNotFound />} />
