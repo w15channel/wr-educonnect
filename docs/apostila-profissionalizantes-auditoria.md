@@ -75,14 +75,14 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   normalizado — **50/50 aulas** registradas. A expansão foi feita aula a aula
   com o script `scripts/splice_psicanalise.py` (complementos por tópico lidos
   de arquivos de texto) seguido da normalização com `normalize_apostila.py`.
-- Total no registro de prontas: **600 aulas** (todas com PDF de 1 tópico por
+- Total no registro de prontas: **650 aulas** (todas com PDF de 1 tópico por
   página na fonte-base, verificado pelo teste permanente).
 - Normalização (lote TC mod2–10 + 5 cursos): 1.600 frases descartadas de
   tópicos acima de 390 palavras e 4.158 frases complementares em tópicos
   abaixo de 360, todas registradas nos logs do script; ajustes finos de PDF
   (guarda de altura por caracteres + sinônimos curtos em 1 tópico) incluídos.
-- Restante: expansão dos 3 cursos em formato reduzido (aba,
-  mindfulness, neurociência — 150 aulas), que exigem texto autoral integral,
+- Restante: expansão dos 2 cursos em formato reduzido (mindfulness,
+  neurociência — 100 aulas), que exigem texto autoral integral,
   pois hoje têm apenas título + 1 parágrafo curto por aula. Método:
   `scripts/build_reduced.py` (cabeçalho + 6 tópicos novos, preservando a
   descrição original como 1º parágrafo do tópico 1) + normalização.
@@ -99,5 +99,7 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   (50/50) — mods 9–10 concluídos, duplicatas de parágrafos com
   terapia dialética mod9–mod10 reescritas; curso registrado na trava
   permanente.
-  Análise do comportamento aplicada (ABA) em andamento
-  (mods 1–8, 40/50, ainda não registrada na trava).
+  Análise do comportamento aplicada (ABA) completa
+  (50/50) — mods 9–10 concluídos, duplicatas de parágrafos com ACT
+  mod10 (aulas 1 e 5) e terapia dialética mod10 reescritas; curso
+  registrado na trava permanente.
