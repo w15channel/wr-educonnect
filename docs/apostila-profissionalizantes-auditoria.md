@@ -106,4 +106,4 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   (50/50) — mods 9–10 concluídos; curso registrado na trava
   permanente.
   Neurociência comportamental em andamento
-  (mods 1–2, 10/50, ainda não registrada na trava).
+  (mods 1–4, 20/50, ainda não registrada na trava).
