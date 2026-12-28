@@ -23,11 +23,11 @@ import { MOD10 } from './mod10';
 //   (10,8pt / entrelinha 1,45), inclusive o 1º tópico (página 1, cabeçalho
 //   grande): nada "sobra" para a página seguinte nem precisa de redução;
 // - parágrafos únicos dentro do conjunto registrado.
-// Registro: TC completa (exceto mod6-a1..a4, que repetem parágrafos entre
-// tópicos e pedem reescrita — ver docs/apostila-profissionalizantes-auditoria.md)
-// e os cursos completos aconselhamento-familiar, sexologia, cuidados-idosos,
-// consultoria-teologica e terapia-trg. Psicanálise (legado) e os cursos em
-// formato reduzido entram quando forem expandidos para o critério completo.
+// Registro: TC completa (mod6-a1..a4 reescritos em 2026-12-24, pois repetiam
+// parágrafos entre tópicos) e os cursos completos aconselhamento-familiar,
+// sexologia, cuidados-idosos, consultoria-teologica e terapia-trg.
+// Psicanálise (legado) e os cursos em formato reduzido entram quando forem
+// expandidos para o critério completo.
 
 // Espelho das constantes de ApostilaPrintModal.jsx (layout + fitTopicToPage).
 const PAGE_W = 595.28;
@@ -84,7 +84,8 @@ function expectUniqueParagraphs(label, allTopics) {
   expect(new Set(paragraphs).size, `${label}: parágrafos únicos`).toBe(paragraphs.length);
 }
 
-export const TC_REWRITE_PENDING = ['mod6-a1', 'mod6-a2', 'mod6-a3', 'mod6-a4'];
+// Nenhuma aula da TC pendente de reescrita no momento (mod6 concluído).
+export const TC_REWRITE_PENDING = [];
 
 const tcLessons = new Map(
   [MOD1, MOD2, MOD3, MOD4, MOD5, MOD6, MOD7, MOD8, MOD9, MOD10]
@@ -94,6 +95,7 @@ const READY_TC = [...tcLessons.keys()].filter((id) => !TC_REWRITE_PENDING.includ
 
 const READY_COURSES = [
   'aconselhamento-familiar',
+  'psicanalise',
   'sexologia',
   'cuidados-idosos',
   'consultoria-teologica',
@@ -105,7 +107,7 @@ function workbookLessons(courseId) {
 }
 
 describe('apostila pronta — critérios do gerador + PDF 1 tópico/página (TC)', () => {
-  it('todas as aulas da TC (exceto mod6-a1..a4 pendentes de reescrita) estão conformes', () => {
+  it('todas as 50 aulas da TC estão conformes', () => {
     const allTopics = READY_TC.flatMap((id) => expectLessonReady(id, tcLessons.get(id)));
     expectUniqueParagraphs('TC', allTopics);
   });

@@ -40,11 +40,11 @@ do gerador (o PDF gera 1 página por bloco detectado).
 Casos especiais:
 
 - **TC mod6-a1..a4**: estrutura 60–65 válida, mas os mesmos 3 parágrafos se
-  repetem nos 6 tópicos (artefato do fallback `normalizeTopicParagraphs`).
-  Exigem reescrita de conteúdo, não apenas normalização.
+  repetiam nos 6 tópicos (artefato do fallback `normalizeTopicParagraphs`).
+  Reescrito autoralmente na 3ª entrega (títulos preservados).
 - **Psicanálise legado**: títulos numerados reconhecidos pelo PDF, mas só
-  ~105 palavras/tópico. Para ficar pronta precisa de expansão escrita
-  (6 parágrafos de 60–65 por tópico) + cabeçalho.
+  ~105 palavras/tópico. Expandido na 3ª entrega com parágrafos autorais novos
+  (6×60–65 por tópico) + cabeçalho, preservando os textos originais.
 
 ## Método de ajuste (`scripts/normalize_apostila.py`)
 
@@ -63,17 +63,25 @@ ou banco parametrizado). Nada é publicado sem passar no teste permanente.
 prontas (estrutura do gerador + PDF em 1 página na fonte-base + unicidade de
 parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
 
-## Estado após a segunda entrega (TC completa + 5 cursos completos)
+## Estado após a terceira entrega (TC completa + 6 cursos completos)
 
-- **tcc**: módulos 1–10 normalizados; 46/50 aulas no registro de prontas.
-  mod6-a1..a4 seguem fora (parágrafos repetidos entre tópicos — reescrita).
+- **tcc**: módulos 1–10 normalizados; **50/50 aulas** no registro de prontas.
+  O mod6-a1..a4 foi reescrito autoralmente (mesmos títulos e cabeçalhos,
+  parágrafos duplicados eliminados) e normalizado.
 - **aconselhamento-familiar, sexologia, cuidados-idosos, consultoria-teologica
   e terapia-trg**: 50/50 aulas normalizadas e registradas (250 aulas).
-- Total no registro de prontas: **296 aulas** (todas com PDF de 1 tópico por
+- **psicanalise**: formato legado expandido com parágrafos autorais novos
+  (preservados os textos originais), cabeçalho institucional acrescentado e
+  normalizado — **50/50 aulas** registradas. A expansão foi feita aula a aula
+  com o script `scripts/splice_psicanalise.py` (complementos por tópico lidos
+  de arquivos de texto) seguido da normalização com `normalize_apostila.py`.
+- Total no registro de prontas: **350 aulas** (todas com PDF de 1 tópico por
   página na fonte-base, verificado pelo teste permanente).
 - Normalização (lote TC mod2–10 + 5 cursos): 1.600 frases descartadas de
   tópicos acima de 390 palavras e 4.158 frases complementares em tópicos
   abaixo de 360, todas registradas nos logs do script; ajustes finos de PDF
   (guarda de altura por caracteres + sinônimos curtos em 1 tópico) incluídos.
-- Restante: reescrita do mod6-a1..a4 da TC, expansão da psicanálise
-  (50 aulas) e dos 8 cursos em formato reduzido (400 aulas).
+- Restante: expansão dos 8 cursos em formato reduzido (logoterapia,
+  hipnoterapia, contação, dbt, act, aba, mindfulness, neurociência — 400
+  aulas), que exigem texto autoral integral, pois hoje têm apenas título +
+  1 parágrafo curto por aula.
