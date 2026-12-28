@@ -88,4 +88,5 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   preservando a descrição original como 1º parágrafo do tópico 1) +
   normalização. Logoterapia concluída (50/50) e registrada na trava
   permanente. Hipnoterapia completa (50/50) — mods 9–10 concluídos e
-  normalizados; curso registrado na trava permanente.
+  normalizados; curso registrado na trava permanente. Contação de
+  histórias em andamento (mods 1–2, 10/50, ainda não registrada na trava).
