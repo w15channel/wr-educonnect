@@ -103,3 +103,5 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   (50/50) — mods 9–10 concluídos, duplicatas de parágrafos com ACT
   mod10 (aulas 1 e 5) e terapia dialética mod10 reescritas; curso
   registrado na trava permanente.
+  Mindfulness e regulação emocional em andamento
+  (mods 1–2, 10/50, ainda não registrada na trava).
