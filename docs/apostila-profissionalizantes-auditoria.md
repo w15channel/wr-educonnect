@@ -91,4 +91,5 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   curso registrado na trava permanente. Contação de histórias completa
   (50/50) — mods 9–10 concluídos, duplicatas de parágrafos com
   logoterapia/hipnoterapia mod9 reescritas; curso registrado na trava
-  permanente.
+  permanente. DBT (terapia dialética comportamental) em andamento
+  (mods 1–2, 10/50, ainda não registrada na trava).
