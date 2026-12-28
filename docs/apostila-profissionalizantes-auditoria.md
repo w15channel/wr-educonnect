@@ -75,8 +75,9 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   normalizado — **50/50 aulas** registradas. A expansão foi feita aula a aula
   com o script `scripts/splice_psicanalise.py` (complementos por tópico lidos
   de arquivos de texto) seguido da normalização com `normalize_apostila.py`.
-- Total no registro de prontas: **750 aulas** (todas com PDF de 1 tópico por
-  página na fonte-base, verificado pelo teste permanente).
+- Total no registro de prontas: **775 aulas** (750 Profissionalizantes +
+  25 Educacionais; todas com PDF de 1 tópico por página na fonte-base,
+  verificado pelo teste permanente).
 - Normalização (lote TC mod2–10 + 5 cursos): 1.600 frases descartadas de
   tópicos acima de 390 palavras e 4.158 frases complementares em tópicos
   abaixo de 360, todas registradas nos logs do script; ajustes finos de PDF
@@ -109,3 +110,22 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   Neurociência comportamental completa
   (50/50) — mods 9–10 concluídos; curso registrado na trava
   permanente.
+
+## Educacionais (linguagem simples) — em andamento
+
+Mesmo critério das Profissionalizantes, com linguagem simples. 15 cursos ×
+25 aulas = 375 aulas: 5 cursos legados completos (`educationalCurricula`,
+normalização direta com `normalize_apostila.py`) e 10 comportamentais em
+formato reduzido (expansão via `scripts/build_reduced.py`, como nos
+Profissionalizantes). Registro separado na trava permanente
+(`READY_EDU_COURSES`, 25 aulas por curso).
+
+- **preparatorio-noivos-namorados**: 25/25 aulas normalizadas (mods 1–5) e
+  registradas; 18 parágrafos-finais duplicados entre aulas reescritos
+  (textos novos de 60–65 palavras, escopo por aula).
+- Restante: 14 cursos (350 aulas) — criacao-educacao-filhos,
+  relacionamento-casais, sexualidade-conjugal, novos-relacionamentos e os
+  10 comportamentais reduzidos (falar-em-publico, financas-familia,
+  autoestima-autoimagem, gestao-emocional-estresse, habitos-produtividade,
+  comunicacao-assertiva, tecnicas-estudo-aprendizagem, sono-qualidade-vida,
+  lideranca-equipes, criatividade-solucao-problemas).
