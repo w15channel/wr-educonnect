@@ -138,6 +138,7 @@ describe('apostila pronta — cursos completos normalizados', () => {
 // sob o mesmo critério. Entram aqui conforme forem concluídos.
 const READY_EDU_COURSES = [
   'preparatorio-noivos-namorados',
+  'criacao-educacao-filhos',
 ];
 
 describe('apostila pronta — educacionais normalizados', () => {
