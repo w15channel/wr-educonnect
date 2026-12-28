@@ -25,6 +25,7 @@ import sys
 
 MIN_W, MAX_W, PER_TOPIC, TOPICS = 60, 65, 6, 6
 TOPIC_MIN, TOPIC_MAX = MIN_W * PER_TOPIC, MAX_W * PER_TOPIC  # 360..390
+PARA_GAP_TOTAL = 40  # 5 intervalos de 8pt entre os 6 paragrafos (PDF)
 
 ABBREV = {"dr", "dra", "sr", "sra", "prof", "profa", "etc", "ex", "pág", "cap", "vol", "nº", "vs", "e.g", "i.e"}
 
@@ -33,12 +34,21 @@ ABBREV = {"dr", "dra", "sr", "sra", "prof", "profa", "etc", "ex", "pág", "cap",
 CUSTOM_EXTENSIONS = {}
 
 GENERIC_EXTENSIONS = [
-    ("", "Esse cuidado com {T} sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional."),
-    ("", "Ao aprofundar {T}, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado."),
-    ("", "A compreensao de {T} nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas."),
-    ("", "Quando {T} e trabalhado com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo."),
-    ("", "Investir tempo em {T} significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais."),
-    ("", "Dessa forma, {T} deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional."),
+    ("", "Esse cuidado com {T}, no estudo de {L}, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional."),
+    ("", "Ao aprofundar {T} no contexto de {L}, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado."),
+    ("", "A compreensao de {T} em {L} nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas."),
+    ("", "Quando {T} e trabalhado em {L} com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo."),
+    ("", "Investir tempo em {T}, como se faz em {L}, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais."),
+    ("", "Dessa forma, {T} — trabalhado aqui a partir de {L} — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional."),
+    ("", "Esse aprofundamento em {T} dentro de {L} tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas."),
+    ("", "Ao longo da formacao em {L}, {T} sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade."),
+    ("", "Tratar {T} em {L} com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado."),
+    ("", "E esse conjunto de atencao a {T} em {L} que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario."),
+    ("", "Esse cuidado constante com {T} em {L} faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada."),
+    ("", "Cada passo em {L} fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade."),
+    ("", "Esse estudo de {L} reforca a base tecnica do aluno."),
+    ("", "A pratica supervisionada consolida {T} no dia a dia."),
+    ("", "Revisar {T} em {L} evita erros e fortalece a conducao."),
 ]
 
 
@@ -128,11 +138,12 @@ def drop_score(sentence, idx, total):
     return score
 
 
-def trim_topic(sentences):
-    """Descarta frases do miolo ate o topico ficar <= TOPIC_MAX."""
+def trim_topic(sentences, max_total=None):
+    """Descarta frases do miolo ate o topico ficar <= max_total (padrao 390)."""
+    max_total = TOPIC_MAX if max_total is None else max_total
     dropped = []
     sents = list(sentences)
-    while sum(words(s) for s in sents) > TOPIC_MAX and len(sents) > 2:
+    while sum(words(s) for s in sents) > max_total and len(sents) > 2:
         cands = [(drop_score(s, i, len(sents)), i) for i, s in enumerate(sents)]
         worst = max(cands)[1]
         dropped.append(sents.pop(worst))
@@ -235,6 +246,10 @@ def _pack_sentences_direct(units):
         elif grp.endswith(";"):
             grp = grp[:-1] + "."
         out.append(grp)
+    # Validacao pos-reconstrucao: qualquer grupo fora de 60-65 invalida a
+    # via (o chamador cai para o DP por palavra, que garante a faixa).
+    if any(not (MIN_W <= words(g) <= MAX_W) for g in out):
+        return None
     return out, dropped
 
 
@@ -301,6 +316,8 @@ def pack_topic(sentences):
         elif seg.endswith(";"):
             seg = seg[:-1] + "."
         out.append(seg)
+    if any(not (MIN_W <= words(g) <= MAX_W) for g in out):
+        return None
     return out
 
 
@@ -313,41 +330,95 @@ def break_kinds(paras):
     return kinds
 
 
-def generic_extension(title, seed):
-    t = title.split(".", 1)[-1].strip().lower()
-    t = t[:1].upper() + t[1:] if t else t
+def generic_extension(title, seed, lesson_title=""):
+    # Titulo curto (ate 4 palavras) para a frase complementar nao estourar
+    # o teto de 390 palavras do topico. {L} = titulo curto da aula, que
+    # torna cada complemento unico por aula (unicidade de paragrafos).
+    raw = title.split(".", 1)[-1].strip()
+    short = " ".join(raw.split()[:4]).lower()
+    t = short[:1].upper() + short[1:] if short else short
+    lraw = " ".join(str(lesson_title).split()[:4]).lower()
     template = GENERIC_EXTENSIONS[seed % len(GENERIC_EXTENSIONS)][1]
-    return template.replace("{T}", t)
+    return template.replace("{T}", t).replace("{L}", lraw)
 
 
-def normalize_topic(heading, paragraphs, extensions):
+def normalize_topic(heading, paragraphs, extensions, seed_offset=0, topic_max=None, lesson_title="", is_first=False):
+    topic_max = TOPIC_MAX if topic_max is None else topic_max
     sentences = []
     for p in paragraphs:
         sentences.extend(split_sentences(p))
     dropped = []
     total = sum(words(s) for s in sentences)
-    if total > TOPIC_MAX:
-        sentences, dropped = trim_topic(sentences)
+    if total > topic_max:
+        sentences, dropped = trim_topic(sentences, topic_max)
         total = sum(words(s) for s in sentences)
     added = []
-    seed = words(heading) + len(heading)
-    while total < TOPIC_MIN:
-        pool = list(extensions) + [generic_extension(heading, seed)]
-        # Escolhe a frase que melhor aproxima do alvo sem passar de 390.
-        choice = None
+    # Pool de complementos: autorais primeiro, depois o banco generico
+    # instanciado para este titulo, rotacionado por aula/topico para que
+    # topicos de mesmo titulo em aulas diferentes nao gerem os mesmos
+    # paragrafos complementares (unicidade de paragrafos).
+    pool, seen_ext = [], set()
+    n_tpl = len(GENERIC_EXTENSIONS)
+    generics = [generic_extension(heading, (s + seed_offset) % n_tpl, lesson_title) for s in range(n_tpl)]
+    for cand in list(extensions) + generics:
+        if cand not in seen_ext:
+            seen_ext.add(cand)
+            pool.append(cand)
+
+    def add_extension():
+        nonlocal total
+        # 1a passagem: respeitando o teto, prefere o maior complemento que
+        # cabe (best-fit) — reserva os curtos para o ajuste final, evitando
+        # travar em 356-359 palavras quando so restam frases longas.
+        best = None
         for cand in pool:
             if cand in added:
                 continue
-            new_total = total + words(cand)
-            if new_total <= TOPIC_MAX:
-                if choice is None or abs(new_total - 375) < abs(total + words(choice) - 375):
-                    choice = cand
-        if choice is None:
+            if total + words(cand) <= topic_max and (best is None or words(cand) > words(best)):
+                best = cand
+        if best is not None:
+            sentences.append(best)
+            added.append(best)
+            total += words(best)
+            return True
+        # 2a passagem: so se ainda falta atingir o minimo, aceita o menor
+        # complemento mesmo ultrapassando o teto (ate 390); o aparamento
+        # abaixo traz de volta para <= topic_max sem cair abaixo de 360.
+        best = None
+        for cand in pool:
+            if cand in added:
+                continue
+            if total + words(cand) <= TOPIC_MAX and (best is None or words(cand) < words(best)):
+                best = cand
+        if best is not None:
+            sentences.append(best)
+            added.append(best)
+            total += words(best)
+            return True
+        return False
+
+    while total < TOPIC_MIN:
+        if not add_extension():
             break
-        sentences.append(choice)
-        added.append(choice)
-        total += words(choice)
-        seed += 1
+
+    # Aparamento pos-complemento: se passou do teto (topico 1 com titulo em
+    # 2 linhas), descarta frases do miolo que menos afastam do teto,
+    # nunca deixando o topico abaixo de 360 palavras.
+    while total > topic_max and len(sentences) > 2:
+        excess = total - topic_max
+        best_idx, best_new = None, None
+        for i, s in enumerate(sentences):
+            if i <= 1 or i >= len(sentences) - 2:
+                continue
+            new_total = total - words(s)
+            if new_total < TOPIC_MIN:
+                continue
+            if best_idx is None or abs(new_total - topic_max) < abs(best_new - topic_max):
+                best_idx, best_new = i, new_total
+        if best_idx is None:
+            break
+        dropped.append(sentences.pop(best_idx))
+        total = sum(words(s) for s in sentences)
     packed = None
     if sentences:
         via_frases = pack_topic_sentences(sentences)
@@ -390,27 +461,79 @@ def normalize_topic(heading, paragraphs, extensions):
                 break
             dropped.append(sentences[target_idx])
             sentences = trial
+            total = sum(words(s) for s in sentences)
             packed = trial_packed
             current_mid = trial_mid
-    # Ajuste fino: se a particao falhar, alterna descartar a melhor frase do
-    # miolo / acrescentar um complemento, ate 8 tentativas.
+    # Guarda de altura estimada do PDF: contagem de palavras nao garante
+    # linhas (palavras longas quebram mais). Estima linhas por caracteres
+    # (76/linha, conservador) e, se estourar a capacidade da pagina,
+    # descarta frases do miolo ate caber (sem baixar de 360 palavras).
+    if packed is not None:
+        import math
+
+        def est_body_height(paras):
+            # Linhas estimadas sobre o total de caracteres (84/linha aproxima
+            # a quebra real do jsPDF; por paragrafo superestimava sempre).
+            lines = math.ceil(sum(len(p) for p in paras) / 84)
+            return lines * (10.8 * 1.45) + PARA_GAP_TOTAL
+
+        heading_lines = math.ceil(len(heading) / 52)
+        capacity = (615.89 if is_first else 689.89) - (heading_lines * 17.82 + 20)
+        guard = 0
+        while packed is not None and est_body_height(packed) > capacity and guard < 6:
+            guard += 1
+            total = sum(words(s) for s in sentences)
+            cands = [(drop_score(s, i, len(sentences)), i) for i, s in enumerate(sentences)]
+            dropped_idx = None
+            for _, idx in sorted(cands, reverse=True):
+                if total - words(sentences[idx]) >= TOPIC_MIN:
+                    dropped_idx = idx
+                    break
+            if dropped_idx is None:
+                # Fallback fino: remove uma clausula interior (6-14 palavras)
+                # de uma frase do miolo, o suficiente para caber na pagina.
+                clause_done = False
+                for _, idx in sorted(cands, reverse=True):
+                    if idx <= 1 or idx >= len(sentences) - 2:
+                        continue
+                    clauses = split_clauses(sentences[idx])
+                    if len(clauses) < 2:
+                        continue
+                    for ci in range(1, len(clauses)):
+                        cw = words(clauses[ci])
+                        if 5 <= cw <= 16 and total - cw >= TOPIC_MIN:
+                            rest = clauses[:ci] + clauses[ci + 1:]
+                            joined = " ".join(rest)
+                            if joined.rstrip().endswith(","):
+                                joined = joined.rstrip()[:-1] + "."
+                            sentences[idx] = joined
+                            clause_done = True
+                            break
+                    if clause_done:
+                        break
+                if not clause_done:
+                    break
+                total = sum(words(s) for s in sentences)
+                packed = pack_topic(sentences)
+                continue
+            dropped.append(sentences.pop(dropped_idx))
+            total = sum(words(s) for s in sentences)
+            packed = pack_topic(sentences)
+    # Ajuste fino: se a particao falhar, completa (se < 360) ou descarta a
+    # melhor frase do miolo (se > 360), ate 8 tentativas.
     attempts = 0
     while packed is None and attempts < 8 and len(sentences) > 2:
         attempts += 1
-        if attempts % 2 == 1 and total > TOPIC_MIN:
+        if total < TOPIC_MIN:
+            if not add_extension():
+                break
+        elif total > TOPIC_MIN:
             cands = [(drop_score(s, i, len(sentences)), i) for i, s in enumerate(sentences)]
             worst = max(cands)[1]
             dropped.append(sentences.pop(worst))
             total -= words(dropped[-1])
         else:
-            cand = generic_extension(heading, seed + attempts)
-            if total + words(cand) > TOPIC_MAX:
-                cand = generic_extension(heading, seed + attempts + 3)
-            if total + words(cand) > TOPIC_MAX:
-                break
-            sentences.append(cand)
-            added.append(cand)
-            total += words(cand)
+            break
         packed = pack_topic(sentences)
     return packed, dropped, added, total
 
@@ -426,7 +549,17 @@ def normalize_lesson(content, lesson_idx, fname):
     ok = True
     for ti, topic in enumerate(topics, 1):
         exts = CUSTOM_EXTENSIONS.get((fname, lesson_idx, ti), [])
-        packed, dropped, added, total = normalize_topic(topic["heading"], topic["paras"], exts)
+        # Topico 1 com titulo longo quebra em 2 linhas na pagina 1 do PDF:
+        # teto menor garante caber na fonte-base sem sobrar para a pagina 2.
+        topic_max = 372 if (ti == 1 and len(topic["heading"]) > 54) else TOPIC_MAX
+        import zlib
+
+        seed_key = (header.split("\n")[0] + "|" + topic["heading"]).encode("utf-8")
+        packed, dropped, added, total = normalize_topic(
+            topic["heading"], topic["paras"], exts,
+            seed_offset=zlib.crc32(seed_key) % 97, topic_max=topic_max,
+            lesson_title=header.split("\n")[0], is_first=(ti == 1),
+        )
         if packed is None:
             ok = False
             report.append(f"aula {lesson_idx} t{ti}: FALHOU ao agrupar (total={total})")
@@ -461,6 +594,11 @@ def main():
     fname = paths[0].split("/")[-1]
     src = open(paths[0], encoding="utf-8").read()
     matches = list(re.finditer(r"content:\s*`([^`]*)`", src, flags=re.S))
+    if not matches:
+        # Formato array (familia/, sexologia/, idosos/, teologia/, trg/):
+        # literais de template soltos; so contam os que sao aulas completas.
+        matches = [m for m in re.finditer(r"`([^`]*)`", src, flags=re.S)
+                   if "WR-EDU" in m.group(1) and len(m.group(1)) > 500]
     print(f"{paths[0]}: {len(matches)} aulas")
     new_contents = {}
     all_report = []

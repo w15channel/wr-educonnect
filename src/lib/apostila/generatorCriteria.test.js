@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { jsPDF } from 'jspdf';
 import { PROFESSOR_LINE, analyzeLesson, parseLesson } from '@/lib/apostilaStructure';
+import courseWorkbookChapters from '@/components/courses/courseWorkbookChapters';
 import { MOD1 } from './mod1';
 import { MOD2 } from './mod2';
 import { MOD3 } from './mod3';
@@ -20,9 +21,13 @@ import { MOD10 } from './mod10';
 // - sem HTML;
 // - cada tópico cabe em exatamente 1 página do PDF A4 na fonte-base
 //   (10,8pt / entrelinha 1,45), inclusive o 1º tópico (página 1, cabeçalho
-//   grande): nada "sobra" para a página seguinte nem precisa de redução.
-// A lista READY registra as aulas já ajustadas; ao concluir um curso,
-// acrescente seus IDs (ou crie a lista do curso) mantendo as asserções.
+//   grande): nada "sobra" para a página seguinte nem precisa de redução;
+// - parágrafos únicos dentro do conjunto registrado.
+// Registro: TC completa (exceto mod6-a1..a4, que repetem parágrafos entre
+// tópicos e pedem reescrita — ver docs/apostila-profissionalizantes-auditoria.md)
+// e os cursos completos aconselhamento-familiar, sexologia, cuidados-idosos,
+// consultoria-teologica e terapia-trg. Psicanálise (legado) e os cursos em
+// formato reduzido entram quando forem expandidos para o critério completo.
 
 // Espelho das constantes de ApostilaPrintModal.jsx (layout + fitTopicToPage).
 const PAGE_W = 595.28;
@@ -60,51 +65,59 @@ function topicFitsOnePageAtBaseFont(topic, isFirstTopic) {
   return body <= capacity;
 }
 
-const TC_MODULES = [MOD1, MOD2, MOD3, MOD4, MOD5, MOD6, MOD7, MOD8, MOD9, MOD10];
-const tcLessons = new Map(TC_MODULES.flatMap((mod) => mod.lessons.map((lesson) => [lesson.id, lesson])));
+function expectLessonReady(label, content) {
+  expect(content, label).toContain(PROFESSOR_LINE);
+  expect(content, label).not.toMatch(/<[^>]+>/);
+  const topics = parseLesson(content);
+  expect(topics, label).toHaveLength(6);
+  const analysis = analyzeLesson(topics);
+  expect(analysis.issues, label).toEqual([]);
+  expect(analysis.valid, label).toBe(true);
+  topics.forEach((topic, index) => {
+    expect(topicFitsOnePageAtBaseFont(topic, index === 0), `${label} tópico ${index + 1} em 1 página`).toBe(true);
+  });
+  return topics;
+}
 
-// Aulas da TC já ajustadas ao critério completo (módulo 1 normalizado +
-// aulas do gerador no módulo 5). Expandir módulo a módulo/curso a curso.
-// Nota: mod6-a1..a4 passam na estrutura 60–65, mas repetem os mesmos 3
-// parágrafos nos 6 tópicos (artefato do fallback do gerador) — exigem
-// reescrita de conteúdo antes de entrarem no registro.
-const READY_TC = [
-  'mod1-a1', 'mod1-a2', 'mod1-a3', 'mod1-a4', 'mod1-a5',
-  'mod5-a2', 'mod5-a3', 'mod5-a4', 'mod5-a5',
+function expectUniqueParagraphs(label, allTopics) {
+  const paragraphs = allTopics.flatMap((topic) => topic.paragraphs);
+  expect(new Set(paragraphs).size, `${label}: parágrafos únicos`).toBe(paragraphs.length);
+}
+
+export const TC_REWRITE_PENDING = ['mod6-a1', 'mod6-a2', 'mod6-a3', 'mod6-a4'];
+
+const tcLessons = new Map(
+  [MOD1, MOD2, MOD3, MOD4, MOD5, MOD6, MOD7, MOD8, MOD9, MOD10]
+    .flatMap((mod) => mod.lessons.map((lesson) => [lesson.id, lesson.content])),
+);
+const READY_TC = [...tcLessons.keys()].filter((id) => !TC_REWRITE_PENDING.includes(id));
+
+const READY_COURSES = [
+  'aconselhamento-familiar',
+  'sexologia',
+  'cuidados-idosos',
+  'consultoria-teologica',
+  'terapia-trg',
 ];
 
+function workbookLessons(courseId) {
+  return courseWorkbookChapters(courseId).flatMap((chapter) => chapter.lessons);
+}
+
 describe('apostila pronta — critérios do gerador + PDF 1 tópico/página (TC)', () => {
-  it('todas as aulas registradas estão conformes e existem', () => {
-    READY_TC.forEach((id) => {
-      expect(tcLessons.has(id), `aula registrada inexistente: ${id}`).toBe(true);
-    });
+  it('todas as aulas da TC (exceto mod6-a1..a4 pendentes de reescrita) estão conformes', () => {
+    const allTopics = READY_TC.flatMap((id) => expectLessonReady(id, tcLessons.get(id)));
+    expectUniqueParagraphs('TC', allTopics);
   });
+});
 
-  it('cada aula pronta tem cabeçalho, 6 tópicos e parágrafos de 60–65 palavras', () => {
-    READY_TC.forEach((id) => {
-      const { content } = tcLessons.get(id);
-      expect(content, id).toContain(PROFESSOR_LINE);
-      expect(content, id).not.toMatch(/<[^>]+>/);
-      const topics = parseLesson(content);
-      expect(topics, id).toHaveLength(6);
-      const analysis = analyzeLesson(topics);
-      expect(analysis.issues, id).toEqual([]);
-      expect(analysis.valid, id).toBe(true);
+describe('apostila pronta — cursos completos normalizados', () => {
+  READY_COURSES.forEach((courseId) => {
+    it(`${courseId}: 50 aulas conformes (estrutura + PDF + unicidade)`, () => {
+      const lessons = workbookLessons(courseId);
+      expect(lessons, courseId).toHaveLength(50);
+      const allTopics = lessons.flatMap((lesson) => expectLessonReady(`${courseId}/${lesson.id}`, lesson.content));
+      expectUniqueParagraphs(courseId, allTopics);
     });
-  });
-
-  it('cada tópico ocupa exatamente 1 página do PDF na fonte-base (sem sobrar)', () => {
-    READY_TC.forEach((id) => {
-      const topics = parseLesson(tcLessons.get(id).content);
-      topics.forEach((topic, index) => {
-        expect(topicFitsOnePageAtBaseFont(topic, index === 0), `${id} tópico ${index + 1}`).toBe(true);
-      });
-    });
-  });
-
-  it('não repete parágrafos entre as aulas prontas', () => {
-    const paragraphs = READY_TC.flatMap((id) => parseLesson(tcLessons.get(id).content)
-      .flatMap((topic) => topic.paragraphs));
-    expect(new Set(paragraphs).size).toBe(paragraphs.length);
   });
 });

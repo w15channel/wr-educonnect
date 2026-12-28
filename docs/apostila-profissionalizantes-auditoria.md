@@ -63,11 +63,17 @@ ou banco parametrizado). Nada é publicado sem passar no teste permanente.
 prontas (estrutura do gerador + PDF em 1 página na fonte-base + unicidade de
 parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
 
-## Estado após a primeira entrega
+## Estado após a segunda entrega (TC completa + 5 cursos completos)
 
-- tcc mod1 (aulas 1–5) normalizado: 5 aulas prontas; com mod5-a2..a5 do gerador
-  e sem os mod6 repetidos, o registro de prontas da TC tem 9 aulas.
-- Restante: TC mod2–mod10 (45 aulas; mod6-a1..a4 pedem reescrita),
-  aconselhamento/sexologia/idosos/teologia/trg (250 aulas, normalização),
-  psicanálise (50 aulas, expansão), 8 cursos reduzidos (400 aulas, expansão
-  escrita completa).
+- **tcc**: módulos 1–10 normalizados; 46/50 aulas no registro de prontas.
+  mod6-a1..a4 seguem fora (parágrafos repetidos entre tópicos — reescrita).
+- **aconselhamento-familiar, sexologia, cuidados-idosos, consultoria-teologica
+  e terapia-trg**: 50/50 aulas normalizadas e registradas (250 aulas).
+- Total no registro de prontas: **296 aulas** (todas com PDF de 1 tópico por
+  página na fonte-base, verificado pelo teste permanente).
+- Normalização (lote TC mod2–10 + 5 cursos): 1.600 frases descartadas de
+  tópicos acima de 390 palavras e 4.158 frases complementares em tópicos
+  abaixo de 360, todas registradas nos logs do script; ajustes finos de PDF
+  (guarda de altura por caracteres + sinônimos curtos em 1 tópico) incluídos.
+- Restante: reescrita do mod6-a1..a4 da TC, expansão da psicanálise
+  (50 aulas) e dos 8 cursos em formato reduzido (400 aulas).
