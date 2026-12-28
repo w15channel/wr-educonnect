@@ -9,6 +9,7 @@ import { buildCourseSyllabus } from '@/lib/courseSyllabus';
 import SocialInitiativeNotice from '@/components/landing/SocialInitiativeNotice';
 import ShareButtons from '@/components/share/ShareButtons';
 import NeedsPicker from '@/components/assinatura/NeedsPicker';
+import DivisionSelector from '@/components/assinatura/DivisionSelector';
 import { NEEDS } from '@/components/assinatura/needsCatalog';
 import { COURSE_PITCHES } from '@/components/assinatura/coursePitches';
 import { absoluteUrl, OFFER_SHARE_TEXT } from '@/lib/shareLinks';
@@ -57,6 +58,17 @@ export default function Assinatura() {
   const visibleCourses = SYLLABUS.filter(
     (course) => course.division === tab && (!selectedNeed || selectedNeed.courseIds.includes(course.id)),
   );
+  const divisionCounts = TABS.reduce((acc, item) => {
+    acc[item.id] = SYLLABUS.filter((course) => course.division === item.id).length;
+    return acc;
+  }, {});
+
+  const handleSelectDivision = (id) => {
+    setTab(id);
+    requestAnimationFrame(() => {
+      document.getElementById('cursos')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  };
 
   const handleSelectNeed = (id) => {
     setNeedId(id);
@@ -159,6 +171,9 @@ export default function Assinatura() {
           </div>
         </section>
 
+        {/* DIVISÕES */}
+        <DivisionSelector tabs={TABS} activeId={tab} onSelect={handleSelectDivision} counts={divisionCounts} />
+
         {/* NECESSIDADES */}
         <section id="necessidades" className="border-y px-6 py-16 lg:px-20" style={{ borderColor: `${G}14`, background: '#0a0a0d' }}>
           <div className="mx-auto max-w-6xl">
@@ -176,30 +191,6 @@ export default function Assinatura() {
         {/* CURSOS */}
         <section id="cursos" className="px-6 py-16 lg:px-20">
           <div className="mx-auto max-w-6xl">
-            <div className="mb-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {TABS.map((item) => {
-                const active = tab === item.id;
-                const count = SYLLABUS.filter((course) => course.division === item.id).length;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    onClick={() => setTab(item.id)}
-                    aria-pressed={active}
-                    className="border p-5 text-left transition-all"
-                    style={active
-                      ? { borderColor: G, background: `${G}14` }
-                      : { borderColor: `${G}18`, background: 'rgba(255,255,255,0.02)' }}
-                  >
-                    <p className="text-[9px] font-light uppercase tracking-[0.22em]" style={{ color: active ? G : `${G}80` }}>{item.kicker}</p>
-                    <p className="mt-2 text-lg font-light leading-snug text-white">{item.label}</p>
-                    <p className="mt-2 text-[11.5px] font-light leading-relaxed text-white/40">{item.description}</p>
-                    <p className="mt-3 text-[10px] font-light uppercase tracking-[0.16em]" style={{ color: `${G}80` }}>{count} cursos</p>
-                  </button>
-                );
-              })}
-            </div>
-
             <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
               <div>
                 <p className="text-[9px] font-light uppercase tracking-[0.24em]" style={{ color: `${G}90` }}>
