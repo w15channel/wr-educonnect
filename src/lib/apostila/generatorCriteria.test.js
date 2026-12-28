@@ -107,6 +107,7 @@ const READY_COURSES = [
   'contacao-terapeutica',
   'terapia-dialitica',
   'terapia-aceitacao-compromisso',
+  'analise-comportamento-aplicada',
 ];
 
 function workbookLessons(courseId) {
