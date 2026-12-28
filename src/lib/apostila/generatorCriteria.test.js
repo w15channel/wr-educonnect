@@ -133,3 +133,20 @@ describe('apostila pronta — cursos completos normalizados', () => {
     });
   });
 });
+
+// Educacionais: 15 cursos × 25 aulas (linguagem simples), normalizados
+// sob o mesmo critério. Entram aqui conforme forem concluídos.
+const READY_EDU_COURSES = [
+  'preparatorio-noivos-namorados',
+];
+
+describe('apostila pronta — educacionais normalizados', () => {
+  READY_EDU_COURSES.forEach((courseId) => {
+    it(`${courseId}: 25 aulas conformes (estrutura + PDF + unicidade)`, () => {
+      const lessons = workbookLessons(courseId);
+      expect(lessons, courseId).toHaveLength(25);
+      const allTopics = lessons.flatMap((lesson) => expectLessonReady(`${courseId}/${lesson.id}`, lesson.content));
+      expectUniqueParagraphs(courseId, allTopics);
+    });
+  });
+});
