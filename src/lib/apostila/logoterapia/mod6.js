@@ -390,7 +390,7 @@ de qualquer conversa difícil: em vez de "você nunca está presente" — acusa�
 
 a primeira o reduz a réu. Note que a fala autêntica exige a coragem correspondente: dizer o valor expõe quem fala à resposta do outro — inclusive à recusa. É essa exposição, assumida, que distingue a autenticidade da descarga: a descarga despeja sem esperar resposta; a autenticidade fala esperando encontro. Para o aluno, o treino é o da tradução: tomar acusações factuais próprias —
 
-numa relação concreta — e reescrevê-las como nomeações de valor, com o sujeito contratante incluído: o que eu valorizo, o que eu temo, o que eu peço. Por fim, a fala autêntica ensina que nomear valores é a gramática do reconhecimento: quem nomeia o que importa trata o outro como capaz de recebê-lo — e essa suposição, ela mesma, já é um gesto de respeito.
+na relação — e reescrevê-las como nomeações de valor, com o sujeito que fala incluído: o que eu valorizo, o que eu temo, o que eu peço. Por fim, a fala autêntica ensina que nomear valores é a gramática do reconhecimento: quem nomeia o que importa trata o outro como capaz de recebê-lo — e essa suposição, ela mesma, já é um gesto de respeito.
 
 Dessa forma, Fala autêntica e linguagem — trabalhado aqui a partir de comunicação que reconhece o — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Fala autêntica e linguagem no contexto de comunicação que reconhece o, o aluno amplia seu
 

@@ -26,7 +26,7 @@ import { MOD10 } from './mod10';
 // Registro: TC completa (mod6-a1..a4 reescritos em 2026-12-24, pois repetiam
 // parágrafos entre tópicos) e os cursos completos aconselhamento-familiar,
 // psicanalise, sexologia, cuidados-idosos, consultoria-teologica,
-// terapia-trg e logoterapia.
+// terapia-trg, logoterapia e hipnoterapia-mentalista.
 // Os demais cursos em formato reduzido entram quando forem expandidos
 // para o critério completo.
 
@@ -102,6 +102,7 @@ const READY_COURSES = [
   'consultoria-teologica',
   'terapia-trg',
   'logoterapia',
+  'hipnoterapia-mentalista',
 ];
 
 function workbookLessons(courseId) {
