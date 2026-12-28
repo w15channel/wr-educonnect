@@ -96,4 +96,4 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   contação/logoterapia/hipnoterapia mod9 reescritas; curso registrado na
   trava permanente.
   Terapia de aceitação e compromisso (ACT) em andamento
-  (mods 1–6, 30/50, ainda não registrada na trava).
+  (mods 1–8, 40/50, ainda não registrada na trava).
