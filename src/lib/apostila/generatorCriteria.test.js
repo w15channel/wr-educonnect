@@ -106,6 +106,7 @@ const READY_COURSES = [
   'hipnoterapia-mentalista',
   'contacao-terapeutica',
   'terapia-dialitica',
+  'terapia-aceitacao-compromisso',
 ];
 
 function workbookLessons(courseId) {
