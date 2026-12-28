@@ -100,4 +100,4 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   terapia dialética mod9–mod10 reescritas; curso registrado na trava
   permanente.
   Análise do comportamento aplicada (ABA) em andamento
-  (mods 1–2, 10/50, ainda não registrada na trava).
+  (mods 1–4, 20/50, ainda não registrada na trava).
