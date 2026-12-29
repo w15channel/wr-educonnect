@@ -148,6 +148,8 @@ Profissionalizantes). Registro separado na trava permanente
 - **habitos-produtividade**: 25/25 aulas expandidas
   (`build_reduced.py`, título em maiúsculas na emissão), normalizadas e
   registradas; verificação cruzada de unicidade: 0 duplicidades.
+- **comunicacao-assertiva**: em andamento — mods 1–2 expandidos e
+  normalizados (10/25 aulas).
 - Restante: 5 cursos (125 aulas) —
   os 5 comportamentais reduzidos (comunicacao-assertiva,
   tecnicas-estudo-aprendizagem, sono-qualidade-vida,
