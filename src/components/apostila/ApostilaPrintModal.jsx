@@ -11,6 +11,7 @@ import { X, Loader2, FileText, BookOpen } from 'lucide-react';
 import { toast } from 'sonner';
 import jsPDF from 'jspdf';
 import { BRAND_CNPJ, BRAND_LEGAL_NAME, WR_CERTIFICATE_LOGO, formatDocumentIssuer } from '@/lib/brand';
+import { parseLesson, normalizeTopicParagraphs } from '@/lib/apostilaStructure';
 
 const PDF_PAGE_WIDTH_PT = 595.28;
 const PDF_PAGE_HEIGHT_PT = 841.89;
@@ -19,21 +20,21 @@ const PDF_MARGIN_LEFT = PDF_PAGE_MARGIN;
 const PDF_MARGIN_RIGHT = PDF_PAGE_MARGIN;
 const PDF_FRAME_MARGIN = 22;
 const PDF_BODY_FONT_SIZE = 10.8;
+const PDF_BODY_MAX_FONT_SIZE = 13.5;
 const PDF_BODY_MIN_FONT_SIZE = 8.2;
 const PDF_BODY_FONT_STEP = 0.2;
 const PDF_BODY_LINE_RATIO = 1.45;
 const PDF_BODY_MIN_LINE_RATIO = 1.28;
+const PDF_BODY_MAX_LINE_RATIO = 1.58;
+const PDF_MIN_FILL_RATIO = 0.9;
 const PDF_PARAGRAPH_GAP = 8;
 const PDF_HEADING_FONT_SIZE = 13.2;
 const PDF_HEADING_LINE_HEIGHT = PDF_HEADING_FONT_SIZE * 1.35;
 const PDF_HEADING_AFTER_GAP = 14;
 const PDF_HEADING_RULE_GAP = 6;
 const PDF_FOOTER_FONT_SIZE = 7.6;
-const PDF_DENSE_PARAGRAPH_MIN_CHARS = 850;
-const PDF_DENSE_PARAGRAPH_TARGET_SENTENCES = 4;
-
 const stripUnsafePrintCharacters = (value = '') => String(value)
-  .replace(/^[^\p{L}\p{N}<#*]+(?=\s*(?:=====\s*Page|\d+[.)]|[A-ZÁÉÍÓÚÂÊÔÃÕÇ]))/gmu, '')
+  .replace(/^[^\p{L}\p{N}<#*\n\r]+(?=\s*(?:=====\s*Page|\d+[.)]|[A-ZÁÉÍÓÚÂÊÔÃÕÇ]))/gmu, '')
   .replace(/^\s*=====\s*Page\s*\d+\s*=====\s*$/gmi, '')
   .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F]/g, '')
   .replace(/\u00AD/g, '')
@@ -57,110 +58,7 @@ const normalizeExtractedApostilaText = (value = '') => repairSpacedLetters(norma
   .replace(/\n{3,}/g, '\n\n')
   .trim();
 
-const normalizeParagraphKey = (value = '') => normalizeExtractedApostilaText(value)
-  .toLocaleLowerCase('pt-BR')
-  .replace(/[“”]/g, '"')
-  .replace(/[‘’]/g, "'")
-  .replace(/\s+/g, ' ')
-  .trim();
-
 const isNumberedTopicTitleLine = (line = '') => /^\s*\d{1,2}[.)]\s+\S/.test(line.trim()) && line.trim().length <= 120;
-const hasLowercaseLetter = (value = '') => /[\p{Ll}]/u.test(value);
-const isUppercaseTopicTitle = (value = '') => {
-  const cleanValue = normalizeExtractedApostilaText(value)
-    .replace(/^\d{1,2}[.)]\s+/, '')
-    .replace(/[^\p{L}\p{N}]+/gu, ' ')
-    .trim();
-  return cleanValue.length >= 8 && cleanValue.length <= 150 && !hasLowercaseLetter(cleanValue);
-};
-
-function removePrintablePreamble(value = '') {
-  const source = normalizeExtractedApostilaText(value);
-  const firstTopic = source.match(/^\s*1[.)]\s+/m);
-  if (!firstTopic || firstTopic.index > 700) return source;
-  return source.slice(firstTopic.index).trim();
-}
-
-function breakEmbeddedNumberedTopics(value = '') {
-  return normalizeExtractedApostilaText(value)
-    .replace(/([.!?])\s+(\d{1,2}[.)]\s+(?=[A-Z0-9ÁÉÍÓÚÂÊÔÃÕÇ]))/g, '$1\n\n$2');
-}
-
-function splitNumberedHeadingLead(paragraph = '') {
-  const source = normalizeExtractedApostilaText(paragraph).trim();
-  if (!/^\d{1,2}[.)]\s+/.test(source)) return [source].filter(Boolean);
-
-  const lines = source.split('\n').map((line) => line.trim()).filter(Boolean);
-  if (lines.length > 1 && isNumberedTopicTitleLine(lines[0]) && isUppercaseTopicTitle(lines[0])) {
-    return [lines[0], lines.slice(1).join(' ')].filter(Boolean);
-  }
-
-  const flat = source.replace(/\s+/g, ' ').trim();
-  const numberedPrefix = flat.match(/^\d{1,2}[.)]\s+/)?.[0] || '';
-  if (!numberedPrefix) return [source].filter(Boolean);
-
-  const textAfterNumber = flat.slice(numberedPrefix.length);
-  const sentenceCaseBoundary = [...textAfterNumber.matchAll(/\s+(?=(?:[\p{Lu}][\p{Ll}])|(?:[AEOÀÁÉÍÓÚ]\s+[\p{Ll}]))/gu)]
-    .find((match) => match.index >= 18);
-  if (!sentenceCaseBoundary) return [source].filter(Boolean);
-
-  const splitAt = numberedPrefix.length + sentenceCaseBoundary.index;
-  const heading = flat.slice(0, splitAt).trim();
-  const body = flat.slice(splitAt).trim();
-  if (!body || !isUppercaseTopicTitle(heading)) return [source].filter(Boolean);
-  return [heading, body];
-}
-
-const removeDuplicateParagraphs = (paragraphs = []) => {
-  const seen = new Set();
-  return paragraphs.filter((paragraph) => {
-    const key = normalizeParagraphKey(paragraph);
-    if (!key) return false;
-    if (seen.has(key)) return false;
-    seen.add(key);
-    return true;
-  });
-};
-
-function splitDenseParagraph(paragraph = '') {
-  const cleanParagraph = normalizeExtractedApostilaText(paragraph).replace(/[ \t]+/g, ' ').trim();
-  if (!cleanParagraph || isApostilaPdfTopicHeading(cleanParagraph) || cleanParagraph.length < PDF_DENSE_PARAGRAPH_MIN_CHARS) {
-    return cleanParagraph ? [cleanParagraph] : [];
-  }
-
-  const sentences = cleanParagraph
-    .match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g)
-    ?.map((sentence) => sentence.trim())
-    .filter(Boolean);
-
-  if (!sentences || sentences.length <= PDF_DENSE_PARAGRAPH_TARGET_SENTENCES + 1) {
-    return [cleanParagraph];
-  }
-
-  const chunks = [];
-  let current = [];
-  for (const sentence of sentences) {
-    current.push(sentence);
-    const currentText = current.join(' ');
-    if (current.length >= PDF_DENSE_PARAGRAPH_TARGET_SENTENCES || currentText.length >= PDF_DENSE_PARAGRAPH_MIN_CHARS) {
-      chunks.push(currentText);
-      current = [];
-    }
-  }
-  if (current.length) chunks.push(current.join(' '));
-  return chunks;
-}
-
-function getPrintableParagraphs(printableText = '') {
-  const paragraphs = breakEmbeddedNumberedTopics(removePrintablePreamble(printableText))
-    .split(/\n{2,}/)
-    .map((paragraph) => paragraph.trim())
-    .filter(Boolean)
-    .flatMap(splitNumberedHeadingLead)
-    .flatMap(splitDenseParagraph);
-  return removeDuplicateParagraphs(paragraphs).filter(Boolean);
-}
-
 const joinArtificialLineBreaks = (value = '') => normalizeExtractedApostilaText(value)
   .split(/\n{2,}/)
   .map((paragraph) => {
@@ -438,36 +336,6 @@ function drawApostilaPdfFooter({ pdf, pageWidth, pageHeight, pageNumber, totalPa
   pdf.text(pageText, pageWidth - layout.marginRight, footerY, { align: 'right' });
 }
 
-function isApostilaPdfTopicHeading(paragraph) {
-  const cleanParagraph = normalizeExtractedApostilaText(paragraph).replace(/[ \t]+/g, ' ').trim();
-  if (/^\d{1,2}[.)]\s+/.test(cleanParagraph)) {
-    return isUppercaseTopicTitle(cleanParagraph);
-  }
-  return /^\d+[.)]\s+/.test(cleanParagraph) || /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9 ,:;—–-]{18,}$/.test(cleanParagraph);
-}
-
-/**
- * Agrupa os parágrafos em tópicos: cada título numerado abre um novo tópico e
- * carrega consigo os parágrafos seguintes até o próximo título. Conteúdo antes
- * do primeiro título vira um tópico sem cabeçalho.
- */
-function groupParagraphsIntoTopics(paragraphs = []) {
-  const topics = [];
-  let current = null;
-
-  for (const paragraph of paragraphs) {
-    if (isApostilaPdfTopicHeading(paragraph)) {
-      if (current && (current.heading || current.paragraphs.length)) topics.push(current);
-      current = { heading: paragraph, paragraphs: [] };
-    } else {
-      if (!current) current = { heading: null, paragraphs: [] };
-      current.paragraphs.push(paragraph);
-    }
-  }
-  if (current && (current.heading || current.paragraphs.length)) topics.push(current);
-  return topics;
-}
-
 function getTopicHeadingBlockHeight(pdf, topic, contentWidth) {
   if (!topic.heading) return 0;
   setTitleFont(pdf);
@@ -594,8 +462,20 @@ export default function ApostilaPrintModal({ lesson, chapterTitle, onClose }) {
   const [topics, setTopics] = useState([]);
 
   useEffect(() => {
-    const printableText = htmlToPrintableText(lesson.content || '');
-    setTopics(groupParagraphsIntoTopics(getPrintableParagraphs(printableText)));
+    const rawContent = lesson.content || '';
+    // Texto puro (conteúdo do pacote) vai direto ao parser canônico: passar
+    // pelo pipeline de HTML fundiria parágrafos e removeria quebras. O
+    // pipeline HTML fica só para conteúdo salvo em HTML (banco/admin).
+    const printableText = isHtmlContent(rawContent)
+      ? htmlToPrintableText(rawContent)
+      : rawContent.replace(/\r\n?/g, '\n');
+    // Mesma estrutura canônica da tela e do guard (apostilaStructure): o
+    // conteúdo bruto traz parágrafos em fragmentos — normalizeTopicParagraphs
+    // recompõe os 6 parágrafos do tópico (é identidade no conteúdo já conforme).
+    setTopics(parseLesson(printableText).map((topic, index) => ({
+      heading: `${index + 1}. ${topic.title}`,
+      paragraphs: normalizeTopicParagraphs(topic.paragraphs, printableText),
+    })));
   }, [lesson.content]);
 
   const safeName = useMemo(() => (lesson.title || 'aula')
