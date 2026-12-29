@@ -14,6 +14,16 @@ const CERTIFICATE_ART = {
   'relacionamento-casais': '/certificates/relacionamento-casais.jpg',
   'sexualidade-conjugal': '/certificates/sexualidade-conjugal.jpg',
   'novos-relacionamentos': '/certificates/novos-relacionamentos.jpg',
+  'terapia-trg': '/certificates/terapia-trg.jpg',
+  'logoterapia': '/certificates/logoterapia.jpg',
+  'hipnoterapia-mentalista': '/certificates/hipnoterapia-mentalista.jpg',
+  'contacao-terapeutica': '/certificates/contacao-terapeutica.jpg',
+  'terapia-dialitica': '/certificates/terapia-dialitica.jpg',
+  'terapia-aceitacao-compromisso': '/certificates/terapia-aceitacao-compromisso.jpg',
+  'analise-comportamento-aplicada': '/certificates/analise-comportamento-aplicada.jpg',
+  'mindfulness-regulacao-emocional': '/certificates/mindfulness-regulacao-emocional.jpg',
+  'neurociencia-comportamental': '/certificates/neurociencia-comportamental.jpg',
+  'falar-em-publico': '/certificates/falar-em-publico.jpg',
 };
 
 export function certificateArtForCourse(course) {

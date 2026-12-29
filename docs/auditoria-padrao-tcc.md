@@ -112,9 +112,12 @@ motivo próprio do tema, quadrado do QR no canto inferior direito), servida de
 `course_slug` (`src/lib/certificateArt.js` + `CertificateFront`): prioridade
 template explícito do admin > arte do curso > template salvo > arte oficial.
 
-- Geradas neste lote: psicanalise, sexologia, aconselhamento-familiar,
-  cuidados-idosos, consultoria-teologica e os 5 educacionais legados (10/29).
-- Restantes (19): cursos behavioral novos — entram no mapa ao serem geradas
+- Geradas: os 6 profissionalizantes antigos + 5 educacionais legados (lote 1)
+  e os 9 profissionalizantes behavioral + falar-em-publico (lote 2) — 20/29.
+- Restantes (9): financas-familia, autoestima-autoimagem,
+  gestao-emocional-estresse, habitos-produtividade, comunicacao-assertiva,
+  tecnicas-estudo-aprendizagem, sono-qualidade-vida, lideranca-equipes e
+  criatividade-solucao-problemas — entram no mapa ao serem geradas
   (limite de 10 gerações de imagem por turno de trabalho).
 - TCC mantém a arte oficial vigente, coerente com sua prontidão exceto o
   gabarito assinalado acima.
