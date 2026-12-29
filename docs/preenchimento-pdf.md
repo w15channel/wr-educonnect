@@ -412,3 +412,15 @@ Limiar visual adotado: **fill < 82% na fonte-base de 10,8pt** (os exemplos relat
 - **M4:** A1: T2, T3, T4, T5, T6 · A2: T2, T3, T4, T5, T6 · A3: T2, T3, T4, T5, T6 · A4: T2, T3, T4, T5, T6 · A5: T2, T3, T4, T5, T6
 - **M5:** A1: T2, T3, T4, T5, T6 · A2: T2, T3, T4, T5, T6 · A3: T1, T2, T3, T4, T5, T6 · A4: T2, T3, T4, T5, T6 · A5: T1, T2, T3, T4, T5, T6
 
+
+## Verificação exata no modal (rodada 2 — relato no curso de noivos/namorados)
+
+Ao conferir o relato no curso preparatório de noivos e namorados (M1 A1 T1/T2), a auditoria executou o **pipeline real do modal** (`htmlToPrintableText` → `parseLesson` → `fitTopicToPage`, com o `wrapText` de produção) sobre todas as 1.125 aulas e encontrou três defeitos que a medição anterior (espelho no guard) não via:
+
+1. **Constantes ausentes:** `PDF_BODY_MAX_FONT_SIZE`, `PDF_BODY_MAX_LINE_RATIO` e `PDF_MIN_FILL_RATIO` eram referenciadas no `fitTopicToPage` mas nunca definidas — a exportação lançaria `ReferenceError` em produção. O guard não importa o modal, por isso a suíte passava.
+2. **Montagem própria de tópicos:** o modal usava pipeline próprio em vez do parser canônico, deformando o conteúdo — parágrafos fundidos (123 palavras), fragmentos de 6 palavras e o título do tópico 6 da aula dos noivos engolido no corpo do tópico 5.
+3. **`stripUnsafePrintCharacters` consumia quebras de parágrafo** antes de linhas iniciadas em maiúscula, fundindo parágrafos.
+
+**Correções:** constantes definidas; tópicos montados com `parseLesson` + `normalizeTopicParagraphs` (mesma estrutura da tela e do guard); regex de limpeza sem consumir `\n`; conteúdo em texto puro segue direto ao parser canônico (o pipeline HTML fica apenas para conteúdo salvo em HTML). O guard ganhou asserções sobre o arquivo do modal (constantes definidas + import do parser canônico) para essa classe de bug não voltar.
+
+**Varredura modal-exata final:** 1.125 aulas, 6.750 tópicos — **0 falhas de estrutura, 0 tópicos abaixo de 90%** (mínimo 90,2%), **0 estouros** (`fits=false`), menor fonte aplicada 10,8pt. Caso relatado (noivos M1 A1): T1 a **95,7%** (12,2pt) e T2 a **95,5%** (13,4pt), ambos com os 6 parágrafos canônicos.

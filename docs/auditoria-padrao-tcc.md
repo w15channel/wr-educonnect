@@ -118,7 +118,7 @@ template explícito do admin > arte do curso > template salvo > arte oficial.
   gestao-emocional-estresse, habitos-produtividade, comunicacao-assertiva,
   tecnicas-estudo-aprendizagem, sono-qualidade-vida, lideranca-equipes e
   criatividade-solucao-problemas) — **29/29 cursos com arte exclusiva**
- zen (TCC mantém a oficial). Motivos do lote 3: balança, flor de lótus, onda
+  (TCC mantém a oficial). Motivos do lote 3: balança, flor de lótus, onda
   circular, muda com duas folhas, pena de escrever, rosto em perfil, árvore da
   vida, rosa dos ventos e borboleta.
 - TCC mantém a arte oficial vigente, coerente com sua prontidão exceto o

@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { jsPDF } from 'jspdf';
 import { PROFESSOR_LINE, analyzeLesson, parseLesson } from '@/lib/apostilaStructure';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import courseWorkbookChapters from '@/components/courses/courseWorkbookChapters';
 import { MOD1 } from './mod1';
 import { MOD2 } from './mod2';
@@ -108,6 +110,27 @@ function fittedTopicFill(topic, isFirstTopic) {
   }
   return bestBody / capacity;
 }
+
+// O guard espelha a lógica do exportador real, mas nada executava o modal —
+// um bug real (constantes do ajuste referenciadas sem definição) passava
+// despercebido. Estas asserções travam o contrato mínimo do arquivo.
+describe('ApostilaPrintModal (exportador real do PDF)', () => {
+  const modalSource = readFileSync(
+    fileURLToPath(new URL('../../components/apostila/ApostilaPrintModal.jsx', import.meta.url)),
+    'utf8',
+  );
+
+  it('define as constantes do ajuste de preenchimento usadas no fit', () => {
+    expect(modalSource).toMatch(/const PDF_BODY_MAX_FONT_SIZE\s*=/);
+    expect(modalSource).toMatch(/const PDF_BODY_MAX_LINE_RATIO\s*=/);
+    expect(modalSource).toMatch(/const PDF_MIN_FILL_RATIO\s*=/);
+  });
+
+  it('monta os tópicos pelo parser canônico (mesmo da tela e deste guard)', () => {
+    expect(modalSource).toMatch(/import \{[^}]*parseLesson[^}]*\} from '@\/lib\/apostilaStructure'/);
+    expect(modalSource).toMatch(/normalizeTopicParagraphs\(topic\.paragraphs/);
+  });
+});
 
 function expectLessonReady(label, content) {
   expect(content, label).toContain(PROFESSOR_LINE);
