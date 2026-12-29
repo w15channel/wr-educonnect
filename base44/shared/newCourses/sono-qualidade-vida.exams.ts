@@ -8,9 +8,9 @@ export const exams: ModuleExamBank[] = [
   {
     choice: [
       { q: 'As mudanças do corpo com o tempo são:', o: ['Naturais e fazem parte da vida', 'Sinais de fracasso', 'Para serem escondidas', 'Evitáveis com força de vontade'], c: 0 },
-      { q: 'A idade traz de bom:', o: ['Sabedoria, experiência e tempo para o que importa', 'Apenas perdas', 'Nada relevante', 'Somente doenças'], c: 0 },
-      { q: 'Um mito sobre envelhecer é:', o: ['Que não se aprende mais com a idade', 'Que a experiência vale muito', 'Que cada fase tem sua beleza', 'Que amizades importam'], c: 0 },
-      { q: 'Suas histórias de vida são valiosas porque:', o: ['São um legado que conecta gerações', 'Não interessam a ninguém', 'Só servem para recordar', 'Devem ser guardadas em silêncio'], c: 0 },
+      { q: 'A idade traz de bom:', o: ['Apenas perdas', 'Sabedoria, experiência e tempo para o que importa', 'Nada relevante', 'Somente doenças'], c: 1 },
+      { q: 'Um mito sobre envelhecer é:', o: ['Que a experiência vale muito', 'Que cada fase tem sua beleza', 'Que não se aprende mais com a idade', 'Que amizades importam'], c: 2 },
+      { q: 'Suas histórias de vida são valiosas porque:', o: ['Não interessam a ninguém', 'Só servem para recordar', 'Devem ser guardadas em silêncio', 'São um legado que conecta gerações'], c: 3 },
       { q: 'Comparar-se menos ajuda a:', o: ['Viver com mais alegria e paz', 'Ficar indiferente', 'Evitar relacionamentos', 'Competir mais'], c: 0 },
     ],
     text: [
@@ -23,11 +23,11 @@ export const exams: ModuleExamBank[] = [
   },
   {
     choice: [
-      { q: 'Nomear os sentimentos que sentimos:', o: ['Ajuda a aliviar o peso deles', 'Deixa tudo pior', 'Não faz diferença', 'É sinal de fraqueza'], c: 0 },
-      { q: 'Um medo comum desta fase da vida é:', o: ['A solidão e a perda de independência', 'A falta de moda', 'O excesso de elogios', 'A viagem para o exterior'], c: 0 },
-      { q: 'Seu valor como pessoa:', o: ['Não tem prazo de validade', 'Depende da produtividade', 'Diminui com a idade', 'Depende da opinião alheia'], c: 0 },
+      { q: 'Nomear os sentimentos que sentimos:', o: ['Deixa tudo pior', 'Ajuda a aliviar o peso deles', 'Não faz diferença', 'É sinal de fraqueza'], c: 1 },
+      { q: 'Um medo comum desta fase da vida é:', o: ['A falta de moda', 'O excesso de elogios', 'A solidão e a perda de independência', 'A viagem para o exterior'], c: 2 },
+      { q: 'Seu valor como pessoa:', o: ['Depende da produtividade', 'Diminui com a idade', 'Depende da opinião alheia', 'Não tem prazo de validade'], c: 3 },
       { q: 'Acolher os lutos de cada fase significa:', o: ['Sentir com respeito e dar tempo à cura', 'Nunca superar', 'Esquecer o que passou', 'Evitar falar do assunto'], c: 0 },
-      { q: 'Pedir ajuda nesta fase da vida é:', o: ['Um ato de sabedoria e maturidade', 'Um sinal de fraqueza', 'Desnecessário', 'Motivo de vergonha'], c: 0 },
+      { q: 'Pedir ajuda nesta fase da vida é:', o: ['Um sinal de fraqueza', 'Um ato de sabedoria e maturidade', 'Desnecessário', 'Motivo de vergonha'], c: 1 },
     ],
     text: [
       { q: 'Escreva sobre tristeza, saudade e mudanças que sente nesta fase.' },
@@ -39,11 +39,11 @@ export const exams: ModuleExamBank[] = [
   },
   {
     choice: [
-      { q: 'O movimento nesta fase da vida deve ser:', o: ['Com prazer e adequado às possibilidades', 'Extremo e cansativo', 'Evitado completamente', 'Igual ao de jovens'], c: 0 },
-      { q: 'Para dormir e comer melhor, é útil:', o: ['Horários regulares e refeições equilibradas', 'Dietas radicais', 'Pular refeições', 'Dormir em horários aleatórios'], c: 0 },
+      { q: 'O movimento nesta fase da vida deve ser:', o: ['Extremo e cansativo', 'Evitado completamente', 'Com prazer e adequado às possibilidades', 'Igual ao de jovens'], c: 2 },
+      { q: 'Para dormir e comer melhor, é útil:', o: ['Dietas radicais', 'Pular refeições', 'Dormir em horários aleatórios', 'Horários regulares e refeições equilibradas'], c: 3 },
       { q: 'Check-ups e cuidados preventivos são importantes porque:', o: ['Protegem a saúde e a independência', 'São apenas burocracia', 'Substituem hábitos saudáveis', 'Só servem quando se está doente'], c: 0 },
-      { q: 'Sobre afeto e sexualidade nesta fase, vale considerar que:', o: ['Fazem parte da vida inteira com naturalidade', 'Têm prazo de validade', 'Devem ser evitados', 'Só importam na juventude'], c: 0 },
-      { q: 'Respeitar limites e possibilidades é:', o: ['Cuidar com sabedoria, sem culpa', 'Desistir de viver', 'Sinal de fragilidade', 'Evitar novas experiências'], c: 0 },
+      { q: 'Sobre afeto e sexualidade nesta fase, vale considerar que:', o: ['Têm prazo de validade', 'Fazem parte da vida inteira com naturalidade', 'Devem ser evitados', 'Só importam na juventude'], c: 1 },
+      { q: 'Respeitar limites e possibilidades é:', o: ['Desistir de viver', 'Sinal de fragilidade', 'Cuidar com sabedoria, sem culpa', 'Evitar novas experiências'], c: 2 },
     ],
     text: [
       { q: 'Monte uma rotina de movimento prazerosa e adequada para você.' },
@@ -55,11 +55,11 @@ export const exams: ModuleExamBank[] = [
   },
   {
     choice: [
-      { q: 'Com filhos adultos, é saudável:', o: ['Respeitar escolhas e dar conselhos sem impor', 'Controlar decisões', 'Cobrar todos os dias', 'Evitar o contato'], c: 0 },
+      { q: 'Com filhos adultos, é saudável:', o: ['Controlar decisões', 'Cobrar todos os dias', 'Evitar o contato', 'Respeitar escolhas e dar conselhos sem impor'], c: 3 },
       { q: 'Amizades que nutrem são importantes porque:', o: ['São remédio para a alma e trazem companhia', 'Não fazem diferença', 'Substituem a família', 'Só importam na juventude'], c: 0 },
-      { q: 'A solidão que machuca pode ser transformada com:', o: ['Companhias saudáveis e atividades com sentido', 'Silêncio permanente', 'Isolamento voluntário', 'Trabalho sem descanso'], c: 0 },
-      { q: 'Ser avô ou avó é um papel de:', o: ['Transmitir histórias, valores e afeto', 'Substituir os pais', 'Controlar a família', 'Apenas presentear'], c: 0 },
-      { q: 'Experimentar novos papéis sociais nesta fase:', o: ['Renova o sentido da vida', 'É tarde demais', 'É arriscado demais', 'Não traz benefícios'], c: 0 },
+      { q: 'A solidão que machuca pode ser transformada com:', o: ['Silêncio permanente', 'Companhias saudáveis e atividades com sentido', 'Isolamento voluntário', 'Trabalho sem descanso'], c: 1 },
+      { q: 'Ser avô ou avó é um papel de:', o: ['Substituir os pais', 'Controlar a família', 'Transmitir histórias, valores e afeto', 'Apenas presentear'], c: 2 },
+      { q: 'Experimentar novos papéis sociais nesta fase:', o: ['É tarde demais', 'É arriscado demais', 'Não traz benefícios', 'Renova o sentido da vida'], c: 3 },
     ],
     text: [
       { q: 'Escreva como renovar sua relação com filhos adultos.' },
@@ -72,9 +72,9 @@ export const exams: ModuleExamBank[] = [
   {
     choice: [
       { q: 'Traçar planos e sonhos possíveis nesta fase:', o: ['Traz esperança e direção para a vida', 'É perda de tempo', 'Só causa frustração', 'Deve ser evitado'], c: 0 },
-      { q: 'Continuar trabalhando, estudando e criando:', o: ['Fortalece a autoestima e a saúde mental', 'Cansa demais', 'Não tem valor', 'É obrigatório'], c: 0 },
-      { q: 'Propósito e paz interior se cultivam com:', o: ['Valores, gratidão, convívio e serviço aos outros', 'Isolamento total', 'Apenas trabalho', 'Consumo e compras'], c: 0 },
-      { q: 'O legado que se deixa é principalmente:', o: ['A marca de amor e exemplo nos corações', 'Apenas bens materiais', 'O cargo ocupado', 'A quantidade de títulos'], c: 0 },
+      { q: 'Continuar trabalhando, estudando e criando:', o: ['Cansa demais', 'Fortalece a autoestima e a saúde mental', 'Não tem valor', 'É obrigatório'], c: 1 },
+      { q: 'Propósito e paz interior se cultivam com:', o: ['Isolamento total', 'Apenas trabalho', 'Valores, gratidão, convívio e serviço aos outros', 'Consumo e compras'], c: 2 },
+      { q: 'O legado que se deixa é principalmente:', o: ['Apenas bens materiais', 'O cargo ocupado', 'A quantidade de títulos', 'A marca de amor e exemplo nos corações'], c: 3 },
       { q: 'Viver o presente significa:', o: ['Saborear as pequenas coisas com gratidão', 'Viver de memórias', 'Só planejar o futuro', 'Ignorar o passado'], c: 0 },
     ],
     text: [

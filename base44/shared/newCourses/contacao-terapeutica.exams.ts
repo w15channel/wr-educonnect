@@ -4,11 +4,11 @@ import type { ModuleExamBank } from '../courseExams.ts';
 
 export const exams: ModuleExamBank[] = [
   { choice: [
-    { q: 'A identidade narrativa, na psicologia, refere-se a:', o: ['Documento de identificação', 'Construção de sentido que a pessoa realiza ao contar a própria história', 'Transtorno de personalidade', 'Estilo literário apenas'], c: 1 },
+    { q: 'A identidade narrativa, na psicologia, refere-se a:', o: ['Construção de sentido que a pessoa realiza ao contar a própria história', 'Documento de identificação', 'Transtorno de personalidade', 'Estilo literário apenas'], c: 0 },
     { q: 'A biblioterapia, do ponto de vista científico, é:', o: ['Cura por leitura garantida', 'Uso mediado de textos com objetivos de desenvolvimento e cuidado, com evidências e limites', 'Prática religiosa', 'Substituta de psicoterapia'], c: 1 },
-    { q: 'Em contextos de cuidado, a contação de histórias exige principalmente:', o: ['Improviso total', 'Seleção criteriosa, segurança emocional e integração à equipe', 'Promessas de resultado', 'Padronização rígida'], c: 1 },
-    { q: 'A ética da prática narrativa profissional inclui:', o: ['Interpretar a vida dos participantes', 'Escopo de competência, consentimento e encaminhamento quando necessário', 'Sigilo absoluto sem exceções', 'Imposição de valores'], c: 1 },
-    { q: 'Sobre narrativas e construção de sentido, é correto afirmar:', o: ['São irrelevantes para decisões de vida', 'Organizam a experiência e apoiam escolhas e vínculos, segundo pesquisas sobre narrativa autobiográfica', 'Funcionam apenas em contextos religiosos', 'São genéticas e imutáveis'], c: 1 },
+    { q: 'Em contextos de cuidado, a contação de histórias exige principalmente:', o: ['Improviso total', 'Promessas de resultado', 'Seleção criteriosa, segurança emocional e integração à equipe', 'Padronização rígida'], c: 2 },
+    { q: 'A ética da prática narrativa profissional inclui:', o: ['Interpretar a vida dos participantes', 'Sigilo absoluto sem exceções', 'Imposição de valores', 'Escopo de competência, consentimento e encaminhamento quando necessário'], c: 3 },
+    { q: 'Sobre narrativas e construção de sentido, é correto afirmar:', o: ['Organizam a experiência e apoiam escolhas e vínculos, segundo pesquisas sobre narrativa autobiográfica', 'São irrelevantes para decisões de vida', 'Funcionam apenas em contextos religiosos', 'São genéticas e imutáveis'], c: 0 },
   ], text: [
     { q: 'Explique a identidade narrativa e sua importância para o desenvolvimento humano.' },
     { q: 'Apresente o conceito de biblioterapia e o estado atual de suas evidências.' },
@@ -18,9 +18,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'Na primeira infância, a mediação narrativa é favorecida por:', o: ['Textos longos e abstratos', 'Repetição, ritmo, imagens e interação com perguntas abertas', 'Silêncio absoluto', 'Avaliação formal constante'], c: 1 },
-    { q: 'A narrativa de si na adolescência relaciona-se principalmente a:', o: ['Consolidação de identidade e projetos futuros', 'Memória de longo prazo apenas', 'Aprendizagem de leitura', 'Preparação para aposentadoria'], c: 0 },
-    { q: 'Na vida adulta, narrativas de trabalho e propósito apoiam-se em:', o: ['Fórmulas fixas de sucesso', 'Pesquisas sobre sentido de vida e construção de carreira em vida', 'Sorte e talento', 'Padrões culturais únicos'], c: 1 },
-    { q: 'A reminiscência com idosos é mais bem descrita como:', o: ['Viver no passado', 'Atividade estruturada de memória e legado com evidências modestas e limites claros', 'Avaliação de demência', 'Terapia obrigatória'], c: 1 },
+    { q: 'A narrativa de si na adolescência relaciona-se principalmente a:', o: ['Memória de longo prazo apenas', 'Aprendizagem de leitura', 'Consolidação de identidade e projetos futuros', 'Preparação para aposentadoria'], c: 2 },
+    { q: 'Na vida adulta, narrativas de trabalho e propósito apoiam-se em:', o: ['Fórmulas fixas de sucesso', 'Sorte e talento', 'Padrões culturais únicos', 'Pesquisas sobre sentido de vida e construção de carreira em vida'], c: 3 },
+    { q: 'A reminiscência com idosos é mais bem descrita como:', o: ['Atividade estruturada de memória e legado com evidências modestas e limites claros', 'Viver no passado', 'Avaliação de demência', 'Terapia obrigatória'], c: 0 },
     { q: 'Adaptação da narrativa a cada fase do desenvolvimento exige:', o: ['Usar sempre a mesma história', 'Ajustar vocabulário, ritmo, temas e mediação ao público', 'Eliminar temas difíceis', 'Padronizar por idade apenas'], c: 1 },
   ], text: [
     { q: 'Descreva uma proposta de contação para a primeira infância com fundamentação.' },
@@ -30,11 +30,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Demonstre como adaptar uma mesma história a três fases do desenvolvimento.' },
   ] },
   { choice: [
-    { q: 'A construção de repertório de histórias deve considerar:', o: ['Apenas gosto pessoal', 'Público, objetivo, tema, extensão, cultura e potenciais gatilhos', 'Quantidade máxima', 'Somente clássicos'], c: 1 },
-    { q: 'A presença profissional na narração apoia-se em:', o: ['Talento inato', 'Técnicas de voz, ritmo e preparação treináveis', 'Improviso sem preparo', 'Roupas chamativas'], c: 1 },
-    { q: 'A mediação de leitura e conversa é eficaz quando:', o: ['Impõe interpretações', 'Usa perguntas abertas e manejo respeitoso de turnos de fala', 'Evita discussões', 'Foca apenas em moral'], c: 1 },
+    { q: 'A construção de repertório de histórias deve considerar:', o: ['Apenas gosto pessoal', 'Quantidade máxima', 'Público, objetivo, tema, extensão, cultura e potenciais gatilhos', 'Somente clássicos'], c: 2 },
+    { q: 'A presença profissional na narração apoia-se em:', o: ['Talento inato', 'Improviso sem preparo', 'Roupas chamativas', 'Técnicas de voz, ritmo e preparação treináveis'], c: 3 },
+    { q: 'A mediação de leitura e conversa é eficaz quando:', o: ['Usa perguntas abertas e manejo respeitoso de turnos de fala', 'Impõe interpretações', 'Evita discussões', 'Foca apenas em moral'], c: 0 },
     { q: 'Círculos de narrativa em grupo devem:', o: ['Substituir terapia', 'Ter contrato de escuta, condução responsável e limites claros', 'Ser improvisados', 'Evitar temas emocionais sempre'], c: 1 },
-    { q: 'A criação de histórias com objetivo de psicoeducação exige:', o: ['Mensagens diretas e moralizantes', 'Estrutura narrativa clara, identificação e teste com o público', 'Complexidade máxima', 'Evitar conflitos'], c: 1 },
+    { q: 'A criação de histórias com objetivo de psicoeducação exige:', o: ['Mensagens diretas e moralizantes', 'Complexidade máxima', 'Estrutura narrativa clara, identificação e teste com o público', 'Evitar conflitos'], c: 2 },
   ], text: [
     { q: 'Elabore critérios técnicos para construção de repertório de histórias.' },
     { q: 'Descreva o treino de voz, ritmo e presença na narração.' },
@@ -43,11 +43,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Crie uma história original de psicoeducação e justifique suas escolhas.' },
   ] },
   { choice: [
-    { q: 'Avaliar materiais de autoajuda exige verificar:', o: ['Capa e marketing', 'Base científica alegada, mensagens culpabilizantes e adequação ao público', 'Preço do livro', 'Autor famoso'], c: 1 },
-    { q: 'Em contextos clínicos, a leitura terapêutica atua como:', o: ['Tratamento único', 'Recurso complementar com indicações, cautelas e documentação', 'Substituta de medicação', 'Prática experimental sem critérios'], c: 1 },
+    { q: 'Avaliar materiais de autoajuda exige verificar:', o: ['Capa e marketing', 'Preço do livro', 'Autor famoso', 'Base científica alegada, mensagens culpabilizantes e adequação ao público'], c: 3 },
+    { q: 'Em contextos clínicos, a leitura terapêutica atua como:', o: ['Recurso complementar com indicações, cautelas e documentação', 'Tratamento único', 'Substituta de medicação', 'Prática experimental sem critérios'], c: 0 },
     { q: 'Programas de leitura mediada em escolas são favorecidos por:', o: ['Ações isoladas', 'Continuidade, formação de mediadores e envolvimento familiar', 'Avalições punitivas', 'Acervos padronizados'], c: 1 },
-    { q: 'A leitura com idosos requer adaptações de:', o: ['Conteúdo apenas', 'Textos, ambiente, ritmo, recursos acessíveis e envolvimento de cuidadores', 'Horários apenas', 'Preços apenas'], c: 1 },
-    { q: 'Avaliação de resultados em biblioterapia deve incluir:', o: ['Apenas satisfação', 'Objetivos mensuráveis, instrumentos adequados e momentos de coleta', 'Apenas opinião do profissional', 'Nenhum dado'], c: 1 },
+    { q: 'A leitura com idosos requer adaptações de:', o: ['Conteúdo apenas', 'Horários apenas', 'Textos, ambiente, ritmo, recursos acessíveis e envolvimento de cuidadores', 'Preços apenas'], c: 2 },
+    { q: 'Avaliação de resultados em biblioterapia deve incluir:', o: ['Apenas satisfação', 'Apenas opinião do profissional', 'Nenhum dado', 'Objetivos mensuráveis, instrumentos adequados e momentos de coleta'], c: 3 },
   ], text: [
     { q: 'Proponha um protocolo de avaliação de materiais para biblioterapia.' },
     { q: 'Delimite o uso da leitura terapêutica em contextos clínicos.' },
@@ -56,11 +56,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Construa um plano de avaliação de resultados de um programa de biblioterapia.' },
   ] },
   { choice: [
-    { q: 'A escrita expressiva, segundo as pesquisas de Pennebaker, pode:', o: ['Substituir psicoterapia', 'Apoiar regulação emocional, com efeitos e limites documentados', 'Garantir cura', 'Ser prejudicial sempre'], c: 1 },
+    { q: 'A escrita expressiva, segundo as pesquisas de Pennebaker, pode:', o: ['Apoiar regulação emocional, com efeitos e limites documentados', 'Substituir psicoterapia', 'Garantir cura', 'Ser prejudicial sempre'], c: 0 },
     { q: 'Narrativas sobre experiências traumáticas em contextos não clínicos exigem:', o: ['Exposição livre', 'Segurança, liberdade de escolha e encaminhamento quando necessário', 'Evitação total', 'Interpretações profundas'], c: 1 },
-    { q: 'O trabalho com luto por narrativas apoia-se em:', o: ['Fórmulas de superação', 'Vínculos contínuos, tempo individual e linguagem responsável', 'Pressão por recuperação', 'Silêncio obrigatório'], c: 1 },
-    { q: 'Intervenções narrativas para autoestima devem:', o: ['Comparar participantes', 'Valorizar realisticamente, acolhendo dificuldades sem positividade forçada', 'Ignorar vulnerabilidades', 'Prometer transformação'], c: 1 },
-    { q: 'Histórias de superação, quando usadas sem critério, podem gerar:', o: ['Apenas benefícios', 'Romantização do sofrimento e pressão por recuperação rápida', 'Melhora garantida', 'Nenhum efeito'], c: 1 },
+    { q: 'O trabalho com luto por narrativas apoia-se em:', o: ['Fórmulas de superação', 'Pressão por recuperação', 'Vínculos contínuos, tempo individual e linguagem responsável', 'Silêncio obrigatório'], c: 2 },
+    { q: 'Intervenções narrativas para autoestima devem:', o: ['Comparar participantes', 'Ignorar vulnerabilidades', 'Prometer transformação', 'Valorizar realisticamente, acolhendo dificuldades sem positividade forçada'], c: 3 },
+    { q: 'Histórias de superação, quando usadas sem critério, podem gerar:', o: ['Romantização do sofrimento e pressão por recuperação rápida', 'Apenas benefícios', 'Melhora garantida', 'Nenhum efeito'], c: 0 },
   ], text: [
     { q: 'Apresente um protocolo de escrita expressiva com base em evidências.' },
     { q: 'Descreva cuidados de segurança ao conduzir narrativas sobre experiências difíceis.' },
@@ -70,9 +70,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'A contação em contextos comunitários é fortalecida por:', o: ['Ações impostas de fora', 'Escuta local, parcerias e participação dos moradores', 'Padronização de materiais', 'Eventos isolados'], c: 1 },
-    { q: 'Grupos de narrativas compartilhadas favorecem principalmente:', o: ['Terapia coletiva formal', 'Pertencimento e construção coletiva de sentido, com limites claros', 'Avaliação individual', 'Silêncio'], c: 1 },
-    { q: 'A seleção de histórias com inclusão e diversidade exige:', o: ['Cotas sem critério', 'Representação cuidadosa, ausência de estereótipos e uso crítico de clássicos', 'Evitar temas sociais', 'Padronização cultural'], c: 1 },
-    { q: 'A mediação intergeracional busca principalmente:', o: ['Ensinar idosos', 'Troca de saberes e fortalecimento de vínculos entre gerações', 'Cuidar de crianças', 'Substituir famílias'], c: 1 },
+    { q: 'Grupos de narrativas compartilhadas favorecem principalmente:', o: ['Terapia coletiva formal', 'Avaliação individual', 'Pertencimento e construção coletiva de sentido, com limites claros', 'Silêncio'], c: 2 },
+    { q: 'A seleção de histórias com inclusão e diversidade exige:', o: ['Cotas sem critério', 'Evitar temas sociais', 'Padronização cultural', 'Representação cuidadosa, ausência de estereótipos e uso crítico de clássicos'], c: 3 },
+    { q: 'A mediação intergeracional busca principalmente:', o: ['Troca de saberes e fortalecimento de vínculos entre gerações', 'Ensinar idosos', 'Cuidar de crianças', 'Substituir famílias'], c: 0 },
     { q: 'Avaliar oficinas narrativas requer:', o: ['Apenas contagem de presenças', 'Instrumentos por momento (antes, durante, depois) e melhoria contínua', 'Apenas depoimentos', 'Nenhum registro'], c: 1 },
   ], text: [
     { q: 'Planeje uma ação de contação em contexto comunitário.' },
@@ -82,11 +82,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Construa um sistema de avaliação de oficinas e encontros narrativos.' },
   ] },
   { choice: [
-    { q: 'Metáforas em práticas de cuidado devem ser usadas com:', o: ['Liberdade total', 'Critério: verificação de compreensão e risco de culpabilização', 'Evitação completa', 'Padronização fixa'], c: 1 },
-    { q: 'Símbolos em narrativas devem ser interpretados:', o: ['Por tabelas fixas', 'Considerando o contexto e a atribuição singular de sentido', 'Pelo mediador apenas', 'Pela cultura dominante'], c: 1 },
-    { q: 'A análise estrutural de narrativas (mitos, contos, tramas) serve para:', o: ['Descobrir o sentido verdadeiro', 'Reconhecer padrões que auxiliam mediação e criação, sem leis fixas', 'Classificar literatura', 'Substituir a leitura'], c: 1 },
+    { q: 'Metáforas em práticas de cuidado devem ser usadas com:', o: ['Liberdade total', 'Evitação completa', 'Critério: verificação de compreensão e risco de culpabilização', 'Padronização fixa'], c: 2 },
+    { q: 'Símbolos em narrativas devem ser interpretados:', o: ['Por tabelas fixas', 'Pelo mediador apenas', 'Pela cultura dominante', 'Considerando o contexto e a atribuição singular de sentido'], c: 3 },
+    { q: 'A análise estrutural de narrativas (mitos, contos, tramas) serve para:', o: ['Reconhecer padrões que auxiliam mediação e criação, sem leis fixas', 'Descobrir o sentido verdadeiro', 'Classificar literatura', 'Substituir a leitura'], c: 0 },
     { q: 'Linguagem e desenvolvimento cognitivo relacionam-se por meio de:', o: ['Associação casual', 'Aquisição de linguagem, narratividade e pensamento apoiados por mediação', 'Causa exclusivamente genética', 'Apenas escolarização'], c: 1 },
-    { q: 'A interpretação responsável em mediações narrativas exige:', o: ['Autoridade do mediador', 'Evidência textual, verificação com a pessoa e humildade interpretativa', 'Velocidade', 'Evitação de perguntas'], c: 1 },
+    { q: 'A interpretação responsável em mediações narrativas exige:', o: ['Autoridade do mediador', 'Velocidade', 'Evidência textual, verificação com a pessoa e humildade interpretativa', 'Evitação de perguntas'], c: 2 },
   ], text: [
     { q: 'Analise o uso de metáforas em práticas de cuidado.' },
     { q: 'Diferencie símbolos universais e individuais e proponha condutas de mediação.' },
@@ -95,11 +95,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Defina limites da interpretação em mediações narrativas.' },
   ] },
   { choice: [
-    { q: 'O planejamento de oficinas deve incluir:', o: ['Apenas histórias', 'Objetivos, dinâmicas, materiais, cronograma e avaliação', 'Improviso', 'Apenas público'], c: 1 },
-    { q: 'A organização de acervos profissional exige:', o: ['Acúmulo de livros', 'Critérios de seleção, catalogação, conservação e revisão periódica', 'Doações apenas', 'Acervos digitais apenas'], c: 1 },
+    { q: 'O planejamento de oficinas deve incluir:', o: ['Apenas histórias', 'Improviso', 'Apenas público', 'Objetivos, dinâmicas, materiais, cronograma e avaliação'], c: 3 },
+    { q: 'A organização de acervos profissional exige:', o: ['Critérios de seleção, catalogação, conservação e revisão periódica', 'Acúmulo de livros', 'Doações apenas', 'Acervos digitais apenas'], c: 0 },
     { q: 'A presença profissional do contador de histórias envolve:', o: ['Personagens', 'Postura, voz, limites e comunicação honesta com instituições', 'Roupas de cena apenas', 'Silêncio'], c: 1 },
-    { q: 'Adaptações para públicos com necessidades especiais devem basear-se em:', o: ['Improviso sensível', 'Diretrizes de acessibilidade, avaliação prévia e parceria com apoio', 'Separação de grupos', 'Padrões únicos'], c: 1 },
-    { q: 'Registros e documentação da prática servem para:', o: ['Burocracia', 'Continuidade do cuidado, proteção das partes e qualidade técnica', 'Marketing', 'Publicidade'], c: 1 },
+    { q: 'Adaptações para públicos com necessidades especiais devem basear-se em:', o: ['Improviso sensível', 'Separação de grupos', 'Diretrizes de acessibilidade, avaliação prévia e parceria com apoio', 'Padrões únicos'], c: 2 },
+    { q: 'Registros e documentação da prática servem para:', o: ['Burocracia', 'Marketing', 'Publicidade', 'Continuidade do cuidado, proteção das partes e qualidade técnica'], c: 3 },
   ], text: [
     { q: 'Apresente o planejamento completo de uma oficina de contação.' },
     { q: 'Descreva critérios profissionais de organização de acervos e materiais.' },
@@ -108,11 +108,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Estabeleça um sistema de registros e documentação da prática narrativa.' },
   ] },
   { choice: [
-    { q: 'A pesquisa em biblioterapia e narrativas caracteriza-se por:', o: ['Ausência de estudos', 'Linhas diversas (leitura e bem-estar, escrita expressiva, saúde) com lacunas reconhecidas', 'Certezas absolutas', 'Métodos únicos'], c: 1 },
+    { q: 'A pesquisa em biblioterapia e narrativas caracteriza-se por:', o: ['Linhas diversas (leitura e bem-estar, escrita expressiva, saúde) com lacunas reconhecidas', 'Ausência de estudos', 'Certezas absolutas', 'Métodos únicos'], c: 0 },
     { q: 'Instrumentos de avaliação em práticas narrativas devem ter:', o: ['Apenas validade aparente', 'Propriedades psicométricas conhecidas e adequação ao objetivo', 'Aplicação livre', 'Extensão máxima'], c: 1 },
-    { q: 'A leitura crítica de estudos exige avaliar:', o: ['Apenas conclusões', 'Desenho, amostra, medidas, vieses e limitações', 'País de origem', 'Título do artigo'], c: 1 },
-    { q: 'Boas práticas baseadas em evidências implicam:', o: ['Seguir protocolos fixos', 'Traduzir achados em condutas com força de evidência declarada', 'Ignorar incertezas', 'Apenas experiência'], c: 1 },
-    { q: 'A atualização continuada é importante porque:', o: ['É exigida legalmente apenas', 'O campo evolui e a prática responsável exige acompanhamento', 'Substitui supervisão', 'É opcional'], c: 1 },
+    { q: 'A leitura crítica de estudos exige avaliar:', o: ['Apenas conclusões', 'País de origem', 'Desenho, amostra, medidas, vieses e limitações', 'Título do artigo'], c: 2 },
+    { q: 'Boas práticas baseadas em evidências implicam:', o: ['Seguir protocolos fixos', 'Ignorar incertezas', 'Apenas experiência', 'Traduzir achados em condutas com força de evidência declarada'], c: 3 },
+    { q: 'A atualização continuada é importante porque:', o: ['O campo evolui e a prática responsável exige acompanhamento', 'É exigida legalmente apenas', 'Substitui supervisão', 'É opcional'], c: 0 },
   ], text: [
     { q: 'Mapeie o estado da pesquisa em biblioterapia e narrativas.' },
     { q: 'Selecione e justifique instrumentos de avaliação para práticas narrativas.' },
@@ -122,9 +122,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'O estudo de caso supervisionado tem como função:', o: ['Avaliar memória', 'Integrar conhecimentos e amadurecer o raciocínio profissional', 'Substituir supervisão', 'Produzir divulgação'], c: 1 },
-    { q: 'O protocolo de ética e encaminhamentos deve conter:', o: ['Apenas princípios gerais', 'Árvore de decisão, critérios objetivos e rede de referência', 'Formulários apenas', 'Nenhum registro'], c: 1 },
-    { q: 'O trabalho em rede interdisciplinar é valorizado porque:', o: ['Reduz a responsabilidade', 'Amplia o cuidado e evita lacunas de atuação isolada', 'É obrigatório sempre', 'Sinaliza incompetência'], c: 1 },
-    { q: 'O projeto final de aplicação deve contemplar:', o: ['Apenas ideias', 'Diagnóstico, objetivos, plano, avaliação e contingências', 'Orçamento apenas', 'Apenas histórias'], c: 1 },
+    { q: 'O protocolo de ética e encaminhamentos deve conter:', o: ['Apenas princípios gerais', 'Formulários apenas', 'Árvore de decisão, critérios objetivos e rede de referência', 'Nenhum registro'], c: 2 },
+    { q: 'O trabalho em rede interdisciplinar é valorizado porque:', o: ['Reduz a responsabilidade', 'É obrigatório sempre', 'Sinaliza incompetência', 'Amplia o cuidado e evita lacunas de atuação isolada'], c: 3 },
+    { q: 'O projeto final de aplicação deve contemplar:', o: ['Diagnóstico, objetivos, plano, avaliação e contingências', 'Apenas ideias', 'Orçamento apenas', 'Apenas histórias'], c: 0 },
     { q: 'O compromisso com a formação continuada resulta em:', o: ['Carga extra', 'Prática coerente, atualizada e responsável ao longo da carreira', 'Rigidez profissional', 'Menos cuidado'], c: 1 },
   ], text: [
     { q: 'Descreva a apresentação de um estudo de caso supervisionado em prática narrativa.' },

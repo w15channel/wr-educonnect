@@ -4,11 +4,11 @@ import type { ModuleExamBank } from '../courseExams.ts';
 
 export const exams: ModuleExamBank[] = [
   { choice: [
-    { q: 'A ciência contextual do comportamento caracteriza-se por:', o: ['Buscar estruturas mentais universais', 'Analisar eventos em função e contexto, com critério pragmático de verdade', 'Medir apenas estruturas cerebrais', 'Descrever sintomas'], c: 1 },
+    { q: 'A ciência contextual do comportamento caracteriza-se por:', o: ['Analisar eventos em função e contexto, com critério pragmático de verdade', 'Buscar estruturas mentais universais', 'Medir apenas estruturas cerebrais', 'Descrever sintomas'], c: 0 },
     { q: 'A flexibilidade psicológica é definida como:', o: ['Ausência de pensamentos negativos', 'Contato com o presente e ação orientada por valores diante do que surge', 'Controle total das emoções', 'Rigidez de crenças'], c: 1 },
-    { q: 'A evitação experiencial tende a:', o: ['Reduzir o sofrimento de forma sustentada', 'Aliviar no curto prazo e ampliar o sofrimento no longo prazo', 'Não ter efeitos', 'Ser sempre saudável'], c: 1 },
-    { q: 'Os seis processos centrais da ACT incluem:', o: ['Diagnóstico, prescrição e cura', 'Aceitação, desfusão, presente, self como contexto, valores e ação comprometida', 'Relaxamento, sugestão e hipnose', 'Análise, síntese e avaliação'], c: 1 },
-    { q: 'Sobre o alcance da prática em ACT, é correto afirmar:', o: ['Substitui qualquer tratamento', 'Tem evidências para diversas condições, com limites e encaminhamentos próprios', 'É isenta de questões éticas', 'Não tem pesquisa'], c: 1 },
+    { q: 'A evitação experiencial tende a:', o: ['Reduzir o sofrimento de forma sustentada', 'Não ter efeitos', 'Aliviar no curto prazo e ampliar o sofrimento no longo prazo', 'Ser sempre saudável'], c: 2 },
+    { q: 'Os seis processos centrais da ACT incluem:', o: ['Diagnóstico, prescrição e cura', 'Relaxamento, sugestão e hipnose', 'Análise, síntese e avaliação', 'Aceitação, desfusão, presente, self como contexto, valores e ação comprometida'], c: 3 },
+    { q: 'Sobre o alcance da prática em ACT, é correto afirmar:', o: ['Tem evidências para diversas condições, com limites e encaminhamentos próprios', 'Substitui qualquer tratamento', 'É isenta de questões éticas', 'Não tem pesquisa'], c: 0 },
   ], text: [
     { q: 'Explique a ciência contextual do comportamento e seu critério pragmático.' },
     { q: 'Descreva o modelo de flexibilidade psicológica.' },
@@ -18,9 +18,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'Na ACT, aceitação distingue-se de resignação porque:', o: ['São sinônimos', 'A aceitação abre espaço para ação orientada por valores; a resignação abandona a agência', 'A resignação é mais ativa', 'A aceitação é passividade'], c: 1 },
-    { q: 'A abrangência emocional refere-se a:', o: ['Suprimir emoções', 'Disposição a experimentar emoções na amplitude em que surgem', 'Intensidade de humor', 'Ausência de emoções'], c: 1 },
-    { q: 'A abertura a sensações e pensamentos é favorecida por:', o: ['Luta contra o conteúdo', 'Exercícios graduados de contato sem tentativa de controle', 'Evitação', 'Análise racional apenas'], c: 1 },
-    { q: 'A escolha de práticas de aceitação deve considerar:', o: ['Catálogo fixo de técnicas', 'Perfil de caso, tipo de evitação e riscos', 'Preferência do profissional apenas', 'Moda terapêutica'], c: 1 },
+    { q: 'A abrangência emocional refere-se a:', o: ['Suprimir emoções', 'Intensidade de humor', 'Disposição a experimentar emoções na amplitude em que surgem', 'Ausência de emoções'], c: 2 },
+    { q: 'A abertura a sensações e pensamentos é favorecida por:', o: ['Luta contra o conteúdo', 'Evitação', 'Análise racional apenas', 'Exercícios graduados de contato sem tentativa de controle'], c: 3 },
+    { q: 'A escolha de práticas de aceitação deve considerar:', o: ['Perfil de caso, tipo de evitação e riscos', 'Catálogo fixo de técnicas', 'Preferência do profissional apenas', 'Moda terapêutica'], c: 0 },
     { q: 'Integrar aceitação em plano clínico exige:', o: ['Substituir mudanças de comportamento', 'Combinar aceitação e mudança, prever desconforto inicial e monitorar', 'Evitar planejamento', 'Aceitar tudo sem agir'], c: 1 },
   ], text: [
     { q: 'Diferencie aceitação de resignação com exemplos.' },
@@ -30,11 +30,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Integre aceitação e mudança de comportamento em um plano clínico.' },
   ] },
   { choice: [
-    { q: 'A fusão cognitiva consiste em:', o: ['Ter muitos pensamentos', 'Tomar o pensamento como fato ou verdade literal', 'Esquecer pensamentos', 'Controlar pensamentos'], c: 1 },
-    { q: 'Técnicas de desfusão buscam principalmente:', o: ['Eliminar pensamentos negativos', 'Mudar a relação com os pensamentos, não seu conteúdo', 'Substituir pensamentos positivos', 'Aumentar a análise racional'], c: 1 },
-    { q: 'A relação com os pensamentos pode ser acompanhada por:', o: ['Apenas testes padronizados', 'Diários de fusão, crença e comportamento resultante', 'Apenas observação clínica', 'Neuroimagem'], c: 1 },
+    { q: 'A fusão cognitiva consiste em:', o: ['Ter muitos pensamentos', 'Esquecer pensamentos', 'Tomar o pensamento como fato ou verdade literal', 'Controlar pensamentos'], c: 2 },
+    { q: 'Técnicas de desfusão buscam principalmente:', o: ['Eliminar pensamentos negativos', 'Substituir pensamentos positivos', 'Aumentar a análise racional', 'Mudar a relação com os pensamentos, não seu conteúdo'], c: 3 },
+    { q: 'A relação com os pensamentos pode ser acompanhada por:', o: ['Diários de fusão, crença e comportamento resultante', 'Apenas testes padronizados', 'Apenas observação clínica', 'Neuroimagem'], c: 0 },
     { q: 'Adaptações da desfusão a contextos diversos exigem:', o: ['Padronização total', 'Ajuste de linguagem e técnica preservando o mecanismo de ação', 'Eliminar técnicas', 'Uso apenas clínico'], c: 1 },
-    { q: 'O uso de desfusão na comunicação profissional deve:', o: ['Usar humor constante', 'Convidar à flexibilidade sem invalidar a experiência', 'Relativizar tudo', 'Evitar linguagem figurada'], c: 1 },
+    { q: 'O uso de desfusão na comunicação profissional deve:', o: ['Usar humor constante', 'Relativizar tudo', 'Convidar à flexibilidade sem invalidar a experiência', 'Evitar linguagem figurada'], c: 2 },
   ], text: [
     { q: 'Explique como a linguagem literal contribui para o sofrimento.' },
     { q: 'Aplique técnicas de desfusão a exemplos práticos.' },
@@ -43,11 +43,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Produza um guia de desfusão na comunicação profissional.' },
   ] },
   { choice: [
-    { q: 'O contato com o momento presente na ACT tem como objetivo:', o: ['Relaxamento profundo', 'Flexibilidade de contato com a experiência presente', 'Vazio mental', 'Hipnose'], c: 1 },
-    { q: 'A flexibilidade atencional envolve:', o: ['Fixar a atenção permanentemente', 'Direcionar, sustentar, alternar e retornar a atenção voluntariamente', 'Evitar distrações sempre', 'Meditação exclusivamente'], c: 1 },
+    { q: 'O contato com o momento presente na ACT tem como objetivo:', o: ['Relaxamento profundo', 'Vazio mental', 'Hipnose', 'Flexibilidade de contato com a experiência presente'], c: 3 },
+    { q: 'A flexibilidade atencional envolve:', o: ['Direcionar, sustentar, alternar e retornar a atenção voluntariamente', 'Fixar a atenção permanentemente', 'Evitar distrações sempre', 'Meditação exclusivamente'], c: 0 },
     { q: 'Sequências de práticas de presença devem ser:', o: ['Idênticas para todos', 'Graduais, com verificação de adesão e ajustes', 'Longas desde o início', 'Dispensadas'], c: 1 },
-    { q: 'Sobre presença e desempenho, as evidências indicam:', o: ['Efeitos garantidos', 'Benefícios moderados mediados por redução de ruminação', 'Nenhum efeito', 'Substituição de treino técnico'], c: 1 },
-    { q: 'Presença nas relações é favorecida por:', o: ['Multitarefa', 'Escuta plena e atenção ao aqui-e-agora no contato', 'Celular à vista', 'Respostas preparadas'], c: 1 },
+    { q: 'Sobre presença e desempenho, as evidências indicam:', o: ['Efeitos garantidos', 'Nenhum efeito', 'Benefícios moderados mediados por redução de ruminação', 'Substituição de treino técnico'], c: 2 },
+    { q: 'Presença nas relações é favorecida por:', o: ['Multitarefa', 'Celular à vista', 'Respostas preparadas', 'Escuta plena e atenção ao aqui-e-agora no contato'], c: 3 },
   ], text: [
     { q: 'Conduza uma prática de contato com o agora e explique seu objetivo processual.' },
     { q: 'Desenhe um programa de treino de flexibilidade atencional.' },
@@ -56,10 +56,10 @@ export const exams: ModuleExamBank[] = [
     { q: 'Proponha aplicações de presença nas relações interpessoais.' },
   ] },
   { choice: [
-    { q: 'O self como contexto refere-se a:', o: ['Autoestima', 'A posição de observação da própria experiência', 'Autoconceito fixo', 'Narcisismo'], c: 1 },
+    { q: 'O self como contexto refere-se a:', o: ['A posição de observação da própria experiência', 'Autoestima', 'Autoconceito fixo', 'Narcisismo'], c: 0 },
     { q: 'Rigidez identitária (ex.: sou fracassado) relaciona-se a:', o: ['Maior flexibilidade', 'Menor flexibilidade psicológica e mais sofrimento', 'Melhor adaptação', 'Saúde mental'], c: 1 },
-    { q: 'Práticas de perspectiva de si buscam:', o: ['Construir autoconceito positivo', 'Flexibilizar a relação com auto-descrições', 'Aumentar autoestima apenas', 'Eliminar pensamentos'], c: 1 },
-    { q: 'Identidade profissional colada ao papel (sou indispensável) pode gerar:', o: ['Apenas motivação', 'Sofrimento em transições e risco de burnout', 'Melhor desempenho', 'Equilíbrio'], c: 1 },
+    { q: 'Práticas de perspectiva de si buscam:', o: ['Construir autoconceito positivo', 'Aumentar autoestima apenas', 'Flexibilizar a relação com auto-descrições', 'Eliminar pensamentos'], c: 2 },
+    { q: 'Identidade profissional colada ao papel (sou indispensável) pode gerar:', o: ['Apenas motivação', 'Melhor desempenho', 'Equilíbrio', 'Sofrimento em transições e risco de burnout'], c: 3 },
     { q: 'O self em relação é explorado quando:', o: ['Há conflitos vinculares recorrentes', 'O cliente deseja autoconhecimento apenas', 'Nunca', 'Apenas em terapia de casal'], c: 0 },
   ], text: [
     { q: 'Explique a perspectiva de self como contexto em linguagem clínica.' },
@@ -70,9 +70,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'Valores na ACT são definidos como:', o: ['Metas alcançáveis', 'Direções contínuas de ação escolhidas', 'Obrigações sociais', 'Estados emocionais'], c: 1 },
-    { q: 'A diferença prática entre valor e meta é:', o: ['Nenhuma', 'Valor é direção contínua; meta é marco alcançável', 'Meta é mais importante', 'Valor é imutável'], c: 1 },
-    { q: 'A ação comprometida caracteriza-se por:', o: ['Agir apenas quando motivado', 'Decisão de agir orientada por valores, mesmo com desconforto', 'Planejar sem executar', 'Agir impulsivamente'], c: 1 },
-    { q: 'Barreiras à ação comprometida incluem:', o: ['Apenas fatores externos', 'Externas, internas e de conflito de valores', 'Apenas preguiça', 'Apenas falta de tempo'], c: 1 },
+    { q: 'A diferença prática entre valor e meta é:', o: ['Nenhuma', 'Meta é mais importante', 'Valor é direção contínua; meta é marco alcançável', 'Valor é imutável'], c: 2 },
+    { q: 'A ação comprometida caracteriza-se por:', o: ['Agir apenas quando motivado', 'Planejar sem executar', 'Agir impulsivamente', 'Decisão de agir orientada por valores, mesmo com desconforto'], c: 3 },
+    { q: 'Barreiras à ação comprometida incluem:', o: ['Externas, internas e de conflito de valores', 'Apenas fatores externos', 'Apenas preguiça', 'Apenas falta de tempo'], c: 0 },
     { q: 'Após uma queda no plano de ação, a ACT recomenda:', o: ['Autocrítica severa', 'Análise sem julgamento e reengajamento rápido', 'Abandono do valor', 'Metas maiores'], c: 1 },
   ], text: [
     { q: 'Descreva um roteiro de clarificação de valores.' },
@@ -82,11 +82,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Planeje persistência e reengajamento após quedas.' },
   ] },
   { choice: [
-    { q: 'ACT em ansiedade e estresse atua principalmente sobre:', o: ['Eliminação de sintomas', 'Processos de evitação e fusão, com reengajamento em valores', 'Medicação', 'Relaxamento apenas'], c: 1 },
-    { q: 'Em dor crônica, a ACT busca:', o: ['Eliminar a dor', 'Reorganizar a relação com a dor e restaurar função e valores', 'Substituir tratamento médico', 'Aceitação passiva'], c: 1 },
-    { q: 'Em mudança de hábitos, a ACT contribui por:', o: ['Fórmulas rápidas', 'Clarificação de valores e tolerância ao desconforto da mudança', 'Controle externo', 'Promessas de resultado'], c: 1 },
+    { q: 'ACT em ansiedade e estresse atua principalmente sobre:', o: ['Eliminação de sintomas', 'Medicação', 'Processos de evitação e fusão, com reengajamento em valores', 'Relaxamento apenas'], c: 2 },
+    { q: 'Em dor crônica, a ACT busca:', o: ['Eliminar a dor', 'Substituir tratamento médico', 'Aceitação passiva', 'Reorganizar a relação com a dor e restaurar função e valores'], c: 3 },
+    { q: 'Em mudança de hábitos, a ACT contribui por:', o: ['Clarificação de valores e tolerância ao desconforto da mudança', 'Fórmulas rápidas', 'Controle externo', 'Promessas de resultado'], c: 0 },
     { q: 'Em organizações, o uso da ACT deve evitar:', o: ['Programas de equipe', 'Culpabilização de trabalhadores por problemas organizacionais', 'Avaliação de resultados', 'Oficinas'], c: 1 },
-    { q: 'Em educação, intervenções baseadas em ACT são:', o: ['Terapia em sala', 'Programas educacionais com encaminhamento de demandas clínicas', 'Substitutas de pedagogia', 'Avaliações'], c: 1 },
+    { q: 'Em educação, intervenções baseadas em ACT são:', o: ['Terapia em sala', 'Substitutas de pedagogia', 'Programas educacionais com encaminhamento de demandas clínicas', 'Avaliações'], c: 2 },
   ], text: [
     { q: 'Elabore um plano de ACT para ansiedade e estresse.' },
     { q: 'Descreva a aplicação de ACT em dor crônica.' },
@@ -95,11 +95,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Apresente um programa educacional baseado em princípios de ACT.' },
   ] },
   { choice: [
-    { q: 'A medição de flexibilidade psicológica utiliza:', o: ['Apenas entrevista', 'Instrumentos validados por processo combinados a dados comportamentais', 'Apenas observação', 'Neuroimagem'], c: 1 },
-    { q: 'A análise funcional na ACT diferencia-se de listagem de sintomas porque:', o: ['É igual', 'Identifica funções e processos mantenedores do comportamento', 'Foca em diagnósticos', 'É mais rápida'], c: 1 },
+    { q: 'A medição de flexibilidade psicológica utiliza:', o: ['Apenas entrevista', 'Apenas observação', 'Neuroimagem', 'Instrumentos validados por processo combinados a dados comportamentais'], c: 3 },
+    { q: 'A análise funcional na ACT diferencia-se de listagem de sintomas porque:', o: ['Identifica funções e processos mantenedores do comportamento', 'É igual', 'Foca em diagnósticos', 'É mais rápida'], c: 0 },
     { q: 'O planejamento de intervenções por processo-alvo exige:', o: ['Aplicar técnicas por catálogo', 'Relacionar processo em déficit, técnica, sequência e verificação de efeito', 'Improviso', 'Protocolos fixos'], c: 1 },
-    { q: 'A avaliação de resultados em ACT inclui:', o: ['Apenas sintomas', 'Adesão a valores, evitação, funcionamento e percepção do cliente', 'Apenas testes', 'Apenas opinião do terapeuta'], c: 1 },
-    { q: 'Diante de estagnação processual, o profissional deve:', o: ['Manter o plano sempre', 'Ajustar com base em dados e hipóteses sobre a estagnação', 'Trocar de terapia imediatamente', 'Responsabilizar o cliente'], c: 1 },
+    { q: 'A avaliação de resultados em ACT inclui:', o: ['Apenas sintomas', 'Apenas testes', 'Adesão a valores, evitação, funcionamento e percepção do cliente', 'Apenas opinião do terapeuta'], c: 2 },
+    { q: 'Diante de estagnação processual, o profissional deve:', o: ['Manter o plano sempre', 'Trocar de terapia imediatamente', 'Responsabilizar o cliente', 'Ajustar com base em dados e hipóteses sobre a estagnação'], c: 3 },
   ], text: [
     { q: 'Apresente instrumentos e cuidados de medição de flexibilidade psicológica.' },
     { q: 'Realize uma análise funcional completa em moldura ACT.' },
@@ -108,11 +108,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Descreva um protocolo de ajuste de estratégias com base em dados.' },
   ] },
   { choice: [
-    { q: 'A pesquisa em ACT caracteriza-se por:', o: ['Ausência de estudos', 'Crescimento, meta-análises disponíveis e lacunas reconhecidas', 'Certezas absolutas', 'Métodos únicos'], c: 1 },
+    { q: 'A pesquisa em ACT caracteriza-se por:', o: ['Crescimento, meta-análises disponíveis e lacunas reconhecidas', 'Ausência de estudos', 'Certezas absolutas', 'Métodos únicos'], c: 0 },
     { q: 'A leitura crítica de estudos de ACT exige avaliar:', o: ['Apenas conclusões', 'Desenho, medidas de processo, vieses e validade externa', 'Autoria', 'Periódico'], c: 1 },
-    { q: 'A ACT frente a outras TCCs apresenta:', o: ['Superioridade total', 'Diferenças conceituais e resultados comparáveis em várias condições', 'Incompatibilidade', 'Identidade conceitual'], c: 1 },
-    { q: 'A atualização continuada em terapias contextuais é:', o: ['Opcional', 'Compromisso profissional em campo em desenvolvimento', 'Apenas na formação', 'Substituída por prática'], c: 1 },
-    { q: 'Boas práticas de ACT com força de evidência declarada implicam:', o: ['Protocolos fixos', 'Condutas com suporte dimensionado e auditoria da prática', 'Apenas experiência', 'Promessas de eficácia'], c: 1 },
+    { q: 'A ACT frente a outras TCCs apresenta:', o: ['Superioridade total', 'Incompatibilidade', 'Diferenças conceituais e resultados comparáveis em várias condições', 'Identidade conceitual'], c: 2 },
+    { q: 'A atualização continuada em terapias contextuais é:', o: ['Opcional', 'Apenas na formação', 'Substituída por prática', 'Compromisso profissional em campo em desenvolvimento'], c: 3 },
+    { q: 'Boas práticas de ACT com força de evidência declarada implicam:', o: ['Condutas com suporte dimensionado e auditoria da prática', 'Protocolos fixos', 'Apenas experiência', 'Promessas de eficácia'], c: 0 },
   ], text: [
     { q: 'Sintetize o estado da arte da pesquisa em ACT.' },
     { q: 'Realize a leitura crítica de um estudo sobre ACT.' },
@@ -122,9 +122,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'O estudo de caso em ACT deve explicitar:', o: ['Apenas desfechos', 'Raciocínio processual, escolhas técnicas e alternativas consideradas', 'Apenas diagnóstico', 'Identidade do cliente'], c: 1 },
-    { q: 'A supervisão em terapias contextuais busca:', o: ['Avaliar terapeutas', 'Fidelidade a processos, desenvolvimento de competências e cuidado do profissional', 'Controlar casos', 'Substituir estudos'], c: 1 },
-    { q: 'Os limites éticos da atuação em ACT incluem:', o: ['Uso livre de técnicas', 'Escopo de competência, comunicação honesta e encaminhamentos', 'Promessas de cura', 'Uso comercial livre'], c: 1 },
-    { q: 'A comunicação honesta com clientes sobre ACT prevê:', o: ['Exagerar resultados', 'Explicar modelo, expectativas, evidências e alternativas', 'Ocultar incertezas', 'Linguagem promocional'], c: 1 },
+    { q: 'A supervisão em terapias contextuais busca:', o: ['Avaliar terapeutas', 'Controlar casos', 'Fidelidade a processos, desenvolvimento de competências e cuidado do profissional', 'Substituir estudos'], c: 2 },
+    { q: 'Os limites éticos da atuação em ACT incluem:', o: ['Uso livre de técnicas', 'Promessas de cura', 'Uso comercial livre', 'Escopo de competência, comunicação honesta e encaminhamentos'], c: 3 },
+    { q: 'A comunicação honesta com clientes sobre ACT prevê:', o: ['Explicar modelo, expectativas, evidências e alternativas', 'Exagerar resultados', 'Ocultar incertezas', 'Linguagem promocional'], c: 0 },
     { q: 'A integração final da formação em ACT resulta em:', o: ['Certificação', 'Prática coerente que articula processos, evidências e ética', 'Rigidez técnica', 'Fim dos estudos'], c: 1 },
   ], text: [
     { q: 'Apresente um estudo de caso em ACT com raciocínio explícito.' },

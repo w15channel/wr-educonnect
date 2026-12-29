@@ -4,10 +4,10 @@ import type { ModuleExamBank } from '../courseExams.ts';
 
 export const exams: ModuleExamBank[] = [
   { choice: [
-    { q: 'A DBT foi desenvolvida por Marsha Linehan a partir de:', o: ['Psicanálise', 'Limitações da terapia cognitivo-comportamental para desregulação emocional grave', 'Medicina tradicional', 'Psicologia humanista apenas'], c: 1 },
+    { q: 'A DBT foi desenvolvida por Marsha Linehan a partir de:', o: ['Limitações da terapia cognitivo-comportamental para desregulação emocional grave', 'Psicanálise', 'Medicina tradicional', 'Psicologia humanista apenas'], c: 0 },
     { q: 'O modelo biossocial descreve a desregulação emocional como transação entre:', o: ['Genética e sorte', 'Vulnerabilidade emocional biológica e ambiente invalidante', 'Personalidade e ambiente apenas', 'Trauma e cognição apenas'], c: 1 },
-    { q: 'A hierarquia de alvos terapêuticos da DBT prioriza:', o: ['Qualidade de vida primeiro', 'Comportamentos com risco de vida, depois interferência na terapia, qualidade de vida e habilidades', 'Habilidades primeiro sempre', 'Satisfação do cliente'], c: 1 },
-    { q: 'A estrutura do tratamento em DBT inclui classicamente:', o: ['Apenas sessões individuais', 'Terapia individual, grupo de habilidades, coaching e equipe de consulta', 'Apenas grupo', 'Apenas medicação'], c: 1 },
+    { q: 'A hierarquia de alvos terapêuticos da DBT prioriza:', o: ['Qualidade de vida primeiro', 'Habilidades primeiro sempre', 'Comportamentos com risco de vida, depois interferência na terapia, qualidade de vida e habilidades', 'Satisfação do cliente'], c: 2 },
+    { q: 'A estrutura do tratamento em DBT inclui classicamente:', o: ['Apenas sessões individuais', 'Apenas grupo', 'Apenas medicação', 'Terapia individual, grupo de habilidades, coaching e equipe de consulta'], c: 3 },
     { q: 'A filosofia dialética na DBT aparece no equilíbrio entre:', o: ['Aceitação e mudança', 'Diagnóstico e tratamento', 'Fala e silêncio', 'Indivíduo e sociedade apenas'], c: 0 },
   ], text: [
     { q: 'Apresente a linha histórica da DBT e seu desenvolvimento.' },
@@ -18,9 +18,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'Na DBT, atenção plena é compreendida como:', o: ['Estado religioso', 'Habilidade aprendida de foco no presente, participação e efetividade', 'Relaxamento apenas', 'Hipnose'], c: 1 },
-    { q: 'As habilidades de observar, descrever e participar referem-se a:', o: ['Estilos de aprendizagem', 'Como se relacionar com a experiência presente', 'Tipos de personalidade', 'Fases do sono'], c: 1 },
-    { q: 'Não julgar, focar em um objetivo e ser efetivo são habilidades de:', o: ['Regulação cognitiva', 'Atenção plena aos conteúdos e direção da ação', 'Memória', 'Motivação apenas'], c: 1 },
-    { q: 'A integração da atenção plena no cotidiano é favorecida por:', o: ['Sessões longas diárias', 'Micro-práticas ancoradas em hábitos existentes', 'Exigência de perfeição', 'Silêncio prolongado'], c: 1 },
+    { q: 'As habilidades de observar, descrever e participar referem-se a:', o: ['Estilos de aprendizagem', 'Tipos de personalidade', 'Como se relacionar com a experiência presente', 'Fases do sono'], c: 2 },
+    { q: 'Não julgar, focar em um objetivo e ser efetivo são habilidades de:', o: ['Regulação cognitiva', 'Memória', 'Motivação apenas', 'Atenção plena aos conteúdos e direção da ação'], c: 3 },
+    { q: 'A integração da atenção plena no cotidiano é favorecida por:', o: ['Micro-práticas ancoradas em hábitos existentes', 'Sessões longas diárias', 'Exigência de perfeição', 'Silêncio prolongado'], c: 0 },
     { q: 'Obstáculos comuns à prática de atenção plena incluem:', o: ['Apenas falta de tempo', 'Inquietação, julgamento, expectativa de resultado imediato e sensibilidade a foco interno', 'Apenas preguiça', 'Excesso de concentração'], c: 1 },
   ], text: [
     { q: 'Explique a atenção plena como habilidade aprendida na DBT.' },
@@ -30,11 +30,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Analise obstáculos à prática e condutas de superação.' },
   ] },
   { choice: [
-    { q: 'O modelo da emoção da DBT descreve:', o: ['Emoções como boas ou más', 'Gatilhos, interpretações, experiência emocional e resposta, com funções da emoção', 'Apenas fisiologia', 'Tipos fixos de temperamento'], c: 1 },
-    { q: 'Identificar e nomear emoções contribui para:', o: ['Controle absoluto', 'Regulação: rotulagem afetiva reduz intensidade e melhora escolhas', 'Supressão emocional', 'Diagnóstico'], c: 1 },
-    { q: 'Estratégias para mudar respostas emocionais incluem:', o: ['Suprimir emoções', 'Checar fatos, oposto à ação, resolver ou soltar o problema', 'Evitar gatilhos sempre', 'Contar até dez apenas'], c: 1 },
+    { q: 'O modelo da emoção da DBT descreve:', o: ['Emoções como boas ou más', 'Apenas fisiologia', 'Gatilhos, interpretações, experiência emocional e resposta, com funções da emoção', 'Tipos fixos de temperamento'], c: 2 },
+    { q: 'Identificar e nomear emoções contribui para:', o: ['Controle absoluto', 'Supressão emocional', 'Diagnóstico', 'Regulação: rotulagem afetiva reduz intensidade e melhora escolhas'], c: 3 },
+    { q: 'Estratégias para mudar respostas emocionais incluem:', o: ['Checar fatos, oposto à ação, resolver ou soltar o problema', 'Suprimir emoções', 'Evitar gatilhos sempre', 'Contar até dez apenas'], c: 0 },
     { q: 'Reduzir vulnerabilidade emocional envolve cuidar de:', o: ['Apenas pensamentos', 'Sono, alimentação, substâncias, saúde e exercício', 'Apenas relações', 'Apenas trabalho'], c: 1 },
-    { q: 'O acúmulo de emoções positivas na DBT deve:', o: ['Substituir a regulação', 'Ser planejado com base em valores, sem busca compulsória por bem-estar', 'Ser espontâneo apenas', 'Eliminar emoções negativas'], c: 1 },
+    { q: 'O acúmulo de emoções positivas na DBT deve:', o: ['Substituir a regulação', 'Ser espontâneo apenas', 'Ser planejado com base em valores, sem busca compulsória por bem-estar', 'Eliminar emoções negativas'], c: 2 },
   ], text: [
     { q: 'Aplique o modelo da emoção a um caso fictício.' },
     { q: 'Elabore um plano de identificação e nomeação de emoções.' },
@@ -43,11 +43,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Discuta emoções positivas e manejo de crises emocionais.' },
   ] },
   { choice: [
-    { q: 'A aceitação da realidade na DBT consiste em:', o: ['Aprovação passiva', 'Reconhecimento pleno do que existe como base para ação efetiva', 'Resignação', 'Negação ativa'], c: 1 },
-    { q: 'Técnicas de sobrevivência a crises servem para:', o: ['Resolver problemas definitivamente', 'Atravessar momentos intensos sem piorar a situação', 'Evitar emoções', 'Substituir habilidades'], c: 1 },
+    { q: 'A aceitação da realidade na DBT consiste em:', o: ['Aprovação passiva', 'Resignação', 'Negação ativa', 'Reconhecimento pleno do que existe como base para ação efetiva'], c: 3 },
+    { q: 'Técnicas de sobrevivência a crises servem para:', o: ['Atravessar momentos intensos sem piorar a situação', 'Resolver problemas definitivamente', 'Evitar emoções', 'Substituir habilidades'], c: 0 },
     { q: 'A aceitação radical distingue-se da resignação porque:', o: ['É a mesma coisa', 'Mantém a agência para agir sobre o que pode ser mudado', 'Abandona escolhas', 'É mais confortável'], c: 1 },
-    { q: 'A tolerância à dor emocional envolve:', o: ['Suportar tudo sozinho', 'Exposição gradual, distinção entre dor primária e sofrimento agregado, e apoio quando necessário', 'Evitar qualquer dor', 'Indiferença'], c: 1 },
-    { q: 'A generalização de habilidades exige:', o: ['Memorização', 'Prática em contextos reais, pré-ensaio, lembretes e reforço de sucessos', 'Apenas sessões', 'Talentos'], c: 1 },
+    { q: 'A tolerância à dor emocional envolve:', o: ['Suportar tudo sozinho', 'Evitar qualquer dor', 'Exposição gradual, distinção entre dor primária e sofrimento agregado, e apoio quando necessário', 'Indiferença'], c: 2 },
+    { q: 'A generalização de habilidades exige:', o: ['Memorização', 'Apenas sessões', 'Talentos', 'Prática em contextos reais, pré-ensaio, lembretes e reforço de sucessos'], c: 3 },
   ], text: [
     { q: 'Descreva uma prática estruturada de aceitação da realidade.' },
     { q: 'Detalhe técnicas de sobrevivência a crises e seus limites.' },
@@ -58,9 +58,9 @@ export const exams: ModuleExamBank[] = [
   { choice: [
     { q: 'Os objetivos interpessoais da DBT são:', o: ['Conseguir o objetivo, manter o relacionamento e preservar o autorespeito', 'Vencer discussões', 'Agradar sempre', 'Evitar conflitos'], c: 0 },
     { q: 'Pedir e dizer não com efetividade envolve:', o: ['Ordens diretas', 'Descrever, expressar, afirmar e negociar com respeito', 'Culpa', 'Silêncio'], c: 1 },
-    { q: 'Manter o relacionamento e o autorespeito ao mesmo tempo exige:', o: ['Escolher um dos dois', 'Equilíbrio dialético entre validação do outro e limites próprios', 'Submissão', 'Autoritarismo'], c: 1 },
-    { q: 'As habilidades de preservar a relação incluem:', o: ['Estratégias manipulativas', 'Estar atento, expressar afeição, estar interessado, confirmar e assumir perspectiva', 'Distanciamento', 'Conflito aberto'], c: 1 },
-    { q: 'O equilíbrio entre necessidades próprias e alheias apoia-se em:', o: ['Altruísmo total', 'Identificação de necessidades e escolhas conscientes de dar e pedir', 'Egoísmo', 'Sorte'], c: 1 },
+    { q: 'Manter o relacionamento e o autorespeito ao mesmo tempo exige:', o: ['Escolher um dos dois', 'Submissão', 'Equilíbrio dialético entre validação do outro e limites próprios', 'Autoritarismo'], c: 2 },
+    { q: 'As habilidades de preservar a relação incluem:', o: ['Estratégias manipulativas', 'Distanciamento', 'Conflito aberto', 'Estar atento, expressar afeição, estar interessado, confirmar e assumir perspectiva'], c: 3 },
+    { q: 'O equilíbrio entre necessidades próprias e alheias apoia-se em:', o: ['Identificação de necessidades e escolhas conscientes de dar e pedir', 'Altruísmo total', 'Egoísmo', 'Sorte'], c: 0 },
   ], text: [
     { q: 'Analise como priorizar objetivos interpessoais em situação complexa.' },
     { q: 'Descreva um treino de pedidos efetivos e recusa assertiva.' },
@@ -70,9 +70,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'A análise comportamental em DBT serve para:', o: ['Julgar condutas', 'Compreender funções e contingências para planejar mudanças', 'Rotular pessoas', 'Diagnosticar transtornos'], c: 1 },
-    { q: 'O diário de habilidades registra principalmente:', o: ['Humor apenas', 'Situação, emoção, habilidade usada e resultado', 'Sono apenas', 'Pensamentos apenas'], c: 1 },
-    { q: 'A análise de cadeias de eventos mapeia:', o: ['Apenas gatilhos', 'Vulnerabilidade, precipitante, cadeia completa de pensamentos, ações e consequências', 'Apenas consequências', 'Genética'], c: 1 },
-    { q: 'A solução de problemas comportamentais envolve:', o: ['Respostas prontas', 'Definição clara, geração de opções, avaliação de prós e contras e plano de execução', 'Improviso', 'Decisão do terapeuta'], c: 1 },
+    { q: 'O diário de habilidades registra principalmente:', o: ['Humor apenas', 'Sono apenas', 'Situação, emoção, habilidade usada e resultado', 'Pensamentos apenas'], c: 2 },
+    { q: 'A análise de cadeias de eventos mapeia:', o: ['Apenas gatilhos', 'Apenas consequências', 'Genética', 'Vulnerabilidade, precipitante, cadeia completa de pensamentos, ações e consequências'], c: 3 },
+    { q: 'A solução de problemas comportamentais envolve:', o: ['Definição clara, geração de opções, avaliação de prós e contras e plano de execução', 'Respostas prontas', 'Improviso', 'Decisão do terapeuta'], c: 0 },
     { q: 'A avaliação de progresso em DBT combina:', o: ['Apenas opinião do cliente', 'Medidas de alvos, habilidades, funcionamento e percepção do cliente', 'Apenas testes', 'Apenas frequência'], c: 1 },
   ], text: [
     { q: 'Realize uma análise comportamental completa em moldura DBT.' },
@@ -82,11 +82,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Elabore um plano de avaliação de progresso em DBT.' },
   ] },
   { choice: [
-    { q: 'A adaptação da DBT para adolescentes exige principalmente:', o: ['Mesmo protocolo rígido', 'Linguagem acessível, formatos ativos e engajamento de cuidadores', 'Apenas medicação', 'Grupos de adultos'], c: 1 },
-    { q: 'A aplicação com famílias busca:', o: ['Culpar pais', 'Reduzir invalidação, ensinar validação e melhorar comunicação', 'Separar membros', 'Evitar conflitos'], c: 1 },
-    { q: 'Em contextos clínicos diversos, a DBT exige:', o: ['Fidelidade rígida sem adaptação', 'Adaptações de estrutura com manutenção dos componentes ativos', 'Abandono do modelo', 'Apenas terapia individual'], c: 1 },
+    { q: 'A adaptação da DBT para adolescentes exige principalmente:', o: ['Mesmo protocolo rígido', 'Apenas medicação', 'Linguagem acessível, formatos ativos e engajamento de cuidadores', 'Grupos de adultos'], c: 2 },
+    { q: 'A aplicação com famílias busca:', o: ['Culpar pais', 'Separar membros', 'Evitar conflitos', 'Reduzir invalidação, ensinar validação e melhorar comunicação'], c: 3 },
+    { q: 'Em contextos clínicos diversos, a DBT exige:', o: ['Adaptações de estrutura com manutenção dos componentes ativos', 'Fidelidade rígida sem adaptação', 'Abandono do modelo', 'Apenas terapia individual'], c: 0 },
     { q: 'Em escolas e organizações, o uso de habilidades DBT é:', o: ['Terapia em sala', 'Programa de ensino de habilidades, com encaminhamento de demandas clínicas', 'Avaliação de alunos', 'Substituto de psicologia'], c: 1 },
-    { q: 'Adaptações culturais da DBT devem:', o: ['Padronizar exemplos', 'Ajustar linguagem e metas sem descaracterizar componentes ativos', 'Ignorar valores locais', 'Impor o modelo original'], c: 1 },
+    { q: 'Adaptações culturais da DBT devem:', o: ['Padronizar exemplos', 'Ignorar valores locais', 'Ajustar linguagem e metas sem descaracterizar componentes ativos', 'Impor o modelo original'], c: 2 },
   ], text: [
     { q: 'Descreva adaptações da DBT para adolescentes.' },
     { q: 'Elabore um plano de aplicação de DBT com famílias.' },
@@ -95,11 +95,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Discuta adaptações culturais responsáveis da DBT.' },
   ] },
   { choice: [
-    { q: 'A avaliação de risco suicida distingue:', o: ['Apenas presença ou ausência', 'Ideação, plano, intenção, histórico e fatores de proteção', 'Apenas testes', 'Apenas diagnóstico'], c: 1 },
-    { q: 'O manejo de crises em DBT prevê:', o: ['Atendimento ilimitado', 'Coaching com limites claros, avaliação breve e critérios objetivos de emergência', 'Evitação de crises', 'Internação automática'], c: 1 },
+    { q: 'A avaliação de risco suicida distingue:', o: ['Apenas presença ou ausência', 'Apenas testes', 'Apenas diagnóstico', 'Ideação, plano, intenção, histórico e fatores de proteção'], c: 3 },
+    { q: 'O manejo de crises em DBT prevê:', o: ['Coaching com limites claros, avaliação breve e critérios objetivos de emergência', 'Atendimento ilimitado', 'Evitação de crises', 'Internação automática'], c: 0 },
     { q: 'O plano de segurança é mais eficaz quando:', o: ['É formulário padrão', 'É construído colaborativamente e revisado periodicamente', 'Substitui tratamento', 'É imposto'], c: 1 },
-    { q: 'A equipe de consulta em DBT serve para:', o: ['Avaliar terapeutas', 'Sustentar o terapeuta, fidelidade ao modelo e cuidado com desgaste', 'Decidir diagnósticos', 'Controlar pacientes'], c: 1 },
-    { q: 'Os limites e encaminhamentos em situações de risco exigem:', o: ['Discrição pessoal', 'Critérios objetivos, articulação com rede e documentação', 'Silêncio', 'Autonomia total do cliente'], c: 1 },
+    { q: 'A equipe de consulta em DBT serve para:', o: ['Avaliar terapeutas', 'Decidir diagnósticos', 'Sustentar o terapeuta, fidelidade ao modelo e cuidado com desgaste', 'Controlar pacientes'], c: 2 },
+    { q: 'Os limites e encaminhamentos em situações de risco exigem:', o: ['Discrição pessoal', 'Silêncio', 'Autonomia total do cliente', 'Critérios objetivos, articulação com rede e documentação'], c: 3 },
   ], text: [
     { q: 'Elabore um roteiro de avaliação de risco estruturada.' },
     { q: 'Descreva um plano de manejo de crises com limites claros.' },
@@ -108,11 +108,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Redija um protocolo de limites e encaminhamentos em situações de risco.' },
   ] },
   { choice: [
-    { q: 'As evidências da DBT são mais robustas para:', o: ['Qualquer população', 'Comportamento suicida, desregulação emocional grave e automutilação', 'Apenas ansiedade', 'Apenas crianças'], c: 1 },
+    { q: 'As evidências da DBT são mais robustas para:', o: ['Comportamento suicida, desregulação emocional grave e automutilação', 'Qualquer população', 'Apenas ansiedade', 'Apenas crianças'], c: 0 },
     { q: 'Instrumentos de avaliação em DBT devem ter:', o: ['Apenas praticidade', 'Propriedades psicométricas conhecidas e adequação à população', 'Aplicação livre', 'Extensão mínima'], c: 1 },
-    { q: 'A leitura crítica de estudos sobre DBT exige avaliar:', o: ['Apenas resultados', 'Desenho, fidelidade, amostra, medidas, vieses e validade externa', 'Autoria', 'Periódico apenas'], c: 1 },
-    { q: 'A atualização profissional continuada em DBT é:', o: ['Opcional', 'Compromisso ético em um modelo que evolui com a pesquisa', 'Apenas na formação', 'Substituída por prática'], c: 1 },
-    { q: 'Boas práticas baseadas em evidências em DBT incluem:', o: ['Protocolos fixos', 'Condutas com força de evidência declarada e auditoria da prática', 'Apenas experiência', 'Promessas de eficácia'], c: 1 },
+    { q: 'A leitura crítica de estudos sobre DBT exige avaliar:', o: ['Apenas resultados', 'Autoria', 'Desenho, fidelidade, amostra, medidas, vieses e validade externa', 'Periódico apenas'], c: 2 },
+    { q: 'A atualização profissional continuada em DBT é:', o: ['Opcional', 'Apenas na formação', 'Substituída por prática', 'Compromisso ético em um modelo que evolui com a pesquisa'], c: 3 },
+    { q: 'Boas práticas baseadas em evidências em DBT incluem:', o: ['Condutas com força de evidência declarada e auditoria da prática', 'Protocolos fixos', 'Apenas experiência', 'Promessas de eficácia'], c: 0 },
   ], text: [
     { q: 'Sintetize o estado das evidências da DBT.' },
     { q: 'Selecione instrumentos de avaliação para prática em DBT.' },
@@ -122,9 +122,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'O estudo de caso em DBT deve explicitar:', o: ['Apenas desfechos', 'Raciocínio clínico, hipóteses, decisões e medidas monitoradas', 'Apenas diagnóstico', 'Identidade do cliente'], c: 1 },
-    { q: 'O planejamento de grupo de habilidades inclui:', o: ['Apenas conteúdo', 'Módulos, estrutura de encontros, critérios de entrada e saída e avaliação', 'Apenas dinâmicas', 'Apenas cronograma'], c: 1 },
-    { q: 'O compromisso ético em DBT envolve:', o: ['Apenas sigilo', 'Escopo de competência, fidelidade honesta, manejo de risco e limites', 'Apenas contrato', 'Apenas preços'], c: 1 },
-    { q: 'A supervisão baseada em fidelidade ao modelo utiliza:', o: ['Apenas conversas', 'Gravações, checklists e acompanhamento estruturado', 'Apenas relatórios', 'Avaliação de clientes'], c: 1 },
+    { q: 'O planejamento de grupo de habilidades inclui:', o: ['Apenas conteúdo', 'Apenas dinâmicas', 'Módulos, estrutura de encontros, critérios de entrada e saída e avaliação', 'Apenas cronograma'], c: 2 },
+    { q: 'O compromisso ético em DBT envolve:', o: ['Apenas sigilo', 'Apenas contrato', 'Apenas preços', 'Escopo de competência, fidelidade honesta, manejo de risco e limites'], c: 3 },
+    { q: 'A supervisão baseada em fidelidade ao modelo utiliza:', o: ['Gravações, checklists e acompanhamento estruturado', 'Apenas conversas', 'Apenas relatórios', 'Avaliação de clientes'], c: 0 },
     { q: 'A integração final dos aprendizados busca:', o: ['Encerrar estudos', 'Articular fundamentos, habilidades, análise e ética em prática coerente', 'Certificação', 'Revisão teórica apenas'], c: 1 },
   ], text: [
     { q: 'Apresente um estudo de caso em DBT com raciocínio explícito.' },
