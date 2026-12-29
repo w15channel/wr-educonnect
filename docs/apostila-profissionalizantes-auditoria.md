@@ -111,7 +111,7 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   (50/50) — mods 9–10 concluídos; curso registrado na trava
   permanente.
 
-## Educacionais (linguagem simples) — em andamento
+## Educacionais (linguagem simples) — concluídos
 
 Mesmo critério das Profissionalizantes, com linguagem simples. 15 cursos ×
 25 aulas = 375 aulas: 5 cursos legados completos (`educationalCurricula`,
