@@ -146,6 +146,7 @@ const READY_EDU_COURSES = [
   'financas-familia',
   'autoestima-autoimagem',
   'gestao-emocional-estresse',
+  'habitos-produtividade',
 ];
 
 describe('apostila pronta — educacionais normalizados', () => {

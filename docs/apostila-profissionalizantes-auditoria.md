@@ -145,9 +145,10 @@ Profissionalizantes). Registro separado na trava permanente
 - **gestao-emocional-estresse**: 25/25 aulas expandidas
   (`build_reduced.py`, título em maiúsculas na emissão), normalizadas e
   registradas; verificação cruzada de unicidade: 0 duplicidades.
-- **habitos-produtividade**: em andamento — mods 1–4 expandidos e
-  normalizados (20/25 aulas).
-- Restante: 6 cursos (150 aulas) —
-  os 6 comportamentais reduzidos (habitos-produtividade,
-  comunicacao-assertiva, tecnicas-estudo-aprendizagem, sono-qualidade-vida,
+- **habitos-produtividade**: 25/25 aulas expandidas
+  (`build_reduced.py`, título em maiúsculas na emissão), normalizadas e
+  registradas; verificação cruzada de unicidade: 0 duplicidades.
+- Restante: 5 cursos (125 aulas) —
+  os 5 comportamentais reduzidos (comunicacao-assertiva,
+  tecnicas-estudo-aprendizagem, sono-qualidade-vida,
   lideranca-equipes, criatividade-solucao-problemas).
