@@ -142,6 +142,8 @@ Profissionalizantes). Registro separado na trava permanente
 - **autoestima-autoimagem**: 25/25 aulas expandidas
   (`build_reduced.py`, título em maiúsculas na emissão), normalizadas e
   registradas; verificação cruzada de unicidade: 0 duplicidades.
+- **gestao-emocional-estresse**: em andamento — mods 1–2 expandidos e
+  normalizados (10/25 aulas).
 - Restante: 7 cursos (175 aulas) —
   os 7 comportamentais reduzidos (gestao-emocional-estresse, habitos-produtividade,
   comunicacao-assertiva, tecnicas-estudo-aprendizagem, sono-qualidade-vida,
