@@ -150,6 +150,7 @@ const READY_EDU_COURSES = [
   'comunicacao-assertiva',
   'tecnicas-estudo-aprendizagem',
   'sono-qualidade-vida',
+  'lideranca-equipes',
 ];
 
 describe('apostila pronta — educacionais normalizados', () => {
