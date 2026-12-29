@@ -139,8 +139,8 @@ Profissionalizantes). Registro separado na trava permanente
 - **financas-familia**: 25/25 aulas expandidas
   (`build_reduced.py`, título em maiúsculas na emissão), normalizadas e
   registradas; verificação cruzada de unicidade: 0 duplicidades.
-- **autoestima-autoimagem**: em andamento — mods 1–2 expandidos e
-  normalizados (10/25 aulas); registro na trava ao concluir o curso.
+- **autoestima-autoimagem**: em andamento — mods 1–4 expandidos e
+  normalizados (20/25 aulas); registro na trava ao concluir o curso.
 - Restante: 8 cursos (200 aulas) —
   os 8 comportamentais reduzidos (autoestima-autoimagem, gestao-emocional-estresse, habitos-produtividade,
   comunicacao-assertiva, tecnicas-estudo-aprendizagem, sono-qualidade-vida,
