@@ -85,7 +85,7 @@ export const tasks: ModuleTaskBlueprint[] = [
       },
       {
         title: 'Usar linguagem que aproxima as pessoas',
-        brief: 'Escreva uma fala curta usando linguagem que aproxima: palavras do dia a dia, frases acolhedoras e exemplos próximos da realidade de quem ouve. Evite jargões e tom de superioridade. Use perguntas que convidam (vocês já passaram por isso?) e confirmações (faz sentido?). Grave a fala e escute: soa como conversa ou como aula distante? Ajuste até soar natural e respeitoso. Termine refletindo como a linguagem aproxima ou afasta e como você quer que as pessoas se sintam ao te ouvir. Anote suas descobertas durante o trabalho e guarde tudo para revisar depois.',
+        brief: 'Escreva uma fala curta usando linguagem que aproxima: palavras do dia a dia, frases acolhedoras e exemplos próximos da realidade de quem ouve, sem jargões nem tom de superioridade. Abra com uma pergunta que convida (\'vocês já passaram por isso?\') e feche confirmando o caminho (\'faz sentido até aqui?\'). Grave a fala e ouça com ouvidos de ouvinte: soa como conversa ou como aula distante? Ajuste as frases que soaram formais demais e regrave. Depois teste a fala com uma pessoa real e anote a reação dela. Linguagem que aproxima não é falar simples por estratégia: é falar como quem respeita a inteligência e a vida de quem escuta.',
       },
       {
         title: 'Fazer perguntas e criar interação',
@@ -97,7 +97,7 @@ export const tasks: ModuleTaskBlueprint[] = [
       },
       {
         title: 'Falar online com presença (câmera e microfone)',
-        brief: 'Prepare uma fala online de cinco minutos pensando em câmera, microfone e presença. Escreva o que fazer: olhar para a lente como se fosse o olho de quem ouve, ajustar a luz para que seu rosto apareça bem, testar o microfone e reduzir ruídos do ambiente. Pratique com pausas e expressões que atravessam a tela. Grave e assista: você transmitiu energia e clareza? Ajuste postura, enquadramento e ritmo. Ao final, monte um checklist de preparo para usar antes de qualquer videochamada importante. Escreva o que aprendeu com esta prática e o que quer aplicar na sua vida.',
+        brief: 'Prepare-se para falar online testando o essencial antes da hora: câmera na altura dos olhos, rosto bem enquadrado e iluminado, microfone perto e sem ruído de fundo, conexão estável. Grave um vídeo de dois minutos simulando uma fala real (reunião, aula ou apresentação) e assista avaliando presença: olhar para a câmera nos momentos-chave, gestos dentro do enquadramento, voz clara e ritmo confortável. Ajuste um ponto por vez (altura, luz ou distância do microfone) e regrave. Falar online com presença não é montar um estúdio: é eliminar as distrações técnicas para que a sua mensagem apareça, e não a sua conexão.',
       },
     ],
   },
@@ -129,7 +129,7 @@ export const tasks: ModuleTaskBlueprint[] = [
       },
       {
         title: 'Preparar discursos de ocasião (festas, homenagens)',
-        brief: 'Escolha uma ocasião real (aniversário, despedida, homenagem, formatura) e escreva um discurso curto de dois minutos. Comece com um agradecimento sincero, conte uma lembrança ou qualidade da pessoa ou do momento, e termine com um desejo ou mensagem de saída. Pratique em voz alta com emoção natural, sem exageros. Pense em como falar de forma calorosa mesmo sendo tímido. Ao final, reflita: o que torna um discurso de ocasião memorável? A verdade dos sentimentos e a simplicidade das palavras. Compartilhe o resultado com alguém de confiança para fortalecer o aprendizado.',
+        brief: 'Escolha uma ocasião real da sua vida (aniversário, despedida, homenagem, formatura, celebração em família) e escreva um discurso curto, de dois minutos falados. Estrutura simples: um agradecimento sincero logo no começo, uma lembrança ou qualidade concreta da pessoa homenageada no meio, e um desejo verdadeiro para fechar. Pratique em voz alta com emoção natural, sem exageros nem leitura engessada, e cronometre para caber no tempo. Se bater timidez, apoie-se em frases curtas e em olhar para a pessoa homenageada nos momentos principais. Discurso de ocasião memorável não precisa de palavras difíceis: precisa de verdade dita com simplicidade, no momento em que ela importa.',
       },
     ],
   },
@@ -149,11 +149,11 @@ export const tasks: ModuleTaskBlueprint[] = [
       },
       {
         title: 'Usar feedback que realmente ajuda a melhorar',
-        brief: 'Escreva como receber feedback de forma útil: pedir opinião específica (o que ficou claro? onde você se perdeu?), ouvir sem se defender e agradecer a ajuda. Escolha alguém de confiança e peça uma avaliação da sua última fala usando três perguntas prontas que você escrever. Anote o que ouviu e escolha um ponto para melhorar na próxima vez. Reflita sobre a diferença entre feedback que constrói e crítica que derruba. Ao final, escreva como vai usar o que aprendeu sem perder a motivação. Releia seu trabalho com olhos gentis antes de enviar, no seu próprio ritmo.',
+        brief: 'Peça feedback sobre uma fala sua de forma que ele realmente ajude: escolha uma pessoa de confiança e pergunte três coisas específicas (\'o que ficou claro?\', \'onde você se distraiu?\', \'o que você levaria daqui?\'), em vez de um genérico \'está bom?\'. Ouça sem se defender na hora, anote as respostas e escolha um único ponto para melhorar na próxima fala. Depois grave uma nova versão trabalhando só esse ponto e compare. Feedback que ajuda a melhorar não é elogio para animar nem crítica para derrubar: é informação concreta sobre o efeito da sua fala, que você transforma em ajuste treinável.',
       },
       {
         title: 'Procurar oportunidades reais de falar',
-        brief: 'Liste cinco oportunidades reais de falar nos próximos trinta dias: reuniões de trabalho, encontros de família, eventos da igreja ou do bairro, aulas, transmissões online ou conversas em grupo. Escolha duas para se voluntariar e escreva o que vai dizer em cada uma. Prepare-se com antecedência e use o que aprendeu no curso. Depois de cada oportunidade, anote o que sentiu e o que melhorou. Reflita: prática real vale mais que perfeição no espelho. Ao final, celebre seu compromisso de buscar situações para crescer na fala.',
+        brief: 'Liste cinco oportunidades reais de falar nos próximos trinta dias na sua vida: uma reunião de trabalho, um encontro de família, um evento da igreja ou do bairro, uma aula, uma conversa em grupo, uma gravação online. Escolha duas em que você vai se voluntariar para falar algo (nem que seja breve) e escreva o que pretende dizer em cada uma. Prepare-se com antecedência usando o que aprendeu no curso. Depois de cada oportunidade, registre em poucas linhas o que você sentiu antes, durante e depois, e o que melhorou em relação à anterior. Crescer na fala exige plateau de prática real: ninguém fica bom falando só para o espelho.',
       },
       {
         title: 'Trabalhar medo e vergonha com autocompaixão',
