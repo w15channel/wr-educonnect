@@ -33,7 +33,7 @@ for chunk in re.split(r"^##\s+", spec, flags=re.M)[1:]:
     topics.append((heading, paras))
 assert len(topics) == 6, f"esperados 6 topicos, obtidos {len(topics)}"
 
-header = f"{title}\nProf. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+header = f"{title.upper()}\nProf. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 blocks = [header]
 for i, (heading, paras) in enumerate(topics, 1):
     blocks.append(f"{i}. {heading}")

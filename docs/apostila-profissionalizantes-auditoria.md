@@ -133,6 +133,9 @@ Profissionalizantes). Registro separado na trava permanente
 - **novos-relacionamentos**: 25/25 aulas normalizadas (mods 1–5) e
   registradas; 18 parágrafos duplicados (templates do normalizador,
   p5/p6 de vários tópicos) reescritos.
+- **falar-em-publico**: em andamento — mods 1–2 expandidos
+  (`build_reduced.py`, com título em maiúsculas na emissão) e
+  normalizados (10/25 aulas); registro na trava ao concluir.
 - Restante: 10 cursos (250 aulas) —
   os 10 comportamentais reduzidos (falar-em-publico, financas-familia,
   autoestima-autoimagem, gestao-emocional-estresse, habitos-produtividade,
