@@ -67,6 +67,48 @@ function topicFitsOnePageAtBaseFont(topic, isFirstTopic) {
   return body <= capacity;
 }
 
+function measureBodyHeight(topic, fontSize, lineRatio = BODY_LINE_RATIO) {
+  pdf.setFont('helvetica', 'normal');
+  pdf.setFontSize(fontSize);
+  const lineHeight = fontSize * lineRatio;
+  return topic.paragraphs.reduce((height, paragraph, index) => {
+    const lines = pdf.splitTextToSize(String(paragraph).replace(/\s+/g, ' ').trim(), CONTENT_W).length;
+    return height + lines * lineHeight + (index < topic.paragraphs.length - 1 ? PARA_GAP : 0);
+  }, 0);
+}
+
+// Espelho do scale-up de fitTopicToPage (ApostilaPrintModal.jsx): maior fonte
+// entre a base e 13,5pt (passo 0,2) que ainda cabe; se a sobra passar de 10%,
+// sobe a entrelinha (até 1,58) no mesmo tamanho. Retorna a fração da área
+// útil ocupada pelo corpo. 0 = nem a base cabe.
+const BODY_MAX_FONT_SIZE = 13.5;
+const BODY_FONT_STEP = 0.2;
+const BODY_MAX_LINE_RATIO = 1.58;
+const MIN_FILL_AFTER_FIT = 0.9;
+function fittedTopicFill(topic, isFirstTopic) {
+  const capacity = (CONTENT_BOTTOM - (isFirstTopic ? TOP_FIRST : TOP_NEXT)) - headingHeight(topic.title);
+  let fittedSize = null;
+  let fittedBody = null;
+  for (let fontSize = BODY_FONT_SIZE; fontSize <= BODY_MAX_FONT_SIZE + 0.001; fontSize += BODY_FONT_STEP) {
+    const roundedSize = Math.round(fontSize * 10) / 10;
+    const body = measureBodyHeight(topic, roundedSize);
+    if (body <= capacity) {
+      fittedSize = roundedSize;
+      fittedBody = body;
+    } else break;
+  }
+  if (fittedSize === null) return 0;
+  if (fittedBody / capacity >= MIN_FILL_AFTER_FIT) return fittedBody / capacity;
+  let bestBody = fittedBody;
+  for (let ratio = BODY_LINE_RATIO + 0.03; ratio <= BODY_MAX_LINE_RATIO + 0.001; ratio += 0.03) {
+    const roundedRatio = Math.round(ratio * 100) / 100;
+    const body = measureBodyHeight(topic, fittedSize, roundedRatio);
+    if (body <= capacity) bestBody = body;
+    else break;
+  }
+  return bestBody / capacity;
+}
+
 function expectLessonReady(label, content) {
   expect(content, label).toContain(PROFESSOR_LINE);
   expect(content, label).not.toMatch(/<[^>]+>/);
@@ -77,6 +119,7 @@ function expectLessonReady(label, content) {
   expect(analysis.valid, label).toBe(true);
   topics.forEach((topic, index) => {
     expect(topicFitsOnePageAtBaseFont(topic, index === 0), `${label} tópico ${index + 1} em 1 página`).toBe(true);
+    expect(fittedTopicFill(topic, index === 0), `${label} tópico ${index + 1} preenche a página (≥90% após ajuste)`).toBeGreaterThanOrEqual(MIN_FILL_AFTER_FIT);
   });
   return topics;
 }

@@ -24,6 +24,15 @@ const CERTIFICATE_ART = {
   'mindfulness-regulacao-emocional': '/certificates/mindfulness-regulacao-emocional.jpg',
   'neurociencia-comportamental': '/certificates/neurociencia-comportamental.jpg',
   'falar-em-publico': '/certificates/falar-em-publico.jpg',
+  'financas-familia': '/certificates/financas-familia.jpg',
+  'autoestima-autoimagem': '/certificates/autoestima-autoimagem.jpg',
+  'gestao-emocional-estresse': '/certificates/gestao-emocional-estresse.jpg',
+  'habitos-produtividade': '/certificates/habitos-produtividade.jpg',
+  'comunicacao-assertiva': '/certificates/comunicacao-assertiva.jpg',
+  'tecnicas-estudo-aprendizagem': '/certificates/tecnicas-estudo-aprendizagem.jpg',
+  'sono-qualidade-vida': '/certificates/sono-qualidade-vida.jpg',
+  'lideranca-equipes': '/certificates/lideranca-equipes.jpg',
+  'criatividade-solucao-problemas': '/certificates/criatividade-solucao-problemas.jpg',
 };
 
 export function certificateArtForCourse(course) {
