@@ -46,7 +46,7 @@ describe('vídeos de Psicanálise', () => {
   });
 
   it('seleciona os seeds por curso e não usa TC para cursos sem seleção', () => {
-    expect(PORTAL_COURSES.find((course) => course.id === 'psicanalise').available).toBe(false);
+    expect(PORTAL_COURSES.find((course) => course.id === 'psicanalise').available).toBe(true);
     expect(getCuratedVideoLessons('tcc')).toBe(ALL_CURATED_VIDEO_LESSONS);
     expect(getCuratedVideoLessons('psicanalise')).toBe(PSYCHOANALYSIS_VIDEO_LESSONS);
     for (const course of ['sexologia', 'aconselhamento-familiar', 'desconhecido', '', null, 'constructor']) {
