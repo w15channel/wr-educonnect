@@ -4,11 +4,11 @@ import type { ModuleExamBank } from '../courseExams.ts';
 
 export const exams: ModuleExamBank[] = [
   { choice: [
-    { q: 'O sistema nervoso organiza-se em:', o: ['Apenas cérebro', 'Sistemas central e periférico, com divisões sensoriais, motoras e autonômicas', 'Apenas medula', 'Redes únicas'], c: 1 },
+    { q: 'O sistema nervoso organiza-se em:', o: ['Sistemas central e periférico, com divisões sensoriais, motoras e autonômicas', 'Apenas cérebro', 'Apenas medula', 'Redes únicas'], c: 0 },
     { q: 'A plasticidade neural refere-se a:', o: ['Cérebro infinitamente moldável', 'Capacidade de mudança por experiência, com limites e janelas descritas na pesquisa', 'Doença degenerativa', 'Sinapse fixa'], c: 1 },
-    { q: 'O córtex pré-frontal associa-se principalmente a:', o: ['Visão', 'Planejamento, inibição e tomada de decisão', 'Respiração', 'Digestão'], c: 1 },
-    { q: 'Sobre métodos de investigação em neurociência, é correto afirmar que:', o: ['Neuroimagem prova causalidade', 'Cada método mede aspectos específicos e a convergência fortalece conclusões', 'Todos são equivalentes', 'São infalíveis'], c: 1 },
-    { q: 'A ética em neurociência envolve:', o: ['Apenas consentimento', 'Consentimento, privacidade neural, limites de intervenção e uso responsável do conhecimento', 'Apenas registros', 'Publicações'], c: 1 },
+    { q: 'O córtex pré-frontal associa-se principalmente a:', o: ['Visão', 'Respiração', 'Planejamento, inibição e tomada de decisão', 'Digestão'], c: 2 },
+    { q: 'Sobre métodos de investigação em neurociência, é correto afirmar que:', o: ['Neuroimagem prova causalidade', 'Todos são equivalentes', 'São infalíveis', 'Cada método mede aspectos específicos e a convergência fortalece conclusões'], c: 3 },
+    { q: 'A ética em neurociência envolve:', o: ['Consentimento, privacidade neural, limites de intervenção e uso responsável do conhecimento', 'Apenas consentimento', 'Apenas registros', 'Publicações'], c: 0 },
   ], text: [
     { q: 'Descreva a organização do sistema nervoso e sua integração funcional.' },
     { q: 'Explique neurônios, sinapses e plasticidade com precisão.' },
@@ -18,9 +18,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'A aprendizagem tem base neural em:', o: ['Uma única área', 'Mecanismos de plasticidade distribuídos, com reforço e atenção como moduladores', 'Armazenamento fixo', 'Músculos'], c: 1 },
-    { q: 'A memória declarativa distingue-se da procedimental porque:', o: ['É mais antiga', 'Envolve fatos e eventos conscientes; a procedimental envolve habilidades', 'Não é aprendida', 'É emocional'], c: 1 },
-    { q: 'O condicionamento clássico associa-se a circuitos que incluem:', o: ['Apenas córtex visual', 'Amígdala e sistemas de aprendizagem associativa', 'Apenas cerebelo', 'Tronco cerebral'], c: 1 },
-    { q: 'Sobre esquecimento e retenção, a pesquisa sustenta:', o: ['Repetição massiva', 'Prática espaçada, recuperação ativa e sono como apoios à retenção', 'Estilos de aprendizagem', 'Música clássica'], c: 1 },
+    { q: 'A memória declarativa distingue-se da procedimental porque:', o: ['É mais antiga', 'Não é aprendida', 'Envolve fatos e eventos conscientes; a procedimental envolve habilidades', 'É emocional'], c: 2 },
+    { q: 'O condicionamento clássico associa-se a circuitos que incluem:', o: ['Apenas córtex visual', 'Apenas cerebelo', 'Tronco cerebral', 'Amígdala e sistemas de aprendizagem associativa'], c: 3 },
+    { q: 'Sobre esquecimento e retenção, a pesquisa sustenta:', o: ['Prática espaçada, recuperação ativa e sono como apoios à retenção', 'Repetição massiva', 'Estilos de aprendizagem', 'Música clássica'], c: 0 },
     { q: 'Aplicações educacionais da neurociência devem:', o: ['Derivar pedagogia direto de neuroimagem', 'Traduzir achados com rigor, evitando neuromitos', 'Ignorar a psicologia', 'Ser padronizadas'], c: 1 },
   ], text: [
     { q: 'Relacione bases neurais da aprendizagem à prática educacional.' },
@@ -30,11 +30,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Proponha aplicações educacionais sem neuromitos.' },
   ] },
   { choice: [
-    { q: 'O circuito das emoções envolve:', o: ['Apenas amígdala', 'Redes com amígdala, ínsula, cingulado e córtex pré-frontal', 'Apenas córtex', 'Hormônios apenas'], c: 1 },
-    { q: 'A detecção de ameaça estuda-se principalmente por meio de:', o: ['Sonhos', 'Condicionamento de medo e circuitos de amígdala e extinção', 'Testes de QI', 'Genética'], c: 1 },
-    { q: 'A dopamina na motivação relaciona-se a:', o: ['Puro prazer', 'Predição de recompensa e aprendizagem por erro de predição', 'Movimento apenas', 'Sono'], c: 1 },
+    { q: 'O circuito das emoções envolve:', o: ['Apenas amígdala', 'Apenas córtex', 'Redes com amígdala, ínsula, cingulado e córtex pré-frontal', 'Hormônios apenas'], c: 2 },
+    { q: 'A detecção de ameaça estuda-se principalmente por meio de:', o: ['Sonhos', 'Testes de QI', 'Genética', 'Condicionamento de medo e circuitos de amígdala e extinção'], c: 3 },
+    { q: 'A dopamina na motivação relaciona-se a:', o: ['Predição de recompensa e aprendizagem por erro de predição', 'Puro prazer', 'Movimento apenas', 'Sono'], c: 0 },
     { q: 'A regulação emocional em bases neurais envolve:', o: ['Supressão total', 'Modulação pré-frontal e redes de saliência estudadas em neuroimagem', 'Apenas amígdala', 'Vontade'], c: 1 },
-    { q: 'Emoção e decisão são hoje compreendidas como:', o: ['Inimigas', 'Integradas: sinais afetivos participam de escolhas racionais', 'Separadas', 'Idênticas'], c: 1 },
+    { q: 'Emoção e decisão são hoje compreendidas como:', o: ['Inimigas', 'Separadas', 'Integradas: sinais afetivos participam de escolhas racionais', 'Idênticas'], c: 2 },
   ], text: [
     { q: 'Mapeie o circuito das emoções com precisão científica.' },
     { q: 'Explique medo, ansiedade e detecção de ameaça.' },
@@ -43,11 +43,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Analise a relação entre emoção e decisão.' },
   ] },
   { choice: [
-    { q: 'A decisão humana é hoje descrita como:', o: ['Pura racionalidade', 'Processo com heurísticas, limites e integração afetiva', 'Aleatória', 'Determinada'], c: 1 },
-    { q: 'Viéses cognitivos são:', o: ['Doenças', 'Padrões sistemáticos de julgamento com evidências experimentais e formas de mitigação', 'Erros raros', 'Traços fixos'], c: 1 },
+    { q: 'A decisão humana é hoje descrita como:', o: ['Pura racionalidade', 'Aleatória', 'Determinada', 'Processo com heurísticas, limites e integração afetiva'], c: 3 },
+    { q: 'Viéses cognitivos são:', o: ['Padrões sistemáticos de julgamento com evidências experimentais e formas de mitigação', 'Doenças', 'Erros raros', 'Traços fixos'], c: 0 },
     { q: 'A avaliação de risco é melhorada por:', o: ['Intuição', 'Probabilidades explícitas, cenários e procedimentos estruturados', 'Otimismo', 'Pressa'], c: 1 },
-    { q: 'A neuroeconomia estuda:', o: ['Mercados financeiros apenas', 'Bases neurais de decisões econômicas, com limites metodológicos reconhecidos', 'Preços', 'Publicidade'], c: 1 },
-    { q: 'O apoio à decisão profissional é favorecido por:', o: ['Experiência apenas', 'Estruturação de alternativas, premissas explícitas e registro de decisões', 'Autoridade', 'Improviso'], c: 1 },
+    { q: 'A neuroeconomia estuda:', o: ['Mercados financeiros apenas', 'Preços', 'Bases neurais de decisões econômicas, com limites metodológicos reconhecidos', 'Publicidade'], c: 2 },
+    { q: 'O apoio à decisão profissional é favorecido por:', o: ['Experiência apenas', 'Autoridade', 'Improviso', 'Estruturação de alternativas, premissas explícitas e registro de decisões'], c: 3 },
   ], text: [
     { q: 'Descreva processos de decisão e raciocínio.' },
     { q: 'Analise viéses cognitivos e estratégias de mitigação.' },
@@ -56,11 +56,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Elabore um protocolo de apoio à decisão profissional.' },
   ] },
   { choice: [
-    { q: 'A empatia envolve sistemas de:', o: ['Memória apenas', 'Ressonância afetiva e mentalização, distintos da compaixão', 'Linguagem', 'Movimento'], c: 1 },
+    { q: 'A empatia envolve sistemas de:', o: ['Ressonância afetiva e mentalização, distintos da compaixão', 'Memória apenas', 'Linguagem', 'Movimento'], c: 0 },
     { q: 'Apego e vínculos são estudados por:', o: ['Apenas psicanálise', 'Estudos longitudinais e de neurociência do desenvolvimento', 'Testes', 'História'], c: 1 },
-    { q: 'As redes de linguagem localizam-se em:', o: ['Uma área única', 'Redes distribuídas com lateralização e desenvolvimento na infância', 'Apenas hemisfério direito', 'Cerebelo'], c: 1 },
-    { q: 'A neurociência social de grupos revela:', o: ['Cérebro tribal', 'Coordenação neural, cooperação e pertencimento, com limites de extrapolação', 'Hierarquias fixas', 'Nada útil'], c: 1 },
-    { q: 'Traduzir implicações práticas do cérebro social exige:', o: ['Conselhos genéricos', 'Recomendações com força de evidência declarada e cuidados de tradução', 'Neuromarketing', 'Simplificações'], c: 1 },
+    { q: 'As redes de linguagem localizam-se em:', o: ['Uma área única', 'Apenas hemisfério direito', 'Redes distribuídas com lateralização e desenvolvimento na infância', 'Cerebelo'], c: 2 },
+    { q: 'A neurociência social de grupos revela:', o: ['Cérebro tribal', 'Hierarquias fixas', 'Nada útil', 'Coordenação neural, cooperação e pertencimento, com limites de extrapolação'], c: 3 },
+    { q: 'Traduzir implicações práticas do cérebro social exige:', o: ['Recomendações com força de evidência declarada e cuidados de tradução', 'Conselhos genéricos', 'Neuromarketing', 'Simplificações'], c: 0 },
   ], text: [
     { q: 'Relacione empatia e cognição social às bases neurais.' },
     { q: 'Conecte apego, vínculos e desenvolvimento cerebral.' },
@@ -70,9 +70,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'O desenvolvimento cerebral caracteriza-se por:', o: ['Linha reta', 'Processos de sinaptogênese, poda e mielinização por fases', 'Conclusão na infância', 'Padrão único'], c: 1 },
-    { q: 'A maturação na adolescência envolve:', o: ['Córtex pré-frontal completo', 'Desenvolvimento pré-frontal tardio e sistemas de recompensa ativos', 'Estabilidade total', 'Decadência'], c: 1 },
-    { q: 'No envelhecimento, a plasticidade cerebral é:', o: ['Inexistente', 'Preservada em graus variados, com reserva cognitiva como fator protetor', 'Total', 'Igual à da infância'], c: 1 },
-    { q: 'A experiência remodela o cérebro:', o: ['Sempre e totalmente', 'Em graus e janelas descritas pela pesquisa de plasticidade', 'Nunca', 'Apenas na infância'], c: 1 },
+    { q: 'A maturação na adolescência envolve:', o: ['Córtex pré-frontal completo', 'Estabilidade total', 'Desenvolvimento pré-frontal tardio e sistemas de recompensa ativos', 'Decadência'], c: 2 },
+    { q: 'No envelhecimento, a plasticidade cerebral é:', o: ['Inexistente', 'Total', 'Igual à da infância', 'Preservada em graus variados, com reserva cognitiva como fator protetor'], c: 3 },
+    { q: 'A experiência remodela o cérebro:', o: ['Em graus e janelas descritas pela pesquisa de plasticidade', 'Sempre e totalmente', 'Nunca', 'Apenas na infância'], c: 0 },
     { q: 'Estimulação saudável baseada em evidências inclui:', o: ['Jogos cerebrais milagrosos', 'Exercício, aprendizagem ativa, socialização e sono', 'Apenas leitura', 'Suplementos'], c: 1 },
   ], text: [
     { q: 'Descreva o desenvolvimento cerebral por fases.' },
@@ -82,11 +82,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Proponha um plano de estimulação saudável com base em evidências.' },
   ] },
   { choice: [
-    { q: 'Explicar transtornos mentais por bases neurais exige:', o: ['Reducionismo químico', 'Modelos de redes, genética e ambiente, com limites declarados', 'Apenas neurotransmissores', 'Diagnóstico por imagem'], c: 1 },
-    { q: 'O estresse crônico associa-se a alterações estudadas em:', o: ['Apenas músculos', 'Hipocampo, córtex pré-frontal e amígdala, com evidências de reversibilidade parcial', 'Apenas pele', 'Nenhum órgão'], c: 1 },
-    { q: 'O sono contribui para a função cerebral ao:', o: ['Nada', 'Consolidar memória, recuperar funções e regular humor', 'Economizar energia apenas', 'Descansar músculos'], c: 1 },
+    { q: 'Explicar transtornos mentais por bases neurais exige:', o: ['Reducionismo químico', 'Apenas neurotransmissores', 'Modelos de redes, genética e ambiente, com limites declarados', 'Diagnóstico por imagem'], c: 2 },
+    { q: 'O estresse crônico associa-se a alterações estudadas em:', o: ['Apenas músculos', 'Apenas pele', 'Nenhum órgão', 'Hipocampo, córtex pré-frontal e amígdala, com evidências de reversibilidade parcial'], c: 3 },
+    { q: 'O sono contribui para a função cerebral ao:', o: ['Consolidar memória, recuperar funções e regular humor', 'Nada', 'Economizar energia apenas', 'Descansar músculos'], c: 0 },
     { q: 'O exercício físico e saúde cerebral são relacionados por:', o: ['Mito', 'Evidências de benefícios cognitivos, de humor e de envelhecimento saudável', 'Marketing', 'Sorte'], c: 1 },
-    { q: 'Sobre intervenções e neuroplasticidade, é correto afirmar que:', o: ['Mudança neural prova melhora clínica', 'Mudanças neurais associadas devem ser interpretadas com cautela', 'Terapias mudam o cérebro totalmente', 'Neuroimagem valida qualquer intervenção'], c: 1 },
+    { q: 'Sobre intervenções e neuroplasticidade, é correto afirmar que:', o: ['Mudança neural prova melhora clínica', 'Terapias mudam o cérebro totalmente', 'Mudanças neurais associadas devem ser interpretadas com cautela', 'Neuroimagem valida qualquer intervenção'], c: 2 },
   ], text: [
     { q: 'Explique bases neurais dos transtornos sem reducionismo.' },
     { q: 'Analise a relação entre estresse e cérebro.' },
@@ -95,11 +95,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Avalie criticamente intervenções que prometem mudar o cérebro.' },
   ] },
   { choice: [
-    { q: 'O uso de neurociência em educação deve basear-se em:', o: ['Neuromitos', 'Princípios com suporte como prática espaçada e sono', 'Neuroimagem', 'Tradição'], c: 1 },
-    { q: 'Em saúde, a neurociência é usada responsávelmente quando:', o: ['Substitui avaliação clínica', 'Apoia psicoeducação com precisão e limites claros', 'Diagnostica por imagem', 'Explica tudo por cérebro'], c: 1 },
+    { q: 'O uso de neurociência em educação deve basear-se em:', o: ['Neuromitos', 'Neuroimagem', 'Tradição', 'Princípios com suporte como prática espaçada e sono'], c: 3 },
+    { q: 'Em saúde, a neurociência é usada responsávelmente quando:', o: ['Apoia psicoeducação com precisão e limites claros', 'Substitui avaliação clínica', 'Diagnostica por imagem', 'Explica tudo por cérebro'], c: 0 },
     { q: 'Em organizações, o neuromarketing é problemático quando:', o: ['Usa pesquisa', 'Manipula escolhas e viola privacidade neural', 'É ético', 'É científico'], c: 1 },
-    { q: 'Em esportes, a neurociência contribui para:', o: ['Aumentar força', 'Atenção, aprendizagem motora e recuperação, com expectativas realistas', 'Substituir treino', 'Vitórias'], c: 1 },
-    { q: 'A comunicação pública de ciência exige:', o: ['Sensacionalismo', 'Precisão, contexto de limites e linguagem acessível', 'Técnicismo', 'Silêncio'], c: 1 },
+    { q: 'Em esportes, a neurociência contribui para:', o: ['Aumentar força', 'Substituir treino', 'Atenção, aprendizagem motora e recuperação, com expectativas realistas', 'Vitórias'], c: 2 },
+    { q: 'A comunicação pública de ciência exige:', o: ['Sensacionalismo', 'Técnicismo', 'Silêncio', 'Precisão, contexto de limites e linguagem acessível'], c: 3 },
   ], text: [
     { q: 'Elabore um guia de aplicação da neurociência em educação.' },
     { q: 'Descreva o uso responsável de neurociência em saúde.' },
@@ -108,11 +108,11 @@ export const exams: ModuleExamBank[] = [
     { q: 'Desenvolva um material de comunicação pública com precisão.' },
   ] },
   { choice: [
-    { q: 'Ler artigos de neurociência exige avaliar:', o: ['Apenas conclusões', 'Desenho, amostra, medidas, análise e limites', 'Título', 'Autoria'], c: 1 },
+    { q: 'Ler artigos de neurociência exige avaliar:', o: ['Desenho, amostra, medidas, análise e limites', 'Apenas conclusões', 'Título', 'Autoria'], c: 0 },
     { q: 'Neuro-mitos como estilos de aprendizagem:', o: ['São ciência', 'Não têm suporte e devem ser identificados e corrigidos', 'São inofensivos', 'São práticos'], c: 1 },
-    { q: 'A estatística básica para leitura crítica inclui:', o: ['Apenas médias', 'Variabilidade, tamanho de efeito, intervalos e replicação', 'Apenas gráficos', 'Cálculo avançado'], c: 1 },
-    { q: 'A atualização continuada em neurociência aplicada é:', o: ['Opcional', 'Compromisso técnico-científico permanente', 'Apenas inicial', 'Substituída por prática'], c: 1 },
-    { q: 'A divulgação científica responsável de neurociência deve:', o: ['Impressionar', 'Dimensionar evidências e evitar sensacionalismo', 'Simplificar sem precisão', 'Evitar controvérsias'], c: 1 },
+    { q: 'A estatística básica para leitura crítica inclui:', o: ['Apenas médias', 'Apenas gráficos', 'Variabilidade, tamanho de efeito, intervalos e replicação', 'Cálculo avançado'], c: 2 },
+    { q: 'A atualização continuada em neurociência aplicada é:', o: ['Opcional', 'Apenas inicial', 'Substituída por prática', 'Compromisso técnico-científico permanente'], c: 3 },
+    { q: 'A divulgação científica responsável de neurociência deve:', o: ['Dimensionar evidências e evitar sensacionalismo', 'Impressionar', 'Simplificar sem precisão', 'Evitar controvérsias'], c: 0 },
   ], text: [
     { q: 'Descreva um método de leitura de artigos de neurociência.' },
     { q: 'Identifique neuro-mitos e proponha correções.' },
@@ -122,9 +122,9 @@ export const exams: ModuleExamBank[] = [
   ] },
   { choice: [
     { q: 'O estudo de caso com integração neurocientífica deve:', o: ['Usar cérebro como explicação única', 'Explicitar o que a neurociência informa e seus limites no caso', 'Evitar dados', 'Ser teórico'], c: 1 },
-    { q: 'O compromisso ético em neurociência aplicada inclui:', o: ['Apenas sigilo', 'Honestidade sobre limites, proteção de dados e recusa de manipulação', 'Alegações fortes', 'Marketing'], c: 1 },
-    { q: 'Neurociência e prática baseada em evidências relacionam-se por:', o: ['Substituição', 'Complementaridade: evidências neurais não substituem evidências de resultado', 'Competição', 'Identidade'], c: 1 },
-    { q: 'O projeto aplicado de neurociência comportamental deve conter:', o: ['Apenas fundamentação', 'Problema, fundamentação responsável, intervenção, avaliação e limites', 'Orçamento apenas', 'Neuroimagem'], c: 1 },
+    { q: 'O compromisso ético em neurociência aplicada inclui:', o: ['Apenas sigilo', 'Alegações fortes', 'Honestidade sobre limites, proteção de dados e recusa de manipulação', 'Marketing'], c: 2 },
+    { q: 'Neurociência e prática baseada em evidências relacionam-se por:', o: ['Substituição', 'Competição', 'Identidade', 'Complementaridade: evidências neurais não substituem evidências de resultado'], c: 3 },
+    { q: 'O projeto aplicado de neurociência comportamental deve conter:', o: ['Problema, fundamentação responsável, intervenção, avaliação e limites', 'Apenas fundamentação', 'Orçamento apenas', 'Neuroimagem'], c: 0 },
     { q: 'A integração final da formação busca:', o: ['Certificação', 'Síntese de fundamentos, aplicações e ética com próximos passos', 'Revisão teórica', 'Encerramento'], c: 1 },
   ], text: [
     { q: 'Apresente um estudo de caso com integração neurocientífica responsável.' },

@@ -8,9 +8,9 @@ export const exams: ModuleExamBank[] = [
   {
     choice: [
       { q: 'O que caracteriza um vínculo saudável?', o: ['Respeito, confiança e liberdade de ser quem se é', 'Controle e cobrança constante', 'Silêncio sobre tudo', 'Dependência total do outro'], c: 0 },
-      { q: 'Como os desgastes costumam começar nas relações?', o: ['Com pequenos descuidos repetidos que se acumulam', 'Sempre de uma vez, com uma briga grande', 'Apenas quando há traição', 'Só em relações distantes'], c: 0 },
-      { q: 'Assumir sua parte em uma dificuldade significa:', o: ['Reconhecer seu erro sem se culpar por tudo', 'Aceitar toda a culpa', 'Não olhar para si', 'Esperar o outro mudar primeiro'], c: 0 },
-      { q: 'Qual frase comunica melhor em vez de você nunca me ajuda?', o: ['Eu me sinto sobrecarregado e preciso de ajuda', 'Você é sempre irresponsável', 'Ninguém nesta casa faz nada', 'Está tudo bem, eu faço sozinho'], c: 0 },
+      { q: 'Como os desgastes costumam começar nas relações?', o: ['Sempre de uma vez, com uma briga grande', 'Com pequenos descuidos repetidos que se acumulam', 'Apenas quando há traição', 'Só em relações distantes'], c: 1 },
+      { q: 'Assumir sua parte em uma dificuldade significa:', o: ['Aceitar toda a culpa', 'Não olhar para si', 'Reconhecer seu erro sem se culpar por tudo', 'Esperar o outro mudar primeiro'], c: 2 },
+      { q: 'Qual frase comunica melhor em vez de você nunca me ajuda?', o: ['Você é sempre irresponsável', 'Ninguém nesta casa faz nada', 'Está tudo bem, eu faço sozinho', 'Eu me sinto sobrecarregado e preciso de ajuda'], c: 3 },
       { q: 'O que dá para começar a mudar agora nas relações?', o: ['Atitudes pequenas que dependem de você', 'A personalidade do outro', 'O passado que já aconteceu', 'A opinião de outras pessoas'], c: 0 },
     ],
     text: [
@@ -23,11 +23,11 @@ export const exams: ModuleExamBank[] = [
   },
   {
     choice: [
-      { q: 'O que significa reconhecer o estrago feito em uma relação?', o: ['Olhar com honestidade o que aconteceu e como cada um se sentiu', 'Esquecer o que passou rapidamente', 'Culpar apenas o outro', 'Fingir que nada aconteceu'], c: 0 },
-      { q: 'Uma conversa de reparação deve começar com:', o: ['Frases que falam do que você sentiu e precisa', 'Acusações sobre o que o outro fez', 'Silêncio e distância', 'Ameaças veladas'], c: 0 },
-      { q: 'Um pedido de desculpas de verdade inclui:', o: ['Reconhecer o erro e se comprometer a mudar', 'Desculpas que culpam o outro', 'Minimizar o que aconteceu', 'Esperar tudo passar sozinho'], c: 0 },
+      { q: 'O que significa reconhecer o estrago feito em uma relação?', o: ['Esquecer o que passou rapidamente', 'Olhar com honestidade o que aconteceu e como cada um se sentiu', 'Culpar apenas o outro', 'Fingir que nada aconteceu'], c: 1 },
+      { q: 'Uma conversa de reparação deve começar com:', o: ['Acusações sobre o que o outro fez', 'Silêncio e distância', 'Frases que falam do que você sentiu e precisa', 'Ameaças veladas'], c: 2 },
+      { q: 'Um pedido de desculpas de verdade inclui:', o: ['Desculpas que culpam o outro', 'Minimizar o que aconteceu', 'Esperar tudo passar sozinho', 'Reconhecer o erro e se comprometer a mudar'], c: 3 },
       { q: 'Perdoar sem se expor significa:', o: ['Soltar o peso da raiva sem se colocar em risco', 'Voltar para a situação de risco', 'Dizer que está tudo bem', 'Nunca mais falar com ninguém'], c: 0 },
-      { q: 'Pequenos gestos que reconstruem a confiança são:', o: ['Elogios sinceros, presença e ajuda sem pedir', 'Promessas impossíveis', 'Presentes caros todo mês', 'Silêncio total'], c: 0 },
+      { q: 'Pequenos gestos que reconstruem a confiança são:', o: ['Promessas impossíveis', 'Elogios sinceros, presença e ajuda sem pedir', 'Presentes caros todo mês', 'Silêncio total'], c: 1 },
     ],
     text: [
       { q: 'Reconheça com honestidade uma situação em que uma relação foi desgastada.' },
@@ -39,11 +39,11 @@ export const exams: ModuleExamBank[] = [
   },
   {
     choice: [
-      { q: 'Qual é um sinal de alerta em uma relação destrutiva?', o: ['Controle excessivo e isolamento de amigos e família', 'Conversas honestas', 'Respeito aos limites', 'Espaço para cada um'], c: 0 },
-      { q: 'A manipulação emocional aparece quando:', o: ['Há chantagens, culpa como arma e ameaças veladas', 'As pessoas conversam com calma', 'Existem acordos claros', 'Há apoio mútuo'], c: 0 },
+      { q: 'Qual é um sinal de alerta em uma relação destrutiva?', o: ['Conversas honestas', 'Respeito aos limites', 'Controle excessivo e isolamento de amigos e família', 'Espaço para cada um'], c: 2 },
+      { q: 'A manipulação emocional aparece quando:', o: ['As pessoas conversam com calma', 'Existem acordos claros', 'Há apoio mútuo', 'Há chantagens, culpa como arma e ameaças veladas'], c: 3 },
       { q: 'A dependência emocional é quando:', o: ['Sua felicidade depende inteiramente do outro', 'Você tem seus próprios planos', 'Você respeita seus limites', 'Você mantém amizades'], c: 0 },
-      { q: 'A culpa manipuladora serve para:', o: ['Imobilizar a pessoa e mantê-la presa', 'Promover reparação verdadeira', 'Construir relações saudáveis', 'Ajudar na comunicação'], c: 0 },
-      { q: 'Quando é importante buscar ajuda?', o: ['Quando há medo, violência ou ameaças repetidas', 'Somente quando tudo está resolvido', 'Nunca é necessário', 'Apenas para celebrar conquistas'], c: 0 },
+      { q: 'A culpa manipuladora serve para:', o: ['Promover reparação verdadeira', 'Imobilizar a pessoa e mantê-la presa', 'Construir relações saudáveis', 'Ajudar na comunicação'], c: 1 },
+      { q: 'Quando é importante buscar ajuda?', o: ['Somente quando tudo está resolvido', 'Nunca é necessário', 'Quando há medo, violência ou ameaças repetidas', 'Apenas para celebrar conquistas'], c: 2 },
     ],
     text: [
       { q: 'Liste sinais de alerta de uma relação destrutiva e explique cada um.' },
@@ -55,11 +55,11 @@ export const exams: ModuleExamBank[] = [
   },
   {
     choice: [
-      { q: 'Um plano de saída segura inclui:', o: ['Documentos, dinheiro reservado, contatos e lugar seguro', 'Apenas esperar a situação melhorar', 'Confrontar sem planejamento', 'Depender só da sorte'], c: 0 },
+      { q: 'Um plano de saída segura inclui:', o: ['Apenas esperar a situação melhorar', 'Confrontar sem planejamento', 'Depender só da sorte', 'Documentos, dinheiro reservado, contatos e lugar seguro'], c: 3 },
       { q: 'Construir rede de apoio significa:', o: ['Ter pessoas e serviços de confiança para pedir ajuda', 'Isolar-se de todos', 'Resolver tudo sozinho', 'Evitar qualquer vínculo'], c: 0 },
-      { q: 'No recomeço depois de uma ruptura, é natural sentir:', o: ['Vergonha, medo e dúvida, que passam com o tempo', 'Apenas alegria imediata', 'Nada, tudo é fácil', 'Raiva permanente'], c: 0 },
-      { q: 'O cuidado consigo depois da ruptura inclui:', o: ['Rotina de sono, alimentação, apoio e tempo para sentir', 'Decisões grandes imediatas', 'Evitar todas as pessoas', 'Trabalhar sem descanso'], c: 0 },
-      { q: 'Para proteger crianças em conflitos familiares, é importante:', o: ['Não usá-las como mensageiras e garantir rotina e afeto', 'Usá-las para levar recados', 'Esconder tudo sem explicar', 'Culpar um dos pais'], c: 0 },
+      { q: 'No recomeço depois de uma ruptura, é natural sentir:', o: ['Apenas alegria imediata', 'Vergonha, medo e dúvida, que passam com o tempo', 'Nada, tudo é fácil', 'Raiva permanente'], c: 1 },
+      { q: 'O cuidado consigo depois da ruptura inclui:', o: ['Decisões grandes imediatas', 'Evitar todas as pessoas', 'Rotina de sono, alimentação, apoio e tempo para sentir', 'Trabalhar sem descanso'], c: 2 },
+      { q: 'Para proteger crianças em conflitos familiares, é importante:', o: ['Usá-las para levar recados', 'Esconder tudo sem explicar', 'Culpar um dos pais', 'Não usá-las como mensageiras e garantir rotina e afeto'], c: 3 },
     ],
     text: [
       { q: 'Monte um plano de saída segura para uma situação de risco.' },
@@ -72,9 +72,9 @@ export const exams: ModuleExamBank[] = [
   {
     choice: [
       { q: 'A base de todo vínculo saudável é:', o: ['O respeito mútuo', 'O medo de perder o outro', 'A posse', 'A indiferença'], c: 0 },
-      { q: 'Estabelecer limites saudáveis significa:', o: ['Dizer o que aceita e o que não aceita, com clareza', 'Impor vontades sem ouvir', 'Aceitar tudo para agradar', 'Cortar todos os laços'], c: 0 },
-      { q: 'A comunicação honesta no dia a dia inclui:', o: ['Dizer o que sente com respeito e ouvir sem interromper', 'Evitar assuntos difíceis', 'Falar pelas costas', 'Usar ironias'], c: 0 },
-      { q: 'Amizades e comunidade são importantes porque:', o: ['Oferecem apoio, troca e momentos de celebração', 'Substituem toda a família', 'São apenas para diversão', 'Não fazem diferença'], c: 0 },
+      { q: 'Estabelecer limites saudáveis significa:', o: ['Impor vontades sem ouvir', 'Dizer o que aceita e o que não aceita, com clareza', 'Aceitar tudo para agradar', 'Cortar todos os laços'], c: 1 },
+      { q: 'A comunicação honesta no dia a dia inclui:', o: ['Evitar assuntos difíceis', 'Falar pelas costas', 'Dizer o que sente com respeito e ouvir sem interromper', 'Usar ironias'], c: 2 },
+      { q: 'Amizades e comunidade são importantes porque:', o: ['Substituem toda a família', 'São apenas para diversão', 'Não fazem diferença', 'Oferecem apoio, troca e momentos de celebração'], c: 3 },
       { q: 'Escolher bem as companhias é procurar pessoas que:', o: ['Respeitam, inspiram e crescem junto', 'Critican constantemente', 'Drenam sua energia', 'Te puxam para trás'], c: 0 },
     ],
     text: [
