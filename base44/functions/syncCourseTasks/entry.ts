@@ -35,7 +35,14 @@ export default async function (req: Request): Promise<Response> {
 
     const blueprints = courseTaskBlueprints();
     const existingTaskTitles = new Set<string>();
-    const existingTasks: any[] = await base44.asServiceRole.entities.Task.list('-created_date', 1000).catch(() => []);
+    // Busca por curso (não uma lista global): quando o banco tem muitas
+    // tarefas (upload + quiz), o limite da lista global omitiria títulos
+    // antigos e a sincronização duplicaria trabalhos já existentes.
+    const existingTasks: any[] = [];
+    for (const course of [...new Set(blueprints.map((blueprint) => blueprint.course))]) {
+      const page = await base44.asServiceRole.entities.Task.filter({ course }, '-created_date', 1000).catch(() => []);
+      existingTasks.push(...page);
+    }
 
     const byCourse = new Map<string, any[]>();
     for (const task of existingTasks) {
