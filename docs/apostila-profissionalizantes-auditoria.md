@@ -75,8 +75,8 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   normalizado — **50/50 aulas** registradas. A expansão foi feita aula a aula
   com o script `scripts/splice_psicanalise.py` (complementos por tópico lidos
   de arquivos de texto) seguido da normalização com `normalize_apostila.py`.
-- Total no registro de prontas: **875 aulas** (750 Profissionalizantes +
-  125 Educacionais; todas com PDF de 1 tópico por página na fonte-base,
+- Total no registro de prontas: **900 aulas** (750 Profissionalizantes +
+  150 Educacionais; todas com PDF de 1 tópico por página na fonte-base,
   verificado pelo teste permanente).
 - Normalização (lote TC mod2–10 + 5 cursos): 1.600 frases descartadas de
   tópicos acima de 390 palavras e 4.158 frases complementares em tópicos
@@ -133,11 +133,11 @@ Profissionalizantes). Registro separado na trava permanente
 - **novos-relacionamentos**: 25/25 aulas normalizadas (mods 1–5) e
   registradas; 18 parágrafos duplicados (templates do normalizador,
   p5/p6 de vários tópicos) reescritos.
-- **falar-em-publico**: em andamento — mods 1–4 expandidos
-  (`build_reduced.py`, com título em maiúsculas na emissão) e
-  normalizados (20/25 aulas); registro na trava ao concluir.
-- Restante: 10 cursos (250 aulas) —
-  os 10 comportamentais reduzidos (falar-em-publico, financas-familia,
+- **falar-em-publico**: 25/25 aulas expandidas
+  (`build_reduced.py`, título em maiúsculas na emissão), normalizadas e
+  registradas; verificação cruzada de unicidade: 0 duplicidades.
+- Restante: 9 cursos (225 aulas) —
+  os 9 comportamentais reduzidos (financas-familia,
   autoestima-autoimagem, gestao-emocional-estresse, habitos-produtividade,
   comunicacao-assertiva, tecnicas-estudo-aprendizagem, sono-qualidade-vida,
   lideranca-equipes, criatividade-solucao-problemas).
