@@ -141,6 +141,7 @@ const READY_EDU_COURSES = [
   'criacao-educacao-filhos',
   'relacionamento-casais',
   'sexualidade-conjugal',
+  'novos-relacionamentos',
 ];
 
 describe('apostila pronta — educacionais normalizados', () => {
