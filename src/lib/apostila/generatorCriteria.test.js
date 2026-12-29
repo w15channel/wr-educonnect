@@ -147,6 +147,7 @@ const READY_EDU_COURSES = [
   'autoestima-autoimagem',
   'gestao-emocional-estresse',
   'habitos-produtividade',
+  'comunicacao-assertiva',
 ];
 
 describe('apostila pronta — educacionais normalizados', () => {
