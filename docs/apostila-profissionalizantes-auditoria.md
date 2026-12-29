@@ -75,8 +75,8 @@ parágrafos). Ao concluir cada curso/módulo, acrescentar os IDs ao registro.
   normalizado — **50/50 aulas** registradas. A expansão foi feita aula a aula
   com o script `scripts/splice_psicanalise.py` (complementos por tópico lidos
   de arquivos de texto) seguido da normalização com `normalize_apostila.py`.
-- Total no registro de prontas: **825 aulas** (750 Profissionalizantes +
-  75 Educacionais; todas com PDF de 1 tópico por página na fonte-base,
+- Total no registro de prontas: **850 aulas** (750 Profissionalizantes +
+  100 Educacionais; todas com PDF de 1 tópico por página na fonte-base,
   verificado pelo teste permanente).
 - Normalização (lote TC mod2–10 + 5 cursos): 1.600 frases descartadas de
   tópicos acima de 390 palavras e 4.158 frases complementares em tópicos
@@ -127,8 +127,11 @@ Profissionalizantes). Registro separado na trava permanente
   registradas; 18 parágrafos-finais duplicados entre aulas reescritos.
 - **relacionamento-casais**: 25/25 aulas normalizadas (mods 1–5) e
   registradas; 12 parágrafos-finais duplicados entre aulas reescritos.
-- Restante: 12 cursos (300 aulas) —
-  sexualidade-conjugal, novos-relacionamentos e os
+- **sexualidade-conjugal**: 25/25 aulas normalizadas (mods 1–5) e
+  registradas; 22 parágrafos-finais duplicados reescritos (internos e
+  contra relacionamento-casais).
+- Restante: 11 cursos (275 aulas) —
+  novos-relacionamentos e os
   10 comportamentais reduzidos (falar-em-publico, financas-familia,
   autoestima-autoimagem, gestao-emocional-estresse, habitos-produtividade,
   comunicacao-assertiva, tecnicas-estudo-aprendizagem, sono-qualidade-vida,
