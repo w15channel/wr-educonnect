@@ -39,6 +39,9 @@ export default function SalaDebates() {
 
   const { course: routeCourse } = useCourseFilteredEmails();
   const userCourse = routeCourse || session?.course || 'tcc';
+  const topicGroups = debateTopicGroupsForCourse(userCourse);
+  const topicOptions = topicGroups.flatMap((group) => group.topics);
+  const effectiveTopic = topicOptions.includes(topic) ? topic : (topicOptions[0] || FREE_TOPIC);
 
   const { data: posts = [] } = useQuery({
     queryKey: ['debate-posts', userCourse],

@@ -8,7 +8,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. CONHECER O OUTRO EM SUA UNICIDADE
 
-Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1. Estuda-se como a prática de ver o outro em sua singularidade reorganiza vínculos desgastados. O amor é, assim, um ato de conhecimento existencial: descobre no outro o que a utilidade não vê. Note que a unicidade não é uma crença romântica a decretar: é uma experiência a verificar na relação.
+Estuda-se como a prática de ver o outro em sua singularidade reorganiza vínculos desgastados. O amor é, assim, um ato de conhecimento existencial: descobre no outro o que a utilidade não vê. Note que a unicidade não é uma crença romântica a decretar: é uma experiência a verificar na relação. Nesse registro, cada detalhe do outro ganha peso e nome próprios.
 
 A resposta desenha o trabalho seguinte sobre o vínculo. O encontro preserva os dois polos: é exatamente porque o outro permanece outro que o encontro realiza sentido. A solidão contemporânea pode ser lida, em grande parte, como a escassez dessa experiência: multidões conectadas e ninguém encontrado. A clínica distingue encontros de contatos: o contato troca informações e serviços; o encontro troca reconhecimento.
 
@@ -269,7 +269,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. CONFLITOS QUE ESCONDEM DIVERGÊNCIAS DE SENTIDO
 
-Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1. Práticas de negociação existencial — acordos que respeitam sentidos dos dois lados — encerram o percurso. Resolver o fato sem tocar a divergência produz tréguas que a próxima disputa desfaz. A clínica de conflitos começa sempre pela pergunta: de que valor cada lado está defendendo, sem saber nomeá-lo?
+Práticas de negociação existencial — acordos que respeitam sentidos dos dois lados — encerram o percurso. Resolver o fato sem tocar a divergência produz tréguas que a próxima disputa desfaz. A clínica de conflitos começa sempre pela pergunta: de que valor cada lado está defendendo, sem saber nomeá-lo? Essa pergunta inaugural costuma reorganizar a conversa inteira já nos primeiros minutos de conversa.
 
 Note que nomear a divergência de sentido não dissolve o conflito: coloca-o no plano onde ele pode ser trabalhado. As duas respostas redesenham o conflito inteiro. A mediação logoterápica nomeia primeiro, negocia depois — ordem que este curso inteiro sustenta. Saltar a primeira etapa por pressa de resolver é o erro que produz as tréguas frágeis. A questão logoterápica é sempre: este limite
 

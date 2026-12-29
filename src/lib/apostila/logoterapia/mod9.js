@@ -182,7 +182,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. O QUE SE SABE, COM QUE QUALIDADE
 
-Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1. A aula revisa a produção empírica — o que se sabe, com que qualidade —, os mecanismos propostos e as limitações atuais. Praticar com evidências é usar o que funciona, comunicar honestamente o que se sabe e o que ainda se pesquisa. As evidências de eficácia da logoterapia incluem estudos sobre depressão.
+A aula revisa a produção empírica — o que se sabe, com que qualidade —, os mecanismos propostos e as limitações atuais. Praticar com evidências é usar o que funciona, comunicar honestamente o que se sabe e o que ainda se pesquisa. As evidências de eficácia da logoterapia incluem estudos sobre depressão. Cada achado pede leitura atenta de contexto, amostra e limites.
 
 ansiedade, luto, doenças crônicas e populações especiais. A revisão honesta distingue os dois estratos — e o aluno deve aprender a fazê-lo antes de citar qualquer número. Nomear essas causas é parte da leitura crítica, que o último módulo deste curso desenvolve. No luto, há produção consistente sobre intervenções de elaboração e reconstrução de sentido, com desfechos favoráveis em medidas de adaptação.
 

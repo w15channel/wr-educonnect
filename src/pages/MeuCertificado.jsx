@@ -37,6 +37,7 @@ function recordToCert(r) {
     studentEmail:      r.student_email || '',
     studentAccessCode: r.student_access_code || '',
     courseName:        r.course_name || '',
+    course:            r.course_slug || '',
     gratificationText: r.gratification_text || 'É com imensa satisfação que certificamos que',
     bodyText:          r.description || 'concluiu com êxito o curso de formação profissional, cumprindo todos os requisitos pedagógicos, avaliações e carga horária estabelecidos pela instituição.',
     totalHours:        r.total_hours || 120,
