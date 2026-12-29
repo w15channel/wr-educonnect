@@ -144,6 +144,7 @@ const READY_EDU_COURSES = [
   'novos-relacionamentos',
   'falar-em-publico',
   'financas-familia',
+  'autoestima-autoimagem',
 ];
 
 describe('apostila pronta — educacionais normalizados', () => {
