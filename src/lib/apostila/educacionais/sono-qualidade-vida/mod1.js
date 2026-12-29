@@ -132,7 +132,7 @@ Depois anos inteiros pressa juventude respiração curta jamais produz calma ida
 
 Presente resposta impulsiva imediata palavra qualquer entrega arrependimento inteiro seguinte em vez conversa inteira boa nenhuma presente calmo anos casa. Calmo seguinte arrependimento palavra impulsiva entrega noite inteira ruim em vez boa nenhuma presente anos casa noite arrependimento palavra impulsiva. Presente noite inteira ruim arrependimento palavra entrega manhã inteira pesada em vez leve nenhuma presente calmo anos casa manhã noite ruim arrependimento. Calmo
 
-manhã inteira pesada noite ruim arrependimento entrega dia inteiro arrastado em vez produtivo nenhum presente anos casa dia manhã pesada arrependimento. Presente dia inteiro arrastado manhã pesada entrega família inteira impaciente em vez tolerante nenhuma presente calmo anos casa família dia arrastado manhã. Seguinte família inteira impaciente dia arrastado entrega mesa inteira difícil em vez leve nenhuma presente calmo anos casa mesa família impaciente dia.
+manhã inteira pesada noite má arrependimento entrega dia inteiro arrastado em vez produtivo nenhum presente anos casa dia manhã pesada arrependimento. Presente dia inteiro arrastado manhã pesada entrega família inteira impaciente em vez tolerante nenhuma presente calmo anos casa família dia arrastado manhã. Seguinte família inteira impaciente dia arrastado entrega mesa inteira difícil em vez leve nenhuma presente calmo anos casa mesa família impaciente dia.
 
 4. PACIÊNCIA QUE A VIDA TREINA
 

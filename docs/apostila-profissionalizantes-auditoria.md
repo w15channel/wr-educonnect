@@ -154,7 +154,10 @@ Profissionalizantes). Registro separado na trava permanente
 - **tecnicas-estudo-aprendizagem**: 25/25 aulas expandidas
   (`build_reduced.py`), normalizadas e registradas; verificação cruzada
   de unicidade: 0 duplicidades.
-- Restante: 3 cursos (75 aulas) —
-  os 3 comportamentais reduzidos restantes
-  (sono-qualidade-vida, lideranca-equipes,
-  criatividade-solucao-problemas).
+- **sono-qualidade-vida**: 25/25 aulas expandidas
+  (`build_reduced.py`), normalizadas e registradas; verificação cruzada
+  de unicidade: 0 duplicidades (1 par duplicado interno do mod1
+  reescrito com troca de palavra).
+- Restante: 2 cursos (50 aulas) —
+  os 2 comportamentais reduzidos restantes
+  (lideranca-equipes, criatividade-solucao-problemas).
