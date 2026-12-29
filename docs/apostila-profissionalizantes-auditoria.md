@@ -151,9 +151,10 @@ Profissionalizantes). Registro separado na trava permanente
 - **comunicacao-assertiva**: 25/25 aulas expandidas
   (`build_reduced.py`), normalizadas e registradas; verificação cruzada
   de unicidade: 0 duplicidades.
-- **tecnicas-estudo-aprendizagem**: em andamento — mods 1–4 expandidos e
-  normalizados (20/25 aulas).
-- Restante: 4 cursos (100 aulas) —
-  os 4 comportamentais reduzidos restantes
-  (tecnicas-estudo-aprendizagem, sono-qualidade-vida,
-  lideranca-equipes, criatividade-solucao-problemas).
+- **tecnicas-estudo-aprendizagem**: 25/25 aulas expandidas
+  (`build_reduced.py`), normalizadas e registradas; verificação cruzada
+  de unicidade: 0 duplicidades.
+- Restante: 3 cursos (75 aulas) —
+  os 3 comportamentais reduzidos restantes
+  (sono-qualidade-vida, lideranca-equipes,
+  criatividade-solucao-problemas).
