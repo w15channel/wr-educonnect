@@ -136,6 +136,8 @@ Profissionalizantes). Registro separado na trava permanente
 - **falar-em-publico**: 25/25 aulas expandidas
   (`build_reduced.py`, título em maiúsculas na emissão), normalizadas e
   registradas; verificação cruzada de unicidade: 0 duplicidades.
+- **financas-familia**: em andamento — mods 1–2 expandidos e
+  normalizados (10/25 aulas); registro na trava ao concluir o curso.
 - Restante: 9 cursos (225 aulas) —
   os 9 comportamentais reduzidos (financas-familia,
   autoestima-autoimagem, gestao-emocional-estresse, habitos-produtividade,
