@@ -143,6 +143,7 @@ const READY_EDU_COURSES = [
   'sexualidade-conjugal',
   'novos-relacionamentos',
   'falar-em-publico',
+  'financas-familia',
 ];
 
 describe('apostila pronta — educacionais normalizados', () => {
