@@ -112,12 +112,19 @@ motivo próprio do tema, quadrado do QR no canto inferior direito), servida de
 `course_slug` (`src/lib/certificateArt.js` + `CertificateFront`): prioridade
 template explícito do admin > arte do curso > template salvo > arte oficial.
 
-- Geradas: os 6 profissionalizantes antigos + 5 educacionais legados (lote 1)
-  e os 9 profissionalizantes behavioral + falar-em-publico (lote 2) — 20/29.
-- Restantes (9): financas-familia, autoestima-autoimagem,
+- Geradas: os 6 profissionalizantes antigos + 5 educacionais legados (lote 1),
+  os 9 profissionalizantes behavioral + falar-em-publico (lote 2) e os 9
+  educacionais restantes (lote 3: financas-familia, autoestima-autoimagem,
   gestao-emocional-estresse, habitos-produtividade, comunicacao-assertiva,
   tecnicas-estudo-aprendizagem, sono-qualidade-vida, lideranca-equipes e
-  criatividade-solucao-problemas — entram no mapa ao serem geradas
-  (limite de 10 gerações de imagem por turno de trabalho).
+  criatividade-solucao-problemas) — **29/29 cursos com arte exclusiva**
+ zen (TCC mantém a oficial). Motivos do lote 3: balança, flor de lótus, onda
+  circular, muda com duas folhas, pena de escrever, rosto em perfil, árvore da
+  vida, rosa dos ventos e borboleta.
 - TCC mantém a arte oficial vigente, coerente com sua prontidão exceto o
   gabarito assinalado acima.
+- Preenchimento do PDF da apostila conferido nos 6.750 tópicos (30 cursos): o
+  exportador passou a ampliar a fonte (10,8→13,5pt, respiro de entrelinha até
+  1,58) para completar a página — mínimo de 90% de preenchimento garantido pelo
+  guard `generatorCriteria.test.js`. Relatório completo em
+  `docs/preenchimento-pdf.md`.

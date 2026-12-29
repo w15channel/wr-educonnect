@@ -485,13 +485,45 @@ function measureTopicBodyHeight(pdf, topic, contentWidth, bodyFontSize, lineRati
 }
 
 /**
- * Encontra o maior tamanho de fonte (e, em último caso, a menor entrelinha)
- * que faz o tópico inteiro caber na área útil de uma única página, garantindo
- * que ele termine antes da quebra de página.
+ * Encontra o tamanho de fonte que faz o tópico preencher a área útil de uma
+ * única página sem sobrar espaço: sobe a fonte a partir da base até o limite
+ * que ainda cabe (página completa, sem reduzir o tamanho-base); se nem a
+ * base couber, desce até o mínimo (e, em último caso, reduz a entrelinha).
  */
 function fitTopicToPage(pdf, topic, layout) {
   const capacity = layout.contentBottom - layout.contentTop;
   const bodyCapacity = capacity - getTopicHeadingBlockHeight(pdf, topic, layout.contentWidth);
+
+  let fittedUp = null;
+  let fittedBodyUp = null;
+  for (let fontSize = PDF_BODY_FONT_SIZE; fontSize <= PDF_BODY_MAX_FONT_SIZE + 0.001; fontSize += PDF_BODY_FONT_STEP) {
+    const roundedSize = Math.round(fontSize * 10) / 10;
+    const bodyHeight = measureTopicBodyHeight(pdf, topic, layout.contentWidth, roundedSize, PDF_BODY_LINE_RATIO);
+    if (bodyHeight <= bodyCapacity) {
+      fittedUp = roundedSize;
+      fittedBodyUp = bodyHeight;
+    } else {
+      break;
+    }
+  }
+  if (fittedUp !== null) {
+    if (fittedBodyUp / bodyCapacity >= PDF_MIN_FILL_RATIO) {
+      return { fontSize: fittedUp, lineRatio: PDF_BODY_LINE_RATIO, fits: true };
+    }
+    // O próximo salto de fonte estoura a página, mas a sobra passa de 10%:
+    // aumenta um pouco a entrelinha no mesmo tamanho — respiro extra discreto
+    // que completa a página sem trocar o tamanho da letra.
+    let fittedRatio = PDF_BODY_LINE_RATIO;
+    for (let ratio = PDF_BODY_LINE_RATIO + 0.03; ratio <= PDF_BODY_MAX_LINE_RATIO + 0.001; ratio += 0.03) {
+      const roundedRatio = Math.round(ratio * 100) / 100;
+      if (measureTopicBodyHeight(pdf, topic, layout.contentWidth, fittedUp, roundedRatio) <= bodyCapacity) {
+        fittedRatio = roundedRatio;
+      } else {
+        break;
+      }
+    }
+    return { fontSize: fittedUp, lineRatio: fittedRatio, fits: true };
+  }
 
   for (let fontSize = PDF_BODY_FONT_SIZE; fontSize >= PDF_BODY_MIN_FONT_SIZE - 0.001; fontSize -= PDF_BODY_FONT_STEP) {
     const roundedSize = Math.round(fontSize * 10) / 10;
