@@ -13,6 +13,7 @@ import ParticipationCelebration from '@/components/shared/ParticipationCelebrati
 import VoiceDictationButton from '@/components/shared/VoiceDictationButton';
 import { resolveAvatarEmoji } from '@/lib/avatarUtils';
 import { pickAutoCorrectionResponse } from '@/lib/autoCorrectionResponses';
+import { debateTopicGroupsForCourse } from '@/lib/apostila/debateTopics';
 
 import { DEBATE_TOPIC_GROUPS, FREE_TOPIC, topicModuleNumber } from '@/lib/apostila/debateTopics';
 

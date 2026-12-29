@@ -54,6 +54,9 @@ export default async function (req: Request): Promise<Response> {
 
     const report: any[] = [];
     let createdTotal = 0;
+    // As tarefas são reunidas e gravadas em lote: criar uma a uma estoura o
+    // limite de gravações do app quando faltam muitas tarefas de uma vez.
+    const pending: { blueprint: CourseTaskBlueprint; line: any }[] = [];
 
     for (const blueprint of blueprints) {
       const course = blueprint.course;
@@ -77,19 +80,26 @@ export default async function (req: Request): Promise<Response> {
         continue;
       }
 
-      await base44.asServiceRole.entities.Task.create({
+      existingTaskTitles.add(titleKey);
+      pending.push({ blueprint, line });
+    }
+
+    const CHUNK = 100;
+    for (let index = 0; index < pending.length; index += CHUNK) {
+      const chunk = pending.slice(index, index + CHUNK);
+      await base44.asServiceRole.entities.Task.bulkCreate(chunk.map(({ blueprint }) => ({
         title: blueprint.title,
         description: blueprint.description,
         type: blueprint.type,
         course: blueprint.course,
         module_number: blueprint.module_number,
         max_grade: blueprint.max_grade,
-        is_hidden: false,
-      });
-      existingTaskTitles.add(titleKey);
-      line.created += 1;
-      if (!line.filledModules.includes(blueprint.module_number)) line.filledModules.push(blueprint.module_number);
-      createdTotal += 1;
+      })));
+      for (const { blueprint, line } of chunk) {
+        line.created += 1;
+        if (!line.filledModules.includes(blueprint.module_number)) line.filledModules.push(blueprint.module_number);
+        createdTotal += 1;
+      }
     }
 
     for (const line of report) {
