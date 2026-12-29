@@ -85,3 +85,36 @@ e o que depende de decisão/conteúdo novo.
    formato do TCC.
 5. **Gabarito do TCC (decisão):** se quiserem o padrão-ouro também no modelo,
    rebalancear as 50 objetivas do TCC (hoje 72% na alternativa 1).
+
+## 6. Prontidão comercial (verificado em 2026-12-29)
+
+Critérios essenciais auditados curso a curso (30 cursos): portal completo
+(título, qualificação, descrição, ícone, tema, vídeo e introVideo); apostila
+completa no contrato (50/25 aulas); tarefas completas (contagem por desenho,
+enunciados íntegros; ≥500 caracteres nos cursos novos); provas íntegras
+(módulos × 5 objetivas com 4 alternativas + 5 discursivas, sem questões
+duplicadas, gabarito não monótono ≤60% numa posição).
+
+- **29 cursos atendem a todos os critérios essenciais** (todos exceto o TCC).
+- **TCC:** atende tudo exceto o próprio gabarito (72% das objetivas na
+  alternativa 1) — não alterado, aguardando decisão.
+- Na auditoria, 3 artefatos de cabeçalho colados no corpo de aulas de
+  Logoterapia (mods 6 e 9) foram removidos.
+- Diferenciais que **não** bloqueiam a prontidão essencial: vídeos por aula
+  (presentes só em TCC e Psicanálise) e `introAudio` (só TCC).
+
+### Certificados com arte exclusiva por curso
+
+Para os cursos aprovados nos critérios essenciais, foi criada arte de frente
+exclusiva por curso (moldura institucional azul-marinho/dourada, centro limpo,
+motivo próprio do tema, quadrado do QR no canto inferior direito), servida de
+`public/certificates/<curso>.jpg` e selecionada automaticamente por
+`course_slug` (`src/lib/certificateArt.js` + `CertificateFront`): prioridade
+template explícito do admin > arte do curso > template salvo > arte oficial.
+
+- Geradas neste lote: psicanalise, sexologia, aconselhamento-familiar,
+  cuidados-idosos, consultoria-teologica e os 5 educacionais legados (10/29).
+- Restantes (19): cursos behavioral novos — entram no mapa ao serem geradas
+  (limite de 10 gerações de imagem por turno de trabalho).
+- TCC mantém a arte oficial vigente, coerente com sua prontidão exceto o
+  gabarito assinalado acima.

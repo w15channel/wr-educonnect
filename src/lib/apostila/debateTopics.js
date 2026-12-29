@@ -1,3 +1,4 @@
+import { COURSE_CURRICULA } from '@/components/courses/courseWorkbookChapters';
 import { MOD1 } from '@/lib/apostila/mod1';
 import { MOD2 } from '@/lib/apostila/mod2';
 import { MOD3 } from '@/lib/apostila/mod3';
@@ -29,3 +30,25 @@ export const topicModuleNumber = (topic = '') => {
   const match = String(topic).match(/^(\d+)\./);
   return match ? Number(match[1]) : null;
 };
+
+/**
+ * Grupos de temas por curso, no mesmo padrão do TCC: cada módulo vira um
+ * grupo e cada aula um tema numerado. Sem curso (ou 'tcc'), retorna os
+ * grupos do TCC; curso sem currículo mapeado retorna lista vazia — a UI
+ * mantém apenas o tema livre, nunca temas de outro curso.
+ */
+export function debateTopicGroupsForCourse(courseId) {
+  const key = String(courseId || '').trim().toLowerCase();
+  if (!key || key === 'tcc') return DEBATE_TOPIC_GROUPS;
+  const curriculum = COURSE_CURRICULA[key];
+  if (!curriculum) return [];
+  return curriculum.map(([subtitle, lessons], moduleIndex) => ({
+    moduleNumber: moduleIndex + 1,
+    label: `Módulo ${moduleIndex + 1} — ${subtitle}`,
+    topics: (lessons || []).map(([title], lessonIndex) => `${moduleIndex + 1}.${lessonIndex + 1} ${title}`),
+  }));
+}
+
+export function debateTopicsForCourse(courseId) {
+  return [...debateTopicGroupsForCourse(courseId).flatMap((group) => group.topics), FREE_TOPIC];
+}

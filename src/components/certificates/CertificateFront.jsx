@@ -106,16 +106,19 @@ function DraggableElement({ id, x, y, onMove, editMode, children, anchor = 'cent
 export default function CertificateFront({ cert, certRef, editMode = false, positions, onPositionsChange, backgroundUrl }) {
   const verifUrl = makeVerifUrl(cert.verificationCode);
 
-  // Load saved AI template background if no explicit backgroundUrl is provided
-  const [resolvedBg, setResolvedBg] = useState(backgroundUrl || CERT_BG_HQ);
+  // Background priority: explicit backgroundUrl > course-exclusive art >
+  // saved AI template > official background.
+  const courseArt = certificateArtForCourse(cert?.course);
+  const [resolvedBg, setResolvedBg] = useState(backgroundUrl || courseArt || CERT_BG_HQ);
   useEffect(() => {
     if (backgroundUrl) { setResolvedBg(backgroundUrl); return; }
+    if (courseArt) { setResolvedBg(courseArt); return; }
     let active = true;
     getDefaultCertificateTemplate()
       .then((tpl) => { if (active && tpl?.image_url) setResolvedBg(tpl.image_url); })
       .catch(() => {});
     return () => { active = false; };
-  }, [backgroundUrl]);
+  }, [backgroundUrl, courseArt]);
 
   const handleMove = useCallback((id, nx, ny) => {
     const next = { ...positions, [id]: { x: nx, y: ny } };

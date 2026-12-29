@@ -208,6 +208,7 @@ function createEmptyCert(courseName = '') {
     studentEmail: '',
     studentAccessCode: '',
     courseName,
+    course: '',
     gratificationText: 'É com imensa satisfação que certificamos que',
     bodyText: 'concluiu com êxito o curso de formação profissional, cumprindo todos os requisitos pedagógicos, avaliações e carga horária estabelecidos pela instituição.',
     totalHours: 120,

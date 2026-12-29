@@ -1,0 +1,22 @@
+// Arte exclusiva de certificado por curso (frente), no padrão visual do
+// certificado oficial do TCC: moldura institucional azul-marinho/dourada,
+// centro limpo para o texto e quadrado vazio no canto inferior direito (QR).
+// Curso sem arte própria aqui usa o template salvo ou a arte oficial —
+// nunca a arte de outro curso. Novas artes entram neste mapa ao serem geradas.
+const CERTIFICATE_ART = {
+  'psicanalise': '/certificates/psicanalise.jpg',
+  'sexologia': '/certificates/sexologia.jpg',
+  'aconselhamento-familiar': '/certificates/aconselhamento-familiar.jpg',
+  'cuidados-idosos': '/certificates/cuidados-idosos.jpg',
+  'consultoria-teologica': '/certificates/consultoria-teologica.jpg',
+  'preparatorio-noivos-namorados': '/certificates/preparatorio-noivos-namorados.jpg',
+  'criacao-educacao-filhos': '/certificates/criacao-educacao-filhos.jpg',
+  'relacionamento-casais': '/certificates/relacionamento-casais.jpg',
+  'sexualidade-conjugal': '/certificates/sexualidade-conjugal.jpg',
+  'novos-relacionamentos': '/certificates/novos-relacionamentos.jpg',
+};
+
+export function certificateArtForCourse(course) {
+  const key = String(course || '').trim().toLowerCase();
+  return CERTIFICATE_ART[key];
+}
