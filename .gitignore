@@ -41,3 +41,4 @@ release-assets/
 
 # Intermediários dos vídeos do lobby (imagens e narrações brutas)
 public/videos/src/
+__pycache__/
