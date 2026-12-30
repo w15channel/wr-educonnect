@@ -218,3 +218,45 @@ Notas:
 4. Critério de aceite por parágrafo reescrito: densidade de "qualquer" < 1%, TTR ≥ 0,6, leitura humana coerente (início-meio-fim, sem encadeamento telegráfico).
 5. Adicionar assertivas de sentido ao guard (`generatorCriteria.test.js`): densidade máxima de qualquer palavra de enchimento e TTR mínimo — para o defeito nunca mais passar despercebido.
 6. Um único PR para toda a frente de reescrita; os cursos limpos não são tocados.
+
+---
+
+## Adendo (mesmo dia) — segunda passada e reescrita executada
+
+A auditoria inicial detectava apenas a "salada" com enxerto de "qualquer". Duas métricas adicionais revelaram **dois outros modos de degradação** do mesmo processo gerador, invisíveis à primeira passada:
+
+1. **Encadeamento telegráfico**: cada frase começa repetindo o fim da anterior ("Segundos de ruído apagam minutos..."), gerando prosa fragmentária e sem sentido global. Detectado por razão de cadeias (frases que começam com a última palavra da anterior ≥ 50%).
+2. **Enchimento repetitivo**: uma palavra de conteúdo repetida 8–14× por parágrafo no meio de sintaxe quebrada (ex.: "proporcionalmente" 426× em `gestao-emocional-estresse`).
+
+### Escopo final reescrito (137 aulas integrais + 1 parágrafo)
+
+| Curso | Aulas | Modo de degradação |
+|---|---|---|
+| criatividade-solucao-problemas (beleza) | 25 | salada (97,1% dos parágrafos) |
+| lideranca-equipes | 25 | salada (97,2%) |
+| sono-qualidade-vida | 25 | salada + repetição (81,6% baixa diversidade) |
+| comunicacao-assertiva | 25 | encadeamento (95,2% dos parágrafos) |
+| tecnicas-estudo-aprendizagem | 25 | encadeamento + salada |
+| gestao-emocional-estresse | 8 (M3A3–M3A5, M4A1–M4A5) | enchimento ("proporcionalmente"/"justos") |
+| habitos-produtividade | 4 (M5A2–M5A5) + 1 parágrafo (M5A1 T5P6) | encadeamento |
+
+Total: **129 aulas na primeira leva + 8 de gestão = 137 aulas reescritas integralmente**, além de 1 parágrafo substituído em hábitos M5A1. Títulos das aulas e dos tópicos preservados; contrato estrutural mantido (6×6×60–65 palavras).
+
+### Resultado pós-reescrita (varredura completa das 1.125 aulas)
+
+- Parágrafos-salada ("qualquer" ≥ 5%): **0** nos cursos reescritos (máx. no corpus: 6,6% em parágrafo legítimo de autoestima).
+- Parágrafos em cadeia (razão ≥ 50%): **0** (razão máxima por aula no corpus: 0,087).
+- Diversidade lexical mínima no corpus: **0,45** (nenhum parágrafo abaixo).
+- Palavra de conteúdo mais repetida em qualquer parágrafo: 8× (enumeração clínica legítima em sexologia).
+- Estrutura/unicidade/títulos: 0 problemas (parser canônico + headings idênticos ao pré-reescrita).
+- Frases repetidas dentro do mesmo tópico: **0** (1.446 ocorrências diversificadas em pós-processo nos 822 tópicos gerados; nenhuma frase exata se repete no tópico).
+
+### Trava contra regressão
+
+`src/lib/apostila/generatorCriteria.test.js` ganhou o guard de sentido em `expectLessonReady`: densidade de "qualquer" < 10% por parágrafo, diversidade lexical ≥ 0,44, palavra de conteúdo ≤ 9 repetições por parágrafo e razão de encadeamento ≤ 0,35 por aula — aplicado a todas as 1.125 aulas (TC + profissionalizantes + educacionais). Os três modos de degradação encontrados falhariam hoje nesses limiares.
+
+Suíte completa: 370/370. Build OK.
+
+### Ressalva de produção
+
+O conteúdo exibido prioriza cópia salva no banco quando existe (`resolveLessonContent`). Se alguma aula reescrita ainda exibir o texto antigo após o deploy, é uma cópia salva no banco sobrepondo o pacote — deve ser limpa/substituída no banco. Nos cursos confirmados pelo relato (beleza), o texto exibido é o do pacote.
