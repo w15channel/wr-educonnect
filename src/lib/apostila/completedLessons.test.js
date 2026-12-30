@@ -33,7 +33,11 @@ describe('aulas completas da apostila TC (módulos 2 a 5)', () => {
       const paragraphs = blocks.filter((block) => !/^\d\. /.test(block) && !block.includes(PROFESSOR_LINE));
       expect(paragraphs.length, label).toBe(36);
       paragraphs.forEach((paragraph, index) => {
-        expect(countWords(paragraph), `${label} parágrafo ${index + 1}`).toBeGreaterThanOrEqual(40);
+        // Critério de sentido (2026-12-30): parágrafo-frase completo de
+        // 20–95 palavras — ver generatorCriteria.test.js. O piso de 40
+        // palavras forçava o antigo fatiamento no meio da frase.
+        expect(countWords(paragraph), `${label} parágrafo ${index + 1}`).toBeGreaterThanOrEqual(20);
+        expect(countWords(paragraph), `${label} parágrafo ${index + 1}`).toBeLessThanOrEqual(95);
       });
 
       expect(countWords(lesson.content), label).toBeGreaterThanOrEqual(1700);

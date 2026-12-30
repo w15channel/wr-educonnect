@@ -195,3 +195,41 @@ foi atendido; o sentido pagou o preço.
    (faixa flexível, ex.: 45–80 palavras) em vez de fatiar em 60–65 exatos —
    e acrescentar ao teste permanente uma trava de repetição interna/frases-banco,
    para o problema não voltar nos demais cursos.
+
+## Correção aplicada em 2026-12-30
+
+A pedido do mantenedor, o conteúdo dos três cursos foi adequado mantendo a
+distribuição **1 tópico por página (6 páginas por aula)**, com o sentido
+priorizado sobre a contagem exata de palavras:
+
+- **Limpeza**: removidas as frases-banco parametrizadas (padrões + frases em
+  8+ aulas do curso), fragmentos de preenchimento, frases repetidas dentro
+  da aula e paráfrases redundantes. Só na Família foram ~2.050 frases
+  removidas; o texto específico restante foi preservado.
+- **Reescrita**: TCC Módulo 5 aulas 2–5 reescritas por completo (o molde com
+  67–69% de repetição interna), 24 tópicos autorais novos.
+- **Complementos autorais**: 209 complementos sob medida
+  (`scripts/apostilas_sentido_dados/suplementos.json`) nos tópicos que
+  ficariam curtos para a página cheia — nenhuma frase genérica de banco.
+- **Reagrupamento por frases**: os 900 tópicos foram remontados em
+  6 parágrafos quebrando somente em fins de frase (DP de balanceamento).
+  Resultado: **0 parágrafos começando no meio de frase** (eram 824–1.083
+  por curso), todos terminando em pontuação completa.
+- **Critério permanente atualizado** (`generatorCriteria.test.js`,
+  `expectLessonReadySense`): parágrafos-frase de 20–95 palavras, ≥170
+  palavras/tópico, nenhuma frase-banco, nenhuma frase repetida na aula,
+  cabendo em 1 página na fonte-base e preenchendo ≥85% dela. Os demais
+  cursos seguem no critério legado de 60–65 palavras por parágrafo.
+- **`normalizeTopicParagraphs` ciente de frases**
+  (`src/lib/apostilaStructure.js`): a exportação do PDF não fatia mais
+  palavras no meio da frase nem repete palavras do texto-base para
+  "completar" a contagem; parágrafos-sense são devolvidos intactos e o
+  formato legado de 60–65 palavras continua preservado para o gerador.
+- **Reprodutível**: `python3 scripts/adequar_apostilas_sentido.py --apply`
+  (idempotente; dados em `scripts/apostilas_sentido_dados/`). O antigo
+  `scripts/normalize_apostila.py` fica apenas para os demais cursos.
+
+Validação: suíte completa 381 testes passando, lint limpo nos arquivos
+tocados, build OK. Pendência conhecida: os outros 27 cursos ainda usam o
+critério legado (parágrafos podem cortar no meio da frase na fonte);
+aplicar este mesmo pipeline a eles é o próximo passo natural.

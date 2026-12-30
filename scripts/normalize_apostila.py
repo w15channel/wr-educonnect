@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
 """
+NOTA (2026-12-30): para TCC, Aconselhamento Familiar e Psicanalise, usar
+scripts/adequar_apostilas_sentido.py — o criterio de 60-65 palavras exatas
+deste script fatia paragrafos no meio da frase e dependia de frases-banco
+de preenchimento (ver docs/auditoria-sentido-apostilas-tres-cursos.md).
+Este script permanece apenas para os demais cursos no criterio legado.
+
 Normalizador de apostilas para o criterio do gerador de capitulos
 (src/lib/apostila/apostilaStructure.js):
   cabecalho institucional + 6 topicos (titulo em maiusculas, bloco proprio)

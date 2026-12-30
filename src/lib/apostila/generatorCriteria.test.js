@@ -32,6 +32,18 @@ import { MOD10 } from './mod10';
 // contacao-terapeutica.
 // Os demais cursos em formato reduzido entram quando forem expandidos
 // para o critério completo.
+//
+// Critério de SENTIDO (desde 2026-12-30) para TC, aconselhamento-familiar e
+// psicanalise — ver docs/auditoria-sentido-apostilas-tres-cursos.md: a faixa
+// rígida de 60–65 palavras fatiava parágrafos no meio da frase e exigia
+// frases-banco de preenchimento. Nesses três cursos vale:
+// - 6 tópicos × 6 parágrafos, cada parágrafo começando e terminando em
+//   frase completa (corte somente em fronteira de frase);
+// - 20–95 palavras por parágrafo e ≥170 por tópico (alvo: página cheia);
+// - nenhuma frase-banco (padrões SENSE_BANK_PATTERNS) e nenhuma frase com
+//   7+ palavras repetida dentro da mesma aula;
+// - cada tópico cabe em 1 página na fonte-base e preenche ≥85% da página
+//   após o ajuste de fonte do PDF (1 tópico = 1 página, 6 páginas/aula).
 
 // Espelho das constantes de ApostilaPrintModal.jsx (layout + fitTopicToPage).
 const PAGE_W = 595.28;
@@ -193,6 +205,66 @@ function expectUniqueParagraphs(label, allTopics) {
   expect(new Set(paragraphs).size, `${label}: parágrafos únicos`).toBe(paragraphs.length);
 }
 
+// Critério de sentido (TC + aconselhamento-familiar + psicanalise, 2026-12-30).
+const SENSE_MIN_FILL = 0.85;
+const SENSE_BANK_PATTERNS = [
+  /esse cuidado com .*sustenta uma pratica/,
+  /ao aprofundar .*o aluno amplia seu repertorio/,
+  /nao se esgota na teoria/,
+  /deixa de ser apenas um conteudo da aula/,
+  /esse cuidado constante com/,
+  /(^|[.!?]\s)a pratica deliberada/,
+  /essa pratica deliberada e acompanhada/,
+  /profissionais que dominam esses conceitos/,
+  /profissionais que observam com metodo enxergam/,
+  /a fundamentacao apresentada sustenta decisoes/,
+  /esta aula propoe desenvolver essa competencia/,
+  /sera retomado em casos praticos/,
+];
+const stripAccentsLoose = (value) => String(value)
+  .normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '')
+  .toLowerCase()
+  .replace(/[^a-z0-9\s-]/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim();
+
+function expectLessonReadySense(label, content) {
+  expect(content, label).toContain(PROFESSOR_LINE);
+  expect(content, label).not.toMatch(/<[^>]+>/);
+  const topics = parseLesson(content);
+  expect(topics, label).toHaveLength(6);
+  const seenSentences = new Set();
+  topics.forEach((topic, index) => {
+    expect(topic.paragraphs, `${label} tópico ${index + 1}`).toHaveLength(6);
+    let totalWords = 0;
+    topic.paragraphs.forEach((paragraph) => {
+      const trimmed = paragraph.trim();
+      const words = trimmed.split(/\s+/).filter(Boolean).length;
+      totalWords += words;
+      expect(words, `${label} tópico ${index + 1}: parágrafo com ${words} palavras`).toBeGreaterThanOrEqual(20);
+      expect(words, `${label} tópico ${index + 1}: parágrafo com ${words} palavras`).toBeLessThanOrEqual(95);
+      expect(trimmed, `${label} tópico ${index + 1}: parágrafo deve terminar em frase completa`).toMatch(/[.!?]["”)]?$/);
+      expect(trimmed, `${label} tópico ${index + 1}: parágrafo deve começar uma frase completa`).toMatch(/^[\p{Lu}\d"“(]/u);
+      (trimmed.match(/[^.!?]+[.!?]+["”)]?/g) || []).forEach((sentence) => {
+        const key = stripAccentsLoose(sentence);
+        if (key.split(' ').length >= 7) {
+          expect(seenSentences.has(key), `${label}: frase repetida na aula -> ${sentence.slice(0, 70)}`).toBe(false);
+          seenSentences.add(key);
+        }
+      });
+    });
+    expect(totalWords, `${label} tópico ${index + 1}: ${totalWords} palavras`).toBeGreaterThanOrEqual(170);
+    expect(topicFitsOnePageAtBaseFont(topic, index === 0), `${label} tópico ${index + 1} em 1 página`).toBe(true);
+    expect(fittedTopicFill(topic, index === 0), `${label} tópico ${index + 1} preenche a página (≥85% após ajuste)`).toBeGreaterThanOrEqual(SENSE_MIN_FILL);
+  });
+  const flat = stripAccentsLoose(content);
+  SENSE_BANK_PATTERNS.forEach((pattern) => {
+    expect(flat, `${label}: frase-banco detectada (${pattern})`).not.toMatch(pattern);
+  });
+  return topics;
+}
+
 // Nenhuma aula da TC pendente de reescrita no momento (mod6 concluído).
 export const TC_REWRITE_PENDING = [];
 
@@ -224,18 +296,21 @@ function workbookLessons(courseId) {
 }
 
 describe('apostila pronta — critérios do gerador + PDF 1 tópico/página (TC)', () => {
-  it('todas as 50 aulas da TC estão conformes', () => {
-    const allTopics = READY_TC.flatMap((id) => expectLessonReady(id, tcLessons.get(id)));
+  it('todas as 50 aulas da TC estão conformes (critério de sentido)', () => {
+    const allTopics = READY_TC.flatMap((id) => expectLessonReadySense(id, tcLessons.get(id)));
     expectUniqueParagraphs('TC', allTopics);
   });
 });
+
+const SENSE_COURSES = new Set(['aconselhamento-familiar', 'psicanalise']);
 
 describe('apostila pronta — cursos completos normalizados', () => {
   READY_COURSES.forEach((courseId) => {
     it(`${courseId}: 50 aulas conformes (estrutura + PDF + unicidade)`, () => {
       const lessons = workbookLessons(courseId);
       expect(lessons, courseId).toHaveLength(50);
-      const allTopics = lessons.flatMap((lesson) => expectLessonReady(`${courseId}/${lesson.id}`, lesson.content));
+      const check = SENSE_COURSES.has(courseId) ? expectLessonReadySense : expectLessonReady;
+      const allTopics = lessons.flatMap((lesson) => check(`${courseId}/${lesson.id}`, lesson.content));
       expectUniqueParagraphs(courseId, allTopics);
     });
   });
