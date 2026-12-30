@@ -66,15 +66,15 @@ faz em abrangência emocional, significa construir uma base sólida para as pró
 
 Registro claro sustenta decisões consistentes ao longo do tempo ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a ampliação da vida é o produto da capacidade cultivada. A ampliação se verifica nos sinais: as emoções sentidas inteiras sem a desorganização —; a janela emocional alargada pelos contatos graduados —; e
 
-os tempos difíceis enfrentados com a presença em vez da fuga. Cada sinal corresponde a um gesto funcionando: o contato, a aceitação, a regulação. Note que a tese fecha o arco com a definição inaugural: sentir tudo sem se desorganizar é exatamente a vida ampla que o fecho promete — a capacidade e a vida são o mesmo desenho visto do treino e do destino.
+os tempos difíceis enfrentados com a presença em vez da fuga. Cada sinal corresponde a um gesto funcionando: o contato, a aceitação, a regulação. Note que a tese fecha o arco com a definição inaugural: sentir tudo sem se desorganizar é exatamente a vida ampla que o fecho promete — a capacidade e a vida são o mesmo desenho visto do treino e do
 
-A aula seguinte desenha a postura interna que sustenta a abrangência: a autocompaixão. Para o aluno, a verificação final é a da ampliação: a vida emocional deste caso está mais ampla — com os três gestos declarados e conferidos? Por fim, a vida ampla fecha a aula ligando capacidade a existência: abrangência cultivada amplia a vida — sentir tudo sem se desorganizar é a liberdade
+destino. A aula seguinte desenha a postura interna que sustenta a abrangência: a autocompaixão. Para o aluno, a verificação final é a da ampliação: a vida emocional deste caso está mais ampla — com os três gestos declarados e conferidos? Por fim, a vida ampla fecha a aula ligando capacidade a existência: abrangência cultivada amplia a vida — sentir tudo sem se desorganizar é
 
-afetiva. Dessa forma, Vidas amplas nos tempos difíceis deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Vidas amplas nos tempos no contexto de abrangência emocional, o aluno amplia seu repertório de leitura da realidade clínica e
+a liberdade afetiva. Dessa forma, Vidas amplas nos tempos difíceis deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Vidas amplas nos tempos difíceis, o aluno amplia seu repertório de leitura da realidade clínica e passa
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Vidas amplas nos tempos difíceis também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente. Investir tempo em Vidas amplas nos tempos difíceis ao longo do tempo.
+a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Vidas amplas nos tempos difíceis também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente. Investir tempo em Vidas amplas nos tempos difíceis ao longo do
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Vidas amplas nos tempos difíceis significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
+tempo. sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Vidas amplas nos tempos difíceis significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -95,17 +95,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. A GENTILEZA QUE SE OFERECE A UM AMIGO
 
-Autocompaixão — tratar a si com a gentileza que se oferece a um amigo — reduz sofrimento e sustenta resiliência. A aula apresenta os componentes da autocompaixão, práticas de treino e evidências científicas. Autocompaixão treinada muda a relação consigo — e relações consigo mudam tudo. Autocompaixão — tratar a si com a gentileza que se oferece a um amigo —
+Autocompaixão — tratar a si com a gentileza que se oferece a um amigo — reduz sofrimento e sustenta resiliência. A aula apresenta os componentes da autocompaixão, práticas de treino e evidências científicas. Autocompaixão treinada muda a relação consigo — e relações consigo mudam tudo. A avaliação contínua é a segunda perna: os processos e os resultados medidos nos marcos
 
-reduz sofrimento e sustenta resiliência. Essa é a definição inaugural do texto-base, e a sua imagem comparativa — o amigo como a medida do trato consigo — forma o gesto inteiro da aula em uma frase. O tratar-se com gentileza é a primeira ideia: a voz interna reposicionada do crítico para o aliado — o tom com que a pessoa
+desenhados, com as interpretações proporcionais. Essa é a definição inaugural do texto-base, e a sua imagem comparativa — o amigo como a medida do trato consigo — forma o gesto inteiro da aula em uma frase. O tratar-se com gentileza é a primeira ideia: a voz interna reposicionada do crítico para o aliado — o tom com que a pessoa
 
 se fala no sofrimento tornado o do amigo diante da dor alheia. O reduzir o sofrimento é o segundo produto: a dor que não se soma ao autoataque diminui — o sofrimento primário permanece, o secundário se dissolve. E o sustentar a resiliência é o terceiro produto: a pessoa que se trata com gentileza se recupera dos golpes sem a
 
 vergonha que paralisa. As três ideias são a definição completa. Note que a definição funda a aula: os componentes da autocompaixão, as práticas de treino e as evidências científicas são os três gestos desdobrados — a aula inteira é o desenho da gentileza treinável consigo. Para o aluno, a pergunta inaugural diante do próprio sofrimento é a do amigo: como
 
-eu trataria um amigo nesta dor — e por que o trato comigo é diferente? Por fim, a autocompaixão ensina que a gentileza consigo é treinável: a medida do amigo aplicada a si — a relação interna redesenhada produz resiliência pelo sofrimento reduzido. Dessa forma, A gentileza que se — trabalhado aqui a partir de autocompaixão — deixa de ser
+eu trataria um amigo nesta dor — e por que o trato comigo é diferente? Por fim, a autocompaixão ensina que a gentileza consigo é treinável: a medida do amigo aplicada a si — a relação interna redesenhada produz resiliência pelo sofrimento reduzido. Dessa forma, A gentileza que se oferece a um amigo deixa de ser apenas um conteúdo da
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A gentileza que se oferece a um amigo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar A gentileza que se oferece a um amigo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. COMPONENTES DA AUTOCOMPAIXÃO
 
@@ -402,13 +402,13 @@ Meditações de compaixão são a terceira prática da enumeração, e este tóp
 
 a respiração acompanhando as frases, o corpo participando do gesto —; e a extensão gradual — a boa vontade estendida dos outros difíceis aos neutros e aos queridos, a compaixão treinada na sua escala completa. Cada forma treina o componente da autocompaixão que o momento pede: a frase instala a gentileza; a imagem instala a presença; a extensão instala a humanidade comum.
 
-E os critérios governam o kit: a intensidade lida na janela — a crise aguda pedindo primeiro a respiração, o acolhimento na sequência —; o repertório da pessoa — a prática já treinada escolhida sobre a novidade —; e a segurança do momento — o gesto que cabe no cenário real sem a exposição desnecessária. Cada critério filtra a escolha: a intensidade ordena a sequência.
+E os critérios governam o kit: a intensidade lida na janela — a crise aguda pedindo primeiro a respiração, o acolhimento na sequência —; o repertório da pessoa — a prática já treinada escolhida sobre a novidade —; e a segurança do momento — o gesto que cabe no cenário real sem a exposição desnecessária. Cada critério filtra a escolha: a
 
-o repertório ordena a familiaridade; a segurança ordena a forma. Para o aluno, o desenho declara a meditação e os critérios do caso: a forma nomeada e os três filtros aplicados correspondentes. Por fim, a compaixão ensina que kit se usa por critérios: intensidade, repertório e segurança — a prática certa é a que o momento e a pessoa pedem.
+intensidade ordena a sequência. o repertório ordena a familiaridade; a segurança ordena a forma. Para o aluno, o desenho declara a meditação e os critérios do caso: a forma nomeada e os três filtros aplicados correspondentes. Por fim, a compaixão ensina que kit se usa por critérios: intensidade, repertório e segurança — a prática certa é a que o momento e
 
-Dessa forma, Meditações de compaixão e critérios de uso deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Meditações de compaixão e no contexto de práticas para emoções difíceis, o aluno amplia seu
+a pessoa pedem. Dessa forma, Meditações de compaixão e critérios de uso deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Meditações de compaixão e critérios de uso, o aluno amplia seu repertório
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Meditações de compaixão e critérios de uso sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Meditações de compaixão e critérios de uso sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 5. PREPARAÇÃO É CUIDADO
 

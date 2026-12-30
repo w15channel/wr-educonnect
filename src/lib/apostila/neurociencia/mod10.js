@@ -50,17 +50,17 @@ resultados dentro de estudos de caso também protege o aluno de generalizações
 
 4. CASOS-TIPO E DISCUSSÕES COM MÉTODO
 
-A aula apresenta casos-tipo multidisciplinares e discussões com método, e este tópico desenha o treino coletivo: como as histórias-paradigma formam o profissional. Os casos-tipo percorrem a sua tipologia: o caso do transtorno desenhado — os circuitos e os sistemas lidos na história do quadro acompanhado —; o caso do desenvolvimento nomeado — as janelas e os escultores desenhando a biografia em curso —.
+A aula apresenta casos-tipo multidisciplinares e discussões com método, e este tópico desenha o treino coletivo: como as histórias-paradigma formam o profissional. Os casos-tipo percorrem a sua tipologia: o caso do transtorno desenhado — os circuitos e os sistemas lidos na história do quadro acompanhado —; o caso do desenvolvimento nomeado — as janelas e os escultores desenhando a biografia em
 
-e o caso da decisão instalada — os viéses e as cotações trabalhando sobre a escolha profissional concreta. As discussões completam o desenho: a apresentação do caso no método desenhada — os três tempos nomeados na sequência —; a leitura cruzada correspondente — cada participante defendendo um desenho alternativo em cada tempo —; e a síntese calibrada instalada — o
+curso —. e o caso da decisão instalada — os viéses e as cotações trabalhando sobre a escolha profissional concreta. As discussões completam o desenho: a apresentação do caso no método desenhada — os três tempos nomeados na sequência —; a leitura cruzada correspondente — cada participante defendendo um desenho alternativo em cada tempo —; e a síntese calibrada instalada
 
-método conferindo as decisões contra os princípios do curso. Cada elemento é o treino em sua forma: o paradigma concentra, a discussão cruza, a síntese fixa. Note que os casos-tipo são os módulos inteiros em sua forma narrativa: cada paradigma concentra as decisões que um território do curso treina. A história concreta é onde as peças do campo se encaixam
+— o método conferindo as decisões contra os princípios do curso. Cada elemento é o treino em sua forma: o paradigma concentra, a discussão cruza, a síntese fixa. Note que os casos-tipo são os módulos inteiros em sua forma narrativa: cada paradigma concentra as decisões que um território do curso treina. A história concreta é onde as peças do campo
 
-juntas pela primeira vez. Para o aluno, o desenho declara o treino do caso: os tipos nomeados por território e as discussões correspondentes agendadas com os papéis distribuídos e registrados. Por fim, os casos ensinam que integrar se treina por paradigmas discutidos: apresentar no método, cruzar decisões — a síntese calibrada é o olhar do grupo tornado critério do profissional.
+se encaixam juntas pela primeira vez. Para o aluno, o desenho declara o treino do caso: os tipos nomeados por território e as discussões correspondentes agendadas com os papéis distribuídos e registrados. Por fim, os casos ensinam que integrar se treina por paradigmas discutidos: apresentar no método, cruzar decisões — a síntese calibrada é o olhar do grupo tornado critério
 
-Investir tempo em Casos-tipo e discussões com método significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Casos-tipo e discussões com no contexto de estudos de caso, o aluno amplia seu repertório
+do profissional. Investir tempo em Casos-tipo e discussões com método significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Casos-tipo e discussões com método, o aluno amplia seu repertório de leitura da
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Casos-tipo e discussões com método significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
+realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado dia após dia. Investir tempo em Casos-tipo e discussões com método significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. DECIDIR COM SEGURANÇA CIENTÍFICA
 

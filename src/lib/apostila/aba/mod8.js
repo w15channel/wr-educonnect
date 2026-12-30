@@ -22,17 +22,17 @@ leitura da realidade clínica e passa a reconhecer com mais clareza padrões, ri
 
 2. O MÉTODO APLICADO AO ESTUDO DO COMPORTAMENTO
 
-A aula apresenta o método científico aplicado ao estudo do comportamento, e este tópico desenha a aplicação: como o ciclo geral ganha a forma do campo. A aplicação tem os seus gestos: a hipótese funcional formulada do caso — a pergunta sobre o porquê e a manutenção do comportamento —; o teste desenhado com a intervenção — a manipulação da
+A aula apresenta o método científico aplicado ao estudo do comportamento, e este tópico desenha a aplicação: como o ciclo geral ganha a forma do campo ao longo do tempo. A aplicação tem os seus gestos: a hipótese funcional formulada do caso — a pergunta sobre o porquê e a manutenção do comportamento —; o teste desenhado com a intervenção —
 
-contingência como o experimento —; e a leitura dos dados — o efeito conferido contra a linha de base. Cada gesto é o termo do ciclo com o sotaque do campo: a hipótese é funcional, o teste é a intervenção, o dado é comportamental. Note que a aplicação não é a metáfora do laboratório: é o método real operando na clínica.
+a manipulação da contingência como o experimento —; e a leitura dos dados — o efeito conferido contra a linha de base. Cada gesto é o termo do ciclo com o sotaque do campo: a hipótese é funcional, o teste é a intervenção, o dado é comportamental. Note que a aplicação não é a metáfora do laboratório: é o método real
 
-O caso é o experimento; a intervenção é a manipulação; o marco é a leitura. A ciência do comportamento acontece na sessão, com gente, exatamente como a aula de análise funcional desenhou. Para o aluno, o desenho declara a aplicação do caso: a hipótese nomeada, o teste desenhado e a leitura prevista com os instrumentos correspondentes. Por fim, a aplicação
+operando na clínica. O caso é o experimento; a intervenção é a manipulação; o marco é a leitura. A ciência do comportamento acontece na sessão, com gente, exatamente como a aula de análise funcional desenhou. Para o aluno, o desenho declara a aplicação do caso: a hipótese nomeada, o teste desenhado e a leitura prevista com os instrumentos correspondentes. Por fim,
 
-ensina que o método mora na clínica: a hipótese funcional, o teste-intervenção — o ciclo científico é o ciclo do caso. Dessa forma, O método aplicado ao — trabalhado aqui a partir de o método científico aplicado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
+a aplicação ensina que o método mora na clínica: a hipótese funcional, o teste-intervenção — o ciclo científico é o ciclo do caso. Dessa forma, O método aplicado ao estudo do comportamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia
 
-a condução do trabalho profissional. Ao aprofundar O método aplicado ao estudo do comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em O método aplicado ao estudo do comportamento com método de forma consistente.
+após dia. Ao aprofundar O método aplicado ao estudo do comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em O método aplicado ao estudo do comportamento com método de forma consistente. significa construir uma
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O método aplicado ao estudo do comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
+base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O método aplicado ao estudo do comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 3. REQUISITOS DE RIGOR
 
@@ -238,17 +238,17 @@ análise de dados, sustenta uma prática mais consistente, porque organiza a obs
 
 5. DECISÕES BEM FUNDAMENTADAS CUIDAM MELHOR
 
-Estudo contínuo qualifica a prática profissional de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a qualidade da análise é a qualidade da decisão. A fundamentação se verifica nos sinais: a leitura completa executada nas quatro perguntas —; a decisão tomada sobre a trajetória
+Estudo contínuo qualifica a prática profissional de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a qualidade da análise é a qualidade da decisão. A fundamentação se verifica nos sinais: a leitura completa executada nas quatro perguntas —; a decisão tomada sobre a trajetória interpretada
 
-interpretada —; e o ajuste ou a continuidade justificados com os números invocados. E o cuidado melhor se verifica no produto: as intervenções corrigidas a tempo, os planos mantidos com fundamento, os recursos alocados onde os dados apontam. Note que a tese fecha o arco com a enumeração inaugural: os dados analisados nas tendências, nos níveis e na variabilidade orientam
+—; e o ajuste ou a continuidade justificados com os números invocados. E o cuidado melhor se verifica no produto: as intervenções corrigidas a tempo, os planos mantidos com fundamento, os recursos alocados onde os dados apontam. Note que a tese fecha o arco com a enumeração inaugural: os dados analisados nas tendências, nos níveis e na variabilidade orientam as decisões
 
-as decisões exatamente porque a leitura foi completa — o gráfico interpretado é a decisão fundamentada. A aula seguinte desenha a leitura que protege a análise: a crítica dos estudos. Para o aluno, a verificação final é a da fundamentação: as decisões deste caso nasceram da análise completa — com as quatro leituras e a comunicação declaradas? Por fim, a
+exatamente porque a leitura foi completa — o gráfico interpretado é a decisão fundamentada. A aula seguinte desenha a leitura que protege a análise: a crítica dos estudos. Para o aluno, a verificação final é a da fundamentação: as decisões deste caso nasceram da análise completa — com as quatro leituras e a comunicação declaradas? Por fim, a análise fecha
 
-análise fecha a aula ligando leitura a cuidado: analisar bem é decidir bem — a decisão fundamentada é o cuidado melhor em forma de gesto. Esse cuidado com Decisões bem fundamentadas cuidam melhor sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
+a aula ligando leitura a cuidado: analisar bem é decidir bem — a decisão fundamentada é o cuidado melhor em forma de gesto. Esse cuidado com Decisões bem fundamentadas cuidam melhor sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo. o planejamento
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Decisões bem fundamentadas cuidam melhor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Decisões bem fundamentadas cuidam dentro de análise de dados também protege
+e a condução do trabalho profissional. Ao aprofundar Decisões bem fundamentadas cuidam melhor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Decisões bem fundamentadas cuidam melhor também protege o aluno de generalizações apressadas,
 
-o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Decisões bem fundamentadas cuidam melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
+pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas dia após dia. Investir tempo em Decisões bem fundamentadas cuidam melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 

@@ -324,3 +324,76 @@ confirmados por leitura de amostras nos cursos ainda não reescritos:
 - **TCC intocado** por decisão anterior: sem defeitos de sentido nas métricas
   e nas amostras; sua repetição de fechos é pré-existente e anterior a esta
   auditoria.
+
+---
+
+## Terceira passada — re-verificação completa (inclui o TCC)
+
+Pergunta desta passada: restou alguma pendência das anteriores? Re-verificação
+integral das **1.125 aulas / 30 cursos** com as mesmas métricas mais três
+checagens novas: repetição de frases completas **dentro da aula** (não só do
+tópico), fechos-fragmento partidos entre parágrafos e parágrafos duplicados.
+
+### O que a re-verificação encontrou (antes das correções)
+
+- Estrutura e guarda de sentido: **0 falhas** (a segunda passada sustentou-se).
+- **342 fechos-fragmento**: frases-template cortadas no meio e partidas entre
+  parágrafos (a métrica anterior só enxergava o fragmento dentro da mesma
+  frase — o corte entre parágrafos escapava).
+- **29 repetições de frase dentro do tópico** e **3.684 dentro da aula**
+  (concentradas nos cursos reescritos e no TCC).
+- **3 parágrafos duplicados** gerados como efeito colateral dos fechos
+  reconstruídos na segunda passada.
+
+### Correções aplicadas
+
+- **Reconstrução dos fechos-fragmento no nível do tópico**: o texto do tópico
+  foi juntado, as frases-fragmento remontadas como frases completas com o
+  título do tópico, e o tópico redividido em 6 parágrafos de 60–65 palavras
+  (1.475 fechos reconstruídos, 0 falhas).
+- **Diversificação das repetições por colheita temática**: 5.479 frases
+  repetidas substituídas por frases completas **não usadas** extraídas do
+  próprio curso (profissionalizantes), preservando os limites de parágrafo
+  nos cursos reescritos.
+- **TCC refeito de forma temática** (nesta passada, antes excluído): uma
+  colheita ampla de frases de outros módulos foi revertida por trazer temas
+  estranhos à aula (ex.: frases de assertividade/casal numa aula de luto).
+  O TCC foi então corrigido só com recursos do próprio texto: extensão da
+  própria frase com adjuntos ("com método", "ao longo do tempo"…), troca
+  equivalente do adjunto final e paráfrases escritas à mão para o molde de
+  frases do módulo de luto (20 frases distintas concentravam as repetições).
+  O parágrafo TCC M4A4T1P6, com diversidade lexical 0,404, foi refeito
+  (→ 0,754).
+- **Cirurgias pontuais**: 3 parágrafos duplicados diferenciados; 8 parágrafos
+  duplicados entre cursos profissionalizantes; 4 fechos-fragmento completados
+  à mão (hipnoterapia ×2, neurociência, TRG) restaurando as palavras cortadas
+  do título; 1 fronteira de parágrafo em logoterapia que criava um falso
+  título de tópico ("6. Conclua…") foi deslocada em 2 palavras; 2 vírgulas
+  espúrias retiradas em frases completas legítimas (falsos positivos da
+  métrica de fecho truncado).
+
+### Estado final verificado
+
+- 1.125 aulas válidas; **0** falhas estruturais; **0** falhas de guarda de
+  sentido; **0** repetições de frase no tópico e na aula; **0** parágrafos
+  duplicados; **0** fechos-fragmento (total zerado no verificador).
+- Máximos do corpus: "qualquer" ≤ 6,6% por parágrafo; diversidade lexical
+  mínima 0,45; palavra de conteúdo mais frequente ≤ 8 por parágrafo.
+- Suíte completa: **370/370**. Build: OK.
+- Leitura de amostras após as correções (criatividade, DBT, ACT, TCC luto)
+  confirma frases completas, coerentes e dentro do tema da aula/tópico.
+
+### Ressalvas honestas desta passada
+
+- Nos tópicos corrigidos, os parágrafos passam a ser alinhados por frase
+  (cada parágrafo começa em maiúscula e termina em ponto), coexistindo com o
+  formato "chunk" nativo nos tópicos intocados. É mudança cosmética de
+  quebra de parágrafo; o texto, os títulos e a contagem de palavras dos
+  tópicos foram preservados dentro da faixa 6×60–65.
+- A repetição de frases-modelo **entre aulas diferentes** permanece por
+  desenho (mesmo recurso aceito nas passadas anteriores); a unicidade
+  garantida é dentro da aula.
+- Em produção, `resolveLessonContent` prioriza o conteúdo salvo no banco:
+  após o deploy, é preciso **uma** rodada de sincronização ("Criar tarefas
+  ausentes" / `syncCourseTasks`) para as apostilas corrigidas substituírem
+  as versões antigas salvas.

@@ -10,15 +10,15 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 A pesquisa em ACT é vasta e crescente: ensaios clínicos, meta-análises, estudos de mecanismos. A aula apresenta o estado da arte — o que se sabe com confiança, fronteiras atuais e agendas de pesquisa. Estado da arte conhecido orienta prática contemporânea — e prática contemporânea é responsabilidade. Critério claro orienta intervenções seguras com método de forma consistente ao longo do tempo.
 
-Os ensaios clínicos são o primeiro território: os estudos experimentais que testam os protocolos nos quadros e nas populações — os desfechos de sintoma, função e qualidade de vida medidos contra os comparadores. As meta-análises são o segundo: as sínteses que combinam a literatura inteira com método declarado — os tamanhos de efeito consolidados e as suas fronteiras. E os
+Os ensaios clínicos são o primeiro território: os estudos experimentais que testam os protocolos nos quadros e nas populações — os desfechos de sintoma, função e qualidade de vida medidos contra os comparadores. As meta-análises são o segundo: as sínteses que combinam a literatura inteira com método declarado — os tamanhos de efeito consolidados e as suas fronteiras. E os estudos
 
-estudos de mecanismos são o terceiro: as investigações sobre como o tratamento funciona — a flexibilidade como a variável de processo testada como mediadora dos desfechos. Note que os três territórios formam o programa completo: o ensaio testa o produto, a meta-análise consolida o campo, o estudo de mecanismo explica o processo. O estado da arte é o mapa dos três
+de mecanismos são o terceiro: as investigações sobre como o tratamento funciona — a flexibilidade como a variável de processo testada como mediadora dos desfechos. Note que os três territórios formam o programa completo: o ensaio testa o produto, a meta-análise consolida o campo, o estudo de mecanismo explica o processo. O estado da arte é o mapa dos três
 
-— com o que se sabe com confiança nomeado em cada um. Para o aluno, a pergunta inaugural é a do mapa: o que se sabe com confiança em cada território — e o que permanece em aberto? Por fim, o estado da arte ensina que o campo tem três territórios: produto, síntese e mecanismo — o mapa orienta a prática contemporânea.
+— com o que se sabe com confiança nomeado em cada um. Para o aluno, a pergunta inaugural é a do mapa: o que se sabe com confiança em cada território — e o que permanece em aberto? Por fim, o estado da arte ensina que o campo tem três territórios: produto, síntese e mecanismo — o mapa orienta a
 
-Investir tempo em O que se sabe com confiança significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O que se sabe no contexto de estado da arte da, o aluno amplia seu
+prática contemporânea. Investir tempo em O que se sabe com confiança significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O que se sabe com confiança, o aluno amplia seu repertório de
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O que se sabe com confiança significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
+leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O que se sabe com confiança significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 2. ENSAIOS CLÍNICOS E META-ANÁLISES
 
@@ -50,17 +50,17 @@ Investir tempo em Estudos de mecanismos, como se faz em estado da arte da, signi
 
 4. FRONTEIRAS ATUAIS E AGENDAS DE PESQUISA
 
-Fronteiras atuais e agendas de pesquisa completam a apresentação do texto-base, e este tópico desenha a fronteira do conhecimento com a mesma clareza das evidências. As fronteiras de população são as primeiras: os ensaios concentram-se em quadros e contextos específicos — a generalização para outras populações pede os estudos próprios de cada uma. As fronteiras de mecanismo são as segundas: a mediação testada com desenhos
+Fronteiras atuais e agendas de pesquisa completam a apresentação do texto-base, e este tópico desenha a fronteira do conhecimento com a mesma clareza das evidências. As fronteiras de população são as primeiras: os ensaios concentram-se em quadros e contextos específicos — a generalização para outras populações pede os estudos próprios de cada uma. As fronteiras de mecanismo são as segundas: a mediação testada
 
-que nem sempre isolam a ordem temporal — o como permanece parcialmente aberto. E as fronteiras de implementação são as terceiras: a fidelidade aos processos nos serviços reais — a formação das equipes, a estrutura dos modos — como a variável que os resultados transportados nem sempre preservam. Note que as agendas de pesquisa nascem das fronteiras: cada limite nomeado é um estudo futuro desenhado
+com desenhos que nem sempre isolam a ordem temporal — o como permanece parcialmente aberto. E as fronteiras de implementação são as terceiras: a fidelidade aos processos nos serviços reais — a formação das equipes, a estrutura dos modos — como a variável que os resultados transportados nem sempre preservam. Note que as agendas de pesquisa nascem das fronteiras: cada limite nomeado
 
-— o campo cresce exatamente onde o conhecimento declara a sua borda. A fronteira honesta é a agenda do campo. Para o aluno, a comunicação declara: os territórios de validade, as extrapolações sinalizadas e as agendas nomeadas — o estado da arte tornado bússola. Por fim, as fronteiras ensinam que evidência boa tem borda: população, mecanismo e implementação — a agenda nasce do limite declarado.
+é um estudo futuro desenhado — o campo cresce exatamente onde o conhecimento declara a sua borda. A fronteira honesta é a agenda do campo. Para o aluno, a comunicação declara: os territórios de validade, as extrapolações sinalizadas e as agendas nomeadas — o estado da arte tornado bússola. Por fim, as fronteiras ensinam que evidência boa tem borda: população, mecanismo e
 
-Investir tempo em Fronteiras atuais e agendas de pesquisa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Fronteiras atuais e agendas no contexto de estado da arte da, o aluno amplia seu repertório
+implementação — a agenda nasce do limite declarado. Investir tempo em Fronteiras atuais e agendas de pesquisa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Fronteiras atuais e agendas de pesquisa, o aluno
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Fronteiras atuais e agendas de pesquisa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Fronteiras atuais e agendas de pesquisa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de
 
-tempo em Fronteiras atuais e agendas, como se faz em estado da arte da, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Fronteiras atuais e agendas em estado da arte da faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+forma consistente. Investir tempo em Fronteiras atuais e agendas de pesquisa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Fronteiras atuais e agendas em estado da arte da faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 5. PRÁTICA CONTEMPORÂNEA É RESPONSABILIDADE
 
@@ -95,17 +95,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. DESENHOS, MEDIDAS, COMPARAÇÕES E VIESES
 
-Ler estudos de ACT criticamente — desenhos, medidas, comparações, vieses — é competência de profissionais baseados em evidências. A aula treina leitura crítica e comunicação honesta de resultados. Leitura crítica protege práticas de promessas infundadas — e proteger é dever profissional. Constância no método permite comparar evolução, reconhecer impasses e ajustar a condução com fundamento ao longo do tempo. Essa
+Ler estudos de ACT criticamente — desenhos, medidas, comparações, vieses — é competência de profissionais baseados em evidências ao longo do tempo. A aula treina leitura crítica e comunicação honesta de resultados. Leitura crítica protege práticas de promessas infundadas — e proteger é dever profissional. Constância no método permite comparar evolução, reconhecer impasses e ajustar a condução com fundamento ao longo
 
-é a enumeração inaugural do texto-base, e seus quatro elementos formam o protocolo da leitura crítica. Os desenhos são o primeiro elemento: o tipo de estudo — o ensaio randomizado, o estudo de mecanismo, o estudo de caso — com a hierarquia de força que cada desenho carrega. As medidas são o segundo: os instrumentos utilizados — o hexágono medido como processo.
+do tempo. Essa é a enumeração inaugural do texto-base, e seus quatro elementos formam o protocolo da leitura crítica. Os desenhos são o primeiro elemento: o tipo de estudo — o ensaio randomizado, o estudo de mecanismo, o estudo de caso — com a hierarquia de força que cada desenho carrega. As medidas são o segundo: os instrumentos utilizados — o
 
-os sintomas e a função como desfechos — a régua da mensuração examinada. As comparações são o terceiro: contra o que o tratamento foi medido — o tratamento usual, a lista de espera, a terapia especializada — a referência do tamanho do efeito. E os vieses são o quarto: os riscos de distorção declarados e não declarados — a seleção.
+hexágono medido como processo. os sintomas e a função como desfechos — a régua da mensuração examinada. As comparações são o terceiro: contra o que o tratamento foi medido — o tratamento usual, a lista de espera, a terapia especializada — a referência do tamanho do efeito. E os vieses são o quarto: os riscos de distorção declarados e não declarados
 
-a publicação, a condução — a crítica que protege a conclusão. Note que os quatro elementos formam o interrogatório completo do estudo: a leitura crítica é a entrevista que o profissional faz com a literatura — com as mesmas perguntas que a avaliação faz com o paciente. Para o aluno, a pergunta inaugural diante do estudo é a do protocolo:
+— a seleção. a publicação, a condução — a crítica que protege a conclusão. Note que os quatro elementos formam o interrogatório completo do estudo: a leitura crítica é a entrevista que o profissional faz com a literatura — com as mesmas perguntas que a avaliação faz com o paciente. Para o aluno, a pergunta inaugural diante do estudo é
 
-os quatro elementos foram interrogados — desenho, medida, comparação e viés — antes de qualquer conclusão? Por fim, a leitura crítica ensina que estudos se interrogam: desenho, medida, comparação e viés — a competência é o protocolo aplicado à literatura. Dessa forma, Desenhos, medidas, comparações e — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um
+a do protocolo: os quatro elementos foram interrogados — desenho, medida, comparação e viés — antes de qualquer conclusão? Por fim, a leitura crítica ensina que estudos se interrogam: desenho, medida, comparação e viés — a competência é o protocolo aplicado à literatura. Dessa forma, Desenhos, medidas, comparações e vieses deixa de ser apenas um conteúdo da aula e se
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desenhos, medidas, comparações e vieses, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Desenhos, medidas, comparações e vieses, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. TREINAR LEITURA CRÍTICA
 
@@ -184,15 +184,15 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 A ACT se relaciona com as TCCs — como terceira onda, com ênfases distintas em cognição e contexto. A aula mapeia convergências e divergências, integrações possíveis e evidências comparativas. Conhecer o mapa das abordagens posiciona a prática — e prática posicionada escolhe melhor. Com método, limites claros protegem o atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-A primeira onda é o território inaugural: o comportamento observável e a sua modificação direta — o condicionamento aplicado à clínica, as contingências redesenhadas. A segunda onda é o território cognitivo: os pensamentos como o alvo da reestruturação — a correção do conteúdo pela evidência, o exame das distorções. A terceira onda é o território contextual: a relação com os pensamentos como
+A primeira onda é o território inaugural: o comportamento observável e a sua modificação direta — o condicionamento aplicado à clínica, as contingências redesenhadas. A segunda onda é o território cognitivo: os pensamentos como o alvo da reestruturação — a correção do conteúdo pela evidência, o exame das distorções. A terceira onda é o território contextual: a relação com os pensamentos
 
-o alvo — a desfusão no lugar da reestruturação — o contexto verbal como o lugar da intervenção. As três ondas são o mapa das abordagens — e a ACT ocupa a terceira com a sua ênfase própria. Note que o mapa não é uma hierarquia de valor: é uma cartografia de ênfases. Cada onda enxerga um território que as outras não
+como o alvo — a desfusão no lugar da reestruturação — o contexto verbal como o lugar da intervenção. As três ondas são o mapa das abordagens — e a ACT ocupa a terceira com a sua ênfase própria. Note que o mapa não é uma hierarquia de valor: é uma cartografia de ênfases. Cada onda enxerga um território que as
 
-enxergam com a mesma nitidez — e a prática posicionada sabe qual mapa consultar para cada problema. Para o aluno, a pergunta inaugural diante da técnica nova é a do mapa: em que onda ela navega — e que território ela enxerga? Por fim, o mapa ensina que abordagens são ondas: comportamento, cognição e contexto — a terceira onda é o lugar da ACT.
+outras não enxergam com a mesma nitidez — e a prática posicionada sabe qual mapa consultar para cada problema. Para o aluno, a pergunta inaugural diante da técnica nova é a do mapa: em que onda ela navega — e que território ela enxerga? Por fim, o mapa ensina que abordagens são ondas: comportamento, cognição e contexto — a terceira onda
 
-Esse cuidado com A terceira onda e seu lugar no mapa sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar A terceira onda e no contexto de act e as terapias, o aluno amplia
+é o lugar da ACT. Esse cuidado com A terceira onda e seu lugar no mapa sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar A terceira onda e seu lugar no mapa, o aluno
 
-seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A terceira onda e seu lugar no mapa sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A terceira onda e seu lugar no mapa sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
 2. CONVERGÊNCIAS E DIVERGÊNCIAS
 
@@ -325,17 +325,17 @@ aluno de generalizações apressadas, pois cada observação passa a nascer de c
 
 5. O MELHOR DISPONÍVEL SE RENOVA COM O TEMPO
 
-Formação sólida combina estudo conceitual, prática supervisionada e reflexão honesta sobre os próprios limites com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a atualização é a cláusula temporal da prática baseada em evidências. A renovação se verifica nos sinais: a adaptação adotada quando a evidência a sustenta —.
+Formação sólida combina estudo conceitual, prática supervisionada e reflexão honesta sobre os próprios limites com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a atualização é a cláusula temporal da prática baseada em evidências. A renovação se verifica nos sinais: a adaptação adotada quando a evidência a sustenta —. a
 
-a técnica abandonada quando a evidência a refuta —; e o protocolo redesenhado quando a população nova o exige. Cada sinal corresponde a um movimento do tópico inaugural funcionando: a evidência nova incorporada, a adaptação nova aplicada, a população nova atendida com o desenho novo. Note que a tese fecha o arco com a leitura crítica: ler bem mantém a
+técnica abandonada quando a evidência a refuta —; e o protocolo redesenhado quando a população nova o exige. Cada sinal corresponde a um movimento do tópico inaugural funcionando: a evidência nova incorporada, a adaptação nova aplicada, a população nova atendida com o desenho novo. Note que a tese fecha o arco com a leitura crítica: ler bem mantém a prática
 
-prática atualizada — e atualizar-se mantém a leitura viva. O sistema evidencial completo — estado da arte, crítica, mapa e rotina — é a cultura da prática ACT. A aula final do módulo sintetiza as boas práticas desse sistema. Para o aluno, a verificação final é a da cláusula temporal: a prática deste ano incorporou o que a evidência nova autorizou
+atualizada — e atualizar-se mantém a leitura viva. O sistema evidencial completo — estado da arte, crítica, mapa e rotina — é a cultura da prática ACT. A aula final do módulo sintetiza as boas práticas desse sistema. Para o aluno, a verificação final é a da cláusula temporal: a prática deste ano incorporou o que a evidência nova autorizou
 
-— e abandonou o que ela refutou? Por fim, a atualização fecha a aula ligando tempo a qualidade: o melhor disponível se renova — e praticar o melhor é acompanhar a renovação. Dessa forma, O melhor disponível se — trabalhado aqui a partir de atualização continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
+— e abandonou o que ela refutou? Por fim, a atualização fecha a aula ligando tempo a qualidade: o melhor disponível se renova — e praticar o melhor é acompanhar a renovação. Dessa forma, O melhor disponível se renova com o tempo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com O melhor disponível se renova com o tempo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo. Investir tempo em O melhor disponível se renova com o tempo.
+leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com O melhor disponível se renova com o tempo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo. Investir tempo em O melhor disponível se renova com o tempo. sustenta uma
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O melhor disponível se renova com o tempo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método.
+prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O melhor disponível se renova com o tempo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método.
 
 6. ATIVIDADE E LEITURA
 
@@ -356,17 +356,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. MÉTODO EM CUIDADO
 
-Boas práticas em ACT unem fidelidade aos processos, avaliação contínua e responsabilidade ética. A aula sintetiza condutas recomendadas — avaliação funcional, intervenção por processo, medição de resultados, encaminhamento responsável. Boas práticas transformam método em cuidado — e cuidado em resultados que se sustentam no tempo. Boas práticas transformam método em cuidado — e cuidado em resultados que se sustentam no
+Boas práticas em ACT unem fidelidade aos processos, avaliação contínua e responsabilidade ética. A aula sintetiza condutas recomendadas — avaliação funcional, intervenção por processo, medição de resultados, encaminhamento responsável. Boas práticas transformam método em cuidado — e cuidado em resultados que se sustentam no tempo. As aulas seguintes desenham a avaliação que verifica e o ajuste que corrige o ciclo inteiro.
 
-tempo. Essa é a tese de fechamento do texto-base, antecipada aqui como a tese inaugural da aula: a qualidade da prática é o ponto onde o método se converte em produto clínico duradouro. O método é o sistema desenhado nos módulos todos: a estrutura do tratamento, o hexágono da flexibilidade, o repertório de processos, a análise funcional, a medição contínua.
+Essa é a tese de fechamento do texto-base, antecipada aqui como a tese inaugural da aula: a qualidade da prática é o ponto onde o método se converte em produto clínico duradouro. O método é o sistema desenhado nos módulos todos: a estrutura do tratamento, o hexágono da flexibilidade, o repertório de processos, a análise funcional, a medição contínua. O cuidado
 
-O cuidado é a sua execução na relação concreta: a validação presente, a síntese dialética sustentada, o tom que a pessoa necessita para permanecer no tratamento. Os resultados são o produto verificado: os comportamentos cedendo, a vida retomada, a recuperação sustentada pelos recursos próprios. A cadeia método–cuidado–resultado é a definição das boas práticas. Note que a cadeia tem a sua
+é a sua execução na relação concreta: a validação presente, a síntese dialética sustentada, o tom que a pessoa necessita para permanecer no tratamento. Os resultados são o produto verificado: os comportamentos cedendo, a vida retomada, a recuperação sustentada pelos recursos próprios. A cadeia método–cuidado–resultado é a definição das boas práticas. Note que a cadeia tem a sua direção obrigatória: o
 
-direção obrigatória: o método sem cuidado é técnica fria — a fidelidade sem a aliança abandona o paciente pelo caminho. O cuidado sem método é boa intenção — a relação sem o sistema não produz os resultados que a evidência promete. As boas práticas são os dois, juntos, com a ética como moldura. Para o aluno, a pergunta inaugural diante da própria
+método sem cuidado é técnica fria — a fidelidade sem a aliança abandona o paciente pelo caminho. O cuidado sem método é boa intenção — a relação sem o sistema não produz os resultados que a evidência promete. As boas práticas são os dois, juntos, com a ética como moldura. Para o aluno, a pergunta inaugural diante da própria prática é
 
-prática é a da cadeia: o método está presente, o cuidado está presente e os resultados estão verificados — os três elos? Por fim, as boas práticas ensinam que método vira cuidado na relação: o sistema executado com validação — e o cuidado verificado em resultados. Dessa forma, Método em cuidado — trabalhado aqui a partir de boas práticas — deixa de
+a da cadeia: o método está presente, o cuidado está presente e os resultados estão verificados — os três elos? Por fim, as boas práticas ensinam que método vira cuidado na relação: o sistema executado com validação — e o cuidado verificado em resultados. Dessa forma, Método em cuidado — trabalhado aqui a partir de boas práticas — deixa de ser
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Método em cuidado no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Método em cuidado no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. CONDUTAS RECOMENDADAS
 
@@ -412,15 +412,15 @@ em boas práticas, significa construir uma base sólida para as próximas etapas
 
 5. RESULTADOS QUE SE SUSTENTAM NO TEMPO
 
-Cuidado em resultados que se sustentam no tempo completa a tese, e este tópico formula a verificação final das boas práticas: a sustentação como a prova do padrão. A sustentação se verifica nas fontes da avaliação: as trajetórias dos escores, os comportamentos cedendo, a qualidade de vida retomada — o produto do cuidado medido com a régua da admissão. E
+Cuidado em resultados que se sustentam no tempo completa a tese, e este tópico formula a verificação final das boas práticas: a sustentação como a prova do padrão. A sustentação se verifica nas fontes da avaliação: as trajetórias dos escores, os comportamentos cedendo, a qualidade de vida retomada — o produto do cuidado medido com a régua da admissão. E se
 
-se verifica na permanência: os recursos generalizados funcionando quando o tratamento termina — a recuperação sustentada pelos recursos próprios da pessoa, exatamente como o módulo de persistência desenhou. Cada sinal corresponde a uma conduta funcionando no tempo. Note que a tese fecha o arco do módulo de evidências inteiro: do estado da arte à leitura crítica, do mapa das ondas à atualização.
+verifica na permanência: os recursos generalizados funcionando quando o tratamento termina — a recuperação sustentada pelos recursos próprios da pessoa, exatamente como o módulo de persistência desenhou. Cada sinal corresponde a uma conduta funcionando no tempo. Note que a tese fecha o arco do módulo de evidências inteiro: do estado da arte à leitura crítica, do mapa das ondas à atualização.
 
 das rotinas às boas práticas — o sistema evidencial completo é a cultura que sustenta o padrão. O módulo final do curso integra todos os aprendizados na prática do profissional formado. Para o aluno, a verificação final é a do padrão: a prática deste caso transforma método em cuidado e cuidado em resultados sustentados — com os elos verificados? Por fim.
 
-os resultados sustentados fecham a aula e o módulo ligando padrão a permanência: boas práticas é o padrão — e o padrão se prova na sustentação dos resultados. Esse cuidado com Resultados que se sustentam no tempo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
+os resultados sustentados fecham a aula e o módulo ligando padrão a permanência: boas práticas é o padrão — e o padrão se prova na sustentação dos resultados. Esse cuidado com Resultados que se sustentam no tempo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Resultados que se sustentam no tempo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse aprofundamento em Resultados que se sustentam dentro de boas práticas também protege o
+com método. o planejamento e a condução do trabalho profissional. Ao aprofundar Resultados que se sustentam no tempo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse aprofundamento em Resultados que se sustentam no tempo também protege o
 
 aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Resultados que se sustentam no tempo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 

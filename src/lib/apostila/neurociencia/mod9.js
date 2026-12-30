@@ -26,13 +26,13 @@ Estrutura IMRaD é o primeiro objeto da enumeração do texto-base, e este tópi
 
 os procedimentos declarados com a precisão da replicação —; os resultados instalados — os achados apresentados sem a interpretação adiantada —; e a discussão correspondente — as conclusões que o autor extrai, conferidas contra os métodos declarados. Cada seção é uma estação da leitura: perguntar, conferir o desenho, anotar o achado, julgar a conclusão. Note que a estrutura é a gramática das
 
-afirmações da aula de métodos em sua forma de texto: cada seção sustenta exatamente o tipo de frase que a sua posição permite. Ler fora da ordem é perder o mapa que o formato oferece de presente. Para o aluno, o desenho declara a leitura seção a seção: as quatro estações nomeadas por artigo lido, com as perguntas correspondentes aplicadas em cada passagem.
+afirmações da aula de métodos em sua forma de texto: cada seção sustenta exatamente o tipo de frase que a sua posição permite. Ler fora da ordem é perder o mapa que o formato oferece de presente. Para o aluno, o desenho declara a leitura seção a seção: as quatro estações nomeadas por artigo lido, com as perguntas correspondentes aplicadas em cada
 
-Por fim, a estrutura ensina que o artigo se lê pelo seu mapa: introdução, métodos, resultados — discussão julgada contra o desenho, a ordem do formato é o roteiro da leitura crítica. Dessa forma, Estrutura imrad passo a — trabalhado aqui a partir de como ler artigos de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
+passagem. Por fim, a estrutura ensina que o artigo se lê pelo seu mapa: introdução, métodos, resultados — discussão julgada contra o desenho, a ordem do formato é o roteiro da leitura crítica. Dessa forma, Estrutura imrad passo a passo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estrutura imrad passo a passo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Estrutura imrad passo a passo com método ao longo do tempo.
+a condução do trabalho profissional. Ao aprofundar Estrutura imrad passo a passo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Estrutura imrad passo a passo com método ao longo do tempo. sustenta uma prática
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Estrutura imrad passo a passo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
+mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Estrutura imrad passo a passo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. AMOSTRAS, MEDIDAS E ESTATÍSTICAS
 
@@ -95,17 +95,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. O MITO DOS DEZ POR CENTO
 
-Neuromitos — "usamos 10% do cérebro", estilos de aprendizagem, brain gym — circulam amplamente sem base. A aula apresenta os principais neuromitos, por que se propagam e como desmontá-los com ciência. Combater neuromitos protege práticas — e práticas protegidas cuidam melhor. Formação sólida combina estudo conceitual, prática supervisionada e reflexão honesta sobre os próprios limites com método. Essa é a enumeração inaugural do texto-base.
+Neuromitos — "usamos 10% do cérebro", estilos de aprendizagem, brain gym — circulam amplamente sem base. A aula apresenta os principais neuromitos, por que se propagam e como desmontá-los com ciência. Combater neuromitos protege práticas — e práticas protegidas cuidam melhor. Formação sólida combina estudo conceitual, prática supervisionada e reflexão honesta sobre os próprios limites com método. Essa é a enumeração
 
-e o seu primeiro mito forma o espécime clássico que a aula disseca. O mito é a primeira ideia: a afirmação de que usamos apenas dez por cento do cérebro — a frase de efeito que circula em palestras, livros e conversas sem jamais ter passado por um laboratório. O sem base é a segunda ideia: a ausência de qualquer
+inaugural do texto-base. e o seu primeiro mito forma o espécime clássico que a aula disseca. O mito é a primeira ideia: a afirmação de que usamos apenas dez por cento do cérebro — a frase de efeito que circula em palestras, livros e conversas sem jamais ter passado por um laboratório. O sem base é a segunda ideia: a
 
-evidência atrás da afirmação — as imagens cerebrais mostrando o órgão inteiro trabalhando ao longo do dia exatamente o oposto do mito. E os dez por cento são a terceira ideia: o número inventado que sobrevive pela sua simplicidade — a precisão falsa que a divulgação honesta desmonta com a medida real. As três ideias são o primeiro espécime completo.
+ausência de qualquer evidência atrás da afirmação — as imagens cerebrais mostrando o órgão inteiro trabalhando ao longo do dia exatamente o oposto do mito. E os dez por cento são a terceira ideia: o número inventado que sobrevive pela sua simplicidade — a precisão falsa que a divulgação honesta desmonta com a medida real. As três ideias são o
 
-Note que a enumeração funda a aula: os principais neuromitos, as razões da propagação e os modos de desmontá-los com ciência são os gestos desdobrados. A aula inteira é o desenho do mito tornado objeto de estudo. Para o aluno, a pergunta inaugural diante da frase famosa é a da base: onde foi medido isto — com o roteiro dos
+primeiro espécime completo. Note que a enumeração funda a aula: os principais neuromitos, as razões da propagação e os modos de desmontá-los com ciência são os gestos desdobrados. A aula inteira é o desenho do mito tornado objeto de estudo. Para o aluno, a pergunta inaugural diante da frase famosa é a da base: onde foi medido isto — com
 
-métodos aplicado antes da crença depositada? Por fim, os neuromitos ensinam que a frase famosa não é evidência: o mito dos dez por cento é o espécime — cada afirmação viral é o roteiro dos métodos esperando a sua vez. Dessa forma, O mito dos dez — trabalhado aqui a partir de neuro-mitos e pseudociência — deixa de ser apenas
+o roteiro dos métodos aplicado antes da crença depositada? Por fim, os neuromitos ensinam que a frase famosa não é evidência: o mito dos dez por cento é o espécime — cada afirmação viral é o roteiro dos métodos esperando a sua vez. Dessa forma, O mito dos dez por cento deixa de ser apenas um conteúdo da aula e
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O mito dos dez por cento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
+se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar O mito dos dez por cento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. ESTILOS DE APRENDIZAGEM E GINÁSTICAS MÁGICAS
 
@@ -269,17 +269,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. UM CAMPO QUE AVANÇA RÁPIDO
 
-A neurociência avança rapidamente — e atualizar-se é dever de quem pratica com base nela. A aula apresenta rotinas de atualização, fontes confiáveis e comunidades científicas. Profissionais atualizados praticam o melhor disponível — e o melhor disponível se renova continuamente. A neurociência avança rapidamente — a tese inaugural do texto-base, e a sua velocidade nomeada forma o desenho do campo
+A neurociência avança rapidamente — e atualizar-se é dever de quem pratica com base nela. A aula apresenta rotinas de atualização, fontes confiáveis e comunidades científicas. Profissionais atualizados praticam o melhor disponível — e o melhor disponível se renova continuamente. A neurociência avança rapidamente — a tese inaugural do texto-base, e a sua velocidade nomeada forma o desenho do campo vivo
 
-vivo que a aula exige acompanhar. O avança é a primeira ideia: o conhecimento se renovando a cada ano de publicação — o estado da arte redesenhado pelas mãos dos pesquisadores em ritmo contínuo. O rapidamente é a segunda ideia: a velocidade como o traço do campo — o profissional parado envelhecendo em meses de leitura atrasada. E a neurociência é
+que a aula exige acompanhar. O avança é a primeira ideia: o conhecimento se renovando a cada ano de publicação — o estado da arte redesenhado pelas mãos dos pesquisadores em ritmo contínuo. O rapidamente é a segunda ideia: a velocidade como o traço do campo — o profissional parado envelhecendo em meses de leitura atrasada. E a neurociência é o
 
-o terceiro objeto: o território do avanço — o mesmo campo das aulas anteriores agora em sua forma de movimento permanente. As três ideias são a definição completa. Note que a tese funda a aula: as rotinas de atualização, as fontes confiáveis e as comunidades científicas são os gestos desdobrados. A aula inteira é o desenho do acompanhar tornado dever profissional desenhado.
+terceiro objeto: o território do avanço — o mesmo campo das aulas anteriores agora em sua forma de movimento permanente. As três ideias são a definição completa. Note que a tese funda a aula: as rotinas de atualização, as fontes confiáveis e as comunidades científicas são os gestos desdobrados. A aula inteira é o desenho do acompanhar tornado dever profissional
 
-Para o aluno, a pergunta inaugural diante da própria prática é a da velocidade: a minha leitura está acompanhando o ritmo do campo — com as rotinas nomeadas antes do atraso acumulado? Por fim, o campo ensina que avançar depressa torna o atraso uma escolha: atualizar-se é dever de quem pratica com base nela — cada ano sem leitura é
+desenhado. Para o aluno, a pergunta inaugural diante da própria prática é a da velocidade: a minha leitura está acompanhando o ritmo do campo — com as rotinas nomeadas antes do atraso acumulado? Por fim, o campo ensina que avançar depressa torna o atraso uma escolha: atualizar-se é dever de quem pratica com base nela — cada ano sem leitura
 
-o mapa desatualizado governando a conduta. Dessa forma, Um campo que avança rápido deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Um campo que avança no contexto de atualização continuada, o aluno
+é o mapa desatualizado governando a conduta. Dessa forma, Um campo que avança rápido deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Um campo que avança rápido, o aluno amplia seu
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Um campo que avança rápido também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Um campo que avança rápido também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 2. ROTINAS DE ATUALIZAÇÃO
 
@@ -325,17 +325,17 @@ Comunidades científicas, como se faz em atualização continuada, significa con
 
 5. O MELHOR DISPONÍVEL QUE SE RENOVA
 
-Supervisão adequada sustenta a prática consistente com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o melhor disponível é a atualização tornado padrão da prática. O padrão se verifica nos sinais: as rotinas de leitura renovando o repertório nos marcos fixos do calendário —; as
+Supervisão adequada sustenta a prática consistente com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o melhor disponível é a atualização tornado padrão da prática. O padrão se verifica nos sinais: as rotinas de leitura renovando o repertório nos marcos fixos do calendário —; as fontes confiáveis
 
-fontes confiáveis filtrando o que entra na prática antes de virar conduta —; e as comunidades calibrando os profissionais nos encontros regulares desenhados. Cada sinal corresponde a um gesto funcionando: atualizar, filtrar, calibrar. Note que a tese fecha o arco com a definição inaugural: a neurociência avançando rapidamente é exatamente o melhor disponível que se renova do fecho — acompanhar o campo e praticar o
+filtrando o que entra na prática antes de virar conduta —; e as comunidades calibrando os profissionais nos encontros regulares desenhados. Cada sinal corresponde a um gesto funcionando: atualizar, filtrar, calibrar. Note que a tese fecha o arco com a definição inaugural: a neurociência avançando rapidamente é exatamente o melhor disponível que se renova do fecho — acompanhar o campo e praticar o melhor
 
-melhor são o mesmo desenho visto do periódico e do consultório. Para o aluno, a verificação final é a do padrão: a sua atualização dispõe de rotinas, fontes e comunidades — sustentando o melhor disponível verificavelmente na prática? Por fim, a atualização fecha a aula ligando velocidade a padrão: o campo se renova continuamente e o profissional também — o estudo continuado é o dever
+são o mesmo desenho visto do periódico e do consultório. Para o aluno, a verificação final é a do padrão: a sua atualização dispõe de rotinas, fontes e comunidades — sustentando o melhor disponível verificavelmente na prática? Por fim, a atualização fecha a aula ligando velocidade a padrão: o campo se renova continuamente e o profissional também — o estudo continuado é o
 
-tornado rotina de excelência. Esse cuidado com O melhor disponível que se renova sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O melhor disponível que no contexto de atualização continuada, o aluno amplia seu repertório de leitura da
+dever tornado rotina de excelência. Esse cuidado com O melhor disponível que se renova sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O melhor disponível que se renova, o aluno amplia seu repertório de leitura da
 
-realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O melhor disponível que se renova sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em O melhor disponível que, como se
+realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O melhor disponível que se renova sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em O melhor disponível que
 
-faz em atualização continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O melhor disponível que se renova também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
+se renova significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O melhor disponível que se renova também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 6. ATIVIDADE E LEITURA
 

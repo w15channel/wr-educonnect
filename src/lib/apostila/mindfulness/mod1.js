@@ -8,17 +8,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. RAÍZES CONTEMPLATIVAS E CAMPO SECULAR
 
-A atenção plena nasce de tradições contemplativas e se firmou como campo científico secular de pesquisa e intervenção. A aula apresenta essa trajetória — das práticas de atenção aos programas baseados em evidências — e a postura laica e científica da formação. Compreender as raízes e a ciência é praticar com fundamento e respeito. A atenção plena nasce de tradições contemplativas e se firmou
+A atenção plena nasce de tradições contemplativas e se firmou como campo científico secular de pesquisa e intervenção. A aula apresenta essa trajetória — das práticas de atenção aos programas baseados em evidências — e a postura laica e científica da formação. Compreender as raízes e a ciência é praticar com fundamento e respeito. Cada sinal é um mensageiro do sistema
 
-como campo científico secular de pesquisa e intervenção. Essa é a definição inaugural do texto-base, e a sua dupla filiação — a tradição contemplativa e a ciência secular — organiza a aula inteira. A tradição é a primeira filiação: as práticas de atenção cultivadas por milênios nas culturas contemplativas — a meditação como o treino da mente presente, a respiração como o seu objeto inaugural.
+sobrecarregado: o custo da permanência tornado perceptível antes de virar doença. Essa é a definição inaugural do texto-base, e a sua dupla filiação — a tradição contemplativa e a ciência secular — organiza a aula inteira. A tradição é a primeira filiação: as práticas de atenção cultivadas por milênios nas culturas contemplativas — a meditação como o treino da mente presente,
 
-A ciência secular é a segunda filiação: o campo de pesquisa que traduziu as práticas para os protocolos mensuráveis — os ensaios, as medidas e os mecanismos estudados com o rigor dos desenhos. E a intervenção é o terceiro produto: os programas baseados em evidências aplicados nos contextos clínicos e de saúde — a prática secularizada sem perder a sua raiz.
+a respiração como o seu objeto inaugural. A ciência secular é a segunda filiação: o campo de pesquisa que traduziu as práticas para os protocolos mensuráveis — os ensaios, as medidas e os mecanismos estudados com o rigor dos desenhos. E a intervenção é o terceiro produto: os programas baseados em evidências aplicados nos contextos clínicos e de saúde — a
 
-As três peças formam a trajetória completa. Note que a dupla filiação funda a postura da formação, como o fecho antecipa: o praticante contemporâneo honra as raízes sem o proselitismo e sustenta a prática na evidência sem o reducionismo. A aula inteira desenha esse duplo vínculo. Para o aluno, a pergunta inaugural diante da prática é a da filiação: de
+prática secularizada sem perder a sua raiz. As três peças formam a trajetória completa. Note que a dupla filiação funda a postura da formação, como o fecho antecipa: o praticante contemporâneo honra as raízes sem o proselitismo e sustenta a prática na evidência sem o reducionismo. A aula inteira desenha esse duplo vínculo. Para o aluno, a pergunta inaugural diante da
 
-onde ela vem e como se sustenta hoje — com as duas raízes nomeadas? Por fim, a trajetória ensina que mindfulness tem duas pátrias: a contemplativa e a científica — compreender as raízes e a ciência é praticar com fundamento. Dessa forma, Raízes contemplativas e campo — trabalhado aqui a partir de mindfulness: tradição, ciência e — deixa de ser apenas um
+prática é a da filiação: de onde ela vem e como se sustenta hoje — com as duas raízes nomeadas? Por fim, a trajetória ensina que mindfulness tem duas pátrias: a contemplativa e a científica — compreender as raízes e a ciência é praticar com fundamento. Dessa forma, Raízes contemplativas e campo secular deixa de ser apenas um conteúdo da
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Raízes contemplativas e campo secular, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Raízes contemplativas e campo secular, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. DAS PRÁTICAS DE ATENÇÃO AOS PROGRAMAS
 
@@ -36,45 +36,45 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 3. POSTURA LAICA E CIENTÍFICA DA FORMAÇÃO
 
-A postura laica e científica da formação completa a apresentação do texto-base, e este tópico formula o ethos: como o profissional se posiciona diante da prática sem o apego religioso e sem o desprezo reducionista. A postura laica é a primeira forma: a prática oferecida a todas as pessoas independentemente da sua fé — os protocolos desenhados sem o envelope doutrinário, os
+A postura laica e científica da formação completa a apresentação do texto-base, e este tópico formula o ethos: como o profissional se posiciona diante da prática sem o apego religioso e sem o desprezo reducionista. A postura laica é a primeira forma: a prática oferecida a todas as pessoas independentemente da sua fé — os protocolos desenhados sem o envelope doutrinário,
 
-convites feitos sem a conversão. A postura científica é a segunda forma: a evidência como a régua da prática — os programas sustentados pelos estudos, os limites declarados com a honestidade de sempre. E o respeito às raízes é o terceiro elemento: a tradição nomeada como a origem da prática, sem o folclore e sem a apropriação vazia — a filiação honrada na sua diferença.
+os convites feitos sem a conversão. A postura científica é a segunda forma: a evidência como a régua da prática — os programas sustentados pelos estudos, os limites declarados com a honestidade de sempre. E o respeito às raízes é o terceiro elemento: a tradição nomeada como a origem da prática, sem o folclore e sem a apropriação vazia — a
 
-Note que as três formas se sustentam: a laicidade sem a ciência vira bem-estar genérico; a ciência sem o respeito vira a extração da técnica; o respeito sem a laicidade vira o proselitismo. A formação madura é as três juntas — exatamente o duplo vínculo do tópico inaugural. Para o aluno, o desenho declara a postura do caso: a laicidade instalada, a evidência invocada e
+filiação honrada na sua diferença. Note que as três formas se sustentam: a laicidade sem a ciência vira bem-estar genérico; a ciência sem o respeito vira a extração da técnica; o respeito sem a laicidade vira o proselitismo. A formação madura é as três juntas — exatamente o duplo vínculo do tópico inaugural. Para o aluno, o desenho declara a postura
 
-o respeito às raízes nomeado por programa. Por fim, a postura ensina que formar é posicionar-se: laico, científico e respeitoso — a prática contemporânea honra as duas pátrias sem se converter a nenhuma. Dessa forma, Postura laica e científica — trabalhado aqui a partir de mindfulness: tradição, ciência e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
+do caso: a laicidade instalada, a evidência invocada e o respeito às raízes nomeado por programa. Por fim, a postura ensina que formar é posicionar-se: laico, científico e respeitoso — a prática contemporânea honra as duas pátrias sem se converter a nenhuma. Dessa forma, Postura laica e científica da formação deixa de ser apenas um conteúdo da aula e se transforma
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Postura laica e científica da formação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Postura laica e científica, no estudo de mindfulness: tradição, ciência
+em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Postura laica e científica da formação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Postura laica
 
-e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Postura laica e científica da formação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
+e científica da formação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas. Investir tempo em Postura laica e científica da formação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. FUNDAMENTO E RESPEITO NA PRÁTICA
 
 A supervisão protege a prática realizada com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o fundamento e o respeito são os dois produtos da compreensão histórica. O fundamento se verifica nos sinais: o programa escolhido pela evidência dos seus ensaios —; a prática ensinada com
 
-a sua lógica contemplativa preservada —; e os limites declarados com a proporcionalidade de sempre. O respeito se verifica nos sinais opostos: a tradição nomeada sem caricatura —; a pessoa praticante livre na sua fé, qualquer que ela seja —; e a prática oferecida como convite, e não como doutrina. Cada sinal corresponde a uma pátria funcionando: a ciência sustenta o fundamento.
+a sua lógica contemplativa preservada —; e os limites declarados com a proporcionalidade de sempre. O respeito se verifica nos sinais opostos: a tradição nomeada sem caricatura —; a pessoa praticante livre na sua fé, qualquer que ela seja —; e a prática oferecida como convite, e não como doutrina. Cada sinal corresponde a uma pátria funcionando: a ciência sustenta
 
-a tradição sustenta o respeito. Note que a tese fecha o arco com a definição inaugural: a atenção plena nasceu contemplativa e se firmou secular — compreender as duas filiações é exatamente o que produz o praticante fundamentado e respeitoso. As aulas seguintes detalham as dimensões que a prática treina: a atenção, a consciência e a presença. Para o aluno.
+o fundamento. a tradição sustenta o respeito. Note que a tese fecha o arco com a definição inaugural: a atenção plena nasceu contemplativa e se firmou secular — compreender as duas filiações é exatamente o que produz o praticante fundamentado e respeitoso. As aulas seguintes detalham as dimensões que a prática treina: a atenção, a consciência e a presença. Para
 
-a verificação final é a do duplo vínculo: a sua prática dispõe do fundamento evidencial e do respeito às raízes — com os dois declarados? Por fim, fundamento e respeito fecham a aula ligando história a postura: compreender as raízes sustenta a prática — o fundamento é a ciência, o respeito é a tradição, e os dois são um só praticante.
+o aluno. a verificação final é a do duplo vínculo: a sua prática dispõe do fundamento evidencial e do respeito às raízes — com os dois declarados? Por fim, fundamento e respeito fecham a aula ligando história a postura: compreender as raízes sustenta a prática — o fundamento é a ciência, o respeito é a tradição, e os dois são
 
-Dessa forma, Fundamento e respeito na prática deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Fundamento e respeito na no contexto de mindfulness: tradição, ciência e, o aluno amplia seu
+um só praticante. Dessa forma, Fundamento e respeito na prática deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Fundamento e respeito na prática, o aluno amplia seu repertório de
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Fundamento e respeito na prática também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
+leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Fundamento e respeito na prática também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. PRATICAR COM FUNDAMENTO E RESPEITO
 
 Praticar com fundamento e respeito é o ethos que a aula instala, e este tópico o formula como a síntese: a postura do profissional contemporâneo diante da tradição secularizada. O ethos se verifica na cadeia: a trajetória conhecida — das práticas aos programas —; a postura desenhada — laica, científica e respeitosa —; e a prática executada com os dois vínculos nomeados.
 
-Cada elo corresponde a um tópico funcionando: a filiação, a travessia, a posição. Note que a síntese fecha o arco com a abertura: a atenção plena das tradições contemplativas tornado campo científico — o profissional formado habita as duas pátrias com a mesma naturalidade. As aulas seguintes desenham o que a prática treina em cada dimensão: o foco, o perceber e o estar. Para o
+Cada elo corresponde a um tópico funcionando: a filiação, a travessia, a posição. Note que a síntese fecha o arco com a abertura: a atenção plena das tradições contemplativas tornado campo científico — o profissional formado habita as duas pátrias com a mesma naturalidade. As aulas seguintes desenham o que a prática treina em cada dimensão: o foco, o perceber e o
 
-aluno, a verificação final é a do ethos: diante da próxima prática que você ensinar, consigo nomear a raiz e a evidência — sem converter ninguém e sem reduzir nada? Por fim, o fundamento fecha a aula ligando passado a postura presente: praticar com fundamento e respeito — a tradição e a ciência são as duas mãos do praticante. Dessa forma, Praticar com fundamento e
+estar. Para o aluno, a verificação final é a do ethos: diante da próxima prática que você ensinar, consigo nomear a raiz e a evidência — sem converter ninguém e sem reduzir nada? Por fim, o fundamento fecha a aula ligando passado a postura presente: praticar com fundamento e respeito — a tradição e a ciência são as duas mãos do praticante.
 
-— trabalhado aqui a partir de mindfulness: tradição, ciência e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Praticar com fundamento e no contexto de mindfulness: tradição, ciência e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
+Dessa forma, Praticar com fundamento e respeito deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Praticar com fundamento e respeito, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades
 
-com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Praticar com fundamento e respeito sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Praticar com fundamento e respeito com método de forma consistente.
+de intervenção em cada encontro realizado. Esse cuidado com Praticar com fundamento e respeito sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Praticar com fundamento e respeito com método de forma consistente. ciência e, significa construir
 
-ciência e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Praticar com fundamento e respeito também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
+uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Praticar com fundamento e respeito também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -238,17 +238,17 @@ distração também protege o aluno de generalizações apressadas, pois cada ob
 
 5. O PRIMEIRO PASSO PARA SAIR
 
-Critério claro evita erros de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o reconhecimento é a porta de saída da ausência. A saída se verifica nos sinais: o automático notado no momento em que executa —; a distração reconhecida na captura em que acontece —.
+Critério claro evita erros de forma consistente ao longo do tempo com critério. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o reconhecimento é a porta de saída da ausência pouco a pouco. A saída se verifica nos sinais: o automático notado no momento em que executa —; a distração reconhecida
 
-e o retorno gentil ao momento presente desenhado como o gesto seguinte. Cada sinal corresponde a um instrumento funcionando: o corpo que avisa, o episódio que denuncia, a pausa que pergunta. Note que a tese fecha o arco com a definição: o dia consumido pelo automático e disperso pela distração é o material do qual a presença se constrói pelo
+na captura em que acontece — ao longo da trajetória. e o retorno gentil ao momento presente desenhado como o gesto seguinte com calma. Cada sinal corresponde a um instrumento funcionando: o corpo que avisa, o episódio que denuncia, a pausa que pergunta passo a passo. Note que a tese fecha o arco com a definição: o dia consumido pelo automático
 
-reconhecimento — não pela força de vontade, e sim pela testemunha restaurada. As aulas seguintes desenham a sustentação científica e a prática inaugural dessa testemunha. Para o aluno, a verificação final é a da saída: consigo notar o meu automático e a minha distração no momento em que acontecem — com os sensores instalados? Por fim, o primeiro passo fecha
+e disperso pela distração é o material do qual a presença se constrói pelo reconhecimento — não pela força de vontade, e sim pela testemunha restaurada. As aulas seguintes desenham a sustentação científica e a prática inaugural dessa testemunha. Para o aluno, a verificação final é a da saída: consigo notar o meu automático e a minha distração no momento
 
-a aula ligando reconhecimento a libertação: perceber é o início da saída — a consciência notada é a presença restaurada. Dessa forma, O primeiro passo para — trabalhado aqui a partir de piloto automático e distração — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a
+em que acontecem — com os sensores instalados? Por fim, o primeiro passo fecha a aula ligando reconhecimento a libertação: perceber é o início da saída — a consciência notada é a presença restaurada. Dessa forma, O primeiro passo para sair deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura,
 
-condução do trabalho profissional. Ao aprofundar O primeiro passo para sair, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com O primeiro passo para, no estudo de piloto automático e distração, sustenta uma
+o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar O primeiro passo para sair, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com O primeiro passo para sair sustenta
 
-prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com O primeiro passo para sair sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do tempo. Esse cuidado com O primeiro passo para sair sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -269,17 +269,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. EFEITOS COM PESQUISAS EM NEUROCIÊNCIA E SAÚDE MENTAL
 
-As evidências de mindfulness são amplas: efeitos sobre estresse, ansiedade, dor, atenção e bem-estar, com pesquisas em neurociência e saúde mental. A aula apresenta o estado da arte, limites das evidências e cuidados com promessas exageradas. Praticar com base no que a ciência mostra é responsabilidade. As evidências de mindfulness são amplas: efeitos sobre estresse, ansiedade, dor, atenção e bem-estar, com pesquisas
+As evidências de mindfulness são amplas: efeitos sobre estresse, ansiedade, dor, atenção e bem-estar, com pesquisas em neurociência e saúde mental. A aula apresenta o estado da arte, limites das evidências e cuidados com promessas exageradas. Praticar com base no que a ciência mostra é responsabilidade. Para o aluno, o desenho declara os sensores do caso: os sinais nomeados, as pausas
 
-em neurociência e saúde mental. Essa é a enumeração inaugural do texto-base, e os seus cinco territórios formam o inventário do estado da arte. O estresse é o primeiro território: os programas medidos na ativação e no sofrimento avaliativo — os ensaios e as sínteses que consolidam os tamanhos. A ansiedade é o segundo território: os protocolos aplicados aos quadros ansiosos com os desfechos declarados.
+instaladas e o registro correspondente mantido. Essa é a enumeração inaugural do texto-base, e os seus cinco territórios formam o inventário do estado da arte. O estresse é o primeiro território: os programas medidos na ativação e no sofrimento avaliativo — os ensaios e as sínteses que consolidam os tamanhos. A ansiedade é o segundo território: os protocolos aplicados aos quadros
 
-A dor é o terceiro território: a relação com a experiência dolorosa redesenhada — a dor com menos sofrimento, exatamente o desenho da ACT em outro vocabulário. A atenção é o quarto território: as medidas do foco e da sustentação atencional após o treino. E o bem-estar é o quinto território: a qualidade de vida e o funcionamento positivo medidos nos desfechos últimos.
+ansiosos com os desfechos declarados. A dor é o terceiro território: a relação com a experiência dolorosa redesenhada — a dor com menos sofrimento, exatamente o desenho da ACT em outro vocabulário. A atenção é o quarto território: as medidas do foco e da sustentação atencional após o treino. E o bem-estar é o quinto território: a qualidade de vida e
 
-Os cinco territórios são o mapa evidencial. Note que a enumeração funda a aula: o estado da arte, os limites das evidências e os cuidados com as promessas exageradas são os três gestos desdobrados — a aula inteira é a leitura proporcional do mapa. Para o aluno, a pergunta inaugural diante da evidência é a do território: em qual dos
+o funcionamento positivo medidos nos desfechos últimos. Os cinco territórios são o mapa evidencial. Note que a enumeração funda a aula: o estado da arte, os limites das evidências e os cuidados com as promessas exageradas são os três gestos desdobrados — a aula inteira é a leitura proporcional do mapa. Para o aluno, a pergunta inaugural diante da evidência é
 
-cinco o efeito está sustentado — com o tamanho e os limites declarados? Por fim, as evidências ensinam que o campo tem cinco territórios: estresse, ansiedade, dor, atenção e bem-estar — o mapa se lê com a régua da proporcionalidade. Dessa forma, Efeitos com pesquisas em — trabalhado aqui a partir de o que dizem as — deixa de ser
+a do território: em qual dos cinco o efeito está sustentado — com o tamanho e os limites declarados? Por fim, as evidências ensinam que o campo tem cinco territórios: estresse, ansiedade, dor, atenção e bem-estar — o mapa se lê com a régua da proporcionalidade. Dessa forma, Efeitos com pesquisas em neurociência e saúde mental deixa de ser apenas um
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. É esse conjunto de atenção a Efeitos com pesquisas em em o que dizem as que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. É esse conjunto de atenção a Efeitos com pesquisas em em o que dizem as que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
 2. O ESTADO DA ARTE
 
@@ -325,17 +325,17 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. PRATICAR COM BASE NO QUE A CIÊNCIA MOSTRA
 
-Observação cuidadosa reduz incertezas com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a responsabilidade é a leitura proporcional tornada prática. A responsabilidade se verifica nos sinais: o programa escolhido pelo território evidenciado —; a evidência comunicada com os tamanhos e os limites honestos —.
+Observação cuidadosa reduz incertezas com método ao longo do tempo com critério. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a responsabilidade é a leitura proporcional tornada prática pouco a pouco. A responsabilidade se verifica nos sinais: o programa escolhido pelo território evidenciado —; a evidência comunicada com os tamanhos
 
-e a prática desta pessoa monitorada com a régua dos estudos. Cada sinal corresponde a um gesto da aula funcionando: apresentar, limitar, cuidar. Note que a tese fecha o arco com a enumeração inaugural: os cinco territórios lidos com a proporcionalidade produzem exatamente a prática responsável que o fecho promete — o mapa evidencial é a bússola, e a borda
+e os limites honestos — ao longo da trajetória. e a prática desta pessoa monitorada com a régua dos estudos. Cada sinal corresponde a um gesto da aula funcionando: apresentar, limitar, cuidar. Note que a tese fecha o arco com a enumeração inaugural: os cinco territórios lidos com a proporcionalidade produzem exatamente a prática responsável que o fecho promete —
 
-declarada é o seu norte. A aula seguinte desenha o gesto inaugural dessa prática: a postura, a respiração e o primeiro exercício. Para o aluno, a verificação final é a da responsabilidade: as práticas deste caso nasceram da evidência ponderada — com os limites e os cuidados declarados? Por fim, a responsabilidade fecha a aula ligando evidência a prática: basear-se
+o mapa evidencial é a bússola, e a borda declarada é o seu norte. A aula seguinte desenha o gesto inaugural dessa prática: a postura, a respiração e o primeiro exercício. Para o aluno, a verificação final é a da responsabilidade: as práticas deste caso nasceram da evidência ponderada — com os limites e os cuidados declarados? Por fim, a
 
-no que a ciência mostra é o dever — o mapa com as bordas é a bússola do praticante. Dessa forma, Praticar com base no — trabalhado aqui a partir de o que dizem as — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução
+responsabilidade fecha a aula ligando evidência a prática: basear-se no que a ciência mostra é o dever — o mapa com as bordas é a bússola do praticante. Dessa forma, Praticar com base no que a ciência mostra deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-do trabalho profissional. Ao aprofundar Praticar com base no que a ciência mostra, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse cuidado com Praticar com base no, no estudo de o que dizem as, sustenta uma prática
+a condução do trabalho profissional dia após dia. Ao aprofundar Praticar com base no que a ciência mostra, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse cuidado com Praticar com base no que a ciência mostra sustenta
 
-mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Praticar com base no que a ciência mostra significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do tempo. Investir tempo em Praticar com base no que a ciência mostra significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -412,17 +412,17 @@ o aluno de generalizações apressadas, pois cada observação passa a nascer de
 
 5. PRÁTICAS QUE DURAM MUDAM VIDAS
 
-Registro cuidadoso sustenta decisões clínicas com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de fundamentos inteiro. A mudança se verifica nos sinais: a prática inaugural concluída com os retornos exercitados —; as frustrações manejadas pelos redesenhos correspondentes —; e
+Registro cuidadoso sustenta decisões clínicas com método com critério ao longo do tempo ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de fundamentos inteiro. A mudança se verifica nos sinais: a prática inaugural concluída com os retornos exercitados —; as frustrações manejadas pelos redesenhos
 
-os ritmos sustentando a constância ao longo das semanas. Cada sinal corresponde a um gesto funcionando: a postura e a respiração, o manejo, o ritmo. Note que a tese fecha o arco com a tríade inaugural: o começo simples, bem desenhado nos três gestos, é exatamente o que produz a prática duradoura que o fecho promete — a simplicidade com
+correspondentes —; e os ritmos sustentando a constância ao longo das semanas. Cada sinal corresponde a um gesto funcionando: a postura e a respiração, o manejo, o ritmo. Note que a tese fecha o arco com a tríade inaugural: o começo simples, bem desenhado nos três gestos, é exatamente o que produz a prática duradoura que o fecho promete —
 
-método é a robustez do começo. O módulo seguinte desenha o sistema que a prática regula: a fisiologia do estresse e a janela de tolerância. Para o aluno, a verificação final é a da duração desenhada: a prática deste iniciante dispõe do exercício, dos manejos e dos ritmos — para durar e mudar? Por fim, começar bem fecha a aula
+a simplicidade com método é a robustez do começo. O módulo seguinte desenha o sistema que a prática regula: a fisiologia do estresse e a janela de tolerância. Para o aluno, a verificação final é a da duração desenhada: a prática deste iniciante dispõe do exercício, dos manejos e dos ritmos — para durar e mudar? Por fim, começar bem
 
-ligando simplicidade a duração: o começo simples sustenta a prática — e a prática que dura é a que muda a vida. Dessa forma, Práticas que duram mudam — trabalhado aqui a partir de postura, respiração e prática — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
+fecha a aula ligando simplicidade a duração: o começo simples sustenta a prática — e a prática que dura é a que muda a vida. Dessa forma, Práticas que duram mudam vidas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia
 
-e a condução do trabalho profissional. Ao aprofundar Práticas que duram mudam vidas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Práticas que duram mudam vidas sustenta a prática realizada de forma consistente.
+após dia. Ao aprofundar Práticas que duram mudam vidas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Práticas que duram mudam vidas sustenta a prática realizada de forma consistente. significa construir uma
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Práticas que duram mudam vidas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
+base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Práticas que duram mudam vidas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 

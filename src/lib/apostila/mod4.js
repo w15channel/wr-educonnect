@@ -296,7 +296,7 @@ antigas que nunca tiveram nome. Por isso a intensidade frequentemente assusta o 
 
 O luto precisa de permissão para acontecer — e essa permissão é uma das primeiras ofertas do terapeuta no manejo cuidadoso. A compreensão do luto como reorganização muda a meta terapêutica: não esquecer, não superar rapidamente, mas reconstruir o vínculo com o que se perdeu de modo que a vida continue possível e até significativa. O paciente com apego intenso precisa aprender
 
-que pode carregar a ausência sem ser carregado por ela para sempre. Manejar luto nesse perfil exige presença firme e paciente. Não há técnica que acelere o processo sem custo. O que existe é método: acolher, nomear, autorizar, sustentar e, aos poucos, ajudar o paciente a reconstruir dentro de si aquilo que a perda externa derrubou e que parecia não ter mais como existir.
+que pode carregar a ausência sem ser carregado por ela para sempre. Manejar luto nesse perfil exige presença firme e paciente. Não há técnica que acelere o processo sem custo. O que existe é método: acolher, nomear, autorizar, sustentar e aos poucos ajudar o paciente a reconstruir dentro de si aquilo que a perda externa derrubou e que parecia não ter mais como existir.
 
 Esse cuidado com O que o luto sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar O que o luto, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
 

@@ -8,17 +8,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. UM DOS MAIORES CORPOS DE EVIDÊNCIAS
 
-A DBT é uma das terapias com maior corpo de evidências: ensaios clínicos em autolesão, borderline, substâncias, depressão grave. A aula apresenta as evidências principais, mecanismos de mudança propostos e limites atuais. Praticar DBT é praticar com base científica robusta — e base robusta orienta decisões. O profissional consistente revê suas escolhas com regularidade, sem transformar avaliação em autojulgamento paralisante com método de forma consistente.
+A DBT é uma das terapias com maior corpo de evidências: ensaios clínicos em autolesão, borderline, substâncias, depressão grave. A aula apresenta as evidências principais, mecanismos de mudança propostos e limites atuais. Praticar DBT é praticar com base científica robusta — e base robusta orienta decisões. O profissional consistente revê suas escolhas com regularidade, sem transformar avaliação em autojulgamento paralisante com método de
 
-Essa é a enumeração inaugural do texto-base, e seus quatro territórios indicam a amplitude do programa de pesquisa que sustenta o método. A autolesão é o território inaugural: os estudos que fundaram o campo — a redução dos comportamentos autolesivos e dos episódios de crise nas amostras graves — a evidência que moveu a terapia da margem ao centro da clínica. O
+forma consistente. Essa é a enumeração inaugural do texto-base, e seus quatro territórios indicam a amplitude do programa de pesquisa que sustenta o método. A autolesão é o território inaugural: os estudos que fundaram o campo — a redução dos comportamentos autolesivos e dos episódios de crise nas amostras graves — a evidência que moveu a terapia da margem ao centro da clínica.
 
-transtorno borderline é o território clássico: a população que nomeou o método — a desregulação emocional como núcleo — e os ensaios que a seguiram com os desfechos de sintoma, funcionamento e uso de serviços. As substâncias são o território da comorbidade: a DBT adaptada aos quadros de uso, com a abstinência como desfecho primário — a regulação endereçando a função que a substância cumpria.
+O transtorno borderline é o território clássico: a população que nomeou o método — a desregulação emocional como núcleo — e os ensaios que a seguiram com os desfechos de sintoma, funcionamento e uso de serviços. As substâncias são o território da comorbidade: a DBT adaptada aos quadros de uso, com a abstinência como desfecho primário — a regulação endereçando a função que
 
-A depressão grave é o território expansivo: os protocolos adaptados para a depressão com desregulação e risco — a evidência mais recente do programa. Note que os quatro territórios formam o programa inteiro: o gesto, o transtorno, a comorbidade e o humor. A amplitude é a garantia de que o método foi testado onde a clínica mais precisa dele. Para o aluno, a pergunta
+a substância cumpria. A depressão grave é o território expansivo: os protocolos adaptados para a depressão com desregulação e risco — a evidência mais recente do programa. Note que os quatro territórios formam o programa inteiro: o gesto, o transtorno, a comorbidade e o humor. A amplitude é a garantia de que o método foi testado onde a clínica mais precisa dele. Para
 
-inaugural é a do mapa: os quatro territórios estão conhecidos — com os seus desfechos e os seus desenhos correspondentes? Por fim, as evidências ensinam que o método foi testado onde importa: gesto, transtorno, substância e humor — o corpo de evidências é o mapa da clínica grave. Dessa forma, Um dos maiores corpos — trabalhado aqui a partir de evidências da dbt — deixa
+o aluno, a pergunta inaugural é a do mapa: os quatro territórios estão conhecidos — com os seus desfechos e os seus desenhos correspondentes? Por fim, as evidências ensinam que o método foi testado onde importa: gesto, transtorno, substância e humor — o corpo de evidências é o mapa da clínica grave. Dessa forma, Um dos maiores corpos de evidências deixa de ser
 
-de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Um dos maiores corpos de evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Um dos maiores corpos de evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. EVIDÊNCIAS PRINCIPAIS
 
@@ -182,17 +182,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. COMPETÊNCIA DO PROFISSIONAL BASEADO EM EVIDÊNCIAS
 
-Ler estudos de DBT criticamente — desenhos, amostras, comparadores, desfechos — é competência de profissionais baseados em evidências. A aula treina leitura crítica, hierarquias de evidência e comunicação honesta de resultados aos pacientes. Leitura crítica mantém a prática atualizada, segura e protegida de modas sem fundamento. Com método, registro cuidadoso sustenta boas decisões tomadas de forma consistente com registro cuidadoso ao longo do tempo.
+Ler estudos de DBT criticamente — desenhos, amostras, comparadores, desfechos — é competência de profissionais baseados em evidências. A aula treina leitura crítica, hierarquias de evidência e comunicação honesta de resultados aos pacientes. Leitura crítica mantém a prática atualizada, segura e protegida de modas sem fundamento. Com método, registro cuidadoso sustenta boas decisões tomadas de forma consistente com registro cuidadoso ao
 
-Essa é a enumeração inaugural do texto-base, e seus quatro elementos formam o protocolo da leitura crítica. Os desenhos são o primeiro elemento: o tipo de estudo — o ensaio randomizado, o estudo de coorte, o estudo de caso — com a hierarquia de força que cada desenho carrega. As amostras são o segundo: quem foi estudado — o tamanho.
+longo do tempo. Essa é a enumeração inaugural do texto-base, e seus quatro elementos formam o protocolo da leitura crítica. Os desenhos são o primeiro elemento: o tipo de estudo — o ensaio randomizado, o estudo de coorte, o estudo de caso — com a hierarquia de força que cada desenho carrega. As amostras são o segundo: quem foi estudado —
 
-as características clínicas, os critérios de entrada — a população para a qual o resultado vale. Os comparadores são o terceiro: contra o que o tratamento foi medido — o tratamento usual, a lista de espera, a terapia especializada — a régua da comparação. Os desfechos são o quarto: o que foi medido — a autolesão, o sintoma, o funcionamento.
+o tamanho. as características clínicas, os critérios de entrada — a população para a qual o resultado vale. Os comparadores são o terceiro: contra o que o tratamento foi medido — o tratamento usual, a lista de espera, a terapia especializada — a régua da comparação. Os desfechos são o quarto: o que foi medido — a autolesão, o sintoma,
 
-a qualidade de vida — o produto que o estudo declara. Note que os quatro elementos formam o interrogatório completo do estudo: a leitura crítica é a entrevista que o profissional faz com a literatura — com as mesmas perguntas que a avaliação faz com o paciente. Para o aluno, a pergunta inaugural diante do estudo é a do protocolo:
+o funcionamento. a qualidade de vida — o produto que o estudo declara. Note que os quatro elementos formam o interrogatório completo do estudo: a leitura crítica é a entrevista que o profissional faz com a literatura — com as mesmas perguntas que a avaliação faz com o paciente. Para o aluno, a pergunta inaugural diante do estudo é a
 
-os quatro elementos foram interrogados — desenho, amostra, comparador e desfecho — antes de qualquer conclusão? Por fim, a leitura crítica ensina que estudos se interrogam: desenho, amostra, comparador e desfecho — a competência é o protocolo aplicado à literatura. Dessa forma, Competência do profissional baseado — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um
+do protocolo: os quatro elementos foram interrogados — desenho, amostra, comparador e desfecho — antes de qualquer conclusão? Por fim, a leitura crítica ensina que estudos se interrogam: desenho, amostra, comparador e desfecho — a competência é o protocolo aplicado à literatura. Dessa forma, Competência do profissional baseado em evidências deixa de ser apenas um conteúdo da aula e se
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Competência do profissional baseado em evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Competência do profissional baseado em evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. HIERARQUIAS DE EVIDÊNCIA
 
@@ -238,17 +238,17 @@ aluno de generalizações apressadas, pois cada observação passa a nascer de c
 
 5. PROTEGIDA DE MODAS SEM FUNDAMENTO
 
-Decisões fundamentadas protegem o processo terapêutico acompanhado com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a crítica é a imunidade do profissional. A imunidade se verifica nos sinais: a inovação adotada depois da evidência, e não depois do entusiasmo —; o estudo de caso
+Decisões fundamentadas protegem o processo terapêutico acompanhado com método ao longo do tempo com critério. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a crítica é a imunidade do profissional pouco a pouco. A imunidade se verifica nos sinais: a inovação adotada depois da evidência, e não depois do entusiasmo —;
 
-transportado com as fronteiras sinalizadas —; e a prática que se atualiza nas revisões, e não nas redes. Cada sinal corresponde a um elemento do protocolo funcionando: a hierarquia ponderada, o interrogatório aplicado, a comunicação honesta. Note que a tese fecha o arco com as evidências e os instrumentos: a literatura lida criticamente, os resultados medidos com a bateria, o
+o estudo de caso transportado com as fronteiras sinalizadas —; e a prática que se atualiza nas revisões, e não nas redes ao longo da trajetória. Cada sinal corresponde a um elemento do protocolo funcionando: a hierarquia ponderada, o interrogatório aplicado, a comunicação honesta com calma. Note que a tese fecha o arco com as evidências e os instrumentos: a
 
-tratamento ajustado com os dados — o sistema evidencial completo é a cultura da prática dialética madura. A aula seguinte desenha a rotina que sustenta essa cultura no tempo. Para o aluno, a verificação final é a da imunidade: diante da última inovação que você considerou, o protocolo foi aplicado — ou o entusiasmo decidiu? Por fim, a leitura crítica
+literatura lida criticamente, os resultados medidos com a bateria, o tratamento ajustado com os dados — o sistema evidencial completo é a cultura da prática dialética madura passo a passo. A aula seguinte desenha a rotina que sustenta essa cultura no tempo. Para o aluno, a verificação final é a da imunidade: diante da última inovação que você considerou, o
 
-fecha a aula ligando crítica a segurança: ler bem é praticar seguro — a imunidade contra modas é a competência permanente. Dessa forma, Protegida de modas sem — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
+protocolo foi aplicado — ou o entusiasmo decidiu? Por fim, a leitura crítica fecha a aula ligando crítica a segurança: ler bem é praticar seguro — a imunidade contra modas é a competência permanente. Dessa forma, Protegida de modas sem fundamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura,
 
-a condução do trabalho profissional. Ao aprofundar Protegida de modas sem fundamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Protegida de modas sem, no estudo de leitura crítica de estudos, sustenta uma
+o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Protegida de modas sem fundamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Protegida de modas sem fundamento sustenta
 
-pratica mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Protegida de modas sem fundamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do tempo. Esse cuidado com Protegida de modas sem fundamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -366,7 +366,7 @@ fidelidade sem a aliança abandona o paciente pelo caminho. O cuidado sem métod
 
 da cadeia: o método está presente, o cuidado está presente e os resultados estão verificados — os três elos? Por fim, as boas práticas ensinam que método vira cuidado na relação: o sistema executado com validação — e o cuidado verificado em resultados. Dessa forma, Método em cuidado — trabalhado aqui a partir de boas práticas — deixa de ser
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Método em cuidado no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Método em cuidado no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método.
 
 2. ESTRUTURA, AVALIAÇÃO E TREINO DE HABILIDADES
 

@@ -368,7 +368,7 @@ Converse com uma pessoa de confiança sobre esse critério de escolha, perguntan
 
 2. OBSERVAR COMO VOCÊ SE SENTE APÓS CADA CONVÍVIO
 
-Observe como você se sente depois de cada convívio importante, porque o corpo registra a qualidade das companhias antes da razão conseguir nomeá-la. Mais leve ou mais pequeno? Mais animado ou mais cansado? Essas quatro perguntas simples funcionam como um termômetro afetivo confiável e imediato. Companhias que nutrem deixam o corpo mais solto, a respiração mais funda e a mente mais clara para
+Observe como você se sente depois de cada convívio importante, porque o corpo registra a qualidade das companhias antes da razão conseguir nomeá-la. Mais leve ou mais pequeno? Identificáveis nas suas palavras registradas. Essas quatro perguntas simples funcionam como um termômetro afetivo confiável e imediato. Companhias que nutrem deixam o corpo mais solto, a respiração mais funda e a mente mais clara para
 
 os compromissos seguintes do dia. Companhias que consomem deixam ombros tensos, mandíbula contraída e uma ruminação mental que continua horas depois do encontro ter terminado. Registre essas sensações no seu caderno pessoal logo após cada convívio significativo, enquanto a memória corporal ainda está viva e precisa. Crie uma ficha simples de observação pós-convívio para usar durante todo o período desta aula e também nas semanas
 

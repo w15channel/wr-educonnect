@@ -8,17 +8,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. A PONTE ENTRE O CURSO E A VIDA
 
-Planos pessoais de prática sustentam o que se aprendeu: horários, práticas escolhidas, ritmos, revisões. A aula apresenta formatos de plano pessoal, ajustes de vida real e superação de irregularidades. Plano pessoal é a ponte entre o curso e a vida — e pontes bem-feitas transportam mudanças. Escuta protege o vínculo de forma consistente com registro cuidadoso ao longo do tempo.
+Planos pessoais de prática sustentam o que se aprendeu: horários, práticas escolhidas, ritmos, revisões. A aula apresenta formatos de plano pessoal, ajustes de vida real e superação de irregularidades. Plano pessoal é a ponte entre o curso e a vida — e pontes bem-feitas transportam mudanças. Escuta protege o vínculo de forma consistente com registro cuidadoso ao longo do tempo. Essa é
 
-Essa é a enumeração inaugural do texto-base, e os seus quatro elementos formam o desenho da ponte entre a formação e a vida. Os horários são o primeiro elemento: os blocos fixos da prática instalados no calendário real — os marcos que a constância depende exatamente como nos outros desenhos. As práticas escolhidas são o segundo elemento: o repertório pessoal nomeado
+a enumeração inaugural do texto-base, e os seus quatro elementos formam o desenho da ponte entre a formação e a vida. Os horários são o primeiro elemento: os blocos fixos da prática instalados no calendário real — os marcos que a constância depende exatamente como nos outros desenhos. As práticas escolhidas são o segundo elemento: o repertório pessoal nomeado a partir
 
-a partir do curso inteiro — o que cada pessoa sustenta de fato, e não o catálogo completo. Os ritmos são o terceiro elemento: as intensidades desenhadas por fase da vida — as temporadas fortes e as temporadas leves do mesmo plano. E as revisões são o quarto elemento: as conferências agendadas do plano consigo mesmo — os ajustes renegociados nos marcos.
+do curso inteiro — o que cada pessoa sustenta de fato, e não o catálogo completo. Os ritmos são o terceiro elemento: as intensidades desenhadas por fase da vida — as temporadas fortes e as temporadas leves do mesmo plano. E as revisões são o quarto elemento: as conferências agendadas do plano consigo mesmo — os ajustes renegociados nos marcos. Os
 
-Os quatro elementos juntos são a ponte completa. Note que a enumeração funda a aula: os formatos de plano pessoal, os ajustes de vida real e a superação de irregularidades são os três gestos desdobrados. A aula inteira é o desenho do sustentar o que se aprendeu. Para o aluno, a pergunta inaugural diante da própria prática é a da ponte: horários.
+quatro elementos juntos são a ponte completa. Note que a enumeração funda a aula: os formatos de plano pessoal, os ajustes de vida real e a superação de irregularidades são os três gestos desdobrados. A aula inteira é o desenho do sustentar o que se aprendeu. Para o aluno, a pergunta inaugural diante da própria prática é a da ponte: horários.
 
-práticas, ritmos e revisões estão desenhados — com os quatro elementos nomeados no plano? Por fim, o plano ensina que o curso termina e a prática continua pelo desenho: horários, escolhas e ritmos — a ponte bem-feita transporta a mudança da sala para a vida. Dessa forma, A ponte entre o — trabalhado aqui a partir de plano pessoal de prática — deixa de
+práticas, ritmos e revisões estão desenhados — com os quatro elementos nomeados no plano? Por fim, o plano ensina que o curso termina e a prática continua pelo desenho: horários, escolhas e ritmos — a ponte bem-feita transporta a mudança da sala para a vida. Dessa forma, A ponte entre o curso e a vida deixa de ser apenas um conteúdo
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A ponte entre o curso e a vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A ponte entre o curso e a vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente.
 
 2. FORMATOS DE PLANO PESSOAL
 
@@ -269,17 +269,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. CONSENTIMENTO, ESCOPOS, LIMITES E RESPONSABILIDADE
 
-A prática ética trata de consentimento, escopos, limites e responsabilidade com grupos. A aula revisa códigos de conduta, dilemas comuns e deveres profissionais. Ética praticada protege todos — e proteção é o compromisso primário de quem facilita. Responsabilidade é a base da confiança profissional. Supervisão regular corrige rotas com método com critério ao longo do tempo. Essa é a definição inaugural do texto-base.
+A prática ética trata de consentimento, escopos, limites e responsabilidade com grupos. A aula revisa códigos de conduta, dilemas comuns e deveres profissionais. Ética praticada protege todos — e proteção é o compromisso primário de quem facilita. Responsabilidade é a base da confiança profissional. Supervisão regular corrige rotas com método com critério ao longo do tempo. Essa é a definição inaugural
 
-e a sua enumeração quádrupla forma o inventário completo do agir ético na sala. O consentimento é o primeiro objeto: a pessoa informada e escolhendo a prática — os termos, as possibilidades e os limites nomeados antes da primeira sessão. Os escopos são o segundo objeto: o território da oferta delimitado — o que a prática atencional alcança e o que ela não trata.
+do texto-base. e a sua enumeração quádrupla forma o inventário completo do agir ético na sala. O consentimento é o primeiro objeto: a pessoa informada e escolhendo a prática — os termos, as possibilidades e os limites nomeados antes da primeira sessão. Os escopos são o segundo objeto: o território da oferta delimitado — o que a prática atencional alcança
 
-declarado à sala. Os limites são o terceiro objeto: as fronteiras dos papéis sustentadas — o calor humano sem a invasão das funções. E a responsabilidade com grupos é o quarto objeto: o coletivo inteiro como o destinatário do cuidado — a presença do facilitador governada também pelo que acontece entre os participantes. Os quatro objetos juntos são a prática
+e o que ela não trata. declarado à sala. Os limites são o terceiro objeto: as fronteiras dos papéis sustentadas — o calor humano sem a invasão das funções. E a responsabilidade com grupos é o quarto objeto: o coletivo inteiro como o destinatário do cuidado — a presença do facilitador governada também pelo que acontece entre os participantes. Os
 
-ética completa. Note que a definição funda a aula: a revisão dos códigos de conduta, dos dilemas comuns e dos deveres profissionais é o gesto desdobrado. A aula inteira é o desenho da ética tornado verificação cotidiana. Para o aluno, a pergunta inaugural diante da sala é a do inventário: consentimento, escopos, limites e responsabilidade estão declarados — com os
+quatro objetos juntos são a prática ética completa. Note que a definição funda a aula: a revisão dos códigos de conduta, dos dilemas comuns e dos deveres profissionais é o gesto desdobrado. A aula inteira é o desenho da ética tornado verificação cotidiana. Para o aluno, a pergunta inaugural diante da sala é a do inventário: consentimento, escopos, limites e
 
-quatro objetos nomeados antes da sessão? Por fim, a ética ensina que proteger se desenha em quatro frentes: consentir, delimitar e responsabilizar — a prática segura é a que declara as suas fronteiras antes de tocar qualquer conteúdo. Dessa forma, Consentimento, escopos, limites e — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteúdo
+responsabilidade estão declarados — com os quatro objetos nomeados antes da sessão? Por fim, a ética ensina que proteger se desenha em quatro frentes: consentir, delimitar e responsabilizar — a prática segura é a que declara as suas fronteiras antes de tocar qualquer conteúdo. Dessa forma, Consentimento, escopos, limites e responsabilidade deixa de ser apenas um conteúdo da aula e
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Consentimento, escopos, limites e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
+se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Consentimento, escopos, limites e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. CÓDIGOS DE CONDUTA
 
@@ -412,15 +412,15 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. O CONVITE FINAL DE CONTINUAR
 
-Limites definidos protegem atendimentos de forma consistente com registro cuidadoso ao longo do tempo. Escuta atenta evita equívocos frequentes com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do curso inteiro: o continuar é o produto de todos os desenhos anteriores. O continuar se verifica nos sinais: o
+Limites definidos protegem atendimentos de forma consistente com registro cuidadoso ao longo do tempo. Escuta atenta evita equívocos frequentes com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do curso inteiro: o continuar é o produto de todos os desenhos anteriores. O continuar se verifica nos sinais: o plano
 
-plano pessoal sustentando a prática atravessada nas temporadas da vida —; a supervisão mantendo a condução afiada nas sessões ao longo dos anos —; e os caminhos escolhidos com consciência sustentando a carreira inteira do facilitador formado. Cada sinal corresponde a um caminho da enumeração funcionando: especializar, manter, pertencer, contribuir. Note que a tese fecha o arco com a enumeração inaugural: especializações.
+pessoal sustentando a prática atravessada nas temporadas da vida —; a supervisão mantendo a condução afiada nas sessões ao longo dos anos —; e os caminhos escolhidos com consciência sustentando a carreira inteira do facilitador formado. Cada sinal corresponde a um caminho da enumeração funcionando: especializar, manter, pertencer, contribuir. Note que a tese fecha o arco com a enumeração inaugural: especializações.
 
-grupos mantidos, comunidades de prática e contribuições ao campo são exatamente os caminhos que sustentam carreiras inteiras — o mapa e a travessia são o mesmo desenho visto do plano e dos anos. Para o aluno, a verificação final é a do continuar: os seus próximos passos estão desenhados com consciência — com a prática continuando verificavelmente depois do curso?
+grupos mantidos, comunidades de prática e contribuições ao campo são exatamente os caminhos que sustentam carreiras inteiras — o mapa e a travessia são o mesmo desenho visto do plano e dos anos. Para o aluno, a verificação final é a do continuar: os seus próximos passos estão desenhados com consciência — com a prática continuando verificavelmente depois do curso? Por
 
-Por fim, os próximos passos fecham o curso ligando formação a carreira: a formação termina e a prática continua — o convite final é continuar conscientemente pelo resto da vida profissional. Dessa forma, O convite final de continuar deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
+fim, os próximos passos fecham o curso ligando formação a carreira: a formação termina e a prática continua — o convite final é continuar conscientemente pelo resto da vida profissional. Dessa forma, O convite final de continuar deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O convite final de continuar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse aprofundamento em O convite final de dentro de próximos passos também protege o
+longo do tempo. o planejamento e a condução do trabalho profissional. Ao aprofundar O convite final de continuar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse aprofundamento em O convite final de continuar também protege o
 
 aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O convite final de continuar sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 

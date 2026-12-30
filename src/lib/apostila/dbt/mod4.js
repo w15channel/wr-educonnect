@@ -22,17 +22,17 @@ conteúdo da aula e se transforma em critério permanente de qualidade para a le
 
 2. PRINCÍPIOS DE ACEITAÇÃO DA DBT
 
-A aula apresenta os princípios de aceitação da DBT, e este tópico os organiza na arquitetura que o grupo de habilidades ensina. O primeiro princípio é o da realidade como ela é: os fatos não precisam da nossa aprovação para existir — a dor, a perda e o limite estão dados, e a luta contra a sua existência é o sofrimento acrescido.
+A aula apresenta os princípios de aceitação da DBT, e este tópico os organiza na arquitetura que o grupo de habilidades ensina com critério. O primeiro princípio é o da realidade como ela é: os fatos não precisam da nossa aprovação para existir — a dor, a perda e o limite estão dados, e a luta contra a sua existência é
 
-O segundo é o da causa e efeito: a realidade é a cadeia dos acontecimentos — aceitar é reconhecer a cadeia, e não apenas o elo presente. O terceiro é o do momento presente: a aceitação acontece agora — a realidade aceita é a deste instante, praticada sessão a sessão, como a atenção plena do módulo anterior. Note que os
+o sofrimento acrescido pouco a pouco. O segundo é o da causa e efeito: a realidade é a cadeia dos acontecimentos — aceitar é reconhecer a cadeia, e não apenas o elo presente ao longo da trajetória. O terceiro é o do momento presente: a aceitação acontece agora — a realidade aceita é a deste instante, praticada sessão a sessão, como
 
-princípios têm a sua função no sistema: eles sustentam a tolerância ao mal-estar dos módulos seguintes — sem a aceitação da realidade, a crise é atravessada em guerra interna permanente. A aceitação é o solo; a tolerância é a construção. Para o aluno, o ensino declara os três princípios com os seus exercícios — a arquitetura tornada prática no grupo.
+a atenção plena do módulo anterior com calma. Note que os princípios têm a sua função no sistema: eles sustentam a tolerância ao mal-estar dos módulos seguintes — sem a aceitação da realidade, a crise é atravessada em guerra interna permanente passo a passo. A aceitação é o solo; a tolerância é a construção. Para o aluno, o ensino declara
 
-Por fim, os princípios ensinam que aceitar tem fundamento: realidade, causalidade e presente — a base da tolerância é uma postura ensinável. Dessa forma, Princípios de aceitação da — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
+os três princípios com os seus exercícios — a arquitetura tornada prática no grupo. Por fim, os princípios ensinam que aceitar tem fundamento: realidade, causalidade e presente — a base da tolerância é uma postura ensinável. Dessa forma, Princípios de aceitação da DBT deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-a condução do trabalho profissional. Ao aprofundar Princípios de aceitação da DBT, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Princípios de aceitação da, no estudo de aceitação da realidade, sustenta uma prática
+a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Princípios de aceitação da DBT, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Princípios de aceitação da DBT
 
-mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Princípios de aceitação da DBT significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do tempo. Investir tempo em Princípios de aceitação da DBT significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. FUNDAMENTOS COMPORTAMENTAIS
 
@@ -64,17 +64,17 @@ pratica mais consistente, porque organiza a observação, orienta a escuta e fav
 
 5. MUDANÇAS REAIS COMEÇAM NO REAL
 
-A supervisão protege a prática realizada de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a aceitação não é o fim do caminho — é a sua condição de partida. A mudança real começa no real porque só o real pode ser mudado: a energia
+A supervisão protege a prática realizada de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a aceitação não é o fim do caminho — é a sua condição de partida. A mudança real começa no real porque só o real pode ser mudado:
 
-gasta negando o fato não está disponível para alterar o que o fato permite alterar. O paciente que aceita a perda concreta pode construir a vida que a perda ainda permite; o que a nega permanece preso à vida que já não existe. A aceitação é, nesse sentido exato, a alavanca da mudança — a síntese dialética tornada movimento. Note que a tese fecha o
+a energia gasta negando o fato não está disponível para alterar o que o fato permite alterar. O paciente que aceita a perda concreta pode construir a vida que a perda ainda permite; o que a nega permanece preso à vida que já não existe. A aceitação é, nesse sentido exato, a alavanca da mudança — a síntese dialética tornada movimento. Note
 
-arco com os fundamentos do curso: a aceitação e a mudança como gestos simultâneos — a postura do terapeuta é a postura que o paciente aprende. O módulo seguinte construirá sobre esta base as técnicas de sobrevivência às crises. Para o aluno, a verificação final é a da alavanca: diante do fato doloroso deste caso, a energia está liberada para a mudança possível — ou
+que a tese fecha o arco com os fundamentos do curso: a aceitação e a mudança como gestos simultâneos — a postura do terapeuta é a postura que o paciente aprende. O módulo seguinte construirá sobre esta base as técnicas de sobrevivência às crises. Para o aluno, a verificação final é a da alavanca: diante do fato doloroso deste caso, a
 
-presa na negação do fato? Por fim, a aceitação fecha a aula ligando realidade a mudança: começar no real é o primeiro passo — e o passo dado no real é o que sustenta todos os seguintes. Dessa forma, Mudanças reais começam no — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteúdo da aula e se transforma em
+energia está liberada para a mudança possível — ou presa na negação do fato? Por fim, a aceitação fecha a aula ligando realidade a mudança: começar no real é o primeiro passo — e o passo dado no real é o que sustenta todos os seguintes. Dessa forma, Mudanças reais começam no real deixa de ser apenas um conteúdo da aula
 
-critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Mudanças reais começam no real, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Mudanças reais começam no, no estudo de aceitação
+e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Mudanças reais começam no real, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com
 
-da realidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Mudanças reais começam no real significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
+Mudanças reais começam no real sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas. Investir tempo em Mudanças reais começam no real significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -269,17 +269,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. DOR QUE SE SUPORTA SEM AMPLIFICAR
 
-A dor emocional, como a física, se tolera com estratégias — sem pânico nem fuga desesperada. A aula apresenta posturas de tolerância, autocompaixão prática e a lógica do sofrimento que se suporta versus o sofrimento que se amplifica. Tolerância treinada amplia janelas — e janelas amplas vivem melhor. Estudo contínuo qualifica a escuta profissional de forma consistente com registro cuidadoso ao longo do tempo.
+A dor emocional, como a física, se tolera com estratégias — sem pânico nem fuga desesperada. A aula apresenta posturas de tolerância, autocompaixão prática e a lógica do sofrimento que se suporta versus o sofrimento que se amplifica. Tolerância treinada amplia janelas — e janelas amplas vivem melhor. Estudo contínuo qualifica a escuta profissional de forma consistente com registro cuidadoso ao longo
 
-Essa é a tese inaugural desta aula, e sua comparação com a dor física indica o mecanismo: a dor emocional também tem o seu limiar, a sua duração e as suas estratégias de manejo. A primeira metade da comparação é a do limiar: a dor emocional intensa ultrapassa a janela do suportável e dispara o pânico ou a fuga —
+do tempo. Essa é a tese inaugural desta aula, e sua comparação com a dor física indica o mecanismo: a dor emocional também tem o seu limiar, a sua duração e as suas estratégias de manejo. A primeira metade da comparação é a do limiar: a dor emocional intensa ultrapassa a janela do suportável e dispara o pânico ou a fuga —
 
-os dois comportamentos que o texto-base recusa. A segunda é a da duração: a dor, física ou emocional, é um pico temporal — ela cede com o tempo, desde que não seja realimentada. A terceira é a das estratégias: como a dor física se maneja com a imobilização, o distanciamento e o analgésico, a dor emocional se maneja com a postura.
+os dois comportamentos que o texto-base recusa. A segunda é a da duração: a dor, física ou emocional, é um pico temporal — ela cede com o tempo, desde que não seja realimentada. A terceira é a das estratégias: como a dor física se maneja com a imobilização, o distanciamento e o analgésico, a dor emocional se maneja com a postura. a
 
-a distração e a aceitação — o repertório de sobrevivência da aula anterior, aqui aprofundado como tolerância. Note que a comparação não banaliza: a dor emocional não é "menor" que a física — é manejável pelos mesmos princípios, o que é uma notícia de esperança clínica. O que a física ensina há séculos, a emoção pode aprender. Para o aluno, a pergunta inaugural
+distração e a aceitação — o repertório de sobrevivência da aula anterior, aqui aprofundado como tolerância. Note que a comparação não banaliza: a dor emocional não é "menor" que a física — é manejável pelos mesmos princípios, o que é uma notícia de esperança clínica. O que a física ensina há séculos, a emoção pode aprender. Para o aluno, a pergunta
 
-diante da dor presente é a da janela: onde está o limiar deste paciente — e que estratégia o mantém dentro dele? Por fim, a tolerância ensina que a dor emocional tem manejo: limiar, duração e estratégia — sem pânico nem fuga, a dor se atravessa. Dessa forma, Dor que se suporta — trabalhado aqui a partir de tolerância à dor emocional — deixa de
+inaugural diante da dor presente é a da janela: onde está o limiar deste paciente — e que estratégia o mantém dentro dele? Por fim, a tolerância ensina que a dor emocional tem manejo: limiar, duração e estratégia — sem pânico nem fuga, a dor se atravessa. Dessa forma, Dor que se suporta sem amplificar deixa de ser apenas um conteúdo
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Dor que se suporta sem amplificar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Dor que se suporta sem amplificar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. POSTURAS DE TOLERÂNCIA
 
@@ -356,17 +356,17 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 1. HABILIDADES QUE SAEM DA SESSÃO
 
-Habilidades só funcionam quando praticadas e generalizadas — usadas fora da sessão, em contextos reais. A aula apresenta formas de treino, diários de habilidades e estratégias de generalização. Habilidade que se generaliza vira recurso de vida — e recursos de vida sustentam recuperações. Com método, critério claro evita erros com método de forma consistente ao longo do tempo. Essa é a tese inaugural desta aula.
+Habilidades só funcionam quando praticadas e generalizadas — usadas fora da sessão, em contextos reais. A aula apresenta formas de treino, diários de habilidades e estratégias de generalização. Habilidade que se generaliza vira recurso de vida — e recursos de vida sustentam recuperações. Com método, critério claro evita erros com método de forma consistente ao longo do tempo. Essa é a tese inaugural desta
 
-e sua condição dupla define o objetivo de todo o currículo: a habilidade que não atravessa a porta da sala não regula nada. A prática é o primeiro requisito: a habilidade ensaiada na sessão é uma primeira versão — ela só se consolida com a repetição nas situações reais, onde a ativação, o contexto e as pessoas reais a testam. A generalização é o segundo:
+aula. e sua condição dupla define o objetivo de todo o currículo: a habilidade que não atravessa a porta da sala não regula nada. A prática é o primeiro requisito: a habilidade ensaiada na sessão é uma primeira versão — ela só se consolida com a repetição nas situações reais, onde a ativação, o contexto e as pessoas reais a testam. A generalização é
 
-a habilidade treinada num contexto precisa funcionar nos outros — a observação que serve na sessão precisa servir na fila, na conversa difícil, na crise das três da manhã. As duas condições juntas formam o critério de conclusão de cada família do currículo. Note que a DBT foi desenhada exatamente para esse problema: o coaching telefônico existe para sustentar a transferência no momento da necessidade
+o segundo: a habilidade treinada num contexto precisa funcionar nos outros — a observação que serve na sessão precisa servir na fila, na conversa difícil, na crise das três da manhã. As duas condições juntas formam o critério de conclusão de cada família do currículo. Note que a DBT foi desenhada exatamente para esse problema: o coaching telefônico existe para sustentar a transferência no
 
-— a arquitetura do tratamento já prevê a travessia da sala para a vida. A aula inteira detalha os gestos dessa travessia. Para o aluno, a pergunta inaugural diante de cada habilidade ensinada é a da travessia: onde ela será praticada esta semana, e como a sua generalização será verificada? Por fim, a generalização ensina que a sala é o ensaio: a vida é a
+momento da necessidade — a arquitetura do tratamento já prevê a travessia da sala para a vida. A aula inteira detalha os gestos dessa travessia. Para o aluno, a pergunta inaugural diante de cada habilidade ensinada é a da travessia: onde ela será praticada esta semana, e como a sua generalização será verificada? Por fim, a generalização ensina que a sala é o ensaio:
 
-apresentação — e a habilidade só funciona quando apresentada. Dessa forma, Habilidades que saem da sessão deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Habilidades que saem da no contexto de prática e generalização
+a vida é a apresentação — e a habilidade só funciona quando apresentada. Dessa forma, Habilidades que saem da sessão deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Habilidades que saem da sessão,
 
-de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Ao longo da formação em prática e generalização de, Habilidades que saem da será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Ao longo da formação em prática e generalização de, Habilidades que saem da será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 2. FORMAS DE TREINO
 

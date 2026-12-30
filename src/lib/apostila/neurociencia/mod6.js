@@ -50,17 +50,17 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 4. RISCO, PROTEÇÃO E PRIMEIRA INFÂNCIA
 
-Fatores de risco e proteção e implicações para primeira infância completam a apresentação do texto-base, e este tópico desenha os dois territórios de cuidado: o que ameaça e o que sustenta o desenvolvimento em curso. Os riscos percorrem a sua tipologia: as exposições nocivas nomeadas — as substâncias, as infecções e os estresses severos atravessando as janelas abertas —; as
+Fatores de risco e proteção e implicações para primeira infância completam a apresentação do texto-base, e este tópico desenha os dois territórios de cuidado: o que ameaça e o que sustenta o desenvolvimento em curso ao longo do tempo. Os riscos percorrem a sua tipologia: as exposições nocivas nomeadas — as substâncias, as infecções e os estresses severos atravessando as janelas
 
-privações desenhadas — os estímulos de que as sequências precisam faltando nos tempos em que a poda decide —; e as proteções instaladas — a nutrição, o sono, o vínculo e a estimulação sustentando as quatro sequências dia após dia. Cada elemento é o desenvolvimento governado: ameaçar atravessa, privar falta, proteger sustenta. Note que a proteção é exatamente o inventário
+abertas —; as privações desenhadas — os estímulos de que as sequências precisam faltando nos tempos em que a poda decide —; e as proteções instaladas — a nutrição, o sono, o vínculo e a estimulação sustentando as quatro sequências dia após dia com critério. Cada elemento é o desenvolvimento governado: ameaçar atravessa, privar falta, proteger sustenta pouco a pouco.
 
-das condições que as sequências exigem: matéria-prima, endereços, velocidade e escultura pelo uso. Cuidar da primeira infância é garantir as quatro obras nos seus tempos. Para o aluno, o desenho declara risco e proteção do caso: as exposições nomeadas por criança acompanhada, com as proteções correspondentes instaladas no plano de cuidado. Por fim, os fatores ensinam que desenvolver é ser
+Note que a proteção é exatamente o inventário das condições que as sequências exigem: matéria-prima, endereços, velocidade e escultura pelo uso. Cuidar da primeira infância é garantir as quatro obras nos seus tempos. Para o aluno, o desenho declara risco e proteção do caso: as exposições nomeadas por criança acompanhada, com as proteções correspondentes instaladas no plano de cuidado. Por
 
-protegido nos tempos certos: o risco atravessa a janela, a proteção a sustenta — a primeira infância é o futuro do cérebro decidido dia após dia. Dessa forma, Risco, proteção e primeira infância deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
+fim, os fatores ensinam que desenvolver é ser protegido nos tempos certos: o risco atravessa a janela, a proteção a sustenta — a primeira infância é o futuro do cérebro decidido dia após dia. Dessa forma, Risco, proteção e primeira infância deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Risco, proteção e primeira infância, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse cuidado com Risco, proteção e primeira, no estudo de desenvolvimento cerebral, sustenta uma
+com método com critério ao longo do tempo. o planejamento e a condução do trabalho profissional. Ao aprofundar Risco, proteção e primeira infância, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse cuidado com Risco, proteção e
 
-prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Risco, proteção e primeira infância significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
+primeira infância sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas dia após dia. Investir tempo em Risco, proteção e primeira infância significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 5. TEMPOS BIOLÓGICOS RESPEITADOS
 
