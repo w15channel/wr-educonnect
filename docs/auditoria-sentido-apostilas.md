@@ -1,0 +1,220 @@
+# Auditoria de sentido das apostilas — relatório (2026-12-30)
+
+## Sumário executivo
+
+Auditoria sobre as 1.125 aulas / 40.500 parágrafos de todas as apostilas, motivada por relato de texto sem sentido no curso de beleza (`criatividade-solucao-problemas` — Descubra sua Própria Beleza).
+
+- **1.023 aulas OK** (nenhum parágrafo afetado)
+- **38 aulas PARCIAIS** (alguns parágrafos degradados)
+- **64 aulas QUEBRADAS** (≥50% dos parágrafos sem sentido)
+
+O defeito concentra-se em **3 cursos integralmente quebrados** (75 aulas) + degradação parcial em 2 cursos. Os outros 25 cursos estão limpos por todas as métricas.
+
+## Método
+
+Cada parágrafo (6 por tópico × 6 tópicos = 36 por aula) foi medido por:
+
+- **Densidade de "qualquer"**: o texto degradado é uma salada de palavras embaralhadas com enxerto massivo dessa palavra.
+- **Diversidade lexical (TTR)**: palavras únicas ÷ total. Texto são ≈ 0,75–0,9; salada ≈ 0,3–0,5.
+
+Parágrafo classificado como **salada** se densidade de "qualquer" ≥ 5%. Aula **QUEBRADA** se ≥50% dos parágrafos são salada; **PARCIAL** se tem salada mas <50%.
+
+Limitação: a métrica detecta este gerador específico de texto degradado. Cursos "OK" foram validados também por diversidade lexical (≈0% parágrafos abaixo de 0,5), mas uma leitura humana integral de 1.023 aulas não é viável; recomenda-se amostragem.
+
+## Resultado global
+
+| Métrica | Valor |
+|---|---|
+| Aulas analisadas | 1.125 |
+| Parágrafos analisados | 40.500 |
+| Parágrafos-salada | 2.346 (5,8%) |
+| Parágrafos de baixa diversidade (TTR ≤ 0,5) | 2.244 (5,5%) |
+| Aulas OK | 1.023 |
+| Aulas parciais | 38 |
+| Aulas quebradas (≥50% salada) | 64 |
+
+A degradação é uniforme por posição do parágrafo (P1–P6 entre 4,8% e 6,1%) porque nos cursos afetados ela atravessa a aula inteira.
+
+Vocabulário dominante nos parágrafos-salada: `qualquer` (26.666×), `uma` (12.832×), `inteira` (6.241×), `presente` (5.660×), `vez` (4.105×), `entrega` (3.915×), `nenhuma` (3.113×), `anos` (2.966×), `calmo` (2.892×) — assinatura clara do gerador defeituoso, não de escrita humana.
+
+## Por curso
+
+| Curso | Aulas | Aulas c/ salada | Quebradas | % parágrafos salada | % baixa diversidade |
+|---|---|---|---|---|---|
+| lideranca-equipes | 25 | 25 | 25 | 97,2% | 86,2% |
+| criatividade-solucao-problemas | 25 | 25 | 25 | 97,1% | 79,2% |
+| sono-qualidade-vida | 25 | 19 | 14 | 55,0% | 81,6% |
+| tecnicas-estudo-aprendizagem | 25 | 23 | 0 | 9,7% | 0,4% |
+| comunicacao-assertiva | 25 | 9 | 0 | 1,4% | 0,0% |
+| autoestima-autoimagem | 25 | 1 | 0 | 0,2% | 0,0% |
+| demais 24 cursos (aba, act, tcc, psicanalise, noivos, etc.) | 1.000 | 0 | 0 | 0,0% | ≈0% |
+
+Notas:
+- `autoestima-autoimagem`: 1 parágrafo sinalizado é **falso positivo** (uso legítimo de "qualquer" ×3 em prosa correta).
+- `comunicacao-assertiva` e `tecnicas-estudo-aprendizagem`: degradação mais branda (frases telegráficas encadeadas, sentido parcial), mas ainda imprópria para alunos.
+- `sono-qualidade-vida`: 81,6% de parágrafos com baixa diversidade — mesmo os parágrafos abaixo do limiar de "qualquer" são repetitivos e degradados; tratar como curso quebrado.
+
+## Exemplos reais (verbatim)
+
+### criatividade-solucao-problemas M1 A1 (curso de beleza — curso relatado)
+
+> O que a sociedade vende como beleza entrega molde inteira qualquer uma qualquer presente. Presente qualquer uma inteira qualquer molde beleza como vende sociedade que o entrega imagens inteira qualquer uma cercados vivemos
+
+### lideranca-equipes
+
+> O que é liderança entrega influência inteira qualquer uma pessoas qualquer uma presente. Presente qualquer uma pessoas qualquer uma inteira qualquer influência liderança é que o entrega equipe inteira qualquer uma rumo qualquer uma objetivo qualquer comum qualquer em vez ordem qualquer nenhuma presente calmo anos.
+
+### sono-qualidade-vida
+
+> com acolhimento completo entregam acordo justo qualquer assunto idade seguinte qualquer dia presente anos. Qualquer dia seguinte com acordo justo idade histórica sai conversado calmo dos dois lados juntos presentes calmos hoje anos casa.
+
+### tecnicas-estudo-aprendizagem (degradação parcial)
+
+> Expressões universais do rosto são lidas por qualquer pessoa em qualquer lugar. Lugar qualquer do mundo lê alegria, tristeza, raiva e medo sem tradução nenhuma. Nenhuma tradução necessária quando o rosto fala língua humana comum presente ali.
+
+### comunicacao-assertiva (degradação parcial)
+
+> Gritada razão certa perde para silêncio calmo em qualquer conversa. Qualquer conversa tensa pede baixar o tom antes do argumento. Antes argumento, o tom decide se a sala escuta ou se defende.
+
+## Listagem aula a aula — cursos afetados (102 aulas)
+
+### criatividade-solucao-problemas (25 aulas)
+
+| Aula | Classe | Parágrafos-salada | Baixa diversidade |
+|---|---|---|---|
+| M1 A1 | QUEBRADA | 35/36 | 27/36 |
+| M1 A2 | QUEBRADA | 35/36 | 22/36 |
+| M1 A3 | QUEBRADA | 35/36 | 31/36 |
+| M1 A4 | QUEBRADA | 34/36 | 17/36 |
+| M1 A5 | QUEBRADA | 35/36 | 24/36 |
+| M2 A1 | QUEBRADA | 35/36 | 27/36 |
+| M2 A2 | QUEBRADA | 35/36 | 30/36 |
+| M2 A3 | QUEBRADA | 35/36 | 26/36 |
+| M2 A4 | QUEBRADA | 35/36 | 31/36 |
+| M2 A5 | QUEBRADA | 35/36 | 32/36 |
+| M3 A1 | QUEBRADA | 35/36 | 28/36 |
+| M3 A2 | QUEBRADA | 35/36 | 31/36 |
+| M3 A3 | QUEBRADA | 35/36 | 32/36 |
+| M3 A4 | QUEBRADA | 35/36 | 24/36 |
+| M3 A5 | QUEBRADA | 35/36 | 29/36 |
+| M4 A1 | QUEBRADA | 35/36 | 27/36 |
+| M4 A2 | QUEBRADA | 35/36 | 32/36 |
+| M4 A3 | QUEBRADA | 35/36 | 29/36 |
+| M4 A4 | QUEBRADA | 35/36 | 31/36 |
+| M4 A5 | QUEBRADA | 35/36 | 30/36 |
+| M5 A1 | QUEBRADA | 35/36 | 32/36 |
+| M5 A2 | QUEBRADA | 35/36 | 29/36 |
+| M5 A3 | QUEBRADA | 35/36 | 28/36 |
+| M5 A4 | QUEBRADA | 35/36 | 30/36 |
+| M5 A5 | QUEBRADA | 35/36 | 34/36 |
+
+### lideranca-equipes (25 aulas)
+
+| Aula | Classe | Parágrafos-salada | Baixa diversidade |
+|---|---|---|---|
+| M1 A1 | QUEBRADA | 35/36 | 35/36 |
+| M1 A2 | QUEBRADA | 35/36 | 32/36 |
+| M1 A3 | QUEBRADA | 35/36 | 33/36 |
+| M1 A4 | QUEBRADA | 35/36 | 34/36 |
+| M1 A5 | QUEBRADA | 35/36 | 35/36 |
+| M2 A1 | QUEBRADA | 35/36 | 31/36 |
+| M2 A2 | QUEBRADA | 35/36 | 34/36 |
+| M2 A3 | QUEBRADA | 35/36 | 33/36 |
+| M2 A4 | QUEBRADA | 35/36 | 33/36 |
+| M2 A5 | QUEBRADA | 35/36 | 32/36 |
+| M3 A1 | QUEBRADA | 35/36 | 34/36 |
+| M3 A2 | QUEBRADA | 35/36 | 32/36 |
+| M3 A3 | QUEBRADA | 35/36 | 32/36 |
+| M3 A4 | QUEBRADA | 35/36 | 32/36 |
+| M3 A5 | QUEBRADA | 35/36 | 29/36 |
+| M4 A1 | QUEBRADA | 35/36 | 33/36 |
+| M4 A2 | QUEBRADA | 35/36 | 28/36 |
+| M4 A3 | QUEBRADA | 35/36 | 25/36 |
+| M4 A4 | QUEBRADA | 35/36 | 32/36 |
+| M4 A5 | QUEBRADA | 35/36 | 30/36 |
+| M5 A1 | QUEBRADA | 35/36 | 24/36 |
+| M5 A2 | QUEBRADA | 35/36 | 26/36 |
+| M5 A3 | QUEBRADA | 35/36 | 28/36 |
+| M5 A4 | QUEBRADA | 35/36 | 28/36 |
+| M5 A5 | QUEBRADA | 35/36 | 31/36 |
+
+### tecnicas-estudo-aprendizagem (23 aulas)
+
+| Aula | Classe | Parágrafos-salada | Baixa diversidade |
+|---|---|---|---|
+| M1 A1 | PARCIAL | 1/36 | 0/36 |
+| M1 A2 | PARCIAL | 1/36 | 0/36 |
+| M1 A3 | PARCIAL | 5/36 | 0/36 |
+| M1 A4 | PARCIAL | 3/36 | 0/36 |
+| M1 A5 | PARCIAL | 1/36 | 0/36 |
+| M2 A2 | PARCIAL | 1/36 | 0/36 |
+| M2 A3 | PARCIAL | 2/36 | 0/36 |
+| M2 A4 | PARCIAL | 3/36 | 0/36 |
+| M2 A5 | PARCIAL | 6/36 | 0/36 |
+| M3 A1 | PARCIAL | 6/36 | 0/36 |
+| M3 A2 | PARCIAL | 4/36 | 0/36 |
+| M3 A3 | PARCIAL | 4/36 | 0/36 |
+| M3 A4 | PARCIAL | 6/36 | 0/36 |
+| M3 A5 | PARCIAL | 4/36 | 0/36 |
+| M4 A1 | PARCIAL | 8/36 | 0/36 |
+| M4 A3 | PARCIAL | 6/36 | 0/36 |
+| M4 A4 | PARCIAL | 5/36 | 0/36 |
+| M4 A5 | PARCIAL | 4/36 | 0/36 |
+| M5 A1 | PARCIAL | 4/36 | 2/36 |
+| M5 A2 | PARCIAL | 3/36 | 0/36 |
+| M5 A3 | PARCIAL | 2/36 | 0/36 |
+| M5 A4 | PARCIAL | 3/36 | 1/36 |
+| M5 A5 | PARCIAL | 5/36 | 1/36 |
+
+### sono-qualidade-vida (19 aulas)
+
+| Aula | Classe | Parágrafos-salada | Baixa diversidade |
+|---|---|---|---|
+| M1 A1 | PARCIAL | 3/36 | 16/36 |
+| M1 A2 | PARCIAL | 1/36 | 24/36 |
+| M1 A3 | PARCIAL | 3/36 | 21/36 |
+| M2 A3 | PARCIAL | 1/36 | 27/36 |
+| M3 A1 | PARCIAL | 11/36 | 26/36 |
+| M3 A2 | QUEBRADA | 25/36 | 29/36 |
+| M3 A3 | QUEBRADA | 32/36 | 26/36 |
+| M3 A4 | QUEBRADA | 35/36 | 32/36 |
+| M3 A5 | QUEBRADA | 34/36 | 33/36 |
+| M4 A1 | QUEBRADA | 35/36 | 34/36 |
+| M4 A2 | QUEBRADA | 35/36 | 34/36 |
+| M4 A3 | QUEBRADA | 35/36 | 33/36 |
+| M4 A4 | QUEBRADA | 35/36 | 34/36 |
+| M4 A5 | QUEBRADA | 35/36 | 33/36 |
+| M5 A1 | QUEBRADA | 35/36 | 34/36 |
+| M5 A2 | QUEBRADA | 35/36 | 34/36 |
+| M5 A3 | QUEBRADA | 35/36 | 33/36 |
+| M5 A4 | QUEBRADA | 35/36 | 31/36 |
+| M5 A5 | QUEBRADA | 35/36 | 34/36 |
+
+### comunicacao-assertiva (9 aulas)
+
+| Aula | Classe | Parágrafos-salada | Baixa diversidade |
+|---|---|---|---|
+| M1 A4 | PARCIAL | 1/36 | 0/36 |
+| M2 A4 | PARCIAL | 1/36 | 0/36 |
+| M3 A4 | PARCIAL | 1/36 | 0/36 |
+| M4 A3 | PARCIAL | 2/36 | 0/36 |
+| M4 A4 | PARCIAL | 1/36 | 0/36 |
+| M5 A1 | PARCIAL | 1/36 | 0/36 |
+| M5 A3 | PARCIAL | 4/36 | 0/36 |
+| M5 A4 | PARCIAL | 1/36 | 0/36 |
+| M5 A5 | PARCIAL | 1/36 | 0/36 |
+
+### autoestima-autoimagem (1 aulas)
+
+| Aula | Classe | Parágrafos-salada | Baixa diversidade |
+|---|---|---|---|
+| M3 A2 | PARCIAL | 2/36 | 0/36 |
+
+## Plano de reescrita recomendado (após esta auditoria)
+
+1. Reescrever integralmente, nesta ordem: `criatividade-solucao-problemas` (beleza, 25 aulas — curso relatado), `lideranca-equipes` (25), `sono-qualidade-vida` (25).
+2. Reescrever as aulas parciais de `tecnicas-estudo-aprendizagem` (23) e `comunicacao-assertiva` (9).
+3. Manter o contrato estrutural: 6 tópicos × 6 parágrafos × 60–65 palavras, títulos reais das aulas preservados.
+4. Critério de aceite por parágrafo reescrito: densidade de "qualquer" < 1%, TTR ≥ 0,6, leitura humana coerente (início-meio-fim, sem encadeamento telegráfico).
+5. Adicionar assertivas de sentido ao guard (`generatorCriteria.test.js`): densidade máxima de qualquer palavra de enchimento e TTR mínimo — para o defeito nunca mais passar despercebido.
+6. Um único PR para toda a frente de reescrita; os cursos limpos não são tocados.
