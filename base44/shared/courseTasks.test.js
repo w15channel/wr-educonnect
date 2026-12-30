@@ -10,18 +10,23 @@ const NEW_COURSE_IDS = NEW_COURSES.map((entry) => entry.course);
 describe('tarefas-base por curso e módulo', () => {
   const blueprints = courseTaskBlueprints();
 
-  it('cobre os onze cursos antigos com uma tarefa por módulo e completa os novos progressivamente', () => {
+  it('cobre todos os cursos com cinco tarefas por tema (profissionalizantes: 10 temas; educacionais: 5 temas)', () => {
     const old = blueprints.filter((item) => OLD_COURSES.includes(item.course));
-    expect(old).toHaveLength(85);
+    expect(old).toHaveLength(425);
     for (const course of PROFESSIONAL) {
       const tasks = old.filter((item) => item.course === course);
-      expect(tasks, course).toHaveLength(10);
-      expect(tasks.map((item) => item.module_number), course).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+      expect(tasks, course).toHaveLength(50);
+      expect(tasks.map((item) => item.module_number), course).toEqual(Array.from({ length: 10 }, (_, i) => Array(5).fill(i + 1)).flat());
     }
     for (const course of EDUCATIONAL) {
       const tasks = old.filter((item) => item.course === course);
-      expect(tasks, course).toHaveLength(5);
-      expect(tasks.map((item) => item.module_number), course).toEqual([1, 2, 3, 4, 5]);
+      expect(tasks, course).toHaveLength(25);
+      expect(tasks.map((item) => item.module_number), course).toEqual(Array.from({ length: 5 }, (_, i) => Array(5).fill(i + 1)).flat());
+    }
+    for (const course of OLD_COURSES) {
+      courseModuleMeta(course).forEach((module, index) => {
+        expect(module.tasks || [], `${course} mod${index + 1}`).toHaveLength(5);
+      });
     }
     // Novos cursos: 5 tarefas por módulo (especificação 2026-12-22).
     for (const course of NEW_COURSE_IDS) {
@@ -40,11 +45,14 @@ describe('tarefas-base por curso e módulo', () => {
     }
   });
 
-  it('aplica enunciados de pelo menos 500 caracteres nos cursos novos', () => {
-    for (const entry of NEW_COURSES) {
-      entry.tasks.forEach((module, index) => {
-        (module.tasks || []).forEach((task) => {
-          expect(task.brief.length, `${entry.course} mod${index + 1}: ${task.title}`).toBeGreaterThanOrEqual(500);
+  it('aplica enunciados de pelo menos 500 caracteres em todas as tarefas estruturadas', () => {
+    // Exceção deliberada: a primeira tarefa de cada módulo do TCC preserva o
+    // enunciado original (176–226 caracteres) — o conteúdo do TCC não é reescrito.
+    for (const course of [...OLD_COURSES, ...NEW_COURSE_IDS]) {
+      courseModuleMeta(course).forEach((module, index) => {
+        (module.tasks || []).forEach((task, taskIndex) => {
+          if (course === 'tcc' && taskIndex === 0) return;
+          expect(task.brief.length, `${course} mod${index + 1}: ${task.title}`).toBeGreaterThanOrEqual(500);
         });
       });
     }
