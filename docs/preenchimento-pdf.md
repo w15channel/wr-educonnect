@@ -424,3 +424,341 @@ Ao conferir o relato no curso preparatório de noivos e namorados (M1 A1 T1/T2),
 **Correções:** constantes definidas; tópicos montados com `parseLesson` + `normalizeTopicParagraphs` (mesma estrutura da tela e do guard); regex de limpeza sem consumir `\n`; conteúdo em texto puro segue direto ao parser canônico (o pipeline HTML fica apenas para conteúdo salvo em HTML). O guard ganhou asserções sobre o arquivo do modal (constantes definidas + import do parser canônico) para essa classe de bug não voltar.
 
 **Varredura modal-exata final:** 1.125 aulas, 6.750 tópicos — **0 falhas de estrutura, 0 tópicos abaixo de 90%** (mínimo 90,2%), **0 estouros** (`fits=false`), menor fonte aplicada 10,8pt. Caso relatado (noivos M1 A1): T1 a **95,7%** (12,2pt) e T2 a **95,5%** (13,4pt), ambos com os 6 parágrafos canônicos.
+
+## Rodada 3 — outros capítulos com a mesma característica do caso noivos
+
+Varredura retrospectiva com o **pipeline antigo do modal** (versão pré-#401, a que estava em produção): montagem de tópicos + ajuste de fonte originais, aplicados sobre as 1.125 aulas. Códigos por aula: **T** = tópicos ≠ 6 · **M** = parágrafo fundido (>65 palavras) · **F** = fragmento (<60 palavras) · **G** = título colado ao corpo · **H** = tópico sem título (preâmbulo) · **E** = fonte espremida (<10,8pt) · **O** = estoura a página (página extra) · **S** = página curta na fonte antiga (<90%).
+
+**Resultado: 1119 das 1125 aulas apresentavam a característica** — a deformação atingia todos os 30 cursos. Apenas 5 aulas tinham somente página curta sem deformação e 1 aula estava inteiramente conforme. Contagem por código (aulas afetadas): fonte espremida (<10,8pt): **336** · fragmento (<60 palavras): **695** · título colado ao corpo: **339** · tópico sem título (preâmbulo): **31** · parágrafo fundido (>65 palavras): **1069** · estoura a página (página extra): **46** · página curta (<90%): **1104** · tópicos ≠ 6: **333**.
+
+Exceções (as únicas aulas **sem** a característica):
+- cuidados-idosos M2 A5: só página curta no ajuste antigo (fill mínimo 75,8%), estrutura íntegra.
+- neurociencia-comportamental M10 A3: só página curta no ajuste antigo (fill mínimo 68,6%), estrutura íntegra.
+- sexologia M8 A5: só página curta no ajuste antigo (fill mínimo 75,4%), estrutura íntegra.
+- consultoria-teologica M1 A1: só página curta no ajuste antigo (fill mínimo 77,9%), estrutura íntegra.
+- habitos-produtividade M3 A1: só página curta no ajuste antigo (fill mínimo 78,2%), estrutura íntegra.
+- habitos-produtividade M4 A4: inteiramente conforme já no pipeline antigo.
+
+**46 aulas estouravam página no PDF antigo** (geravam página extra além da 6ª): analise-comportamento-aplicada M2A4, analise-comportamento-aplicada M10A5, terapia-dialitica M3A3, mindfulness-regulacao-emocional M9A1, psicanalise M2A4, psicanalise M4A1, psicanalise M4A5, psicanalise M5A1, psicanalise M5A4, psicanalise M6A5, psicanalise M8A1, psicanalise M10A3, relacionamento-casais M5A3, criatividade-solucao-problemas M4A3, gestao-emocional-estresse M3A1, gestao-emocional-estresse M3A2, gestao-emocional-estresse M3A4, gestao-emocional-estresse M3A5, gestao-emocional-estresse M4A1, lideranca-equipes M1A2, lideranca-equipes M5A2, novos-relacionamentos M1A2, novos-relacionamentos M1A3, novos-relacionamentos M2A1, novos-relacionamentos M2A2, novos-relacionamentos M2A3, novos-relacionamentos M2A4, novos-relacionamentos M2A5, novos-relacionamentos M3A1, novos-relacionamentos M3A2, novos-relacionamentos M3A3, novos-relacionamentos M3A4, novos-relacionamentos M3A5, novos-relacionamentos M4A1, novos-relacionamentos M4A2, novos-relacionamentos M4A3, novos-relacionamentos M4A4, novos-relacionamentos M4A5, novos-relacionamentos M5A1, novos-relacionamentos M5A2, novos-relacionamentos M5A3, novos-relacionamentos M5A4, novos-relacionamentos M5A5, sexualidade-conjugal M1A3, sono-qualidade-vida M5A2, sono-qualidade-vida M5A5.
+
+### Listagem completa por curso (aulas com a característica no pipeline antigo)
+
+#### tcc (50/50 aulas)
+
+- **M1:** A1[MFS] (max 126p, mín 7p) · A2[MFS] (max 127p, mín 21p) · A3[MFS] (max 127p, mín 10p) · A4[MFS] (max 126p, mín 5p) · A5[MS] (max 128p)
+- **M2:** A1[MFS] (max 130p, mín 12p) · A2[MFS] (max 127p, mín 14p) · A3[MFS] (max 130p, mín 18p) · A4[MFS] (max 128p, mín 9p) · A5[MFS] (max 128p, mín 31p)
+- **M3:** A1[MS] (max 130p) · A2[MS] (max 129p) · A3[MFS] (max 129p, mín 39p) · A4[MFS] (max 130p, mín 9p) · A5[MFS] (max 130p, mín 4p)
+- **M4:** A1[MFS] (max 130p, mín 10p) · A2[MFS] (max 130p, mín 33p) · A3[MS] (max 130p) · A4[MFS] (max 130p, mín 6p) · A5[MFS] (max 130p, mín 42p)
+- **M5:** A1[MFS] (max 125p, mín 26p) · A2[MFS] (max 74p, mín 3p) · A3[MFS] (max 75p, mín 2p) · A4[FS] (, mín 22p) · A5[MFS] (max 77p, mín 36p)
+- **M6:** A1[MFS] (max 127p, mín 7p) · A2[MFS] (max 127p, mín 27p) · A3[MFS] (max 128p, mín 24p) · A4[MFS] (max 126p, mín 18p) · A5[MFS] (max 130p, mín 10p)
+- **M7:** A1[MFS] (max 129p, mín 2p) · A2[MFS] (max 130p, mín 16p) · A3[MFS] (max 130p, mín 23p) · A4[MFS] (max 128p, mín 5p) · A5[MFS] (max 127p, mín 15p)
+- **M8:** A1[MFS] (max 130p, mín 39p) · A2[MFS] (max 125p, mín 7p) · A3[MFS] (max 127p, mín 38p) · A4[MFS] (max 126p, mín 3p) · A5[MFS] (max 130p, mín 42p)
+- **M9:** A1[MFS] (max 128p, mín 10p) · A2[MFS] (max 130p, mín 6p) · A3[MFS] (max 125p, mín 3p) · A4[MFS] (max 127p, mín 27p) · A5[MFS] (max 126p, mín 12p)
+- **M10:** A1[MFS] (max 130p, mín 5p) · A2[MFS] (max 125p, mín 20p) · A3[MFS] (max 127p, mín 3p) · A4[MFS] (max 127p, mín 8p) · A5[MFS] (max 122p, mín 18p)
+
+#### analise-comportamento-aplicada (50/50 aulas)
+
+- **M1:** A1[MS] (max 128p) · A2[MS] (max 128p) · A3[MFS] (max 130p, mín 3p) · A4[MS] (max 123p) · A5[MS] (max 127p)
+- **M2:** A1[MS] (max 130p) · A2[MS] (max 129p) · A3[MFS] (max 125p, mín 25p) · A4[TMGOES] (max 127p, 4 tópicos, fonte 8,2pt) · A5[MFS] (max 125p, mín 45p)
+- **M3:** A1[MS] (max 127p) · A2[MS] (max 129p) · A3[MFS] (max 125p, mín 15p) · A4[MS] (max 129p) · A5[MS] (max 130p)
+- **M4:** A1[MS] (max 129p) · A2[MS] (max 125p) · A3[MFS] (max 129p, mín 50p) · A4[MS] (max 130p) · A5[MFS] (max 125p, mín 22p)
+- **M5:** A1[MFS] (max 127p, mín 23p) · A2[MS] (max 104p) · A3[MS] (max 127p) · A4[MFS] (max 129p, mín 47p) · A5[MFS] (max 130p, mín 51p)
+- **M6:** A1[MS] (max 130p) · A2[TMFGES] (max 129p, mín 22p, 5 tópicos, fonte 8,8pt) · A3[MFS] (max 126p, mín 46p) · A4[MS] (max 129p) · A5[MS] (max 129p)
+- **M7:** A1[MFS] (max 123p, mín 23p) · A2[MS] (max 130p) · A3[MS] (max 130p) · A4[MFS] (max 127p, mín 45p) · A5[MS] (max 126p)
+- **M8:** A1[MS] (max 129p) · A2[MS] (max 130p) · A3[MS] (max 128p) · A4[MS] (max 125p) · A5[MS] (max 125p)
+- **M9:** A1[MS] (max 130p) · A2[MS] (max 126p) · A3[MS] (max 129p) · A4[TMGES] (max 129p, 5 tópicos, fonte 8,4pt) · A5[MFS] (max 129p, mín 23p)
+- **M10:** A1[TMGES] (max 129p, 5 tópicos, fonte 8,8pt) · A2[MS] (max 127p) · A3[TMES] (max 126p, 5 tópicos, fonte 8,4pt) · A4[MS] (max 129p) · A5[TMGOES] (max 127p, 4 tópicos, fonte 8,2pt)
+
+#### terapia-aceitacao-compromisso (50/50 aulas)
+
+- **M1:** A1[MGHS] (max 130p) · A2[MS] (max 127p) · A3[TMGES] (max 124p, 5 tópicos, fonte 8,8pt) · A4[TMGES] (max 129p, 5 tópicos, fonte 9pt) · A5[TMFGES] (max 127p, mín 20p, 5 tópicos, fonte 8,6pt)
+- **M2:** A1[MS] (max 127p) · A2[MS] (max 128p) · A3[MS] (max 126p) · A4[MS] (max 130p) · A5[MFS] (max 127p, mín 25p)
+- **M3:** A1[MS] (max 129p) · A2[MS] (max 129p) · A3[MFS] (max 128p, mín 25p) · A4[TMGES] (max 127p, 5 tópicos, fonte 8,6pt) · A5[MS] (max 126p)
+- **M4:** A1[MS] (max 130p) · A2[TMGES] (max 127p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 130p, mín 23p, 5 tópicos, fonte 8,8pt) · A4[MS] (max 127p) · A5[MS] (max 127p)
+- **M5:** A1[MS] (max 124p) · A2[MS] (max 127p) · A3[MS] (max 127p) · A4[MFS] (max 129p, mín 28p) · A5[TMGES] (max 127p, 5 tópicos, fonte 8,8pt)
+- **M6:** A1[MFS] (max 129p, mín 45p) · A2[MS] (max 127p) · A3[MFS] (max 129p, mín 20p) · A4[MFS] (max 121p, mín 23p) · A5[MS] (max 130p)
+- **M7:** A1[TMGES] (max 128p, 5 tópicos, fonte 8,8pt) · A2[TMGES] (max 129p, 5 tópicos, fonte 8,8pt) · A3[MS] (max 129p) · A4[MFS] (max 126p, mín 41p) · A5[MS] (max 130p)
+- **M8:** A1[MS] (max 124p) · A2[MS] (max 127p) · A3[MS] (max 127p) · A4[MS] (max 123p) · A5[MS] (max 127p)
+- **M9:** A1[MS] (max 129p) · A2[MS] (max 129p) · A3[MGHS] (max 132p) · A4[MFGHS] (max 120p, mín 10p) · A5[MFGHS] (max 125p, mín 5p)
+- **M10:** A1[TMES] (max 129p, 5 tópicos, fonte 8,2pt) · A2[MS] (max 120p) · A3[MS] (max 124p) · A4[MS] (max 125p) · A5[TMFGES] (max 129p, mín 34p, 5 tópicos, fonte 8,8pt)
+
+#### contacao-terapeutica (50/50 aulas)
+
+- **M1:** A1[MS] (max 129p) · A2[MS] (max 125p) · A3[TMGES] (max 129p, 5 tópicos, fonte 8,2pt) · A4[MS] (max 124p) · A5[TMGES] (max 130p, 5 tópicos, fonte 8,4pt)
+- **M2:** A1[MS] (max 127p) · A2[MS] (max 122p) · A3[MS] (max 128p) · A4[MS] (max 129p) · A5[TMGES] (max 129p, 5 tópicos, fonte 9pt)
+- **M3:** A1[MS] (max 129p) · A2[MGHS] (max 126p) · A3[MS] (max 128p) · A4[MS] (max 126p) · A5[MS] (max 129p)
+- **M4:** A1[MS] (max 129p) · A2[MFS] (max 130p, mín 15p) · A3[MS] (max 125p) · A4[MS] (max 127p) · A5[TMGES] (max 130p, 5 tópicos, fonte 8,8pt)
+- **M5:** A1[MS] (max 125p) · A2[MS] (max 128p) · A3[MFS] (max 128p, mín 23p) · A4[TMGES] (max 127p, 5 tópicos, fonte 9pt) · A5[MS] (max 127p)
+- **M6:** A1[TMGES] (max 124p, 5 tópicos, fonte 8,8pt) · A2[MS] (max 125p) · A3[MS] (max 127p) · A4[MS] (max 130p) · A5[MS] (max 129p)
+- **M7:** A1[MFS] (max 130p, mín 46p) · A2[MS] (max 125p) · A3[MFS] (max 127p, mín 15p) · A4[MS] (max 129p) · A5[TMGES] (max 130p, 5 tópicos, fonte 8,2pt)
+- **M8:** A1[MS] (max 126p) · A2[TMFGES] (max 130p, mín 12p, 5 tópicos, fonte 9pt) · A3[MS] (max 126p) · A4[MS] (max 129p) · A5[MS] (max 128p)
+- **M9:** A1[TMGES] (max 123p, 5 tópicos, fonte 9pt) · A2[MS] (max 126p) · A3[MS] (max 130p) · A4[TMGES] (max 127p, 5 tópicos, fonte 8,8pt) · A5[TMGES] (max 129p, 5 tópicos, fonte 8,4pt)
+- **M10:** A1[MS] (max 130p) · A2[TMGES] (max 99p, 5 tópicos, fonte 8,2pt) · A3[TMGES] (max 127p, 4 tópicos, fonte 8,6pt) · A4[TMFGES] (max 126p, mín 17p, 5 tópicos, fonte 8,6pt) · A5[MFS] (max 129p, mín 13p)
+
+#### terapia-dialitica (50/50 aulas)
+
+- **M1:** A1[MHS] (max 128p) · A2[MS] (max 129p) · A3[MS] (max 123p) · A4[MFGHS] (max 129p, mín 47p) · A5[MS] (max 129p)
+- **M2:** A1[TMES] (max 131p, 5 tópicos, fonte 8,4pt) · A2[MFS] (max 130p, mín 40p) · A3[MS] (max 125p) · A4[MS] (max 126p) · A5[MS] (max 130p)
+- **M3:** A1[MFS] (max 126p, mín 36p) · A2[MS] (max 128p) · A3[TMGOES] (max 130p, 4 tópicos, fonte 8,2pt) · A4[MS] (max 122p) · A5[MS] (max 129p)
+- **M4:** A1[MS] (max 123p) · A2[MS] (max 125p) · A3[MS] (max 130p) · A4[MFS] (max 127p, mín 38p) · A5[TMGES] (max 130p, 5 tópicos, fonte 8,2pt)
+- **M5:** A1[MS] (max 122p) · A2[TMGES] (max 127p, 5 tópicos, fonte 8,8pt) · A3[MS] (max 129p) · A4[MS] (max 127p) · A5[TMGES] (max 129p, 5 tópicos, fonte 8,6pt)
+- **M6:** A1[TMGES] (max 134p, 5 tópicos, fonte 8,2pt) · A2[TMGES] (max 129p, 5 tópicos, fonte 9,2pt) · A3[MS] (max 128p) · A4[TMFGES] (max 130p, mín 47p, 5 tópicos, fonte 9,2pt) · A5[MS] (max 126p)
+- **M7:** A1[MS] (max 130p) · A2[TMGES] (max 130p, 5 tópicos, fonte 8,8pt) · A3[TMGES] (max 129p, 5 tópicos, fonte 8,6pt) · A4[MS] (max 128p) · A5[MGHS] (max 130p)
+- **M8:** A1[TMGES] (max 127p, 5 tópicos, fonte 8,6pt) · A2[TMFGES] (max 129p, mín 17p, 5 tópicos, fonte 8,8pt) · A3[MFS] (max 129p, mín 24p) · A4[MFGHS] (max 128p, mín 25p) · A5[MS] (max 128p)
+- **M9:** A1[TMGHES] (max 134p, 5 tópicos, fonte 9pt) · A2[TMFGES] (max 165p, mín 23p, 5 tópicos, fonte 9pt) · A3[MS] (max 125p) · A4[MFGHS] (max 122p, mín 51p) · A5[MGHS] (max 126p)
+- **M10:** A1[TMFES] (max 130p, mín 23p, 5 tópicos, fonte 8,6pt) · A2[TMGES] (max 128p, 5 tópicos, fonte 8,4pt) · A3[MS] (max 128p) · A4[MS] (max 126p) · A5[MFS] (max 130p, mín 39p)
+
+#### aconselhamento-familiar (50/50 aulas)
+
+- **M1:** A1[MFS] (max 127p, mín 27p) · A2[MFS] (max 124p, mín 28p) · A3[MFS] (max 129p, mín 8p) · A4[MFS] (max 127p, mín 31p) · A5[MFS] (max 78p, mín 8p)
+- **M2:** A1[MFS] (max 95p, mín 6p) · A2[MFS] (max 124p, mín 41p) · A3[MFS] (max 123p, mín 43p) · A4[MFS] (max 123p, mín 19p) · A5[TMFS] (max 128p, mín 31p, 8 tópicos)
+- **M3:** A1[MFS] (max 86p, mín 31p) · A2[MFS] (max 88p, mín 25p) · A3[MFS] (max 128p, mín 36p) · A4[MFS] (max 103p, mín 19p) · A5[MFS] (max 123p, mín 54p)
+- **M4:** A1[MFS] (max 124p, mín 31p) · A2[MFS] (max 86p, mín 3p) · A3[FS] (, mín 32p) · A4[MFS] (max 81p, mín 46p) · A5[MFS] (max 124p, mín 29p)
+- **M5:** A1[TMFES] (max 126p, mín 4p, 5 tópicos, fonte 8,6pt) · A2[MS] (max 122p) · A3[MFS] (max 97p, mín 27p) · A4[MFS] (max 121p, mín 50p) · A5[MFHS] (max 120p, mín 1p)
+- **M6:** A1[TMFS] (max 122p, mín 19p, 7 tópicos) · A2[MFS] (max 79p, mín 10p) · A3[MFS] (max 120p, mín 5p) · A4[MFS] (max 123p, mín 42p) · A5[MFS] (max 120p, mín 48p)
+- **M7:** A1[MFS] (max 122p, mín 3p) · A2[FS] (, mín 3p) · A3[MFS] (max 120p, mín 4p) · A4[MFES] (max 128p, mín 2p, fonte 10,6pt) · A5[MFS] (max 68p, mín 4p)
+- **M8:** A1[MFS] (max 101p, mín 9p) · A2[MFS] (max 74p, mín 9p) · A3[MFS] (max 75p, mín 1p) · A4[MFS] (max 77p, mín 2p) · A5[FS] (, mín 2p)
+- **M9:** A1[MFS] (max 69p, mín 3p) · A2[MFES] (max 122p, mín 2p, fonte 10,6pt) · A3[MFS] (max 81p, mín 1p) · A4[MFS] (max 81p, mín 3p) · A5[MFS] (max 74p, mín 1p)
+- **M10:** A1[FS] (, mín 2p) · A2[MFS] (max 79p, mín 3p) · A3[FS] (, mín 5p) · A4[MFS] (max 67p, mín 6p) · A5[MFS] (max 121p, mín 4p)
+
+#### hipnoterapia-mentalista (50/50 aulas)
+
+- **M1:** A1[MFS] (max 152p, mín 17p) · A2[MFS] (max 126p, mín 31p) · A3[MS] (max 130p) · A4[MS] (max 130p) · A5[MS] (max 128p)
+- **M2:** A1[MFS] (max 129p, mín 22p) · A2[MS] (max 124p) · A3[MS] (max 129p) · A4[MS] (max 127p) · A5[TMGES] (max 129p, 5 tópicos, fonte 8,2pt)
+- **M3:** A1[MS] (max 124p) · A2[MS] (max 130p) · A3[MFS] (max 130p, mín 18p) · A4[MS] (max 130p) · A5[MS] (max 130p)
+- **M4:** A1[MS] (max 126p) · A2[MS] (max 130p) · A3[MS] (max 125p) · A4[MS] (max 130p) · A5[MS] (max 126p)
+- **M5:** A1[TMGES] (max 128p, 5 tópicos, fonte 8,2pt) · A2[MS] (max 126p) · A3[MS] (max 130p) · A4[TMGES] (max 129p, 5 tópicos, fonte 8,4pt) · A5[MFS] (max 128p, mín 17p)
+- **M6:** A1[MS] (max 130p) · A2[MS] (max 128p) · A3[MS] (max 128p) · A4[MFS] (max 126p, mín 59p) · A5[MS] (max 130p)
+- **M7:** A1[MS] (max 128p) · A2[MS] (max 130p) · A3[MS] (max 127p) · A4[MS] (max 130p) · A5[MS] (max 128p)
+- **M8:** A1[MS] (max 130p) · A2[MS] (max 129p) · A3[MS] (max 125p) · A4[MS] (max 122p) · A5[MS] (max 124p)
+- **M9:** A1[TMGES] (max 125p, 5 tópicos, fonte 8,8pt) · A2[MS] (max 126p) · A3[MS] (max 129p) · A4[MS] (max 127p) · A5[MS] (max 125p)
+- **M10:** A1[MS] (max 127p) · A2[MS] (max 130p) · A3[MS] (max 129p) · A4[MFS] (max 128p, mín 54p) · A5[MFS] (max 129p, mín 13p)
+
+#### cuidados-idosos (49/50 aulas)
+
+- **M1:** A1[MFS] (max 72p, mín 57p) · A2[MFS] (max 125p, mín 3p) · A3[MFS] (max 121p, mín 8p) · A4[MFS] (max 73p, mín 3p) · A5[MFS] (max 122p, mín 2p)
+- **M2:** A1[MFS] (max 79p, mín 3p) · A2[MFS] (max 121p, mín 2p) · A3[FS] (, mín 6p) · A4[FS] (, mín 2p)
+- **M3:** A1[MFS] (max 126p, mín 51p) · A2[MFS] (max 125p, mín 3p) · A3[FS] (, mín 5p) · A4[MS] (max 121p) · A5[MFS] (max 127p, mín 2p)
+- **M4:** A1[MFS] (max 122p, mín 4p) · A2[MFS] (max 124p, mín 1p) · A3[MFS] (max 121p, mín 5p) · A4[MFS] (max 102p, mín 16p) · A5[MFS] (max 80p, mín 4p)
+- **M5:** A1[MFS] (max 68p, mín 5p) · A2[MS] (max 120p) · A3[MFS] (max 66p, mín 3p) · A4[FS] (, mín 9p) · A5[FS] (, mín 19p)
+- **M6:** A1[FS] (, mín 11p) · A2[MFS] (max 122p, mín 10p) · A3[FS] (, mín 2p) · A4[MFS] (max 73p, mín 9p) · A5[MS] (max 121p)
+- **M7:** A1[MFS] (max 121p, mín 2p) · A2[FS] (, mín 11p) · A3[MFS] (max 127p, mín 3p) · A4[FS] (, mín 20p) · A5[MFES] (max 127p, mín 4p, fonte 10,6pt)
+- **M8:** A1[MFS] (max 75p, mín 52p) · A2[FS] (, mín 2p) · A3[MS] (max 124p) · A4[MFS] (max 67p, mín 7p) · A5[MFS] (max 120p, mín 3p)
+- **M9:** A1[MFS] (max 121p, mín 1p) · A2[FS] (, mín 15p) · A3[FS] (, mín 15p) · A4[FS] (, mín 9p) · A5[MFS] (max 120p, mín 12p)
+- **M10:** A1[MFS] (max 121p, mín 1p) · A2[MFS] (max 70p, mín 1p) · A3[FS] (, mín 10p) · A4[MFS] (max 128p, mín 1p) · A5[MFS] (max 72p, mín 1p)
+
+#### logoterapia (50/50 aulas)
+
+- **M1:** A1[MFS] (max 130p, mín 29p) · A2[MFS] (max 127p, mín 44p) · A3[MS] (max 129p) · A4[MS] (max 130p) · A5[MFS] (max 130p, mín 11p)
+- **M2:** A1[MFS] (max 126p, mín 37p) · A2[MS] (max 125p) · A3[MS] (max 130p) · A4[MFS] (max 125p, mín 36p) · A5[MS] (max 128p)
+- **M3:** A1[MS] (max 130p) · A2[MS] (max 130p) · A3[MS] (max 126p) · A4[MS] (max 125p) · A5[MS] (max 124p)
+- **M4:** A1[MFS] (max 130p, mín 10p) · A2[MFS] (max 124p, mín 2p) · A3[MS] (max 124p) · A4[MS] (max 126p) · A5[MFS] (max 127p, mín 27p)
+- **M5:** A1[MS] (max 130p) · A2[MS] (max 127p) · A3[MS] (max 128p) · A4[MFS] (max 128p, mín 56p) · A5[MS] (max 130p)
+- **M6:** A1[MFS] (max 126p, mín 48p) · A2[MS] (max 126p) · A3[MS] (max 127p) · A4[MFGS] (max 127p, mín 50p) · A5[MS] (max 126p)
+- **M7:** A1[MS] (max 129p) · A2[MS] (max 130p) · A3[MS] (max 126p) · A4[MS] (max 128p) · A5[MS] (max 128p)
+- **M8:** A1[MS] (max 127p) · A2[MS] (max 126p) · A3[MS] (max 128p) · A4[MS] (max 130p) · A5[MS] (max 130p)
+- **M9:** A1[MFS] (max 126p, mín 32p) · A2[MS] (max 124p) · A3[MS] (max 129p) · A4[MS] (max 130p) · A5[MS] (max 130p)
+- **M10:** A1[MS] (max 125p) · A2[MFS] (max 129p, mín 20p) · A3[MS] (max 125p) · A4[MS] (max 130p) · A5[MFS] (max 129p, mín 11p)
+
+#### mindfulness-regulacao-emocional (50/50 aulas)
+
+- **M1:** A1[MFS] (max 130p, mín 14p) · A2[MFS] (max 126p, mín 49p) · A3[MS] (max 129p) · A4[TMFGES] (max 130p, mín 25p, 5 tópicos, fonte 8,2pt) · A5[TMGES] (max 130p, 5 tópicos, fonte 8,4pt)
+- **M2:** A1[TMFGES] (max 129p, mín 12p, 5 tópicos, fonte 8,2pt) · A2[MFS] (max 128p, mín 23p) · A3[MS] (max 127p) · A4[MS] (max 129p) · A5[MS] (max 130p)
+- **M3:** A1[TMGHES] (max 129p, 5 tópicos, fonte 9pt) · A2[TMGHES] (max 130p, 5 tópicos, fonte 8,6pt) · A3[MS] (max 129p) · A4[MS] (max 128p) · A5[MS] (max 130p)
+- **M4:** A1[MS] (max 130p) · A2[MS] (max 129p) · A3[MFS] (max 127p, mín 45p) · A4[MS] (max 130p) · A5[MS] (max 129p)
+- **M5:** A1[MS] (max 126p) · A2[MS] (max 127p) · A3[MS] (max 129p) · A4[MS] (max 127p) · A5[MS] (max 126p)
+- **M6:** A1[MS] (max 124p) · A2[MS] (max 125p) · A3[MFS] (max 129p, mín 45p) · A4[MS] (max 126p) · A5[MS] (max 127p)
+- **M7:** A1[MFS] (max 130p, mín 53p) · A2[MFS] (max 130p, mín 50p) · A3[MS] (max 130p) · A4[MFS] (max 126p, mín 23p) · A5[MS] (max 129p)
+- **M8:** A1[MFS] (max 123p, mín 51p) · A2[MFS] (max 126p, mín 23p) · A3[MS] (max 129p) · A4[TMGES] (max 126p, 5 tópicos, fonte 8,4pt) · A5[TMGES] (max 124p, 5 tópicos, fonte 9pt)
+- **M9:** A1[TMFGOES] (max 129p, mín 23p, 3 tópicos, fonte 8,2pt) · A2[MS] (max 126p) · A3[MFS] (max 126p, mín 23p) · A4[TMFGES] (max 124p, mín 19p, 5 tópicos, fonte 8,8pt) · A5[MS] (max 130p)
+- **M10:** A1[MFS] (max 126p, mín 23p) · A2[TMFES] (max 126p, mín 23p, 5 tópicos, fonte 8,4pt) · A3[MS] (max 127p) · A4[TMGES] (max 126p, 5 tópicos, fonte 8,8pt) · A5[TMFGES] (max 125p, mín 51p, 5 tópicos, fonte 8,2pt)
+
+#### neurociencia-comportamental (49/50 aulas)
+
+- **M1:** A1[TMGES] (max 129p, 5 tópicos, fonte 8,4pt) · A2[MS] (max 126p) · A3[MFS] (max 129p, mín 21p) · A4[MFS] (max 130p, mín 21p) · A5[MS] (max 130p)
+- **M2:** A1[MFS] (max 129p, mín 17p) · A2[MS] (max 129p) · A3[MS] (max 130p) · A4[MGHS] (max 129p) · A5[MS] (max 130p)
+- **M3:** A1[MFS] (max 127p, mín 17p) · A2[MS] (max 129p) · A3[MFS] (max 129p, mín 20p) · A4[MS] (max 130p) · A5[MFS] (max 129p, mín 23p)
+- **M4:** A1[MFS] (max 129p, mín 23p) · A2[TMGES] (max 130p, 5 tópicos, fonte 8,8pt) · A3[TMGES] (max 129p, 5 tópicos, fonte 8,8pt) · A4[MS] (max 125p) · A5[MS] (max 129p)
+- **M5:** A1[MFS] (max 130p, mín 22p) · A2[MS] (max 120p) · A3[MFS] (max 129p, mín 21p) · A4[MFS] (max 127p, mín 21p) · A5[MS] (max 130p)
+- **M6:** A1[MS] (max 127p) · A2[MS] (max 122p) · A3[MS] (max 129p) · A4[MFS] (max 130p, mín 36p) · A5[MFS] (max 88p, mín 19p)
+- **M7:** A1[MS] (max 129p) · A2[MS] (max 127p) · A3[MS] (max 126p) · A4[MS] (max 127p) · A5[MS] (max 126p)
+- **M8:** A1[MS] (max 130p) · A2[MS] (max 130p) · A3[MS] (max 125p) · A4[MS] (max 126p) · A5[MFS] (max 122p, mín 50p)
+- **M9:** A1[MFS] (max 128p, mín 28p) · A2[MS] (max 129p) · A3[MS] (max 130p) · A4[TMGES] (max 130p, 5 tópicos, fonte 8,8pt) · A5[TMFGES] (max 130p, mín 54p, 5 tópicos, fonte 8,4pt)
+- **M10:** A1[MS] (max 130p) · A2[MS] (max 127p) · A4[TMFGES] (max 125p, mín 56p, 5 tópicos, fonte 8,4pt) · A5[TMGES] (max 126p, 5 tópicos, fonte 8,8pt)
+
+#### psicanalise (50/50 aulas)
+
+- **M1:** A1[MFS] (max 130p, mín 41p) · A2[TMGES] (max 130p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 126p, mín 38p, 5 tópicos, fonte 8,6pt) · A4[TMFGES] (max 130p, mín 12p, 5 tópicos, fonte 8,8pt) · A5[MFS] (max 125p, mín 12p)
+- **M2:** A1[MFS] (max 129p, mín 32p) · A2[MFS] (max 127p, mín 23p) · A3[MFS] (max 128p, mín 48p) · A4[TMFGHOES] (max 127p, mín 40p, 3 tópicos, fonte 8,2pt) · A5[TMFGES] (max 129p, mín 23p, 5 tópicos, fonte 8,2pt)
+- **M3:** A1[TMFGES] (max 128p, mín 54p, 5 tópicos, fonte 8,4pt) · A2[MS] (max 126p) · A3[TMFGES] (max 129p, mín 32p, 5 tópicos, fonte 8,8pt) · A4[MFS] (max 126p, mín 3p) · A5[TMFGES] (max 130p, mín 12p, 5 tópicos, fonte 8,4pt)
+- **M4:** A1[TMGHOES] (max 127p, 4 tópicos, fonte 8,2pt) · A2[TMFGES] (max 129p, mín 44p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 130p, mín 4p, 5 tópicos, fonte 8,8pt) · A4[TMFGES] (max 128p, mín 6p, 5 tópicos, fonte 8,8pt) · A5[TMFGHOES] (max 129p, mín 41p, 4 tópicos, fonte 8,2pt)
+- **M5:** A1[TMGOES] (max 129p, 3 tópicos, fonte 8,2pt) · A2[TMFGES] (max 128p, mín 2p, 5 tópicos, fonte 8,8pt) · A3[TMGES] (max 130p, 4 tópicos, fonte 8,2pt) · A4[TMFGOES] (max 127p, mín 16p, 3 tópicos, fonte 8,2pt) · A5[TMGES] (max 129p, 5 tópicos, fonte 9pt)
+- **M6:** A1[MS] (max 128p) · A2[TMFGES] (max 128p, mín 47p, 5 tópicos, fonte 8,6pt) · A3[TMGES] (max 130p, 5 tópicos, fonte 8,8pt) · A4[TMFGES] (max 130p, mín 7p, 5 tópicos, fonte 9pt) · A5[TMGOES] (max 129p, 4 tópicos, fonte 8,2pt)
+- **M7:** A1[TMFGES] (max 124p, mín 36p, 5 tópicos, fonte 8,4pt) · A2[TMFGHES] (max 129p, mín 39p, 5 tópicos, fonte 8,8pt) · A3[TMFGES] (max 129p, mín 22p, 5 tópicos, fonte 8,8pt) · A4[TMFGES] (max 124p, mín 27p, 5 tópicos, fonte 8,6pt) · A5[TMFGHES] (max 125p, mín 29p, 5 tópicos, fonte 9pt)
+- **M8:** A1[TMFGOES] (max 127p, mín 30p, 4 tópicos, fonte 8,2pt) · A2[TMGES] (max 129p, 5 tópicos, fonte 8,6pt) · A3[TMGES] (max 130p, 5 tópicos, fonte 8,4pt) · A4[TMFGES] (max 125p, mín 6p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 124p, mín 51p, 5 tópicos, fonte 8,6pt)
+- **M9:** A1[TMGES] (max 130p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 129p, mín 35p, 5 tópicos, fonte 8,8pt) · A3[TMFGES] (max 127p, mín 45p, 5 tópicos, fonte 8,8pt) · A4[TMFGES] (max 127p, mín 23p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 127p, mín 47p, 5 tópicos, fonte 8,6pt)
+- **M10:** A1[TMFGES] (max 129p, mín 59p, 5 tópicos, fonte 8,4pt) · A2[TMFGES] (max 130p, mín 44p, 5 tópicos, fonte 9pt) · A3[TMFGOES] (max 130p, mín 44p, 4 tópicos, fonte 8,2pt) · A4[TMFGES] (max 128p, mín 53p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 129p, mín 5p, 4 tópicos, fonte 8,2pt)
+
+#### sexologia (49/50 aulas)
+
+- **M1:** A1[MFS] (max 128p, mín 3p) · A2[MFS] (max 123p, mín 9p) · A3[MFS] (max 125p, mín 23p) · A4[MFS] (max 125p, mín 9p) · A5[MFS] (max 129p, mín 27p)
+- **M2:** A1[MFS] (max 125p, mín 26p) · A2[MFS] (max 127p, mín 34p) · A3[MFS] (max 130p, mín 55p) · A4[MFS] (max 129p, mín 50p) · A5[MFS] (max 127p, mín 36p)
+- **M3:** A1[MS] (max 126p) · A2[MS] (max 128p) · A3[MFS] (max 127p, mín 29p) · A4[MFS] (max 129p, mín 28p) · A5[MFS] (max 124p, mín 37p)
+- **M4:** A1[MFS] (max 128p, mín 24p) · A2[MFS] (max 130p, mín 25p) · A3[MS] (max 128p) · A4[MS] (max 127p) · A5[MFS] (max 130p, mín 17p)
+- **M5:** A1[MFS] (max 130p, mín 32p) · A2[MFS] (max 123p, mín 30p) · A3[MFS] (max 128p, mín 6p) · A4[TMES] (max 128p, 5 tópicos, fonte 8,8pt) · A5[MFS] (max 125p, mín 41p)
+- **M6:** A1[MFS] (max 126p, mín 27p) · A2[MFS] (max 126p, mín 44p) · A3[MS] (max 126p) · A4[MS] (max 124p) · A5[MFS] (max 129p, mín 59p)
+- **M7:** A1[MFS] (max 88p, mín 1p) · A2[MFS] (max 129p, mín 27p) · A3[MFS] (max 126p, mín 52p) · A4[MFS] (max 127p, mín 35p) · A5[MFS] (max 95p, mín 33p)
+- **M8:** A1[TMFES] (max 122p, mín 19p, 5 tópicos, fonte 8,2pt) · A2[MFS] (max 121p, mín 6p) · A3[MFS] (max 120p, mín 4p) · A4[MFS] (max 81p, mín 43p)
+- **M9:** A1[MFS] (max 124p, mín 29p) · A2[MFS] (max 123p, mín 35p) · A3[MFS] (max 92p, mín 18p) · A4[MFS] (max 128p, mín 26p) · A5[MFS] (max 88p, mín 25p)
+- **M10:** A1[MFS] (max 83p, mín 28p) · A2[MFS] (max 125p, mín 35p) · A3[MFS] (max 124p, mín 20p) · A4[MFS] (max 127p, mín 16p) · A5[MFS] (max 122p, mín 36p)
+
+#### consultoria-teologica (49/50 aulas)
+
+- **M1:** A2[MFS] (max 68p, mín 3p) · A3[FS] (, mín 3p) · A4[FS] (, mín 1p) · A5[MFS] (max 66p, mín 14p)
+- **M2:** A1[MFS] (max 83p, mín 2p) · A2[MFS] (max 67p, mín 1p) · A3[MFS] (max 121p, mín 3p) · A4[MFS] (max 66p, mín 3p) · A5[MFS] (max 73p, mín 3p)
+- **M3:** A1[MFS] (max 120p, mín 6p) · A2[FS] (, mín 2p) · A3[MFS] (max 79p, mín 3p) · A4[MFS] (max 71p, mín 3p) · A5[FS] (, mín 2p)
+- **M4:** A1[MFS] (max 125p, mín 10p) · A2[FS] (, mín 2p) · A3[MFS] (max 119p, mín 1p) · A4[FS] (, mín 2p) · A5[MFS] (max 70p, mín 2p)
+- **M5:** A1[MFS] (max 125p, mín 2p) · A2[MFS] (max 121p, mín 4p) · A3[FS] (, mín 3p) · A4[MFS] (max 124p, mín 4p) · A5[FS] (, mín 18p)
+- **M6:** A1[MFS] (max 121p, mín 4p) · A2[FS] (, mín 5p) · A3[MFS] (max 122p, mín 16p) · A4[FS] (, mín 16p) · A5[MFS] (max 125p, mín 3p)
+- **M7:** A1[MFS] (max 74p, mín 5p) · A2[MFS] (max 120p, mín 4p) · A3[MFS] (max 130p, mín 2p) · A4[FS] (, mín 22p) · A5[MFS] (max 123p, mín 14p)
+- **M8:** A1[MFS] (max 79p, mín 2p) · A2[FES] (, mín 5p, fonte 10,4pt) · A3[FS] (, mín 4p) · A4[FS] (, mín 3p) · A5[MS] (max 122p)
+- **M9:** A1[MFS] (max 67p, mín 8p) · A2[MFS] (max 125p, mín 2p) · A3[FS] (, mín 1p) · A4[MFES] (max 72p, mín 5p, fonte 10,6pt) · A5[MFS] (max 124p, mín 6p)
+- **M10:** A1[MFS] (max 77p, mín 8p) · A2[FS] (, mín 5p) · A3[MFS] (max 82p, mín 3p) · A4[MFS] (max 82p, mín 1p) · A5[MFS] (max 67p, mín 3p)
+
+#### terapia-trg (50/50 aulas)
+
+- **M1:** A1[MFS] (max 127p, mín 36p) · A2[MFS] (max 124p, mín 27p) · A3[MFS] (max 124p, mín 44p) · A4[MFS] (max 127p, mín 17p) · A5[MFS] (max 129p, mín 12p)
+- **M2:** A1[MFS] (max 128p, mín 7p) · A2[TMFGES] (max 124p, mín 43p, 5 tópicos, fonte 8,2pt) · A3[MS] (max 128p) · A4[MS] (max 126p) · A5[MFS] (max 127p, mín 52p)
+- **M3:** A1[MS] (max 127p) · A2[MS] (max 130p) · A3[MFS] (max 122p, mín 6p) · A4[MFS] (max 122p, mín 23p) · A5[MFS] (max 129p, mín 42p)
+- **M4:** A1[MFS] (max 124p, mín 9p) · A2[MS] (max 130p) · A3[MFS] (max 127p, mín 33p) · A4[MS] (max 129p) · A5[MFS] (max 130p, mín 4p)
+- **M5:** A1[MFS] (max 130p, mín 11p) · A2[MFS] (max 129p, mín 11p) · A3[MFS] (max 126p, mín 42p) · A4[MFS] (max 126p, mín 18p) · A5[MFS] (max 127p, mín 10p)
+- **M6:** A1[MFS] (max 126p, mín 13p) · A2[MFS] (max 129p, mín 26p) · A3[MFS] (max 127p, mín 36p) · A4[MFS] (max 129p, mín 47p) · A5[MS] (max 129p)
+- **M7:** A1[MFS] (max 121p, mín 50p) · A2[MFS] (max 129p, mín 41p) · A3[TMFES] (max 126p, mín 16p, 5 tópicos, fonte 8,4pt) · A4[MFS] (max 129p, mín 34p) · A5[MFS] (max 126p, mín 22p)
+- **M8:** A1[MFS] (max 127p, mín 38p) · A2[MFS] (max 129p, mín 13p) · A3[MFS] (max 122p, mín 25p) · A4[MFS] (max 127p, mín 13p) · A5[MFS] (max 125p, mín 4p)
+- **M9:** A1[MFS] (max 130p, mín 23p) · A2[MFS] (max 129p, mín 34p) · A3[MFS] (max 84p, mín 5p) · A4[MFS] (max 127p, mín 8p) · A5[MFS] (max 127p, mín 19p)
+- **M10:** A1[MFS] (max 127p, mín 11p) · A2[MFS] (max 128p, mín 26p) · A3[MFS] (max 120p, mín 20p) · A4[MFS] (max 127p, mín 28p) · A5[MFS] (max 128p, mín 16p)
+
+#### autoestima-autoimagem (25/25 aulas)
+
+- **M1:** A1[TMGES] (max 125p, 5 tópicos, fonte 8,4pt) · A2[TMFGES] (max 128p, mín 45p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 125p, mín 5p, 5 tópicos, fonte 8,6pt) · A4[TMFGES] (max 129p, mín 37p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 127p, mín 34p, 5 tópicos, fonte 8,6pt)
+- **M2:** A1[TMFGES] (max 125p, mín 41p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 126p, mín 9p, 5 tópicos, fonte 8,4pt) · A3[TMFGES] (max 126p, mín 31p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 130p, mín 39p, 5 tópicos, fonte 8,4pt) · A5[TMGES] (max 127p, 5 tópicos, fonte 8,2pt)
+- **M3:** A1[TMFGES] (max 126p, mín 34p, 5 tópicos, fonte 8,4pt) · A2[TMFGES] (max 125p, mín 29p, 5 tópicos, fonte 8,2pt) · A3[TMGES] (max 127p, 5 tópicos, fonte 8,4pt) · A4[TMGES] (max 127p, 5 tópicos, fonte 8,4pt) · A5[TMGES] (max 130p, 5 tópicos, fonte 8,2pt)
+- **M4:** A1[TMGES] (max 128p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 128p, mín 37p, 5 tópicos, fonte 8,8pt) · A3[TMFGES] (max 126p, mín 32p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 125p, mín 34p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 125p, mín 51p, 5 tópicos, fonte 8,2pt)
+- **M5:** A1[TMFGES] (max 128p, mín 10p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 128p, mín 41p, 5 tópicos, fonte 8,2pt) · A3[TMFGES] (max 97p, mín 20p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 83p, mín 41p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 125p, mín 18p, 5 tópicos, fonte 8,2pt)
+
+#### relacionamento-casais (25/25 aulas)
+
+- **M1:** A1[TMFGES] (max 127p, mín 9p, 5 tópicos, fonte 8,8pt) · A2[TMFGES] (max 126p, mín 5p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 126p, mín 9p, 5 tópicos, fonte 8,4pt) · A4[TMFGES] (max 125p, mín 27p, 5 tópicos, fonte 9pt) · A5[TMFGES] (max 130p, mín 3p, 5 tópicos, fonte 8,6pt)
+- **M2:** A1[TMFGES] (max 127p, mín 10p, 5 tópicos, fonte 8,4pt) · A2[TMFGES] (max 127p, mín 4p, 5 tópicos, fonte 8,2pt) · A3[TMFGES] (max 127p, mín 12p, 5 tópicos, fonte 8,4pt) · A4[TMFGES] (max 127p, mín 3p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 127p, mín 6p, 5 tópicos, fonte 8,4pt)
+- **M3:** A1[TMFGES] (max 127p, mín 3p, 5 tópicos, fonte 8,6pt) · A2[TMFGES] (max 127p, mín 3p, 5 tópicos, fonte 8,8pt) · A3[TMFGES] (max 127p, mín 4p, 5 tópicos, fonte 8,4pt) · A4[TMFGES] (max 124p, mín 9p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 127p, mín 7p, 5 tópicos, fonte 8,2pt)
+- **M4:** A1[TMFGES] (max 129p, mín 6p, 5 tópicos, fonte 9pt) · A2[TMFGES] (max 126p, mín 4p, 5 tópicos, fonte 8,8pt) · A3[TMFGES] (max 127p, mín 11p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 128p, mín 9p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 127p, mín 10p, 4 tópicos, fonte 8,6pt)
+- **M5:** A1[TMFGES] (max 130p, mín 1p, 5 tópicos, fonte 9pt) · A2[TMFGES] (max 127p, mín 19p, 5 tópicos, fonte 8,6pt) · A3[TMFGOES] (max 127p, mín 2p, 4 tópicos, fonte 8,2pt) · A4[TMFGES] (max 129p, mín 11p, 5 tópicos, fonte 8,4pt) · A5[TMFGES] (max 130p, mín 6p, 5 tópicos, fonte 9pt)
+
+#### comunicacao-assertiva (25/25 aulas)
+
+- **M1:** A1[MFS] (max 127p, mín 8p) · A2[MFS] (max 125p, mín 17p) · A3[MFS] (max 128p, mín 10p) · A4[MFS] (max 125p, mín 10p) · A5[MFS] (max 125p, mín 16p)
+- **M2:** A1[MFS] (max 127p, mín 14p) · A2[MFS] (max 127p, mín 10p) · A3[MFS] (max 127p, mín 15p) · A4[MFS] (max 128p, mín 5p) · A5[MFS] (max 127p, mín 6p)
+- **M3:** A1[MFS] (max 126p, mín 5p) · A2[MFS] (max 126p, mín 4p) · A3[MFS] (max 128p, mín 13p) · A4[MFS] (max 130p, mín 17p) · A5[MFS] (max 130p, mín 2p)
+- **M4:** A1[FS] (, mín 6p) · A2[MFS] (max 123p, mín 13p) · A3[FS] (, mín 6p) · A4[MFS] (max 125p, mín 24p) · A5[MFS] (max 127p, mín 13p)
+- **M5:** A1[MFS] (max 127p, mín 22p) · A2[MFS] (max 127p, mín 26p) · A3[MFS] (max 128p, mín 20p) · A4[MFS] (max 127p, mín 15p) · A5[MFS] (max 129p, mín 1p)
+
+#### criatividade-solucao-problemas (25/25 aulas)
+
+- **M1:** A1[MS] (max 130p) · A2[MS] (max 126p) · A3[MS] (max 129p) · A4[MS] (max 127p) · A5[MS] (max 125p)
+- **M2:** A1[MS] (max 127p) · A2[MS] (max 127p) · A3[MS] (max 127p) · A4[MS] (max 126p) · A5[MS] (max 130p)
+- **M3:** A1[MS] (max 130p) · A2[TMGES] (max 126p, 5 tópicos, fonte 8,4pt) · A3[MS] (max 126p) · A4[MS] (max 129p) · A5[TMGES] (max 128p, 5 tópicos, fonte 8,2pt)
+- **M4:** A1[MGHS] (max 127p) · A2[MGHS] (max 129p) · A3[TMGHOES] (max 125p, 4 tópicos, fonte 8,2pt) · A4[MS] (max 127p) · A5[MS] (max 130p)
+- **M5:** A1[MFS] (max 127p, mín 48p) · A2[MS] (max 130p) · A3[MS] (max 127p) · A4[MS] (max 188p) · A5[MS] (max 130p)
+
+#### falar-em-publico (25/25 aulas)
+
+- **M1:** A1[MFS] (max 126p, mín 22p) · A2[MFS] (max 127p, mín 10p) · A3[MFS] (max 127p, mín 16p) · A4[MFS] (max 124p, mín 32p) · A5[MFS] (max 126p, mín 47p)
+- **M2:** A1[MFS] (max 129p, mín 17p) · A2[MS] (max 123p) · A3[MFS] (max 128p, mín 47p) · A4[MS] (max 127p) · A5[MS] (max 128p)
+- **M3:** A1[MFS] (max 128p, mín 8p) · A2[MFS] (max 128p, mín 22p) · A3[MFS] (max 130p, mín 39p) · A4[MFS] (max 126p, mín 17p) · A5[MS] (max 127p)
+- **M4:** A1[MS] (max 130p) · A2[MFS] (max 129p, mín 17p) · A3[MFS] (max 130p, mín 19p) · A4[MFS] (max 124p, mín 7p) · A5[MS] (max 127p)
+- **M5:** A1[MFS] (max 128p, mín 36p) · A2[MS] (max 129p) · A3[MS] (max 127p) · A4[MFS] (max 127p, mín 37p) · A5[MS] (max 122p)
+
+#### criacao-educacao-filhos (25/25 aulas)
+
+- **M1:** A1[TMFGES] (max 129p, mín 4p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 128p, mín 5p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 130p, mín 8p, 5 tópicos, fonte 8,6pt) · A4[TMFGES] (max 127p, mín 3p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 128p, mín 20p, 5 tópicos, fonte 9pt)
+- **M2:** A1[TMFGES] (max 128p, mín 7p, 5 tópicos, fonte 8,8pt) · A2[TMFGES] (max 127p, mín 6p, 5 tópicos, fonte 9pt) · A3[TMFGES] (max 129p, mín 7p, 5 tópicos, fonte 8,6pt) · A4[TMFGES] (max 129p, mín 23p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 130p, mín 3p, 5 tópicos, fonte 8,4pt)
+- **M3:** A1[TMFGES] (max 126p, mín 14p, 5 tópicos, fonte 9pt) · A2[TMFGES] (max 127p, mín 12p, 5 tópicos, fonte 8,4pt) · A3[TMFGES] (max 129p, mín 11p, 5 tópicos, fonte 8,8pt) · A4[TMFGES] (max 125p, mín 5p, 5 tópicos, fonte 8,4pt) · A5[TMFGES] (max 127p, mín 4p, 5 tópicos, fonte 9pt)
+- **M4:** A1[TMFGES] (max 132p, mín 22p, 5 tópicos, fonte 8,8pt) · A2[TMFGES] (max 122p, mín 13p, 5 tópicos, fonte 8,4pt) · A3[TMFGES] (max 129p, mín 5p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 127p, mín 15p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 127p, mín 2p, 5 tópicos, fonte 8,2pt)
+- **M5:** A1[TMFGES] (max 123p, mín 5p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 123p, mín 18p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 126p, mín 2p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 125p, mín 10p, 5 tópicos, fonte 8,4pt) · A5[TMFGES] (max 125p, mín 24p, 5 tópicos, fonte 8,6pt)
+
+#### financas-familia (25/25 aulas)
+
+- **M1:** A1[MFS] (max 126p, mín 22p) · A2[MS] (max 127p) · A3[MFS] (max 129p, mín 56p) · A4[MS] (max 126p) · A5[MFS] (max 130p, mín 19p)
+- **M2:** A1[MS] (max 126p) · A2[MFS] (max 129p, mín 18p) · A3[MS] (max 129p) · A4[MFS] (max 125p, mín 14p) · A5[MS] (max 128p)
+- **M3:** A1[TMFGES] (max 127p, mín 37p, 5 tópicos, fonte 8,6pt) · A2[TMGES] (max 124p, 5 tópicos, fonte 8,4pt) · A3[TMFGES] (max 130p, mín 43p, 5 tópicos, fonte 8,6pt) · A4[TMGES] (max 127p, 5 tópicos, fonte 8,6pt) · A5[TMGES] (max 127p, 5 tópicos, fonte 9pt)
+- **M4:** A1[TMFGES] (max 126p, mín 38p, 5 tópicos, fonte 8,6pt) · A2[TMFGES] (max 129p, mín 11p, 5 tópicos, fonte 8,6pt) · A3[TMGES] (max 128p, 5 tópicos, fonte 8,6pt) · A4[TMGES] (max 130p, 4 tópicos, fonte 8,4pt) · A5[TMFGES] (max 128p, mín 5p, 5 tópicos, fonte 8,6pt)
+- **M5:** A1[TMGES] (max 128p, 5 tópicos, fonte 9pt) · A2[TMFGES] (max 124p, mín 11p, 4 tópicos, fonte 8,4pt) · A3[TMGES] (max 128p, 5 tópicos, fonte 8,8pt) · A4[TMFGES] (max 129p, mín 18p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 125p, mín 21p, 5 tópicos, fonte 8,2pt)
+
+#### gestao-emocional-estresse (25/25 aulas)
+
+- **M1:** A1[TMFGES] (max 122p, mín 31p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 123p, mín 29p, 5 tópicos, fonte 8,2pt) · A3[TMFGES] (max 122p, mín 29p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 120p, mín 29p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 108p, mín 1p, 5 tópicos, fonte 8,2pt)
+- **M2:** A1[TMFGES] (max 122p, mín 36p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 95p, mín 32p, 5 tópicos, fonte 8,2pt) · A3[TMFGES] (max 127p, mín 15p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 123p, mín 29p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 124p, mín 20p, 5 tópicos, fonte 8,2pt)
+- **M3:** A1[TMFGOES] (max 120p, mín 16p, 5 tópicos, fonte 8,2pt) · A2[TMFGOE] (max 98p, mín 18p, 4 tópicos, fonte 8,2pt) · A3[TMFGE] (max 121p, mín 32p, 5 tópicos, fonte 8,2pt) · A4[TMFGOE] (max 88p, mín 36p, 5 tópicos, fonte 8,2pt) · A5[TMFGOE] (max 78p, mín 42p, 5 tópicos, fonte 8,2pt)
+- **M4:** A1[TMFGOES] (max 95p, mín 34p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 86p, mín 34p, 5 tópicos, fonte 8,2pt) · A3[TMFGES] (max 87p, mín 34p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 125p, mín 34p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 88p, mín 34p, 5 tópicos, fonte 8,2pt)
+- **M5:** A1[TMFGES] (max 129p, mín 5p, 5 tópicos, fonte 8,6pt) · A2[TMFGES] (max 127p, mín 4p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 132p, mín 20p, 5 tópicos, fonte 8,6pt) · A4[TMFGES] (max 126p, mín 3p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 124p, mín 19p, 5 tópicos, fonte 8,4pt)
+
+#### habitos-produtividade (23/25 aulas)
+
+- **M1:** A1[TMFGES] (max 128p, mín 16p, 5 tópicos, fonte 8,8pt) · A2[TMFGES] (max 128p, mín 36p, 5 tópicos, fonte 8,2pt) · A3[TMFGES] (max 128p, mín 39p, 5 tópicos, fonte 8,4pt) · A4[TMGES] (max 126p, 5 tópicos, fonte 8,4pt) · A5[TMGES] (max 126p, 5 tópicos, fonte 8,2pt)
+- **M2:** A1[TMFGES] (max 129p, mín 35p, 5 tópicos, fonte 8,4pt) · A2[TMFGES] (max 129p, mín 23p, 5 tópicos, fonte 8,2pt) · A3[TMFGES] (max 127p, mín 40p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 95p, mín 14p, 5 tópicos, fonte 8,2pt) · A5[MFS] (max 123p, mín 11p)
+- **M3:** A2[MFS] (max 80p, mín 40p) · A3[MFS] (max 85p, mín 26p) · A4[MF] (max 88p, mín 16p) · A5[MF] (max 123p, mín 35p)
+- **M4:** A1[MF] (max 88p, mín 34p) · A2[MF] (max 88p, mín 34p) · A3[MF] (max 120p, mín 7p) · A5[MF] (max 91p, mín 8p)
+- **M5:** A1[MFS] (max 124p, mín 1p) · A2[FS] (, mín 3p) · A3[MFS] (max 128p, mín 8p) · A4[MFS] (max 129p, mín 2p) · A5[MFS] (max 127p, mín 5p)
+
+#### lideranca-equipes (25/25 aulas)
+
+- **M1:** A1[MGHS] (max 128p) · A2[TMGOES] (max 127p, 5 tópicos, fonte 8,2pt) · A3[TMGES] (max 129p, 4 tópicos, fonte 8,2pt) · A4[TMGES] (max 130p, 5 tópicos, fonte 8,2pt) · A5[MS] (max 125p)
+- **M2:** A1[MS] (max 128p) · A2[TMFGES] (max 127p, mín 18p, 5 tópicos, fonte 8,2pt) · A3[MS] (max 127p) · A4[MS] (max 130p) · A5[MFS] (max 128p, mín 29p)
+- **M3:** A1[MGHS] (max 127p) · A2[MS] (max 129p) · A3[TMFGHES] (max 128p, mín 47p, 5 tópicos, fonte 8,2pt) · A4[MS] (max 124p) · A5[MS] (max 129p)
+- **M4:** A1[MS] (max 182p) · A2[MS] (max 130p) · A3[MS] (max 127p) · A4[MS] (max 126p) · A5[TMGES] (max 129p, 5 tópicos, fonte 8,2pt)
+- **M5:** A1[MFS] (max 130p, mín 53p) · A2[TMGOES] (max 127p, 5 tópicos, fonte 8,2pt) · A3[MS] (max 129p) · A4[MS] (max 130p) · A5[MS] (max 129p)
+
+#### preparatorio-noivos-namorados (25/25 aulas)
+
+- **M1:** A1[TMFGES] (max 124p, mín 6p, 5 tópicos, fonte 8,6pt) · A2[TMFGES] (max 126p, mín 11p, 5 tópicos, fonte 8,8pt) · A3[TMFGES] (max 127p, mín 1p, 5 tópicos, fonte 9,4pt) · A4[TMFGES] (max 130p, mín 15p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 126p, mín 10p, 5 tópicos, fonte 8,8pt)
+- **M2:** A1[TMFGES] (max 126p, mín 7p, 5 tópicos, fonte 8,8pt) · A2[TMFGES] (max 130p, mín 2p, 5 tópicos, fonte 9pt) · A3[TMFGES] (max 129p, mín 4p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 128p, mín 4p, 5 tópicos, fonte 9pt) · A5[TMFGES] (max 125p, mín 10p, 5 tópicos, fonte 8,2pt)
+- **M3:** A1[TMFGES] (max 126p, mín 13p, 5 tópicos, fonte 8,4pt) · A2[TMFGES] (max 130p, mín 17p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 126p, mín 12p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 130p, mín 34p, 5 tópicos, fonte 9pt) · A5[TMFGES] (max 130p, mín 11p, 5 tópicos, fonte 8,6pt)
+- **M4:** A1[TMFGES] (max 126p, mín 10p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 128p, mín 21p, 5 tópicos, fonte 8,6pt) · A3[TMFGES] (max 130p, mín 15p, 5 tópicos, fonte 9pt) · A4[TMFGES] (max 128p, mín 2p, 5 tópicos, fonte 8,6pt) · A5[TMFGES] (max 130p, mín 4p, 5 tópicos, fonte 8,4pt)
+- **M5:** A1[TMFGES] (max 129p, mín 3p, 5 tópicos, fonte 8,6pt) · A2[TMFGES] (max 126p, mín 2p, 5 tópicos, fonte 8,8pt) · A3[TMFGES] (max 130p, mín 17p, 5 tópicos, fonte 8,8pt) · A4[TMFGES] (max 126p, mín 11p, 5 tópicos, fonte 9pt) · A5[TMFGES] (max 130p, mín 17p, 5 tópicos, fonte 8,8pt)
+
+#### novos-relacionamentos (25/25 aulas)
+
+- **M1:** A1[TMFGES] (max 130p, mín 5p, 5 tópicos, fonte 8,2pt) · A2[TMFGOES] (max 124p, mín 4p, 4 tópicos, fonte 8,2pt) · A3[TMFGOES] (max 125p, mín 2p, 4 tópicos, fonte 8,2pt) · A4[TMFGES] (max 131p, mín 4p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 126p, mín 18p, 5 tópicos, fonte 8,4pt)
+- **M2:** A1[TMFGOE] (max 66p, mín 12p, 5 tópicos, fonte 8,2pt) · A2[TMFGOE] (max 120p, mín 6p, 5 tópicos, fonte 8,2pt) · A3[TFGOE] (, mín 4p, 5 tópicos, fonte 8,2pt) · A4[TMFGOES] (max 123p, mín 17p, 5 tópicos, fonte 8,2pt) · A5[TMFGOES] (max 74p, mín 17p, 5 tópicos, fonte 8,2pt)
+- **M3:** A1[TMFGOES] (max 122p, mín 3p, 5 tópicos, fonte 8,2pt) · A2[TFGOES] (, mín 3p, 5 tópicos, fonte 8,2pt) · A3[TMFGOES] (max 122p, mín 6p, 5 tópicos, fonte 8,2pt) · A4[TFGOES] (, mín 6p, 5 tópicos, fonte 8,2pt) · A5[TMFGOES] (max 72p, mín 6p, 5 tópicos, fonte 8,2pt)
+- **M4:** A1[TMFGOES] (max 120p, mín 7p, 5 tópicos, fonte 8,2pt) · A2[TFGOES] (, mín 4p, 5 tópicos, fonte 8,2pt) · A3[TFGOES] (, mín 2p, 5 tópicos, fonte 8,2pt) · A4[TFGOES] (, mín 4p, 5 tópicos, fonte 8,2pt) · A5[TFGOES] (, mín 11p, 5 tópicos, fonte 8,2pt)
+- **M5:** A1[TMFGOES] (max 71p, mín 2p, 5 tópicos, fonte 8,2pt) · A2[TMFGOES] (max 69p, mín 8p, 5 tópicos, fonte 8,2pt) · A3[TFGOE] (, mín 1p, 5 tópicos, fonte 8,2pt) · A4[TFGOES] (, mín 6p, 5 tópicos, fonte 8,2pt) · A5[TMFGOE] (max 84p, mín 14p, 5 tópicos, fonte 8,2pt)
+
+#### sexualidade-conjugal (25/25 aulas)
+
+- **M1:** A1[TMFGES] (max 126p, mín 7p, 5 tópicos, fonte 8,4pt) · A2[TMFGES] (max 127p, mín 2p, 5 tópicos, fonte 8,4pt) · A3[TMFGOES] (max 130p, mín 7p, 4 tópicos, fonte 8,2pt) · A4[TMFGES] (max 126p, mín 11p, 5 tópicos, fonte 8,4pt) · A5[TMFGES] (max 130p, mín 10p, 5 tópicos, fonte 8,8pt)
+- **M2:** A1[TMFGES] (max 129p, mín 2p, 5 tópicos, fonte 8,8pt) · A2[TMFGES] (max 129p, mín 5p, 5 tópicos, fonte 8,4pt) · A3[TMFGES] (max 130p, mín 19p, 5 tópicos, fonte 8,8pt) · A4[TMFGES] (max 125p, mín 29p, 5 tópicos, fonte 8,4pt) · A5[TMFGES] (max 132p, mín 2p, 5 tópicos, fonte 8,2pt)
+- **M3:** A1[TMFGES] (max 127p, mín 23p, 5 tópicos, fonte 8,6pt) · A2[TMFGES] (max 130p, mín 13p, 5 tópicos, fonte 8,8pt) · A3[TMFGES] (max 127p, mín 6p, 5 tópicos, fonte 8,2pt) · A4[TMFGES] (max 128p, mín 9p, 4 tópicos, fonte 8,2pt) · A5[TMFGES] (max 127p, mín 11p, 5 tópicos, fonte 8,4pt)
+- **M4:** A1[TMFGES] (max 129p, mín 2p, 5 tópicos, fonte 8,4pt) · A2[TMFGES] (max 126p, mín 12p, 5 tópicos, fonte 8,4pt) · A3[TMFGES] (max 128p, mín 14p, 5 tópicos, fonte 8,4pt) · A4[TMFGES] (max 126p, mín 3p, 5 tópicos, fonte 8,2pt) · A5[TMFGES] (max 129p, mín 20p, 5 tópicos, fonte 8,8pt)
+- **M5:** A1[TMFGES] (max 124p, mín 2p, 5 tópicos, fonte 8,2pt) · A2[TMFGES] (max 128p, mín 3p, 5 tópicos, fonte 8,2pt) · A3[TMFGES] (max 127p, mín 6p, 5 tópicos, fonte 8,6pt) · A4[TMFGES] (max 127p, mín 11p, 5 tópicos, fonte 8,4pt) · A5[TMFGES] (max 129p, mín 15p, 5 tópicos, fonte 8,8pt)
+
+#### sono-qualidade-vida (25/25 aulas)
+
+- **M1:** A1[MFS] (max 122p, mín 4p) · A2[MFS] (max 130p, mín 23p) · A3[MFS] (max 123p, mín 37p) · A4[MFS] (max 122p, mín 11p) · A5[MFHS] (max 127p, mín 39p)
+- **M2:** A1[MFS] (max 123p, mín 12p) · A2[MFS] (max 126p, mín 36p) · A3[MFS] (max 125p, mín 34p) · A4[MFS] (max 125p, mín 34p) · A5[MFS] (max 123p, mín 33p)
+- **M3:** A1[MFS] (max 92p, mín 12p) · A2[MFS] (max 125p, mín 35p) · A3[MFS] (max 126p, mín 10p) · A4[MS] (max 124p) · A5[MS] (max 127p)
+- **M4:** A1[MS] (max 127p) · A2[MS] (max 127p) · A3[MS] (max 126p) · A4[MGHS] (max 131p) · A5[MS] (max 129p)
+- **M5:** A1[TMGES] (max 126p, 5 tópicos, fonte 8,6pt) · A2[TMGOES] (max 125p, 4 tópicos, fonte 8,2pt) · A3[TMGES] (max 126p, 5 tópicos, fonte 8,4pt) · A4[TMGHES] (max 127p, 5 tópicos, fonte 8,2pt) · A5[TMGHOES] (max 124p, 4 tópicos, fonte 8,2pt)
+
+#### tecnicas-estudo-aprendizagem (25/25 aulas)
+
+- **M1:** A1[MFS] (max 126p, mín 20p) · A2[MFS] (max 130p, mín 8p) · A3[MFS] (max 122p, mín 16p) · A4[MFS] (max 127p, mín 17p) · A5[MFS] (max 122p, mín 15p)
+- **M2:** A1[MFS] (max 126p, mín 17p) · A2[MFS] (max 124p, mín 14p) · A3[FS] (, mín 16p) · A4[MS] (max 130p) · A5[FS] (, mín 18p)
+- **M3:** A1[MS] (max 125p) · A2[MFS] (max 124p, mín 46p) · A3[MS] (max 122p) · A4[MS] (max 124p) · A5[MFS] (max 125p, mín 44p)
+- **M4:** A1[MFS] (max 84p, mín 41p) · A2[MFS] (max 125p, mín 42p) · A3[MFS] (max 85p, mín 40p) · A4[MFS] (max 120p, mín 39p) · A5[MFS] (max 123p, mín 40p)
+- **M5:** A1[MFS] (max 124p, mín 39p) · A2[MFS] (max 86p, mín 22p) · A3[MFS] (max 83p, mín 42p) · A4[MFS] (max 87p, mín 21p) · A5[MFS] (max 121p, mín 22p)
+
+### Situação atual (pipeline corrigido, PR #402)
+
+A mesma varredura com o pipeline atual sobre as 1.125 aulas: **0 falhas de estrutura** — todas as aulas listadas acima agora montam 6 tópicos × 6 parágrafos canônicos; preenchimento mínimo de 90,2% em todos os 6.750 tópicos, sem estouros e sem fontes espremidas (menor fonte 10,8pt), conforme a varredura modal-exata da rodada 2. Nenhum capítulo ficou para trás.
+
