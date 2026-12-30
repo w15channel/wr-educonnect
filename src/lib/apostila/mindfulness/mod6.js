@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ESCUTA ATENTA
+  `ESCUTA ATENTA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ As três ideias são a definição completa. Note que a definição funda a aula
 
 presença: estou escutando o que o outro diz — ou preparando o que vou responder? Por fim, a escuta ensina que ouvir é estar inteiro: presença total sem a réplica ensaiada — o encontro se transforma quando a escuta se instala. Dessa forma, Presença total ao que — trabalhado aqui a partir de escuta atenta — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Presença total ao que no contexto de escuta atenta, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Presença total ao que o outro diz, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método.
 
 2. PRÁTICAS DE ESCUTA ATENTA
 
@@ -56,15 +56,15 @@ os cenários de aplicação — a escuta como o instrumento do cuidado e da deci
 
 trabalho volta diferente para casa. A escuta atenta é uma só habilidade morando em dois endereços — a generalização desenhada na vida inteira. Para o aluno, o desenho declara as aplicações do caso: os dois territórios nomeados, com os gestos correspondentes instalados por cenário. Por fim, as aplicações ensinam que escutar é uma habilidade de dois territórios: o pessoal e o profissional — a presença
 
-ao outro não conhece fronteiras de endereço. Dessa forma, Aplicação em contextos pessoais — trabalhado aqui a partir de escuta atenta — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicação em contextos pessoais no contexto de escuta atenta, o aluno amplia seu repertório
+ao outro não conhece fronteiras de endereço. Esse cuidado com Aplicação em contextos pessoais e profissionais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Aplicação em contextos pessoais no contexto de escuta atenta, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aplicação em contextos pessoais, no estudo de escuta atenta, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aplicação em contextos
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aplicação em contextos pessoais e profissionais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Aplicação em contextos
 
-pessoais, como se faz em escuta atenta, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. A compreensão de Aplicação em contextos pessoais em escuta atenta não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
+pessoais, como se faz em escuta atenta, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado com Aplicação em contextos pessoais e profissionais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
 5. O PRESENTE MAIS RICO
 
-Escutar de verdade é o presente mais rico que se oferece. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a escuta é a oferta que o encontro mais valoriza. A riqueza se verifica nos sinais: o outro se reconhecendo ouvido na devolução fiel —; o encontro transformado pela presença total
+Estudo contínuo qualifica a escuta profissional com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a escuta é a oferta que o encontro mais valoriza. A riqueza se verifica nos sinais: o outro se reconhecendo ouvido na devolução fiel —; o encontro transformado pela presença total
 
 dos dois lados —; e o vínculo depositado a cada escuta plena acumulando-se na relação. Cada sinal corresponde a um produto da definição funcionando: a presença total, o sem-réplica, a transformação. Note que a tese fecha o arco com a definição inaugural: a presença total ao que o outro diz é exatamente o presente que o fecho nomeia — o
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de escuta atenta, o aluno amplia s
 e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em escuta atenta, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de escuta atenta também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em escuta atenta que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`COMUNICAÇÃO NÃO REATIVA
+  `COMUNICAÇÃO NÃO REATIVA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PAUSAR ANTES DE RESPONDER
 
-Comunicar-se sem reatividade — pausar antes de responder, escolher palavras com consciência — reduz conflitos. A aula trabalha pausas comunicacionais, linguagem consciente e manejo de impulsos. Comunicação não reativa é comunicação livre — e liberdade comunicacional melhora relações inteiras. Pausas conscientes melhoram qualquer conversa difícil. Comunicar-se sem reatividade — pausar antes de responder, escolher palavras com consciência — reduz conflitos.
+Comunicar-se sem reatividade — pausar antes de responder, escolher palavras com consciência — reduz conflitos. A aula trabalha pausas comunicacionais, linguagem consciente e manejo de impulsos. Comunicação não reativa é comunicação livre — e liberdade comunicacional melhora relações inteiras. Pausas conscientes melhoram qualquer conversa difícil. Sustentar o método nos momentos difíceis diferencia trabalho técnico consistente de improviso reativo e disperso.
 
 Essa é a definição inaugural do texto-base, e a sua dupla de gestos — pausar e escolher — forma o desenho da comunicação livre. O pausar é o primeiro gesto: o intervalo entre a fala do outro e a própria resposta habitado com a respiração — o tempo da escolha devolvido à comunicação. O escolher palavras é o segundo gesto: a resposta
 
@@ -151,7 +151,7 @@ como se faz em comunicação não reativa, significa construir uma base sólida 
 
 5. LIBERDADE COMUNICACIONAL
 
-Comunicação não reativa é comunicação livre — e liberdade comunicacional melhora relações inteiras. Pausas conscientes melhoram qualquer conversa difícil. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a liberdade é o produto da pausa sustentada. A liberdade se verifica nos sinais: as conversas difíceis atravessadas sem a escalada —; as relações inteiras melhoradas
+Teoria orienta a prática cotidiana realizada de forma consistente ao longo do tempo. Supervisão regular corrige rotas com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a liberdade é o produto da pausa sustentada. A liberdade se verifica nos sinais: as conversas difíceis atravessadas sem a escalada —; as relações inteiras melhoradas
 
 pela soma das pausas —; e a palavra escolhida substituindo o desabafo reativo nos momentos de tensão. Cada sinal corresponde a um gesto funcionando: pausar, escolher, manejar. Note que a tese fecha o arco com a definição inaugural: pausar antes de responder e escolher palavras com consciência são exatamente a liberdade que o fecho promete — o intervalo e a escolha são a mesma liberdade
 
@@ -176,13 +176,13 @@ Ao aprofundar Atividade e leitura no contexto de comunicação não reativa, o a
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação não reativa, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de comunicação não reativa
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em comunicação não reativa que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`CONFLITOS E PRESENÇA
+  `CONFLITOS E PRESENÇA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CAMINHOS QUE A REATIVIDADE FECHA
 
-Em conflitos, presença — estar consciente, sem automação defensiva — abre caminhos que reatividade fecha. A aula apresenta práticas de presença em tensões, mediação consciente e resolução de desacordos. Conflitos atravessados com presença resolvem melhor — e resoluções duram mais. Em conflitos, presença — estar consciente, sem automação defensiva — abre caminhos que reatividade fecha. Essa é a definição inaugural do texto-base.
+Em conflitos, presença — estar consciente, sem automação defensiva — abre caminhos que reatividade fecha. A aula apresenta práticas de presença em tensões, mediação consciente e resolução de desacordos. Conflitos atravessados com presença resolvem melhor — e resoluções duram mais. A relação profissional de qualidade combina acolhimento, clareza de papéis e compromisso com resultados possíveis. Essa é a definição inaugural do texto-base.
 
 e a sua oposição final — a presença que abre, a reatividade que fecha — forma o diagnóstico do conflito atravessado. A presença é a primeira ideia: estar consciente no momento da tensão — a ativação notada, o outro percebido inteiro, as opções visíveis ainda disponíveis. A automação defensiva é a segunda ideia, nomeada na negativa: o piloto automático da defesa — atacar.
 
@@ -190,9 +190,9 @@ fugir ou congelar sem a escolha — exatamente o estado que a definição recusa
 
 tensões, a mediação consciente e a resolução de desacordos são os três gestos desdobrados — a aula inteira é o desenho dos caminhos abertos. Para o aluno, a pergunta inaugural diante do conflito é a da automação: estou presente e consciente — ou a defesa automática já tomou a conversa? Por fim, o conflito ensina que presença abre e reatividade fecha: consciente sem a automação
 
-defensiva — os caminhos aparecem para quem está presente neles. Dessa forma, Caminhos que a reatividade — trabalhado aqui a partir de conflitos e presença — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Caminhos que a reatividade no contexto de conflitos e presença.
+defensiva — os caminhos aparecem para quem está presente neles. Investir tempo em Caminhos que a reatividade fecha significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Caminhos que a reatividade fecha ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Caminhos que a reatividade dentro de conflitos e presença também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Caminhos que a reatividade fecha também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 2. PRÁTICAS DE PRESENÇA EM TENSÕES
 
@@ -202,11 +202,11 @@ com a paráfrase devolvendo o que foi realmente dito —; e a nomeação da pró
 
 sob pressão: os gestos treinados nas conversas leves executados no momento em que mais custam. A presença no conflito é a prova de transferência do treino inteiro. Para o aluno, o desenho declara as práticas do caso: as três nomeadas com os momentos correspondentes instalados e as falas literais ensaiadas. Por fim, as práticas ensinam que presença em tensão se treina: ancorar, escutar e
 
-nomear — os sensores da consciência funcionam no momento quente. Dessa forma, Práticas de presença em — trabalhado aqui a partir de conflitos e presença — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Práticas de presença em no contexto de conflitos e presença.
+nomear — os sensores da consciência funcionam no momento quente. Investir tempo em Práticas de presença em tensões significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Práticas de presença em tensões ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Práticas de presença em, no estudo de conflitos e presença, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Práticas de presença em tensões significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
-Investir tempo em Práticas de presença em, como se faz em conflitos e presença, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Práticas de presença em em conflitos e presença faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Investir tempo em Práticas de presença em tensões significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse cuidado constante com Práticas de presença em em conflitos e presença faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 3. MEDIAÇÃO CONSCIENTE
 
@@ -238,7 +238,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. CONFLITOS QUE SE RESOLVEM MELHOR
 
-Conflitos atravessados com presença resolvem melhor — e resoluções duram mais. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a presença é a condição da resolução duradoura. A resolução se verifica nos sinais: os caminhos abertos pela consciência no momento da tensão —; as mediações construídas sobre as necessidades nomeadas —; e os acordos durando
+Observação cuidadosa reduz incertezas de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a presença é a condição da resolução duradoura. A resolução se verifica nos sinais: os caminhos abertos pela consciência no momento da tensão —; as mediações construídas sobre as necessidades nomeadas —; e os acordos durando
 
 pela revisão com a presença mantida. Cada sinal corresponde a um gesto funcionando: a prática, a mediação, a resolução. Note que a tese fecha o arco com a definição inaugural: estar consciente sem automação defensiva é exatamente o que abre os caminhos que a reatividade fecha — a presença e a resolução são o mesmo gesto visto do início e do fim. A aula seguinte
 
@@ -246,9 +246,9 @@ desenha o sentimento que sustenta a presença nos conflitos: a compaixão. Para 
 
 forma, Conflitos que se resolvem — trabalhado aqui a partir de conflitos e presença — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Conflitos que se resolvem no contexto de conflitos e presença, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Conflitos que se resolvem, no estudo de conflitos e presença, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Conflitos que se resolvem, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Conflitos que se resolvem melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Conflitos que se resolvem, como se faz em
 
-conflitos e presença, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Conflitos que se resolvem dentro de conflitos e presença também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+conflitos e presença, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Conflitos que se resolvem melhor também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ e leitura no contexto de conflitos e presença, o aluno amplia seu repertório d
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de conflitos e presença, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em conflitos e presença.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em conflitos e presença que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`COMPAIXÃO E VÍNCULOS
+  `COMPAIXÃO E VÍNCULOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O DESEJO DE ALIVIAR O SOFRIMENTO
 
-Compaixão — desejo de aliviar sofrimento — fortalece vínculos e protege relacionamentos. A aula apresenta práticas de compaixão por si e por outros, com evidências sobre vínculos e bem-estar. Compaixão cultivada é cola relacional — e vínculos compassivos sustentam saúde. Compaixão — desejo de aliviar sofrimento — fortalece vínculos e protege relacionamentos. Essa é a definição inaugural do texto-base, e a sua
+Compaixão — desejo de aliviar sofrimento — fortalece vínculos e protege relacionamentos. A aula apresenta práticas de compaixão por si e por outros, com evidências sobre vínculos e bem-estar. Compaixão cultivada é cola relacional — e vínculos compassivos sustentam saúde. Estudo contínuo qualifica a escuta profissional com método ao longo do tempo. Essa é a definição inaugural do texto-base, e a sua
 
 dupla promessa — fortalecer e proteger — forma o desenho relacional da compaixão. O desejo de aliviar é a primeira ideia: a intenção voltada ao sofrimento do outro — não a pena distante, e sim a disposição de agir pelo alívio, exatamente a definição em sua forma operacional. O fortalecer vínculos é o segundo produto: a relação alimentada pela disposição compassiva —
 
@@ -277,9 +277,9 @@ o outro percebendo-se cuidado na sua dor. E o proteger relacionamentos é o terc
 
 são os dois gestos desdobrados — a aula inteira é o desenho da compaixão que vincula. Para o aluno, a pergunta inaugural diante do sofrimento do outro é a do desejo: o impulso é de aliviar — ou de julgar, resolver por ele ou fugir? Por fim, a compaixão ensina que vínculo nasce do desejo de aliviar: fortalecer e proteger pela disposição compassiva
 
-— a relação se alimenta do cuidado dirigido à dor. Dessa forma, O desejo de aliviar — trabalhado aqui a partir de compaixão e vínculos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O desejo de aliviar no contexto de compaixão e vínculos.
+— a relação se alimenta do cuidado dirigido à dor. Dessa forma, O desejo de aliviar o sofrimento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em O desejo de aliviar o sofrimento de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O desejo de aliviar, como se faz em compaixão e vínculos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O desejo de aliviar o sofrimento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 2. PRÁTICAS DE COMPAIXÃO POR SI E POR OUTROS
 
@@ -289,11 +289,11 @@ A aula apresenta práticas de compaixão por si e por outros, e este tópico des
 
 ordem das extensões é a pedagogia do repertório: começa-se onde a compaixão já nasce fácil e alarga-se por degraus até o território resistente. A compaixão cultivada é a que foi treinada nas fronteiras, e não apenas declarada nelas. Para o aluno, o desenho declara as práticas do caso: os territórios nomeados em escala, com as frases literais e os tempos correspondentes instalados.
 
-Por fim, as práticas ensinam que compaixão se treina por extensões: a si, ao querido, ao difícil — o desejo de aliviar cresce com o raio desenhado. Dessa forma, Práticas de compaixão por — trabalhado aqui a partir de compaixão e vínculos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, as práticas ensinam que compaixão se treina por extensões: a si, ao querido, ao difícil — o desejo de aliviar cresce com o raio desenhado. Dessa forma, Práticas de compaixão por si e por outros deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Práticas de compaixão por no contexto de compaixão e vínculos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Práticas de compaixão por, como se faz em compaixão e vínculos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Práticas de compaixão por si e por outros, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método. Investir tempo em Práticas de compaixão por si e por outros de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Práticas de compaixão por dentro de compaixão e vínculos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado com Práticas de compaixão por si e por outros sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
 3. EVIDÊNCIAS SOBRE VÍNCULOS E BEM-ESTAR
 
@@ -303,15 +303,15 @@ saúde mental e a resiliência medidas nos desenhos de intervenção compassiva 
 
 desfecho e o processo ao mesmo tempo — a compaixão não é apenas o que o treino produz, é o que ela é. A leitura proporcional distingue o que a prática sustenta do que a retórica do bem-estar promete. Para o aluno, o desenho declara as evidências invocadas: os territórios nomeados, os tamanhos declarados e os limites correspondentes registrados. Por fim.
 
-as evidências ensinam que compaixão relacional se sustenta ponderando: vínculos, bem-estar e mecanismos lidos com proporcionalidade — a cola relacional tem a sua base declarada. Dessa forma, Evidências sobre vínculos e — trabalhado aqui a partir de compaixão e vínculos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+as evidências ensinam que compaixão relacional se sustenta ponderando: vínculos, bem-estar e mecanismos lidos com proporcionalidade — a cola relacional tem a sua base declarada. Esse cuidado com Evidências sobre vínculos e bem-estar sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências sobre vínculos e no contexto de compaixão e vínculos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Evidências sobre vínculos e dentro de compaixão e vínculos também protege
+o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências sobre vínculos e bem-estar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Evidências sobre vínculos e dentro de compaixão e vínculos também protege
 
-o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Evidências sobre vínculos e, no estudo de compaixão e vínculos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Evidências sobre vínculos e bem-estar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 4. COLA RELACIONAL QUE SUSTENTA SAÚDE
 
-Compaixão cultivada é cola relacional — e vínculos compassivos sustentam saúde. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a cola é o produto da compaixão cultivada nos vínculos. A cola se verifica nos sinais: os relacionamentos fortalecidos pela disposição de aliviar presente nas tensões —; a saúde sustentada pelos
+Limites definidos protegem atendimentos de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a cola é o produto da compaixão cultivada nos vínculos. A cola se verifica nos sinais: os relacionamentos fortalecidos pela disposição de aliviar presente nas tensões —; a saúde sustentada pelos
 
 vínculos compassivos que funcionam como a rede de proteção —; e o sofrimento aliviado nas duas pontas da relação pela prática recíproca. Cada sinal corresponde a um produto da definição funcionando: fortalecer, proteger, sustentar. Note que a tese fecha o arco com a definição inaugural: o desejo de aliviar o sofrimento é exatamente a cola que o fecho nomeia —
 
@@ -319,15 +319,15 @@ a intenção compassiva tornado a substância dos vínculos. A aula final do mó
 
 fecha a aula ligando desejo a vínculo: a cola relacional sustenta a saúde — o desejo de aliviar é a substância dos relacionamentos protegidos. Dessa forma, Cola relacional que sustenta — trabalhado aqui a partir de compaixão e vínculos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a condução do trabalho profissional. Ao aprofundar Cola relacional que sustenta no contexto de compaixão e vínculos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Cola relacional que sustenta, como se faz em compaixão e vínculos.
+planejamento e a condução do trabalho profissional. Ao aprofundar Cola relacional que sustenta saúde, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Cola relacional que sustenta saúde com método ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Cola relacional que sustenta dentro de compaixão e vínculos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Cola relacional que sustenta saúde também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 5. VÍNCULOS COMPASSIVOS
 
 Vínculos compassivos são o ethos que a aula instala, e este tópico o formula como a síntese: a relação alimentada pela disposição mútua de aliviar. O ethos se verifica na cadeia: as práticas estendidas do si ao difícil —; as evidências sustentando o desenho relacional —; e a cola operando nas tensões dos relacionamentos reais. Cada elo corresponde a um
 
-gesto funcionando: treinar, sustentar, vincular. Note que a síntese fecha o arco com a autocompaixão: a gentileza consigo da aula de emoções aparece aqui como a primeira instância da compaixão que vincula — quem se trata com o amigo se dispõe a tratar o outro da mesma forma. A aula final desenha as práticas relacionais completas desse sistema. Por fim.
+gesto funcionando: treinar, sustentar, vincular. Note que a síntese fecha o arco com a autocompaixão: a gentileza consigo da aula de emoções aparece aqui como a primeira instância da compaixão que vincula — quem se trata com o amigo se dispõe a tratar o outro da mesma forma. A aula final desenha as práticas relacionais completas desse sistema. Observação cuidadosa reduz incertezas.
 
 os vínculos compassivos fecham a aula ligando treino a relação: a compaixão cultivada vincula — o desejo de aliviar é o cuidado tornado estrutura relacional. Dessa forma, Vínculos compassivos — trabalhado aqui a partir de compaixão e vínculos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de compaixão e vínculos, o aluno
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em compaixão e vínculos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de compaixão e vínculos
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em compaixão e vínculos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PRÁTICAS RELACIONAIS
+  `PRÁTICAS RELACIONAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. INVESTIR NO QUE MAIS IMPORTA
 
-Práticas relacionais — meditações de compaixão, encontros atentos, gratidão compartilhada — nutrem vínculos. A aula apresenta exercícios para casais, famílias e equipes, com adaptações para contextos diversos. Práticas relacionais investem no que mais importa — e o que mais importa são as pessoas. Práticas relacionais — meditações de compaixão, encontros atentos, gratidão compartilhada — nutrem vínculos. Essa é a enumeração
+Práticas relacionais — meditações de compaixão, encontros atentos, gratidão compartilhada — nutrem vínculos. A aula apresenta exercícios para casais, famílias e equipes, com adaptações para contextos diversos. Práticas relacionais investem no que mais importa — e o que mais importa são as pessoas. Observação cuidadosa reduz incertezas com método de forma consistente ao longo do tempo. Essa é a enumeração
 
 inaugural do texto-base, e as suas três práticas formam o repertório do investimento relacional. As meditações de compaixão são a primeira prática: os votos de boa vontade dirigidos aos outros na presença compartilhada — a disposição de aliviar exercitada em conjunto. Os encontros atentos são a segunda prática: os momentos de conversa desenhados com a escuta plena — a presença
 
@@ -364,9 +364,9 @@ total ao outro como o rito do encontro. E a gratidão compartilhada é a terceir
 
 com as adaptações para contextos diversos, são os dois gestos desdobrados — a aula inteira é o desenho do investimento nas pessoas. Para o aluno, a pergunta inaugural diante dos vínculos é a do investimento: quais práticas relacionais a rotina sustenta — com os três gestos nomeados? Por fim, as práticas relacionais ensinam que vínculo se nutre praticando: meditar juntos.
 
-escutar inteiro — o investimento relacional é o cuidado tornado exercício. Dessa forma, Investir no que mais — trabalhado aqui a partir de práticas relacionais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Investir no que mais no contexto de práticas relacionais.
+escutar inteiro — o investimento relacional é o cuidado tornado exercício. Dessa forma, Investir no que mais importa deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Investir no que mais importa de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Investir no que mais, como se faz em práticas relacionais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Investir no que mais importa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 2. EXERCÍCIOS PARA CASAIS
 
@@ -392,9 +392,9 @@ Note que as três escalas se sustentam mutuamente: o casal treinado forma a fam�
 
 os territórios ensinam que relacionar é treinar em todas as escalas: a dois, em família e em equipe — o repertório é um, os cenários são três. Dessa forma, Exercícios para famílias e — trabalhado aqui a partir de práticas relacionais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a
 
-leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Exercícios para famílias e no contexto de práticas relacionais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Exercícios para famílias e, como se faz em práticas relacionais.
+leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Exercícios para famílias e equipes, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Exercícios para famílias e equipes com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Exercícios para famílias e dentro de práticas relacionais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Exercícios para famílias e equipes também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. ADAPTAÇÕES PARA CONTEXTOS DIVERSOS
 
@@ -412,17 +412,17 @@ Esse cuidado com Adaptações para contextos diversos, no estudo de práticas re
 
 5. O QUE MAIS IMPORTA SÃO AS PESSOAS
 
-Práticas relacionais investem no que mais importa — e o que mais importa são as pessoas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo de relações e do arco do curso até aqui. O investimento se verifica nos sinais: as meditações, os encontros e as gratidões instalados nas rotinas dos vínculos —.
+Estudo contínuo qualifica a prática profissional de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo de relações e do arco do curso até aqui. O investimento se verifica nos sinais: as meditações, os encontros e as gratidões instalados nas rotinas dos vínculos —.
 
 os casais, as famílias e as equipes nutrindo-se pelos exercícios correspondentes —; e as pessoas — o destino de cada prática — recebendo o cuidado que o investimento produz. Cada sinal corresponde a um território funcionando: o a dois, a família, a equipe. Note que a tese fecha o arco com a enumeração inaugural: as três práticas que nutrem vínculos são exatamente o investimento
 
 no que mais importa — a nutrição e o destino são a mesma frase lida do gesto e do valor. Os módulos seguintes desenham a integração final do sistema: a prática no trabalho, nas instituições e na vida inteira. Para o aluno, a verificação final é a do investimento: os seus vínculos dispõem das práticas relacionais instaladas — com as pessoas como o destino declarado?
 
-Por fim, as práticas relacionais fecham o módulo ligando exercício a pessoas: investir no que mais importa — o repertório relacional é o cuidado tornado hábito compartilhado. Dessa forma, O que mais importa — trabalhado aqui a partir de práticas relacionais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, as práticas relacionais fecham o módulo ligando exercício a pessoas: investir no que mais importa — o repertório relacional é o cuidado tornado hábito compartilhado. Dessa forma, O que mais importa são as pessoas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O que mais importa no contexto de práticas relacionais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O que mais importa, no estudo de práticas relacionais, sustenta uma
+o planejamento e a condução do trabalho profissional. Ao aprofundar O que mais importa são as pessoas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método. Esse cuidado com O que mais importa, no estudo de práticas relacionais, sustenta uma
 
-prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O que mais importa, como se faz em práticas relacionais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O que mais importa são as pessoas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de práticas relacionais, o aluno 
 
 e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em práticas relacionais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de práticas relacionais também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em práticas relacionais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em práticas relacionais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

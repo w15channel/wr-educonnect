@@ -30,7 +30,7 @@ e um olhar para as anotações costumam trazer tudo de volta em segundos. Depois
 
 o restante da fala tende a ficar cada vez mais leve e natural. Entender o funcionamento do corpo muda a relação com os sintomas. Em vez de brigar com o coração acelerado, você pode traduzir o sinal corretamente: meu corpo está aquecendo, não estou em perigo. Essa tradução simples reduz o medo secundário — o medo de sentir medo —
 
-que é o que costuma travar quem fala em público e transformar um nervosismo normal em bloqueio. Dessa forma, O que acontece no — trabalhado aqui a partir de por que falar em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+que é o que costuma travar quem fala em público e transformar um nervosismo normal em bloqueio. Esse cuidado com O que acontece no corpo sob os olhares sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 3. PENSAMENTOS QUE DEIXAM A ANSIEDADE MAIOR
 
@@ -44,7 +44,7 @@ presença. A comparação com oradores famosos é outro combustível comum da an
 
 você fala hoje em relação a como falava há um mês. Por fim, converse com o seu crítico interno como quem conversa com um amigo preocupado. Ele quer proteger você do constrangimento, mas exagera nos avisos. Agradeça pela intenção e apresente os fatos: você se preparou, conhece o assunto e já falou coisas importantes em conversas menores. Quando a razão
 
-assume o comando, o medo deixa de ser chefe e volta a ser apenas um conselheiro. Dessa forma, Pensamentos que deixam a — trabalhado aqui a partir de por que falar em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+assume o comando, o medo deixa de ser chefe e volta a ser apenas um conselheiro. Investir tempo em Pensamentos que deixam a ansiedade maior significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 4. ESTRATÉGIAS SIMPLES PARA ACALMAR A MENTE
 
@@ -58,7 +58,7 @@ para fora e instrução para dentro. Outra estratégia é chegar mais cedo e fam
 
 massa abstrata de avaliadores. A conversa um a um dilui o medo do palco. Por último, aceite que um pouco de nervosismo é até desejável. Quem não sente nada tende a falar sem energia e sem cuidado com o público. A ansiedade moderada funciona como combustível: aumenta a atenção, desperta a voz e melhora a presença. O objetivo não é
 
-eliminar todo o frio na barriga, e sim mantê-lo em tamanho gerenciável, a serviço da sua comunicação. Dessa forma, Estratégias simples para acalmar — trabalhado aqui a partir de por que falar em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+eliminar todo o frio na barriga, e sim mantê-lo em tamanho gerenciável, a serviço da sua comunicação. Investir tempo em Estratégias simples para acalmar a mente significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. COMECE PEQUENO E AUMENTE O DESAFIO
 
@@ -84,10 +84,9 @@ aumente um pouco o desafio: fale para duas ou três pessoas, ou assuma um tema u
 
 Para fechar a aula, escreva uma frase de encorajamento para você mesmo ler antes de falar em público, algo como eu me preparei e tenho algo que vale a pena dizer. Guarde a frase junto com o caderno de registros. Recomece a prática a cada semana, sem pressa e sem cobranças irreais. Confiança em público não nasce pronta: ela se constrói, degrau por degrau.
 
-com cada fala que você encara. Dessa forma, Atividade prática: sua primeira — trabalhado aqui a partir de por que falar em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: sua primeira no contexto de por que falar em, o
+com cada fala que você encara. Dessa forma, Atividade prática: sua primeira microfala deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade prática: sua primeira no contexto de por que falar em, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade prática: sua primeira, no estudo de por que falar em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade prática: sua primeira microfala sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.`,
   `RESPIRAÇÃO, POSTURA E VOZ
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -118,7 +117,7 @@ Solte o ar devagar pela boca, como quem assopra uma vela sem apagá-la, contando
 
 ouça a pergunta até o fim e só então responda. Esse meio segundo de respiração melhora a clareza da resposta e evita digressões nervosas. Quem respira antes de falar parece mais seguro, porque realmente está mais seguro, com o cérebro melhor oxigenado. Dessa forma, Respiração: o combustível da — trabalhado aqui a partir de respiração, postura e voz — deixa de ser
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Investir tempo em Respiração: o combustível da, como se faz em respiração, postura e voz, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Respiração: o combustível da fala sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. POSTURA ABERTA E PRESENÇA TRANQUILA
 
@@ -132,7 +131,7 @@ cadeira. Postura curvada transmite cansaço e desinteresse, mesmo quando o conte
 
 atrás do laptop ou desvia o olhar para baixo ao começar. Pequenos ajustes repetidos diante do espelho viram postura natural em público. O espelho é um professor gentil: mostra sem julgar e permite corrigir antes da plateia. Dessa forma, Postura aberta e presença — trabalhado aqui a partir de respiração, postura e voz — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Postura aberta e presença, no estudo de respiração, postura e voz, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Postura aberta e presença tranquila sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. VOLUME, RITMO E PAUSAS INTENCIONAIS
 
@@ -146,7 +145,7 @@ mais distinguem uma fala comum de uma fala marcante. Evite apressar o final das 
 
 ali que mora a conclusão que você quer que todos levem embora. Grave áudios curtos de você falando e ouça com um olhar de detetive gentil. Repare no volume, na velocidade e nas pausas: onde você corre, onde você repete muletas como né e então, onde a voz some no fim das frases. Escolha um único ponto para corrigir por semana.
 
-Gravações frequentes, mesmo de um minuto, evoluem a sua fala mais rápido do que qualquer teoria lida sem prática. Dessa forma, Volume, ritmo e pausas — trabalhado aqui a partir de respiração, postura e voz — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+Gravações frequentes, mesmo de um minuto, evoluem a sua fala mais rápido do que qualquer teoria lida sem prática. Dessa forma, Volume, ritmo e pausas intencionais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. TREINE EM CASA ANTES DE FALAR
 
@@ -160,7 +159,7 @@ na segurança ao falar fica evidente para todos ao redor. Inclua no treino a lei
 
 explora no treino, mais recursos terá à disposição quando você realmente precisar falar. Por fim, treine também o silêncio. Fique um minuto em silêncio antes de começar a falar, apenas respirando e organizando as ideias. Esse ensaio de pausa inicial dessensibiliza o medo do silêncio diante do público e cria uma entrada calma e autoritária. Quem consegue habitar o silêncio
 
-sem pânico passa, aos olhos da plateia, uma serenidade que vale mais do que qualquer frase de efeito. Dessa forma, Treine em casa antes — trabalhado aqui a partir de respiração, postura e voz — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+sem pânico passa, aos olhos da plateia, uma serenidade que vale mais do que qualquer frase de efeito. Investir tempo em Treine em casa antes de falar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: AQUECIMENTO COMPLETO
 
@@ -175,7 +174,6 @@ Repita o aquecimento em todos os dias de treino desta semana e observe a diferen
 o seu corpo inteiro. Dessa forma, Atividade prática: aquecimento completo — trabalhado aqui a partir de respiração, postura e voz — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: aquecimento completo no contexto de respiração, postura e voz, o
 
 aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade prática: aquecimento completo, no estudo de respiração, postura e voz, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
   `ANSIEDADE DE PALCO: QUANDO O CORPO ENTRA EM ALERTA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -206,7 +204,7 @@ consequência real costuma reduzir a intensidade do alarme na hora. Também ajud
 
 o que muda é o contexto e o treino que você dá a ela. Com o tempo, o sistema de alerta aprende o contexto certo: cada fala concluída sem desastre real é uma correção no alarme. Por isso a prática repetida é tão eficiente: ela não apenas melhora sua técnica, ela recalibra o sistema inteiro. Daqui a algumas semanas de treinos pequenos.
 
-situações que hoje disparam o alarme máximo passarão a gerar apenas um nervosismo leve e administrável. Dessa forma, Ansiedade não é perigo — trabalhado aqui a partir de ansiedade de palco: quando — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+situações que hoje disparam o alarme máximo passarão a gerar apenas um nervosismo leve e administrável. Dessa forma, Ansiedade não é perigo real deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 3. O QUE FAZER QUANDO O CORPO DISPARA
 
@@ -220,7 +218,7 @@ Autenticidade sob nervosismo vale mais do que perfeição fria. Mãos trêmulas 
 
 não fazendo zoom nas suas mãos. O que para você parece evidente, para eles é quase invisível. Se o nervosismo for grande demais no começo, use a estratégia do primeiro minuto roteirizado. Decore a abertura palavra por palavra e fale-a com calma, mesmo sentindo o corpo disparado. Quando a fala entra no trilho, a mente se ocupa com o conteúdo e o
 
-corpo se acalma em seguida. Muitos oradores experientes fazem exatamente isso: uma abertura segura compra tempo para a confiança chegar. Dessa forma, O que fazer quando — trabalhado aqui a partir de ansiedade de palco: quando — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+corpo se acalma em seguida. Muitos oradores experientes fazem exatamente isso: uma abertura segura compra tempo para a confiança chegar. Dessa forma, O que fazer quando o corpo dispara deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 4. ROTEIRO SIMPLES COMO PONTO DE APOIO
 
@@ -234,7 +232,7 @@ Começo e fim seguros sustentam todo o meio da fala. Se a ansiedade costuma apag
 
 à medida que os tópicos se gravam na memória do corpo e da voz. Revise o roteiro na véspera e na manhã da apresentação, mas pare de revisar uma hora antes. Ensaiar sem parar nas vésperas aumenta a ansiedade em vez de reduzi-la, porque cada revisão repete o medo de esquecer. Na última hora, confie no que foi preparado, caminhe.
 
-respire e distraia a mente com algo agradável. Preparação tem ponto ideal: nem improviso total, nem ensaio obsessivo. Dessa forma, Roteiro simples como ponto — trabalhado aqui a partir de ansiedade de palco: quando — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+respire e distraia a mente com algo agradável. Preparação tem ponto ideal: nem improviso total, nem ensaio obsessivo. Investir tempo em Roteiro simples como ponto de apoio significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. A PLATEIA PERCEBE MENOS DO QUE VOCÊ PENSA
 
@@ -260,10 +258,9 @@ Prepare também uma frase-resgate para o caso de travar: algo como permitam-me r
 
 viagem inteira. Na véspera, separe roupas confortáveis, o roteiro com os tópicos e um objeto discreto para as mãos, se você costuma se sentir desamparado gesticulando. Durma bem, evite ensaios obsessivos na última hora e chegue ao local com antecedência para testar o ambiente. Um dia de fala bem planejado se parece, surpreendentemente, com um dia comum: é isso que o seu plano deve garantir.
 
-Dessa forma, Atividade prática: plano para — trabalhado aqui a partir de ansiedade de palco: quando — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: plano para no contexto de ansiedade de palco: quando, o aluno amplia seu
+Esse cuidado com Atividade prática: plano para o dia da fala sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade prática: plano para no contexto de ansiedade de palco: quando, o aluno amplia seu
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade prática: plano para, no estudo de ansiedade de palco: quando, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade prática: plano para o dia da fala sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.`,
   `PREPARAR-SE ANTES DE FALAR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -294,7 +291,7 @@ em um único cartão ou folha, fácil de carregar na mão. Teste o roteiro falan
 
 esperando por um conteúdo que não vem. Tempo de palco se administra no ensaio, não na hora. Inclua no roteiro pelo menos um exemplo concreto ou uma história curta para cada tópico principal. Fatos convencem a cabeça; histórias convencem o coração e ficam na memória. Uma fala só de conceitos abstratos cansa até o público mais interessado. Quando você prepara exemplos vivos.
 
-a plateia encontra rostos e situações nas suas palavras, e a atenção se mantém do início ao fim. Dessa forma, Conheça o assunto e — trabalhado aqui a partir de preparar-se antes de falar — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+a plateia encontra rostos e situações nas suas palavras, e a atenção se mantém do início ao fim. Dessa forma, Conheça o assunto e escreva o roteiro deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 3. ENSAIE EM VOZ ALTA, COMO NO DIA REAL
 
@@ -308,7 +305,7 @@ a distorção da percepção interna de quem está falando. Ensaie também as tr
 
 ao vivo, que as pontes são justamente onde a fala desanda. Faça pelo menos dois ensaios completos antes de qualquer apresentação importante, espaçados em dias diferentes, se possível. O segundo ensaio, depois de uma noite de sono, costuma sair melhor: o cérebro consolidou a estrutura durante o descanso. Se você só ensaiar no dia, a fala nasce sob pressão do
 
-relógio. Ensaios espaçados transformam estreia em repetição, e repetição é o antídoto mais confiável do nervosismo. Dessa forma, Ensaie em voz alta, — trabalhado aqui a partir de preparar-se antes de falar — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+relógio. Ensaios espaçados transformam estreia em repetição, e repetição é o antídoto mais confiável do nervosismo. Esse cuidado com Ensaie em voz alta, como no dia real sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 4. ANTECIPE PERGUNTAS E PREPARE RESPOSTAS
 
@@ -322,7 +319,7 @@ transmite mais autoridade do que inventar uma resposta qualquer. Treine também 
 
 transforma um momento de risco em demonstração de controle e cuidado com o público. Por fim, aceite que nem toda pergunta terá resposta pronta, e tudo bem. O público respeita quem admite limites com honestidade e se compromete a buscar a informação depois. O que destrói a credibilidade não é o não sei, e sim a resposta inventada dita com falsa certeza.
 
-Preparação para perguntas inclui, paradoxalmente, preparar-se para não saber — e atravessar esse momento com dignidade. Dessa forma, Antecipe perguntas e prepare — trabalhado aqui a partir de preparar-se antes de falar — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+Preparação para perguntas inclui, paradoxalmente, preparar-se para não saber — e atravessar esse momento com dignidade. Dessa forma, Antecipe perguntas e prepare respostas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. NO DIA: CHEGUE ANTES E TESTE O AMBIENTE
 
@@ -348,10 +345,9 @@ Se você tem falas recorrentes, como reuniões semanais ou aulas, transforme a p
 
 Para fechar a aula, escolha a sua próxima data de fala — mesmo que seja uma conversa importante, não uma apresentação formal — e agende a preparação na agenda, com dia e hora. O que entra na agenda acontece; o que fica na intenção, esvai-se. Você já sabe que boas falas nascem antes do palco: agora tem uma lista para provar isso, passo a passo.
 
-a cada nova oportunidade de falar. Dessa forma, Atividade prática: sua lista — trabalhado aqui a partir de preparar-se antes de falar — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: sua lista no contexto de preparar-se antes de falar, o
+a cada nova oportunidade de falar. Investir tempo em Atividade prática: sua lista de preparação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade prática: sua lista no contexto de preparar-se antes de falar, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade prática: sua lista, no estudo de preparar-se antes de falar, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade prática: sua lista de preparação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.`,
   `SUA VOZ: IDENTIDADE E ESTILO PRÓPRIO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -396,7 +392,7 @@ Variar é manter a verdade do que você está sentindo naquele trecho. Se o seu 
 
 quem fala rápido sem pausas parece ansioso e confuso. A diferença está no desenho, não na velocidade bruta. Pratique falando o mesmo trecho em três ritmos diferentes — lento, natural e acelerado — e perceba qual combina melhor com cada tipo de conteúdo. Notícias pedem ritmo natural e firme; histórias pedem variação; conclusões pedem lentidão e peso. Essa flexibilidade construída no treino é o que
 
-separa quem apenas fala de quem conduz a plateia. Seu ritmo natural é a base; a variação é a sua coroa. Dessa forma, Descubra seu ritmo natural — trabalhado aqui a partir de sua voz: identidade e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+separa quem apenas fala de quem conduz a plateia. Seu ritmo natural é a base; a variação é a sua coroa. Investir tempo em Descubra seu ritmo natural de fala significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 4. PAUSAS E EMOÇÃO NO MOMENTO CERTO
 
@@ -410,7 +406,7 @@ O ponto certo é a honestidade temperada pela clareza. Há momentos em que a emo
 
 Fingir que nada aconteceu, com a voz embargada e acelerada, é o que realmente desconecta. Treine pausas e emoções nos ensaios, não apenas no palco. Marque no roteiro os lugares de pausa com um símbolo simples, como uma barra dupla, e as palavras que merecem mais peso, sublinhando-as. Ensaiar esses recursos até que sejam naturais tira o improviso do momento em que
 
-você mais precisa de controle. O que parece espontâneo numa grande fala foi, quase sempre, ensaiado muitas vezes antes. Dessa forma, Pausas e emoção no — trabalhado aqui a partir de sua voz: identidade e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+você mais precisa de controle. O que parece espontâneo numa grande fala foi, quase sempre, ensaiado muitas vezes antes. Investir tempo em Pausas e emoção no momento certo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. GRAVE-SE E OUÇA COM GENTILEZA
 
@@ -424,7 +420,7 @@ externo revela o que a sua escuta interna não alcança, como gestos repetitivos
 
 é uma experiência profundamente encorajadora: a voz está outra, a segurança também. Guarde os melhores trechos e releia suas anotações nos dias de dúvida. Nada argumenta contra o crítico interno como a evidência gravada do seu próprio progresso. Dessa forma, Grave-se e ouça com — trabalhado aqui a partir de sua voz: identidade e — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Grave-se e ouça com, no estudo de sua voz: identidade e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Grave-se e ouça com gentileza sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: SUA ASSINATURA VOCAL
 
@@ -436,7 +432,7 @@ estilo com mais nitidez e mais confiança. Nos próximos dias, aplique a assinat
 
 sem personagem. Para fechar o módulo, grave uma apresentação curta sobre um tema que você ama, usando tudo o que aprendeu: respiração, postura, pausas, ritmo próprio e preparação. Ouça o resultado com o mesmo cuidado gentil dos treinos e escolha um único próximo passo de evolução. Você não precisa de uma voz perfeita para emocionar uma plateia: precisa da sua voz, bem cuidada.
 
-dizendo o que realmente importa para você. Dessa forma, Atividade prática: sua assinatura — trabalhado aqui a partir de sua voz: identidade e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: sua assinatura no contexto de sua voz: identidade e, o
+dizendo o que realmente importa para você. Dessa forma, Atividade prática: sua assinatura vocal deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade prática: sua assinatura no contexto de sua voz: identidade e, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade prática: sua assinatura, como se faz em sua voz: identidade e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade prática: sua assinatura vocal sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.`
 ];

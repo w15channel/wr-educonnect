@@ -1,7 +1,7 @@
 // Apostila de Terapia TRG — Módulo 2: Princípios do Reprocessamento Generativo.
 // A ordem acompanha behavioralCurricula.js ('terapia-trg').
 export default [
-`O MODELO TRG: PREMISSAS, PROCESSO E EVIDÊNCIAS
+  `O MODELO TRG: PREMISSAS, PROCESSO E EVIDÊNCIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -15,9 +15,9 @@ o que aquilo significa hoje. É uma engenharia de sentido, não uma escavação 
 
 relatam, com frequência, que os fatos continuam lembrados, mas sua carga mudou. Recordar passou a ser diferente de reviver. Para o profissional em formação, compreender o reprocessamento generativo é compreender um percurso com etapas, critérios e limites. Não é uma técnica isolada a ser aplicada mecanicamente, e sim um processo que se adapta a cada pessoa, sustentado por fundamentos científicos
 
-e por uma relação de cuidado estruturada. As próximas seções detalham premissas, etapas e o que a evidência atual sustenta. E esse conjunto de atencao a O que é o em o modelo trg: premissas, que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Cada passo
+e por uma relação de cuidado estruturada. As próximas seções detalham premissas, etapas e o que a evidência atual sustenta. E esse conjunto de atencao a O que é o em o modelo trg: premissas, que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Cada passo
 
-em o modelo trg: premissas, fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com O que é o, no estudo de o modelo trg: premissas,, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+em o modelo trg: premissas, fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Investir tempo em O que é o reprocessamento generativo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. PREMISSAS DO MODELO
 
@@ -27,11 +27,11 @@ não é passiva no próprio cuidado: ela participa das decisões, define limites
 
 A integração envolve corpo, emoção, cognição e relações — porque o trauma reorganizou todas essas frentes, a recuperação também precisa alcançá-las. Revisar uma cena sem revisar o que ela deixou instalado produz alívio temporário; alcançar as frentes todas produz mudança sustentada. A quarta premissa é de ritmo próprio. Cada sistema nervoso tem seu tempo, e o modelo respeita variações individuais sem pressa institucional.
 
-Pessoas diferentes levam tempos diferentes, e o mesmo percurso pode incluir pausas, retomadas e ajustes. O ritmo não é um detalhe logístico; é uma variável técnica que interfere diretamente no resultado. Investir tempo em Premissas do modelo, como se faz em o modelo trg: premissas,, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado.
+Pessoas diferentes levam tempos diferentes, e o mesmo percurso pode incluir pausas, retomadas e ajustes. O ritmo não é um detalhe logístico; é uma variável técnica que interfere diretamente no resultado. Investir tempo em Premissas do modelo, como se faz em o modelo trg: premissas,, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado.
 
-ampliado e aplicado em situacoes reais. Dessa forma, Premissas do modelo — trabalhado aqui a partir de o modelo trg: premissas, — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Premissas do modelo dentro de o modelo trg: premissas.
+ampliado e aplicado em situações reais. Dessa forma, Premissas do modelo — trabalhado aqui a partir de o modelo trg: premissas, — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Premissas do modelo dentro de o modelo trg: premissas.
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em o modelo trg: premissas,, Premissas do modelo sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em o modelo trg: premissas,, Premissas do modelo será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. AS ETAPAS DO PROCESSO
 
@@ -41,11 +41,11 @@ crenças e padrões de reação que se organizaram em torno da experiência. Map
 
 reativação segura e favorecer a vivência de estados novos durante a recordação — segurança, apoio, competência, compaixão. É o coração do trabalho, e sua condução exige atenção contínua aos sinais de regulação da pessoa. A quarta etapa é a integração: consolidar o que mudou, traduzir a nova experiência em significados e orientar a generalização para a vida cotidiana. Fechar ciclos com clareza
 
-— o que mudou, o que ainda trava, o que praticar — transforma insights em mudanças funcionais. As próximas aulas deste módulo detalham cada uma dessas etapas com seus cuidados técnicos. Ao aprofundar As etapas do processo no contexto de o modelo trg: premissas,, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+— o que mudou, o que ainda trava, o que praticar — transforma insights em mudanças funcionais. As próximas aulas deste módulo detalham cada uma dessas etapas com seus cuidados técnicos. Ao aprofundar As etapas do processo no contexto de o modelo trg: premissas,, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de As etapas do processo em o modelo trg: premissas, nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando As etapas do processo e trabalhado em o modelo trg: premissas, com rigor e
+riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de As etapas do processo em o modelo trg: premissas, não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando As etapas do processo e trabalhado em o modelo trg: premissas, com rigor e
 
-sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em As etapas do processo, como se faz em o modelo trg: premissas,, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em As etapas do processo, como se faz em o modelo trg: premissas,, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. O QUE A PESQUISA SUSTENTA
 
@@ -57,9 +57,9 @@ de reprocessamento segue evoluindo. O profissional sério comunica expectativas 
 
 O reprocessamento generativo se apoia nesse tripé — e o profissional que o aplica sem esse tripé trabalha apenas com intuição, não com método. Quando O que a pesquisa e trabalhado em o modelo trg: premissas, com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
-Investir tempo em O que a pesquisa, como se faz em o modelo trg: premissas,, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Dessa forma, O que a pesquisa — trabalhado aqui a partir de o modelo trg: premissas, — deixa de ser apenas
+Esse cuidado com O que a pesquisa sustenta sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Dessa forma, O que a pesquisa — trabalhado aqui a partir de o modelo trg: premissas, — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em O que a pesquisa dentro de o modelo trg: premissas, tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em O que a pesquisa sustenta também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. REPROCESSAMENTO E OUTRAS ABORDAGENS
 
@@ -69,11 +69,11 @@ O reprocessamento generativo dialoga com diversas tradições de cuidado. Com as
 
 pensamentos, o reprocessamento inclui explicitamente corpo e emoção; diferentemente de abordagens puramente expressivas, ele mantém estrutura, etapas e critérios de decisão. O profissional que compreende essas distinções comunica melhor com colegas de diferentes formações e posiciona melhor o próprio trabalho na rede de cuidado. Por fim, o reprocessamento não compete com o cuidado médico nem com a psicoterapia regulamentada; complementa o ecossistema de cuidado dentro
 
-de seus limites de atuação. Conhecer as fronteiras — e respeitá-las com orgulho técnico — é o que permite trabalhar junto, em rede, com responsabilidade. Colaboração interprofissional começa por clareza de identidade. Investir tempo em Reprocessamento e outras abordagens, como se faz em o modelo trg: premissas,, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado.
+de seus limites de atuação. Conhecer as fronteiras — e respeitá-las com orgulho técnico — é o que permite trabalhar junto, em rede, com responsabilidade. Colaboração interprofissional começa por clareza de identidade. Investir tempo em Reprocessamento e outras abordagens, como se faz em o modelo trg: premissas,, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado.
 
-ampliado e aplicado em situacoes reais. Dessa forma, Reprocessamento e outras abordagens — trabalhado aqui a partir de o modelo trg: premissas, — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Reprocessamento e outras abordagens dentro de o modelo trg: premissas.
+ampliado e aplicado em situações reais. Dessa forma, Reprocessamento e outras abordagens — trabalhado aqui a partir de o modelo trg: premissas, — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Reprocessamento e outras abordagens dentro de o modelo trg: premissas.
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em o modelo trg: premissas,, Reprocessamento e outras abordagens sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em o modelo trg: premissas,, Reprocessamento e outras abordagens será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 6. O LUGAR DO MÉTODO NA PRÁTICA RESPONSÁVEL
 
@@ -83,12 +83,12 @@ fundamentos vistos até aqui: memória, sistema nervoso, estresse e ética. Cada
 
 não sustentam trabalho com memórias dolorosas — mesmo quando a intenção é excelente. Recusar trabalho em contextos inadequados é conduta técnica, não falta de compromisso. Este módulo apresentou o modelo: premissas, etapas, evidências e posicionamento. As próximas aulas percorrem cada elemento em detalhe — a relação terapêutica como plataforma, a regulação durante o trabalho, o acesso seguro às memórias e a integração do que muda.
 
-O método se aprende camada por camada, e a formação continua. Esse cuidado com O lugar do método, no estudo de o modelo trg: premissas,, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar O lugar do método no contexto de o modelo trg: premissas,.
+O método se aprende camada por camada, e a formação continua. Esse cuidado com O lugar do método na prática responsável sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Investir tempo em O lugar do método na prática responsável de forma consistente.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de O lugar do método em o modelo trg: premissas, nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de O lugar do método na prática responsável não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método.
 
-Quando O lugar do método e trabalhado em o modelo trg: premissas, com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado constante com O lugar do método em o modelo trg: premissas, faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`A RELAÇÃO TERAPÊUTICA COMO PLATAFORMA DE SEGURANÇA
+Quando O lugar do método e trabalhado em o modelo trg: premissas, com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado constante com O lugar do método em o modelo trg: premissas, faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `A RELAÇÃO TERAPÊUTICA COMO PLATAFORMA DE SEGURANÇA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -102,9 +102,9 @@ Ela se desfaz com experiência repetida: encontros consistentes, palavras cumpri
 
 sobre a qual todo o reprocessamento se apoia. Sem essa base, a técnica é casca sem alicerce. Tratar Segurança como premissa técnica em a relação terapêutica como com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Segurança
 
-como premissa técnica em a relação terapêutica como que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Segurança como premissa técnica em a relação terapêutica como faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo
+como premissa técnica em a relação terapêutica como que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Segurança como premissa técnica em a relação terapêutica como faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo
 
-em a relação terapêutica como fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Segurança como premissa técnica, no estudo de a relação terapêutica como, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+em a relação terapêutica como fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse cuidado com Segurança como premissa técnica, no estudo de a relação terapêutica como, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 2. ALIANÇA, CONFIANÇA E PREVISIBILIDADE
 
@@ -114,11 +114,11 @@ Começar e encerrar nos horários combinados, seguir a estrutura das sessões, a
 
 a forma de cobrança. O profissional oferece confiabilidade e respeita o tempo da confiança — que pode ser longo, oscilante e condicional. Trabalhar bem sem confiança plena é possível; pressioná-la, nunca. A aliança também se comunica na linguagem dos detalhes: lembrar de algo mencionado antes, perceber mudanças, acolher silêncios, celebrar progressos pequenos. Esses micro-atos constroem a experiência relacional que o
 
-trauma desfez — a sensação de que alguém percebe, permanece e se importa. É matéria-prima de reprocessamento. Esse cuidado constante com Aliança, confiança e previsibilidade em a relação terapêutica como faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em a relação terapêutica como fortalece a base para os proximos conteudos e para
+trauma desfez — a sensação de que alguém percebe, permanece e se importa. É matéria-prima de reprocessamento. Esse cuidado constante com Aliança, confiança e previsibilidade em a relação terapêutica como faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em a relação terapêutica como fortalece a base para os proximos conteúdos e para
 
-a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Aliança, confiança e previsibilidade, no estudo de a relação terapêutica como, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Aliança, confiança e previsibilidade no contexto de a relação terapêutica como, o
+a prática clínica diaria, sempre com responsabilidade. Esse cuidado com Aliança, confiança e previsibilidade, no estudo de a relação terapêutica como, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Aliança, confiança e previsibilidade no contexto de a relação terapêutica como, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Aliança, confiança e previsibilidade em a relação terapêutica como nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Aliança, confiança e previsibilidade em a relação terapêutica como não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 3. RUPTURAS E REPARO
 
@@ -128,11 +128,11 @@ nomear o que aconteceu, assumir a parte própria de responsabilidade, reorganiza
 
 ajustar" modelam relações saudáveis de forma mais poderosa que qualquer explicação. A perfeição não constrói confiança; a responsabilidade constrói. Errar bem reparado vale mais que nunca errar. Os padrões de ruptura também informam o trabalho com memórias. Se a pessoa reage a pequenas rupturas com desregulação intensa, isso sinaliza memórias relacionais ativas — candidatas naturais ao mapeamento do reprocessamento. A relação de cuidado funciona, portanto.
 
-como laboratório vivo: o que acontece nela revela e transforma o que o trauma instalou. A compreensao de Rupturas e reparo em a relação terapêutica como nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Rupturas e reparo e trabalhado em a relação terapêutica como com rigor e sensibilidade.
+como laboratório vivo: o que acontece nela revela e transforma o que o trauma instalou. A compreensão de Rupturas e reparo em a relação terapêutica como não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Rupturas e reparo e trabalhado em a relação terapêutica como com rigor e sensibilidade.
 
-o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Rupturas e reparo, como se faz em a relação terapêutica como, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Dessa forma, Rupturas e
+o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Rupturas e reparo, como se faz em a relação terapêutica como, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Dessa forma, Rupturas e
 
-reparo — trabalhado aqui a partir de a relação terapêutica como — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Rupturas e reparo em a relação terapêutica como faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+reparo — trabalhado aqui a partir de a relação terapêutica como — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Rupturas e reparo em a relação terapêutica como faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. LINGUAGEM, RITMO E PRESENÇA
 
@@ -142,11 +142,11 @@ Acelerar quando a pessoa desacelera, preencher silêncios que pedem tempo, mudar
 
 Pessoas traumatizadas percebem presença e ausência com precisão notável: percebem quando o profissional está inteiro ali e quando está dividido. Cultivar presença é formação pessoal contínua, não postura de sessão. É também o recurso mais barato e mais eficaz do cuidado. A linguagem do corpo completa a linguagem das palavras. Postura aberta, distância respeitosa, movimentos suaves, expressões coerentes com o momento — tudo
 
-isso comunica segurança ou ameaça antes de qualquer conteúdo verbal. O profissional cuida da própria comunicação não verbal com o mesmo rigor com que cuida das palavras. É técnica invisível, mas decisiva. Investir tempo em Linguagem, ritmo e presença, como se faz em a relação terapêutica como, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado.
+isso comunica segurança ou ameaça antes de qualquer conteúdo verbal. O profissional cuida da própria comunicação não verbal com o mesmo rigor com que cuida das palavras. É técnica invisível, mas decisiva. Investir tempo em Linguagem, ritmo e presença, como se faz em a relação terapêutica como, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado.
 
-ampliado e aplicado em situacoes reais. Dessa forma, Linguagem, ritmo e presença — trabalhado aqui a partir de a relação terapêutica como — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Linguagem, ritmo e presença dentro de a relação terapêutica
+ampliado e aplicado em situações reais. Dessa forma, Linguagem, ritmo e presença — trabalhado aqui a partir de a relação terapêutica como — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Linguagem, ritmo e presença dentro de a relação terapêutica
 
-como tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em a relação terapêutica como, Linguagem, ritmo e presença sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+como também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em a relação terapêutica como, Linguagem, ritmo e presença será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 5. LIMITES QUE PROTEGEM A RELAÇÃO
 
@@ -156,11 +156,11 @@ onde ela sabe o que esperar. Para o profissional, preservam energia, papel e cap
 
 Quando um limite precisa ser ajustado, ajustá-lo com clareza e sem segredos mantém a integridade do enquadre. Mudanças arbitrárias ou ocultas corroem a confiança que levou meses para se formar. Há limites que precisam de firmeza especial: contatos fora do horário, presentes que criam obrigação, pedidos que ultrapassam o papel do profissional. Recusar com calor, explicar o motivo e oferecer alternativas dentro
 
-do enquadre mantém a relação segura nos pontos onde ela é mais vulnerável. Firmeza e cuidado, ao mesmo tempo, são a assinatura do trabalho bem conduzido. Dessa forma, Limites que protegem a — trabalhado aqui a partir de a relação terapêutica como — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+do enquadre mantém a relação segura nos pontos onde ela é mais vulnerável. Firmeza e cuidado, ao mesmo tempo, são a assinatura do trabalho bem conduzido. Dessa forma, Limites que protegem a relação deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Limites que protegem a dentro de a relação terapêutica como tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em a relação terapêutica como, Limites que protegem a
+o planejamento e a condução do trabalho profissional. Esse aprofundamento em Limites que protegem a relação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente. Ao longo da formação em a relação terapêutica como, Limites que protegem a
 
-sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Limites que protegem a em a relação terapêutica como com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Limites que protegem a em a relação terapêutica como com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 6. A RELAÇÃO COMO AGENTE DE MUDANÇA
 
@@ -170,12 +170,12 @@ Antes de qualquer técnica, a relação; antes de qualquer interpretação, a se
 
 permite à pessoa continuar; quando surgem dúvidas sobre a própria capacidade de recuperação, é a coerência da relação que oferece contraprova viva. A técnica abre portas; a relação permite atravessá-las. Esta aula encerra a discussão sobre a plataforma relacional. A próxima aula entra na regulação emocional durante o reprocessamento — como manter a pessoa dentro de sua janela de tolerância enquanto a memória é trabalhada.
 
-quais recursos usar e como ajustar o ritmo em tempo real. A segurança, que aqui construímos na relação, torna-se agora prática de condução. Esse cuidado constante com A relação como agente em a relação terapêutica como faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em a relação terapêutica como fortalece a base para os
+quais recursos usar e como ajustar o ritmo em tempo real. A segurança, que aqui construímos na relação, torna-se agora prática de condução. Esse cuidado constante com A relação como agente em a relação terapêutica como faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em a relação terapêutica como fortalece a base para os
 
-proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com A relação como agente, no estudo de a relação terapêutica como, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar A relação como agente no contexto de a relação terapêutica como.
+proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Investir tempo em A relação como agente de mudança significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em A relação como agente de mudança ao longo do tempo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de A relação como agente em a relação terapêutica como nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`REGULAÇÃO EMOCIONAL DURANTE O REPROCESSAMENTO
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de A relação como agente de mudança não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente.`,
+  `REGULAÇÃO EMOCIONAL DURANTE O REPROCESSAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -187,11 +187,11 @@ A regulação durante o trabalho não é interrupção do processo; é o que tor
 
 por sinais verbais e não verbais: respiração, tom de voz, olhar, tensão muscular, coerência da fala. Essa leitura contínua substitui a aplicação mecânica de roteiros. Não existe sessão idêntica a outra, porque não existe sistema nervoso idêntico a outro — e a condução responsiva é o que diferencia método de script. A psicoeducação prepara a pessoa para esse trabalho conjunto.
 
-Explicar por que pausas acontecem, por que o ritmo varia e por que a segurança vem antes da profundidade transforma a pessoa em copiloto do processo. Ela aprende a reconhecer os próprios sinais e a pedir ajustes — habilidade que permanece depois que o processo termina. Esse cuidado com Regular para recordar, no estudo de regulação emocional durante o, sustenta uma pratica mais consistente.
+Explicar por que pausas acontecem, por que o ritmo varia e por que a segurança vem antes da profundidade transforma a pessoa em copiloto do processo. Ela aprende a reconhecer os próprios sinais e a pedir ajustes — habilidade que permanece depois que o processo termina. Esse cuidado com Regular para recordar, no estudo de regulação emocional durante o, sustenta uma prática mais consistente.
 
-porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Regular para recordar no contexto de regulação emocional durante o, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Regular para
+porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Regular para recordar no contexto de regulação emocional durante o, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Regular para
 
-recordar em regulação emocional durante o nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Regular para recordar e trabalhado em regulação emocional durante o com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+recordar em regulação emocional durante o não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Regular para recordar e trabalhado em regulação emocional durante o com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 2. SINAIS DE DESREGULAÇÃO E AJUSTE DE RITMO
 
@@ -201,11 +201,11 @@ voltar a recursos de segurança, ancorar no presente, alternar entre recordar e 
 
 O fechamento inclui ancoragem, síntese do que aconteceu, orientação para o restante do dia e combinação de cuidados pós-sessão. Como se começa importa; como se termina, também. Os padrões de desregulação repetidos informam o planejamento. Se certos temas sempre desregulam, isso indica memórias e crenças que precisam de preparação adicional antes do reprocessamento — ou de trabalho em outro nível de profundidade primeiro.
 
-O mapa de desregulações é um dos instrumentos de navegação mais valiosos do processo. Esse cuidado com Sinais de desregulação e, no estudo de regulação emocional durante o, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Sinais de desregulação e no contexto de regulação emocional
+O mapa de desregulações é um dos instrumentos de navegação mais valiosos do processo. Esse cuidado com Sinais de desregulação e ajuste de ritmo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Ao aprofundar Sinais de desregulação e no contexto de regulação emocional
 
-durante o, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Sinais de desregulação e em regulação emocional durante o nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+durante o, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Sinais de desregulação e ajuste de ritmo não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método.
 
-Quando Sinais de desregulação e e trabalhado em regulação emocional durante o com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado constante com Sinais de desregulação e em regulação emocional durante o faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Quando Sinais de desregulação e e trabalhado em regulação emocional durante o com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado constante com Sinais de desregulação e em regulação emocional durante o faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. RECURSOS DE ANCORAGEM E ATERRAMENTO
 
@@ -215,11 +215,11 @@ A ancoragem também é fisiológica. Respiração com expiração alongada, post
 
 frases de reforço, memórias de competência — são construídos na preparação e chamados durante o trabalho. Tê-los prontos é como ter saídas de emergência sinalizadas: raramente se usam, mas sua presença permite avançar com mais segurança. Quem sabe para onde recuar se arrisca mais a explorar. A ancoragem após o trabalho é igualmente importante. Orientar a pessoa a voltar ao cotidiano com
 
-um plano concreto — o que fazer nas horas seguintes, com quem estar, o que evitar — protege a integração e previne reativações tardias. O cuidado não termina quando a sessão acaba; ele atravessa o intervalo até o próximo encontro. Esse cuidado com Recursos de ancoragem e, no estudo de regulação emocional durante o, sustenta uma pratica mais consistente, porque organiza a observacao.
+um plano concreto — o que fazer nas horas seguintes, com quem estar, o que evitar — protege a integração e previne reativações tardias. O cuidado não termina quando a sessão acaba; ele atravessa o intervalo até o próximo encontro. Ao aprofundar Recursos de ancoragem e aterramento, o aluno amplia seu repertório de leitura da realidade clínica com método ao longo do tempo.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Recursos de ancoragem e no contexto de regulação emocional durante o, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Recursos de ancoragem e
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Recursos de ancoragem e aterramento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. A compreensão de Recursos de ancoragem e
 
-em regulação emocional durante o nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Recursos de ancoragem e e trabalhado em regulação emocional durante o com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+em regulação emocional durante o não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Recursos de ancoragem e e trabalhado em regulação emocional durante o com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 4. JANELA DE TOLERÂNCIA NA PRÁTICA
 
@@ -229,11 +229,11 @@ com a prática de regulação, com a segurança relacional e com o tempo — e e
 
 e baixa o bastante para permanecer presente e disponível à nova experiência. A condução habilidosa navega essa zona — nem anestesia que evita a memória, nem inundação que a pessoa não sustenta. É o meio-termo ativo onde a mudança acontece. O treino da janela é, ele próprio, parte do reprocessamento. Cada vez que a pessoa atravessa uma reativação moderada com apoio e retorna ao equilíbrio.
 
-sua confiança na própria capacidade de regulação cresce. A janela se amplia pela experiência bem-sucedida de atravessar — e essa é uma das vitórias mais duradouras do processo. Esse cuidado constante com Janela de tolerância na em regulação emocional durante o faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em regulação emocional durante o fortalece a base
+sua confiança na própria capacidade de regulação cresce. A janela se amplia pela experiência bem-sucedida de atravessar — e essa é uma das vitórias mais duradouras do processo. Esse cuidado constante com Janela de tolerância na em regulação emocional durante o faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em regulação emocional durante o fortalece a base
 
-para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Janela de tolerância na, no estudo de regulação emocional durante o, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Janela de tolerância na no contexto de regulação emocional durante o.
+para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse cuidado com Janela de tolerância na prática sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Janela de tolerância na prática com método de forma consistente.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Janela de tolerância na em regulação emocional durante o nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Janela de tolerância na prática não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo.
 
 5. CO-REGULAÇÃO EM SESSÃO
 
@@ -243,11 +243,11 @@ o profissional transmite inquietação, acelera o ritmo ou se afasta emocionalme
 
 sintonia de segurança. Quando a sintonia acontece, o trabalho flui com menos esforço. Quando a co-regulação não basta — e há dias assim — a decisão técnica é recuar para recursos individuais de ancoragem e reavaliar o plano. Nenhum profissional regula sozinho o sistema de outra pessoa; ele oferece as condições para que a regulação aconteça. Reconhecer esse limite é parte do domínio do método.
 
-Esse cuidado com Co-regulação em sessão, no estudo de regulação emocional durante o, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Co-regulação em sessão no contexto de regulação emocional durante o, o aluno amplia seu repertorio de leitura da realidade clinica e
+Esse cuidado com Co-regulação em sessão, no estudo de regulação emocional durante o, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Co-regulação em sessão no contexto de regulação emocional durante o, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Co-regulação em sessão em regulação emocional durante o nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Co-regulação em sessão e trabalhado em regulação emocional durante o
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Co-regulação em sessão em regulação emocional durante o não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Co-regulação em sessão e trabalhado em regulação emocional durante o
 
-com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Co-regulação em sessão, como se faz em regulação emocional durante o, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Co-regulação em sessão, como se faz em regulação emocional durante o, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 6. REGULAÇÃO COMO HABILIDADE QUE SE APRENDE
 
@@ -257,12 +257,12 @@ aplicar, verificar o efeito. Com o tempo, a sequência se torna automática — 
 
 e reagem com menos impulsividade. Os efeitos do reprocessamento se espalham pela vida justamente porque a habilidade que o sustenta é transferível. Esta aula colocou a regulação no centro da condução. A próxima aula trata do acesso às memórias — como revisitar sem reviver, como dosar o que se acessa e quando recuar. Regular e recordar são os dois movimentos que, em alternância cuidadosa.
 
-compõem a dança técnica do reprocessamento generativo. Dessa forma, Regulação como habilidade que — trabalhado aqui a partir de regulação emocional durante o — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Regulação como habilidade que dentro de regulação emocional
+compõem a dança técnica do reprocessamento generativo. Investir tempo em Regulação como habilidade que se aprende significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Esse aprofundamento em Regulação como habilidade que dentro de regulação emocional
 
-durante o tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em regulação emocional durante o, Regulação como habilidade que sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+durante o também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em regulação emocional durante o, Regulação como habilidade que será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
-Tratar Regulação como habilidade que em regulação emocional durante o com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. Esse cuidado constante com Regulação como habilidade que em regulação emocional durante o faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`ACESSAR MEMÓRIAS SEM RETRAUMATIZAÇÃO
+Tratar Regulação como habilidade que em regulação emocional durante o com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. Esse cuidado constante com Regulação como habilidade que em regulação emocional durante o faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `ACESSAR MEMÓRIAS SEM RETRAUMATIZAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -274,11 +274,11 @@ A revisitação é acompanhada por duas percepções simultâneas: "isto acontec
 
 nova — incluindo a informação mais importante de todas, a de que o perigo passou. Reviver, ao contrário, reativa o padrão de sobrevivência sem oferecer aprendizagem nova. Na prática, o profissional prepara a revisitação como se prepara uma viagem: explicar o percurso, combinar sinais de parada, definir o que será acessado e assegurar os recursos de retorno. Pessoas que sabem
 
-o caminho de volta percorrem o caminho de ida com mais segurança. Previsibilidade, mais uma vez, é técnica. Esse cuidado constante com Revisitar não é reviver em acessar memórias sem retraumatização faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em acessar memórias sem retraumatização fortalece a base para os proximos conteudos e
+o caminho de volta percorrem o caminho de ida com mais segurança. Previsibilidade, mais uma vez, é técnica. Esse cuidado constante com Revisitar não é reviver em acessar memórias sem retraumatização faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em acessar memórias sem retraumatização fortalece a base para os proximos conteúdos e
 
-para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Revisitar não é reviver, no estudo de acessar memórias sem retraumatização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Revisitar não é reviver no contexto de acessar memórias sem retraumatização.
+para a prática clínica diaria, sempre com responsabilidade. Esse cuidado com Revisitar não é reviver, no estudo de acessar memórias sem retraumatização, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Revisitar não é reviver no contexto de acessar memórias sem retraumatização.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Revisitar não é reviver em acessar memórias sem retraumatização nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Revisitar não é reviver em acessar memórias sem retraumatização não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 2. PREPARAÇÃO E ENQUADRE DO ACESSO
 
@@ -288,11 +288,11 @@ a pessoa está regulada hoje? Os recursos de ancoragem estão acessíveis? O est
 
 emocional avaliada e conexão com os alvos combinados. Começar por memórias de carga moderada costuma ser mais seguro que começar pelo pior momento de vida — permite ao sistema nervoso aprender o processo antes dos conteúdos mais difíceis. Sequência é técnica. O enquadre do acesso inclui também combinações explícitas: o que fazer se a intensidade subir, como pedir pausa, o
 
-que será feito ao final. Escrever essas combinações, quando ajuda, dá material concreto à pessoa para se apoiar. O acesso planejado não é menos profundo; é mais eficaz, porque sustentado por estrutura. Esse cuidado com Preparação e enquadre do, no estudo de acessar memórias sem retraumatização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece
+que será feito ao final. Escrever essas combinações, quando ajuda, dá material concreto à pessoa para se apoiar. O acesso planejado não é menos profundo; é mais eficaz, porque sustentado por estrutura. Esse cuidado com Preparação e enquadre do, no estudo de acessar memórias sem retraumatização, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece
 
-decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Preparação e enquadre do no contexto de acessar memórias sem retraumatização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Preparação e enquadre do em acessar memórias
+decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Preparação e enquadre do acesso, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. A compreensão de Preparação e enquadre do em acessar memórias
 
-sem retraumatização nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Preparação e enquadre do e trabalhado em acessar memórias sem retraumatização com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+sem retraumatização não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Preparação e enquadre do e trabalhado em acessar memórias sem retraumatização com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 3. DOSAGEM: QUANTIDADES QUE CABEM
 
@@ -302,11 +302,11 @@ sinais: se a pessoa mantém dupla consciência e pode descrever o que sente, a d
 
 acessar um fragmento — uma imagem, uma sensação, um momento — com profundidade suficiente, e trabalhar esse fragmento até a integração parcial. Memórias processadas em fragmentos com segurança costumam se organizar melhor que memórias atravessadas às pressas de uma vez. Devagar é mais rápido. A dosagem também considera o tempo total de ativação da sessão. Períodos longos de alta ativação desgastam a
 
-capacidade de integração e elevam o risco de reativação tardia. Sessões bem dosadas terminam com energia de sobra — e a pessoa sai sentindo-se capaz, não esvaziada. Essa é a assinatura da condução técnica correta. Esse aprofundamento em Dosagem: quantidades que cabem dentro de acessar memórias sem retraumatização tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros.
+capacidade de integração e elevam o risco de reativação tardia. Sessões bem dosadas terminam com energia de sobra — e a pessoa sai sentindo-se capaz, não esvaziada. Essa é a assinatura da condução técnica correta. Esse aprofundamento em Dosagem: quantidades que cabem dentro de acessar memórias sem retraumatização também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros.
 
-de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em acessar memórias sem retraumatização, Dosagem: quantidades que cabem sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Dosagem: quantidades que cabem em acessar memórias sem retraumatização com esse nivel
+de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em acessar memórias sem retraumatização, Dosagem: quantidades que cabem será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Dosagem: quantidades que cabem em acessar memórias sem retraumatização com esse nivel
 
-de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Dosagem: quantidades que cabem em acessar memórias sem retraumatização que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Dosagem: quantidades que cabem em acessar memórias sem retraumatização que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 4. QUANDO INTERROMPER E COMO
 
@@ -316,11 +316,11 @@ sequência: reconhecer o sinal, nomear a decisão com naturalidade — "vamos pa
 
 tempo esgotado, conteúdo novo que exige reavaliação do plano, ou simplesmente o limite do dia. Nenhum deles é motivo de crítica. O processo se mede em ciclos bem-feitos, não em sessões heroicas. Heroísmo, no trabalho com trauma, costuma custar caro demais. Após interrupções, o acompanhamento importa. Verificar como a pessoa se recuperou, o que ficou de fora e o que precisa de
 
-suporte antes do próximo acesso sustenta o ritmo do processo. A interrupção bem conduzida não é ponto final; é vírgula técnica que protege a frase inteira. Dessa forma, Quando interromper e como — trabalhado aqui a partir de acessar memórias sem retraumatização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+suporte antes do próximo acesso sustenta o ritmo do processo. A interrupção bem conduzida não é ponto final; é vírgula técnica que protege a frase inteira. Dessa forma, Quando interromper e como — trabalhado aqui a partir de acessar memórias sem retraumatização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Quando interromper e como dentro de acessar memórias sem retraumatização tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em acessar memórias sem retraumatização, Quando interromper e como
+o planejamento e a condução do trabalho profissional. Esse aprofundamento em Quando interromper e como dentro de acessar memórias sem retraumatização também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em acessar memórias sem retraumatização, Quando interromper e como
 
-sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Quando interromper e como em acessar memórias sem retraumatização com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Quando interromper e como em acessar memórias sem retraumatização com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 5. O PAPEL DA NARRATIVA NO ACESSO
 
@@ -330,9 +330,9 @@ Ambos os ritmos são válidos, e o profissional acompanha sem dirigir excessivam
 
 mais contexto; menos ameaça, mais passado. Essa mudança de narrativa é sinal de integração, e valorizá-la consolida o que foi ganho. O profissional também cuida da narrativa que faz sobre o processo. Comunicar avanços com realismo, nomear dificuldades sem dramatizar e manter expectativas de recuperação possível sustentam a motivação nos trechos difíceis. A forma como o processo é narrado faz parte do próprio processo.
 
-Esse cuidado com O papel da narrativa, no estudo de acessar memórias sem retraumatização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar O papel da narrativa no contexto de acessar memórias sem retraumatização, o aluno amplia seu repertorio de leitura da realidade clinica
+Investir tempo em O papel da narrativa no acesso significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Ao aprofundar O papel da narrativa no contexto de acessar memórias sem retraumatização, o aluno amplia seu repertório de leitura da realidade clínica
 
-e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de O papel da narrativa em acessar memórias sem retraumatização nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando O papel da narrativa e trabalhado em acessar
+e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de O papel da narrativa no acesso não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente. Quando O papel da narrativa e trabalhado em acessar
 
 memórias sem retraumatização com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Tratar O papel da narrativa em acessar memórias sem retraumatização com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
@@ -344,12 +344,12 @@ semanas de crise; o que era impossível pode se tornar viável com o tempo. Reav
 
 a janela de tolerância se amplia, e o passado ocupa menos espaço nas decisões presentes. Esses sinais confirmam que o método está funcionando — e orientam os ajustes quando não está. A próxima aula fecha este módulo tratando da integração e do significado — o que fazer com o que muda quando as memórias mudam. Acesso seguro é meio; integração
 
-é fim. E é sobre o fim que se mede a qualidade de todo o trabalho. Esse cuidado constante com Segurança como critério permanente em acessar memórias sem retraumatização faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em acessar memórias sem retraumatização fortalece a base para os proximos conteudos e para a
+é fim. E é sobre o fim que se mede a qualidade de todo o trabalho. Esse cuidado constante com Segurança como critério permanente em acessar memórias sem retraumatização faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em acessar memórias sem retraumatização fortalece a base para os proximos conteúdos e para a
 
-pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Segurança como critério permanente, no estudo de acessar memórias sem retraumatização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Segurança como critério permanente no contexto de acessar memórias sem retraumatização, o aluno
+prática clínica diaria, sempre com responsabilidade. Esse cuidado com Segurança como critério permanente, no estudo de acessar memórias sem retraumatização, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Segurança como critério permanente no contexto de acessar memórias sem retraumatização, o aluno
 
-amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Segurança como critério permanente em acessar memórias sem retraumatização nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`INTEGRAÇÃO E SIGNIFICADO APÓS O REPROCESSAMENTO
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Segurança como critério permanente em acessar memórias sem retraumatização não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `INTEGRAÇÃO E SIGNIFICADO APÓS O REPROCESSAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -361,11 +361,11 @@ descreve em laboratório. As mudanças se distribuem por frentes observáveis. A
 
 de uma vez. Memórias têm camadas, e o que foi processado em uma sessão pode revelar novas camadas depois. Isso não é recaída; é aprofundamento. A progressão em espiral — avançar, consolidar, aprofundar — é o padrão típico de processos bem conduzidos, e explicá-la antecipadamente evita desânimo nos momentos de retorno. A mudança de memória também muda futuro. Pessoas que
 
-reduzem a carga do passado relatam decisões mais livres — mudar de cidade, retomar estudos, confiar em alguém, planejar sem medo. A liberdade de projetar é um dos efeitos mais valorizados do reprocessamento, e medir essa liberdade faz parte da avaliação de resultados. Cada passo em integração e significado após fortalece a base para os proximos conteudos e para a
+reduzem a carga do passado relatam decisões mais livres — mudar de cidade, retomar estudos, confiar em alguém, planejar sem medo. A liberdade de projetar é um dos efeitos mais valorizados do reprocessamento, e medir essa liberdade faz parte da avaliação de resultados. Cada passo em integração e significado após fortalece a base para os proximos conteúdos e para a
 
-pratica clinica diaria, sempre com responsabilidade. Esse cuidado com O que muda quando, no estudo de integração e significado após, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar O que muda quando no contexto de integração e significado após, o aluno
+prática clínica diaria, sempre com responsabilidade. Esse cuidado com O que muda quando a memória muda sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Ao aprofundar O que muda quando no contexto de integração e significado após, o aluno
 
-amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de O que muda quando em integração e significado após nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de O que muda quando a memória muda não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método.
 
 2. INTEGRAÇÃO COGNITIVO E EMOCIONAL
 
@@ -377,9 +377,9 @@ A pessoa conta a própria história com continuidade — antes, durante e depois
 
 Essa oscilação é normal e faz parte do processo. O profissional nomeia a oscilação com tranquilidade — "isso é integração acontecendo" — e reduz a ansiedade de quem espera progressão em linha reta. Quando Integração cognitivo e emocional e trabalhado em integração e significado após com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade
 
-de cada pessoa atendida no seu processo. Investir tempo em Integração cognitivo e emocional, como se faz em integração e significado após, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Dessa forma, Integração cognitivo e emocional — trabalhado aqui a partir de integração e significado após
+de cada pessoa atendida no seu processo. Investir tempo em Integração cognitivo e emocional, como se faz em integração e significado após, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Dessa forma, Integração cognitivo e emocional — trabalhado aqui a partir de integração e significado após
 
-— deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao longo da formacao em integração e significado após, Integração cognitivo e emocional sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+— deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao longo da formação em integração e significado após, Integração cognitivo e emocional será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. SIGNIFICADO NOVO, HISTÓRIA INTEIRA
 
@@ -389,11 +389,11 @@ novo não nega a história; completa-a. A pessoa não precisa encontrar "lado bo
 
 O evento traumático deixa de ser o centro da identidade e passa a ocupar um capítulo — importante, doloroso, mas um capítulo. Essa reorganização narrativa está entre os efeitos mais profundos e mais duradouros do reprocessamento bem-feito. O profissional acompanha a construção de significado com humildade. O sentido é da pessoa, não do método; o trabalho oferece condições para que ele nasça, não respostas prontas.
 
-Respeitar os significados que emergem — mesmo os inesperados — é a forma final do cuidado com a autonomia que começou a ser devolvida na primeira sessão. Dessa forma, Significado novo, história inteira — trabalhado aqui a partir de integração e significado após — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+Respeitar os significados que emergem — mesmo os inesperados — é a forma final do cuidado com a autonomia que começou a ser devolvida na primeira sessão. Dessa forma, Significado novo, história inteira — trabalhado aqui a partir de integração e significado após — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Significado novo, história inteira dentro de integração e significado após tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em integração e significado após, Significado novo.
+para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Significado novo, história inteira dentro de integração e significado após também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em integração e significado após, Significado novo.
 
-história inteira sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Significado novo, história inteira em integração e significado após com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+história inteira será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Significado novo, história inteira em integração e significado após com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 4. GENERALIZAÇÃO PARA O COTIDIANO
 
@@ -403,11 +403,11 @@ uma atividade evitada, enfrentar uma situação temida com suporte, praticar uma
 
 Preparar a pessoa para os desafios de cada contexto, com recursos e expectativas realistas, previne desânimo e reforça a nova aprendizagem. A vida real é o laboratório final. A generalização também inclui a rede. Quando a família, o parceiro ou os colegas percebem as mudanças e respondem a elas, o ambiente passa a sustentar a recuperação em vez de sabotá-la.
 
-Orientar a comunicação com a rede, quando apropriado, é parte do planejamento da generalização — recuperação acontece em ecossistemas, não em isolamento. Esse cuidado constante com Generalização para o cotidiano em integração e significado após faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em integração e significado após fortalece a base para os proximos
+Orientar a comunicação com a rede, quando apropriado, é parte do planejamento da generalização — recuperação acontece em ecossistemas, não em isolamento. Esse cuidado constante com Generalização para o cotidiano em integração e significado após faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em integração e significado após fortalece a base para os proximos
 
-conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Generalização para o cotidiano, no estudo de integração e significado após, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Generalização para o cotidiano no contexto de integração e significado após.
+conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse cuidado com Generalização para o cotidiano, no estudo de integração e significado após, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Generalização para o cotidiano no contexto de integração e significado após.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Generalização para o cotidiano em integração e significado após nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Generalização para o cotidiano em integração e significado após não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 5. RECAÍDAS, REATIVAÇÕES E RETOMADA
 
@@ -417,11 +417,11 @@ Ambas pedem resposta, mas respostas diferentes: a reativação pede recursos de 
 
 pausas longas e momentos de dúvida. O processo tem portas de entrada e de retorno — e o profissional mantém essas portas abertas com a comunicação de que voltar é possível, sem julgamento. O plano de cuidado continuado considera essas realidades: recursos de regulação treinados, sinais de alerta conhecidos, rede de apoio identificada, critérios claros de quando buscar ajuda novamente.
 
-Antecipar a imperfeição do percurso é parte do percurso bem-feito. Esse cuidado com Recaídas, reativações e retomada, no estudo de integração e significado após, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Recaídas, reativações e retomada no contexto de integração e significado após.
+Antecipar a imperfeição do percurso é parte do percurso bem-feito. Esse cuidado com Recaídas, reativações e retomada, no estudo de integração e significado após, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Recaídas, reativações e retomada no contexto de integração e significado após.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Recaídas, reativações e retomada em integração e significado após nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Recaídas, reativações e retomada em integração e significado após não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
-Quando Recaídas, reativações e retomada e trabalhado em integração e significado após com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado constante com Recaídas, reativações e retomada em integração e significado após faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Quando Recaídas, reativações e retomada e trabalhado em integração e significado após com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado constante com Recaídas, reativações e retomada em integração e significado após faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. FECHAMENTO E CONTINUIDADE DO CUIDADO
 
@@ -431,9 +431,9 @@ buscar apoio quando precisar — supervisão, rede de saúde, grupos, recursos c
 
 Nem todo processo exige acompanhamento; alguns terminam com autonomia plena. Essas decisões são tomadas em conjunto, com os critérios técnicos e a vontade da pessoa pesando juntos. Este módulo fechou os princípios do reprocessamento generativo: o modelo, a relação, a regulação, o acesso seguro e a integração. O próximo módulo entra na avaliação, escuta e preparação — como construir, no início de todo trabalho.
 
-o mapa e os recursos que sustentam tudo o que aqui foi descrito. A formação segue: do princípio à prática, da prática à responsabilidade. Ao longo da formacao em integração e significado após, Fechamento e continuidade do sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+o mapa e os recursos que sustentam tudo o que aqui foi descrito. A formação segue: do princípio à prática, da prática à responsabilidade. Ao longo da formação em integração e significado após, Fechamento e continuidade do será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
-Tratar Fechamento e continuidade do em integração e significado após com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Fechamento e continuidade do em integração e significado após que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada.
+Tratar Fechamento e continuidade do em integração e significado após com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Fechamento e continuidade do em integração e significado após que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada.
 
-capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Fechamento e continuidade do em integração e significado após faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em integração e significado após fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.`,
+capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Fechamento e continuidade do em integração e significado após faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em integração e significado após fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.`
 ];

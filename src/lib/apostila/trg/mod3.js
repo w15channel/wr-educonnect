@@ -1,7 +1,7 @@
 // Apostila de Terapia TRG — Módulo 3: Avaliação, escuta e preparação.
 // A ordem acompanha behavioralCurricula.js ('terapia-trg').
 export default [
-`ANAMNESE E HISTÓRIA DE VIDA
+  `ANAMNESE E HISTÓRIA DE VIDA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -13,11 +13,11 @@ segurança. Ela identifica situações de risco, condições que exigem encaminh
 
 e respeito — e essa experiência já produz efeito terapêutico. Pessoas que se sentem compreendidas desde o início participam mais, permanecem mais e confiam mais. O primeiro encontro constrói o que sustenta os próximos. Por fim, a anamnese serve à documentação. Registros organizados permitem acompanhamento, comunicação com a rede quando autorizada, e revisão do plano ao longo do tempo. Documentar
 
-bem é cuidado que atravessa o tempo — protege a pessoa, o profissional e a continuidade do trabalho. Dessa forma, Para que serve a — trabalhado aqui a partir de anamnese e história de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do
+bem é cuidado que atravessa o tempo — protege a pessoa, o profissional e a continuidade do trabalho. Dessa forma, Para que serve a — trabalhado aqui a partir de anamnese e história de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do
 
-trabalho profissional. Ao aprofundar Para que serve a no contexto de anamnese e história de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Para que serve a, como se faz em anamnese e história de, significa construir uma
+trabalho profissional. Ao aprofundar Para que serve a anamnese, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Para que serve a, como se faz em anamnese e história de, significa construir uma
 
-base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Para que serve a dentro de anamnese e história de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Para que serve a anamnese também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 2. O QUE PERGUNTAR E COMO
 
@@ -27,11 +27,11 @@ Como se pergunta importa tanto quanto o quê. Perguntas abertas convidam — "me
 
 detalhes gráficos do evento sem necessidade. A anamnese precisa saber que aconteceu, como afeta e o que sustenta — não precisa reconstruir a cena em detalhe. Detalhamento prematuro desregula sem informar, e a informação necessária para planejar quase sempre cabe no impacto, não no episódio. O silêncio é parte do repertório. Pausas convidam à profundidade e comunicam que não há pressa de concluir.
 
-Pessoas traumatizadas frequentemente testam a segurança com silêncios, hesitações e informações parciais — responder a esses testes com calma constrói confiança mais rápido que qualquer explicação. Dessa forma, O que perguntar e — trabalhado aqui a partir de anamnese e história de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Pessoas traumatizadas frequentemente testam a segurança com silêncios, hesitações e informações parciais — responder a esses testes com calma constrói confiança mais rápido que qualquer explicação. Dessa forma, O que perguntar e como deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar O que perguntar e no contexto de anamnese e história de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em O que perguntar e, como se faz em anamnese e história de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar O que perguntar e como, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com O que perguntar e como sustenta a prática realizada de forma consistente.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em O que perguntar e dentro de anamnese e história de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O que perguntar e como também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 3. A HISTÓRIA DE VIDA EM CAMADAS
 
@@ -41,11 +41,11 @@ As camadas seguintes são relacionais e emocionais: como eram os vínculos, o qu
 
 essa história de resiliência não é decoração otimista; é o material sobre o qual o trabalho se constrói. Quem já superou tem repertório, e o repertório é o ponto de partida da recuperação. Percorrer camadas exige sensibilidade de ritmo. Não é preciso cobrir tudo na primeira conversa — a anamnese pode ser distribuída em encontros. O que importa é que.
 
-ao final do período de avaliação, exista um entendimento integrado: quem é essa pessoa, o que viveu, o que a sustenta e o que precisa de cuidado primeiro. Dessa forma, A história de vida — trabalhado aqui a partir de anamnese e história de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+ao final do período de avaliação, exista um entendimento integrado: quem é essa pessoa, o que viveu, o que a sustenta e o que precisa de cuidado primeiro. Esse cuidado com A história de vida em camadas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar A história de vida no contexto de anamnese e história de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com A história de vida, no estudo de anamnese e história de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar A história de vida em camadas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em A história de vida em camadas com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A história de vida, como se faz em anamnese e história de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A história de vida em camadas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. ESCUTA SEM PRESSA, REGISTRO COM PRECISÃO
 
@@ -55,11 +55,11 @@ observações objetivas quando são relevantes; nada de interpretações especul
 
 Os registros sensíveis exigem cuidado adicional: guarda adequada, acesso restrito e comunicação apenas com autorização ou quando a lei determinar. A ética da documentação não é formalidade posterior ao cuidado; é parte do cuidado em curso. Quem registra com cuidado cuida duas vezes. Dessa forma, Escuta sem pressa, registro — trabalhado aqui a partir de anamnese e história de —
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Escuta sem pressa, registro no contexto de anamnese e história de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escuta sem pressa, registro no contexto de anamnese e história de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e
 
-oportunidades de intervencao em cada encontro realizado. Esse cuidado com Escuta sem pressa, registro, no estudo de anamnese e história de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Escuta sem pressa, registro, como se faz em anamnese e história de.
+oportunidades de intervenção em cada encontro realizado. Investir tempo em Escuta sem pressa, registro com precisão significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Escuta sem pressa, registro com precisão com método ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Ao longo da formacao em anamnese e história de, Escuta sem pressa, registro sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em anamnese e história de, Escuta sem pressa, registro será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 5. CULTURA, CONTEXTO E DIFERENÇAS
 
@@ -69,11 +69,11 @@ há comunidades que nomeiam sofrimento pelo corpo, pela espiritualidade ou pelo 
 
 de saúde e de recuperação. A anamnese que as ignora planeja soluções para problemas que não existem e ignora os que existem. A humildade cultural completa o quadro. Quando não se compreende algo do contexto da pessoa, pergunta-se — com respeito e curiosidade genuína. A pergunta certa, feita com humildade, aproxima mais que qualquer técnica. E a resposta frequentemente reorganiza o entendimento inteiro do caso.
 
-Dessa forma, Cultura, contexto e diferenças — trabalhado aqui a partir de anamnese e história de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Cultura, contexto e diferenças no contexto de anamnese e história de, o aluno amplia seu repertorio
+Dessa forma, Cultura, contexto e diferenças — trabalhado aqui a partir de anamnese e história de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cultura, contexto e diferenças no contexto de anamnese e história de, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Cultura, contexto e diferenças, no estudo de anamnese e história de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cultura.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cultura, contexto e diferenças, no estudo de anamnese e história de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cultura.
 
-contexto e diferenças, como se faz em anamnese e história de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Cultura, contexto e diferenças em anamnese e história de faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+contexto e diferenças, como se faz em anamnese e história de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Cultura, contexto e diferenças em anamnese e história de faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. DA ANAMNESE AO PLANO
 
@@ -83,12 +83,12 @@ tudo o que foi levantado entra no trabalho imediato; a hierarquia de alvos — s
 
 a construir o plano sustentam o plano — inclusive nos trechos difíceis. Esta aula abriu o módulo de avaliação e preparação. As próximas aulas detalham o mapeamento de memórias-chave, a construção de recursos, os critérios de indicação e encaminhamento e a montagem do plano individualizado. Tudo o que vem depois se apoia nesta fundação: conhecer bem para cuidar bem. Dessa forma, Da anamnese ao plano
 
-— trabalhado aqui a partir de anamnese e história de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Da anamnese ao plano no contexto de anamnese e história de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer
+— trabalhado aqui a partir de anamnese e história de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Da anamnese ao plano no contexto de anamnese e história de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
 
-com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Da anamnese ao plano, como se faz em anamnese e história de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Da anamnese ao plano dentro de anamnese e história de
+com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Da anamnese ao plano, como se faz em anamnese e história de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Da anamnese ao plano dentro de anamnese e história de
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Da anamnese ao plano, no estudo de anamnese e história de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`MAPEAMENTO DE MEMÓRIAS-CHAVE
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Da anamnese ao plano, no estudo de anamnese e história de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `MAPEAMENTO DE MEMÓRIAS-CHAVE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -100,11 +100,11 @@ momentos de desregulação. Esses sinais ajudam a reconhecê-la sem precisar rea
 
 incluir memórias relacionais no mapeamento. Nem toda memória-chave é um evento; algumas são padrões — humilhações repetidas, abandono, ausência de proteção. Essas memórias acumuladas têm peso enorme e frequentemente sustentam as crenças mais dolorosas. Mapear padrões, não apenas episódios, amplia o alcance do trabalho. Dessa forma, O que são memórias-chave — trabalhado aqui a partir de mapeamento de memórias-chave —
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O que são memórias-chave no contexto de mapeamento de memórias-chave, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O que são memórias-chave no contexto de mapeamento de memórias-chave, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades
 
-de intervencao em cada encontro realizado. Esse aprofundamento em O que são memórias-chave dentro de mapeamento de memórias-chave tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com O que são memórias-chave, no estudo de mapeamento de memórias-chave, sustenta uma pratica
+de intervenção em cada encontro realizado. Esse aprofundamento em O que são memórias-chave dentro de mapeamento de memórias-chave também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O que são memórias-chave, no estudo de mapeamento de memórias-chave, sustenta uma prática
 
-mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O que são memórias-chave, como se faz em mapeamento de memórias-chave, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O que são memórias-chave, como se faz em mapeamento de memórias-chave, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 2. IDENTIFICAR SEM ESCAVAR
 
@@ -114,11 +114,11 @@ Em vez de "qual foi o pior momento", pergunta-se "em que situações de hoje voc
 
 mais precisos que mapas apressados. A pessoa se lembra de mais coisas quando se sente segura — e algumas memórias só se tornam nomeáveis depois que outras perdem peso. O mapeamento é processo contínuo, não formulário de entrada. A estabilidade emocional durante a identificação é monitorada. Se alguma pergunta desregula, o profissional recua, ancora e, se necessário, adia. Nenhuma informação vale uma reativação mal cuidada.
 
-O mapeamento segue o mesmo princípio do resto do trabalho: segurança primeiro, sempre. Dessa forma, Identificar sem escavar — trabalhado aqui a partir de mapeamento de memórias-chave — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Identificar sem escavar no contexto de mapeamento de
+O mapeamento segue o mesmo princípio do resto do trabalho: segurança primeiro, sempre. Dessa forma, Identificar sem escavar — trabalhado aqui a partir de mapeamento de memórias-chave — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Identificar sem escavar no contexto de mapeamento de
 
-memórias-chave, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Identificar sem escavar, como se faz em mapeamento de memórias-chave, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+memórias-chave, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Identificar sem escavar, como se faz em mapeamento de memórias-chave, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
-Esse aprofundamento em Identificar sem escavar dentro de mapeamento de memórias-chave tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Identificar sem escavar em mapeamento de memórias-chave faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse aprofundamento em Identificar sem escavar dentro de mapeamento de memórias-chave também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Identificar sem escavar em mapeamento de memórias-chave faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. GATILHOS, CRENÇAS E PADRÕES
 
@@ -128,11 +128,11 @@ pessoa repete sobre si — "não sou capaz", "é sempre minha culpa", "o mundo n
 
 busca controle; o que faz com emoções intensas; que comportamentos mantêm o ciclo funcionando. Reconhecer padrões diferencia o que é reação do momento do que é automatismo antigo — e o reprocessamento atua justamente nos automatismos. O mapa integrado — memórias, gatilhos, crenças, padrões — mostra as conexões. Uma única memória-chave pode sustentar dezenas de gatilhos e várias crenças; processá-la pode desmontar
 
-um bloco inteiro de sofrimento. Ver essas conexões orienta a priorização — tema da próxima seção — e motiva a pessoa, que finalmente compreende a própria arquitetura. Dessa forma, Gatilhos, crenças e padrões — trabalhado aqui a partir de mapeamento de memórias-chave — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+um bloco inteiro de sofrimento. Ver essas conexões orienta a priorização — tema da próxima seção — e motiva a pessoa, que finalmente compreende a própria arquitetura. Dessa forma, Gatilhos, crenças e padrões — trabalhado aqui a partir de mapeamento de memórias-chave — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Gatilhos, crenças e padrões no contexto de mapeamento de memórias-chave, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Gatilhos, crenças e padrões, no estudo de mapeamento de memórias-chave.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Gatilhos, crenças e padrões no contexto de mapeamento de memórias-chave, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Gatilhos, crenças e padrões, no estudo de mapeamento de memórias-chave.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Gatilhos, crenças e padrões, como se faz em mapeamento de memórias-chave, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Gatilhos, crenças e padrões, como se faz em mapeamento de memórias-chave, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. PRIORIZAÇÃO: POR ONDE COMEÇAR
 
@@ -142,11 +142,11 @@ Nem toda memória-chave é ponto de partida igual. A priorização considera car
 
 acompanha cada ciclo. Dentro das memórias, a sequência pode seguir a cronologia, a intensidade ou a relevância funcional — e pode mudar ao longo do processo. Flexibilidade com critério é a regra. A priorização é revisada. O que parecia central pode revelar-se secundário; o que parecia lateral pode se mostrar o nó central. Mapas vivos mudam — e o profissional
 
-que se apega ao plano inicial trabalha para o plano, não para a pessoa. Revisar prioridades é sinal de qualidade, não de indecisão. Dessa forma, Priorização: por onde começar — trabalhado aqui a partir de mapeamento de memórias-chave — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento
+que se apega ao plano inicial trabalha para o plano, não para a pessoa. Revisar prioridades é sinal de qualidade, não de indecisão. Dessa forma, Priorização: por onde começar — trabalhado aqui a partir de mapeamento de memórias-chave — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a conducao do trabalho profissional. Ao aprofundar Priorização: por onde começar no contexto de mapeamento de memórias-chave, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Priorização: por onde começar, como se faz em mapeamento de memórias-chave, significa
+e a condução do trabalho profissional. Ao aprofundar Priorização: por onde começar no contexto de mapeamento de memórias-chave, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Priorização: por onde começar, como se faz em mapeamento de memórias-chave, significa
 
-construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Priorização: por onde começar dentro de mapeamento de memórias-chave tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Priorização: por onde começar dentro de mapeamento de memórias-chave também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 5. O MAPA COMO DOCUMENTO VIVO
 
@@ -156,11 +156,11 @@ visual, narrativo ou combinado; pode ser guardado pelo profissional, pela pessoa
 
 mesma dá um salto. A psicoeducação sobre o próprio mapa é uma das intervenções mais empoderadoras do processo: transforma sintomas soltos em sistema compreensível. A revisão periódica do mapa organiza o fechamento de ciclos. O que mudou desde o início? Que memórias perderam carga? Que novas se tornaram acessíveis? Essas perguntas documentam progresso — e produzem os indicadores objetivos que a avaliação de resultados precisa.
 
-Mapa bem mantido é metade da avaliação. Dessa forma, O mapa como documento — trabalhado aqui a partir de mapeamento de memórias-chave — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O mapa como documento no contexto de mapeamento de memórias-chave.
+Mapa bem mantido é metade da avaliação. Investir tempo em O mapa como documento vivo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em O mapa como documento vivo ao longo do tempo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O mapa como documento, no estudo de mapeamento de memórias-chave, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O mapa como documento vivo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
-Investir tempo em O mapa como documento, como se faz em mapeamento de memórias-chave, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com O mapa como documento em mapeamento de memórias-chave faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em O mapa como documento vivo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse cuidado constante com O mapa como documento em mapeamento de memórias-chave faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. DO MAPA AO REPROCESSAMENTO
 
@@ -170,12 +170,12 @@ e definir os indicadores de progresso. Cada passo já foi descrito em módulos a
 
 plano — inclusive quando o trabalho fica difícil. Transparência é técnica de adesão. Esta aula fechou o mapeamento. A próxima trata dos recursos internos e da estabilização — a base sobre a qual o acesso seguro se apoia. Com o mapa na mão e os recursos prontos, o reprocessamento começa com segurança e propósito. É para essa base que a formação segue agora. Dessa forma.
 
-Do mapa ao reprocessamento — trabalhado aqui a partir de mapeamento de memórias-chave — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Do mapa ao reprocessamento no contexto de mapeamento de memórias-chave, o aluno amplia seu repertorio de leitura da realidade clinica e
+Do mapa ao reprocessamento — trabalhado aqui a partir de mapeamento de memórias-chave — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Do mapa ao reprocessamento no contexto de mapeamento de memórias-chave, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Do mapa ao reprocessamento, no estudo de mapeamento de memórias-chave, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Do mapa ao reprocessamento, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Do mapa ao reprocessamento, no estudo de mapeamento de memórias-chave, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Do mapa ao reprocessamento, como se faz em
 
-mapeamento de memórias-chave, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Do mapa ao reprocessamento dentro de mapeamento de memórias-chave tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`RECURSOS INTERNOS E ESTABILIZAÇÃO
+mapeamento de memórias-chave, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Do mapa ao reprocessamento dentro de mapeamento de memórias-chave também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `RECURSOS INTERNOS E ESTABILIZAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -187,11 +187,11 @@ três fontes: o que a pessoa já é — forças, valores, competências; o que a
 
 uso de recursos: a pessoa se sente presente, capaz e segura o suficiente para enfrentar demandas. Estabilização não significa ausência de sofrimento; significa sofrimento sustentável, dentro da janela de tolerância. É essa condição que permite o trabalho com memórias sem retraumatização. O profissional comunica o propósito dos recursos com clareza: "estamos construindo sua base de segurança antes de trabalharmos as lembranças difíceis".
 
-Essa explicação transforma exercícios aparentemente simples em passos de um percurso compreendido — e pessoas que compreendem o percurso caminham melhor nele. Dessa forma, Recursos como base do — trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento
+Essa explicação transforma exercícios aparentemente simples em passos de um percurso compreendido — e pessoas que compreendem o percurso caminham melhor nele. Dessa forma, Recursos como base do — trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a conducao do trabalho profissional. Ao aprofundar Recursos como base do no contexto de recursos internos e estabilização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Recursos como base do dentro de recursos internos e estabilização tambem protege o
+e a condução do trabalho profissional. Ao aprofundar Recursos como base do trabalho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Recursos como base do dentro de recursos internos e estabilização também protege o
 
-aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Recursos como base do, no estudo de recursos internos e estabilização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Recursos como base do trabalho sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. IDENTIFICAR RECURSOS EXISTENTES
 
@@ -203,9 +203,9 @@ pessoa, praticar uma respiração — confirma que ele funciona e ensina o camin
 
 A diversidade de recursos é proteção. O profissional também observa recursos que a pessoa não reconhece como tais. Organizar a própria rotina em meio ao caos, proteger filhos enquanto se desorganiza, buscar informação quando tudo falha — são atos de competência sobrevivida, e nomeá-los devolve dignidade à história. Muitas pessoas descobrem, nesse levantamento, que já fizeram muito mais por si do que acreditavam. Essa descoberta.
 
-por si só, altera a crença de impotência que o trauma instalou. Dessa forma, Identificar recursos existentes — trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Identificar recursos existentes no contexto de recursos internos
+por si só, altera a crença de impotência que o trauma instalou. Dessa forma, Identificar recursos existentes — trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Identificar recursos existentes no contexto de recursos internos
 
-e estabilização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Ao longo da formacao em recursos internos e estabilização, Identificar recursos existentes sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+e estabilização, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Ao longo da formação em recursos internos e estabilização, Identificar recursos existentes será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. CONSTRUIR RECURSOS NOVOS
 
@@ -215,11 +215,11 @@ um recurso praticado repetidamente funciona sob estresse. O profissional orienta
 
 técnica — e dogmatismo com técnicas é incompatível com o cuidado individualizado. Os recursos novos também incluem respostas relacionais: pedir ajuda, estabelecer limites, expressar necessidades. Para muitas pessoas traumatizadas, essas são as habilidades mais transformadoras — porque mudam a forma como o mundo responde a elas. Recursos relacionais reconstróem ecossistemas de apoio. Dessa forma, Construir recursos novos — trabalhado aqui a partir
 
-de recursos internos e estabilização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Construir recursos novos no contexto de recursos internos e estabilização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+de recursos internos e estabilização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Construir recursos novos no contexto de recursos internos e estabilização, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Construir recursos novos, como se faz em recursos internos e estabilização, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Construir recursos novos dentro de recursos internos e estabilização tambem protege
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Construir recursos novos, como se faz em recursos internos e estabilização, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Construir recursos novos dentro de recursos internos e estabilização também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Construir recursos novos, no estudo de recursos internos e estabilização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Construir recursos novos, no estudo de recursos internos e estabilização, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. ESTABILIZAÇÃO NO COTIDIANO
 
@@ -231,9 +231,9 @@ impacto e baixo custo. A recuperação também se constrói rearranjando o mundo
 
 Em momentos de crise, memória e raciocínio diminuem — e um plano escrito funciona quando a capacidade de decisão falha. A estabilização tem dias melhores e piores, e o planejamento considera isso. Dias de maior vulnerabilidade — datas, cansaço, eventos — pedem antecipação: recursos acionados previamente, apoio combinado, expectativas flexíveis. Estabilização não é linha reta; é navegação consciente das variações.
 
-Dessa forma, Estabilização no cotidiano — trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Estabilização no cotidiano no contexto de recursos internos e estabilização, o aluno amplia seu repertorio
+Dessa forma, Estabilização no cotidiano — trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estabilização no cotidiano no contexto de recursos internos e estabilização, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Estabilização no cotidiano, como se faz em recursos internos e estabilização, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Estabilização no cotidiano, como se faz em recursos internos e estabilização, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. QUANDO A ESTABILIZAÇÃO É O TRABALHO
 
@@ -243,11 +243,11 @@ ampliar recursos, melhorar o funcionamento cotidiano, fortalecer vínculos de ap
 
 A decisão sobre prosseguir é conjunta, baseada em avaliação técnica e vontade da pessoa. O profissional resiste à pressa institucional ou pessoal de "avançar". A pressa no trabalho com trauma tem preço conhecido: reativações, desistências, desconfiança. O tempo da estabilização é investimento com retorno composto — e a paciência técnica é uma das competências mais valiosas desta formação. Dessa forma, Quando a estabilização é
 
-— trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Quando a estabilização é no contexto de recursos internos e estabilização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer
+— trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Quando a estabilização é no contexto de recursos internos e estabilização, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
 
-com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Quando a estabilização é, no estudo de recursos internos e estabilização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Quando a estabilização é, como se faz em recursos internos
+com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Quando a estabilização é o trabalho significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Quando a estabilização é, como se faz em recursos internos
 
-e estabilização, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Quando a estabilização é dentro de recursos internos e estabilização tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+e estabilização, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Quando a estabilização é o trabalho também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. RECURSOS COMO PREPARAÇÃO PARA O ACESSO
 
@@ -257,12 +257,12 @@ Quando os recursos estão prontos e testados, o acesso às memórias se torna vi
 
 psicologia do trauma: liberdade de parar sustenta a coragem de continuar. Esta aula fechou a construção da base. A próxima trata dos critérios de indicação e encaminhamento — quando o trabalho é indicado, quando recuar e como acionar a rede de cuidado. Com recursos prontos e critérios claros, o profissional conduz com segurança — e a pessoa, com confiança. Dessa forma, Recursos como preparação para
 
-— trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Recursos como preparação para no contexto de recursos internos e estabilização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer
+— trabalhado aqui a partir de recursos internos e estabilização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Recursos como preparação para no contexto de recursos internos e estabilização, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
 
-com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Recursos como preparação para, como se faz em recursos internos e estabilização, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Recursos como preparação para dentro de recursos internos e estabilização
+com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Recursos como preparação para o acesso significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse aprofundamento em Recursos como preparação para dentro de recursos internos e estabilização
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Recursos como preparação para, no estudo de recursos internos e estabilização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`CRITÉRIOS DE INDICAÇÃO E ENCAMINHAMENTO
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Recursos como preparação para o acesso significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.`,
+  `CRITÉRIOS DE INDICAÇÃO E ENCAMINHAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -274,11 +274,11 @@ Indicar um trabalho de reprocessamento é decisão técnica que combina necessid
 
 indicação não é o trabalho de reprocessamento — porque a situação exige outra abordagem, outra habilitação ou outro contexto —, dizê-lo com clareza e oferecer caminhos é conduta responsável. Recusar bem é tão técnico quanto conduzir bem. O critério sempre é o benefício da pessoa. Dessa forma, Indicar com critério — trabalhado aqui a partir de critérios de indicação e
 
-— deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Indicar com critério no contexto de critérios de indicação e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e
+— deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Indicar com critério no contexto de critérios de indicação e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e
 
-oportunidades de intervencao em cada encontro realizado. Esse cuidado com Indicar com critério, no estudo de critérios de indicação e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Indicar com critério, como se faz em critérios de indicação e, significa
+oportunidades de intervenção em cada encontro realizado. Dessa forma, Indicar com critério deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente. Investir tempo em Indicar com critério, como se faz em critérios de indicação e, significa
 
-construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Indicar com critério dentro de critérios de indicação e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Indicar com critério também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 2. SINAIS DE QUE O TRABALHO É INDICADO
 
@@ -288,11 +288,11 @@ O trabalho com memórias é especialmente indicado quando sintomas atuais têm r
 
 Indicar sem motivação é planejar desistência; construir motivação é parte da indicação. A indicação se fortalece com avaliação objetiva. Escalas de sintomas, registros de funcionamento e observação clínica documentam a linha de base — contra a qual o progresso será medido. Indicar com dados é indicar com responsabilidade, e acompanhar com dados é conduzir com qualidade. Dessa forma, Sinais de que o — trabalhado
 
-aqui a partir de critérios de indicação e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sinais de que o no contexto de critérios de indicação e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais
+aqui a partir de critérios de indicação e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sinais de que o no contexto de critérios de indicação e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais
 
-clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Sinais de que o, no estudo de critérios de indicação e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sinais de que o, como se faz em critérios de indicação e.
+clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sinais de que o trabalho é indicado sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Investir tempo em Sinais de que o trabalho é indicado com método de forma consistente.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Sinais de que o dentro de critérios de indicação e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Sinais de que o trabalho é indicado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 3. SINAIS DE ATENÇÃO E RECUO
 
@@ -304,9 +304,9 @@ os limites do sigilo e mantém-se apoio até a transferência de cuidado. Protoc
 
 Reconhecer os próprios sinais de atenção é parte dos critérios — e protege a pessoa de um trabalho conduzido sob pressão inconsciente. A atenção também se volta para sinais sutis: desistência crescente, desconfiança da pessoa, rupturas repetidas na aliança, piora funcional durante o trabalho. Esses sinais pedem reavaliação do plano — técnica, ritmo, adequação. Trabalho que piora sem retorno precisa ser repensado, não insistido.
 
-Dessa forma, Sinais de atenção e — trabalhado aqui a partir de critérios de indicação e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sinais de atenção e no contexto de critérios de indicação e, o aluno amplia seu
+Dessa forma, Sinais de atenção e recuo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Sinais de atenção e no contexto de critérios de indicação e, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Sinais de atenção e, no estudo de critérios de indicação e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sinais de atenção e recuo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. RISCO, URGÊNCIA E REDE
 
@@ -316,11 +316,11 @@ atenção básica e serviços de saúde mental para o acompanhamento; serviços 
 
 quando a lei determinar. Esses dois princípios — privacidade e dever de proteção — convivem em tensão que se resolve caso a caso, com critérios éticos e legais. Supervisão é aliada nesses julgamentos difíceis. Em contextos educacionais e comunitários, os protocolos institucionais orientam a resposta. O profissional conhece os protocolos do próprio contexto, sabe a quem reportar e como documentar.
 
-Responder bem a situações de risco protege a pessoa, a instituição e o próprio profissional — e é competência que se treina antes de ser precisa. Dessa forma, Risco, urgência e rede — trabalhado aqui a partir de critérios de indicação e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Responder bem a situações de risco protege a pessoa, a instituição e o próprio profissional — e é competência que se treina antes de ser precisa. Esse cuidado com Risco, urgência e rede sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Risco, urgência e rede no contexto de critérios de indicação e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Risco, urgência e rede, no estudo de critérios de indicação e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Risco, urgência e rede sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Risco, urgência e rede sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Risco, urgência e rede, como se faz em critérios de indicação e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Risco, urgência e rede significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 5. ENCAMINHAMENTO COMO CONDUTA TÉCNICA
 
@@ -330,11 +330,11 @@ continuidade do que ainda cabe no próprio trabalho. O encaminhamento não encer
 
 Encaminhamento útil é encaminhamento possível. A comunicação com o profissional de destino, quando autorizada, melhora a continuidade. Um repasse objetivo do que foi trabalhado, dos recursos construídos e das preocupações atuais evita que a pessoa recomece do zero. Continuidade de cuidado é direito da pessoa e dever de quem atua em rede. Dessa forma, Encaminhamento como conduta técnica — trabalhado aqui a
 
-partir de critérios de indicação e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Encaminhamento como conduta técnica no contexto de critérios de indicação e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+partir de critérios de indicação e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Encaminhamento como conduta técnica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método ao longo do tempo.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Encaminhamento como conduta técnica dentro de critérios de indicação e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Encaminhamento como conduta técnica, no estudo de critérios de indicação e.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Encaminhamento como conduta técnica também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo. Esse cuidado com Encaminhamento como conduta técnica sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Encaminhamento como conduta técnica, como se faz em critérios de indicação e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Encaminhamento como conduta técnica significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 6. ACOMPANHAR APÓS ENCAMINHAR
 
@@ -344,12 +344,12 @@ alcance e fortalecimento de recursos de suporte. Flexibilidade com princípios s
 
 Esta aula fechou os critérios de indicação e encaminhamento. A próxima — a última do módulo — trata do plano terapêutico individualizado: como reunir tudo o que foi avaliado em um percurso claro, negociado e revisável. Critérios decidem quando agir; o plano organiza como agir. É sobre essa organização que a formação segue. Dessa forma, Acompanhar após encaminhar — trabalhado aqui a
 
-partir de critérios de indicação e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Acompanhar após encaminhar no contexto de critérios de indicação e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+partir de critérios de indicação e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Acompanhar após encaminhar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método ao longo do tempo.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Acompanhar após encaminhar, no estudo de critérios de indicação e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Acompanhar após encaminhar, como se faz em critérios de indicação e.
+riscos e oportunidades de intervenção em cada encontro realizado. Dessa forma, Acompanhar após encaminhar deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente. Investir tempo em Acompanhar após encaminhar com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Acompanhar após encaminhar dentro de critérios de indicação e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`PLANO TERAPÊUTICO INDIVIDUALIZADO
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Acompanhar após encaminhar também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.`,
+  `PLANO TERAPÊUTICO INDIVIDUALIZADO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -361,11 +361,11 @@ O roteiro diz o que fazer a cada sessão independentemente do que acontece; o pl
 
 recursos disponíveis, critérios de indicação e limites de atuação. Cada elemento avaliado vira uma decisão de plano. Essa derivação lógica — da avaliação para a ação — é o que diferencia planejamento técnico de improvisação bem-intencionada. Comunicar o plano com clareza sustenta a colaboração. A pessoa que compreende para onde vai, por que e com que expectativas atravessa os trechos
 
-difíceis com mais segurança. O plano compreendido é o plano sustentado — e a clareza na comunicação é sua primeira técnica de implementação. Dessa forma, Plano não é roteiro — trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento
+difíceis com mais segurança. O plano compreendido é o plano sustentado — e a clareza na comunicação é sua primeira técnica de implementação. Dessa forma, Plano não é roteiro — trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a conducao do trabalho profissional. Ao aprofundar Plano não é roteiro no contexto de plano terapêutico individualizado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Plano não é roteiro dentro de plano terapêutico individualizado tambem protege o
+e a condução do trabalho profissional. Ao aprofundar Plano não é roteiro no contexto de plano terapêutico individualizado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Plano não é roteiro dentro de plano terapêutico individualizado também protege o
 
-aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Plano não é roteiro, no estudo de plano terapêutico individualizado, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Plano não é roteiro, no estudo de plano terapêutico individualizado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 2. ELEMENTOS DE UM BOM PLANO
 
@@ -375,11 +375,11 @@ Metas vagas geram trabalho sem direção; metas precisas geram percurso visível
 
 o que fazer diante de crise, quando recuar, quando encaminhar, como reavaliar. Planos que não prevêem dificuldades quebram na primeira dificuldade; planos que as prevêem atravessam tempestades. Prever não é pessimismo; é responsabilidade. Os recursos da pessoa também entram no plano como ferramentas explícitas: quais âncoras serão usadas em sessões difíceis, quais sinais indicam necessidade de pausa, quais práticas de apoio serão mantidas entre encontros.
 
-Um plano que prevê os recursos que sustentam o trabalho não depende apenas da força de vontade — depende de estrutura. E estrutura, no cuidado do trauma, é sinônimo de segurança. Dessa forma, Elementos de um bom — trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+Um plano que prevê os recursos que sustentam o trabalho não depende apenas da força de vontade — depende de estrutura. E estrutura, no cuidado do trauma, é sinônimo de segurança. Dessa forma, Elementos de um bom — trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Elementos de um bom no contexto de plano terapêutico individualizado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Elementos de um bom, como se faz em plano terapêutico individualizado.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Elementos de um bom plano, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Elementos de um bom plano com método ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Ao longo da formacao em plano terapêutico individualizado, Elementos de um bom sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em plano terapêutico individualizado, Elementos de um bom será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. METAS OBSERVÁVEIS E NEGOCIADAS
 
@@ -389,11 +389,11 @@ Propor, ouvir, ajustar e combinar — metas negociadas são metas assumidas. Pes
 
 de longo prazo — o que a pessoa deseja para a própria vida. As três camadas conectam o trabalho cotidiano ao sentido maior que trouxe a pessoa até aqui. Sentido sustenta disciplina. As metas são revisadas sem cerimônia. Metas atingidas são celebradas e substituídas; metas não atingidas são examinadas — ajustáveis, irrealistas ou mal compreendidas. Revisar metas é sinal de trabalho vivo. A meta
 
-é instrumento do processo, não prova do valor de ninguém. Dessa forma, Metas observáveis e negociadas — trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Metas observáveis e negociadas no contexto de plano terapêutico individualizado.
+é instrumento do processo, não prova do valor de ninguém. Dessa forma, Metas observáveis e negociadas — trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Metas observáveis e negociadas no contexto de plano terapêutico individualizado.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Metas observáveis e negociadas, no estudo de plano terapêutico individualizado, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Metas observáveis e negociadas, no estudo de plano terapêutico individualizado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
-Investir tempo em Metas observáveis e negociadas, como se faz em plano terapêutico individualizado, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Metas observáveis e negociadas em plano terapêutico individualizado faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Metas observáveis e negociadas, como se faz em plano terapêutico individualizado, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Metas observáveis e negociadas em plano terapêutico individualizado faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. REVISÃO CONTÍNUA DO PLANO
 
@@ -403,11 +403,11 @@ impressões oscilam com o humor do dia; revisões baseadas em indicadores enxerg
 
 Quando a revisão mostra que o plano original já cumpriu seu papel, o fechamento se planeja. Quando mostra que o trabalho precisa de outra abordagem ou outro profissional, o encaminhamento se planeja. Sempre há um próximo passo bem planejado — e essa continuidade é o que caracteriza o cuidado responsável de ponta a ponta. Dessa forma, Revisão contínua do plano — trabalhado
 
-aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Revisão contínua do plano no contexto de plano terapêutico individualizado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Revisão contínua do plano no contexto de plano terapêutico individualizado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Revisão contínua do plano, no estudo de plano terapêutico individualizado, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Revisão contínua do plano, como se faz em plano terapêutico individualizado.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Revisão contínua do plano, no estudo de plano terapêutico individualizado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Revisão contínua do plano, como se faz em plano terapêutico individualizado.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Revisão contínua do plano dentro de plano terapêutico individualizado tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Revisão contínua do plano dentro de plano terapêutico individualizado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 5. PLANO E COLABORAÇÃO
 
@@ -417,11 +417,11 @@ e dentro dos limites éticos — podem sustentar o plano no cotidiano. Orientar 
 
 Planos em jargão técnico são documentos para arquivos; planos em linguagem humana são documentos para a vida. A colaboração tem limites claros. Decisões técnicas exigem expertise; decisões de vida pertencem à pessoa. O profissional não decide por ela, e ela não decide sozinha sobre o que exige formação técnica. Esses papéis distintos e respeitosos são a arquitetura da colaboração madura.
 
-Dessa forma, Plano e colaboração — trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Plano e colaboração no contexto de plano terapêutico individualizado, o aluno amplia seu repertorio de leitura da realidade clinica e passa
+Dessa forma, Plano e colaboração — trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Plano e colaboração no contexto de plano terapêutico individualizado, o aluno amplia seu repertório de leitura da realidade clínica e passa
 
-a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Plano e colaboração, no estudo de plano terapêutico individualizado, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Plano e colaboração, como se faz em plano terapêutico individualizado.
+a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Plano e colaboração, no estudo de plano terapêutico individualizado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Plano e colaboração, como se faz em plano terapêutico individualizado.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Plano e colaboração dentro de plano terapêutico individualizado tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Plano e colaboração dentro de plano terapêutico individualizado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 6. PLANEJAR COMO CUIDADO
 
@@ -431,9 +431,9 @@ a qual todo o reprocessamento se apoia. Anamnese, mapeamento, recursos, critéri
 
 preparado até aqui existe para sustentar esse trabalho profundo. Com base sólida, técnica se torna transformação. O compromisso desta formação permanece o mesmo: precisão científica, responsabilidade ética e respeito profundo pela pessoa. O plano individualizado é onde esses três compromissos se encontram — e se tornam prática concreta, caso a caso, vida a vida. Dessa forma, Planejar como cuidado —
 
-trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Planejar como cuidado no contexto de plano terapêutico individualizado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com
+trabalhado aqui a partir de plano terapêutico individualizado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Planejar como cuidado no contexto de plano terapêutico individualizado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com
 
-mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Planejar como cuidado, no estudo de plano terapêutico individualizado, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Planejar como cuidado, como se faz em plano terapêutico individualizado.
+mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Planejar como cuidado, no estudo de plano terapêutico individualizado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Planejar como cuidado, como se faz em plano terapêutico individualizado.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Planejar como cuidado dentro de plano terapêutico individualizado tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Planejar como cuidado dentro de plano terapêutico individualizado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`
 ];

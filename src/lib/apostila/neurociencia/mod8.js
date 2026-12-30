@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`NEUROCIÊNCIA EM EDUCAÇÃO
+  `NEUROCIÊNCIA EM EDUCAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. RITMOS, MEMÓRIA, ATENÇÃO E MOTIVAÇÃO
 
-Neurociência aplicada à educação orienta ensino — ritmos de aprendizagem, memória, atenção, motivação. A aula apresenta traduções educacionais com base em evidências, programas de neuroeducação e cuidados com neuromitos. Ciência aplicada à educação ensina melhor — e ensinar melhor transforma. Neurociência aplicada à educação orienta ensino — ritmos de aprendizagem, memória, atenção, motivação. Essa é a enumeração inaugural do texto-base.
+Neurociência aplicada à educação orienta ensino — ritmos de aprendizagem, memória, atenção, motivação. A aula apresenta traduções educacionais com base em evidências, programas de neuroeducação e cuidados com neuromitos. Ciência aplicada à educação ensina melhor — e ensinar melhor transforma. Supervisão adequada sustenta a prática consistente de forma consistente ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus quatro processos formam o desenho do ensinar informado que a aula detalha. Os ritmos são o primeiro processo: os tempos biológicos da aprendizagem nomeados — as janelas, as curvas e os ciclos governando o calendário da turma. A memória é o segundo processo: os sistemas de guarda desenhados no ensino — o declarativo consolidado pelo espaçamento e pela recuperação. A
 
@@ -16,9 +16,9 @@ atenção é o terceiro processo: a bancada sustentada durante a aula — o foco
 
 de neuroeducação e os cuidados com neuromitos são os gestos desdobrados. A aula inteira é o desenho da sala de aula tornado sistema neural informado. Para o aluno, a pergunta inaugural diante da turma é a dos quatro processos: ritmos, memória, atenção e motivação estão desenhados — com os quatro nomeados antes do plano de ensino executado? Por fim, a neurociência em educação ensina que
 
-ensinar é governar quatro processos: ritmar, guardar, focar e motivar — a sala informada é a biologia da aprendizagem tornado desenho pedagógico. Dessa forma, Ritmos, memória, atenção e — trabalhado aqui a partir de neurociência em educação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+ensinar é governar quatro processos: ritmar, guardar, focar e motivar — a sala informada é a biologia da aprendizagem tornado desenho pedagógico. Investir tempo em Ritmos, memória, atenção e motivação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Ritmos, memória, atenção e no contexto de neurociência em educação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Ritmos, memória, atenção e em neurociência em educação faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Ao aprofundar Ritmos, memória, atenção e motivação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado constante com Ritmos, memória, atenção e em neurociência em educação faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. TRADUÇÕES EDUCACIONAIS COM EVIDÊNCIA
 
@@ -64,7 +64,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. ENSINAR MELHOR TRANSFORMA
 
-Ciência aplicada à educação ensina melhor — e ensinar melhor transforma. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a transformação é o ensino melhor tornado trajetória dos alunos. A transformação se verifica nos sinais: os ritmos respeitados no calendário das turmas ao longo do ano —; a memória e a atenção sustentadas pelos desenhos
+Registro claro sustenta decisões consistentes ao longo do tempo com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a transformação é o ensino melhor tornado trajetória dos alunos. A transformação se verifica nos sinais: os ritmos respeitados no calendário das turmas ao longo do ano —; a memória e a atenção sustentadas pelos desenhos
 
 distribuídos e requeridos —; e as trajetórias dos alunos mudando pela soma dos gestos executados com constância. Cada sinal corresponde a um processo funcionando: ritmar, guardar, focar, motivar. Note que a tese fecha o arco com a enumeração inaugural: ritmos de aprendizagem, memória, atenção e motivação orientados são exatamente o ensinar melhor que o fecho promete transformar — os quatro processos e a trajetória são
 
@@ -89,13 +89,13 @@ Atividade e leitura no contexto de neurociência em educação, o aluno amplia s
 e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em neurociência em educação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de neurociência em
 
 educação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Tratar Atividade e leitura em neurociência em educação com esse nível de cuidado fortalece a identidade profissional em construção e demonstra respeito pelas pessoas atendidas, que esperam um trabalho sério, presente e bem orientado.`,
-`NEUROCIÊNCIA EM SAÚDE
+  `NEUROCIÊNCIA EM SAÚDE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. QUATRO TERRITÓRIOS CLÍNICOS
 
-Em saúde, neurociência orienta diagnósticos, reabilitação neurológica, manejo de dor e cuidados de saúde mental. A aula apresenta aplicações clínicas do campo, trabalho interdisciplinar e limites de atuação. Neurociência clínica cuida de cérebros — e cérebros cuidados funcionam melhor. Equipes interdisciplinares cuidam com visão integrada. Em saúde, neurociência orienta diagnósticos, reabilitação neurológica, manejo de dor e cuidados de saúde mental.
+Em saúde, neurociência orienta diagnósticos, reabilitação neurológica, manejo de dor e cuidados de saúde mental. A aula apresenta aplicações clínicas do campo, trabalho interdisciplinar e limites de atuação. Neurociência clínica cuida de cérebros — e cérebros cuidados funcionam melhor. Equipes interdisciplinares cuidam com visão integrada. A leitura cuidadosa do contexto evita interpretações apressadas e protege a pessoa de conclusões injustas.
 
 Essa é a enumeração inaugural do texto-base, e os seus quatro territórios formam o desenho clínico que a aula detalha. Os diagnósticos são o primeiro território: os quadros lidos nos circuitos antes dos sintomas — a imagem e a função orientando a identificação do transtorno. A reabilitação neurológica é o segundo território: a plasticidade recrutada na recuperação — os circuitos
 
@@ -151,7 +151,7 @@ faz em neurociência em saúde, significa construir uma base sólida para as pr�
 
 5. CÉREBROS CUIDADOS FUNCIONAM MELHOR
 
-Neurociência clínica cuida de cérebros — e cérebros cuidados funcionam melhor. Equipes interdisciplinares cuidam com visão integrada. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o funcionar melhor é o cuidado integrado tornado função restaurada. O funcionar se verifica nos sinais: os diagnósticos sendo feitos sobre os circuitos nomeados com
+Escuta atenta evita equívocos frequentes com método ao longo do tempo. Estudo constante qualifica práticas com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o funcionar melhor é o cuidado integrado tornado função restaurada. O funcionar se verifica nos sinais: os diagnósticos sendo feitos sobre os circuitos nomeados com
 
 precisão —; a reabilitação recrutando a plasticidade nos territórios vizinhos treinados —; e as equipes cuidando com a visão integrada que o paciente inteiro recebe. Cada sinal corresponde a um território funcionando: identificar, recuperar, modular, tratar. Note que a tese fecha o arco com a enumeração inaugural: diagnósticos, reabilitação, dor e saúde mental orientados são exatamente os cérebros cuidados que
 
@@ -176,13 +176,13 @@ critério permanente de qualidade para a leitura, o planejamento e a condução 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em neurociência em saúde, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 Esse aprofundamento em Atividade e leitura dentro de neurociência em saúde também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em neurociência em saúde faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-`NEUROCIÊNCIA EM ORGANIZAÇÕES
+  `NEUROCIÊNCIA EM ORGANIZAÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ATENÇÃO, ESTRESSE, DECISÃO E LIDERANÇA
 
-Em organizações, neurociência informa gestão de atenção, estresse ocupacional, tomada de decisão e liderança. A aula apresenta aplicações organizacionais baseadas em evidências e cuidados com simplificações de mercado. Ciência aplicada a organizações melhora trabalhos — e trabalhos melhores cuidam de pessoas. Em organizações, neurociência informa gestão de atenção, estresse ocupacional, tomada de decisão e liderança. Essa é a enumeração inaugural do texto-base.
+Em organizações, neurociência informa gestão de atenção, estresse ocupacional, tomada de decisão e liderança. A aula apresenta aplicações organizacionais baseadas em evidências e cuidados com simplificações de mercado. Ciência aplicada a organizações melhora trabalhos — e trabalhos melhores cuidam de pessoas. Estudo contínuo qualifica a prática profissional com método com critério ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus quatro territórios formam o desenho organizacional que a aula detalha. A gestão de atenção é o primeiro território: a bancada coletiva desenhada — os marcos, as pausas e os ambientes governando o foco das equipes. O estresse ocupacional é o segundo território: a pressão crônica do trabalho modificando os três endereços da aula do estresse — o hipocampo.
 
@@ -192,7 +192,7 @@ Note que a enumeração funda a aula: as aplicações organizacionais baseadas e
 
 com o circuito correspondente nomeado antes da conduta desenhada? Por fim, a neurociência em organizações ensina que a empresa é um sistema nervoso coletivo: atenção gerida, estresse desenhado — decisão vigiada e liderança sincronizada, os quatro territórios em uma só mesa. Dessa forma, Atenção, estresse, decisão e — trabalhado aqui a partir de neurociência em organizações — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atenção, estresse, decisão e no contexto de neurociência em organizações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atenção, estresse, decisão e liderança, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. APLICAÇÕES ORGANIZACIONAIS COM EVIDÊNCIA
 
@@ -216,11 +216,11 @@ blocos —; e o ambiente instalado — os estímulos do cenário governados como
 
 pausar restaura, monitorar lê. Note que atenção e estresse são os dois lados da mesma bancada: a atenção gasta o que o estresse cobra. Gerir os dois juntos é desenhar a jornada sobre os circuitos que a sustentam. Para o aluno, o desenho declara a gestão do caso: os gestos nomeados por equipe acompanhada, com os circuitos correspondentes conferidos na jornada observada.
 
-Por fim, a gestão ensina que atenção e estresse se governam juntos: focar com pausas, pressionar com reversibilidade — a jornada desenhada é o cérebro coletivo tornado horário. Dessa forma, Gestão da atenção e — trabalhado aqui a partir de neurociência em organizações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a gestão ensina que atenção e estresse se governam juntos: focar com pausas, pressionar com reversibilidade — a jornada desenhada é o cérebro coletivo tornado horário. Dessa forma, Gestão da atenção e do estresse deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Gestão da atenção e no contexto de neurociência em organizações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Gestão da atenção e, no estudo de neurociência em organizações.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Gestão da atenção e do estresse, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Gestão da atenção e do estresse ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Gestão da atenção e, como se faz em neurociência em organizações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Gestão da atenção e do estresse significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 4. CUIDADOS COM SIMPLIFICAÇÕES DE MERCADO
 
@@ -230,15 +230,15 @@ aplicações — cada desenho organizacional afirmado na medida da sua evidênci
 
 de gestão: o desenho de cada promessa, a amostra de cada programa e o viés de cada venda examinados antes da contratação. A organização informada é a que compra a ciência com a sua fronteira junto. Para o aluno, o desenho declara os cuidados do caso: os neuromitos nomeados vigiados e a proporcionalidade correspondente registrada em cada proposta recebida ou feita. Por fim.
 
-os cuidados ensinam que informar a empresa tem fronteira: vigiar, ponderar e declarar limites — a neurociência organizacional honesta é a que conhece onde a sua evidência termina no mercado. Dessa forma, Cuidados com simplificações de — trabalhado aqui a partir de neurociência em organizações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+os cuidados ensinam que informar a empresa tem fronteira: vigiar, ponderar e declarar limites — a neurociência organizacional honesta é a que conhece onde a sua evidência termina no mercado. Esse cuidado com Cuidados com simplificações de mercado sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com simplificações de no contexto de neurociência em organizações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cuidados com simplificações de, no estudo de neurociência em organizações.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com simplificações de mercado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Cuidados com simplificações de mercado com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados com simplificações de, como se faz em neurociência em organizações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados com simplificações de mercado significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. TRABALHOS MELHORES CUIDAM DE PESSOAS
 
-Ciência aplicada a organizações melhora trabalhos — e trabalhos melhores cuidam de pessoas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a melhoria é o sistema nervoso coletivo tornado ambiente de trabalho humano. A melhoria se verifica nos sinais: a atenção sendo gerida nos desenhos da jornada com as pausas restauradoras —.
+Cuidado ético sustenta a confiança profissional construída com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a melhoria é o sistema nervoso coletivo tornado ambiente de trabalho humano. A melhoria se verifica nos sinais: a atenção sendo gerida nos desenhos da jornada com as pausas restauradoras —.
 
 o estresse sendo manejado sobre os três territórios com a reversibilidade exercitada —; e as pessoas sendo cuidadas pelos trabalhos melhores que a aplicação sustentou. Cada sinal corresponde a um território funcionando: focar, manejar, decidir, liderar. Note que a tese fecha o arco com a enumeração inaugural: atenção, estresse, decisão e liderança informados são exatamente os trabalhos melhores que o
 
@@ -246,9 +246,9 @@ fecho promete — os quatro territórios e o cuidado das pessoas são o mesmo de
 
 cérebro a trabalho: melhorar o trabalho é cuidar das pessoas — cada desenho organizacional é o sistema nervoso coletivo tornado ambiente habitável. Dessa forma, Trabalhos melhores cuidam de — trabalhado aqui a partir de neurociência em organizações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a condução do trabalho profissional. Ao aprofundar Trabalhos melhores cuidam de no contexto de neurociência em organizações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Trabalhos melhores cuidam de, no estudo de neurociência em organizações, sustenta uma prática
+a condução do trabalho profissional. Ao aprofundar Trabalhos melhores cuidam de pessoas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Trabalhos melhores cuidam de, no estudo de neurociência em organizações, sustenta uma prática
 
-mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Trabalhos melhores cuidam de, como se faz em neurociência em organizações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Trabalhos melhores cuidam de pessoas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ e leitura no contexto de neurociência em organizações, o aluno amplia seu rep
 cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de neurociência em organizações também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de neurociência em organizações.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em neurociência em organizações, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`NEUROCIÊNCIA EM ESPORTES
+  `NEUROCIÊNCIA EM ESPORTES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ATENÇÃO, TREINO, RECUPERAÇÃO E PRESSÃO
 
-Em esportes, neurociência estuda atenção, treino motor, recuperação e desempenho sob pressão. A aula apresenta aplicações em treino esportivo, evidências de métodos e integração com equipe multidisciplinar. Cérebros treinados rendem melhor — e treinos científicos rendem mais. Performance científica une corpo, mente e método. Em esportes, neurociência estuda atenção, treino motor, recuperação e desempenho sob pressão. Essa é a enumeração inaugural do texto-base.
+Em esportes, neurociência estuda atenção, treino motor, recuperação e desempenho sob pressão. A aula apresenta aplicações em treino esportivo, evidências de métodos e integração com equipe multidisciplinar. Cérebros treinados rendem melhor — e treinos científicos rendem mais. Performance científica une corpo, mente e método. A supervisão regular protege a qualidade do trabalho realizado de forma consistente. Essa é a enumeração inaugural do texto-base.
 
 e os seus quatro objetos formam o desenho do atleta informado que a aula detalha. A atenção é o primeiro objeto: o foco no gesto em execução — a presença no movimento que o treino consciente já desenhou em outro curso. O treino motor é o segundo objeto: a aprendizagem do corpo pela repetição — a plasticidade esculpindo os circuitos
 
@@ -279,7 +279,7 @@ Note que a enumeração funda a aula: as aplicações em treino esportivo, as ev
 
 com o circuito correspondente nomeado antes do método desenhado? Por fim, a neurociência em esportes ensina que o atleta é um cérebro em quatro frentes: focar, aprender e recuperar — performar sob pressão é a quarta, e as quatro rendem juntas. Dessa forma, Atenção, treino, recuperação e — trabalhado aqui a partir de neurociência em esportes — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atenção, treino, recuperação e no contexto de neurociência em esportes, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atenção, treino, recuperação e pressão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. APLICAÇÕES EM TREINO ESPORTIVO
 
@@ -325,7 +325,7 @@ Investir tempo em Equipe multidisciplinar integrada, como se faz em neurociênci
 
 5. PERFORMANCE CIENTÍFICA
 
-Cérebros treinados rendem melhor — e treinos científicos rendem mais. Performance científica une corpo, mente e método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a performance é a união dos três desenhada sobre o cérebro treinado. A união se verifica nos sinais: o corpo executando o gesto com a atenção habitando o movimento —.
+Escuta atenta evita conclusões apressadas e injustas de forma consistente. Observação cuidadosa reduz incertezas de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a performance é a união dos três desenhada sobre o cérebro treinado. A união se verifica nos sinais: o corpo executando o gesto com a atenção habitando o movimento —.
 
 a mente gerindo a pressão dentro da janela sustentada —; e o método dosando o treino e a recuperação sobre as evidências registradas. Cada sinal corresponde a um dos três unidos: o corpo, a mente, o método. Note que a tese fecha o arco com a enumeração inaugural: atenção, treino motor, recuperação e desempenho sob pressão estudados são exatamente o render melhor que o fecho
 
@@ -350,13 +350,13 @@ e leitura no contexto de neurociência em esportes, o aluno amplia seu repertór
 critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de neurociência em esportes, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em neurociência
 
 em esportes, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em neurociência em esportes, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`COMUNICAÇÃO PÚBLICA DE CIÊNCIA
+  `COMUNICAÇÃO PÚBLICA DE CIÊNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PRECISÃO, CLAREZA E HONESTIDADE
 
-Comunicar neurociência ao público exige precisão, clareza e honestidade sobre limites. A aula apresenta princípios de divulgação científica, combate a neuromitos e linguagens para diferentes públicos. Comunicar bem ciência forma sociedades informadas — e sociedades informadas decidem melhor. Confiança pública se constrói com transparência e rigor. Comunicar neurociência ao público exige precisão, clareza e honestidade sobre limites. A precisão é a primeira
+Comunicar neurociência ao público exige precisão, clareza e honestidade sobre limites. A aula apresenta princípios de divulgação científica, combate a neuromitos e linguagens para diferentes públicos. Comunicar bem ciência forma sociedades informadas — e sociedades informadas decidem melhor. Confiança pública se constrói com transparência e rigor. Registro cuidadoso sustenta boas decisões tomadas com método de forma consistente. A precisão é a primeira
 
 exigência: a afirmação na medida exata que o desenho permite — a descoberta dita com o tamanho, a população e o limite correspondentes. A clareza é a segunda exigência: a linguagem acessível sem a simplificação que trai — o mecanismo nomeado na língua do público sem virar metáfora vazia. E a honestidade sobre limites é a terceira exigência: a fronteira declarada junto
 
@@ -412,11 +412,11 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. SOCIEDADES QUE DECIDEM MELHOR
 
-Comunicar bem ciência forma sociedades informadas — e sociedades informadas decidem melhor. Confiança pública se constrói com transparência e rigor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aplicações inteiro: a decisão melhor é a confiança tornado vida pública. A decisão se verifica nos sinais: o público recebendo
+Supervisão protege a prática clínica realizada com método ao longo do tempo. Observar com método amplia a precisão com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aplicações inteiro: a decisão melhor é a confiança tornado vida pública. A decisão se verifica nos sinais: o público recebendo
 
 as descobertas com os tamanhos e os limites declarados —; os neuromitos sendo desmontados antes de virarem as decisões ruins das famílias e das escolas —; e a confiança pública sendo construída frase honesta após frase honesta na transparência e no rigor. Cada sinal corresponde a uma exigência funcionando: precisão, clareza, honestidade. Note que a tese fecha o arco com a tríade inaugural: precisão.
 
-clareza e honestidade sobre limites são exatamente as sociedades informadas que o fecho promete formando — comunicar bem e decidir melhor são o mesmo desenho visto do laboratório e da praça pública. Para o aluno, a verificação final é a da decisão: a sua comunicação de ciência está formando o público com a tríade conferida — decidindo melhor verificavelmente? Por fim.
+clareza e honestidade sobre limites são exatamente as sociedades informadas que o fecho promete formando — comunicar bem e decidir melhor são o mesmo desenho visto do laboratório e da praça pública. Para o aluno, a verificação final é a da decisão: a sua comunicação de ciência está formando o público com a tríade conferida — decidindo melhor verificavelmente? Estudo constante qualifica práticas.
 
 a comunicação pública fecha o módulo ligando laboratório a sociedade: comunicar bem a ciência forma o público — a confiança é a evidência tornado vida coletiva informada. Dessa forma, Sociedades que decidem melhor — trabalhado aqui a partir de comunicação pública de ciência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
@@ -436,5 +436,5 @@ de ciência — deixa de ser apenas um conteúdo da aula e se transforma em crit
 
 riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de comunicação pública de ciência também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de comunicação pública de ciência.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação pública de ciência, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação pública de ciência, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`
 ];

@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`LOGOTERAPIA NO CONTEXTO CLÍNICO
+  `LOGOTERAPIA NO CONTEXTO CLÍNICO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ Os quadros de vazio existencial pedem a elucidação das vias de sentido bloquea
 
 Para o aluno, a pergunta de indicação é a da estrutura: o sofrimento deste paciente tem uma componente de sentido que os tratamentos sintomáticos não alcançam — e que a elucidação pode trabalhar? A resposta, formulada por escrito, é o fundamento de qualquer plano logoterápico. Por fim, as indicações clínicas ensinam que a logoterapia é um instrumento de precisão para uma família
 
-de sofrimentos: usá-la onde ela cabe, e não em todos os lugares, é a primeira competência do método. Dessa forma, Indicações clínicas da logoterapia — trabalhado aqui a partir de logoterapia no contexto clínico — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+de sofrimentos: usá-la onde ela cabe, e não em todos os lugares, é a primeira competência do método. Dessa forma, Indicações clínicas da logoterapia — trabalhado aqui a partir de logoterapia no contexto clínico — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 2. AVALIAÇÃO EXISTENCIAL: HISTÓRIA DE SENTIDO, VALORES, ENGAJAMENTOS
 
@@ -28,11 +28,11 @@ que deixaram de fazê-lo: as realizações que sustentaram, as perdas que desorg
 
 são o documento comportamental: onde a intencionalidade está efetivamente investida — nos projetos em curso, nas relações mantidas, nas tarefas assumidas — e onde ela se retirou. Note que os três documentos são revisáveis e convergentes: a história revela os valores em funcionamento, os valores explicam os engajamentos, os engajamentos verificam os valores. A formulação honesta registra as divergências entre os três como as perguntas
 
-mais fecundas do caso. Para o aluno, a avaliação existencial é um processo, e não um formulário: constrói-se em camadas, ao longo das sessões iniciais, e se reavalia nos momentos de transição do tratamento. Dessa forma, Avaliação existencial: história de — trabalhado aqui a partir de logoterapia no contexto clínico — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+mais fecundas do caso. Para o aluno, a avaliação existencial é um processo, e não um formulário: constrói-se em camadas, ao longo das sessões iniciais, e se reavalia nos momentos de transição do tratamento. Dessa forma, Avaliação existencial: história de — trabalhado aqui a partir de logoterapia no contexto clínico — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Avaliação existencial: história de no contexto de logoterapia no contexto clínico, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Avaliação existencial: história de, no estudo de logoterapia no
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliação existencial: história de sentido, valores, engajamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse cuidado com Avaliação existencial: história de, no estudo de logoterapia no
 
-contexto clínico, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Avaliação existencial: história de em logoterapia no contexto clínico que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+contexto clínico, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Avaliação existencial: história de em logoterapia no contexto clínico que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 3. INTEGRAÇÃO COM OUTRAS ABORDAGENS
 
@@ -44,9 +44,9 @@ produz intervenções generosas e inúteis — o erro que este curso combateu do
 
 Planos que não respondem a essas três perguntas não estão prontos para tocar um paciente. Por fim, a integração ensina que a logoterapia clínica é forte exatamente onde sabe seu lugar: no território do sentido, dentro de um cuidado maior que ela. Dessa forma, Integração com outras abordagens — trabalhado aqui a partir de logoterapia no contexto clínico — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Integração com outras abordagens no contexto de logoterapia no contexto clínico, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Integração com outras abordagens no contexto de logoterapia no contexto clínico, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir
 
-tempo em Integração com outras abordagens, como se faz em logoterapia no contexto clínico, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Integração com outras abordagens em logoterapia no contexto clínico faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Integração com outras abordagens, como se faz em logoterapia no contexto clínico, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Integração com outras abordagens em logoterapia no contexto clínico faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. O PROCESSO CLÍNICO EM FASES
 
@@ -58,9 +58,9 @@ fases não são estanques: a avaliação continua durante o trabalho, a formula�
 
 roteiro de supervisão: em que fase estamos, o que falta, o que deve ser revisto? Perguntas assim, feitas a cada período, mantêm o tratamento examinado. Por fim, o processo em fases ensina que a clínica logoterápica tem uma arquitetura: avaliar, formular, elucidar, consolidar — com o paciente como coautor em todas elas, e nunca como objeto de uma sequência executada sobre ele.
 
-Dessa forma, O processo clínico em — trabalhado aqui a partir de logoterapia no contexto clínico — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O processo clínico em no contexto de logoterapia no contexto clínico, o aluno amplia seu
+Dessa forma, O processo clínico em fases deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O processo clínico em no contexto de logoterapia no contexto clínico, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em O processo clínico em dentro de logoterapia no contexto clínico tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O processo clínico em fases também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. EVIDÊNCIAS E ESCOPO: A CLÁUSULA DO CUIDADO BASEADO
 
@@ -68,13 +68,13 @@ O cuidado clínico é sempre baseado em evidências e no escopo profissional —
 
 o que permanece hipótese — declarados com essa distinção em cada comunicação ao paciente, à família e à rede. O módulo seguinte deste curso, sobre evidências em logoterapia, desenvolve essa disciplina em detalhe. No escopo profissional significa: dentro das competências, dos limites legais e éticos e da rede de articulação do profissional que conduz o caso. A logoterapia, como qualquer abordagem.
 
-não amplia o escopo de quem a pratica — amplia o repertório dentro dele. Note que as duas cláusulas se protegem mutuamente: a evidência sem escopo produz promessas tecnicamente informadas e clinicamente indevidas; o escopo sem evidência produz práticas seguras e vazias. O cuidado completo exige as duas, declaradas e revisadas. Para o aluno, a verificação é tripla: este plano está dentro do meu escopo.
+não amplia o escopo de quem a prática — amplia o repertório dentro dele. Note que as duas cláusulas se protegem mutuamente: a evidência sem escopo produz promessas tecnicamente informadas e clinicamente indevidas; o escopo sem evidência produz práticas seguras e vazias. O cuidado completo exige as duas, declaradas e revisadas. Para o aluno, a verificação é tripla: este plano está dentro do meu escopo.
 
 proporcional às evidências, e articulado com a rede? Três respostas afirmativas são a condição mínima para começar. Por fim, a cláusula de evidências e escopo fecha a aula com a ética do método: a logoterapia clínica é uma disciplina do sentido — exercida como qualquer disciplina séria: dentro dos limites, sobre as evidências, ao lado dos outros saberes. Dessa forma.
 
-Evidências e escopo: a — trabalhado aqui a partir de logoterapia no contexto clínico — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Evidências e escopo: a no contexto de logoterapia no contexto clínico, o aluno amplia seu repertorio
+Esse cuidado com Evidências e escopo: a cláusula do cuidado baseado sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Ao aprofundar Evidências e escopo: a no contexto de logoterapia no contexto clínico, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Evidências e escopo: a, no estudo de logoterapia no contexto clínico, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências e escopo: a cláusula do cuidado baseado sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Formule uma indicação clínica logoterápica completa para um caso fictício d
 
 divergências entre eles como perguntas de formulação. A avaliação deve terminar com o mapa devolvível ao paciente em linguagem comum. Em seguida, desenhe o mapa de integração de um caso complexo fictício: camadas necessárias, profissionais correspondentes, posição exata da camada do sentido. O mapa deve incluir a pergunta de escopo profissional do logoterapeuta. Por último, redija um parágrafo sobre o processo em fases aplicado a
 
-um caso de transição de vida, declarando onde cada fase se revisa. O parágrafo deve concluir com a pergunta de supervisão correspondente à fase atual do caso. Dessa forma, Atividade e leitura — trabalhado aqui a partir de logoterapia no contexto clínico — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+um caso de transição de vida, declarando onde cada fase se revisa. O parágrafo deve concluir com a pergunta de supervisão correspondente à fase atual do caso. Dessa forma, Atividade e leitura — trabalhado aqui a partir de logoterapia no contexto clínico — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de logoterapia no contexto clínico, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de logoterapia no contexto clínico, sustenta uma pratica mais consistente, porque organiza a
+a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de logoterapia no contexto clínico, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de logoterapia no contexto clínico, sustenta uma prática mais consistente, porque organiza a
 
-observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em logoterapia no contexto clínico, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de logoterapia no
+observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em logoterapia no contexto clínico, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de logoterapia no
 
-contexto clínico tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em logoterapia no contexto clínico que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`LOGOTERAPIA EM EDUCAÇÃO
+contexto clínico também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em logoterapia no contexto clínico que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `LOGOTERAPIA EM EDUCAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -103,9 +103,9 @@ o conhecimento sem direção é abandonado na primeira dificuldade — a evasão
 
 de qualquer direção. O que ela contesta é a suficiência da instrução: uma escola que só transmite, sem nunca perguntar pelo para quê, produz técnicos competentes e existências à deriva — o vazio existencial com diploma. Para o aluno, a pergunta inaugural sobre qualquer contexto educacional é a da dupla camada: o que aqui se instrui — e que direção
 
-se forma, ou se deixa de formar, ao redor dessa instrução? Por fim, a educação de sentido ensina que formar é mais que informar: é ajudar cada pessoa a encontrar, no que aprende, um endereço na própria vida. Dessa forma, Educação de sentido: pessoas — trabalhado aqui a partir de logoterapia em educação — deixa de ser apenas um conteudo
+se forma, ou se deixa de formar, ao redor dessa instrução? Por fim, a educação de sentido ensina que formar é mais que informar: é ajudar cada pessoa a encontrar, no que aprende, um endereço na própria vida. Dessa forma, Educação de sentido: pessoas — trabalhado aqui a partir de logoterapia em educação — deixa de ser apenas um conteúdo
 
-da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Educação de sentido: pessoas no contexto de logoterapia em educação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Educação de sentido: pessoas engajadas, não apenas instruídas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método.
 
 2. PROJETOS COM PROPÓSITO NA ESCOLA E NA UNIVERSIDADE
 
@@ -117,9 +117,9 @@ Note que o projeto com propósito não é um ornamento do currículo: é um modo
 
 consegue dizer para que está fazendo isto — e para quem? Se a resposta for "para cumprir a exigência", o propósito não chegou; se houver um destinatário e uma pergunta, chegou. Por fim, os projetos com propósito ensinam que a escola forma quando interpela: o aluno engajado é o que encontrou, no trabalho escolar, uma tarefa que o convoca como pessoa.
 
-Dessa forma, Projetos com propósito na — trabalhado aqui a partir de logoterapia em educação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Projetos com propósito na no contexto de logoterapia em educação, o aluno amplia seu repertorio
+Dessa forma, Projetos com propósito na escola e na universidade deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método ao longo do tempo. Ao aprofundar Projetos com propósito na no contexto de logoterapia em educação, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Projetos com propósito na dentro de logoterapia em educação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Projetos com propósito na escola e na universidade sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
 3. PROFESSORES COMO FACILITADORES DE SENTIDO
 
@@ -129,11 +129,11 @@ quer fazer com este saber?" —; reconhece o aluno como sujeito — escuta ativa
 
 e o aluno em sofrimento existencial intenso pertence à rede de cuidado — com o encaminhamento responsável que o módulo da escuta profissional estabeleceu. Facilitar sentido não é tratar crises de sentido. Para o aluno, a pergunta de formação é a do repertório: que perguntas de direção, que gestos de reconhecimento e que desenhos de projeto compõem minha prática atual — e quais faltam?
 
-Por fim, o professor facilitador ensina que a autoridade pedagógica mais fecunda é a de quem pergunta: o sentido descoberto pelo aluno sustenta-se em sua própria autoria, como em toda elucidação logoterápica. Dessa forma, Professores como facilitadores de — trabalhado aqui a partir de logoterapia em educação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+Por fim, o professor facilitador ensina que a autoridade pedagógica mais fecunda é a de quem pergunta: o sentido descoberto pelo aluno sustenta-se em sua própria autoria, como em toda elucidação logoterápica. Dessa forma, Professores como facilitadores de — trabalhado aqui a partir de logoterapia em educação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Professores como facilitadores de no contexto de logoterapia em educação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Professores como facilitadores de, no estudo de logoterapia em educação.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Professores como facilitadores de sentido, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Professores como facilitadores de sentido com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Professores como facilitadores de, como se faz em logoterapia em educação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Professores como facilitadores de sentido significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. CURRÍCULOS QUE DIALOGAM COM MOTIVAÇÕES REAIS
 
@@ -143,11 +143,11 @@ perguntas de identidade — e como os conteúdos obrigatórios podem ser ancorad
 
 A arte está na proporção: âncoras frequentes e genuínas sobre uma estrutura de conteúdos séria — não a substituição do currículo por uma feira de projetos. Para o aluno, a verificação é a do mapa: este currículo declara, para cada bloco, que motivação real ele dialoga — ou é apenas a herança de sequências que ninguém mais justifica? Por fim.
 
-os currículos em diálogo ensinam que a estrutura escolar também educa existencialmente: um desenho que pergunta pelo para quê forma, por sua própria arquitetura, pessoas que perguntam pelo seu. Dessa forma, Currículos que dialogam com — trabalhado aqui a partir de logoterapia em educação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+os currículos em diálogo ensinam que a estrutura escolar também educa existencialmente: um desenho que pergunta pelo para quê forma, por sua própria arquitetura, pessoas que perguntam pelo seu. Dessa forma, Currículos que dialogam com motivações reais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Currículos que dialogam com no contexto de logoterapia em educação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Currículos que dialogam com, no estudo de logoterapia em educação.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Currículos que dialogam com motivações reais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Currículos que dialogam com motivações reais ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Currículos que dialogam com, como se faz em logoterapia em educação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Currículos que dialogam com motivações reais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 5. PREVENÇÃO DE EVASÃO E TÉDIO ESTUDANTIL
 
@@ -159,9 +159,9 @@ Sua prevenção pede a pergunta logoterápica pelo sentido do estudar para aquel
 
 social — vale aqui com a mesma força. Para o aluno, a pergunta de planejamento é sempre a da fonte: este abandono é de sentido, de condições, ou dos dois — e que gesto cada fonte pede? Por fim, a prevenção da evasão e do tédio fecha a aula ligando teoria a política escolar: reter alunos é, em grande parte, devolver-lhes uma razão para ficar
 
-— e razões se constroem com propósito, reconhecimento e autoria. Dessa forma, Prevenção de evasão e — trabalhado aqui a partir de logoterapia em educação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Prevenção de evasão e no contexto de logoterapia em educação.
+— e razões se constroem com propósito, reconhecimento e autoria. Dessa forma, Prevenção de evasão e tédio estudantil deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Prevenção de evasão e tédio estudantil de forma consistente.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Prevenção de evasão e, como se faz em logoterapia em educação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Prevenção de evasão e tédio estudantil significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,20 +169,20 @@ Distinga instrução e formação num caso educacional fictício completo — um
 
 sem horas imaginárias. Em seguida, receba um caso fictício de tédio estudantil e produza sua leitura em três fontes — sentido, condições, ambos — com o gesto preventivo correspondente a cada parcela. A leitura deve respeitar os limites do papel do professor. Por último, redija um parágrafo sobre o professor facilitador sem confundi-lo com terapeuta, declarando os três gestos do seu repertório.
 
-O parágrafo deve concluir com a pergunta que você faria a um aluno sobre o para quê de seu estudo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de logoterapia em educação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta que você faria a um aluno sobre o para quê de seu estudo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de logoterapia em educação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de logoterapia em educação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em logoterapia em educação, significa construir uma base solida para as proximas etapas da formacao.
+Ao aprofundar Atividade e leitura no contexto de logoterapia em educação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em logoterapia em educação, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de logoterapia em educação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de logoterapia em educação.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de logoterapia em educação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de logoterapia em educação.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em logoterapia em educação que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`LOGOTERAPIA EM ORGANIZAÇÕES E LIDERANÇA
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em logoterapia em educação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `LOGOTERAPIA EM ORGANIZAÇÕES E LIDERANÇA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ORGANIZAÇÕES QUE OFERECEM SENTIDO
 
-Organizações que oferecem sentido — propósito claro, reconhecimento, impacto — engajam mais e adoecem menos. A aula estuda aplicações em gestão e liderança: diagnósticos de sentido organizacional, enriquecimento de tarefas, prevenção de esgotamento, lideranças que inspiram propósito. O equilíbrio entre metas produtivas e realização humana é o critério da intervenção. Organizações que oferecem sentido — propósito claro, reconhecimento, impacto — engajam mais e adoecem menos.
+Organizações que oferecem sentido — propósito claro, reconhecimento, impacto — engajam mais e adoecem menos. A aula estuda aplicações em gestão e liderança: diagnósticos de sentido organizacional, enriquecimento de tarefas, prevenção de esgotamento, lideranças que inspiram propósito. O equilíbrio entre metas produtivas e realização humana é o critério da intervenção. Cuidado ético sustenta a confiança profissional construída com método com critério ao longo do tempo.
 
 Essa é a tese inaugural desta aula, e sua formulação já contém o programa: três bens organizacionais que funcionam como três vias de valor no trabalho — o propósito como direção, o reconhecimento como experiência, o impacto como criação recebida. O propósito claro é a direção nomeada da organização: para que ela existe além do resultado financeiro, e como cada
 
@@ -192,7 +192,7 @@ função se liga a esse para quê. O reconhecimento é a experiência de ser vis
 
 reconhecimento real, impacto perceptível — em que medida, para quem? Por fim, as organizações de sentido ensinam que o engajamento não se compra com benefícios nem se exige com discurso: constrói-se oferecendo às pessoas as três vias pelas quais o trabalho se realiza. Dessa forma, Organizações que oferecem sentido — trabalhado aqui a partir de logoterapia em organizações e — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Organizações que oferecem sentido no contexto de logoterapia em organizações e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Organizações que oferecem sentido sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. DIAGNÓSTICO DE SENTIDO ORGANIZACIONAL
 
@@ -202,11 +202,11 @@ Os valores organizacionais são o confronto entre os declarados — missão, vis
 
 mapeamentos que expõem minorias, resultados que as chefias não pretendem usar. Sem as cláusulas de sigilo, devolução e uso declarado, o diagnóstico de sentido produz cinismo organizacional — o oposto do que pretendia construir. Para o aluno, a condução é a da avaliação existencial em escala coletiva: três documentos, divergências nomeadas como perguntas, devolução negociada antes de qualquer plano. Por fim, o
 
-diagnóstico de sentido ensina que uma organização também tem uma história axiológica: quem a examina com método descobre onde o sentido reside, onde ruiu, e onde pode ser reconstruído. Dessa forma, Diagnóstico de sentido organizacional — trabalhado aqui a partir de logoterapia em organizações e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+diagnóstico de sentido ensina que uma organização também tem uma história axiológica: quem a examina com método descobre onde o sentido reside, onde ruiu, e onde pode ser reconstruído. Esse cuidado com Diagnóstico de sentido organizacional sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Diagnóstico de sentido organizacional no contexto de logoterapia em organizações e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Diagnóstico de sentido organizacional, no estudo de logoterapia em organizações e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Diagnóstico de sentido organizacional sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Diagnóstico de sentido organizacional sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Diagnóstico de sentido organizacional, como se faz em logoterapia em organizações e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Diagnóstico de sentido organizacional significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 3. ENRIQUECIMENTO DE TAREFAS E DESENHO DO TRABALHO
 
@@ -216,11 +216,11 @@ tarefa — do fragmento ao todo visível — devolve o impacto percebido; a rota
 
 Note que o enriquecimento tem seus limites honestos: nem toda fragmentação é removível, nem toda função admite autonomia ampla. A clínica organizacional séria redesenha o que é redesenhável, nomeia o que não é, e trabalha a atitude e o reconhecimento sobre o resíduo — sem prometer o que a estrutura não entrega. Para o aluno, a pergunta de desenho é
 
-sempre a das três vias: esta tarefa oferece direção, autoria e impacto percebido — ou apenas execução fragmentada? A resposta desenha a intervenção. Dessa forma, Enriquecimento de tarefas e — trabalhado aqui a partir de logoterapia em organizações e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o
+sempre a das três vias: esta tarefa oferece direção, autoria e impacto percebido — ou apenas execução fragmentada? A resposta desenha a intervenção. Dessa forma, Enriquecimento de tarefas e — trabalhado aqui a partir de logoterapia em organizações e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a conducao do trabalho profissional. Ao aprofundar Enriquecimento de tarefas e no contexto de logoterapia em organizações e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Enriquecimento de tarefas e, como se faz em logoterapia em organizações e.
+planejamento e a condução do trabalho profissional. Ao aprofundar Enriquecimento de tarefas e desenho do trabalho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Enriquecimento de tarefas e desenho do trabalho com método de forma consistente.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Enriquecimento de tarefas e dentro de logoterapia em organizações e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Enriquecimento de tarefas e desenho do trabalho também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. PREVENÇÃO DE ESGOTAMENTO E LIDERANÇAS QUE INSPIRAM PROPÓSITO
 
@@ -232,9 +232,9 @@ direção com constância, reconhece contribuições concretas, protege o sentid
 
 quadros clínicos de esgotamento pedem o cuidado correspondente, e a organização não se dispensa de suas responsabilidades estruturais celebrando a resiliência de quem adoece nas suas condições. Para o aluno, a verificação é a dos três bens aplicados à liderança: esta chefia oferece propósito claro, reconhecimento real e impacto perceptível — ou administra apenas tarefas e prazos? Dessa forma, Prevenção
 
-de esgotamento e — trabalhado aqui a partir de logoterapia em organizações e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Prevenção de esgotamento e no contexto de logoterapia em organizações e, o aluno amplia seu repertorio de
+de esgotamento e — trabalhado aqui a partir de logoterapia em organizações e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prevenção de esgotamento e no contexto de logoterapia em organizações e, o aluno amplia seu repertório de
 
-leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Prevenção de esgotamento e, como se faz em logoterapia em organizações e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Prevenção de esgotamento e lideranças que inspiram propósito significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 5. EQUILÍBRIO ENTRE METAS PRODUTIVAS E REALIZAÇÃO HUMANA
 
@@ -246,9 +246,9 @@ do trabalho bem dirigido, e as metas são sustentadas por pessoas realizadas nel
 
 qualquer plano organizacional é duplo: este desenho sustenta as metas — e oferece às pessoas as três vias de realização? Planos que respondem a só uma das perguntas não estão prontos. Por fim, o equilíbrio fecha a aula com sua tese gerencial: organizações de sentido não são mais humanas por bondade — são mais humanas por desenho, e sustentáveis por exatamente a mesma razão.
 
-Dessa forma, Equilíbrio entre metas produtivas — trabalhado aqui a partir de logoterapia em organizações e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Equilíbrio entre metas produtivas no contexto de logoterapia em organizações e, o aluno amplia seu
+Dessa forma, Equilíbrio entre metas produtivas e realização humana deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Equilíbrio entre metas produtivas no contexto de logoterapia em organizações e, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Equilíbrio entre metas produtivas, no estudo de logoterapia em organizações e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Equilíbrio entre metas produtivas e realização humana sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,14 +256,14 @@ Inventarie os três bens de sentido — propósito, reconhecimento, impacto — 
 
 O diagnóstico deve terminar com as três divergências mais fecundas. Em seguida, tome uma função fragmentada qualquer e produza seu enriquecimento: ampliação ao todo visível, autoria sobre o processo, contato com quem recebe. Declare o que o redesenho não pode remover — e como o resíduo seria trabalhado. Por último, redija um parágrafo sobre o equilíbrio entre metas e realização humana.
 
-defendendo a oscilação consciente como critério. O parágrafo deve concluir com a pergunta dupla que você faria a qualquer plano organizacional. Dessa forma, Atividade e leitura — trabalhado aqui a partir de logoterapia em organizações e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+defendendo a oscilação consciente como critério. O parágrafo deve concluir com a pergunta dupla que você faria a qualquer plano organizacional. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de logoterapia em organizações e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de logoterapia em organizações e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de logoterapia em organizações e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer
 
-de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de logoterapia em organizações e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em logoterapia em organizações e.
+de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método. Investir tempo em Atividade e leitura com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em logoterapia em organizações e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`LOGOTERAPIA EM CUIDADOS PALIATIVOS E LUTO
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em logoterapia em organizações e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `LOGOTERAPIA EM CUIDADOS PALIATIVOS E LUTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ existência inteira como realizada, e não como saldo de perdas. Note que os qua
 
 a pergunta inaugural em qualquer contexto de finitude é a do resto: o que, ainda possível, esta pessoa e esta família podem decidir, dizer, reconciliar, recolher? Por fim, trabalhar o que resta possível ensina que a finitude não encerra o sentido: muda-lhe a escala e a natureza — e a clínica existe para habitar essa mudança com competência. Dessa forma, Trabalhar o que resta
 
-— trabalhado aqui a partir de logoterapia em cuidados paliativos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Trabalhar o que resta em logoterapia em cuidados paliativos faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+— trabalhado aqui a partir de logoterapia em cuidados paliativos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Trabalhar o que resta em logoterapia em cuidados paliativos faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. TÉCNICAS PARA CONTEXTOS DE FINITUDE
 
@@ -291,9 +291,9 @@ que o tempo ainda autoriza — conduzidos com a dosagem do módulo de finitude, 
 
 limite: a retrospectiva que abre lutos não elaborados sem suporte é invasão; a reconciliação forçada é violência com vocabulário nobre. A dosagem dos módulos de finitude e de trauma vale aqui integralmente. Para o aluno, a condução é sempre a do resto possível nomeado: que gesto, ainda realizável, esta pessoa e esta família chamam — e em que ritmo ele pode acontecer?
 
-Dessa forma, Técnicas para contextos de — trabalhado aqui a partir de logoterapia em cuidados paliativos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Técnicas para contextos de no contexto de logoterapia em cuidados paliativos, o aluno amplia seu
+Dessa forma, Técnicas para contextos de finitude deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Técnicas para contextos de no contexto de logoterapia em cuidados paliativos, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Técnicas para contextos de, como se faz em logoterapia em cuidados paliativos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Técnicas para contextos de finitude sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. ACOMPANHAMENTO DE LUTOS POR PERDA DE SENTIDO
 
@@ -305,9 +305,9 @@ com os gestos dos módulos de luto; e a reconstrução progressiva dos sentidos 
 
 são os que mais produzem o vazio existencial descrito nos módulos anteriores — porque a ruína não é de um objeto, mas do endereço de todos os objetos. A formulação honesta nomeia essa estrutura para a família e para a rede. Para o aluno, a pergunta de escuta é sempre dupla: o que foi perdido como pessoa — e o que foi perdido como mundo?
 
-As duas respostas desenham o acompanhamento inteiro. Dessa forma, Acompanhamento de lutos por — trabalhado aqui a partir de logoterapia em cuidados paliativos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Acompanhamento de lutos por no contexto de logoterapia em cuidados paliativos, o
+As duas respostas desenham o acompanhamento inteiro. Dessa forma, Acompanhamento de lutos por perda de sentido deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Acompanhamento de lutos por no contexto de logoterapia em cuidados paliativos, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Acompanhamento de lutos por, no estudo de logoterapia em cuidados paliativos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Acompanhamento de lutos por perda de sentido sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 4. CUIDADOS COM AS FAMÍLIAS
 
@@ -319,9 +319,9 @@ elucidação compartilhada — o que esta família valoriza, o que teme, como qu
 
 articulação de rede dos módulos de escopo vale aqui em sua forma mais exigente. Por fim, os cuidados com as famílias ensinam que a finitude é um acontecimento relacional: cuidar do moribundo sem cuidar de quem o cerca é deixar metade do território sem acompanhante. Dessa forma, Cuidados com as famílias — trabalhado aqui a partir de logoterapia em cuidados paliativos — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Cuidados com as famílias no contexto de logoterapia em cuidados paliativos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com as famílias no contexto de logoterapia em cuidados paliativos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse
 
-aprofundamento em Cuidados com as famílias dentro de logoterapia em cuidados paliativos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Cuidados com as famílias em logoterapia em cuidados paliativos faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+aprofundamento em Cuidados com as famílias dentro de logoterapia em cuidados paliativos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Cuidados com as famílias em logoterapia em cuidados paliativos faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. ALÍVIO E PRESENÇA COMO PRIORIDADES ABSOLUTAS
 
@@ -333,9 +333,9 @@ prioridades protegem o trabalho de seus desvios históricos: os contextos de fin
 
 e a presença está efetivamente acontecendo — ou a técnica tomou o lugar das duas? A pergunta, feita a si mesmo em cada visita, é o termômetro da postura correta. Por fim, alívio e presença fecham a aula com a hierarquia definitiva do método: nos territórios da finitude, a logoterapia é primeiro cuidado e companhia — e só dentro disso, elucidação de sentido.
 
-Dessa forma, Alívio e presença como — trabalhado aqui a partir de logoterapia em cuidados paliativos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Alívio e presença como no contexto de logoterapia em cuidados paliativos, o aluno amplia seu
+Investir tempo em Alívio e presença como prioridades absolutas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Alívio e presença como no contexto de logoterapia em cuidados paliativos, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Alívio e presença como, no estudo de logoterapia em cuidados paliativos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Alívio e presença como prioridades absolutas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,20 +343,20 @@ Mapeie o resto possível de um caso fictício de cuidados paliativos nos quatro 
 
 mundo — indicando o gesto de acompanhamento correspondente a cada uma e a ordem entre elas. A decomposição deve terminar sem pressa em nenhuma direção. Em seguida, desenhe o cuidado logoterápico a uma família fictícia em travessia de finitude: elucidação compartilhada, papéis em transição, articulação de rede e cláusulas de sigilo. O desenho deve incluir o pós-perda como fase declarada. Por último, redija um parágrafo
 
-sobre a primazia do alívio e da presença sobre qualquer técnica, usando um exemplo em que a técnica bem-intencionada atrapalharam. O parágrafo deve terminar com a pergunta de verificação que você fará em cada visita. Dessa forma, Atividade e leitura — trabalhado aqui a partir de logoterapia em cuidados paliativos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+sobre a primazia do alívio e da presença sobre qualquer técnica, usando um exemplo em que a técnica bem-intencionada atrapalharam. O parágrafo deve terminar com a pergunta de verificação que você fará em cada visita. Dessa forma, Atividade e leitura — trabalhado aqui a partir de logoterapia em cuidados paliativos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de logoterapia em cuidados paliativos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de logoterapia em cuidados paliativos.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de logoterapia em cuidados paliativos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de logoterapia em cuidados paliativos.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em logoterapia em cuidados paliativos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em logoterapia em cuidados paliativos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
-Esse aprofundamento em Atividade e leitura dentro de logoterapia em cuidados paliativos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Atividade e leitura em logoterapia em cuidados paliativos faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`LOGOTERAPIA E SAÚDE MENTAL PREVENTIVA
+Esse aprofundamento em Atividade e leitura dentro de logoterapia em cuidados paliativos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em logoterapia em cuidados paliativos faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `LOGOTERAPIA E SAÚDE MENTAL PREVENTIVA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. SENTIDO DE VIDA COMO FATOR DE PROTEÇÃO
 
-Sentido de vida é fator de proteção documentado — e promovê-lo é prevenção. A aula apresenta programas preventivos: educação de sentido em comunidades, fortalecimento de engajamentos, prevenção de condutas de risco e do vazio existencial. Indicadores de sentido populacional e avaliação de programas completam o percurso da prevenção baseada em evidências. Sentido de vida é fator de proteção documentado — e promovê-lo é prevenção.
+Sentido de vida é fator de proteção documentado — e promovê-lo é prevenção. A aula apresenta programas preventivos: educação de sentido em comunidades, fortalecimento de engajamentos, prevenção de condutas de risco e do vazio existencial. Indicadores de sentido populacional e avaliação de programas completam o percurso da prevenção baseada em evidências. Supervisão regular corrige rotas com método de forma consistente ao longo do tempo.
 
 Essa é a tese inaugural desta aula, e sua formulação junta uma afirmação empírica e uma decisão prática: a conexão entre presença de sentido e saúde mental, já examinada no módulo da pesquisa, autoriza programas que promovem o sentido como se promove qualquer fator de proteção. A lógica é a da saúde pública: onde um fator se associa consistentemente a melhores desfechos — menos depressão.
 
@@ -364,9 +364,9 @@ mais resiliência, recuperação mais rápida —, intervir sobre ele em escala 
 
 A prevenção baseada em evidências — a cláusula do texto-base — é exatamente essa disciplina aplicada ao entusiasmo. Para o aluno, a pergunta inaugural é a da proporção: o que, exatamente, se afirma sobre sentido e proteção — e que tamanho de programa essa afirmação autoriza, com que avaliação? Por fim, o sentido como proteção ensina que a logoterapia não pertence apenas ao
 
-consultório: pertence também às políticas de promoção da saúde — com a mesma exigência de evidência de qualquer outra. Dessa forma, Sentido de vida como — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+consultório: pertence também às políticas de promoção da saúde — com a mesma exigência de evidência de qualquer outra. Dessa forma, Sentido de vida como fator de proteção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar
 
-Sentido de vida como no contexto de logoterapia e saúde mental, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Sentido de vida como em logoterapia e saúde mental faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com Sentido de vida como fator de proteção sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método de forma consistente. Esse cuidado constante com Sentido de vida como em logoterapia e saúde mental faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. EDUCAÇÃO DE SENTIDO EM COMUNIDADES
 
@@ -376,11 +376,11 @@ propósito em escolas e associações; círculos de diálogo existencial nos qua
 
 instituições promotoras. A cláusula contra a imposição, aprendida na ética, vale em escala coletiva com a mesma força: a comunidade descobre seus sentidos; o programa organiza as condições da descoberta. Para o aluno, o desenho de um programa exige os quatro elementos já estabelecidos: público, método, indicadores e avaliação. Programas sem indicadores são campanhas — e campanhas não se avaliam, celebram-se, o que é exatamente
 
-o que a prevenção séria não pode fazer. Por fim, a educação comunitária do sentido ensina que o vazio existencial, sendo um sofrimento de época, pede respostas de época: coletivas, educativas e avaliadas. Dessa forma, Educação de sentido em — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+o que a prevenção séria não pode fazer. Por fim, a educação comunitária do sentido ensina que o vazio existencial, sendo um sofrimento de época, pede respostas de época: coletivas, educativas e avaliadas. Dessa forma, Educação de sentido em — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Educação de sentido em no contexto de logoterapia e saúde mental, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Educação de sentido em dentro de logoterapia e saúde mental
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Educação de sentido em comunidades, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Educação de sentido em dentro de logoterapia e saúde mental
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Educação de sentido em, no estudo de logoterapia e saúde mental, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Educação de sentido em comunidades sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. FORTALECIMENTO DE ENGAJAMENTOS E PREVENÇÃO DE CONDUTAS DE RISCO
 
@@ -390,11 +390,11 @@ faz apenas proibindo as fugas, e sim construindo as vias que as tornem dispensá
 
 sentido que as ignora produz elucidações eloquentes sobre vidas impossíveis. A articulação com as políticas sociais é constitutiva, e não acessória. Para o aluno, o plano preventivo declara suas três frentes: o fortalecimento subjetivo dos engajamentos, as condições materiais de sua sustentação, e a rede de cuidado para quem já está em risco. A ausência de qualquer frente é uma hipótese de fracasso a registrar
 
-antes do início. Por fim, o fortalecimento de engajamentos ensina que prevenir é construir presente: a vida com direção, projeto e vínculo é a forma mais sólida de proteção que a logoterapia pode promover. Dessa forma, Fortalecimento de engajamentos e — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+antes do início. Por fim, o fortalecimento de engajamentos ensina que prevenir é construir presente: a vida com direção, projeto e vínculo é a forma mais sólida de proteção que a logoterapia pode promover. Dessa forma, Fortalecimento de engajamentos e — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Fortalecimento de engajamentos e no contexto de logoterapia e saúde mental, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Fortalecimento de engajamentos e, no estudo de logoterapia e
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Fortalecimento de engajamentos e prevenção de condutas de risco, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método. Esse cuidado com Fortalecimento de engajamentos e, no estudo de logoterapia e
 
-saúde mental, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Fortalecimento de engajamentos e em logoterapia e saúde mental que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+saúde mental, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Fortalecimento de engajamentos e em logoterapia e saúde mental que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 4. INDICADORES DE SENTIDO POPULACIONAL
 
@@ -404,11 +404,11 @@ condutas de fuga. Cada indicador é lido com sua cautela: o escore médio de uma
 
 Essa presença é uma conquista da prevenção baseada em evidências, e também um risco: o indicador que vira meta pelo seu próprio valor — a medida tomada como o fenômeno — é a patologia conhecida de todas as políticas por números. Para o aluno, o uso correto dos indicadores é o da bússola: orientam a direção e a avaliação, sem substituir o exame das condições
 
-que produzem os números. Por fim, os indicadores populacionais ensinam que promover o sentido em escala exige medir com humildade: o número orienta o programa — a vida das pessoas continua sendo o documento principal. Dessa forma, Indicadores de sentido populacional — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteudo da aula e se transforma em criterio
+que produzem os números. Por fim, os indicadores populacionais ensinam que promover o sentido em escala exige medir com humildade: o número orienta o programa — a vida das pessoas continua sendo o documento principal. Dessa forma, Indicadores de sentido populacional — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Indicadores de sentido populacional no contexto de logoterapia e saúde mental, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Indicadores de sentido populacional, como se faz em
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Indicadores de sentido populacional no contexto de logoterapia e saúde mental, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Indicadores de sentido populacional, como se faz em
 
-logoterapia e saúde mental, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Ao longo da formacao em logoterapia e saúde mental, Indicadores de sentido populacional sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+logoterapia e saúde mental, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em logoterapia e saúde mental, Indicadores de sentido populacional será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 5. AVALIAÇÃO DE PROGRAMAS E PREVENÇÃO BASEADA EM EVIDÊNCIAS
 
@@ -418,11 +418,11 @@ avaliações qualitativas dos processos — o que aconteceu na sala, na oficina,
 
 resultados negativos que a cultura do sucesso tende a esconder. A prevenção logoterápica que não publica seus fracassos está fazendo propaganda, não ciência aplicada. Para o aluno, a regra de conclusão é a do ciclo completo: diagnosticar, intervir, avaliar, revisar — com os indicadores como bússola e a evidência como freio. Programas que saltam qualquer etapa voltam à estaca retórica de onde a prevenção séria
 
-partiu. Por fim, a avaliação de programas fecha o módulo ligando a promoção do sentido à responsabilidade pública: a logoterapia preventiva é uma intervenção coletiva — e intervenções coletivas devem poder prestar contas. Dessa forma, Avaliação de programas e — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+partiu. Por fim, a avaliação de programas fecha o módulo ligando a promoção do sentido à responsabilidade pública: a logoterapia preventiva é uma intervenção coletiva — e intervenções coletivas devem poder prestar contas. Dessa forma, Avaliação de programas e — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Avaliação de programas e no contexto de logoterapia e saúde mental, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Avaliação de programas e, como se faz em logoterapia e
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliação de programas e prevenção baseada em evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Investir tempo em Avaliação de programas e, como se faz em logoterapia e
 
-saúde mental, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Avaliação de programas e dentro de logoterapia e saúde mental tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+saúde mental, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Avaliação de programas e prevenção baseada em evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Formule a tese do sentido como proteção em três frases: a afirmação empíri
 
 O desenho deve incluir a articulação com as condições materiais do território. Em seguida, tome um indicador populacional qualquer e produza sua leitura responsável: o que ele mede, o que não mede, e que conclusões ele não autoriza. A leitura deve terminar com a decisão de política pública que ele é capaz de sustentar. Por último, redija um parágrafo sobre a avaliação de
 
-um programa preventivo pelo seu ciclo completo — diagnóstico, intervenção, avaliação, revisão — declarando o tratamento dos resultados negativos. O parágrafo deve concluir com a pergunta que você faria antes de renovar qualquer financiamento. Dessa forma, Atividade e leitura — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+um programa preventivo pelo seu ciclo completo — diagnóstico, intervenção, avaliação, revisão — declarando o tratamento dos resultados negativos. O parágrafo deve concluir com a pergunta que você faria antes de renovar qualquer financiamento. Dessa forma, Atividade e leitura — trabalhado aqui a partir de logoterapia e saúde mental — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de logoterapia e saúde mental, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em logoterapia e saúde mental.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de logoterapia e saúde mental, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em logoterapia e saúde mental.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de logoterapia e saúde mental tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de logoterapia e saúde mental também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
-Esse cuidado com Atividade e leitura, no estudo de logoterapia e saúde mental, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em logoterapia e saúde mental faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
+Esse cuidado com Atividade e leitura, no estudo de logoterapia e saúde mental, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em logoterapia e saúde mental faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`
 ];

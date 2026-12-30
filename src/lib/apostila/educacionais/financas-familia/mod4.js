@@ -87,7 +87,6 @@ familiares de que pausa e planejamento funcionam melhor do que proibições. Dur
 Ao fim de sete dias, vocês terão um retrato fiel do comportamento de compra da casa, com padrões claros o bastante para desenhar barreiras sob medida para cada gatilho identificado. Na conversa de revisão, escolham um valor-limite para a pausa de vinte e quatro horas que seja realista para a fase atual da família e registrem-no por escrito em um
 
 lugar visível. Combinem também onde ficará a lista de desejos adiados e quem será a pessoa de referência para conversar antes de compras por impulso mais fortes. Nas semanas seguintes, mantenham o diário em versão resumida, registrando impulsos evitados e valores preservados, até que a soma mensal mostre com números o que a pausa e as barreiras já conseguem economizar.`,
-
   `PUBLICIDADE E PRESSÃO SOCIAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ separa consumo consciente de consumo dirigido pela publicidade alheia. Combine c
 que costuma ser surpreendentemente concentrado. Essa fotografia honesta da exposição publicitária é o ponto de partida para escolhas simples, como desligar notificações comerciais ou estabelecer horários sem telas durante as refeições. Depois de escolher um canal para reduzir, pratiquem em família a pergunta central desta aula diante das próximas compras não planejadas: isto é necessidade real, ou vontade de impressionar alguém?
 
 A resposta deve ser dita em voz alta, para outra pessoa da família, antes de qualquer pagamento ser feito. Repetida ao longo de algumas semanas, essa pergunta se transforma em um filtro automático, e a família percebe que a maior parte da pressão publicitária se dissipa quando as compras precisam passar por essa verificação simples e honesta entre duas pessoas.`,
-
   `CRIANÇAS E CONSUMO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ para que a criança associe a conquista não ao objeto obtido, mas à paciência
 justificando a escolha em voz alta antes de qualquer pagamento. Não corrijam de imediato as justificativas frágeis: façam perguntas que ajudem a criança a perceber, por si só, elementos que passaram despercebidos na primeira avaliação apressada. Depois da compra, conversem por alguns minutos sobre o caminho percorrido, reforçando que escolher um produto significou deixar o outro de lado naquele dia. Se a família já
 
 trabalha com mesada, aproveitem o momento para revisar com a criança a divisão entre gastar, guardar e compartilhar, ajustando proporções conforme a idade e os objetivos atuais. Por fim, escolham juntos uma meta visível para o cofrinho transparente, com prazo e comemoração combinados, encerrando o exercício com a sensação concreta de que escolher, esperar e conquistar é um jogo que a família inteira sabe jogar.`,
-
   `QUALIDADE, PREÇO E VALOR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ família terá um mapa simples e poderoso: gastar bem onde importa e relaxar ond
 ao longo dos anos. Calculem então o custo por uso estimado de cada alternativa, dividindo o investimento total pela frequência de uso real da família, e organizem os resultados lado a lado em uma folha simples. Com os números diante de todos, decidam em conjunto qual alternativa entrega melhor valor para a realidade da casa, registrando a justificativa escolhida na folha de compras da família.
 
 Aproveitem o mesmo encontro para montar a lista de prioridades de consumo, classificando as principais categorias entre investir mais, por serem de uso diário, e economizar sem culpa, por serem ocasionais. Guardem esses dois documentos na pasta de finanças, onde servirão de referência para as próximas compras importantes e ensinarão aos mais jovens, pelo exemplo concreto, como se decide com critérios dentro da própria casa.`,
-
   `HÁBITOS QUE ECONOMIZAM SEM SOFRER
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ Comecem a auditoria reunindo extratos e faturas dos últimos meses sobre a mesa 
 
 para que a família enxergue em um único número quanto o orçamento perde todos os meses com hábitos que ninguém escolheu de verdade. Depois dessa fotografia honesta, escolham dois ou três hábitos para instalar primeiro, priorizando os de maior impacto e menor esforço de implantação imediata. Para cada hábito escolhido, escrevam o ritual simples que o sustentará, a pessoa responsável por acompanhá-lo e a data
 
-da primeira revisão de progresso. Ao final do primeiro mês, somem os valores liberados e decidam juntos um destino consciente para esse dinheiro, transformando a economia silenciosa em um resultado visível e comemorável para a família inteira. Esse primeiro balanço positivo costuma ser o momento em que toda a família percebe, pela experiência direta, que economizar com leveza funciona melhor do que qualquer sacrifício temporário.`,
+da primeira revisão de progresso. Ao final do primeiro mês, somem os valores liberados e decidam juntos um destino consciente para esse dinheiro, transformando a economia silenciosa em um resultado visível e comemorável para a família inteira. Esse primeiro balanço positivo costuma ser o momento em que toda a família percebe, pela experiência direta, que economizar com leveza funciona melhor do que qualquer sacrifício temporário.`
 ];

@@ -87,7 +87,6 @@ naquela dinâmica específica de convivência continuada entre vocês dois ao lo
 os três elementos objetivos da experiência vivida naquela situação específica de recusa gentil pronunciada por você com firmeza tranquila diante da outra pessoa envolvida naquela dinâmica relacional examinar com atenção suficiente durante os dias seguintes àquela ocasião datada da convivência entre vocês dois. O primeiro elemento registra a frase exata utilizada na recusa formulada por você naquele momento específico de interação entre vocês.
 
 O segundo registra a reação observada na outra pessoa durante e imediatamente após aquela troca comunicativa breve entre vocês dois naquele episódio concreto. O terceiro registra o nível de culpa sentida por você nas horas seguintes àquela recusa pronunciada e a sua avaliação retrospectiva honesta dessa experiência de limite pessoal praticado pela primeira vez com método deliberado na sua vida relacional adulta contemporânea continuada.`,
-
   `RELAÇÕES QUE SOMAM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -160,7 +159,7 @@ dignidade como pessoa inteira. Sair de uma relação que drena a sua energia nã
 
 a outra pessoa em vilã daquela narrativa sobre a convivência específica entre vocês. A redução gradual do contato pode diminuir a frequência dos encontros, os temas compartilhados e o investimento emocional naquela convivência específica. Esse movimento protege a sua energia ao longo dos meses seguintes, sem cortes abruptos nem declarações definitivas feitas no calor de um episódio isolado de tensão.
 
-Ele também devolve a você o tempo e a atenção antes consumidos por uma convivência que só drenava os seus recursos emocionais diários disponíveis. Ao aprofundar Sair de relação que no contexto de relações que somam, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+Ele também devolve a você o tempo e a atenção antes consumidos por uma convivência que só drenava os seus recursos emocionais diários disponíveis. Ao aprofundar Sair de relação que drena, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 6. ATIVIDADE PRÁTICA
 
@@ -175,7 +174,6 @@ e verifique se os sinais registrados se confirmaram nos encontros seguintes com 
 a data de início e os sinais que você acompanhará atentamente nas duas semanas seguintes àquela decisão consciente. Ao final dessas duas semanas, avalie os efeitos reais da sua resposta sobre a sua energia emocional diária naquela convivência específica escolhida para intervenção. Mantenha o cultivo das relações predominantemente somantes e os limites aplicados às relações mistas que responderam à renegociação honesta realizada por você.
 
 Sustente o afastamento gradual nas relações predominantemente drenantes que não apresentaram mudanças concretas após a conversa honesta de renegociação realizada por você. Dessa forma, Atividade prática — trabalhado aqui a partir de relações que somam — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
-
   `DEPENDÊNCIA EMOCIONAL E AUTONOMIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ avalie com justiça proporcional os seus efeitos reais sobre aquela convivência
 dentro da mesma relação ou em outra área da sua vida adulta. Uma compra decidida sozinho, um convite recusado com gentileza, um plano pessoal executado sem a companhia ou a autorização prévia daquela pessoa específica do seu círculo afetivo atual. Cada decisão autônoma registrada no seu caderno pessoal acumula evidências concretas de que a sua vida afetiva pode ser conduzida por você mesmo
 
 com liberdade crescente e responsabilidade adulta. Guarde os registros semanais dessa prática deliberada de autonomia no mesmo lugar onde você mantém os demais documentos pessoais deste curso inteiro de desenvolvimento da autoestima adulta. Releia esses registros sempre que a tentação de voltar a organizar a sua vida inteira em torno da aprovação de outra pessoa reaparecer com força nos seus dias mais ansiosos da rotina.`,
-
   `RECONHECER ABUSOS SUTIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ prática deliberada do discernimento ensinado nesta aula prática. Apresente os 
 confiável sobre a sua situação afetiva contemporânea atual. A partir dessas duas leituras registradas por escrito, formule um limite concreto e proporcional para o padrão mais frequente identificado na sua convivência específica com aquela pessoa importante da sua vida. O limite pode ser recusar uma fiscalização de horários, nomear uma brincadeira repetida dirigida a você ou encerrar uma conversa diante de um silêncio punitivo iniciado
 
 por ela naquela ocasião específica. Guarde o registro semanal, os padrões identificados e a leitura externa recebida no mesmo lugar onde você mantém os demais documentos pessoais deste curso de desenvolvimento da autoestima adulta contemporânea. Releia esse arquivo sempre que a dúvida sobre a sua percepção voltar nos episódios seguintes daquela convivência continuada entre vocês dois na sua vida adulta presente avaliada com justiça proporcional.`,
-
   `CONSTRUIR REDES DE APOIO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ Um convite de conversa honesta com uma pessoa de confiança temporariamente dist
 
 escolhida pela qualidade da sustentação que ela oferece à sua vida adulta contemporânea inteira. Uma refeição tranquila, uma caminhada longa ou uma conversa sem telefones interrompendo aquela troca registrável como tempo de qualidade dedicado ao fortalecimento daquele vínculo específico significativo para a sua existência adulta continuada em desenvolvimento. Guarde o mapeamento completo da sua rede de apoio. A lacuna identificada
 
-e os registros dos gestos de cultivo executados neste exercício semanal no mesmo lugar onde você mantém os demais documentos pessoais deste curso inteiro. Releia esse arquivo periodicamente ao longo dos próximos meses. Verificando como a composição da sua rede evolui com as estações da sua vida adulta e quais vínculos novos merecem cultivo deliberado no futuro próximo registrado por você.`,
+e os registros dos gestos de cultivo executados neste exercício semanal no mesmo lugar onde você mantém os demais documentos pessoais deste curso inteiro. Releia esse arquivo periodicamente ao longo dos próximos meses. Verificando como a composição da sua rede evolui com as estações da sua vida adulta e quais vínculos novos merecem cultivo deliberado no futuro próximo registrado por você.`
 ];

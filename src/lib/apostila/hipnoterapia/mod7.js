@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`CONDICIONAMENTO, APRENDIZAGEM E SUGESTÃO
+  `CONDICIONAMENTO, APRENDIZAGEM E SUGESTÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ Note que compreender a aprendizagem torna a hipnose uma técnica de treino — n
 
 neste trabalho, está sendo aprendido — e que mecanismos de aprendizagem a sessão está mobilizando? Por fim, o diálogo com a ciência do comportamento ensina que a hipnose é treino organizado: percepção, associação e reforço trabalhando sob absorção — método, e não mistério. Dessa forma, Hipnose e ciência do — trabalhado aqui a partir de condicionamento, aprendizagem e sugestão — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Hipnose e ciência do no contexto de condicionamento, aprendizagem e sugestão, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Hipnose e ciência do comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. CONDICIONAMENTO CLÁSSICO: ASSOCIAÇÕES E ÂNCORAS
 
@@ -30,9 +30,9 @@ e não um apêndice da sessão. Note que o condicionamento clássico explica tam
 
 Para o aluno, a disciplina é a da engenharia associativa: cada sinal usado em sessão deve poder declarar que associação está formando — e que uso fora da sessão ele poderá ter. Por fim, o condicionamento clássico ensina que a âncora é aprendizagem associativa sob absorção: contiguidade, repetição e especificidade a formam — e o seu exercício a mantém. Dessa forma.
 
-Condicionamento clássico: associações e — trabalhado aqui a partir de condicionamento, aprendizagem e sugestão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Condicionamento clássico: associações e no contexto de condicionamento, aprendizagem e sugestão, o aluno amplia seu repertorio
+Condicionamento clássico: associações e âncoras deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Condicionamento clássico: associações e no contexto de condicionamento, aprendizagem e sugestão, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Condicionamento clássico: associações e, como se faz em condicionamento, aprendizagem e sugestão, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Condicionamento clássico: associações e âncoras sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. CONDICIONAMENTO OPERANTE: REFORÇO DE RESPOSTAS DESEJADAS
 
@@ -42,11 +42,11 @@ O condicionamento operante é a aprendizagem pelas consequências: a resposta re
 
 e o reforço social — o reconhecimento de quem acompanha — é um dos mais potentes na vida real. O plano que ignora essas leis produz ensaios brilhantes e comportamentos que não se instalam. Para o aluno, a pergunta de desenho é sempre a do reforço: o que, neste plano, reforça a resposta nova — dentro da sessão, na vida, e com que cadência?
 
-Por fim, o condicionamento operante ensina que a sugestão instala o ensaio: o reforço, dentro e fora do transe, instala o comportamento — e os dois juntos formam o método completo. Dessa forma, Condicionamento operante: reforço de — trabalhado aqui a partir de condicionamento, aprendizagem e sugestão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+Por fim, o condicionamento operante ensina que a sugestão instala o ensaio: o reforço, dentro e fora do transe, instala o comportamento — e os dois juntos formam o método completo. Dessa forma, Condicionamento operante: reforço de — trabalhado aqui a partir de condicionamento, aprendizagem e sugestão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Condicionamento operante: reforço de no contexto de condicionamento, aprendizagem e sugestão, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Condicionamento operante: reforço de, no estudo de condicionamento, aprendizagem e sugestão.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Condicionamento operante: reforço de respostas desejadas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Condicionamento operante: reforço de respostas desejadas com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Condicionamento operante: reforço de, como se faz em condicionamento, aprendizagem e sugestão, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Condicionamento operante: reforço de respostas desejadas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. APRENDIZAGEM POR OBSERVAÇÃO
 
@@ -58,9 +58,9 @@ os pares, os exemplos da equipe — a aprendizagem social do consultório e do g
 
 observado precisa da prática executada para se consolidar — a articulação já estabelecida com o treino real. Para o aluno, a pergunta de desenho é a das quatro estações: esta cena garante atenção, retenção, reprodução ensaiada e motivação — ou apenas algumas delas? Por fim, a aprendizagem por observação ensina que o ensaio hipnótico é modelagem interior: a pessoa se vê executando o novo
 
-— e a sequência retida aguarda a reprodução na vida. Dessa forma, Aprendizagem por observação — trabalhado aqui a partir de condicionamento, aprendizagem e sugestão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Aprendizagem por observação no contexto de condicionamento, aprendizagem e sugestão.
+— e a sequência retida aguarda a reprodução na vida. Dessa forma, Aprendizagem por observação — trabalhado aqui a partir de condicionamento, aprendizagem e sugestão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aprendizagem por observação no contexto de condicionamento, aprendizagem e sugestão.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Aprendizagem por observação, como se faz em condicionamento, aprendizagem e sugestão, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Aprendizagem por observação, como se faz em condicionamento, aprendizagem e sugestão, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. COMO ENSAIOS SE CONSOLIDAM EM ALTA RECEPTIVIDADE
 
@@ -70,11 +70,11 @@ em sessões e revivido na vida — a associação reforçada até a automaticida
 
 O método hipnótico completo é a integração dos três — e a sessão isolada, sem as condições, é apenas uma primeira impressão. Para o aluno, a verificação final de cada plano é a das três condições: o ensaio é intenso, a repetição está desenhada, a transferência está exercida — ou uma delas ficou para depois? Por fim, a consolidação em
 
-alta receptividade fecha a aula ligando técnica a aprendizagem: a hipnose treina — e treinar é associar, reforçar, observar e repetir, sob a amplificação da absorção. Dessa forma, Como ensaios se consolidam — trabalhado aqui a partir de condicionamento, aprendizagem e sugestão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+alta receptividade fecha a aula ligando técnica a aprendizagem: a hipnose treina — e treinar é associar, reforçar, observar e repetir, sob a amplificação da absorção. Dessa forma, Como ensaios se consolidam em alta receptividade deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Como ensaios se consolidam no contexto de condicionamento, aprendizagem e sugestão, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Como ensaios se consolidam, no estudo de condicionamento, aprendizagem e sugestão.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Como ensaios se consolidam em alta receptividade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Como ensaios se consolidam em alta receptividade ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formacao em condicionamento, aprendizagem e sugestão, Como ensaios se consolidam sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em condicionamento, aprendizagem e sugestão, Como ensaios se consolidam será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Mapeie os três mecanismos de aprendizagem — clássico, operante, observação
 
 Em seguida, tome um comportamento novo fictício e produza seu sistema de reforço em três tempos: dentro do transe, na vida imediata e na rotina consolidada — com a cadência de cada reforço declarada. O sistema deve respeitar as leis de dosagem do reforço. Por último, redija um parágrafo sobre a consolidação de ensaios em alta receptividade, declarando as três condições que você desenhará.
 
-O parágrafo deve concluir com a pergunta de transferência que você fará antes de encerrar qualquer ciclo de sessões. Dessa forma, Atividade e leitura — trabalhado aqui a partir de condicionamento, aprendizagem e sugestão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta de transferência que você fará antes de encerrar qualquer ciclo de sessões. Dessa forma, Atividade e leitura — trabalhado aqui a partir de condicionamento, aprendizagem e sugestão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de condicionamento, aprendizagem e sugestão, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em condicionamento, aprendizagem e sugestão, significa construir uma base solida para as proximas etapas da formacao.
+Ao aprofundar Atividade e leitura no contexto de condicionamento, aprendizagem e sugestão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em condicionamento, aprendizagem e sugestão, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de condicionamento, aprendizagem e sugestão tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de condicionamento.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de condicionamento, aprendizagem e sugestão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de condicionamento.
 
-aprendizagem e sugestão, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensao de Atividade e leitura em condicionamento, aprendizagem e sugestão nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`MUDANÇA DE HÁBITOS E HIPNOSE
+aprendizagem e sugestão, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensão de Atividade e leitura em condicionamento, aprendizagem e sugestão não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `MUDANÇA DE HÁBITOS E HIPNOSE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ Note que a hipnose acelera trabalhando exatamente os três fatores por dentro: o
 
 que falta a este hábito — repetição desenhada, enquadramento claro, ou motivação sustentada? Por fim, os hábitos reorganizados ensinam que mudar é um sistema de três fatores: a hipnose potencializa os três — dentro de um método comportamental completo. Dessa forma, Hábitos se reorganizam: repetição, — trabalhado aqui a partir de mudança de hábitos e — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Hábitos se reorganizam: repetição, no contexto de mudança de hábitos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Hábitos se reorganizam: repetição, enquadramento, motivação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. GATILHOS E RESPOSTAS AUTOMÁTICAS
 
@@ -115,11 +115,11 @@ O hábito mora na ligação entre os dois — e o trabalho hipnótico ensaia exa
 
 em abstrato — "como mal", "não estudo" — não têm onde ser trabalhados; hábitos mapeados — "às 16h, na copa, diante do cansaço, compro o salgado" — têm. A cena do gatilho é o roteiro do ensaio. Para o aluno, a pergunta de mapeamento é sempre a da cadeia completa: que sinal dispara, que sequência executa, que consequência reforça — declarados para o hábito concreto
 
-em trabalho. Por fim, gatilhos e respostas ensinam que o hábito é uma cadeia ensaiável: mapear o sinal, ensaiar a resposta nova no lugar da antiga — e repetir até o automático trocar de endereço. Dessa forma, Gatilhos e respostas automáticas — trabalhado aqui a partir de mudança de hábitos e — deixa de ser apenas um conteudo da aula e se transforma em criterio
+em trabalho. Por fim, gatilhos e respostas ensinam que o hábito é uma cadeia ensaiável: mapear o sinal, ensaiar a resposta nova no lugar da antiga — e repetir até o automático trocar de endereço. Dessa forma, Gatilhos e respostas automáticas — trabalhado aqui a partir de mudança de hábitos e — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Gatilhos e respostas automáticas no contexto de mudança de hábitos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Gatilhos e respostas automáticas, no estudo de mudança
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Gatilhos e respostas automáticas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Gatilhos e respostas automáticas, no estudo de mudança
 
-de hábitos e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formacao em mudança de hábitos e, Gatilhos e respostas automáticas sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+de hábitos e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em mudança de hábitos e, Gatilhos e respostas automáticas será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. PROTOCOLOS PARA HÁBITOS DE SAÚDE, SONO, ESTUDO E PRODUTIVIDADE
 
@@ -131,9 +131,9 @@ a travessia das distrações previsíveis. Note que cada protocolo compartilha a
 
 componente hipnótico a potencializa — nomeados separadamente no plano. Por fim, os protocolos de hábitos ensinam que a hipnose é um componente dentro de métodos comportamentais: a sua força — acelerar pela expectativa e pelo ensaio — só opera dentro da arquitetura maior da mudança. Dessa forma, Protocolos para hábitos de — trabalhado aqui a partir de mudança de hábitos e — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Protocolos para hábitos de no contexto de mudança de hábitos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Protocolos para hábitos de saúde, sono, estudo e produtividade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método. Esse
 
-cuidado com Protocolos para hábitos de, no estudo de mudança de hábitos e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Protocolos para hábitos de em mudança de hábitos e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+cuidado com Protocolos para hábitos de, no estudo de mudança de hábitos e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Protocolos para hábitos de em mudança de hábitos e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. EXPECTATIVAS NO TRABALHO COM HÁBITOS
 
@@ -145,23 +145,23 @@ gestos: a avaliação da expectativa atual — o que a pessoa espera de si neste
 
 Para o aluno, a pergunta de acompanhamento é sempre a da antecipação: o que esta pessoa espera da própria tentativa — e que experiência, nesta semana, pode alimentá-la com evidência? Por fim, as expectativas ensinam que o hábito novo se sustenta da antecipação de conseguir: a hipnose constrói essa antecipação com ensaios — a vida a confirma com repetições. Dessa forma.
 
-Expectativas no trabalho com — trabalhado aqui a partir de mudança de hábitos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Expectativas no trabalho com no contexto de mudança de hábitos e, o aluno amplia seu repertorio
+Expectativas no trabalho com hábitos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Expectativas no trabalho com no contexto de mudança de hábitos e, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Expectativas no trabalho com, como se faz em mudança de hábitos e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Expectativas no trabalho com hábitos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. HÁBITO MUDA COM MÉTODO
 
-Hábito muda com método — a hipnose é parte do método. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como a posição definitiva desta aula: o método é o plano comportamental completo — mapeamento, desenho do ambiente, repetição, reforço, revisão — e a hipnose é o componente que acelera os seus processos internos. A posição protege nos dois sentidos.
+Estudo contínuo qualifica a prática profissional com método de forma consistente. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como a posição definitiva desta aula: o método é o plano comportamental completo — mapeamento, desenho do ambiente, repetição, reforço, revisão — e a hipnose é o componente que acelera os seus processos internos. A posição protege nos dois sentidos.
 
 Protege o paciente da ilusão de que a sessão muda o hábito sozinha — a ilusão que produz abandono do plano na primeira semana. E protege a técnica da avaliação injusta: a hipnose cobrada como substituta do método fracassa sempre, e o fracasso é atribuído a ela em lugar da arquitetura ausente. Note que a cláusula organiza a comunicação inicial: o contrato
 
 honesto declara que a mudança virá do conjunto — o método conduzido pelo paciente na vida, potencializado pelo trabalho hipnótico nas sessões — e que cada parte tem a sua tarefa nomeada. Para o aluno, a verificação final de cada plano é a da hierarquia: o método está completo — e a hipnose ocupa o seu lugar de componente, declarada como tal?
 
-Por fim, hábito com método fecha a aula ligando aceleração a arquitetura: a hipnose embala os processos da mudança — o método é quem os constrói. Dessa forma, Hábito muda com método — trabalhado aqui a partir de mudança de hábitos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, hábito com método fecha a aula ligando aceleração a arquitetura: a hipnose embala os processos da mudança — o método é quem os constrói. Esse cuidado com Hábito muda com método sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Hábito muda com método no contexto de mudança de hábitos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Hábito muda com método, como se faz em mudança de hábitos e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Hábito muda com método sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Hábito muda com método com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Hábito muda com método dentro de mudança de hábitos e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Hábito muda com método também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,14 +169,14 @@ Mapeie a cadeia completa de um hábito fictício qualquer: gatilho, resposta aut
 
 a estratégia comportamental que conduz. O protocolo deve nomear separadamente o componente comportamental e o hipnótico. Em seguida, tome uma recaída fictícia qualquer e produza o manejo da expectativa correspondente: a leitura do deslize como dado, a proteção da autoeficácia e o ajuste do plano. O manejo deve preservar a motivação sem negar o fato. Por último, redija um parágrafo sobre a posição da hipnose
 
-dentro do método de mudança de hábitos, declarando a comunicação inicial honesta que você fará. O parágrafo deve concluir com a pergunta dos três fatores aplicada a um hábito novo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de mudança de hábitos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+dentro do método de mudança de hábitos, declarando a comunicação inicial honesta que você fará. O parágrafo deve concluir com a pergunta dos três fatores aplicada a um hábito novo. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de mudança de hábitos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em mudança de hábitos e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Atividade e leitura com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de mudança de hábitos e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
-Esse cuidado com Atividade e leitura, no estudo de mudança de hábitos e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em mudança de hábitos e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`AUTOEFICÁCIA E EXPECTATIVA DE MELHORA
+Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente. Esse cuidado constante com Atividade e leitura em mudança de hábitos e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `AUTOEFICÁCIA E EXPECTATIVA DE MELHORA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -192,7 +192,7 @@ Note que a especificidade tem consequência clínica direta: fortalecer a autoef
 
 e com que evidências da própria vida ela sustenta essa crença? Por fim, a autoeficácia ensina que a crença de capacidade é um preditor e um alvo: cultivá-la é intervir sobre o desempenho futuro — e a hipnose dispõe de vias específicas para esse cultivo. Dessa forma, A crença de que — trabalhado aqui a partir de autoeficácia e expectativa de — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A crença de que no contexto de autoeficácia e expectativa de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A crença de que se consegue, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. EXPERIÊNCIAS DE DOMÍNIO
 
@@ -202,11 +202,11 @@ e confirmada pela verificação, o pequeno feito real entre as sessões. Cada do
 
 sem a vida, permanece frágil diante da primeira dificuldade real. O desenho competente encadeia os dois: ensaiar em transe, executar em vida, registrar o sucesso, repetir em nível maior. Para o aluno, o plano de domínio declara a escada: o primeiro sucesso alcançável, a evidência que o registrará e o próximo degrau que ele autoriza. Por fim, as experiências de
 
-domínio ensinam que a crença de capacidade se constrói com sucesso executado: o transe ensaia o domínio — a vida o fornece, em escada desenhada. Dessa forma, Experiências de domínio — trabalhado aqui a partir de autoeficácia e expectativa de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+domínio ensinam que a crença de capacidade se constrói com sucesso executado: o transe ensaia o domínio — a vida o fornece, em escada desenhada. Dessa forma, Experiências de domínio — trabalhado aqui a partir de autoeficácia e expectativa de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Experiências de domínio no contexto de autoeficácia e expectativa de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Experiências de domínio, no estudo de autoeficácia e expectativa de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Experiências de domínio no contexto de autoeficácia e expectativa de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Experiências de domínio, no estudo de autoeficácia e expectativa de.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Experiências de domínio, como se faz em autoeficácia e expectativa de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Experiências de domínio, como se faz em autoeficácia e expectativa de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. SUGESTÃO E ENSAIO MENTAL A SERVIÇO DA AUTOEFICÁCIA
 
@@ -216,11 +216,11 @@ A sugestão e o ensaio mental são as outras duas fontes que o texto-base nomeia
 
 do fracasso na primeira tentativa séria —; o ensaio sem a execução real produz familiaridade sem habilidade. Ambas servem à autoeficácia exatamente quando acompanham a escada de domínios reais do tópico anterior. Para o aluno, a pergunta de desenho é sempre a da correspondência: a capacidade que a sugestão afirma tem o ensaio que a sustenta — e a execução real que a confirmará está
 
-no plano? Por fim, sugestão e ensaio ensinam que a crença de capacidade pode ser construída interiormente: a mente que ensaiou o sucesso chega à tentativa com a prontidão de quem já conseguiu uma vez. Dessa forma, Sugestão e ensaio mental — trabalhado aqui a partir de autoeficácia e expectativa de — deixa de ser apenas um conteudo da aula e se transforma em criterio
+no plano? Por fim, sugestão e ensaio ensinam que a crença de capacidade pode ser construída interiormente: a mente que ensaiou o sucesso chega à tentativa com a prontidão de quem já conseguiu uma vez. Dessa forma, Sugestão e ensaio mental — trabalhado aqui a partir de autoeficácia e expectativa de — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sugestão e ensaio mental no contexto de autoeficácia e expectativa de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Sugestão e ensaio mental dentro de autoeficácia e
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sugestão e ensaio mental a serviço da autoeficácia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse aprofundamento em Sugestão e ensaio mental dentro de autoeficácia e
 
-expectativa de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em autoeficácia e expectativa de, Sugestão e ensaio mental sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+expectativa de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em autoeficácia e expectativa de, Sugestão e ensaio mental será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 4. EXPECTATIVAS DE MELHORA COM REALISMO
 
@@ -230,15 +230,15 @@ sejam —; as evidências do método — o que os estudos sustentam para casos c
 
 e a crença destruída. Note que o realismo não é pessimismo: é calibragem. A pessoa com expectativa calibrada tenta o degrau alcançável, vence-o, e sobe — o ciclo da autoeficácia funcionando exatamente como a pesquisa o descreve. Para o aluno, a comunicação da melhora declara sempre as três fontes: o que você já conseguiu, o que o método sustenta, e o primeiro degrau que desenharemos
 
-— nessa ordem. Por fim, as expectativas com realismo ensinam que a crença de capacidade é um recurso que se administra: inflá-la quebra o ciclo; calibrá-la o alimenta indefinidamente. Dessa forma, Expectativas de melhora com — trabalhado aqui a partir de autoeficácia e expectativa de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+— nessa ordem. Por fim, as expectativas com realismo ensinam que a crença de capacidade é um recurso que se administra: inflá-la quebra o ciclo; calibrá-la o alimenta indefinidamente. Dessa forma, Expectativas de melhora com realismo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Expectativas de melhora com no contexto de autoeficácia e expectativa de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Expectativas de melhora com, no estudo de autoeficácia e expectativa de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Expectativas de melhora com realismo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Expectativas de melhora com realismo com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Expectativas de melhora com, como se faz em autoeficácia e expectativa de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Expectativas de melhora com realismo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. RECURSO DURADOURO E INTERVENÇÃO DE ALTO RENDIMENTO
 
-Autoeficácia cultivada é recurso psicológico duradouro — e treiná-la é intervenção de alto rendimento. Essa é a tese de fechamento do texto-base, e seus dois adjetivos merecem exame: duradouro, porque a crença construída sobre sucessos reais persiste depois que a intervenção termina; alto rendimento, porque poucas intervenções afetam tantos desfechos — tentativa, persistência, recuperação — com tão poucos gestos. A durabilidade
+Teoria orienta a prática cotidiana realizada com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e seus dois adjetivos merecem exame: duradouro, porque a crença construída sobre sucessos reais persiste depois que a intervenção termina; alto rendimento, porque poucas intervenções afetam tantos desfechos — tentativa, persistência, recuperação — com tão poucos gestos. A durabilidade
 
 tem um fundamento: a autoeficácia alimentada por evidências próprias não depende do operador — a pessoa carrega o arquivo dos seus sucessos e o consulta diante de cada nova dificuldade. O alto rendimento tem outro: a crença de capacidade é transversal — o domínio construído num território sustenta, parcialmente, a tentativa nos territórios vizinhos, e o profissional que a cultiva entrega à
 
@@ -246,9 +246,9 @@ pessoa um recurso para a vida inteira do problema. Note que o rendimento depende
 
 recurso instalado: esta pessoa sai da intervenção com a crença de capacidade sustentada pelas próprias evidências — ou dependente da declaração do operador? Por fim, o recurso duradouro fecha a aula com a sua tese de economia clínica: cultivar autoeficácia é a intervenção que continua trabalhando quando o profissional saiu da sala — e é exatamente por isso que ela rende alto.
 
-Dessa forma, Recurso duradouro e intervenção — trabalhado aqui a partir de autoeficácia e expectativa de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Recurso duradouro e intervenção no contexto de autoeficácia e expectativa de, o aluno amplia seu
+Dessa forma, Recurso duradouro e intervenção de alto rendimento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Recurso duradouro e intervenção no contexto de autoeficácia e expectativa de, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Recurso duradouro e intervenção, no estudo de autoeficácia e expectativa de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Recurso duradouro e intervenção de alto rendimento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,14 +256,14 @@ Avalie a autoeficácia de um personagem fictício num domínio concreto: a cren�
 
 — com a evidência esperada em cada etapa. A sequência deve ser executável na vida real da pessoa. Em seguida, tome uma comunicação de melhora fictícia qualquer e reescreva-a com as três fontes do realismo: o histórico da pessoa, a evidência do método e o primeiro degrau desenhado. A reescrita deve preservar a esperança sem inflá-la. Por último, redija um parágrafo sobre a diferença entre
 
-inflar a crença de capacidade e cultivá-la, declarando a escada que você adotará. O parágrafo deve concluir com a pergunta de recurso instalado aplicada ao fim de qualquer intervenção. Dessa forma, Atividade e leitura — trabalhado aqui a partir de autoeficácia e expectativa de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o
+inflar a crença de capacidade e cultivá-la, declarando a escada que você adotará. O parágrafo deve concluir com a pergunta de recurso instalado aplicada ao fim de qualquer intervenção. Dessa forma, Atividade e leitura — trabalhado aqui a partir de autoeficácia e expectativa de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de autoeficácia e expectativa de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de autoeficácia e expectativa de, sustenta uma pratica mais consistente, porque
+planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de autoeficácia e expectativa de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de autoeficácia e expectativa de, sustenta uma prática mais consistente, porque
 
-organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em autoeficácia e expectativa de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de
+organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em autoeficácia e expectativa de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
-autoeficácia e expectativa de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. A compreensao de Atividade e leitura em autoeficácia e expectativa de nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`REGULAÇÃO EMOCIONAL E AUTOCONTROLE
+autoeficácia e expectativa de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. A compreensão de Atividade e leitura em autoeficácia e expectativa de não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `REGULAÇÃO EMOCIONAL E AUTOCONTROLE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ impedem o colapso da regulação quando ela mais importa. Note que as três oper
 
 onde a regulação desta pessoa falha primeiro — no acalmar, no modular ou no sustentar? Por fim, a regulação emocional ensina que a emoção é treinável nos três tempos: a hipnose oferece o laboratório interior onde cada tempo pode ser ensaiado. Dessa forma, Acalmar estados, modular reações, — trabalhado aqui a partir de regulação emocional e autocontrole — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado com Acalmar estados, modular reações,, no estudo de regulação emocional e autocontrole, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Acalmar estados, modular reações, sustentar calma sob pressão sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. TÉCNICAS DE AUTORREGULAÇÃO EM ABSORÇÃO
 
@@ -289,11 +289,11 @@ lentos e expiratórios prolongados modulam o sistema autonômico que sustenta a 
 
 que disparam a desregulação. E cada uma tem a sua dosagem: âncoras sobrecarregadas perdem a especificidade; a respiração forçada sobre uma ativação extrema pode irritar antes de acalmar; o reenquadramento de cenas limite exige a graduação dos módulos de exposição imaginativa. Para o aluno, a seleção da técnica obedece ao tempo da falha identificado no tópico anterior — declarada no plano com o mecanismo pretendido.
 
-Por fim, as técnicas em absorção ensinam que autorregular é uma habilidade com três instrumentos: o sinal que evoca, o corpo que acalma, a cena que reeduca a reação. Dessa forma, Técnicas de autorregulação em — trabalhado aqui a partir de regulação emocional e autocontrole — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, as técnicas em absorção ensinam que autorregular é uma habilidade com três instrumentos: o sinal que evoca, o corpo que acalma, a cena que reeduca a reação. Dessa forma, Técnicas de autorregulação em absorção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Técnicas de autorregulação em no contexto de regulação emocional e autocontrole, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Técnicas de autorregulação em, no estudo de regulação emocional e autocontrole.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Técnicas de autorregulação em absorção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Técnicas de autorregulação em absorção com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Técnicas de autorregulação em, como se faz em regulação emocional e autocontrole, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Técnicas de autorregulação em absorção sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. TRANSFERÊNCIA PARA A VIDA COTIDIANA
 
@@ -305,23 +305,23 @@ Note que a transferência tem os seus fracassos típicos, que o desenho deve pre
 
 informação de redesenho — não veredito sobre a pessoa. Para o aluno, a verificação da transferência é comportamental: a pessoa regulou-se na situação real — relatada com detalhes, registrada, verificável pela narrativa — ou apenas em transe? Por fim, a transferência ensina que a regulação treinada só existe fora da sessão: o laboratório interior entrega a habilidade — a vida é onde ela mora.
 
-Dessa forma, Transferência para a vida — trabalhado aqui a partir de regulação emocional e autocontrole — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Transferência para a vida no contexto de regulação emocional e autocontrole, o aluno amplia seu
+Dessa forma, Transferência para a vida cotidiana deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Transferência para a vida no contexto de regulação emocional e autocontrole, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Transferência para a vida, no estudo de regulação emocional e autocontrole, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Transferência para a vida cotidiana sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. AUTOCONTROLE QUE SE VERIFICA E SE MEDE
 
-Autocontrole treinado na prática se manifesta no dia a dia — efeito que se verifica e se mede. Essa é a cláusula do texto-base, e sua segunda metade é o compromisso metodológico desta aplicação: a regulação emocional trabalhada com hipnose declara as suas evidências como qualquer intervenção séria. A verificação opera por três vias convergentes: o relato da pessoa — as situações reguladas, com os
+A supervisão regular protege a qualidade do trabalho realizado com método de forma consistente ao longo do tempo. Essa é a cláusula do texto-base, e sua segunda metade é o compromisso metodológico desta aplicação: a regulação emocional trabalhada com hipnose declara as suas evidências como qualquer intervenção séria. A verificação opera por três vias convergentes: o relato da pessoa — as situações reguladas, com os
 
 seus detalhes —; os indicadores simples — a frequência e a intensidade das desregulações, os tempos de recuperação —; e a observação dos efeitos colaterais desejados — o sono, a paciência, a presença nas situações que antes desorganizavam. Nenhuma das três vias, isoladamente, prova nada; as três juntas desenham o movimento real. Note que a medição protege o trabalho dos seus dois desvios: o impressionismo
 
 — "parece que melhorei" sem nenhuma âncora — e a burocracia psicométrica — os números sem a narrativa que os significa. A avaliação proporcional combina os dois registros, como este curso estabeleceu desde o módulo de instrumentos. Para o aluno, o plano de verificação declara: o que será observado, com que instrumento simples, em que prazo de revisão — antes da primeira técnica de regulação
 
-ser ensinada. Por fim, o autocontrole verificado ensina que a calma treinada é um resultado examinável: a hipnose que se mede é a hipnose que se pode corrigir — e corrigir é a essência do método. Dessa forma, Autocontrole que se verifica — trabalhado aqui a partir de regulação emocional e autocontrole — deixa de ser apenas um conteudo da aula e se transforma em
+ser ensinada. Por fim, o autocontrole verificado ensina que a calma treinada é um resultado examinável: a hipnose que se mede é a hipnose que se pode corrigir — e corrigir é a essência do método. Dessa forma, Autocontrole que se verifica — trabalhado aqui a partir de regulação emocional e autocontrole — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Autocontrole que se verifica no contexto de regulação emocional e autocontrole, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Autocontrole que se verifica, como se faz
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Autocontrole que se verifica e se mede, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Autocontrole que se verifica, como se faz
 
-em regulação emocional e autocontrole, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Quando Autocontrole que se verifica e trabalhado em regulação emocional e autocontrole com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+em regulação emocional e autocontrole, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Quando Autocontrole que se verifica e trabalhado em regulação emocional e autocontrole com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 5. EFEITO QUE SE VERIFICA: A CLÁUSULA DO MÉTODO
 
@@ -331,11 +331,11 @@ do sinal ou do contexto; a cena que a vida desmentiu pede graduação nova; a re
 
 não a estreia. Confundir o ensaio bem-sucedido com a habilidade instalada é o erro que a verificação existe para prevenir, com a gentileza dos dados. Para o aluno, a pergunta de fechamento de cada ciclo é sempre a da vida: o que, na semana desta pessoa, a regulação treinada efetivamente regulou — e o que o desenho precisa ajustar? Por fim.
 
-o efeito verificado fecha a aula ligando treino a evidência: a autorregulação hipnótica é uma habilidade que se constrói em laboratório interior e se prova no cotidiano — e a prova é parte do método. Dessa forma, Efeito que se verifica: — trabalhado aqui a partir de regulação emocional e autocontrole — deixa de ser apenas um conteudo da aula e
+o efeito verificado fecha a aula ligando treino a evidência: a autorregulação hipnótica é uma habilidade que se constrói em laboratório interior e se prova no cotidiano — e a prova é parte do método. Dessa forma, Efeito que se verifica: — trabalhado aqui a partir de regulação emocional e autocontrole — deixa de ser apenas um conteúdo da aula e
 
-se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Efeito que se verifica: no contexto de regulação emocional e autocontrole, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Efeito
+se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Efeito que se verifica: a cláusula do método, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse aprofundamento em Efeito
 
-que se verifica: dentro de regulação emocional e autocontrole tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Efeito que se verifica: em regulação emocional e autocontrole faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+que se verifica: dentro de regulação emocional e autocontrole também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Efeito que se verifica: em regulação emocional e autocontrole faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,20 +343,20 @@ Mapeie a regulação emocional de um personagem fictício nos três tempos — a
 
 O plano deve prever os três fracassos típicos e a resposta a cada um. Em seguida, tome uma técnica de autorregulação qualquer e produza seu protocolo de verificação: o que será observado, com que indicador simples, em que prazo — e que ajuste cada resultado autoriza. O protocolo deve combinar relato e medida sem burocratizar. Por último, redija um parágrafo sobre a diferença entre acalmar
 
-em sessão e regular na vida, declarando a cláusula de verificação que você adotará. O parágrafo deve concluir com a pergunta comportamental que você fará sobre a semana do paciente. Dessa forma, Atividade e leitura — trabalhado aqui a partir de regulação emocional e autocontrole — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+em sessão e regular na vida, declarando a cláusula de verificação que você adotará. O parágrafo deve concluir com a pergunta comportamental que você fará sobre a semana do paciente. Dessa forma, Atividade e leitura — trabalhado aqui a partir de regulação emocional e autocontrole — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de regulação emocional e autocontrole, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em regulação emocional e autocontrole.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de regulação emocional e autocontrole, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em regulação emocional e autocontrole.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de regulação emocional e autocontrole tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de regulação emocional e autocontrole também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
-Esse cuidado com Atividade e leitura, no estudo de regulação emocional e autocontrole, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em regulação emocional e autocontrole faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`AVALIAÇÃO DE RESULTADOS
+Esse cuidado com Atividade e leitura, no estudo de regulação emocional e autocontrole, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em regulação emocional e autocontrole faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `AVALIAÇÃO DE RESULTADOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. INSTRUMENTOS E OBSERVAÇÃO
 
-Resultados se avaliam com instrumentos e observação: escalas de sintomas, registros de comportamento, metas definidas em conjunto. A aula apresenta formas de medir efeitos de intervenções hipnóticas, critérios de continuidade ou ajuste e a documentação de progressos. Avaliar é o que separa prática séria de prática impressionista. Resultados se avaliam com instrumentos e observação: escalas de sintomas, registros de comportamento, metas definidas em conjunto.
+Resultados se avaliam com instrumentos e observação: escalas de sintomas, registros de comportamento, metas definidas em conjunto. A aula apresenta formas de medir efeitos de intervenções hipnóticas, critérios de continuidade ou ajuste e a documentação de progressos. Avaliar é o que separa prática séria de prática impressionista. Observar com método amplia a precisão da intervenção com método de forma consistente ao longo do tempo.
 
 Essa é a formulação do texto-base, e seus três instrumentos formam o sistema mínimo de verificação que esta aula detalha: o número padronizado, o registro da vida e o alvo assinado. As escalas de sintomas medem o quadro com instrumentos validados — a fotografia comparável entre o início e os marcos do processo. Os registros de comportamento capturam a vida
 
@@ -366,7 +366,7 @@ escala sem o registro é um número sem vida; o registro sem a meta é um diári
 
 que mediremos, como registraremos, contra que metas — declarado antes da intervenção começar? Por fim, instrumentos e observação ensinam que avaliar é desenhar a prova antes do resultado: quem define como medirá, depois, não precisa inventar critérios para o que aconteceu. Dessa forma, Instrumentos e observação — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Instrumentos e observação no contexto de avaliação de resultados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Instrumentos e observação no contexto de avaliação de resultados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. MEDIR EFEITOS DE INTERVENÇÕES HIPNÓTICAS
 
@@ -378,9 +378,9 @@ Note que cada alvo pede o seu momento de medida: a linha de base antes da interv
 
 o plano de medida declara os quatro alvos aplicáveis ao caso, os instrumentos de cada um e o calendário de leitura — aprovado pelo desenho do plano de intervenção. Por fim, medir efeitos ensina que cada intervenção tem os seus alvos próprios: sintoma, comportamento, capacidade e experiência se medem diferentemente — e o plano sério sabe qual deles está prometendo.
 
-Dessa forma, Medir efeitos de intervenções — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Medir efeitos de intervenções no contexto de avaliação de resultados, o aluno amplia seu repertorio
+Investir tempo em Medir efeitos de intervenções hipnóticas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Medir efeitos de intervenções no contexto de avaliação de resultados, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Medir efeitos de intervenções, no estudo de avaliação de resultados, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Medir efeitos de intervenções hipnóticas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 3. CRITÉRIOS DE CONTINUIDADE OU AJUSTE
 
@@ -392,9 +392,9 @@ foram alcançadas e sustentadas, ou quando o caso excede o escopo e pede outro c
 
 antecedência o que a emoção do momento decidiria mal. Para o aluno, cada plano declara a sua tabela de decisão: evidência observada, decisão correspondente — antes da primeira medida ser colhida. Por fim, os critérios de ajuste ensinam que avaliar é decidir com antecedência declarada: o número que não pode mudar o plano é cerimônia — o que pode mudá-lo é método.
 
-Dessa forma, Critérios de continuidade ou — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Critérios de continuidade ou no contexto de avaliação de resultados, o aluno amplia seu repertorio
+Investir tempo em Critérios de continuidade ou ajuste significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Critérios de continuidade ou no contexto de avaliação de resultados, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Critérios de continuidade ou, no estudo de avaliação de resultados, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Critérios de continuidade ou ajuste significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 4. DOCUMENTAÇÃO DE PROGRESSOS
 
@@ -404,11 +404,11 @@ as medidas dos marcos, as decisões de continuidade ou ajuste com as suas justif
 
 nomeados, verificáveis — dispõe de um arquivo contra as suas próprias dúvidas nas semanas difíceis. O progresso documentado é um recurso terapêutico, e não apenas um controle administrativo. Para o aluno, o teste é o da reconstrução: um terceiro autorizado poderia reconstruir este processo a partir dos documentos — e ver exatamente onde cada decisão foi tomada e por quê?
 
-Por fim, a documentação ensina que o progresso registrado é progresso duplo: o que aconteceu na vida, e a memória examinável desse acontecimento — as duas pernas da avaliação de resultados. Dessa forma, Documentação de progressos — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+Por fim, a documentação ensina que o progresso registrado é progresso duplo: o que aconteceu na vida, e a memória examinável desse acontecimento — as duas pernas da avaliação de resultados. Dessa forma, Documentação de progressos — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Documentação de progressos no contexto de avaliação de resultados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Documentação de progressos, no estudo de avaliação de resultados.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Documentação de progressos no contexto de avaliação de resultados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Documentação de progressos, no estudo de avaliação de resultados.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Documentação de progressos, como se faz em avaliação de resultados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Documentação de progressos, como se faz em avaliação de resultados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. AVALIAR SEPARA A PRÁTICA SÉRIA
 
@@ -418,11 +418,11 @@ planos que nunca se ajustam porque nunca são confrontados com dados; a memória
 
 os seus desfechos documentados — incluindo os fracassos, registrados com a mesma honestidade. A avaliação de resultados não é um verniz sobre a prática: é a sua espinha dorsal verificável. Para o aluno, a verificação final é a do exame externo: o meu trabalho, examinado por um supervisor com os documentos na mesa, sustenta-se como intervenção séria — ou se revela como coleção de impressões?
 
-Por fim, avaliar resultados fecha o módulo ligando eficácia a responsabilidade: a hipnose séria é a que se mede — e a que se mede só pode melhorar. Dessa forma, Avaliar separa a prática — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, avaliar resultados fecha o módulo ligando eficácia a responsabilidade: a hipnose séria é a que se mede — e a que se mede só pode melhorar. Esse cuidado com Avaliar separa a prática séria sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Avaliar separa a prática no contexto de avaliação de resultados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Avaliar separa a prática, como se faz em avaliação de resultados.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliar separa a prática séria, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Avaliar separa a prática séria com método ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Avaliar separa a prática dentro de avaliação de resultados tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Avaliar separa a prática séria também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Desenhe o sistema de avaliação completo de um caso hipotético: linha de base 
 
 mudar de estratégia ou encerrar. A tabela deve ser declarada antes das medidas, como o tópico exige. Em seguida, tome um processo hipotético em andamento e produza sua leitura documental: o que os registros mostram, o que as medidas indicam, e que decisão a triangulação sustenta. A leitura deve terminar como decisão justificada, e não como impressão. Por último, redija um parágrafo sobre
 
-os sinais da prática impressionista e os da prática séria, declarando o sistema que você adotará. O parágrafo deve concluir com a pergunta de exame externo aplicada ao seu último caso. Dessa forma, Atividade e leitura — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+os sinais da prática impressionista e os da prática séria, declarando o sistema que você adotará. O parágrafo deve concluir com a pergunta de exame externo aplicada ao seu último caso. Dessa forma, Atividade e leitura — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de avaliação de resultados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de avaliação de resultados, sustenta uma pratica mais consistente.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de avaliação de resultados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de avaliação de resultados, sustenta uma prática mais consistente.
 
-porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em avaliação de resultados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de
+porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em avaliação de resultados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
-avaliação de resultados tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em avaliação de resultados que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
+avaliação de resultados também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em avaliação de resultados que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`
 ];

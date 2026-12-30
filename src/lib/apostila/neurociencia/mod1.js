@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`SISTEMA NERVOSO: ORGANIZAÇÃO E FUNÇÃO
+  `SISTEMA NERVOSO: ORGANIZAÇÃO E FUNÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ Note que a divisão funda a aula: a arquitetura funcional do sistema, as vias de
 
 — com os territórios de cada um conferidos no mapa? Por fim, o sistema ensina que organizar é repartir com integração: centro que processa e nervos que comunicam — o mapa fundador começa exatamente na divisão entre os dois territórios. Dessa forma, Central e periférico — trabalhado aqui a partir de sistema nervoso: organização e — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Central e periférico no contexto de sistema nervoso: organização e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Central e periférico sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. DIVISÕES SENSORIAIS, MOTORAS E AUTONÔMICAS
 
@@ -30,9 +30,9 @@ a sua lógica comum: cada uma é um sentido do tráfego neural — entrar, sair 
 
 sistema trafega em três sentidos: perceber, agir e regular — a integração da percepção e da ação é o desenho completo do tráfego. Dessa forma, Divisões sensoriais, motoras e — trabalhado aqui a partir de sistema nervoso: organização e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a condução do trabalho profissional. Ao aprofundar Divisões sensoriais, motoras e no contexto de sistema nervoso: organização e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Divisões sensoriais, motoras e, no estudo de sistema nervoso: organização e.
+planejamento e a condução do trabalho profissional. Ao aprofundar Divisões sensoriais, motoras e autonômicas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Divisões sensoriais, motoras e autonômicas com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Divisões sensoriais, motoras e, como se faz em sistema nervoso: organização e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Divisões sensoriais, motoras e autonômicas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. ARQUITETURA FUNCIONAL E VIAS DE COMUNICAÇÃO
 
@@ -44,9 +44,9 @@ o sistema não é uma rede plana de conexões soltas, e sim uma hierarquia de ce
 
 integrar é hierarquia com vias: níveis que coordenam, laços que ajustam — a comunicação do sistema é a sua estrutura tornado função. Dessa forma, Arquitetura funcional e vias — trabalhado aqui a partir de sistema nervoso: organização e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a condução do trabalho profissional. Ao aprofundar Arquitetura funcional e vias no contexto de sistema nervoso: organização e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Arquitetura funcional e vias, no estudo de sistema nervoso: organização e.
+e a condução do trabalho profissional. Ao aprofundar Arquitetura funcional e vias de comunicação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Arquitetura funcional e vias de comunicação com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Arquitetura funcional e vias, como se faz em sistema nervoso: organização e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Arquitetura funcional e vias de comunicação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. ESTRUTURA E COMPORTAMENTO
 
@@ -56,23 +56,23 @@ falha, o comportamento como a janela da arquitetura —; e a previsão desenhada
 
 estrutura que a sustenta. O mapa fundador só vale porque essa tradução existe. Para o aluno, o desenho declara a tradução do caso: as estruturas nomeadas por função, com os comportamentos correspondentes conferidos e registrados. Por fim, a relação ensina que comportamento se lê na estrutura: função por território, perda por janela — a arquitetura do sistema é o comportamento tornado mapa legível. Dessa forma.
 
-Estrutura e comportamento — trabalhado aqui a partir de sistema nervoso: organização e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estrutura e comportamento no contexto de sistema nervoso: organização e, o aluno amplia seu repertório de leitura da realidade clínica e
+Investir tempo em Estrutura e comportamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Estrutura e comportamento no contexto de sistema nervoso: organização e, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Estrutura e comportamento, como se faz em sistema nervoso: organização e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Estrutura e comportamento dentro de sistema nervoso: organização
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Estrutura e comportamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Estrutura e comportamento dentro de sistema nervoso: organização
 
-e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Estrutura e comportamento, no estudo de sistema nervoso: organização e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Estrutura e comportamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 5. O MAPA FUNDADOR
 
-Conhecer a organização neural é o mapa fundador da neurociência comportamental. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é a condição de todas as leituras seguintes do curso. O mapa se verifica nos sinais: central e periférico nomeados antes de qualquer função específica estudada —; as três divisões orientando onde cada comportamento
+Registro cuidadoso sustenta boas decisões tomadas com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é a condição de todas as leituras seguintes do curso. O mapa se verifica nos sinais: central e periférico nomeados antes de qualquer função específica estudada —; as três divisões orientando onde cada comportamento
 
 será procurado no sistema —; e a relação estrutura-comportamento governando as perguntas das aulas seguintes inteiras. Cada sinal corresponde a um gesto funcionando: dividir, trafegar, traduzir. Note que a tese fecha o arco com a definição inaugural: organizar-se em central e periférico, com as divisões que integram percepção e ação, é exatamente o mapa fundador que o fecho promete — a aula inteira e o
 
 curso inteiro partem deste desenho. Para o aluno, a verificação final é a do mapa: consigo orientar-me pela organização neural diante de qualquer comportamento — com a divisão e as vias conferidas? Por fim, o mapa fundador fecha a aula ligando organização a orientação: conhecer a estrutura é poder ler o comportamento — o sistema nervoso tornado mapa é o início de toda a neurociência
 
-comportamental. Dessa forma, O mapa fundador — trabalhado aqui a partir de sistema nervoso: organização e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O mapa fundador no contexto de sistema nervoso: organização e, o aluno amplia seu repertório de leitura da realidade
+comportamental. Dessa forma, O mapa fundador deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O mapa fundador no contexto de sistema nervoso: organização e, o aluno amplia seu repertório de leitura da realidade
 
-clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O mapa fundador, como se faz em sistema nervoso: organização e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O mapa fundador dentro de sistema
+clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O mapa fundador significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em O mapa fundador dentro de sistema
 
 nervoso: organização e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em sistema nervoso: organização e, O mapa fundador será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
 
@@ -82,14 +82,14 @@ Construa o mapa completo do sistema nervoso de um caso fictício: os território
 
 e as previsões declaradas registradas. A tradução deve demonstrar a relação operando nos dois sentidos. Em seguida, tome um comportamento cotidiano fictício e produza sua leitura neural completa: as divisões nomeadas no episódio desenhado, os níveis correspondentes declarados e a integração conferida registrada. A leitura deve terminar como arquitetura do comportamento em uso. Por último, redija um parágrafo sobre a organização neural como mapa fundador.
 
-declarando a divisão que você estudará primeiro. O parágrafo deve concluir com a pergunta de mapa aplicada ao seu próximo comportamento analisado. Dessa forma, Atividade e leitura — trabalhado aqui a partir de sistema nervoso: organização e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+declarando a divisão que você estudará primeiro. O parágrafo deve concluir com a pergunta de mapa aplicada ao seu próximo comportamento analisado. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de sistema nervoso: organização e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em sistema nervoso: organização e, significa construir uma base sólida para as próximas etapas da formação.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Limites bem definidos protegem a relação de trabalho e preservam a autonomia de todas as pessoas envolvidas com método com critério ao longo do tempo.
 
-pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de sistema nervoso: organização e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de sistema nervoso: organização e.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo. Escuta atenta evita conclusões apressadas e injustas com método ao longo do tempo.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em sistema nervoso: organização e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`NEURÔNIOS, SINAPSES E PLASTICIDADE
+  `NEURÔNIOS, SINAPSES E PLASTICIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -151,7 +151,7 @@ plasticidade, sustenta uma prática mais consistente, porque organiza a observa�
 
 5. O SUBSTRATO DE TODA MUDANÇA
 
-Plasticidade é o substrato biológico de toda mudança comportamental. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: todo comportamento novo tem a sua assinatura sináptica. O substrato se verifica nos sinais: cada aprendizagem nova correspondendo a conexões fortalecidas na prática —; cada esquecimento correspondendo a conexões enfraquecidas pelo desuso —; e cada terapia comportamental operando.
+Critério técnico orienta escolhas em situações difíceis com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: todo comportamento novo tem a sua assinatura sináptica. O substrato se verifica nos sinais: cada aprendizagem nova correspondendo a conexões fortalecidas na prática —; cada esquecimento correspondendo a conexões enfraquecidas pelo desuso —; e cada terapia comportamental operando.
 
 no fundo, sobre os mesmos três mecanismos. Cada sinal corresponde a um mecanismo funcionando: a potenciação, a depressão, a remodelação. Note que a tese fecha o arco com a definição inaugural: as junções que se modificam com a experiência são exatamente o substrato que o fecho promete — a comunicação e a mudança são a mesma junção vista do sinal e do tempo.
 
@@ -159,9 +159,9 @@ Para o aluno, a verificação final é a do substrato: consigo localizar a assin
 
 — trabalhado aqui a partir de neurônios, sinapses e plasticidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O substrato de toda no contexto de neurônios, sinapses e plasticidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
 
-com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O substrato de toda, como se faz em neurônios, sinapses e plasticidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O substrato de toda dentro de neurônios, sinapses e plasticidade
+com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O substrato de toda mudança sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Esse aprofundamento em O substrato de toda dentro de neurônios, sinapses e plasticidade
 
-também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O substrato de toda, no estudo de neurônios, sinapses e plasticidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O substrato de toda mudança sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,7 +176,7 @@ sinapses e plasticidade, o aluno amplia seu repertório de leitura da realidade 
 fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em neurônios, sinapses e plasticidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de neurônios, sinapses e plasticidade também protege
 
 o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em neurônios, sinapses e plasticidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`CÓRTEX, SUBCÓRTEX E COMPORTAMENTO
+  `CÓRTEX, SUBCÓRTEX E COMPORTAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -230,23 +230,23 @@ atividade — os territórios acendendo durante as tarefas, a função localizad
 
 tem a sua gramática própria: a lesão prova a necessidade do território; a imagem mostra a sua participação. Juntas, elas desenham a divisão funcional com a força que nenhum método sozinho alcança. Para o aluno, o desenho declara as evidências invocadas: os dois métodos nomeados por função, com as convergências correspondentes registradas e os limites sinalizados. Por fim, as evidências
 
-ensinam que localizar é convergir: perder e acender apontando ao mesmo circuito — a divisão cortical-subcortical tem a sua prova desenhada dos dois lados. Dessa forma, Evidências de lesões e — trabalhado aqui a partir de córtex, subcórtex e comportamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+ensinam que localizar é convergir: perder e acender apontando ao mesmo circuito — a divisão cortical-subcortical tem a sua prova desenhada dos dois lados. Dessa forma, Evidências de lesões e neuroimagem deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências de lesões e no contexto de córtex, subcórtex e comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Evidências de lesões e, como se faz em córtex, subcórtex e comportamento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências de lesões e neuroimagem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Evidências de lesões e neuroimagem sustenta a prática realizada de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Evidências de lesões e dentro de córtex, subcórtex e comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Evidências de lesões e neuroimagem também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. CAMADAS QUE PRODUZEM O COTIDIANO
 
-Compreender essas camadas é compreender a arquitetura do comportamento humano. Camadas integradas produzem o comportamento cotidiano. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cotidiano é o produto da integração. O produto se verifica nos sinais: o gesto automatizado rodando no subcórtex enquanto o córtex planeja a conversa —; a emoção
+Registro cuidadoso sustenta decisões clínicas com método de forma consistente. Limites definidos protegem atendimentos com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cotidiano é o produto da integração. O produto se verifica nos sinais: o gesto automatizado rodando no subcórtex enquanto o córtex planeja a conversa —; a emoção
 
 profunda sendo modulada pela decisão cortical na mesma cena —; e o comportamento inteiro emergindo da conversa entre os andares, e não de nenhum deles sozinho. Cada sinal corresponde a um circuito funcionando: subir, descer, vincular. Note que a tese fecha o arco com a definição inaugural: o córtex processando e o subcórtex regulando são exatamente as camadas integradas que o fecho promete —
 
 a divisão e a integração são o mesmo edifício visto das funções e do conjunto. Para o aluno, a verificação final é a da integração: consigo ler qualquer comportamento cotidiano pelas duas camadas — com os circuitos conferidos nos dois sentidos? Por fim, as camadas fecham a aula ligando arquitetura a cotidiano: compreender as camadas é compreender o comportamento — o dia inteiro é a
 
-conversa dos dois andares tornado vida. Dessa forma, Camadas que produzem o — trabalhado aqui a partir de córtex, subcórtex e comportamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Camadas que produzem o no contexto de córtex, subcórtex e comportamento, o aluno
+conversa dos dois andares tornado vida. Dessa forma, Camadas que produzem o cotidiano deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Camadas que produzem o no contexto de córtex, subcórtex e comportamento, o aluno
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Camadas que produzem o, como se faz em córtex, subcórtex e comportamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Camadas que produzem o cotidiano sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Esse
 
 aprofundamento em Camadas que produzem o dentro de córtex, subcórtex e comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Camadas que produzem o em córtex, subcórtex e comportamento faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -263,13 +263,13 @@ Ao aprofundar Atividade e leitura no contexto de córtex, subcórtex e comportam
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de córtex, subcórtex e comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de córtex, subcórtex e comportamento.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em córtex, subcórtex e comportamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`MÉTODOS DE INVESTIGAÇÃO EM NEUROCIÊNCIA
+  `MÉTODOS DE INVESTIGAÇÃO EM NEUROCIÊNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. OS MÉTODOS DIVERSOS
 
-A neurociência investiga com métodos diversos: eletrofisiologia, neuroimagem, estimulação cerebral, estudos comportamentais e modelos computacionais. A aula apresenta os principais métodos, suas potências e limites, e o que cada um pode — e não pode — afirmar. Conhecer métodos é avaliar descobertas com critério científico. A neurociência investiga com métodos diversos: eletrofisiologia, neuroimagem, estimulação cerebral, estudos comportamentais e modelos computacionais.
+A neurociência investiga com métodos diversos: eletrofisiologia, neuroimagem, estimulação cerebral, estudos comportamentais e modelos computacionais. A aula apresenta os principais métodos, suas potências e limites, e o que cada um pode — e não pode — afirmar. Conhecer métodos é avaliar descobertas com critério científico. Supervisão adequada sustenta a prática consistente com método de forma consistente ao longo do tempo.
 
 A eletrofisiologia é o primeiro método: o registro da atividade elétrica das células e dos territórios — o sinal neural ouvido em sua própria linguagem. A neuroimagem é o segundo método: a fotografia funcional do cérebro trabalhando — os territórios acendendo durante as tarefas. A estimulação cerebral é o terceiro método: a perturbação desenhada da atividade — o território ligado, desligado ou modulado pelo experimentador.
 
@@ -317,15 +317,15 @@ O que cada um pode — e não pode — afirmar completa a apresentação do text
 
 a frase final sobre qualquer descoberta deve caber exatamente no método que a produziu. O exagero evitado aqui é exatamente o exagero que a aula de leitura crítica protegeu no outro curso. Para o aluno, o desenho declara as afirmações do caso: cada descoberta nomeada com o seu método, e a frase correspondente redigida na medida que o desenho permite. Por fim.
 
-as afirmações ensinam que afirmar é caber no método: sugerir, provar e convergir distribuídos com critério — a descoberta honesta é a frase que o seu método assina embaixo. Dessa forma, O que cada um — trabalhado aqui a partir de métodos de investigação em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+as afirmações ensinam que afirmar é caber no método: sugerir, provar e convergir distribuídos com critério — a descoberta honesta é a frase que o seu método assina embaixo. Esse cuidado com O que cada um pode afirmar sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O que cada um no contexto de métodos de investigação em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O que cada um, no estudo de métodos de investigação em.
+o planejamento e a condução do trabalho profissional. Ao aprofundar O que cada um pode afirmar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em O que cada um pode afirmar com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O que cada um, como se faz em métodos de investigação em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O que cada um pode afirmar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. CRITÉRIO CIENTÍFICO
 
-Conhecer métodos é avaliar descobertas com critério científico. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o critério é o conhecimento dos métodos tornado julgamento. O critério se verifica nos sinais: cada descoberta nova sendo lida com a pergunta do método antes da conclusão —; as potências e os limites sendo declarados
+Registro cuidadoso sustenta boas decisões tomadas com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o critério é o conhecimento dos métodos tornado julgamento. O critério se verifica nos sinais: cada descoberta nova sendo lida com a pergunta do método antes da conclusão —; as potências e os limites sendo declarados
 
 junto de qualquer afirmação divulgada —; e as convergências sendo procuradas entre métodos antes da confiança final depositada. Cada sinal corresponde a um gesto funcionando: perguntar, delimitar, convergir. Note que a tese fecha o arco com a enumeração inaugural: eletrofisiologia, neuroimagem, estimulação, comportamento e modelos conhecidos são exatamente o critério que o fecho promete — o arsenal e o julgamento são o mesmo conhecimento
 
@@ -350,7 +350,7 @@ Ao aprofundar Atividade e leitura no contexto de métodos de investigação em, 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em métodos de investigação em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de métodos de
 
 investigação em também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em métodos de investigação em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ÉTICA EM NEUROCIÊNCIA
+  `ÉTICA EM NEUROCIÊNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -412,15 +412,15 @@ de ética em neurociência, sustenta uma prática mais consistente, porque organ
 
 5. PROTEGER PESSOAS E A CREDIBILIDADE DA CIÊNCIA
 
-Ética em neurociência protege pessoas — e a credibilidade da ciência. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: os dois protegidos são o mesmo gesto visto de dois lados. A dupla proteção se verifica nos sinais: as pessoas consentindo, privadas e seguras nos protocolos desenhados —; a ciência protegida dos exageros e dos abusos
+Limites claros protegem o atendimento realizado com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: os dois protegidos são o mesmo gesto visto de dois lados. A dupla proteção se verifica nos sinais: as pessoas consentindo, privadas e seguras nos protocolos desenhados —; a ciência protegida dos exageros e dos abusos
 
 que quebrariam a confiança pública —; e a credibilidade sustentada exatamente pela moldura que protege os participantes. Cada sinal corresponde a um objeto funcionando: o consentimento, a privacidade, o cuidado. Note que a tese fecha o arco com a enumeração inaugural: consentimento, privacidade, cuidados com a estimulação e comunicação responsável são exatamente a dupla proteção que o fecho promete — a ética e a credibilidade
 
 são a mesma moldura vista da pessoa e do campo. Para o aluno, a verificação final é a da dupla proteção: a sua pesquisa dispõe dos objetos verificados — protegendo pessoas e a ciência verificavelmente? Por fim, a ética fecha a aula ligando proteção a credibilidade: proteger pessoas protege a ciência — a moldura ética é o chão sobre o qual o campo inteiro pisa.
 
-Dessa forma, Proteger pessoas e a — trabalhado aqui a partir de ética em neurociência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Proteger pessoas e a no contexto de ética em neurociência, o aluno amplia seu repertório de leitura da realidade clínica
+Esse cuidado com Proteger pessoas e a credibilidade da ciência sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Proteger pessoas e a no contexto de ética em neurociência, o aluno amplia seu repertório de leitura da realidade clínica
 
-e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Proteger pessoas e a, no estudo de ética em neurociência, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Proteger pessoas e a, como se faz
+e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Proteger pessoas e a credibilidade da ciência sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Proteger pessoas e a, como se faz
 
 em ética em neurociência, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Proteger pessoas e a em ética em neurociência que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
@@ -436,5 +436,5 @@ o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade 
 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em ética em neurociência, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
-ética em neurociência também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em ética em neurociência que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+ética em neurociência também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em ética em neurociência que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

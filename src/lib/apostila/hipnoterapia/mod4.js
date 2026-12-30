@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`MANEJO DE DOR E DESCONFORTO
+  `MANEJO DE DOR E DESCONFORTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -16,9 +16,9 @@ com magnitudes dependentes da sugestionabilidade — a evidência de que o efeit
 
 Note que robustez não é universalidade: os efeitos variam com a sugestionabilidade, com o tipo de dor e com o protocolo. A comunicação proporcional ao paciente declara exatamente esse perfil: efeito médio substancial em grupos responsivos, variabilidade individual ampla, monitoramento caso a caso. Para o aluno, a evidência robusta autoriza a indicação onde o mecanismo é o território correto —
 
-e exige a avaliação da sugestionabilidade como parte da indicação. Por fim, as evidências robustas ensinam que a analgesia hipnótica é a aplicação mais sustentada do método: um instrumento com suporte, limites conhecidos e usos clínicos declarados. Dessa forma, Evidências robustas no manejo — trabalhado aqui a partir de manejo de dor e — deixa de ser apenas um conteudo
+e exige a avaliação da sugestionabilidade como parte da indicação. Por fim, as evidências robustas ensinam que a analgesia hipnótica é a aplicação mais sustentada do método: um instrumento com suporte, limites conhecidos e usos clínicos declarados. Dessa forma, Evidências robustas no manejo — trabalhado aqui a partir de manejo de dor e — deixa de ser apenas um conteúdo
 
-da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Evidências robustas no manejo no contexto de manejo de dor e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências robustas no manejo da dor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. DISSOCIAÇÃO, TRANSFORMAÇÃO SENSORIAL E ANESTESIA SIMBÓLICA
 
@@ -28,11 +28,11 @@ da observação sem imersão. A transformação sensorial é a mudança da quali
 
 o canal da pessoa e o tipo de dor: o visual dissocia por distância imaginada; o cinestésico, por transformação sentida; o verbal, por enquadramento simbólico. A seleção obedece à avaliação do repertório interior — exatamente a calibragem dos módulos técnicos. Para o aluno, a declaração de seleção precede a indução: técnica, mecanismo pretendido, canal da pessoa e evidência de verificação — registrados no plano. Por
 
-fim, as três técnicas ensinam que modular a dor é modular a experiência da dor: sensação, atenção e significado são os três alvos — e a hipnose os alcança por vias imaginativas distintas. Dessa forma, Dissociação, transformação sensorial e — trabalhado aqui a partir de manejo de dor e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+fim, as três técnicas ensinam que modular a dor é modular a experiência da dor: sensação, atenção e significado são os três alvos — e a hipnose os alcança por vias imaginativas distintas. Dessa forma, Dissociação, transformação sensorial e — trabalhado aqui a partir de manejo de dor e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Dissociação, transformação sensorial e no contexto de manejo de dor e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Dissociação, transformação sensorial e, no estudo de manejo de dor
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Dissociação, transformação sensorial e anestesia simbólica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Dissociação, transformação sensorial e, no estudo de manejo de dor
 
-e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Dissociação, transformação sensorial e, como se faz em manejo de dor e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Dissociação, transformação sensorial e anestesia simbólica significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. USOS COMPLEMENTARES AO CUIDADO MÉDICO
 
@@ -42,11 +42,11 @@ O registro de enfrentamento: a construção de recursos de regulação para a vi
 
 antes de ser um alvo de modulação — e a ordem das operações é diagnóstica, terapêutica, e só então modulatória. Para o aluno, a pergunta de indicação é sempre a da sequência: esta dor foi avaliada, tem diagnóstico e plano médico — e a modulação hipnótica entra como componente declarado de um cuidado maior? Por fim, os usos complementares ensinam
 
-que a hipnose na dor é um instrumento dentro de um cuidado: a sua legitimidade depende exatamente dessa posição subordinada e articulada. Dessa forma, Usos complementares ao cuidado — trabalhado aqui a partir de manejo de dor e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento
+que a hipnose na dor é um instrumento dentro de um cuidado: a sua legitimidade depende exatamente dessa posição subordinada e articulada. Dessa forma, Usos complementares ao cuidado — trabalhado aqui a partir de manejo de dor e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a conducao do trabalho profissional. Ao aprofundar Usos complementares ao cuidado no contexto de manejo de dor e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Usos complementares ao cuidado, no estudo de manejo de dor e.
+e a condução do trabalho profissional. Ao aprofundar Usos complementares ao cuidado médico, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Usos complementares ao cuidado médico com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Usos complementares ao cuidado, como se faz em manejo de dor e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Usos complementares ao cuidado médico sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. DOR AGUDA E DOR CRÔNICA: DIFERENÇAS DE ABORDAGEM
 
@@ -56,15 +56,15 @@ e medem o efeito na escala do procedimento. A dor crônica é uma condição de 
 
 produz os dois erros clássicos: prometer à dor crônica o alívio de evento — a sessão espetacular que desmonta sob a vida real — e tratar a dor aguda com a lentidão do manejo longitudinal, perdendo a janela do procedimento. Para o aluno, a formulação do caso declara o território antes da técnica: agudo ou crônico, evento ou condição — e o plano inteiro se
 
-organiza a partir dessa declaração. Por fim, a distinção agudo-crônica ensina que a mesma palavra "dor" nomeia dois trabalhos diferentes: o manejo hipnótico é um instrumento — e instrumentos se escolhem pelo território. Dessa forma, Dor aguda e dor — trabalhado aqui a partir de manejo de dor e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+organiza a partir dessa declaração. Por fim, a distinção agudo-crônica ensina que a mesma palavra "dor" nomeia dois trabalhos diferentes: o manejo hipnótico é um instrumento — e instrumentos se escolhem pelo território. Dessa forma, Dor aguda e dor — trabalhado aqui a partir de manejo de dor e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Dor aguda e dor no contexto de manejo de dor e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Dor aguda e dor, como se faz em manejo de
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Dor aguda e dor crônica: diferenças de abordagem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Investir tempo em Dor aguda e dor, como se faz em manejo de
 
-dor e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Dor aguda e dor dentro de manejo de dor e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+dor e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Dor aguda e dor crônica: diferenças de abordagem também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 5. AVALIAÇÃO CLÍNICA COMO CONDIÇÃO PRIMEIRA
 
-Dor sempre pede avaliação clínica — a hipnose complementa, nunca substitui diagnóstico e tratamento. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como a regra de ouro da aplicação: a modulação da experiência dolorosa só é legítima depois — e dentro — do cuidado diagnóstico e terapêutico correspondente. A regra protege o paciente nos dois sentidos: protege-o
+A responsabilidade ética orienta cada decisão, do planejamento inicial ao encerramento cuidadoso do acompanhamento. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como a regra de ouro da aplicação: a modulação da experiência dolorosa só é legítima depois — e dentro — do cuidado diagnóstico e terapêutico correspondente. A regra protege o paciente nos dois sentidos: protege-o
 
 da negligência — a dor nova ou modificada que a analgesia hipnótica mascararia sem avaliação — e protege-o da promessa vazia — o alívio imaginado vendido onde havia tratamento eficaz disponível. E protege o profissional: a prática dentro do escopo, articulada com a medicina e com a psicologia da saúde, é a única defensável técnica e eticamente. Note que a regra organiza o
 
@@ -72,9 +72,9 @@ fluxo do trabalho: a dor chega, a avaliação médica precede e acompanha, a ind
 
 — quatro condições antes da primeira sugestão analgésica. Por fim, a avaliação clínica fecha a aula com a hierarquia definitiva da aplicação: a hipnose modula a experiência da dor depois que a medicina cuidou da dor — e essa ordem é a sua legitimidade inteira. Dessa forma, Avaliação clínica como condição — trabalhado aqui a partir de manejo de dor e — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Avaliação clínica como condição no contexto de manejo de dor e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliação clínica como condição primeira, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse
 
-cuidado com Avaliação clínica como condição, no estudo de manejo de dor e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Avaliação clínica como condição em manejo de dor e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+cuidado com Avaliação clínica como condição, no estudo de manejo de dor e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Avaliação clínica como condição em manejo de dor e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Compare as evidências da analgesia hipnótica em três territórios — laborat
 
 mecanismo e pelo repertório interior. As justificativas devem declarar a evidência de verificação. Em seguida, desenhe o manejo hipnótico completo de um caso fictício de dor crônica dentro do cuidado médico: avaliação, articulação, técnica, treino longitudinal e monitoramento. O desenho deve deixar explícita a posição complementar da hipnose em cada etapa. Por último, redija um parágrafo sobre a ordem avaliação-modulação aplicado a uma dor hipotética
 
-nova e não avaliada, declarando o gesto de encaminhamento que você faria. O parágrafo deve concluir com a pergunta sequencial de indicação. Dessa forma, Atividade e leitura — trabalhado aqui a partir de manejo de dor e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+nova e não avaliada, declarando o gesto de encaminhamento que você faria. O parágrafo deve concluir com a pergunta sequencial de indicação. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de manejo de dor e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de manejo de dor e, sustenta uma pratica mais consistente, porque organiza a observacao.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas com método.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em manejo de dor e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de manejo de
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de manejo de
 
-dor e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em manejo de dor e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ANSIEDADE, ESTRESSE E RELAXAMENTO
+dor e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em manejo de dor e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ANSIEDADE, ESTRESSE E RELAXAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ vias correspondem às três estações do processamento ansioso — corpo, cogni
 
 predominantemente cognitiva ou predominantemente reativa pede desenhos distintos das mesmas três vias. Por fim, as três vias ensinam que a hipnose na ansiedade é um instrumento multi-sistêmico: corpo, interpretação e automaticidade são trabalhados em conjunto, sob a avaliação completa do quadro. Dessa forma, Três vias de atuação — trabalhado aqui a partir de ansiedade, estresse e relaxamento — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Três vias de atuação no contexto de ansiedade, estresse e relaxamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Três vias de atuação na ansiedade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. PROTOCOLOS PARA ANSIEDADE ANTECIPATÓRIA
 
@@ -117,9 +117,9 @@ o ensaio graduado da cena temida dentro do transe, com o enfrentamento imaginado
 
 as âncoras instaladas e a verificação na situação real. Por fim, a ansiedade antecipatória ensina que ensaiar o futuro com recursos muda o presente: a hipnose transforma a profecia catastrófica em ensaio de enfrentamento — e o corpo aprende a travessia antes dela acontecer. Dessa forma, Protocolos para ansiedade antecipatória — trabalhado aqui a partir de ansiedade, estresse e relaxamento — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Protocolos para ansiedade antecipatória no contexto de ansiedade, estresse e relaxamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Protocolos para ansiedade antecipatória no contexto de ansiedade, estresse e relaxamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse
 
-cuidado com Protocolos para ansiedade antecipatória, no estudo de ansiedade, estresse e relaxamento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Protocolos para ansiedade antecipatória em ansiedade, estresse e relaxamento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+cuidado com Protocolos para ansiedade antecipatória, no estudo de ansiedade, estresse e relaxamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Protocolos para ansiedade antecipatória em ansiedade, estresse e relaxamento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. ESTRESSE OCUPACIONAL E TENSÃO COTIDIANA
 
@@ -129,11 +129,11 @@ legitimidade é a mesma dos módulos anteriores: onde o estresse é estruturalme
 
 comum: as âncoras de desligamento, os rituais de transição entre trabalho e descanso, o sono protegido. É a versão preventiva e quotidiana do mesmo instrumento — com os efeitos medidos em qualidade de vida, como o texto-base anuncia. Note que os dois territórios compartilham a cláusula: regular a pessoa sem ignorar as condições. A formulação honesta mapeia os dois territórios antes de propor qualquer protocolo.
 
-Para o aluno, a pergunta de desenho é sempre a da fonte: quanto desta tensão é habitável por regulação treinada — e quanto pede mudança nas condições que a produzem? Dessa forma, Estresse ocupacional e tensão — trabalhado aqui a partir de ansiedade, estresse e relaxamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+Para o aluno, a pergunta de desenho é sempre a da fonte: quanto desta tensão é habitável por regulação treinada — e quanto pede mudança nas condições que a produzem? Dessa forma, Estresse ocupacional e tensão — trabalhado aqui a partir de ansiedade, estresse e relaxamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Estresse ocupacional e tensão no contexto de ansiedade, estresse e relaxamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Estresse ocupacional e tensão, no estudo de ansiedade, estresse e relaxamento.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estresse ocupacional e tensão cotidiana, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Estresse ocupacional e tensão cotidiana com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Estresse ocupacional e tensão, como se faz em ansiedade, estresse e relaxamento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Estresse ocupacional e tensão cotidiana sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. EVIDÊNCIAS SOBRE SINTOMAS E QUALIDADE DE VIDA
 
@@ -143,11 +143,11 @@ a qualidade metodológica. Os estudos sobre estresse ocupacional e qualidade de 
 
 e a síntese honesta declara essa diversidade em vez de vendê-la como um efeito único. O profissional comunica ao paciente o perfil proporcional: o que os estudos mostram, em quem, com que força — e o monitoramento do caso concreto. Para o aluno, a leitura das evidências segue a disciplina do módulo de leitura crítica: desenho, amostra, vieses — antes de qualquer promessa de efeito.
 
-Por fim, as evidências ensinam que a hipnose na ansiedade é um instrumento com suporte promissor e limites conhecidos: usá-la é aplicar um componente avaliado do cuidado, nunca a promessa de um desfecho. Dessa forma, Evidências sobre sintomas e — trabalhado aqui a partir de ansiedade, estresse e relaxamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+Por fim, as evidências ensinam que a hipnose na ansiedade é um instrumento com suporte promissor e limites conhecidos: usá-la é aplicar um componente avaliado do cuidado, nunca a promessa de um desfecho. Dessa forma, Evidências sobre sintomas e — trabalhado aqui a partir de ansiedade, estresse e relaxamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Evidências sobre sintomas e no contexto de ansiedade, estresse e relaxamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Evidências sobre sintomas e, como se faz em ansiedade, estresse
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências sobre sintomas e qualidade de vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Evidências sobre sintomas e, como se faz em ansiedade, estresse
 
-e relaxamento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Evidências sobre sintomas e dentro de ansiedade, estresse e relaxamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+e relaxamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Evidências sobre sintomas e qualidade de vida também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 5. ARTICULAÇÃO COM PROFISSIONAIS DE SAÚDE MENTAL
 
@@ -157,11 +157,11 @@ como trabalho paralelo articulado — dois profissionais com planos declarados e
 
 terapêutico — a ansiedade grave tratada como problema de relaxamento — e protege o hipnoterapeuta de exercer psicologia clínica sem formação para ela. O escopo profissional é uma fronteira de cuidado, e não uma limitação burocrática. Para o aluno, a verificação é a do mapa de articulação: quem conduz o quadro, quem compõe, como comunicam — declarado no plano antes da primeira sessão. Por fim.
 
-a articulação fecha a aula com a sua regra de escopo: a hipnose trabalha na ansiedade como instrumento dentro de cuidados maiores — e a sua legitimidade depende dessa posição declarada. Dessa forma, Articulação com profissionais de — trabalhado aqui a partir de ansiedade, estresse e relaxamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para
+a articulação fecha a aula com a sua regra de escopo: a hipnose trabalha na ansiedade como instrumento dentro de cuidados maiores — e a sua legitimidade depende dessa posição declarada. Dessa forma, Articulação com profissionais de — trabalhado aqui a partir de ansiedade, estresse e relaxamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Articulação com profissionais de no contexto de ansiedade, estresse e relaxamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Articulação com profissionais de, como se faz em ansiedade, estresse e relaxamento.
+a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Articulação com profissionais de saúde mental, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Articulação com profissionais de saúde mental com método ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Articulação com profissionais de dentro de ansiedade, estresse e relaxamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Articulação com profissionais de saúde mental também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -171,12 +171,12 @@ O protocolo deve declarar o que aconteceria se a ansiedade real divergisse do en
 
 redija um parágrafo sobre a articulação com profissionais de saúde mental num caso hipotético de transtorno de ansiedade, declarando a forma da articulação e a comunicação entre os profissionais. O parágrafo deve concluir com a pergunta de escopo que você fará diante de qualquer caso ansioso. Dessa forma, Atividade e leitura — trabalhado aqui a partir de ansiedade, estresse e
 
-relaxamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de ansiedade, estresse e relaxamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos
+relaxamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de ansiedade, estresse e relaxamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos
 
-e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em ansiedade, estresse e relaxamento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de ansiedade, estresse e relaxamento tambem protege
+e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em ansiedade, estresse e relaxamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ansiedade, estresse e relaxamento também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de ansiedade, estresse e relaxamento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`HÁBITOS, DESEMPENHO E APRENDIZAGEM
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de ansiedade, estresse e relaxamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `HÁBITOS, DESEMPENHO E APRENDIZAGEM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -192,7 +192,7 @@ já estudadas. Note que em todos os casos a hipnose é um componente dentro de u
 
 que resposta atual, que resposta nova ensaiada — e que prática na vida a consolidará? Por fim, os hábitos ensinam que a mudança comportamental tem um componente de ensaio interior: a hipnose organiza esse ensaio — a vida entrega a repetição que o consolida. Dessa forma, Mudança de hábitos: alimentar, — trabalhado aqui a partir de hábitos, desempenho e aprendizagem — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Mudança de hábitos: alimentar, no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Mudança de hábitos: alimentar, estudar, dormir, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. MECANISMOS: ENSAIO MENTAL, PÓS-HIPNOSE E AUTOEFICÁCIA
 
@@ -202,11 +202,11 @@ para a vida: a âncora instalada no transe que evoca a resposta nova diante do g
 
 um ciclo: o ensaio produz a primeira experiência de sucesso; a experiência alimenta a autoeficácia; a autoeficácia sustenta a repetição; a repetição instala o hábito — com a âncora pós-hipnótica facilitando cada volta do ciclo nos momentos de gatilho. Para o aluno, o plano declara os três mecanismos por componente: o que se ensaia, que âncora o transfere, e que evidência de autoeficácia será verificada
 
-na vida. Por fim, os três mecanismos ensinam que a mudança de hábito por hipnose é engenharia de ciclo: ensaio, transferência e convicção trabalhando juntos, dentro de um plano comportamental maior. Dessa forma, Mecanismos: ensaio mental, pós-hipnose — trabalhado aqui a partir de hábitos, desempenho e aprendizagem — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para
+na vida. Por fim, os três mecanismos ensinam que a mudança de hábito por hipnose é engenharia de ciclo: ensaio, transferência e convicção trabalhando juntos, dentro de um plano comportamental maior. Dessa forma, Mecanismos: ensaio mental, pós-hipnose — trabalhado aqui a partir de hábitos, desempenho e aprendizagem — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Mecanismos: ensaio mental, pós-hipnose no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Mecanismos: ensaio mental, pós-hipnose, como se faz em hábitos, desempenho e aprendizagem.
+a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Mecanismos: ensaio mental, pós-hipnose e autoeficácia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Mecanismos: ensaio mental, pós-hipnose e autoeficácia com método ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Mecanismos: ensaio mental, pós-hipnose dentro de hábitos, desempenho e aprendizagem tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Mecanismos: ensaio mental, pós-hipnose e autoeficácia também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 3. DESEMPENHO EM ESPORTES, ARTES E EXAMES
 
@@ -218,9 +218,9 @@ da ansiedade situacional e o ensaio da prova. Note que em todos os casos a cláu
 
 a indicação declara a articulação: o treino real conduzido pelo seu profissional próprio — treinador, professor, o próprio praticante — e a hipnose como componente de preparação mental dentro dele. Por fim, o desempenho ensina que o estado mental é treinável dentro do treino: a hipnose potencializa o que a prática constrói — e não constrói sozinha o que a prática não entregou.
 
-Dessa forma, Desempenho em esportes, artes — trabalhado aqui a partir de hábitos, desempenho e aprendizagem — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Desempenho em esportes, artes no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu
+Investir tempo em Desempenho em esportes, artes e exames significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Desempenho em esportes, artes no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Desempenho em esportes, artes, como se faz em hábitos, desempenho e aprendizagem, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Desempenho em esportes, artes e exames significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. APLICAÇÕES BASEADAS EM EVIDÊNCIAS
 
@@ -230,25 +230,25 @@ o componente hipnótico do plano maior. No desempenho, o ensaio mental acumula a
 
 o mapa honesto de um campo aplicado. O profissional comunica cada território com o seu tamanho de evidência — e monitora cada caso com as suas próprias evidências de efeito. Para o aluno, a regra é a da proporcionalidade territorial: a afirmação sobre hábitos, a afirmação sobre desempenho e a afirmação sobre aprendizagem têm forças distintas — e devem ser feitas em frases distintas. Por
 
-fim, as aplicações baseadas em evidências ensinam que a hipnose nos hábitos e no desempenho é um instrumento com suporte desigual por território: usá-lo é declarar o suporte de cada uso, caso a caso. Dessa forma, Aplicações baseadas em evidências — trabalhado aqui a partir de hábitos, desempenho e aprendizagem — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+fim, as aplicações baseadas em evidências ensinam que a hipnose nos hábitos e no desempenho é um instrumento com suporte desigual por território: usá-lo é declarar o suporte de cada uso, caso a caso. Dessa forma, Aplicações baseadas em evidências — trabalhado aqui a partir de hábitos, desempenho e aprendizagem — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Aplicações baseadas em evidências no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Aplicações baseadas em evidências, no estudo de hábitos, desempenho
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações baseadas em evidências no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aplicações baseadas em evidências, no estudo de hábitos, desempenho
 
-e aprendizagem, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Aplicações baseadas em evidências em hábitos, desempenho e aprendizagem que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+e aprendizagem, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Aplicações baseadas em evidências em hábitos, desempenho e aprendizagem que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 5. INSTRUMENTO, NÃO SUBSTITUTA
 
-Desempenho melhorado é resultado de treino — a hipnose é instrumento, não substituta. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como a regra de ouro das aplicações deste módulo: onde há treino real a fazer, a hipnose o potencializa; onde se promete que ela o substitua, há fraude. A fraude tem formas conhecidas que o aluno deve aprender
+Limites definidos protegem atendimentos com método de forma consistente ao longo do tempo. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como a regra de ouro das aplicações deste módulo: onde há treino real a fazer, a hipnose o potencializa; onde se promete que ela o substitua, há fraude. A fraude tem formas conhecidas que o aluno deve aprender
 
 a recusar: o programa que vende desempenho sem prática, o curso que promete aprendizagem sem estudo, a sessão que se apresenta como o próprio trabalho. Cada forma explora a expectativa que o módulo de fundamentos ensinou a respeitar — usando-a para vender o que a evidência não sustenta. Note que a cláusula protege também a técnica: a hipnose avaliada como substituta do treino fracassa sempre
 
 — e o fracasso é atribuído ao método, destruindo a sua reputação legítima nos territórios onde ela funciona. Defender a técnica é delimitar o seu lugar. Para o aluno, a verificação é a do plano: este desenho coloca o treino real no centro, com a hipnose como componente de preparação e ensaio — ou inverteu a hierarquia, vendendo o transe como o trabalho? Por fim.
 
-o instrumento e não substituta fecha a aula com a sua tese de proporcionalidade: a hipnose potencializa o que a vida constrói por repetição — e essa posição subordinada é exatamente a sua força. Dessa forma, Instrumento, não substituta — trabalhado aqui a partir de hábitos, desempenho e aprendizagem — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+o instrumento e não substituta fecha a aula com a sua tese de proporcionalidade: a hipnose potencializa o que a vida constrói por repetição — e essa posição subordinada é exatamente a sua força. Dessa forma, Instrumento, não substituta — trabalhado aqui a partir de hábitos, desempenho e aprendizagem — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Instrumento, não substituta no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Instrumento, não substituta, no estudo de hábitos, desempenho e aprendizagem.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Instrumento, não substituta no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Instrumento, não substituta, no estudo de hábitos, desempenho e aprendizagem.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Instrumento, não substituta, como se faz em hábitos, desempenho e aprendizagem, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Instrumento, não substituta, como se faz em hábitos, desempenho e aprendizagem, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,12 +258,12 @@ produza seu protocolo de preparação mental: o ensaio, as âncoras de estado e 
 
 A comparação deve terminar com o mapa de confiança do aluno. Por último, redija um parágrafo sobre a diferença entre potencializar um desempenho e prometê-lo, declarando a cláusula que você adotará nos seus planos. O parágrafo deve concluir com a pergunta de hierarquia aplicada a qualquer proposta de uso da hipnose. Dessa forma, Atividade e leitura — trabalhado aqui a partir de hábitos.
 
-desempenho e aprendizagem — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+desempenho e aprendizagem — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de hábitos, desempenho e aprendizagem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em hábitos, desempenho e aprendizagem, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de hábitos, desempenho e aprendizagem tambem protege
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em hábitos, desempenho e aprendizagem, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de hábitos, desempenho e aprendizagem também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de hábitos, desempenho e aprendizagem, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`PREPARAÇÃO PARA PROCEDIMENTOS E SITUAÇÕES DE PRESSÃO
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de hábitos, desempenho e aprendizagem, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `PREPARAÇÃO PARA PROCEDIMENTOS E SITUAÇÕES DE PRESSÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -277,9 +277,9 @@ procedimentos diagnósticos, cirurgias menores — com efeitos consistentes e ta
 
 Para o aluno, a pergunta inaugural é a do evento: que situação datada esta pessoa enfrentará, com que ansiedade e desconforto previsíveis — e que preparação focal o caso pede? Por fim, a preparação breve ensina que a hipnose tem um formato de evento: ensaiar, ancorar e acompanhar um momento delimitado — com evidências consistentes e escopo declarado. Dessa forma.
 
-Redução de ansiedade e — trabalhado aqui a partir de preparação para procedimentos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Redução de ansiedade e no contexto de preparação para procedimentos e, o aluno amplia seu repertorio
+Redução de ansiedade e desconforto com evidências deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Redução de ansiedade e no contexto de preparação para procedimentos e, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Redução de ansiedade e, no estudo de preparação para procedimentos e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Redução de ansiedade e desconforto com evidências sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. FORMATOS DE PREPARAÇÃO PRÉVIA
 
@@ -289,11 +289,11 @@ O segundo é o ensaio graduado: a travessia imaginada do evento completo — che
 
 dias de antecedência pedem o formato completo; internações urgentes pedem a versão mínima — regulação, uma âncora, um ensaio breve — declarada como tal. A proporcionalidade, uma vez mais, decide o desenho. Para o aluno, o plano de preparação declara: o evento, a linha do tempo disponível, os momentos de ensaio e as âncoras instaladas — com a verificação de cada um antes do evento.
 
-Por fim, os formatos de preparação ensinam que o evento temido se atravessa melhor ensaiado: a travessia imaginada com recursos é o treino que a situação real encontra pronto. Dessa forma, Formatos de preparação prévia — trabalhado aqui a partir de preparação para procedimentos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os formatos de preparação ensinam que o evento temido se atravessa melhor ensaiado: a travessia imaginada com recursos é o treino que a situação real encontra pronto. Esse cuidado com Formatos de preparação prévia sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Formatos de preparação prévia no contexto de preparação para procedimentos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Formatos de preparação prévia, como se faz em preparação para procedimentos e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Formatos de preparação prévia sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Formatos de preparação prévia com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Formatos de preparação prévia dentro de preparação para procedimentos e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formatos de preparação prévia também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 3. SUGESTÕES DE ENFRENTAMENTO
 
@@ -303,11 +303,11 @@ as respostas ensaiadas: a respiração ancorada, a cena de refúgio evocável, a
 
 positivas na direção do enfrentamento, adequadas ao repertório da pessoa. Sugestões genéricas de calma para procedimentos específicos são o desperdício clássico deste território. Para o aluno, cada sugestão do protocolo declara sua função temporal e seu mecanismo: regular, ensaiar, evocar ou recuperar — sem misturar as funções por imprecisão de linguagem. Por fim, as sugestões de enfrentamento ensinam que a
 
-preparação é um roteiro de respostas: cada momento do evento tem o seu ensaio — e o evento real encontra a pessoa com o roteiro interior pronto. Dessa forma, Sugestões de enfrentamento — trabalhado aqui a partir de preparação para procedimentos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+preparação é um roteiro de respostas: cada momento do evento tem o seu ensaio — e o evento real encontra a pessoa com o roteiro interior pronto. Esse cuidado com Sugestões de enfrentamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Sugestões de enfrentamento no contexto de preparação para procedimentos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Sugestões de enfrentamento, como se faz em preparação para procedimentos e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Sugestões de enfrentamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Sugestões de enfrentamento com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Sugestões de enfrentamento dentro de preparação para procedimentos e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Sugestões de enfrentamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 4. ACOMPANHAMENTO PÓS-PROCEDIMENTO
 
@@ -317,15 +317,15 @@ integração da travessia — o que funcionou, o que surpreendeu, o que as ânco
 
 psicoterapia do evento — é a consolidação breve de uma experiência delimitada, com o encaminhamento quando o material excede a preparação. A proporcionalidade fecha cada gesto, como em todo o curso. Para o aluno, a sessão pós-procedimento declara seu escopo no plano: verificar, integrar e projetar — com os sinais de que algo maior precisa de outro cuidado nomeados desde o início.
 
-Por fim, o acompanhamento pós-procedimento ensina que a preparação só se completa na revisão: a travessia real ensina o que o ensaio não podia — e a integração é onde esse ensino se instala. Dessa forma, Acompanhamento pós-procedimento — trabalhado aqui a partir de preparação para procedimentos e — deixa de ser apenas um conteudo da aula e se transforma em criterio
+Por fim, o acompanhamento pós-procedimento ensina que a preparação só se completa na revisão: a travessia real ensina o que o ensaio não podia — e a integração é onde esse ensino se instala. Dessa forma, Acompanhamento pós-procedimento — trabalhado aqui a partir de preparação para procedimentos e — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Acompanhamento pós-procedimento no contexto de preparação para procedimentos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Acompanhamento pós-procedimento, no estudo de preparação para procedimentos e.
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Acompanhamento pós-procedimento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Acompanhamento pós-procedimento sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Acompanhamento pós-procedimento, como se faz em preparação para procedimentos e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Acompanhamento pós-procedimento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 5. TRABALHAR EM EQUIPE COM OS SERVIÇOS DE SAÚDE
 
-Preparar bem é reduzir sofrimento — e profissionais preparados trabalham em equipe com os serviços de saúde. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como a moldura institucional de toda a aplicação: a preparação hipnótica acontece dentro de serviços, com equipes, protocolos e responsabilidades compartilhadas. O trabalho em equipe tem três condições: a articulação com o
+Decisões fundamentadas protegem a pessoa atendida e o profissional com método com critério ao longo do tempo. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como a moldura institucional de toda a aplicação: a preparação hipnótica acontece dentro de serviços, com equipes, protocolos e responsabilidades compartilhadas. O trabalho em equipe tem três condições: a articulação com o
 
 profissional responsável pelo procedimento — que conhece o evento, seus tempos e seus riscos —; a integração ao plano de cuidado da instituição — com a preparação declarada como componente, e não como intervenção paralela clandestina —; e a comunicação dos efeitos observados — a ansiedade reduzida, o desconforto modulado — relatados à equipe como dados do cuidado conjunto. Note que a equipe protege
 
@@ -333,9 +333,9 @@ nos dois sentidos: protege o paciente da intervenção isolada sem contexto clí
 
 como comunicam — antes, durante e depois do evento? Por fim, o trabalho em equipe fecha a aula com a sua moldura definitiva: a preparação hipnótica é um gesto dentro do cuidado institucional — e a sua legitimidade depende exatamente dessa integração. Dessa forma, Trabalhar em equipe com — trabalhado aqui a partir de preparação para procedimentos e — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Trabalhar em equipe com no contexto de preparação para procedimentos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Trabalhar em equipe com os serviços de saúde, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Investir
 
-tempo em Trabalhar em equipe com, como se faz em preparação para procedimentos e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Trabalhar em equipe com em preparação para procedimentos e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Trabalhar em equipe com, como se faz em preparação para procedimentos e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Trabalhar em equipe com em preparação para procedimentos e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,14 +343,14 @@ Desenhe um formato de preparação prévia completo para um procedimento fictíc
 
 cada uma declarado. As sugestões devem obedecer às regras de formulação: específicas, positivas, adequadas. Em seguida, desenhe o acompanhamento pós-procedimento de um caso fictício: verificação, integração da travessia e projeção para eventos futuros, com os sinais de excedência nomeados. O desenho deve respeitar a brevidade do formato. Por último, redija um parágrafo sobre a articulação com a equipe de um serviço hipotético, declarando as três
 
-condições do trabalho conjunto. O parágrafo deve concluir com a pergunta de articulação que você fará antes de aceitar qualquer preparação procedural. Dessa forma, Atividade e leitura — trabalhado aqui a partir de preparação para procedimentos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+condições do trabalho conjunto. O parágrafo deve concluir com a pergunta de articulação que você fará antes de aceitar qualquer preparação procedural. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de preparação para procedimentos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de preparação para procedimentos e, sustenta uma pratica mais consistente, porque organiza a observacao.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo com constância. Limites bem definidos protegem a relação de trabalho e preservam a autonomia de todas as pessoas envolvidas de forma consistente ao longo do tempo.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em preparação para procedimentos e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de preparação para
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de preparação para
 
-procedimentos e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em preparação para procedimentos e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`LIMITES DE APLICAÇÃO E ENCAMINHAMENTOS
+procedimentos e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em preparação para procedimentos e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `LIMITES DE APLICAÇÃO E ENCAMINHAMENTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -366,7 +366,7 @@ o conflito que pede mediação, a condição social que pede política — e a h
 
 a pergunta inaugural desta aula é a do mapa: quais são, declarados por escrito, os territórios onde a minha prática hipnótica não entra — e que destino cada um deles recebe? Por fim, reconhecer limites ensina que a fronteira é parte da técnica: o mapa dos "nãos" é tão constitutivo do profissional quanto o repertório dos "sins". Dessa forma, A prática responsável reconhece
 
-— trabalhado aqui a partir de limites de aplicação e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com A prática responsável reconhece em limites de aplicação e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+— trabalhado aqui a partir de limites de aplicação e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com A prática responsável reconhece em limites de aplicação e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. ESCOPOS DE APLICAÇÃO
 
@@ -376,11 +376,11 @@ desempenho e aprendizagem compreende o treino mental dentro dos limites do papel
 
 que os três escopos têm fronteiras porosas que a prática deve vigiar: o cliente de desempenho que revela um quadro ansioso clínico; o paciente de dor que traz um luto não elaborado. Cada porosidade é um momento de reavaliação de escopo — e, quando necessário, de encaminhamento. Para o aluno, a declaração de escopo precede a primeira sessão de cada caso: em que território esta
 
-aplicação se situa — e que articulações esse território exige? Por fim, os escopos de aplicação ensinam que a prática legítima tem três províncias com fronteiras vigiadas: dentro delas, o trabalho; nas fronteiras, a avaliação; fora delas, o encaminhamento. Dessa forma, Escopos de aplicação — trabalhado aqui a partir de limites de aplicação e — deixa de ser apenas um conteudo da aula e se
+aplicação se situa — e que articulações esse território exige? Por fim, os escopos de aplicação ensinam que a prática legítima tem três províncias com fronteiras vigiadas: dentro delas, o trabalho; nas fronteiras, a avaliação; fora delas, o encaminhamento. Dessa forma, Escopos de aplicação — trabalhado aqui a partir de limites de aplicação e — deixa de ser apenas um conteúdo da aula e se
 
-transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Escopos de aplicação no contexto de limites de aplicação e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Escopos de aplicação, no estudo de
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Escopos de aplicação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Escopos de aplicação, no estudo de
 
-limites de aplicação e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formacao em limites de aplicação e, Escopos de aplicação sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+limites de aplicação e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em limites de aplicação e, Escopos de aplicação será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. SINAIS DE ENCAMINHAMENTO
 
@@ -390,11 +390,11 @@ funcional; trauma com sintomas intrusivos que a sessão hipnótica não deve abr
 
 encaminhamento correspondente. Note que encaminhar bem é um gesto completo: reconhecer o sinal, nomear o destino, conversar com a pessoa, documentar com consentimento e articular a continuidade — o protocolo já estabelecido neste curso, reaplicado à hipnoterapia com os seus destinos específicos. Para o aluno, os sinais devem estar escritos no seu plano de prática antes do primeiro caso: a lista examinável é o que
 
-transforma o reconhecimento em conduta. Por fim, os sinais de encaminhamento ensinam que saber parar é uma habilidade técnica: o profissional que encaminha na hora certa protege o paciente — e a si mesmo — dos custos do excesso. Dessa forma, Sinais de encaminhamento — trabalhado aqui a partir de limites de aplicação e — deixa de ser apenas um conteudo da aula e se
+transforma o reconhecimento em conduta. Por fim, os sinais de encaminhamento ensinam que saber parar é uma habilidade técnica: o profissional que encaminha na hora certa protege o paciente — e a si mesmo — dos custos do excesso. Dessa forma, Sinais de encaminhamento — trabalhado aqui a partir de limites de aplicação e — deixa de ser apenas um conteúdo da aula e se
 
-transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sinais de encaminhamento no contexto de limites de aplicação e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Sinais de encaminhamento, como se faz
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Sinais de encaminhamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Sinais de encaminhamento, como se faz
 
-em limites de aplicação e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Ao longo da formacao em limites de aplicação e, Sinais de encaminhamento sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+em limites de aplicação e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em limites de aplicação e, Sinais de encaminhamento será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 4. FORMAS DE ARTICULAR CUIDADOS
 
@@ -404,15 +404,15 @@ conduz o território do seu escopo, com as fronteiras declaradas aos dois lados 
 
 clínicas, escolas —, onde o hipnoterapeuta é um componente entre muitos: a sua legitimidade depende exatamente de trabalhar como componente declarado, com os protocolos da instituição respeitados. Para o aluno, o mapa de articulação de cada caso declara: quem conduz, quem compõe, quem recebe, e como comunicam — antes da primeira intervenção. Por fim, as formas de articular ensinam que
 
-o limite bem cuidado não interrompe o cuidado: ele o reorganiza em rede — e a pessoa nunca é entregue a um vazio entre profissionais. Dessa forma, Formas de articular cuidados — trabalhado aqui a partir de limites de aplicação e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+o limite bem cuidado não interrompe o cuidado: ele o reorganiza em rede — e a pessoa nunca é entregue a um vazio entre profissionais. Esse cuidado com Formas de articular cuidados sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Formas de articular cuidados no contexto de limites de aplicação e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Formas de articular cuidados, como se faz em limites de aplicação e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Formas de articular cuidados sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Formas de articular cuidados com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Formas de articular cuidados dentro de limites de aplicação e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formas de articular cuidados também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 5. ALÉM DOS LIMITES: RISCO TÉCNICO E ÉTICO
 
-Reconhecer limites é competência — e ultrapassá-los sem consciência é risco técnico e ético. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como o balanço do módulo inteiro: a fronteira não é uma sugestão de prudência, é a linha que separa a prática legítima da exposição — do paciente e do profissional — ao dano. O risco
+Estudo contínuo qualifica a escuta profissional com método com critério ao longo do tempo. Essa é a cláusula de fechamento do texto-base, e este tópico a formula como o balanço do módulo inteiro: a fronteira não é uma sugestão de prudência, é a linha que separa a prática legítima da exposição — do paciente e do profissional — ao dano. O risco
 
 técnico é o dano direto: o quadro agravado pela intervenção fora do escopo, a memória produzida pela sugestão mal conduzida, a ansiedade aberta sem suporte. O risco ético é o dano à confiança: a promessa excedida, o papel usurpado, o consentimento contornado. Os dois riscos se alimentam: quem ultrapassa limites promove-se como capaz de tudo — e a promoção cobra, mais cedo ou mais tarde.
 
@@ -420,9 +420,9 @@ o seu preço nas pessoas que atende. Note que o ultrapassamento sem consciência
 
 verificação final é a do mapa pessoal: meus limites escritos, meus destinos de encaminhamento nomeados, minhas articulações desenhadas — existem como documentos da minha prática, ou apenas como intenções? Por fim, os limites da aplicação fecham a aula — e o módulo de aplicações — com a sua tese definitiva: a hipnose é um instrumento poderoso dentro das suas fronteiras, e a competência do profissional
 
-se mede exatamente pela fidelidade a elas. Dessa forma, Além dos limites: risco — trabalhado aqui a partir de limites de aplicação e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Além dos limites: risco no contexto de limites de aplicação e, o
+se mede exatamente pela fidelidade a elas. Dessa forma, Além dos limites: risco técnico e ético deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Além dos limites: risco no contexto de limites de aplicação e, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Além dos limites: risco, no estudo de limites de aplicação e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Além dos limites: risco técnico e ético sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Escreva a declaração de escopos da sua prática hipotética nos três territó
 
 Em seguida, tome um caso hipotético limítrofe — poroso entre territórios — e produza sua análise de escopo: em que território ele se situa, que articulação pede, e em que ponto viraria encaminhamento. A análise deve terminar com a conversa de transição escrita. Por último, redija um parágrafo sobre a diferença entre reconhecer um limite e desistir de um caso, declarando o cuidado com a
 
-continuidade que você sustentará. O parágrafo deve concluir com a pergunta de fronteira que você fará antes de aceitar qualquer caso novo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de limites de aplicação e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+continuidade que você sustentará. O parágrafo deve concluir com a pergunta de fronteira que você fará antes de aceitar qualquer caso novo. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de limites de aplicação e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de limites de aplicação e, sustenta uma pratica mais consistente, porque organiza a observacao.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo com critério. Limites bem definidos protegem a relação de trabalho e preservam a autonomia de todas as pessoas envolvidas de forma consistente ao longo do tempo.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em limites de aplicação e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de
 
-limites de aplicação e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. A compreensao de Atividade e leitura em limites de aplicação e nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
+limites de aplicação e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. A compreensão de Atividade e leitura em limites de aplicação e não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`
 ];

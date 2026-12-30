@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`PLANEJAMENTO DE OFICINAS E SESSÕES
+  `PLANEJAMENTO DE OFICINAS E SESSÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. OFICINAS PLANEJADAS FUNCIONAM
 
-Oficinas planejadas funcionam: objetivos claros, roteiros, materiais preparados, tempos definidos. A aula apresenta modelos de planejamento, flexibilidade durante a condução e revisões pós-oficina com participantes e equipe. Planejar é a engenharia de encontros que fluem — e encontros que fluem cuidam melhor das pessoas que neles participam. Oficinas planejadas funcionam: objetivos claros, roteiros, materiais preparados, tempos definidos. Essa é a
+Oficinas planejadas funcionam: objetivos claros, roteiros, materiais preparados, tempos definidos. A aula apresenta modelos de planejamento, flexibilidade durante a condução e revisões pós-oficina com participantes e equipe. Planejar é a engenharia de encontros que fluem — e encontros que fluem cuidam melhor das pessoas que neles participam. Escuta atenta evita conclusões apressadas e injustas de forma consistente. Essa é a
 
 formulação do texto-base desta aula, e seus quatro elementos formam a arquitetura de cada encontro: o que se quer, o caminho, o instrumento e o tempo. O objetivo claro é a meta da sessão nomeada em termos do desenho: que efeito, para que público, verificado como — a oficina sem objetivo declarado é uma reunião com histórias, e não um trabalho desenhado.
 
@@ -18,7 +18,7 @@ de cada fase contra a sustentação real do público — o desenho temporal que 
 
 oficina é a da arquitetura completa: objetivo, roteiro, materiais e tempos — declarados antes do encontro? Por fim, o planejamento ensina que a oficina é uma engenharia silenciosa: os quatro elementos decidem a qualidade do encontro — muito antes de ele começar. Dessa forma, Oficinas planejadas funcionam — trabalhado aqui a partir de planejamento de oficinas e — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Oficinas planejadas funcionam no contexto de planejamento de oficinas e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Oficinas planejadas funcionam sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. MODELOS DE PLANEJAMENTO
 
@@ -28,11 +28,11 @@ os marcos de revisão. O modelo de sessão única é o encontro desenhado para a
 
 modelo declara os seus cortes: o que o evento omite em relação à oficina continuada — e a compensação correspondente — é parte do desenho honesto. Modelos sem cortes declarados produzem encontros que fingem completude em metade do tempo. Para o aluno, a seleção do modelo é uma decisão de planejamento: formato do trabalho, tempo disponível, contexto — declarados antes da primeira escolha técnica. Por
 
-fim, os modelos ensinam que planejar é escolher o formato certo para o trabalho certo: a oficina para o processo, a sessão para o encontro, o evento para a comunidade — cada um com a sua arquitetura declarada. Dessa forma, Modelos de planejamento — trabalhado aqui a partir de planejamento de oficinas e — deixa de ser apenas um conteudo da aula e se transforma
+fim, os modelos ensinam que planejar é escolher o formato certo para o trabalho certo: a oficina para o processo, a sessão para o encontro, o evento para a comunidade — cada um com a sua arquitetura declarada. Dessa forma, Modelos de planejamento — trabalhado aqui a partir de planejamento de oficinas e — deixa de ser apenas um conteúdo da aula e se transforma
 
-em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Modelos de planejamento no contexto de planejamento de oficinas e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Modelos de planejamento dentro de planejamento de
+em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Modelos de planejamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse aprofundamento em Modelos de planejamento dentro de planejamento de
 
-oficinas e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Modelos de planejamento em planejamento de oficinas e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+oficinas e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Modelos de planejamento em planejamento de oficinas e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 3. FLEXIBILIDADE DURANTE A CONDUÇÃO
 
@@ -44,9 +44,9 @@ vivo — a história seguinte muda, o tempo das fases muda — com a justificati
 
 Para o aluno, a disciplina é a da improvisação informada: mudar a rota porque o material mandou — nunca por dispersão, pressa ou perda do fio do desenho. Por fim, a flexibilidade ensina que planejar bem é preparar-se para responder: a oficina planejada é a que pode mudar — porque sabe exatamente do que está mudando e por quê. Dessa forma.
 
-Flexibilidade durante a condução — trabalhado aqui a partir de planejamento de oficinas e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Flexibilidade durante a condução no contexto de planejamento de oficinas e, o aluno amplia seu repertorio
+Investir tempo em Flexibilidade durante a condução significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Flexibilidade durante a condução no contexto de planejamento de oficinas e, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Flexibilidade durante a condução, como se faz em planejamento de oficinas e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Flexibilidade durante a condução significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 4. REVISÕES PÓS-OFICINA
 
@@ -56,25 +56,25 @@ A conversa com os participantes: o que valeu, o que faltou, o que se repetiria �
 
 o que será encerrado — com as evidências que sustentam cada uma. A oficina que não se revisa repete os seus erros com a fidelidade de um ritual. Para o aluno, o protocolo de revisão declara: os dados lidos, as duas conversas e as decisões registradas — antes da sessão seguinte ser desenhada. Por fim, as revisões ensinam que o planejamento é um ciclo: desenhar.
 
-conduzir, revisar — o encontro seguinte herda o anterior pelas decisões documentadas. Dessa forma, Revisões pós-oficina — trabalhado aqui a partir de planejamento de oficinas e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Revisões pós-oficina no contexto de planejamento de oficinas e.
+conduzir, revisar — o encontro seguinte herda o anterior pelas decisões documentadas. Dessa forma, Revisões pós-oficina deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Revisões pós-oficina com método ao longo do tempo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Revisões pós-oficina, no estudo de planejamento de oficinas e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Dessa forma, Revisões pós-oficina deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
-Investir tempo em Revisões pós-oficina, como se faz em planejamento de oficinas e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Revisões pós-oficina em planejamento de oficinas e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Revisões pós-oficina significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse cuidado constante com Revisões pós-oficina em planejamento de oficinas e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. ENCONTROS QUE FLUEM CUIDAM MELHOR
 
-Planejar é a engenharia de encontros que fluem — e encontros que fluem cuidam melhor das pessoas que neles participam. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o fluxo do encontro é o produto do desenho, e o cuidado é o produto do fluxo. O fluxo se verifica nos
+Com método, estudo contínuo mantém o repertório profissional vivo e atualizado com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o fluxo do encontro é o produto do desenho, e o cuidado é o produto do fluxo. O fluxo se verifica nos
 
 sinais: o grupo que sustenta a atenção sem esforço visível —; a palavra que circula sem o facilitador puxando —; o encerramento que chega no tempo certo, com o efeito instalado. Cada sinal corresponde a um elemento do desenho funcionando: o objetivo claro orienta, o roteiro conduz, os materiais sustentam, os tempos protegem. Note que a tese fecha o arco
 
 com a mediação: o encontro entre pessoa e história só acontece plenamente quando a engenharia o sustenta — o planejamento é a parte invisível da experiência visível. O contador que planeja cuida antes de começar. Para o aluno, a verificação final é a do fluxo: os meus encontros fluem pelo desenho — ou dependem da sorte do dia? Por fim.
 
-o fluxo fecha a aula ligando engenharia a cuidado: planejar é a forma silenciosa de cuidar — e encontros que fluem são a sua assinatura. Dessa forma, Encontros que fluem cuidam — trabalhado aqui a partir de planejamento de oficinas e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+o fluxo fecha a aula ligando engenharia a cuidado: planejar é a forma silenciosa de cuidar — e encontros que fluem são a sua assinatura. Dessa forma, Encontros que fluem cuidam melhor deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Encontros que fluem cuidam no contexto de planejamento de oficinas e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Encontros que fluem cuidam, como se faz em planejamento de oficinas e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Encontros que fluem cuidam melhor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Encontros que fluem cuidam melhor sustenta a prática realizada de forma consistente.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Encontros que fluem cuidam dentro de planejamento de oficinas e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Encontros que fluem cuidam melhor também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,20 +82,20 @@ Desenhe o planejamento completo de uma oficina fictícia: objetivo, roteiro das 
 
 Em seguida, conduza a revisão pós-oficina de um encontro fictício: os dados lidos, as duas conversas desenhadas e as decisões registradas com as evidências. A revisão deve terminar como redesenho do próximo encontro. Por último, redija um parágrafo sobre o planejamento como engenharia do fluxo, declarando os elementos que você declarará antes de cada oficina. O parágrafo deve concluir com
 
-a pergunta de arquitetura aplicada ao seu próximo encontro. Dessa forma, Atividade e leitura — trabalhado aqui a partir de planejamento de oficinas e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de
+a pergunta de arquitetura aplicada ao seu próximo encontro. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade e leitura no contexto de
 
-planejamento de oficinas e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de planejamento de oficinas e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas
+planejamento de oficinas e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de planejamento de oficinas e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas
 
-melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em planejamento de oficinas e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de planejamento de oficinas e tambem
+melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de planejamento de oficinas e também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em planejamento de oficinas e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ORGANIZAÇÃO DE ACERVOS E MATERIAIS
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em planejamento de oficinas e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ORGANIZAÇÃO DE ACERVOS E MATERIAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A DESPENSA DO TRABALHO NARRATIVO
 
-Acervos organizados — por tema, faixa etária, objetivo — são a despensa do trabalho narrativo. A aula apresenta critérios de organização, fontes confiáveis de materiais e cuidados com direitos autorais. Acervo bem organizado economiza tempo — e tempo economizado vai para a qualidade do encontro. Acervos organizados — por tema, faixa etária, objetivo — são a despensa do trabalho narrativo.
+Acervos organizados — por tema, faixa etária, objetivo — são a despensa do trabalho narrativo. A aula apresenta critérios de organização, fontes confiáveis de materiais e cuidados com direitos autorais. Acervo bem organizado economiza tempo — e tempo economizado vai para a qualidade do encontro. Registro cuidadoso sustenta boas decisões tomadas com método de forma consistente ao longo do tempo.
 
 Essa é a tese inaugural desta aula, e sua imagem indica a função: o acervo organizado é de onde saem os ingredientes de cada sessão — e a despensa bem arrumada decide a qualidade da refeição. A organização por tema classifica o conteúdo: as histórias agrupadas pelo que tratam — os medos, as travessias, os pertencimentos —, permitindo a consulta pelo território do objetivo.
 
@@ -103,9 +103,9 @@ A organização por faixa etária classifica o desenvolvimento: o vocabulário, 
 
 nos três eixos simultaneamente — a consulta por qualquer um deles a encontra. O acervo organizado é um sistema de três entradas, e não três pilhas separadas. Para o aluno, a pergunta inaugural é a da despensa: diante da necessidade de uma sessão, o meu acervo a responde em segundos — ou em horas de busca? Por fim, o acervo organizado ensina que a despensa
 
-decide a cozinha: tema, idade e objetivo são os eixos — e a consulta rápida é a sua prova. Dessa forma, A despensa do trabalho — trabalhado aqui a partir de organização de acervos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+decide a cozinha: tema, idade e objetivo são os eixos — e a consulta rápida é a sua prova. Dessa forma, A despensa do trabalho narrativo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-A despensa do trabalho no contexto de organização de acervos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com A despensa do trabalho em organização de acervos e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em A despensa do trabalho narrativo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse cuidado constante com A despensa do trabalho em organização de acervos e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. CRITÉRIOS DE ORGANIZAÇÃO
 
@@ -117,9 +117,9 @@ que os itens são reavaliados — promovidos, rebaixados ou retirados conforme a
 
 do contador clínico têm eixos comuns e ênfases distintas, desenhadas pelos contextos onde atua. Para o aluno, o desenho do sistema declara: os eixos, a ficha completa e a cadência de revisão — a arquitetura da despensa. Por fim, os critérios ensinam que organizar é fichar e revisar: cada material com a sua ficha, o sistema com a sua cadência — a despensa viva.
 
-Dessa forma, Critérios de organização — trabalhado aqui a partir de organização de acervos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Critérios de organização no contexto de organização de acervos e, o aluno amplia seu repertorio
+Dessa forma, Critérios de organização deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Critérios de organização no contexto de organização de acervos e, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Critérios de organização, no estudo de organização de acervos e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Dessa forma, Critérios de organização deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 3. FONTES CONFIÁVEIS DE MATERIAIS
 
@@ -129,11 +129,11 @@ As fontes institucionais são o complemento: os programas de leitura, as bibliot
 
 material é feita sobre a obra integralmente conhecida — o módulo de seleção estabeleceu que o mediador não oferece o que não leu inteiro — e a fonte confiável é a que sustenta essa leitura com a qualidade devida. Para o aluno, o mapa de fontes declara: os canais, os critérios de cada um e o fluxo de incorporação ao acervo — o suprimento desenhado.
 
-Por fim, as fontes confiáveis ensinam que o acervo se abastece por canais examinados: editorial, institucional e oral — cada um com a sua ficha de entrada. Dessa forma, Fontes confiáveis de materiais — trabalhado aqui a partir de organização de acervos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, as fontes confiáveis ensinam que o acervo se abastece por canais examinados: editorial, institucional e oral — cada um com a sua ficha de entrada. Esse cuidado com Fontes confiáveis de materiais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Fontes confiáveis de materiais no contexto de organização de acervos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Fontes confiáveis de materiais dentro de organização de acervos e tambem
+o planejamento e a condução do trabalho profissional. Esse cuidado com Fontes confiáveis de materiais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse aprofundamento em Fontes confiáveis de materiais dentro de organização de acervos e também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Fontes confiáveis de materiais, no estudo de organização de acervos e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Fontes confiáveis de materiais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 4. DIREITOS AUTORAIS
 
@@ -143,25 +143,25 @@ E fecha pela criação derivada: as adaptações do módulo de criação declara
 
 gesto. Para o aluno, a verificação de cada material do acervo é tripla: o crédito registrado, a reprodução dentro dos limites e a derivação declarada. Por fim, os direitos autorais ensinam que o acervo é um território jurídico: crédito, limite e declaração — a despensa honra os seus fornecedores. Dessa forma, Direitos autorais — trabalhado aqui a partir de organização
 
-de acervos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Direitos autorais no contexto de organização de acervos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+de acervos e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Direitos autorais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método com critério ao longo do tempo.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Direitos autorais, como se faz em organização de acervos e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Direitos autorais dentro de organização de acervos e tambem protege o
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Direitos autorais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Direitos autorais dentro de organização de acervos e também protege o
 
-aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Direitos autorais, no estudo de organização de acervos e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Direitos autorais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 5. TEMPO ECONOMIZADO, QUALIDADE GANHA
 
-Acervo bem organizado economiza tempo — e tempo economizado vai para a qualidade do encontro. Essa é a tese de fechamento do texto-base, e este tópico a formula como a economia do ofício: a organização é um investimento cujo retorno é o encontro. A economia se verifica nos gestos: a sessão preparada em minutos porque a despensa responde —; a
+A prática consistente resulta de supervisão, estudo e reflexão com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a economia do ofício: a organização é um investimento cujo retorno é o encontro. A economia se verifica nos gestos: a sessão preparada em minutos porque a despensa responde —; a
 
 substituição rápida quando o plano muda, porque as candidatas já estão fichadas —; e a energia do contador devolvida à condução, e não à busca. O tempo economizado não vira folga: vira a revisão posterior, o desenho mais fino, a escuta mais presente — a qualidade do encontro inteiro. Note que a tese fecha o arco com o planejamento: a
 
 engenharia do encontro começa na despensa — o acervo organizado é a primeira página do plano de cada sessão. O contador que economiza na busca investe no cuidado. Para o aluno, a verificação final é a da economia: o meu acervo devolve tempo ao encontro — ou o consome antes dele? Por fim, o tempo economizado fecha a aula ligando
 
-organização a qualidade: a despensa arrumada é a primeira sessão bem cuidada — e o cuidado começa nela. Dessa forma, Tempo economizado, qualidade ganha — trabalhado aqui a partir de organização de acervos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do
+organização a qualidade: a despensa arrumada é a primeira sessão bem cuidada — e o cuidado começa nela. Dessa forma, Tempo economizado, qualidade ganha — trabalhado aqui a partir de organização de acervos e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do
 
-trabalho profissional. Ao aprofundar Tempo economizado, qualidade ganha no contexto de organização de acervos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Tempo economizado, qualidade ganha, como se faz em organização de acervos e, significa construir uma
+trabalho profissional. Esse cuidado com Tempo economizado, qualidade ganha sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Tempo economizado, qualidade ganha, como se faz em organização de acervos e, significa construir uma
 
-base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Tempo economizado, qualidade ganha dentro de organização de acervos e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Tempo economizado, qualidade ganha também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,20 +169,20 @@ Desenhe o sistema de organização do seu acervo hipotético: os três eixos cru
 
 deve declarar como cada material entra com a ficha feita. Em seguida, audite três materiais fictícios do seu acervo quanto aos direitos autorais: o crédito, os limites de reprodução e as derivações declaradas. A auditoria deve terminar com as correções necessárias. Por último, redija um parágrafo sobre a economia do acervo organizado, declarando para onde vai o tempo economizado no seu trabalho.
 
-O parágrafo deve concluir com a pergunta de despensa aplicada à sua próxima sessão. Dessa forma, Atividade e leitura — trabalhado aqui a partir de organização de acervos e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura
+O parágrafo deve concluir com a pergunta de despensa aplicada à sua próxima sessão. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade e leitura
 
-no contexto de organização de acervos e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de organização de acervos e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros.
+no contexto de organização de acervos e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros com método ao longo do tempo.
 
-de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de organização de acervos e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em organização de acervos e.
+de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente com fundamentação adequada. Investir tempo em Atividade e leitura com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em organização de acervos e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`COMUNICAÇÃO E PRESENÇA PROFISSIONAL
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em organização de acervos e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `COMUNICAÇÃO E PRESENÇA PROFISSIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PRESENÇA QUE COMUNICA ANTES DA PALAVRA
 
-A presença profissional — pontualidade, escuta, vestimenta adequada, postura — comunica antes de qualquer palavra. A aula trabalha comunicação com instituições e públicos, imagem profissional e o cuidado com limites de relacionamento. Presença profissional é credibilidade em forma de comportamento. A presença profissional — pontualidade, escuta, vestimenta adequada, postura — comunica antes de qualquer palavra. Essa é a enumeração do texto-base, e seus quatro elementos
+A presença profissional — pontualidade, escuta, vestimenta adequada, postura — comunica antes de qualquer palavra. A aula trabalha comunicação com instituições e públicos, imagem profissional e o cuidado com limites de relacionamento. Presença profissional é credibilidade em forma de comportamento. Supervisão adequada sustenta a prática consistente com método de forma consistente ao longo do tempo. Essa é a enumeração do texto-base, e seus quatro elementos
 
 formam a primeira mensagem de todo encontro: o público lê o contador antes de ouvi-lo. A pontualidade é o primeiro sinal: chegar no horário combinado declara o respeito pelo tempo do público e da instituição — e o atraso declara o contrário, antes da primeira história. A escuta é o segundo: a atenção visível aos participantes antes da sessão — quem são, como estão —
 
@@ -190,9 +190,9 @@ formam a primeira mensagem de todo encontro: o público lê o contador antes de 
 
 do respeito. Juntos, os quatro elementos compõem a credibilidade em forma de comportamento da tese final — já se anuncia aqui. Para o aluno, a pergunta inaugural de cada chegada é a da primeira mensagem: o que a minha presença já comunicou antes de eu abrir a boca? Por fim, a presença ensina que comunicar começa no corpo: pontualidade, escuta, vestimenta e postura são a
 
-primeira palavra — e ela é lida sempre. Dessa forma, Presença que comunica antes — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Presença que comunica antes no contexto de comunicação e presença profissional.
+primeira palavra — e ela é lida sempre. Investir tempo em Presença que comunica antes da palavra significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Presença que comunica antes da palavra ao longo do tempo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. E esse conjunto de atencao a Presença que comunica antes em comunicação e presença profissional que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. E esse conjunto de atencao a Presença que comunica antes em comunicação e presença profissional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 2. COMUNICAÇÃO COM INSTITUIÇÕES E PÚBLICOS
 
@@ -204,9 +204,9 @@ e a despedida que nomeia o que foi construído junto. A linguagem é a da fase d
 
 de comunicação declara: os interlocutores institucionais, os públicos e os gestos de cada território — antes do primeiro encontro. Por fim, a comunicação ensina que presença profissional é relação desenhada: instituições e públicos com as suas linguagens — e a credibilidade na costura entre eles. Dessa forma, Comunicação com instituições e — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Comunicação com instituições e no contexto de comunicação e presença profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comunicação com instituições e públicos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir
 
-tempo em Comunicação com instituições e, como se faz em comunicação e presença profissional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Comunicação com instituições e em comunicação e presença profissional faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Comunicação com instituições e, como se faz em comunicação e presença profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Comunicação com instituições e em comunicação e presença profissional faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. IMAGEM PROFISSIONAL
 
@@ -216,11 +216,11 @@ exibe sem vergonha —; e a comunicação proporcional — as promessas no taman
 
 A imagem profissional é um ativo que se constrói devagar e se perde depressa — a gestão corresponde. Para o aluno, o desenho da imagem declara: os gestos de assinatura que sustentará — e os sinais que recusará — em cada território de atuação. Por fim, a imagem profissional ensina que reputação é comportamento repetido: a credibilidade não se anuncia — demonstra-se, encontro após encontro.
 
-Dessa forma, Imagem profissional — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Imagem profissional no contexto de comunicação e presença profissional, o aluno amplia seu repertorio de leitura da realidade
+Dessa forma, Imagem profissional — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Imagem profissional no contexto de comunicação e presença profissional, o aluno amplia seu repertório de leitura da realidade
 
-clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Imagem profissional, como se faz em comunicação e presença profissional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Imagem profissional dentro de comunicação e
+clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Imagem profissional, como se faz em comunicação e presença profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Imagem profissional dentro de comunicação e
 
-presença profissional tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Imagem profissional, no estudo de comunicação e presença profissional, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+presença profissional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Imagem profissional, no estudo de comunicação e presença profissional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. LIMITES DE RELACIONAMENTO
 
@@ -230,11 +230,11 @@ a proteção: o contador não se torna o terapeuta do público, nem o confidente
 
 dois lados: o público, da dependência que o contador não pode sustentar —; e o contador, do desgaste e da responsabilidade que excedem o seu escopo. A proximidade sem fusão é a postura relacional deste curso inteiro. Para o aluno, a verificação é a da fronteira: esta relação tem os seus canais, horários e limites declarados — ou dissolve-se na disponibilidade infinita?
 
-Por fim, os limites de relacionamento ensinam que a intimidade do trabalho exige moldura: próximo o bastante para escutar — contido o bastante para proteger. Dessa forma, Limites de relacionamento — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os limites de relacionamento ensinam que a intimidade do trabalho exige moldura: próximo o bastante para escutar — contido o bastante para proteger. Dessa forma, Limites de relacionamento — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Limites de relacionamento no contexto de comunicação e presença profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Limites de relacionamento, no estudo de comunicação e presença profissional.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Limites de relacionamento no contexto de comunicação e presença profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Limites de relacionamento, no estudo de comunicação e presença profissional.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Limites de relacionamento, como se faz em comunicação e presença profissional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Limites de relacionamento, como se faz em comunicação e presença profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. CREDIBILIDADE EM FORMA DE COMPORTAMENTO
 
@@ -244,11 +244,11 @@ a imagem construída nos gestos de assinatura —; e os limites guardados nas re
 
 observável. O contador formado é reconhecível antes de contar a primeira história. Para o aluno, a verificação final é a da credibilidade: a minha presença, examinada por um interlocutor, demonstraria o comportamento que afirmo? Por fim, a credibilidade fecha a aula ligando presença a ofício: ser profissional é comportar-se como tal — e o comportamento é a primeira narrativa que contamos. Dessa forma, Credibilidade em
 
-forma de — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Credibilidade em forma de no contexto de comunicação e presença profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa
+forma de — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Credibilidade em forma de no contexto de comunicação e presença profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa
 
-a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Credibilidade em forma de, no estudo de comunicação e presença profissional, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Credibilidade em forma de, como se faz em
+a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Credibilidade em forma de comportamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Credibilidade em forma de, como se faz em
 
-comunicação e presença profissional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Ao longo da formacao em comunicação e presença profissional, Credibilidade em forma de sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+comunicação e presença profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em comunicação e presença profissional, Credibilidade em forma de será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,20 +256,20 @@ Mapeie a primeira mensagem de um contador fictício ao chegar num território no
 
 plano deve incluir a prestação de contas dos marcos. Em seguida, tome um caso fictício de limite relacional tensionado e produza a resposta completa: a proximidade mantida, a fronteira declarada e o encaminhamento quando cabível. A resposta deve proteger os dois lados da relação. Por último, redija um parágrafo sobre a imagem profissional como comportamento repetido, declarando os gestos de
 
-assinatura que você sustentará. O parágrafo deve concluir com a pergunta de chegada aplicada ao seu próximo território. Dessa forma, Atividade e leitura — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+assinatura que você sustentará. O parágrafo deve concluir com a pergunta de chegada aplicada ao seu próximo território. Dessa forma, Atividade e leitura — trabalhado aqui a partir de comunicação e presença profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de comunicação e presença profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de comunicação e presença profissional, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de comunicação e presença profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de comunicação e presença profissional, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação e presença profissional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de comunicação e
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação e presença profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de comunicação e
 
-presença profissional tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em comunicação e presença profissional que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ADAPTAÇÃO A NECESSIDADES ESPECIAIS
+presença profissional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em comunicação e presença profissional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ADAPTAÇÃO A NECESSIDADES ESPECIAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ADAPTAÇÕES QUE AMPLIAM ACESSO
 
-Pessoas com deficiência, transtornos de aprendizagem, condições de saúde específicas — adaptações inclusivas ampliam acesso. A aula apresenta adaptações de material, formato e condução, sempre com respeito e protagonismo. Adaptar é abrir portas — e portas abertas são prática de justiça. Pessoas com deficiência, transtornos de aprendizagem, condições de saúde específicas — adaptações inclusivas ampliam acesso. Essa é a tese inaugural desta aula.
+Pessoas com deficiência, transtornos de aprendizagem, condições de saúde específicas — adaptações inclusivas ampliam acesso. A aula apresenta adaptações de material, formato e condução, sempre com respeito e protagonismo. Adaptar é abrir portas — e portas abertas são prática de justiça. Registro cuidadoso sustenta boas decisões tomadas com método de forma consistente ao longo do tempo. Essa é a tese inaugural desta aula.
 
 e sua enumeração indica o território: a adaptação é o desenho que torna o trabalho narrativo acessível a todos os corpos e mentes presentes. A deficiência pede os formatos correspondentes: a deficiência visual pede a descrição verbal generosa e os materiais táteis e sonoros; a auditiva pede o apoio visual, a leitura labial assegurada e os formatos escritos; a motora pede o espaço desenhado
 
@@ -277,9 +277,9 @@ para a presença integral. Os transtornos de aprendizagem pedem a dosagem cognit
 
 condição de justiça do trabalho — a tese final da aula já se anuncia na abertura. A sessão que não adapta exclui, ainda que não o pretenda. Para o aluno, a pergunta inaugural diante de cada público é a do acesso: que adaptações este grupo pede — declaradas na ficha antes do repertório? Por fim, as adaptações ensinam que incluir é desenhar acesso: cada corpo.
 
-cada mente e cada condição com o seu formato — a sessão começa na ficha. Dessa forma, Adaptações que ampliam acesso — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Adaptações
+cada mente e cada condição com o seu formato — a sessão começa na ficha. Dessa forma, Adaptações que ampliam acesso — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Adaptações
 
-que ampliam acesso no contexto de adaptação a necessidades especiais, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Adaptações que ampliam acesso em adaptação a necessidades especiais faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+que ampliam acesso no contexto de adaptação a necessidades especiais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Adaptações que ampliam acesso em adaptação a necessidades especiais faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. ADAPTAÇÃO DE MATERIAL
 
@@ -289,11 +289,11 @@ mesmo enredo em formatos que alcançam corpos distintos. Opera, também, na ling
 
 adaptação de material segue a regra da ficha de seleção: cada material adaptado declara o que foi ajustado, para quem e por quê — a adaptação é um desenho examinável, e não um improviso da sessão. Para o aluno, o desenho declara: os suportes disponíveis, os ajustes de linguagem e os objetos de apoio — antes da sessão. Por fim.
 
-o material adaptado ensina que a história precisa de formatos: o mesmo enredo, os suportes certos — a adaptação material é a primeira porta. Dessa forma, Adaptação de material — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o
+o material adaptado ensina que a história precisa de formatos: o mesmo enredo, os suportes certos — a adaptação material é a primeira porta. Dessa forma, Adaptação de material — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a conducao do trabalho profissional. Ao aprofundar Adaptação de material no contexto de adaptação a necessidades especiais, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Adaptação de material, como se faz em adaptação a necessidades especiais.
+planejamento e a condução do trabalho profissional. Ao aprofundar Adaptação de material no contexto de adaptação a necessidades especiais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Adaptação de material, como se faz em adaptação a necessidades especiais.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Adaptação de material dentro de adaptação a necessidades especiais tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Adaptação de material dentro de adaptação a necessidades especiais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 3. ADAPTAÇÃO DE FORMATO
 
@@ -303,11 +303,11 @@ o caminho livre para a cadeira de rodas — o desenho físico da participação.
 
 o acesso funcionou. A sessão adaptada que ninguém consegue habitar falhou no desenho, por mais bem-intencionada que seja. Para o aluno, o plano declara: o tempo, o espaço e os modos de participação — com os sinais de participação esperados. Por fim, o formato adaptado ensina que a sessão é um ambiente desenhado: tempo, espaço e participação ajustados — a inclusão é arquitetura. Dessa forma.
 
-Adaptação de formato — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Adaptação de formato no contexto de adaptação a necessidades especiais, o aluno amplia seu repertorio de leitura da realidade clinica e
+Adaptação de formato — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Adaptação de formato no contexto de adaptação a necessidades especiais, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Adaptação de formato, como se faz em adaptação a necessidades especiais, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Adaptação de formato dentro de adaptação a necessidades
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Adaptação de formato, como se faz em adaptação a necessidades especiais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Adaptação de formato dentro de adaptação a necessidades
 
-especiais tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Adaptação de formato, no estudo de adaptação a necessidades especiais, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+especiais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Adaptação de formato, no estudo de adaptação a necessidades especiais, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. ADAPTAÇÃO DE CONDULÃO E PROTAGONISMO
 
@@ -317,25 +317,25 @@ cada participante — o olhar que se perde, o corpo que cansa — com os ajustes
 
 adaptar para que a pessoa exista na sessão como sujeito — contar, escolher, produzir — e não como público tolerado. A adaptação sem protagonismo produz presença decorativa. Para o aluno, a condução declara: o ritmo calibrado, a escuta dos sinais e os gestos de protagonismo de cada participante. Por fim, a condução adaptada ensina que adaptar é devolver autoria: ritmo, escuta e protagonismo — a
 
-pessoa presente como sujeito da cena. Dessa forma, Adaptação de condulão e — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Adaptação de condulão e no contexto de adaptação a necessidades especiais, o aluno
+pessoa presente como sujeito da cena. Dessa forma, Adaptação de condulão e protagonismo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Adaptação de condulão e no contexto de adaptação a necessidades especiais, o aluno
 
-amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Adaptação de condulão e, no estudo de adaptação a necessidades especiais, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Adaptação de condulão e protagonismo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir
 
-tempo em Adaptação de condulão e, como se faz em adaptação a necessidades especiais, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Adaptação de condulão e em adaptação a necessidades especiais faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Adaptação de condulão e, como se faz em adaptação a necessidades especiais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Adaptação de condulão e em adaptação a necessidades especiais faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. PRÁTICA DE JUSTIÇA
 
-Adaptar é abrir portas — e portas abertas são prática de justiça. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a adaptação inclusiva é a justiça do trabalho narrativo em forma de desenho. A justiça se exerce nos gestos reunidos: o material formatos diversos —; o formato-ambiente desenhado para todos os corpos —.
+Supervisão regular corrige rotas com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a adaptação inclusiva é a justiça do trabalho narrativo em forma de desenho. A justiça se exerce nos gestos reunidos: o material formatos diversos —; o formato-ambiente desenhado para todos os corpos —.
 
 a condução com respeito e protagonismo —; e a articulação com as equipes e famílias que sustentam o acesso. Cada gesto é examinável: a prática de justiça deixa fichas, desenhos e verificações — como toda a arquitetura deste curso. Note que a tese fecha o arco com a inclusão do módulo comunitário: o repertório que reconhece humanidades diversas e a sessão que
 
 as recebe integralmente são as duas metades do mesmo compromisso. O contador formado sustenta as duas — o acervo e o ambiente. Para o aluno, a verificação final é a da porta: as minhas sessões abrem portas verificáveis — ou apenas declaram intenções inclusivas? Por fim, a prática de justiça fecha a aula ligando adaptação a ética: cada porta aberta é um ato de
 
-justiça — e o contador é o profissional dessas portas. Dessa forma, Prática de justiça — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Prática de justiça no contexto de adaptação a necessidades especiais.
+justiça — e o contador é o profissional dessas portas. Dessa forma, Prática de justiça — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prática de justiça no contexto de adaptação a necessidades especiais.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Prática de justiça dentro de adaptação a necessidades especiais tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Prática de justiça dentro de adaptação a necessidades especiais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
-Esse cuidado com Prática de justiça, no estudo de adaptação a necessidades especiais, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Prática de justiça em adaptação a necessidades especiais faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com Prática de justiça, no estudo de adaptação a necessidades especiais, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Prática de justiça em adaptação a necessidades especiais faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,20 +343,20 @@ Mapeie as adaptações pedidas por um público fictício complexo: deficiências
 
 demonstrar a arquitetura inteira no suporte novo. Em seguida, planeje a condução adaptada de uma sessão hipotética com protagonismo declarado: o ritmo, a escuta dos sinais e os modos de autoria de cada participante. O plano deve poder ser executado sem os participantes perceberem a adaptação como favor. Por último, redija um parágrafo sobre a adaptação como prática de justiça, declarando as
 
-portas que você abrirá nos seus desenhos. O parágrafo deve concluir com a pergunta de protagonismo aplicada à sua próxima sessão inclusiva. Dessa forma, Atividade e leitura — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+portas que você abrirá nos seus desenhos. O parágrafo deve concluir com a pergunta de protagonismo aplicada à sua próxima sessão inclusiva. Dessa forma, Atividade e leitura — trabalhado aqui a partir de adaptação a necessidades especiais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de adaptação a necessidades especiais, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de adaptação a necessidades especiais, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de adaptação a necessidades especiais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de adaptação a necessidades especiais, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em adaptação a necessidades especiais, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de adaptação a
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em adaptação a necessidades especiais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de adaptação a
 
-necessidades especiais tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em adaptação a necessidades especiais que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`REGISTRO E DOCUMENTAÇÃO
+necessidades especiais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em adaptação a necessidades especiais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `REGISTRO E DOCUMENTAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DOCUMENTAR PRÁTICAS, PROTEGER PROFISSIONAIS
 
-Registros de oficinas — participações, observações, efeitos, ajustes — documentam práticas e protegem profissionais. A aula apresenta formatos de registro, sigilo de informações e uso de documentação para melhoria contínua. Documentar é cuidado no tempo — e prática documentada é prática responsável. Registros de oficinas — participações, observações, efeitos, ajustes — documentam práticas e protegem profissionais. Essa é a formulação do
+Registros de oficinas — participações, observações, efeitos, ajustes — documentam práticas e protegem profissionais. A aula apresenta formatos de registro, sigilo de informações e uso de documentação para melhoria contínua. Documentar é cuidado no tempo — e prática documentada é prática responsável. Registro cuidadoso sustenta decisões clínicas com método de forma consistente ao longo do tempo. Essa é a formulação do
 
 texto-base desta aula, e seus dois verbos formam o sistema: o registro documenta o que foi feito — tornando-o examinável — e protege quem o fez, demonstrando a correção do processo. A documentação protege o público porque torna o trabalho reconstruível: o que foi desenhado, o que foi executado, o que foi decidido — a memória institucional fora da cabeça do operador.
 
@@ -364,9 +364,9 @@ Protege o profissional porque sustenta a sua prestação de contas: a avaliaçã
 
 lembrança de quem a conduziu — e lembranças, como a psicologia narrativa ensinou, são reconstruções permeáveis. Para o aluno, a pergunta inaugural é a da reconstrução: este programa poderia ser examinado, continuado ou auditado a partir dos meus registros? Por fim, a documentação ensina que registrar é proteger nos três sentidos: público, profissional e instituição — o documento é o cuidado que continua examinável.
 
-Dessa forma, Documentar práticas, proteger profissionais — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Documentar práticas, proteger profissionais no contexto de registro e documentação, o aluno amplia seu repertorio
+Dessa forma, Documentar práticas, proteger profissionais — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Documentar práticas, proteger profissionais no contexto de registro e documentação, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Documentar práticas, proteger profissionais, no estudo de registro e documentação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Documentar práticas, proteger profissionais, no estudo de registro e documentação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 2. FORMATOS DE REGISTRO
 
@@ -376,11 +376,11 @@ os efeitos percebidos — os sinais colhidos nos marcos da avaliação —; e os
 
 legível por qualquer autorizado. Programas sem o conjunto vivem na memória de uma pessoa — e morrem com a sua ausência. Note que o formato se adapta ao contexto: a ficha do hospital, a da escola e a do lar compartilham os elementos e diferem nas ênfases — o desenho declara a adaptação. Para o aluno, a ficha mínima é um documento
 
-de trabalho: os cinco elementos adaptados aos seus contextos — examinável pela supervisão. Por fim, os formatos ensinam que registrar é fichar o essencial: desenho, participação, observação, efeito e ajuste — a memória operacional do programa. Dessa forma, Formatos de registro — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteudo da aula e se transforma em criterio
+de trabalho: os cinco elementos adaptados aos seus contextos — examinável pela supervisão. Por fim, os formatos ensinam que registrar é fichar o essencial: desenho, participação, observação, efeito e ajuste — a memória operacional do programa. Dessa forma, Formatos de registro — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Formatos de registro no contexto de registro e documentação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Formatos de registro, como se faz em registro e documentação.
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Formatos de registro no contexto de registro e documentação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Formatos de registro, como se faz em registro e documentação.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Formatos de registro dentro de registro e documentação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formatos de registro dentro de registro e documentação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 3. SIGILO DE INFORMAÇÕES
 
@@ -390,11 +390,11 @@ exigido — e as exceções legais nomeadas desde o início, como o módulo de c
 
 Note que o sistema digital tem as suas exigências: as plataformas, as senhas, os backups — a documentação eletrônica mal guardada é um risco que o contador contemporâneo não pode ignorar. A competência documental inclui a alfabetização digital do sigilo. Para o aluno, a verificação é tripla: quem acessa, onde se guarda, por quanto tempo — declarados no desenho do sistema antes do primeiro registro.
 
-Por fim, o sigilo ensina que o documento é um bem confiado: as histórias guardadas nos registros foram entregues em confiança — e a guarda é a forma institucional dessa confiança. Dessa forma, Sigilo de informações — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+Por fim, o sigilo ensina que o documento é um bem confiado: as histórias guardadas nos registros foram entregues em confiança — e a guarda é a forma institucional dessa confiança. Dessa forma, Sigilo de informações — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sigilo de informações no contexto de registro e documentação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Sigilo de informações, no estudo de registro e documentação.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sigilo de informações no contexto de registro e documentação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sigilo de informações, no estudo de registro e documentação.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sigilo de informações, como se faz em registro e documentação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sigilo de informações, como se faz em registro e documentação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. MELHORIA CONTÍNUA PELOS REGISTROS
 
@@ -404,25 +404,25 @@ ler o processo inteiro, e não apenas os relatos do supervisionado. E alimentam 
 
 Para o aluno, a regra é a da decisão sobre documentos: cada marco produz ajustes declarados a partir das fichas acumuladas — nunca apenas da memória da última sessão. Por fim, a melhoria contínua ensina que registrar é projetar: a ficha de hoje é o desenho de amanhã — e o programa que lê os seus registros aprende consigo mesmo. Dessa forma.
 
-Melhoria contínua pelos registros — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Melhoria contínua pelos registros no contexto de registro e documentação, o aluno amplia seu repertorio de leitura da realidade clinica e
+Melhoria contínua pelos registros — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Melhoria contínua pelos registros no contexto de registro e documentação, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Melhoria contínua pelos registros, como se faz em registro e documentação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Melhoria contínua pelos registros dentro de registro e
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Melhoria contínua pelos registros, como se faz em registro e documentação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Melhoria contínua pelos registros dentro de registro e
 
-documentação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Melhoria contínua pelos registros, no estudo de registro e documentação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+documentação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Melhoria contínua pelos registros, no estudo de registro e documentação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 5. PRÁTICA DOCUMENTADA É PRÁTICA RESPONSÁVEL
 
-Documentar é cuidado no tempo — e prática documentada é prática responsável. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do arco profissional do curso. O cuidado no tempo se exerce na reconstruibilidade: o programa examinado meses depois encontra o seu fio — os desenhos, as participações, os efeitos.
+Observar com método amplia a precisão com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do arco profissional do curso. O cuidado no tempo se exerce na reconstruibilidade: o programa examinado meses depois encontra o seu fio — os desenhos, as participações, os efeitos.
 
 os ajustes — e pode ser continuado, supervisionado ou avaliado sem reconstruir o passado pela memória. A responsabilidade se exerce na prestação de contas: o contador responde pelo seu trabalho com documentos — ao público, à instituição, à profissão — nas três linguagens que a responsabilidade exige: clínica, pedagógica e administrativa. Note que a tese fecha o arco com a avaliação: o que se mediu
 
 nos marcos só significa alguma coisa porque foi registrado; o que se decidiu nas revisões só se sustenta porque foi documentado. A avaliação e a documentação são o mesmo gesto visto de dois lados — a prática responsável inteira. Para o aluno, a verificação final é a da reconstrução integral: os meus programas poderiam ser lidos, por um colega autorizado, como histórias completas e responsáveis?
 
-Por fim, a prática documentada fecha a aula ligando memória a responsabilidade: documentar é cuidar no tempo — e o tempo é a dimensão que separa a boa intenção da prática responsável. Dessa forma, Prática documentada é prática — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+Por fim, a prática documentada fecha a aula ligando memória a responsabilidade: documentar é cuidar no tempo — e o tempo é a dimensão que separa a boa intenção da prática responsável. Dessa forma, Prática documentada é prática — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Prática documentada é prática no contexto de registro e documentação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Prática documentada é prática, como se faz em registro e documentação.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prática documentada é prática responsável, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Prática documentada é prática responsável com método ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Prática documentada é prática dentro de registro e documentação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Prática documentada é prática responsável também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Construa a ficha mínima de registro dos seus contextos hipotéticos de atuaçã
 
 do trabalho. Em seguida, conduza a leitura de melhoria contínua de um conjunto fictício de fichas: os padrões que emergem, os ajustes que eles sustentam e as decisões registradas. A leitura deve terminar como redesenho do próximo ciclo. Por último, redija um parágrafo sobre a documentação como cuidado no tempo, declarando o teste de reconstrução que você aplicará aos seus registros.
 
-O parágrafo deve concluir com a pergunta de responsabilidade aplicada ao seu próximo programa. Dessa forma, Atividade e leitura — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e
+O parágrafo deve concluir com a pergunta de responsabilidade aplicada ao seu próximo programa. Dessa forma, Atividade e leitura — trabalhado aqui a partir de registro e documentação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e
 
-leitura no contexto de registro e documentação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de registro e documentação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece
+leitura no contexto de registro e documentação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de registro e documentação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece
 
-decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em registro e documentação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de registro e documentação tambem
+decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em registro e documentação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de registro e documentação também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em registro e documentação que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em registro e documentação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`
 ];

@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`FICÇÃO, AUTOAJUDA E DESENVOLVIMENTO HUMANO
+  `FICÇÃO, AUTOAJUDA E DESENVOLVIMENTO HUMANO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CADA GÊNERO TEM USOS E LIMITES
 
-Ficção desenvolve empatia e autoconhecimento; autoajuda orienta mudanças práticas — cada gênero tem usos e limites. A aula estuda critérios de seleção de materiais, riscos de conteúdo inadequado e o uso combinado de repertórios. Ler bem o que se oferece é parte da responsabilidade de quem medeia leituras. Ficção desenvolve empatia e autoconhecimento; autoajuda orienta mudanças práticas — cada gênero tem usos e limites.
+Ficção desenvolve empatia e autoconhecimento; autoajuda orienta mudanças práticas — cada gênero tem usos e limites. A aula estuda critérios de seleção de materiais, riscos de conteúdo inadequado e o uso combinado de repertórios. Ler bem o que se oferece é parte da responsabilidade de quem medeia leituras. Experiência acompanhada de supervisão tende a produzir profissionais mais seguros, precisos e conscientes dos próprios limites.
 
 Essa é a tese inaugural desta aula, e sua estrutura define o trabalho: o repertório do contador distribui-se por gêneros, e cada gênero serve a uma função desenvolvimental distinta. A ficção trabalha pela identificação e pelo deslocamento: o mundo possível oferece espelhos e contrapontos onde a pessoa ensaia quem é e quem pode ser — o mecanismo das narrativas de
 
@@ -18,7 +18,7 @@ desprezo pela autoajuda como literatura menor — que joga fora um instrumento d
 
 — espelhar ou orientar — e para que caso ele serve? Por fim, os gêneros ensinam que o repertório se distribui por funções: ficção para o espelho, autoajuda para a orientação — e a seleção conhece a diferença. Dessa forma, Cada gênero tem usos — trabalhado aqui a partir de ficção, autoajuda e desenvolvimento — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Cada gênero tem usos no contexto de ficção, autoajuda e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cada gênero tem usos e limites, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. CRITÉRIOS DE SELEÇÃO DE MATERIAIS
 
@@ -28,11 +28,11 @@ dos critérios comuns: a base das prescrições — o que a evidência sustenta 
 
 de promessas, e a seleção criteriosa é a que verifica cada promessa contra a evidência disponível. O material que promete além do sustentado não entra no acervo do profissional — entra, quando muito, como objeto de leitura crítica declarada. Para o aluno, a ficha de cada material declara os critérios do seu gênero: o espelho avaliado nas suas camadas, a orientação avaliada nas suas promessas.
 
-Por fim, os critérios ensinam que selecionar é verificar promessas: cada material entra no acervo com a sua ficha — e a ficha é a garantia do mediador. Dessa forma, Critérios de seleção de — trabalhado aqui a partir de ficção, autoajuda e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os critérios ensinam que selecionar é verificar promessas: cada material entra no acervo com a sua ficha — e a ficha é a garantia do mediador. Dessa forma, Critérios de seleção de materiais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Critérios de seleção de no contexto de ficção, autoajuda e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Critérios de seleção de, no estudo de ficção, autoajuda e desenvolvimento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Critérios de seleção de materiais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Critérios de seleção de materiais com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Critérios de seleção de, como se faz em ficção, autoajuda e desenvolvimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Critérios de seleção de materiais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. RISCOS DE CONTEÚDO INADEQUADO
 
@@ -42,11 +42,11 @@ o risco é a promessa: a orientação que garante desfechos, culpabiliza o fraca
 
 por proibição genérica: o material de risco conhecido pode ser usado com a dosagem, o momento e o enquadramento correspondentes — o que o módulo de ética estabeleceu como a farmacologia narrativa do cuidado. Para o aluno, a verificação de cada material é a do risco declarado: que conteúdo sensível ele mobiliza, que promessa ele faz, para que fase ele serve — antes da oferta.
 
-Por fim, os riscos ensinam que oferecer leitura é prescrever: cada conteúdo inadequado tem o seu antídoto de desenho — e o mediador é quem o administra. Dessa forma, Riscos de conteúdo inadequado — trabalhado aqui a partir de ficção, autoajuda e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os riscos ensinam que oferecer leitura é prescrever: cada conteúdo inadequado tem o seu antídoto de desenho — e o mediador é quem o administra. Dessa forma, Riscos de conteúdo inadequado — trabalhado aqui a partir de ficção, autoajuda e desenvolvimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Riscos de conteúdo inadequado no contexto de ficção, autoajuda e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Riscos de conteúdo inadequado, no estudo de ficção, autoajuda e desenvolvimento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Riscos de conteúdo inadequado no contexto de ficção, autoajuda e desenvolvimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Riscos de conteúdo inadequado, no estudo de ficção, autoajuda e desenvolvimento.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Riscos de conteúdo inadequado, como se faz em ficção, autoajuda e desenvolvimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Riscos de conteúdo inadequado, como se faz em ficção, autoajuda e desenvolvimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. USO COMBINADO DE REPERTÓRIOS
 
@@ -56,11 +56,11 @@ o plano e a ficção que o humaniza — o procedimento ganha rosto e mundo —; 
 
 gêneros juntos amplificam tanto os efeitos quanto os riscos — a promessa da autoajuda lida com a intensidade da ficção pode produzir a frustração fabricada. O desenho combinado declara os riscos da combinação, e não apenas os benefícios. Para o aluno, o plano de repertórios combinados declara: os materiais de cada gênero, a ordem da combinação e a verificação dos efeitos conjuntos.
 
-Por fim, a combinação ensina que os gêneros se articulam por desenho: espelho e orientação compõem o repertório completo — e a articulação é a técnica. Dessa forma, Uso combinado de repertórios — trabalhado aqui a partir de ficção, autoajuda e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a combinação ensina que os gêneros se articulam por desenho: espelho e orientação compõem o repertório completo — e a articulação é a técnica. Dessa forma, Uso combinado de repertórios — trabalhado aqui a partir de ficção, autoajuda e desenvolvimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Uso combinado de repertórios no contexto de ficção, autoajuda e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Uso combinado de repertórios, no estudo de ficção, autoajuda e desenvolvimento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Uso combinado de repertórios no contexto de ficção, autoajuda e desenvolvimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Uso combinado de repertórios, no estudo de ficção, autoajuda e desenvolvimento.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Uso combinado de repertórios, como se faz em ficção, autoajuda e desenvolvimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Uso combinado de repertórios, como se faz em ficção, autoajuda e desenvolvimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. A RESPONSABILIDADE DE QUEM MEDEIA
 
@@ -70,11 +70,11 @@ só existe sobre o texto integralmente conhecido. Exerce-se na declaração dos 
 
 a tese fecha o arco do módulo técnico: da seleção à voz, da mediação aos gêneros — todo o desenho converge para a mesma definição: o contador profissional responde pelo que oferece, material a material. Para o aluno, a verificação final é a da leitura integral: eu li — inteiro, com a ficha feita — tudo o que vou oferecer neste trabalho?
 
-Por fim, a responsabilidade de mediar fecha a aula ligando seleção a ética: quem oferece leituras assina cada oferta — e a assinatura é a ficha. Dessa forma, A responsabilidade de quem — trabalhado aqui a partir de ficção, autoajuda e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a responsabilidade de mediar fecha a aula ligando seleção a ética: quem oferece leituras assina cada oferta — e a assinatura é a ficha. Dessa forma, A responsabilidade de quem medeia deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar A responsabilidade de quem no contexto de ficção, autoajuda e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com A responsabilidade de quem, no estudo de ficção, autoajuda e desenvolvimento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar A responsabilidade de quem medeia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em A responsabilidade de quem medeia com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A responsabilidade de quem, como se faz em ficção, autoajuda e desenvolvimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com A responsabilidade de quem medeia sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,20 +82,20 @@ Construa as fichas de seleção de dois materiais hipotéticos — um de ficçã
 
 antídoto de desenho. O catálogo deve terminar com a regra de oferta do seu acervo. Em seguida, desenhe um plano de repertórios combinados para um caso fictício: os materiais dos dois gêneros, a ordem da combinação e as verificações dos efeitos conjuntos. O plano deve declarar os riscos amplificados da combinação. Por último, redija um parágrafo sobre a responsabilidade de quem medeia leituras, declarando a
 
-leitura integral que você praticará. O parágrafo deve concluir com a pergunta de assinatura que você fará antes de oferecer qualquer material. Dessa forma, Atividade e leitura — trabalhado aqui a partir de ficção, autoajuda e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+leitura integral que você praticará. O parágrafo deve concluir com a pergunta de assinatura que você fará antes de oferecer qualquer material. Dessa forma, Atividade e leitura — trabalhado aqui a partir de ficção, autoajuda e desenvolvimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de ficção, autoajuda e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de ficção, autoajuda e desenvolvimento, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de ficção, autoajuda e desenvolvimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de ficção, autoajuda e desenvolvimento, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em ficção, autoajuda e desenvolvimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de ficção, autoajuda
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em ficção, autoajuda e desenvolvimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ficção, autoajuda
 
-e desenvolvimento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em ficção, autoajuda e desenvolvimento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`LEITURA TERAPÊUTICA EM CONTEXTOS CLÍNICOS
+e desenvolvimento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em ficção, autoajuda e desenvolvimento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `LEITURA TERAPÊUTICA EM CONTEXTOS CLÍNICOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A LEITURA COMO APOIO AO TRATAMENTO
 
-Em contextos clínicos, a leitura terapêutica apoia tratamentos — redução de isolamento, elaboração de experiências, estímulo de esperança. A aula apresenta formatos de prescrição de leitura, articulação com equipes de saúde e monitoramento de efeitos. Leitura clínica é intervenção complementar — integrada ao cuidado, nunca solitária. Em contextos clínicos, a leitura terapêutica apoia tratamentos — redução de isolamento, elaboração de experiências, estímulo de esperança.
+Em contextos clínicos, a leitura terapêutica apoia tratamentos — redução de isolamento, elaboração de experiências, estímulo de esperança. A aula apresenta formatos de prescrição de leitura, articulação com equipes de saúde e monitoramento de efeitos. Leitura clínica é intervenção complementar — integrada ao cuidado, nunca solitária. Estudo contínuo mantém o repertório profissional vivo e atualizado com método de forma consistente ao longo do tempo.
 
 Essa é a tese inaugural desta aula, e seus três efeitos nomeados formam o mapa do que a leitura pode sustentar dentro do cuidado clínico. A redução de isolamento opera pela companhia da narrativa e pela conversa que ela sustenta: o paciente que lê e conversa sobre o lido reencontra o tecido social que a internação ou o quadro romperam.
 
@@ -103,9 +103,9 @@ A elaboração de experiências opera pelo deslocamento ficcional: a história o
 
 sustenta o plano clínico conduzido pela equipe de saúde — o seu lugar é o de componente articulado, exatamente como o módulo de biblioterapia desenhou. A aula inteira detalha essa articulação. Para o aluno, a pergunta inaugural é a do lugar: que componente do plano de cuidado esta leitura sustenta, conduzido por quem, com que efeitos verificáveis? Por fim, a leitura clínica ensina que apoiar
 
-é um estatuto preciso: isolamento, elaboração e esperança são os alvos — dentro do plano que a equipe conduz. Dessa forma, A leitura como apoio — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+é um estatuto preciso: isolamento, elaboração e esperança são os alvos — dentro do plano que a equipe conduz. Investir tempo em A leitura como apoio ao tratamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-A leitura como apoio no contexto de leitura terapêutica em contextos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com A leitura como apoio em leitura terapêutica em contextos faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com A leitura como apoio ao tratamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Esse cuidado constante com A leitura como apoio em leitura terapêutica em contextos faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. FORMATOS DE PRESCRIÇÃO DE LEITURA
 
@@ -115,11 +115,11 @@ A aula apresenta formatos de prescrição de leitura, e este tópico os organiza
 
 de prescrição: o material e o seu estatuto de evidência —; o objetivo e os efeitos pretendidos —; o acompanhamento e as verificações —; e a articulação com o plano clínico correspondente. A prescrição sem ficha é recomendação solta — o gesto que este curso substitui pelo desenho. Para o aluno, o exercício central é o da ficha completa: prescrever com objetivo.
 
-acompanhamento e verificação declarados — como qualquer intervenção do plano. Por fim, os formatos de prescrição ensinam que leitura clínica se prescreve como intervenção: material, objetivo e verificação compõem a receita narrativa. Dessa forma, Formatos de prescrição de — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+acompanhamento e verificação declarados — como qualquer intervenção do plano. Por fim, os formatos de prescrição ensinam que leitura clínica se prescreve como intervenção: material, objetivo e verificação compõem a receita narrativa. Dessa forma, Formatos de prescrição de — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Formatos de prescrição de no contexto de leitura terapêutica em contextos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Formatos de prescrição de, no estudo de leitura terapêutica em contextos.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Formatos de prescrição de leitura, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Formatos de prescrição de leitura com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Formatos de prescrição de, como se faz em leitura terapêutica em contextos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Formatos de prescrição de leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. ARTICULAÇÃO COM EQUIPES DE SAÚDE
 
@@ -129,11 +129,11 @@ e a equipe recebe os efeitos observados nos dados comuns. A conversa é mantida 
 
 sua recusa pelo paciente são registradas sem drama clínico, porque o componente é de apoio, e o plano maior permanece conduzido pela equipe. Para o aluno, o mapa de articulação declara: os interlocutores, os canais, os momentos e os registros — antes da primeira prescrição. Por fim, a articulação ensina que a leitura clínica é trabalho de equipe: integrada ao cuidado, nunca solitária — a
 
-tese do texto-base desdobrada em gestos. Dessa forma, Articulação com equipes de — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Articulação com equipes de no contexto de leitura terapêutica em contextos, o aluno
+tese do texto-base desdobrada em gestos. Dessa forma, Articulação com equipes de saúde deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Articulação com equipes de no contexto de leitura terapêutica em contextos, o aluno
 
-amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Articulação com equipes de, no estudo de leitura terapêutica em contextos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Articulação com equipes de saúde sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir
 
-tempo em Articulação com equipes de, como se faz em leitura terapêutica em contextos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Articulação com equipes de em leitura terapêutica em contextos faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Articulação com equipes de, como se faz em leitura terapêutica em contextos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Articulação com equipes de em leitura terapêutica em contextos faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. MONITORAMENTO DE EFEITOS
 
@@ -143,25 +143,25 @@ Os registros são breves e contínuos: a leitura feita, a conversa sustentada, o
 
 desenha a ponte para a aula de avaliação de resultados. Note que o monitoramento tem a sua cláusula: os efeitos são relatados à equipe com a proporcionalidade devida — componentes de apoio não se apresentam como causas dos desfechos do plano inteiro. Para o aluno, a regra é a da decisão sobre dados: cada marco produz uma decisão registrada — manter.
 
-ajustar ou encerrar — com a evidência que a sustenta. Por fim, o monitoramento ensina que prescrever sem verificar é recomendar: a leitura clínica séria acompanha os seus efeitos — encontro a encontro. Dessa forma, Monitoramento de efeitos — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+ajustar ou encerrar — com a evidência que a sustenta. Por fim, o monitoramento ensina que prescrever sem verificar é recomendar: a leitura clínica séria acompanha os seus efeitos — encontro a encontro. Dessa forma, Monitoramento de efeitos — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Monitoramento de efeitos no contexto de leitura terapêutica em contextos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Monitoramento de efeitos, no estudo de leitura terapêutica em contextos.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Monitoramento de efeitos no contexto de leitura terapêutica em contextos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Monitoramento de efeitos, no estudo de leitura terapêutica em contextos.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Monitoramento de efeitos, como se faz em leitura terapêutica em contextos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Monitoramento de efeitos, como se faz em leitura terapêutica em contextos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. INTERVENÇÃO COMPLEMENTAR, NUNCA SOLITÁRIA
 
-Leitura clínica é intervenção complementar — integrada ao cuidado, nunca solitária. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a complementaridade declarada é a condição de legitimidade da leitura no contexto clínico. A complementaridade se exerce nos gestos anteriores reunidos: a prescrição com ficha e estatuto —; a articulação com a equipe
+Escuta protege o vínculo de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a complementaridade declarada é a condição de legitimidade da leitura no contexto clínico. A complementaridade se exerce nos gestos anteriores reunidos: a prescrição com ficha e estatuto —; a articulação com a equipe
 
 nos três tempos —; o monitoramento com a comunicação dos efeitos —; e a fronteira respeitada entre o componente de leitura e o tratamento conduzido pela saúde. Cada gesto é examinável — a complementaridade deixa documentos, como toda a arquitetura desta família de cursos. Note que a tese fecha o arco do módulo de contextos: da ficção e da autoajuda à clínica.
 
 da escola à velhice — em todos os territórios, a leitura mediada é componente articulado de cuidados maiores, e é exatamente essa posição que a fortalece. Para o aluno, a verificação final é a da integração: esta leitura está desenhada como componente do plano — com interlocutores, ficha e monitoramento — ou flutua como gesto isolado de boa vontade? Por fim.
 
-a complementaridade fecha a aula ligando clínica a ofício: a leitura terapêutica vale pelo lugar honesto que ocupa no cuidado — integrado, monitorado, nunca solitário. Dessa forma, Intervenção complementar, nunca solitária — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+a complementaridade fecha a aula ligando clínica a ofício: a leitura terapêutica vale pelo lugar honesto que ocupa no cuidado — integrado, monitorado, nunca solitário. Dessa forma, Intervenção complementar, nunca solitária — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Intervenção complementar, nunca solitária no contexto de leitura terapêutica em contextos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Intervenção complementar, nunca solitária, no estudo de leitura terapêutica em contextos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Intervenção complementar, nunca solitária no contexto de leitura terapêutica em contextos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Intervenção complementar, nunca solitária, no estudo de leitura terapêutica em contextos.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Intervenção complementar, nunca solitária, como se faz em leitura terapêutica em contextos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Intervenção complementar, nunca solitária, como se faz em leitura terapêutica em contextos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,20 +169,20 @@ Escreva a ficha de prescrição de leitura de um caso clínico fictício: o mate
 
 O mapa deve incluir a devolução dos efeitos nos dados comuns. Em seguida, tome uma prescrição fictícia em curso e produza sua leitura de marco de monitoramento: os três efeitos observados, a decisão sustentada entre manter, ajustar ou encerrar, e a comunicação à equipe. A leitura deve terminar como decisão documentada. Por último, redija um parágrafo sobre a complementaridade como condição de legitimidade.
 
-declarando os gestos que você adotará. O parágrafo deve concluir com a pergunta de integração aplicada ao seu próximo trabalho clínico. Dessa forma, Atividade e leitura — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+declarando os gestos que você adotará. O parágrafo deve concluir com a pergunta de integração aplicada ao seu próximo trabalho clínico. Dessa forma, Atividade e leitura — trabalhado aqui a partir de leitura terapêutica em contextos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de leitura terapêutica em contextos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de leitura terapêutica em contextos, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de leitura terapêutica em contextos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de leitura terapêutica em contextos, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em leitura terapêutica em contextos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de leitura terapêutica
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em leitura terapêutica em contextos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de leitura terapêutica
 
-em contextos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em leitura terapêutica em contextos que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`LEITURA EM ESCOLAS E BIBLIOTECAS
+em contextos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em leitura terapêutica em contextos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `LEITURA EM ESCOLAS E BIBLIOTECAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. TERRITÓRIOS NATURAIS DA MEDIAÇÃO
 
-Escolas e bibliotecas são territórios naturais da mediação de leitura. A aula apresenta programas de formação de leitores, encontros com narrativas e projetos interdisciplinares, com evidências em aprendizagem e engajamento escolar. Leitura mediada na escola forma leitores — e leitores formados aprendem melhor. Escolas e bibliotecas são territórios naturais da mediação de leitura. Essa é a tese inaugural desta aula.
+Escolas e bibliotecas são territórios naturais da mediação de leitura. A aula apresenta programas de formação de leitores, encontros com narrativas e projetos interdisciplinares, com evidências em aprendizagem e engajamento escolar. Leitura mediada na escola forma leitores — e leitores formados aprendem melhor. Método sustenta boas práticas com método ao longo do tempo. Essa é a tese inaugural desta aula.
 
 e sua imagem territorial indica a estrutura: a mediação não invade esses ambientes — encontra neles a sua casa institucional. A escola concentra o público em formação, os tempos organizados e os objetivos pedagógicos declarados — o ambiente onde a leitura mediada se articula com o currículo e com o desenvolvimento. A biblioteca concentra o acervo, o espaço de leitura
 
@@ -190,9 +190,9 @@ e a tradição de acesso livre ao livro — o ambiente onde a mediação encontr
 
 suas condições: a escola pede a articulação com os professores e o calendário pedagógico; a biblioteca pede a negociação com a instituição e o seu público espontâneo. O mediador entra com o desenho correspondente, e não apenas com o repertório. Para o aluno, a pergunta inaugural de cada território é a da articulação: que instituição é esta, com que objetivos.
 
-tempos e interlocutores o meu trabalho se desenhará? Por fim, os territórios naturais ensinam que mediar é habitar instituições: escola e biblioteca são as casas da leitura — e o mediador aprende a arquitetura de cada uma. Dessa forma, Territórios naturais da mediação — trabalhado aqui a partir de leitura em escolas e — deixa de ser apenas um conteudo
+tempos e interlocutores o meu trabalho se desenhará? Por fim, os territórios naturais ensinam que mediar é habitar instituições: escola e biblioteca são as casas da leitura — e o mediador aprende a arquitetura de cada uma. Dessa forma, Territórios naturais da mediação — trabalhado aqui a partir de leitura em escolas e — deixa de ser apenas um conteúdo
 
-da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Territórios naturais da mediação no contexto de leitura em escolas e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Territórios naturais da mediação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. PROGRAMAS DE FORMAÇÃO DE LEITORES
 
@@ -202,11 +202,11 @@ desenvolvimento é o dos anos seguintes: os círculos de leitura, os encontros c
 
 Note que os três programas formam uma escada: o leitor formado é o que passou do hábito à profundidade e dela à autonomia. O programa que estaciona na etapa inicial forma consumidores de sessão — o que a formação de leitores existe para superar. Para o aluno, o desenho do programa declara a etapa e os gestos correspondentes: onde este público está na escada.
 
-e que degrau o trabalho construirá. Por fim, os programas de formação ensinam que formar leitores é uma escada desenhada: hábito, profundidade e autonomia — três degraus, um percurso. Dessa forma, Programas de formação de — trabalhado aqui a partir de leitura em escolas e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+e que degrau o trabalho construirá. Por fim, os programas de formação ensinam que formar leitores é uma escada desenhada: hábito, profundidade e autonomia — três degraus, um percurso. Dessa forma, Programas de formação de leitores deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Programas de formação de no contexto de leitura em escolas e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Programas de formação de, no estudo de leitura em escolas e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Programas de formação de leitores, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Programas de formação de leitores com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Programas de formação de, como se faz em leitura em escolas e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Programas de formação de leitores sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. ENCONTROS COM NARRATIVAS
 
@@ -216,11 +216,11 @@ formato do pertencimento literário: a narrativa ganha o rosto de quem a fez —
 
 contação constrói o hábito; o encontro com o autor constrói o pertencimento; a conversa constrói a autonomia interpretativa. O programa que usa só um formato empobrece a formação. Para o aluno, o calendário de encontros declara: os formatos, as suas funções na escada e a sequência do percurso — desenhados como programa, e não como eventos soltos. Por fim, os
 
-encontros com narrativas ensinam que o programa se faz de eventos articulados: contar, encontrar e conversar são os três gestos — na ordem da formação. Dessa forma, Encontros com narrativas — trabalhado aqui a partir de leitura em escolas e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+encontros com narrativas ensinam que o programa se faz de eventos articulados: contar, encontrar e conversar são os três gestos — na ordem da formação. Esse cuidado com Encontros com narrativas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Encontros com narrativas no contexto de leitura em escolas e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Encontros com narrativas, como se faz em leitura em escolas e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Encontros com narrativas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Encontros com narrativas com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Encontros com narrativas dentro de leitura em escolas e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Encontros com narrativas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 4. PROJETOS INTERDISCIPLINARES
 
@@ -230,25 +230,25 @@ a aula de artes — os personagens como imagens e corpos. A mediação de leitur
 
 entra na escola sem os interlocutores produz eventos; o que entra com eles produz currículo. Para o aluno, o desenho do projeto declara: o território comum, os professores articulados e as travessias de cada área — antes do primeiro encontro. Por fim, os projetos interdisciplinares ensinam que a narrativa conecta saberes: a história é a ponte — e a mediação constrói as margens.
 
-Dessa forma, Projetos interdisciplinares — trabalhado aqui a partir de leitura em escolas e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Projetos interdisciplinares no contexto de leitura em escolas e, o aluno amplia seu repertorio de leitura da realidade
+Dessa forma, Projetos interdisciplinares deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Projetos interdisciplinares no contexto de leitura em escolas e, o aluno amplia seu repertório de leitura da realidade
 
-clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Projetos interdisciplinares, como se faz em leitura em escolas e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Projetos interdisciplinares dentro de leitura em
+clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Projetos interdisciplinares significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Projetos interdisciplinares dentro de leitura em
 
-escolas e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Projetos interdisciplinares, no estudo de leitura em escolas e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+escolas e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Projetos interdisciplinares deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 5. LEITORES QUE APRENDEM MELHOR
 
-Leitura mediada na escola forma leitores — e leitores formados aprendem melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula com a evidência e a proporcionalidade devidas. A evidência acumula-se nos dois sentidos: a leitura mediada regular associa-se a vocabulário mais rico, compreensão mais profunda e engajamento escolar maior — os indicadores nomeados no texto-base —; e o
+Estudo contínuo mantém o repertório profissional vivo e atualizado de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula com a evidência e a proporcionalidade devidas. A evidência acumula-se nos dois sentidos: a leitura mediada regular associa-se a vocabulário mais rico, compreensão mais profunda e engajamento escolar maior — os indicadores nomeados no texto-base —; e o
 
 engajamento sustenta a aprendizagem nas áreas que a leitura atravessa, do projeto interdisciplinar à autonomia da juventude. O leitor formado é, também, o aluno que sustenta a atenção, infere, argumenta — as operações que toda aprendizagem exercita. Note que a tese tem a sua fronteira declarada: a leitura mediada não substitui o ensino, nem garante desfechos individuais — é um componente dos ambientes de aprendizagem.
 
 com efeitos moderados e acumulativos. A proporcionalidade, aqui, é a forma da defesa do programa diante da instituição. Para o aluno, a comunicação dos efeitos à escola segue a regra: indicadores nomeados, tamanhos declarados, e o programa avaliado nos marcos correspondentes. Por fim, os leitores formados fecham a aula ligando mediação a aprendizagem: a escola que medeia bem forma leitores — e leitores aprendem melhor.
 
-em todas as áreas. Dessa forma, Leitores que aprendem melhor — trabalhado aqui a partir de leitura em escolas e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Leitores que aprendem melhor no contexto de leitura em escolas e, o aluno
+em todas as áreas. Dessa forma, Leitores que aprendem melhor deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Leitores que aprendem melhor no contexto de leitura em escolas e, o aluno
 
-amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Leitores que aprendem melhor, como se faz em leitura em escolas e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Leitores que aprendem melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse
 
-aprofundamento em Leitores que aprendem melhor dentro de leitura em escolas e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Leitores que aprendem melhor em leitura em escolas e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+aprofundamento em Leitores que aprendem melhor dentro de leitura em escolas e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Leitores que aprendem melhor em leitura em escolas e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,20 +256,20 @@ Compare dois territórios fictícios — uma escola e uma biblioteca — pelas s
 
 cada etapa. O programa deve demonstrar a progressão. Em seguida, planeje um projeto interdisciplinar fictício com a narrativa como território comum: as áreas articuladas, os professores envolvidos e as travessias desenhadas. O plano deve mostrar a articulação real, e não a intenção. Por último, redija um parágrafo sobre a formação de leitores como investimento escolar, declarando os indicadores que você
 
-acompanhará. O parágrafo deve concluir com a pergunta de degrau aplicada ao público do seu próximo programa. Dessa forma, Atividade e leitura — trabalhado aqui a partir de leitura em escolas e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+acompanhará. O parágrafo deve concluir com a pergunta de degrau aplicada ao público do seu próximo programa. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de leitura em escolas e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de leitura em escolas e, sustenta uma pratica mais consistente, porque organiza a observacao.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo com constância. Teoria sem aplicação permanece abstrata; aplicação sem teoria perde direção, critério e memória do próprio percurso com método com critério ao longo do tempo.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em leitura em escolas e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de leitura em
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de leitura em
 
-escolas e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em leitura em escolas e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`LEITURA EM CONTEXTOS DE CUIDADO COM IDOSOS
+escolas e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em leitura em escolas e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `LEITURA EM CONTEXTOS DE CUIDADO COM IDOSOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. MEMÓRIA, COGNIÇÃO, VÍNCULO E HUMOR
 
-Com idosos, a leitura e a narração trabalham memória, cognição, vínculo e humor. A aula apresenta técnicas de reminiscência, adaptações para condições de saúde e formatos de encontros em lares e instituições. Ler e narrar com idosos é honrar histórias vividas — e estimular as que ainda se vivem. Com idosos, a leitura e a narração trabalham memória, cognição, vínculo e humor.
+Com idosos, a leitura e a narração trabalham memória, cognição, vínculo e humor. A aula apresenta técnicas de reminiscência, adaptações para condições de saúde e formatos de encontros em lares e instituições. Ler e narrar com idosos é honrar histórias vividas — e estimular as que ainda se vivem. Revisar condutas com honestidade fortalece a competência técnica com método de forma consistente.
 
 Essa é a enumeração do texto-base, e seus quatro alvos formam o mapa deste contexto — o mais denso dos territórios de cuidado deste curso. A memória é trabalhada pela reminiscência estruturada do módulo etário: a vida revisitada em capítulos, com o exercício contínuo de recordar e sequenciar. A cognição é trabalhada pelo exercício da escuta e da conversa: a atenção sustentada.
 
@@ -277,9 +277,9 @@ a inferência, o vocabulário exercitado sessão após sessão — a manutençã
 
 — o efeito documentado da reminiscência. Note que os quatro alvos se sustentam em ciclo: o vínculo sustenta a regularidade; a regularidade exercita a cognição; o exercício devolve a experiência de capacidade; a capacidade alimenta o humor. O programa bem desenhado mantém o ciclo inteiro. Para o aluno, a pergunta inaugural é a do mapa: que alvos este contexto pede.
 
-e que desenho de sessões os sustenta simultaneamente? Por fim, os quatro alvos ensinam que ler e narrar com idosos é um cuidado completo: memória, cognição, vínculo e humor — no mesmo gesto, sessão após sessão. Dessa forma, Memória, cognição, vínculo e — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteudo da
+e que desenho de sessões os sustenta simultaneamente? Por fim, os quatro alvos ensinam que ler e narrar com idosos é um cuidado completo: memória, cognição, vínculo e humor — no mesmo gesto, sessão após sessão. Dessa forma, Memória, cognição, vínculo e — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Memória, cognição, vínculo e no contexto de leitura em contextos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Memória, cognição, vínculo e humor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. TÉCNICAS DE REMINISCÊNCIA
 
@@ -289,11 +289,11 @@ como detonador: a fotografia antiga devolvida à conversa — com a história qu
 
 Note que as técnicas têm as suas dosagens: o tema doloroso oferecido com a proteção devida — a perda nomeada quando a pessoa a traz, nunca extraída pela pergunta — e a sessão encerrada com a continência do tema mobilizado. Para o aluno, o plano de reminiscência declara: a técnica, os capítulos, as perguntas-guia e a dosagem dos temas — antes do primeiro encontro.
 
-Por fim, as técnicas de reminiscência ensinam que recordar é um método: temas, imagens e coletividade são os caminhos — e a dosagem é a sua ética. Dessa forma, Técnicas de reminiscência — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, as técnicas de reminiscência ensinam que recordar é um método: temas, imagens e coletividade são os caminhos — e a dosagem é a sua ética. Dessa forma, Técnicas de reminiscência — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Técnicas de reminiscência no contexto de leitura em contextos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Técnicas de reminiscência, no estudo de leitura em contextos de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Técnicas de reminiscência no contexto de leitura em contextos de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Técnicas de reminiscência, no estudo de leitura em contextos de.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Técnicas de reminiscência, como se faz em leitura em contextos de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Técnicas de reminiscência, como se faz em leitura em contextos de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. ADAPTAÇÕES PARA CONDIÇÕES DE SAÚDE
 
@@ -303,11 +303,11 @@ A adaptação cognitiva é o segundo eixo: os quadros de declínio pedem sessõe
 
 que as adaptações se compõem no público real: o idoso com declínio cognitivo e baixa audição institucionalizado pede as três adaptações simultâneas — e a ficha de condições precede a escolha do repertório, como este curso estabeleceu desde o módulo de contextos. Para o aluno, a ficha de condições declara: sensorial, cognitiva e motora — com os ajustes correspondentes de cada sessão.
 
-Por fim, as condições de saúde ensinam que adaptar é incluir: o trabalho com idosos começa no corpo presente — e o desenho honra esse corpo antes da história. Dessa forma, Adaptações para condições de — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, as condições de saúde ensinam que adaptar é incluir: o trabalho com idosos começa no corpo presente — e o desenho honra esse corpo antes da história. Dessa forma, Adaptações para condições de saúde deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Adaptações para condições de no contexto de leitura em contextos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Adaptações para condições de, no estudo de leitura em contextos de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Adaptações para condições de saúde, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Adaptações para condições de saúde com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Adaptações para condições de, como se faz em leitura em contextos de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Adaptações para condições de saúde sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. ENCONTROS EM LARES E INSTITUIÇÕES
 
@@ -317,25 +317,25 @@ encontro institucional é o formato do grupo: a roda do lar, a sala comum, o cal
 
 autorizações e a presença dos profissionais do lar — a articulação que este curso estabeleceu como gesto inaugural de todo contexto. O encontro que ignora a instituição hospedeira produz conflitos; o que a inclui produz programas. Para o aluno, o desenho do arranjo declara: o formato, o espaço, a cadência e os interlocutores da casa — antes do primeiro encontro.
 
-Por fim, os encontros ensinam que o lar desenha o gesto: domicílio, instituição ou família — cada ambiente com o seu formato de encontro. Dessa forma, Encontros em lares e — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os encontros ensinam que o lar desenha o gesto: domicílio, instituição ou família — cada ambiente com o seu formato de encontro. Dessa forma, Encontros em lares e instituições deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Encontros em lares e no contexto de leitura em contextos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Encontros em lares e, no estudo de leitura em contextos de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Encontros em lares e instituições, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Encontros em lares e instituições com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Encontros em lares e, como se faz em leitura em contextos de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Encontros em lares e instituições sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. HONRAR HISTÓRIAS VIVIDAS
 
-Ler e narrar com idosos é honrar histórias vividas — e estimular as que ainda se vivem. Essa é a tese de fechamento do texto-base, e este tópico a formula em seus dois tempos: o passado honrado e o presente estimulado. Honrar o vivido é o gesto da escuta integral: a história da pessoa recebida como obra — com o seu peso.
+Cuidado ético sustenta a confiança profissional construída de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula em seus dois tempos: o passado honrado e o presente estimulado. Honrar o vivido é o gesto da escuta integral: a história da pessoa recebida como obra — com o seu peso.
 
 a sua completude e a sua dignidade de capítulo final ainda em escrita. Estimular o que se vive é o gesto do presente: a sessão de leitura como acontecimento da semana, a conversa que continua, o repertório novo que entra — a prova viva de que a narrativa continua. Note que os dois tempos se sustentam: o idoso honrado no
 
 passado narra o presente com interesse; o estimulado no presente revisita o passado com prazer. A sessão bem desenhada mantém os dois tempos em conversa. Para o aluno, a verificação final de cada programa é a dos dois tempos: este trabalho honrou as histórias vividas — e estimulou as que ainda se vivem? Por fim, honrar histórias fecha a aula
 
-e o módulo de contextos ligando memória a presente: o contador com idosos é escriba do passado e animador do presente — no mesmo encontro. Dessa forma, Honrar histórias vividas — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+e o módulo de contextos ligando memória a presente: o contador com idosos é escriba do passado e animador do presente — no mesmo encontro. Dessa forma, Honrar histórias vividas — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Honrar histórias vividas no contexto de leitura em contextos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Honrar histórias vividas, no estudo de leitura em contextos de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Honrar histórias vividas no contexto de leitura em contextos de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Honrar histórias vividas, no estudo de leitura em contextos de.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Honrar histórias vividas, como se faz em leitura em contextos de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Honrar histórias vividas, como se faz em leitura em contextos de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,14 +343,14 @@ Desenhe um programa completo de leitura e narração para um lar fictício: os q
 
 deve preceder qualquer escolha de repertório. Em seguida, compare os três formatos de encontro — domiciliar, institucional e familiar — para um mesmo perfil fictício de idoso, justificando a escolha do arranjo. A comparação deve incluir a negociação com a instituição quando cabível. Por último, redija um parágrafo sobre honrar histórias vividas estimulando as presentes, declarando os dois tempos do
 
-seu desenho. O parágrafo deve concluir com a pergunta de ciclo aplicada ao programa que você desenhará. Dessa forma, Atividade e leitura — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+seu desenho. O parágrafo deve concluir com a pergunta de ciclo aplicada ao programa que você desenhará. Dessa forma, Atividade e leitura — trabalhado aqui a partir de leitura em contextos de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de leitura em contextos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de leitura em contextos de, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de leitura em contextos de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de leitura em contextos de, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em leitura em contextos de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de leitura em
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em leitura em contextos de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de leitura em
 
-contextos de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em leitura em contextos de que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`AVALIAÇÃO DE RESULTADOS DA BIBLIOTERAPIA
+contextos de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em leitura em contextos de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `AVALIAÇÃO DE RESULTADOS DA BIBLIOTERAPIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -364,9 +364,9 @@ Os relatos de experiência são o instrumento qualitativo: o que os participante
 
 retrato parcial — e a prática responsável exige o retrato inteiro. Para o aluno, a pergunta inaugural é a do sistema: que instrumentos, em que marcos, com que decisões correspondentes — declarados antes do programa começar? Por fim, a avaliação ensina que medir efeitos é um sistema de três lentes: escala, comportamento e relato — juntas, o retrato dos resultados.
 
-Dessa forma, Medir efeitos com instrumentos — trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Medir efeitos com instrumentos no contexto de avaliação de resultados da, o aluno amplia seu
+Investir tempo em Medir efeitos com instrumentos e observação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Medir efeitos com instrumentos no contexto de avaliação de resultados da, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Medir efeitos com instrumentos dentro de avaliação de resultados da tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Medir efeitos com instrumentos e observação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 2. FORMAS DE MEDIR EFEITOS
 
@@ -376,11 +376,11 @@ o engajamento com a leitura, a produção dos alunos — os marcos do programa d
 
 — com as evidências que as sustentam. A medição sem decisão correspondente é arquivo morto. Para o aluno, o desenho de medição declara: os instrumentos por contexto, os marcos e as decisões que eles autorizam. Por fim, as formas de medir ensinam que avaliar é contextual: cada território tem os seus instrumentos — e a proporcionalidade é a regra comum. Dessa forma, Formas de medir
 
-efeitos — trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Formas de medir efeitos no contexto de avaliação de resultados da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a
+efeitos — trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Formas de medir efeitos no contexto de avaliação de resultados da, o aluno amplia seu repertório de leitura da realidade clínica e passa a
 
-reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Formas de medir efeitos, como se faz em avaliação de resultados da, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Formas de medir efeitos dentro de avaliação de resultados
+reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Formas de medir efeitos, como se faz em avaliação de resultados da, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formas de medir efeitos dentro de avaliação de resultados
 
-da tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Formas de medir efeitos em avaliação de resultados da que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+da também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Formas de medir efeitos em avaliação de resultados da que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 3. DOCUMENTAR PROGRESSOS
 
@@ -390,11 +390,11 @@ decisões com as suas justificativas. Cada elemento é breve — o registro é i
 
 programa sem documentação é uma narrativa do mediador sobre o próprio trabalho — a forma mais fraca de evidência. Para o aluno, o teste é o da reconstrução: este programa poderia ser examinado, continuado ou auditado a partir dos meus documentos? Por fim, documentar ensina que progressos precisam de memória: o registro é a avaliação que sobrevive à sessão — e sustenta a próxima decisão.
 
-Dessa forma, Documentar progressos — trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Documentar progressos no contexto de avaliação de resultados da, o aluno amplia seu repertorio de leitura da realidade clinica e passa
+Dessa forma, Documentar progressos — trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Documentar progressos no contexto de avaliação de resultados da, o aluno amplia seu repertório de leitura da realidade clínica e passa
 
-a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Documentar progressos, no estudo de avaliação de resultados da, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Documentar progressos, como se faz em avaliação de resultados da.
+a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Documentar progressos, no estudo de avaliação de resultados da, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Documentar progressos, como se faz em avaliação de resultados da.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Documentar progressos dentro de avaliação de resultados da tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Documentar progressos dentro de avaliação de resultados da também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 4. AJUSTAR PROGRAMAS
 
@@ -404,25 +404,25 @@ a cadência é redesenhada —; os instrumentos — a escala que não capturou o
 
 e não à frustração do momento — o programa bom se redesenha sobre evidências, e o ruim se abandona sobre impressões. A diferença é o instrumento: a medição que separa as duas coisas. Para o aluno, a regra é a do marco decisório: cada revisão produz ajustes declarados — ou a decisão fundamentada de não ajustar, com a evidência correspondente.
 
-Por fim, ajustar ensina que avaliar é redesenhar: os dados dos marcos são o material da próxima versão do programa — a prática que aprende consigo mesma. Dessa forma, Ajustar programas — trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, ajustar ensina que avaliar é redesenhar: os dados dos marcos são o material da próxima versão do programa — a prática que aprende consigo mesma. Dessa forma, Ajustar programas — trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Ajustar programas no contexto de avaliação de resultados da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Ajustar programas, no estudo de avaliação de resultados da, sustenta uma
+o planejamento e a condução do trabalho profissional. Ao aprofundar Ajustar programas no contexto de avaliação de resultados da, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Ajustar programas, no estudo de avaliação de resultados da, sustenta uma
 
-pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Ajustar programas, como se faz em avaliação de resultados da, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+pratica mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Ajustar programas, como se faz em avaliação de resultados da, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. PRÁTICA RESPONSÁVEL SE COMPROVA COM DADOS
 
-Avaliar é o que transforma boas intenções em prática responsável — e prática responsável se comprova com dados. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do arco dos contextos. A comprovação tem os seus destinatários: o público, que recebe um trabalho cujos efeitos são verificados e declarados —; a instituição, que investe sobre
+O registro cuidadoso das sessões sustenta a memória do processo e qualifica as decisões seguintes de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do arco dos contextos. A comprovação tem os seus destinatários: o público, que recebe um trabalho cujos efeitos são verificados e declarados —; a instituição, que investe sobre
 
 evidências examináveis —; e a profissão, cuja confiança pública depende de que cada praticante sustente os padrões. Os dados do programa — as escalas, os engajamentos, os relatos — são a moeda dessa confiança. Note que a tese fecha o módulo conectando-o aos fundamentos: a biblioterapia como prática baseada em evidências, anunciada no primeiro módulo, realiza-se aqui — no desenho avaliativo que acompanha cada programa
 
 do primeiro ao último encontro. Para o aluno, a verificação final é a da comprovação: diante deste programa, sei dizer o que medi, o que os dados mostraram, e que ajustes eles sustentaram? Por fim, a prática comprovada fecha a aula ligando intenção a evidência: boas intenções avaliadas viram prática responsável — e a responsabilidade se demonstra com dados. Dessa forma, Prática responsável se comprova
 
-— trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Prática responsável se comprova no contexto de avaliação de resultados da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer
+— trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prática responsável se comprova no contexto de avaliação de resultados da, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
 
-com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Prática responsável se comprova, como se faz em avaliação de resultados da, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Prática responsável se comprova dentro de avaliação de resultados da
+com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Prática responsável se comprova com dados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse aprofundamento em Prática responsável se comprova dentro de avaliação de resultados da
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Prática responsável se comprova, no estudo de avaliação de resultados da, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Prática responsável se comprova com dados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Desenhe o sistema de avaliação de um programa fictício nos três instrumentos
 
 A documentação deve passar no teste da reconstrução por um terceiro. Em seguida, tome um programa fictício em andamento e produza sua leitura de marco: o que os três instrumentos mostraram, que ajustes eles sustentam e quais foram recusados — com as evidências. A leitura deve terminar como redesenho registrado. Por último, redija um parágrafo sobre a avaliação como transformação de intenções em prática responsável.
 
-declarando os destinatários da sua comprovação. O parágrafo deve concluir com a pergunta de dados que você fará ao encerrar cada programa. Dessa forma, Atividade e leitura — trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+declarando os destinatários da sua comprovação. O parágrafo deve concluir com a pergunta de dados que você fará ao encerrar cada programa. Dessa forma, Atividade e leitura — trabalhado aqui a partir de avaliação de resultados da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de avaliação de resultados da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em avaliação de resultados da, significa construir uma base solida para as proximas etapas da formacao.
+Ao aprofundar Atividade e leitura no contexto de avaliação de resultados da, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em avaliação de resultados da, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de avaliação de resultados da tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de avaliação de resultados da.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de avaliação de resultados da também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de avaliação de resultados da.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em avaliação de resultados da que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em avaliação de resultados da que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`
 ];

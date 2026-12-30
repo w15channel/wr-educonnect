@@ -87,7 +87,6 @@ Escolha por fim uma das reformulações mais utilizadas durante a semana para re
 mantém os demais registros deste curso, para relê-lo ao final do módulo inteiro e observar, com evidência escrita, quanto a relação com a própria voz interna já começou a se transformar através da prática deliberada dessas reformulações justas. Se desejar, compartilhe uma reformulação bem-sucedida com uma pessoa de confiança, explicando como o tom de treinador respeitoso foi aplicado sobre uma crítica interna recente. Falar
 
 sobre a própria voz em voz alta, com quem escuta sem julgar, consolida a nova linguagem melhor do que o registro solitário. Ao final do primeiro mês, releia o diário e registre quais reformulações já aparecem espontaneamente nos momentos de frustração, antes de qualquer esforço deliberado. Guarde esse balanço junto dos registros semanais, formando o arquivo evolutivo da sua reforma linguística interna nos meses seguintes.`,
-
   `PENSAMENTOS AUTOMÁTICOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ a consulta à ficha começa a acontecer mentalmente, sem necessidade de abrir o 
 aparecer espontaneamente em situações novas, mesmo sem consulta deliberada às fichas construídas no início da prática cotidiana proposta nesta aula específica do módulo. Guarde as fichas no mesmo lugar onde você mantém os demais documentos deste curso, acrescentando novos pensamentos ao inventário sempre que um padrão automático particularmente poderoso e recorrente chamar a sua atenção nas semanas seguintes de vida prática.
 
 Acrescente um quarto pensamento especialmente poderoso identificado nas próximas semanas de observação. Repita o mesmo procedimento: situação típica, evidências a favor e contra, duas interpretações alternativas e a formulação revisada proporcional aos fatos. Com o tempo, o inventário se transforma em um manual pessoal de investigação mental, consultável sempre que a mente automática tentar comandar decisões sem exame prévio de evidências.`,
-
   `EMOÇÕES E AUTOVALOR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ Escolha por fim uma emoção recorrente identificada no registro semanal e prati
 força suficiente para merecer registro escrito no caderno pessoal dedicado ao exercício. Guarde o registro semanal e a escolha deliberada feita ao final dele no mesmo lugar onde você mantém os demais documentos deste curso, formando o arquivo inicial da sua nova política interna de escuta emocional sem condenação identitária automática. Some ao registro semanal uma coluna adicional dedicada ao pedido atendido.
 
 registrando se a resposta prática oferecida à emoção identificada correspondeu ao que foi efetivamente executado por você nos dias seguintes a cada registro emocional importante realizado. Essa coluna de verificação transforma o diário de escuta em um instrumento de aprendizagem comportamental sobre a própria capacidade crescente de traduzir sentimentos em ações proporcionais e dignas nas situações concretas da sua vida adulta.`,
-
   `ESCREVER-SE COM JUSTIÇA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ de bom durante aquele episódio específico, mesmo que os resultados finais tenh
 Guarde os três textos produzidos nesta semana no caderno pessoal dedicado a este curso, relendo-os sempre que a narrativa automática voltar a apresentar qualquer um daqueles episódios antigos como prova definitiva da sua inadequação pessoal permanente diante de si mesmo e dos outros. Escolha ainda um episódio menor e mais recente do seu cotidiano para aplicar o mesmo formato narrativo de quatro
 
 elementos em um texto curto ainda nesta semana. Um erro de trabalho da semana passada, uma conversa difícil com um familiar próximo, uma decisão adiada por medo de julgamento alheio recentes. Escrever esse episódio menor com fatos, esforço, circunstâncias e o que foi feito de bom treina o formato justo em terreno emocional menos carregado, antes dos episódios históricos mais dolorosos da sua biografia.`,
-
   `PRÁTICAS DE AUTOCOMPAIXÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -396,7 +392,7 @@ episódio pequeno respondido com a voz de amigo querido treina o repertório lin
 
 de amigo querido que você formulou internamente sobre a própria situação difícil enfrentada naquele momento específico زندگی. Comparar o tom das duas respostas lado a lado no papel, com a distância visual que a escrita oferece à auto-observação honesta dos próprios processos mentais recorrentes, torna visível a injustiça da voz severa habitual com uma clareza que a ruminação silenciosa jamais alcança sozinha na solidão dos
 
-pensamentos circulares noturnos acumulados ao longo de semanas inteiras de autocondenação automática praticada sem qualquer exame deliberado dos fatos completos envolvidos em cada episódio de falha ou de inadequação percebida. A compreensão de Falar consigo como falaria em práticas de autocompaixão não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
+pensamentos circulares noturnos acumulados ao longo de semanas inteiras de autocondenação automática praticada sem qualquer exame deliberado dos fatos completos envolvidos em cada episódio de falha ou de inadequação percebida. Esse cuidado com Falar consigo como falaria com um amigo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
 4. AUTOCOMPAIXÃO NÃO É PREGUIÇA NEM INDULGÊNCIA
 
@@ -438,5 +434,5 @@ elevada da rotina pessoal contemporânea de qualquer ser humano adulto em perman
 
 consigo mesmo sobre a prática continuada da autocompaixão nas próximas semanas de vida prática e relacional contemporânea avaliadas com justiça proporcional crescente. A frase pode ser simples e concreta, no formato a partir de hoje, diante dos meus erros e sofrimentos cotidianos, falarei comigo como falaria com um amigo querido nas mesmas circunstâncias concretas da vida dele. Guarde os três textos produzidos neste
 
-exercício semanal no mesmo caderno pessoal dedicado ao curso inteiro, formando o documento fundador da sua nova política interna de gentileza deliberada consigo mesmo. Dessa forma, Atividade prática — trabalhado aqui a partir de práticas de autocompaixão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
+exercício semanal no mesmo caderno pessoal dedicado ao curso inteiro, formando o documento fundador da sua nova política interna de gentileza deliberada consigo mesmo. Dessa forma, Atividade prática — trabalhado aqui a partir de práticas de autocompaixão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`
 ];

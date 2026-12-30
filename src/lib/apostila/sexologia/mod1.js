@@ -1,7 +1,7 @@
 // Apostila de Sexologia — Módulo 1: Fundamentos da sexualidade integrativa.
 // A ordem acompanha as aulas de sexualityCurriculum.js.
 export default [
-`SEXUALIDADE HUMANA E INTEGRALIDADE
+  `SEXUALIDADE HUMANA E INTEGRALIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -17,7 +17,7 @@ A integralidade, portanto, é o compromisso desta apostila: estudar a sexualidad
 
 A pessoa que procura ajuda traz um entrelaçamento de fatores, e o bom trabalho em sexologia começa exatamente por enxergar esse entrelaçamento com clareza, respeito e método técnico adequado a cada situação apresentada. Esta aula inaugural convida você a calibrar seu olhar: ver sexualidade como linguagem humana ampla, presente antes, durante e depois de qualquer contato erótico. Esse olhar ampliado
 
-é a fundação sobre a qual todas as demais aulas deste módulo — e deste curso inteiro — serão construídas com rigor e responsabilidade profissional. A compreensao de Sexualidade vai muito além em sexualidade humana e integralidade nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+é a fundação sobre a qual todas as demais aulas deste módulo — e deste curso inteiro — serão construídas com rigor e responsabilidade profissional. A compreensão de Sexualidade vai muito além do ato sexual não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método.
 
 2. AS DIMENSÕES BIOPSICOSSOCIAIS DA SEXUALIDADE
 
@@ -31,7 +31,7 @@ de tratar cada dimensão isoladamente, como se fossem compartimentos estanques. 
 
 A formação profissional em sexologia é, nesse sentido, uma formação em complexidade humana. Quem domina as três dimensões conversa com médicos, psicólogos, educadores e religiosos sem perder a própria voz técnica — e cuida de pessoas inteiras, nunca de sintomas isolados do resto da vida que os produziu e os mantém. Quando As dimensões biopsicossociais da e trabalhado em sexualidade humana e
 
-integralidade com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Ao longo da formacao em sexualidade humana e integralidade, As dimensões biopsicossociais da sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+integralidade com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Ao longo da formação em sexualidade humana e integralidade, As dimensões biopsicossociais da será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. SEXUALIDADE AO LONGO DE TODA A VIDA
 
@@ -45,7 +45,7 @@ não têm vida sexual causa dano real ao silenciar necessidades legítimas. Muda
 
 e cuidado em saúde; a idosa, reconhecimento e adaptação. Essa progressão é o mapa que orienta a atuação do profissional em diferentes públicos, sempre com linguagem ajustada a quem está à sua frente naquele momento. Estudar a sexualidade em perspectiva de ciclo vital prepara você para a realidade do consultório: raramente chega apenas uma queixa; chega uma pessoa com uma história inteira atravessando aquela queixa.
 
-Quem vê a história completa atende melhor — e é exatamente esse profissional que esta formação se propõe a construir com você nesta jornada. Esse aprofundamento em Sexualidade ao longo de dentro de sexualidade humana e integralidade tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+Quem vê a história completa atende melhor — e é exatamente esse profissional que esta formação se propõe a construir com você nesta jornada. Esse aprofundamento em Sexualidade ao longo de toda a vida também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. CULTURA, NORMAS E DIVERSIDADE DE EXPRESSÃO
 
@@ -59,7 +59,7 @@ faz com critérios científicos, avaliação individualizada e atenção ao cont
 
 segundos se o profissional é seguro para falar — e essa percepção decide se ele receberá ajuda de qualidade ou nova camada de vergonha silenciosa. A formação em sexologia forma, portanto, profissionais capazes de habitar a diversidade humana sem perder o eixo técnico. Você não precisa gostar de tudo que existe; precisa compreender, respeitar e atuar com competência sobre o
 
-que as pessoas realmente vivem — que é sempre mais diverso do que os manuais de boa conduta costumam imaginar para todos. E esse conjunto de atencao a Cultura, normas e diversidade em sexualidade humana e integralidade que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+que as pessoas realmente vivem — que é sempre mais diverso do que os manuais de boa conduta costumam imaginar para todos. E esse conjunto de atencao a Cultura, normas e diversidade em sexualidade humana e integralidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 5. O QUE A ABORDAGEM INTEGRATIVA MUDA NA PRÁTICA
 
@@ -73,13 +73,13 @@ O público percebe a incompletude: informação parcial não protege ninguém, e
 
 Redes de profissionais — médicos, psicólogos, fisioterapeutas, assistentes sociais — são parte da atuação, não sinal de fracasso pessoal ou incompetência técnica. A integralidade, enfim, é compromisso com a pessoa inteira. Quando você atua assim, a sexualidade deixa de ser assunto proibido ou técnico demais e vira o que sempre foi: uma dimensão humana central, digna de estudo sério, cuidado qualificado e conversa
 
-aberta em todas as fases da vida e em todas as configurações possíveis de existência. Esse cuidado constante com O que a abordagem em sexualidade humana e integralidade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em sexualidade humana e integralidade fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+aberta em todas as fases da vida e em todas as configurações possíveis de existência. Esse cuidado constante com O que a abordagem em sexualidade humana e integralidade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em sexualidade humana e integralidade fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Para consolidar esta aula, elabore um mapa pessoal das dimensões da sexualidade: escreva um exemplo real (sem identificar terceiros) em que as dimensões biológica, psicológica e cultural se cruzaram. Identifique qual dimensão costuma passar despercebida no seu próprio olhar e por quê, com honestidade reflexiva e sem julgamento severo sobre si mesmo. Em seguida, escolha uma notícia, filme ou campanha publicitária que fale de
 
-sexualidade e analise criticamente: que dimensões da sexualidade aparecem, quais são silenciadas, que padrão de corpo ou comportamento é apresentado como ideal. Esse exercício desenvolve o olhar midiático que você usará no atendimento e na educação em sexualidade profissional. Para aprofundar, releia a definição de saúde sexual da Organização Mundial da Saúde e observe como ela inclui bem-estar físico, emocional, mental e social — não
+sexualidade e análise criticamente: que dimensões da sexualidade aparecem, quais são silenciadas, que padrão de corpo ou comportamento é apresentado como ideal. Esse exercício desenvolve o olhar midiático que você usará no atendimento e na educação em sexualidade profissional. Para aprofundar, releia a definição de saúde sexual da Organização Mundial da Saúde e observe como ela inclui bem-estar físico, emocional, mental e social — não
 
 apenas ausência de doença. Estude também materiais de fontes confiáveis de saúde pública sobre sexualidade ao longo da vida, comparando as etapas com o que esta aula apresentou em detalhes. Registre suas impressões em um caderno de formação: o que mudou no seu conceito de sexualidade após esta aula, que perguntas novas surgiram e que temas você deseja aprofundar. Esse registro acompanhará todo o curso
 
@@ -87,9 +87,8 @@ e vira material valioso de revisão ao final da formação, quando a síntese do
 
 de amadurecimento técnico e humano nesta área tão sensível da atuação humana e social. Que esta aula tenha aberto portas: a sexualidade como linguagem ampla, a integralidade como método e a responsabilidade como norte. Nas próximas aulas, cada fundamento será detalhado — saúde sexual e direitos, sexo e gênero, afetividade, ética — sempre na direção de uma atuação mais informada, segura e respeitosa com cada
 
-pessoa que você vier a acompanhar. Cada passo em sexualidade humana e integralidade fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. A compreensao de Atividade e prática profissional em sexualidade humana e integralidade nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-
-`SAÚDE SEXUAL E DIREITOS
+pessoa que você vier a acompanhar. A supervisão regular oferece um espaço protegido para rever condutas, corrigir rotas e sustentar decisões difíceis de forma consistente ao longo do tempo. A compreensão de Atividade e prática profissional em sexualidade humana e integralidade não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `SAÚDE SEXUAL E DIREITOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +104,7 @@ formas de expressão sexual e é profundamente influenciada por normas de gêner
 
 quatro frentes de bem-estar — corpo, emoção, mente e contexto social — antes de propor qualquer intervenção, evitando tratamentos parciais que recaem sobre apenas uma dimensão do problema real apresentado. Estudar saúde sexual pela lente da OMS prepara você para uma atuação que une ciência, direitos e humanidade. Essa tríade será retomada em todas as aulas deste módulo, porque ela
 
-sustenta a diferença entre uma orientação técnica qualificada e uma conversa bem-intencionada sem fundamento profissional adequado e seguro para quem busca ajuda. Esse aprofundamento em O que a oms dentro de saúde sexual e direitos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+sustenta a diferença entre uma orientação técnica qualificada e uma conversa bem-intencionada sem fundamento profissional adequado e seguro para quem busca ajuda. Esse aprofundamento em O que a oms define como saúde sexual também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 2. DIREITOS SEXUAIS COMO DIREITOS HUMANOS
 
@@ -119,7 +118,7 @@ lidar com isso com firmeza técnica e sensibilidade política. Defender direitos
 
 do Sistema Único de Saúde — que dialogam com esses direitos. O profissional conhece os caminhos de proteção e encaminhamento, sabendo atuar quando direitos são violados no contexto sexual e afetivo das pessoas atendidas por ele. Trabalhar com direitos sexuais na prática é assegurar que cada pessoa à sua frente seja tratada como titular de direitos: informada, ouvida, protegida e respeitada em suas escolhas. Quando
 
-a prática profissional é sustentada por direitos, a sexualidade deixa de ser favor concedido e vira território de dignidade humana garantida e cuidada com competência técnica. Investir tempo em Direitos sexuais como direitos, como se faz em saúde sexual e direitos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+a prática profissional é sustentada por direitos, a sexualidade deixa de ser favor concedido e vira território de dignidade humana garantida e cuidada com competência técnica. Esse cuidado com Direitos sexuais como direitos humanos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. CONSENTIMENTO, SEGURANÇA E AUSÊNCIA DE COERÇÃO
 
@@ -133,7 +132,7 @@ O medo não protege; a informação clara protege. Ensinar o uso correto do pres
 
 Profissionais que respeitam o consentimento no consultório ensinam, pelo exemplo, o que é consentir — e frequentemente são a primeira experiência viva de relação respeitosa que essa pessoa teve em temas sexuais na vida inteira dela. Consentimento, segurança e ausência de coerção formam o tripé ético mínimo de qualquer sexualidade saudável. Quando você os domina, pode falar de prazer sem
 
-culpa e de risco sem pânico, sempre no mesmo compasso: autonomia informada, cuidado responsável e respeito radical pelo outro em cada situação vivida e enfrentada. A compreensao de Consentimento, segurança e ausência em saúde sexual e direitos nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+culpa e de risco sem pânico, sempre no mesmo compasso: autonomia informada, cuidado responsável e respeito radical pelo outro em cada situação vivida e enfrentada. A compreensão de Consentimento, segurança e ausência de coerção não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente.
 
 4. PREVENÇÃO, INFORMAÇÃO E ACESSO A CUIDADOS
 
@@ -147,7 +146,7 @@ sinais de violência, sofrimento psíquico ligado à sexualidade. O profissional
 
 Trabalhar prevenção é também trabalhar essas barreiras — com horários acessíveis, linguagem acolhedora, sigilo efetivo e respeito que diminui o custo emocional de procurar ajuda em temas sensíveis da vida sexual. Informação confiável, prevenção cotidiana e acesso efetivo a cuidados: essa tríade sustenta a prática profissional que esta formação propõe. Quando você a domina, cada conversa sobre sexualidade vira oportunidade concreta
 
-de proteger vidas, reduzir sofrimento e ampliar a autonomia das pessoas que confiam em você como profissional qualificado e responsável para orientá-las. Ao aprofundar Prevenção, informação e acesso no contexto de saúde sexual e direitos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de proteger vidas, reduzir sofrimento e ampliar a autonomia das pessoas que confiam em você como profissional qualificado e responsável para orientá-las. Ao aprofundar Prevenção, informação e acesso a cuidados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. O PAPEL DO PROFISSIONAL NA PROMOÇÃO DA SAÚDE SEXUAL
 
@@ -165,7 +164,7 @@ isso que esta apostila existe: formar profissionais que promovam saúde sexual c
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
-Comece listando os serviços de saúde sexual disponíveis na sua cidade ou região: unidades básicas, centros de testagem, serviços especializados, programas de vacinação. Organize como uma pequena rede de encaminhamento de referência. Esse levantamento prático é a base do seu trabalho de encaminhamento responsável e será útil desde o primeiro atendimento profissional que você realizar. Analise uma campanha de prevenção
+Comece listando os serviços de saúde sexual disponíveis na sua cidade ou região: unidades básicas, centros de testagem, serviços especializados, programas de vacinação. Organize como uma pequena rede de encaminhamento de referência. Esse levantamento prático é a base do seu trabalho de encaminhamento responsável e será útil desde o primeiro atendimento profissional que você realizar. Análise uma campanha de prevenção
 
 existente — de prevenção a infecções ou de saúde reprodutiva — segundo os critérios desta aula: ela informa sem amedrontar? Fala de consentimento? É acessível a diferentes públicos? Que melhorias você proporia como profissional em sexologia? Esse exercício desenvolve o olhar técnico sobre materiais de saúde pública em circulação. Reescreva a definição da OMS de saúde sexual com suas palavras
 
@@ -176,8 +175,7 @@ legislação brasileira os aplica. Fontes oficiais de saúde pública e organiza
 A troca profissional amplia a rede e prepara cada um de vocês para uma atuação articulada, informada e comprometida com o acesso real à saúde sexual de todas as pessoas. Esta aula de saúde sexual e direitos fechou o segundo pilar do módulo: a definição da OMS, o repertório de direitos, o tripé de consentimento e segurança e os caminhos de prevenção
 
 e acesso a cuidados. Na próxima aula, avançamos para sexo, gênero e expressão — conceitos que a prática profissional exige dominar com precisão e respeito atualizados. Tratar Atividade e prática profissional em saúde sexual e direitos com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.`,
-
-`SEXO, GÊNERO E EXPRESSÃO
+  `SEXO, GÊNERO E EXPRESSÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -193,7 +191,7 @@ grande impacto: formulários com campos abertos para nome e gênero, perguntas s
 
 expande a capacidade de compreender queixas sexuais em sua complexidade. Uma pessoa pode ter questões de saúde sexual decorrentes do corpo, conflitos de identidade não resolvidos e pressões de expressão social — simultaneamente. O profissional integrativo lê as três camadas sem reduzir nenhuma a outra em qualquer atendimento conduzido com método. Essa distinção conceitual, apesar de técnica, tem efeito profundamente humano: permite
 
-que cada pessoa seja compreendida como é, e não como os padrões esperam que seja. É essa compreensão respeitosa e informada que esta formação propõe cultivar em você desde as primeiras aulas deste módulo de fundamentos essenciais da profissão. Cada passo em sexo, gênero e expressão fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+que cada pessoa seja compreendida como é, e não como os padrões esperam que seja. É essa compreensão respeitosa e informada que esta formação propõe cultivar em você desde as primeiras aulas deste módulo de fundamentos essenciais da profissão. Cada passo em sexo, gênero e expressão fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 2. IDENTIDADE DE GÊNERO: O QUE A CIÊNCIA CONTEMPORÂNEA DIZ
 
@@ -221,7 +219,7 @@ que seguem diretrizes de saúde baseadas em direitos, autonomia e integralidade.
 
 O que se ensinava há trinta anos sobre gênero já não se sustenta diante das evidências atuais. Aprender a atualizar-se é tão importante quanto aprender o conteúdo inicial desta formação em sexologia e cuidado humano. Que esta seção fique como referência prática: identidade trans não é doença; incongruência de gênero é condição de saúde sexual com cuidados próprios; e o profissional
 
-informado atua com linguagem correta, encaminhamento adequado e respeito integral às pessoas — sempre, em qualquer contexto de atuação profissional responsável e atualizado. Esse aprofundamento em Incongruência de gênero na dentro de sexo, gênero e expressão tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+informado atua com linguagem correta, encaminhamento adequado e respeito integral às pessoas — sempre, em qualquer contexto de atuação profissional responsável e atualizado. Esse aprofundamento em Incongruência de gênero na cid-11: o que mudou também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 4. ORIENTAÇÃO SEXUAL NÃO É DOENÇA — E NUNCA FOI CIÊNCIA
 
@@ -235,7 +233,7 @@ de que pode ser influenciada por educação — e a tarefa profissional é desco
 
 marcadores de estresse de minorias, os riscos de saúde associados à discriminação e os recursos comunitários de apoio. Esse conhecimento reduz desigualdades de acesso e melhora resultados de cuidado — objetivos centrais de qualquer atuação ética em saúde sexual e bem-estar integral das pessoas. A formação que você recebe aqui afirma com clareza técnica: toda orientação sexual é natural e merece o mesmo cuidado profissional.
 
-Essa afirmação não é slogan; é posição científica consolidada, que orienta condutas, linguagem e encaminhamentos em cada atendimento que você realizar ao longo de toda a sua carreira profissional em sexologia e educação. Esse cuidado constante com Orientação sexual não é em sexo, gênero e expressão faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Essa afirmação não é slogan; é posição científica consolidada, que orienta condutas, linguagem e encaminhamentos em cada atendimento que você realizar ao longo de toda a sua carreira profissional em sexologia e educação. Esse cuidado constante com Orientação sexual não é em sexo, gênero e expressão faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. LINGUAGEM, RESPEITO E CUIDADO NA PRÁTICA PROFISSIONAL
 
@@ -249,13 +247,13 @@ não de fraqueza. O profissional que se corrige sem drama ensina respeito na pr�
 
 Materiais inclusivos comunicam segurança antes mesmo da primeira conversa e ampliam o alcance do serviço oferecido à comunidade em geral. Linguagem, respeito e cuidado são a face visível da ética profissional em sexologia. Quando você os domina, as pessoas se sentem seguras para falar do que mais importa — e o trabalho técnico, finalmente, pode acontecer. Essa segurança é o solo onde
 
-a saúde sexual, a que esta formação se dedica, de fato floresce em cada pessoa atendida com competência. Dessa forma, Linguagem, respeito e cuidado — trabalhado aqui a partir de sexo, gênero e expressão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+a saúde sexual, a que esta formação se dedica, de fato floresce em cada pessoa atendida com competência. Dessa forma, Linguagem, respeito e cuidado na prática profissional deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Reformule um formulário de anamnese ou cadastro tradicional para torná-lo inclusivo: revise campos de nome, gênero, orientação, estado civil e composição familiar, tornando-os abertos e respeitosos. Compare com o formulário original e observe quantas pessoas ficavam invisibilizadas antes. Esse exercício prático produz material útil imediatamente para sua futura atuação profissional organizada e inclusiva. Escreva um roteiro de cinco perguntas para acolher uma
 
-pessoa trans que busca orientação em sexualidade, cobrindo acolhimento, preferências de linguagem, demanda principal e encaminhamentos possíveis. Ensaie as perguntas em voz alta até soarem naturais no seu jeito de falar. A naturalidade do acolhimento se treina, como qualquer outra competência profissional técnica e humana desta área. Analise criticamente um caso fictício de sofrimento relacionado à orientação sexual ou identidade de gênero: quais fatores sociais.
+pessoa trans que busca orientação em sexualidade, cobrindo acolhimento, preferências de linguagem, demanda principal e encaminhamentos possíveis. Ensaie as perguntas em voz alta até soarem naturais no seu jeito de falar. A naturalidade do acolhimento se treina, como qualquer outra competência profissional técnica e humana desta área. Análise criticamente um caso fictício de sofrimento relacionado à orientação sexual ou identidade de gênero: quais fatores sociais.
 
 e não individuais, contribuem para o sofrimento? Que encaminhamentos e recursos comunitários você indicaria? Essa análise desenvolve o olhar social da sexologia — que sempre procura além da pessoa individual para compreender o sofrimento real e seus determinantes. Estude as normas brasileiras de atenção à saúde de pessoas trans e as diretrizes de cuidado disponíveis em fontes oficiais de saúde.
 
@@ -263,9 +261,8 @@ Registre no caderno de formação os pontos centrais, os profissionais envolvido
 
 Essa troca revela vieses inconscientes e aprimora o trabalho coletivo. A formação profissional em sexologia é, também, formação de olhar — e olhares se afiam quando compartilhados com colegas comprometidos com o mesmo rigor e respeito. Com esta aula, você distinguiu sexo, gênero e expressão, acompanhou a mudança da CID-11 e firmou a postura de não patologização baseada em evidências. O próximo tema do módulo
 
-— afetividade e intimidade — mostra como esses conceitos se vivem nos vínculos reais que você atenderá em sua prática profissional futura com segurança técnica. Ao aprofundar Atividade e prática profissional no contexto de sexo, gênero e expressão, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.`,
-
-`AFETIVIDADE E INTIMIDADE
+— afetividade e intimidade — mostra como esses conceitos se vivem nos vínculos reais que você atenderá em sua prática profissional futura com segurança técnica. Ao aprofundar Atividade e prática profissional no contexto de sexo, gênero e expressão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
+  `AFETIVIDADE E INTIMIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -281,7 +278,7 @@ acontece na relação sexual, pergunta-se como é a relação, o que se sente pe
 
 próprio corpo. Quem se rejeita dificilmente se permite prazer pleno. Por isso, o trabalho em sexualidade frequentemente começa pela relação da pessoa consigo mesma — e essa é uma das contribuições mais profundas desta profissão para o bem-estar humano integral. Estudar afetividade como centro da sexualidade prepara você para ouvir o que realmente está em jogo quando alguém diz tenho
 
-um problema sexual. Frequentemente, por trás dessa frase, existe uma pergunta de afeto: sou amável? posso confiar? mereço prazer? Saber reconhecer essas perguntas é o que diferencia o atendimento técnico do atendimento verdadeiramente transformador. Esse cuidado constante com Afetividade como dimensão central em afetividade e intimidade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+um problema sexual. Frequentemente, por trás dessa frase, existe uma pergunta de afeto: sou amável? posso confiar? mereço prazer? Saber reconhecer essas perguntas é o que diferencia o atendimento técnico do atendimento verdadeiramente transformador. Esse cuidado constante com Afetividade como dimensão central em afetividade e intimidade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. INTIMIDADE: O QUE É E COMO SE CONSTRÓI
 
@@ -295,7 +292,7 @@ A intimidade também se expressa na vulnerabilidade compartilhada: admitir fraqu
 
 A rotina, o estresse e as demandas da vida adulta engolem os espaços de encontro. O profissional orienta a proteger rituais de conexão — conversas, toque sem objetivo, tempo a dois — não como tarefas obrigatórias do casal perfeito, mas como alimento do vínculo que sustenta a sexualidade compartilhada com saúde e prazer mútuo. Intimidade, no fim, é ser visto inteiro e permanecer. Quando o
 
-profissional em sexologia compreende essa definição profunda, cada atendimento ganha nova camada: a queixa sexual vira porta de entrada para reconstruir a experiência de proximidade humana que sustenta vidas afetivas plenas, saudáveis e verdadeiramente conectadas com o outro de forma autêntica e profunda. Cada passo em afetividade e intimidade fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+profissional em sexologia compreende essa definição profunda, cada atendimento ganha nova camada: a queixa sexual vira porta de entrada para reconstruir a experiência de proximidade humana que sustenta vidas afetivas plenas, saudáveis e verdadeiramente conectadas com o outro de forma autêntica e profunda. Cada passo em afetividade e intimidade fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 3. VÍNCULOS DIVERSOS, CUIDADO IGUAL
 
@@ -309,7 +306,7 @@ avaliação ética: relações com violência, coerção, exploração ou desres
 
 A rede afetiva da pessoa influencia sua autoestima, seu apoio em crises e sua sensação de pertencimento. O olhar integrativo enxerga essa rede como parte do ecossistema sexual de cada um, digna de atenção profissional e de cuidado técnico. Vínculos diversos, cuidado igual: esse princípio resume a postura profissional que esta aula ensina. Quando você o incorpora, qualquer pessoa — em qualquer configuração de vida
 
-— encontra em você um profissional seguro, técnico e respeitoso para falar do que mais importa em sua vida afetiva e sexual com liberdade e confiança plena no cuidado recebido. A compreensao de Vínculos diversos, cuidado igual em afetividade e intimidade nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+— encontra em você um profissional seguro, técnico e respeitoso para falar do que mais importa em sua vida afetiva e sexual com liberdade e confiança plena no cuidado recebido. A compreensão de Vínculos diversos, cuidado igual em afetividade e intimidade não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 4. CONSENTIMENTO CONTÍNUO, COMUNICAÇÃO E AUTONOMIA
 
@@ -337,13 +334,13 @@ Quando a pessoa ou o casal se sente seguro para nomear o problema, metade do tra
 
 Poucas situações exigem apenas um profissional; quase todas se beneficiam de um trabalho coordenado e respeitoso entre diferentes especialistas da rede de cuidados em saúde sexual e bem-estar integral. Reconhecer os sinais de alerta da intimidade adoecida é salvá-la no tempo certo. Essa competência — de percepção técnica e acolhimento humano — é uma das mais valiosas que você levará desta aula
 
-para a prática profissional cotidiana, protegendo vínculos e pessoas antes que o sofrimento se torne crônico, solitário e aparentemente sem saída para quem dele sofre. Ao aprofundar Quando a intimidade adoece: no contexto de afetividade e intimidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+para a prática profissional cotidiana, protegendo vínculos e pessoas antes que o sofrimento se torne crônico, solitário e aparentemente sem saída para quem dele sofre. Ao aprofundar Quando a intimidade adoece: sinais de alerta, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Construa com um parceiro, amigo ou colega um exercício de comunicação afetiva: cada um diz três necessidades emocionais e três limites que deseja respeitar, usando as frases-treino desta aula. Registre como foi falar e como foi ouvir. Esse exercício desenvolve, na prática, a linguagem do consentimento contínuo que você ensinará a futuros atendidos e casais. Desenhe um mapa dos sinais de alerta da intimidade adoecida.
 
-dividido em três colunas: sinais leves, moderados e graves. Para cada nível, escreva a conduta profissional indicada — conversa, trabalho terapêutico, proteção e encaminhamento. Esse mapa será uma referência prática para sua atuação futura em atendimentos individuais e de casal em situações de risco variado e sensível. Analise um caso fictício de perda de desejo em um casal com cinco anos de
+dividido em três colunas: sinais leves, moderados e graves. Para cada nível, escreva a conduta profissional indicada — conversa, trabalho terapêutico, proteção e encaminhamento. Esse mapa será uma referência prática para sua atuação futura em atendimentos individuais e de casal em situações de risco variado e sensível. Análise um caso fictício de perda de desejo em um casal com cinco anos de
 
 união e filhos pequenos: que fatores biológicos, psicológicos, relacionais e culturais você investigaria? Que perguntas faria? Que encaminhamentos consideraria? Escreva sua análise completa e compare com colegas — as diferenças de leitura são o material mais rico de aprendizado profissional em grupo e colaborativo. Para aprofundar, estude materiais confiáveis sobre comunicação em relacionamentos e sobre saúde sexual em fases de transição da vida — pós-parto.
 
@@ -351,9 +348,8 @@ doença, luto, menopausa, andropausa. Anote como a intimidade é afetada em cada
 
 em sexologia começa por dentro: quem desenvolve sua própria linguagem de intimidade ensina com mais autenticidade e acompanha com mais segurança cada pessoa que confiar a você sua vida afetiva e sexual. A afetividade e a intimidade, estudadas aqui, conectam todos os fundamentos anteriores: corpo, direitos, identidade e vínculo. A próxima e última aula do módulo trata da ética e dos limites profissionais — a
 
-estrutura que permite aplicar tudo o que você aprendeu com segurança, sigilo e responsabilidade técnica e humana em cada atendimento futuro realizado. Dessa forma, Atividade e prática profissional — trabalhado aqui a partir de afetividade e intimidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.`,
-
-`ÉTICA E LIMITES PROFISSIONAIS
+estrutura que permite aplicar tudo o que você aprendeu com segurança, sigilo e responsabilidade técnica e humana em cada atendimento futuro realizado. Dessa forma, Atividade e prática profissional — trabalhado aqui a partir de afetividade e intimidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
+  `ÉTICA E LIMITES PROFISSIONAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -369,7 +365,7 @@ Esse trabalho, bem feito, previne problemas, resolve dúvidas e amplia autonomia
 
 atuar com segurança e liberdade. Quem sabe onde termina sua atuação atua com mais confiança, não com menos, em cada serviço prestado com responsabilidade e qualidade. Esta seção estabelece a base de todas as condutas que virão: atue no seu escopo, reconheça limites, encaminhe com responsabilidade e nunca prometa mais do que sua formação permite entregar. Esses princípios simples protegem carreiras inteiras — e, principalmente.
 
-protegem as pessoas que confiam em você para falar de sua vida sexual e afetiva. Cada passo em ética e limites profissionais fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado constante com O que a orientação em ética e limites profissionais faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+protegem as pessoas que confiam em você para falar de sua vida sexual e afetiva. Cada passo em ética e limites profissionais fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse cuidado constante com O que a orientação em ética e limites profissionais faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. SIGILO, PRIVACIDADE E PROTEÇÃO DE DADOS
 
@@ -383,7 +379,7 @@ devem ser combinadas desde o início: o que é compartilhado, o que é individua
 
 Em situações de conflito, o profissional que documenta com rigor demonstra cuidado e responsabilidade. A documentação profissional em sexualidade deve ser técnica, respeitosa e mínima — registrar o necessário para a qualidade do cuidado, sem detalhes íntimos desnecessários e expostos a riscos de vazamento. Sigilo, privacidade e proteção de dados são, no fim, a tradução institucional de uma frase simples: aqui você está seguro.
 
-Quando cada prática profissional confirma essa segurança, as pessoas podem falar do que realmente importa — e o trabalho em sexualidade acontece na profundidade que a sensibilidade do tema exige com absoluta confiança e discrição técnica. Esse cuidado constante com Sigilo, privacidade e proteção em ética e limites profissionais faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Quando cada prática profissional confirma essa segurança, as pessoas podem falar do que realmente importa — e o trabalho em sexualidade acontece na profundidade que a sensibilidade do tema exige com absoluta confiança e discrição técnica. Esse cuidado constante com Sigilo, privacidade e proteção em ética e limites profissionais faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. LIMITES DE ATUAÇÃO E ENCAMINHAMENTOS
 
@@ -397,7 +393,7 @@ existem protocolos e deveres legais de comunicação e proteção. O profissiona
 
 atender pessoas com quem se tem vínculo pessoal próximo, não usar a relação profissional para fins afetivos, sexuais ou financeiros. Esses limites são absolutos e inegociáveis — sua violação caracteriza infração ética grave, com consequências profissionais e legais sérias para quem atua sem responsabilidade. Dominar limites e encaminhamentos liberta a prática profissional: você atua com segurança onde é competente e busca reforços onde não é.
 
-Esse é o padrão de qualidade que esta formação espera de você — e que as pessoas que buscarão seus serviços merecerão encontrar em cada atendimento conduzido com ética, humildade e compromisso técnico com a excelência humana. Esse cuidado constante com Limites de atuação e em ética e limites profissionais faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse é o padrão de qualidade que esta formação espera de você — e que as pessoas que buscarão seus serviços merecerão encontrar em cada atendimento conduzido com ética, humildade e compromisso técnico com a excelência humana. Esse cuidado constante com Limites de atuação e em ética e limites profissionais faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. POSTURA NÃO MORALIZANTE E NÃO DISCRIMINATÓRIA
 
@@ -439,5 +435,5 @@ ou um pedido de sigilo que envolve risco a terceiro — e escreva sua conduta fu
 
 a encaminhar e a nunca fazer. Releia esse registro periodicamente. A ética se sustenta em compromissos renovados — e é com esse compromisso que você encerra o módulo de fundamentos, pronto para avançar no estudo da sexualidade humana com responsabilidade e excelência técnica. Este é o encerramento do módulo de fundamentos: sexualidade integral, saúde sexual e direitos, sexo e gênero, afetividade e ética profissional.
 
-Você sai com um mapa conceitual completo e ferramentas práticas para atuar com responsabilidade. Os próximos módulos aprofundam anatomia, ciclos de vida, diversidade e prevenção — sempre sobre esta mesma base sólida, técnica e humana. Esse cuidado constante com Atividade e prática profissional em ética e limites profissionais faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
+Você sai com um mapa conceitual completo e ferramentas práticas para atuar com responsabilidade. Os próximos módulos aprofundam anatomia, ciclos de vida, diversidade e prevenção — sempre sobre esta mesma base sólida, técnica e humana. Esse cuidado constante com Atividade e prática profissional em ética e limites profissionais faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`
 ];

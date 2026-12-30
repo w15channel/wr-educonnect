@@ -281,7 +281,7 @@ Aceitar ajuda quando ela é oferecida encurta caminhos que a insistência solit�
 
 2. PRATICA DIÁRIA CURTA QUE MUDA TOM
 
-Sobre “pratica diária curta que muda tom”: menos piloto automático, mais presença no dia a dia. Situações como cobrança no caixa do mercado, conversa com autoridade e dia cheio de interrupções mostram esse tema de forma bem concreta. Uma prática simples é pausar antes de responder com dureza. Com o tempo, você percebe vínculos preservados com honestidade e escuta melhor de quem discorda.
+Sobre “prática diária curta que muda tom”: menos piloto automático, mais presença no dia a dia. Situações como cobrança no caixa do mercado, conversa com autoridade e dia cheio de interrupções mostram esse tema de forma bem concreta. Uma prática simples é pausar antes de responder com dureza. Com o tempo, você percebe vínculos preservados com honestidade e escuta melhor de quem discorda.
 
 Esse tema pede honestidade: olhar a própria experiência sem julgar nem agradar quem está de fora. Sinais como vontade de explodir de uma vez e desculpa excessiva antes do pedido pedem cuidado, não cobrança. Comece pequeno: perguntar o interesse por trás da posição já é um passo real, feito com constância. Firmeza não precisa de voz alta; precisa de clareza, calma e constância.
 
@@ -291,7 +291,7 @@ Separar fato, sentimento e interpretação ajuda a decidir com mais clareza e ca
 
 Observar a própria rotina ensina mais do que repetir conselhos prontos de outras pessoas. Sinais como vontade de explodir de uma vez e frases indiretas que ninguém entende pedem cuidado, não cobrança. Não confundir firmeza com agressividade: isso costuma esvaziar o ganho com o tempo. Esse movimento gera escuta melhor de quem discorda e vínculos preservados com honestidade de forma natural.
 
-“Pratica diária curta que muda tom” pede atenção, não cobrança nem pressa de julgar. Situações como e-mail que precisa de resposta calma, conversa com autoridade e conversa em família mostram esse tema de forma bem concreta. Uma prática simples é resumir o que o outro disse, com justiça. Assertividade é dizer o que importa com respeito: por si, pelo outro e pela conversa.
+“prática diária curta que muda tom” pede atenção, não cobrança nem pressa de julgar. Situações como e-mail que precisa de resposta calma, conversa com autoridade e conversa em família mostram esse tema de forma bem concreta. Uma prática simples é resumir o que o outro disse, com justiça. Assertividade é dizer o que importa com respeito: por si, pelo outro e pela conversa.
 
 3. SIMULAÇÃO SEGURA COM AMIGO OU FAMÍLIA
 

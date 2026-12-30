@@ -1,7 +1,7 @@
 // Apostila de Sexologia — Módulo 6: Sexualidade na infância e adolescência.
 // A ordem acompanha as aulas de sexualityCurriculum.js.
 export default [
-`DESENVOLVIMENTO INFANTIL E CORPO
+  `DESENVOLVIMENTO INFANTIL E CORPO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -59,7 +59,7 @@ com complementaridade. A família transmite valores e cuidado; a escola oferece 
 
 e não dado: pesquisas mostram que qualidade do cuidado importa mais que estrutura familiar. O profissional orienta famílias diversas com o mesmo repertório de excelência. Para o profissional, a orientação familiar em sexualidade é prática que se treina: roteiros de conversa por idade, materiais de apoio, e ensaios de linguagem para temas delicados. Oferecer essas ferramentas — em atendimentos individuais.
 
-formações de pais e materiais escritos — é intervenção de prevenção primária com alto retorno social, e é o que esta aula propõe incorporar à sua prática. E esse conjunto de atencao a Valores familiares e educação em desenvolvimento infantil e corpo que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+formações de pais e materiais escritos — é intervenção de prevenção primária com alto retorno social, e é o que esta aula propõe incorporar à sua prática. E esse conjunto de atencao a Valores familiares e educação em desenvolvimento infantil e corpo que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 5. MÍDIA, TECNOLOGIA E CORPO INFANTIL
 
@@ -73,13 +73,13 @@ que vendem corpos perfeitos — e pesquisas registram insatisfação corporal em
 
 acompanhamento de conteúdo, e — sobretudo — comunicação aberta sobre o que a criança viu e sentiu. A mediação não é vigilância punitiva: é companheirismo informado, que ensina autonomia digital progressiva à criança. Para o profissional, o trabalho com mídia e infância é formação de mediadores: pais e educadores precisam de repertório técnico e linguagem para mediação — e o profissional oferece ambos.
 
-Formações sobre sexualidade e mídia para famílias e escolas são prática de prevenção que esta aula apresenta como campo de atuação profissional em expansão. Esse aprofundamento em Mídia, tecnologia e corpo dentro de desenvolvimento infantil e corpo tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+Formações sobre sexualidade e mídia para famílias e escolas são prática de prevenção que esta aula apresenta como campo de atuação profissional em expansão. Esse aprofundamento em Mídia, tecnologia e corpo infantil também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Elabore seu roteiro de orientação para pais: dez perguntas frequentes de pais sobre sexualidade infantil (de onde vêm os bebês, exploração corporal, linguagem correta, mídia), com respostas técnicas de cinco linhas cada, em linguagem acessível. Esse roteiro é material de atendimentos e formações — e deve ser revisto com dados atualizados. Em seguida, produza um guia de sinais de alerta: descreva comportamentos sexuais infantis esperados
 
-por faixa etária (0-5, 6-10 anos) e sinais que pedem avaliação profissional. O guia deve ser claro o suficiente para pais e educadores usarem sem pânico — e preciso o bastante para proteger crianças em risco. Discuta com colegas e professor. Analise um caso simulado: uma mãe relata que seu filho de 4 anos toca o próprio corpo no sofá, diante de visitas, e pede
+por faixa etária (0-5, 6-10 anos) e sinais que pedem avaliação profissional. O guia deve ser claro o suficiente para pais e educadores usarem sem pânico — e preciso o bastante para proteger crianças em risco. Discuta com colegas e professor. Análise um caso simulado: uma mãe relata que seu filho de 4 anos toca o próprio corpo no sofá, diante de visitas, e pede
 
 conselhos. Descreva sua orientação: normalização, linguagem de limites ("sozinho, no quarto"), e o que observar como alerta. Ensaiar a conversa com colegas — revezando papéis de mãe e profissional — é parte essencial da atividade. Pesquise materiais de educação sexual infantil disponíveis no Brasil (editoras, Ministério da Saúde, ONGs de proteção). Avalie dois materiais com critérios: adequação etária, linguagem, precisão técnica, e alinhamento com direitos.
 
@@ -87,8 +87,8 @@ Escreva uma resenha profissional de cada um — e compartilhe com colegas seu pa
 
 Para consolidar, compartilhe com colegas seus roteiros e guias, comparando abordagens e ajustando linguagens para diferentes públicos — pais, educadores, comunidades. A prática de orientação familiar e escolar se aprimora com a troca profissional — e o acervo construído em conjunto torna-se recurso permanente de sua atuação. Profissionais que constroem juntos oferecem cuidado mais consistente a famílias e crianças. Investir tempo em
 
-Atividade e prática profissional, como se faz em desenvolvimento infantil e corpo, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Atividade e prática profissional em desenvolvimento infantil e corpo faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`PRIVACIDADE, PROTEÇÃO E CONSENTIMENTO
+Atividade e prática profissional, como se faz em desenvolvimento infantil e corpo, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Atividade e prática profissional em desenvolvimento infantil e corpo faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `PRIVACIDADE, PROTEÇÃO E CONSENTIMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -118,7 +118,7 @@ comunicar limites e buscar ajuda têm mais recursos nesses contextos — e escol
 
 e você não pode obrigar ninguém"; para pré-adolescentes, conversas sobre consentimento em relações e na internet. Cada etapa amplia o repertório — e prepara para a adolescência, em que consentimento será tema central de saúde e cidadania. Para o profissional, ensinar consentimento a famílias e escolas é prática de prevenção que dialoga com qualquer repertório de valores — autonomia e proteção são consensos transversais.
 
-Formações sobre consentimento infantil — com roteiros, brincadeiras educativas e materiais — são intervenções que esta aula apresenta como prática profissional de alto impacto social. Ao longo da formacao em privacidade, proteção e consentimento, Consentimento e limites corporais sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+Formações sobre consentimento infantil — com roteiros, brincadeiras educativas e materiais — são intervenções que esta aula apresenta como prática profissional de alto impacto social. Ao longo da formação em privacidade, proteção e consentimento, Consentimento e limites corporais será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. ABUSO SEXUAL INFANTIL: RECONHECIMENTO E DENÚNCIA
 
@@ -130,9 +130,9 @@ de garantia de direitos de crianças e adolescentes vítimas ou testemunhas de v
 
 interrogar com perguntas dirigidas ("foi o tio?"), registrar as palavras da criança literalmente, comunicar acalmo e proteção, e acionar os fluxos (Conselho Tutelar, delegacia, serviços de saúde). Respostas inadequadas — descrença, pânico, culpa — retraumatizam crianças e comprometem denúncias. O profissional em sexualidade que conhece esses fluxos encaminha com precisão — e pode compor equipes de atendimento, com formação adequada.
 
-Para o profissional, o domínio desse tema é responsabilidade séria: reconhecer sinais, acolher revelações, notificar, encaminhar. Esta aula oferece esse repertório técnico — e recomenda formação continuada em proteção à infância, com supervisão de casos, como prática permanente de carreira. Proteger crianças é dever que não admite improvisação. Ao longo da formacao em privacidade, proteção e consentimento, Abuso sexual infantil:
+Para o profissional, o domínio desse tema é responsabilidade séria: reconhecer sinais, acolher revelações, notificar, encaminhar. Esta aula oferece esse repertório técnico — e recomenda formação continuada em proteção à infância, com supervisão de casos, como prática permanente de carreira. Proteger crianças é dever que não admite improvisação. Ao longo da formação em privacidade, proteção e consentimento, Abuso sexual infantil:
 
-reconhecimento sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Abuso sexual infantil: reconhecimento em privacidade, proteção e consentimento com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+reconhecimento será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Abuso sexual infantil: reconhecimento em privacidade, proteção e consentimento com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 4. ADOLESCÊNCIA, AUTONOMIA E PROTEÇÃO
 
@@ -146,7 +146,7 @@ e acesso: adolescentes precisam saber de métodos, de onde obtê-los, e de como 
 
 com notificação compulsória e fluxos de proteção (Conselho Tutelar, delegacias, serviços de saúde). O profissional que atende adolescentes precisa dominar esses fluxos — e trabalhar prevenção em escolas e famílias, como parte da atuação em rede. Para o profissional, a adolescência é campo de atuação de excelência: demanda técnica atualizada, ética de sigilo, e comunicação com jovens em linguagem deles.
 
-Esta aula propõe desenvolver essa competência — e as próximas aulas aprofundarão puberdade, relações e a atuação em rede de proteção. Esse cuidado com Adolescência, autonomia e proteção, no estudo de privacidade, proteção e consentimento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+Esta aula propõe desenvolver essa competência — e as próximas aulas aprofundarão puberdade, relações e a atuação em rede de proteção. Esse cuidado com Adolescência, autonomia e proteção, no estudo de privacidade, proteção e consentimento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 5. FAMÍLIA COMO PRIMEIRA REDE DE PROTEÇÃO
 
@@ -160,13 +160,13 @@ negação, medo de exposição, e pressões por silêncio. O profissional atua n
 
 específicas — e sexualidade e proteção são temas que equipes de acolhimento precisam trabalhar com formação adequada. O profissional que atua em contextos de acolhimento oferece formação e suporte — atuação especializada que esta aula apresenta. Para o profissional, trabalhar com famílias é multiplicar proteção: cada família formada protege crianças em escala que nenhum consultório individual alcança. A formação de famílias protetoras
 
-— com conhecimento, linguagem e ferramentas — é o que esta aula propõe como prática profissional de maior impacto social em proteção à infância. E esse conjunto de atencao a Família como primeira rede em privacidade, proteção e consentimento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+— com conhecimento, linguagem e ferramentas — é o que esta aula propõe como prática profissional de maior impacto social em proteção à infância. E esse conjunto de atencao a Família como primeira rede em privacidade, proteção e consentimento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Desenhe um programa de educação em proteção para crianças de 4 a 8 anos: objetivos, três atividades práticas (brincadeiras, histórias, cartazes) e uma mensagem de fechamento para famílias. O programa deve ensinar toque seguro × inadequado, segredo bom × perigoso, e adultos de confiança — sem medo e com linguagem lúdica. Ensaiar uma atividade com colegas é parte essencial. Em seguida.
 
-produza seu protocolo de resposta a revelação de abuso: passo a passo — escuta, registro literal, acalmo, notificação (Conselho Tutelar, delegacia, serviço de saúde), e suporte imediato. Inclua o que NUNCA fazer (interrogar, descrever, punir, confrontar o agressor). Esse protocolo é material de campo — e deve ser revisado com legislação atualizada. Analise um caso simulado: uma professora relata que
+produza seu protocolo de resposta a revelação de abuso: passo a passo — escuta, registro literal, acalmo, notificação (Conselho Tutelar, delegacia, serviço de saúde), e suporte imediato. Inclua o que NUNCA fazer (interrogar, descrever, punir, confrontar o agressor). Esse protocolo é material de campo — e deve ser revisado com legislação atualizada. Análise um caso simulado: uma professora relata que
 
 uma aluna de 9 anos disse "meu padrasto faz coisas que doem" e pediu segredo. Descreva sua conduta como profissional consultado: orientação à professora sobre notificação obrigatória, e sobre como acolher a criança sem interrogatório. Ensaiar com colegas — revezando papéis — é parte da atividade. Pesquise os fluxos de proteção em sua cidade: Conselho Tutelar (endereço, horários, competências), delegacias especializadas.
 
@@ -174,8 +174,8 @@ serviços de saúde de referência para atendimento a crianças vítimas de viol
 
 profissionais você precisa para atuar nesse tema sem desgaste. Casos de violência exigem sustentação — e a consciência própria é o primeiro passo. Por fim, revise suas anotações e identifique os pontos que exigem mais estudo — legislação de proteção, técnicas de escuta de revelações, sustentação profissional — e inclua-os em seu plano de formação continuada. A proteção de crianças
 
-e adolescentes é responsabilidade séria e contínua — e esta aula é uma etapa de sua preparação, que se completa com prática supervisionada e atualização permanente. A compreensao de Atividade e prática profissional em privacidade, proteção e consentimento nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`PUBERDADE E TRANSFORMAÇÕES
+e adolescentes é responsabilidade séria e contínua — e esta aula é uma etapa de sua preparação, que se completa com prática supervisionada e atualização permanente. A compreensão de Atividade e prática profissional em privacidade, proteção e consentimento não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `PUBERDADE E TRANSFORMAÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -191,7 +191,7 @@ sabem sobre ejaculação noturna a vivem como "sujeira"; adolescentes com desenv
 
 — e respeita a autonomia progressiva do adolescente em decisões de saúde — oferece cuidado de excelência — e encaminha para equipes especializadas quando necessário. Esta aula apresenta a puberdade em suas dimensões biológicas e psicológicas, técnicas de psicoeducação para adolescentes e famílias, e cuidados com ritmos individuais. O objetivo é formar profissionais capazes de acompanhar essa transição com informação.
 
-naturalidade e sensibilidade — transformando um período de risco em oportunidade de crescimento. Esse cuidado constante com A puberdade como processo em puberdade e transformações faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em puberdade e transformações fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+naturalidade e sensibilidade — transformando um período de risco em oportunidade de crescimento. Esse cuidado constante com A puberdade como processo em puberdade e transformações faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em puberdade e transformações fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 2. MENSTRUAÇÃO, CORPO E DESMISTIFICAÇÃO
 
@@ -205,7 +205,7 @@ educação em respeito e parceria. Famílias e escolas que incluem meninos nessa
 
 Para a adolescente, conhecer o ciclo como processo vitalício — de menarca a menopausa — oferece perspectiva de longo prazo: corpo que muda, e que merece cuidado em cada fase. Para o profissional, a desmistificação menstrual é prática simples e transformadora: informação correta, linguagem natural, e normalização do processo. Em formações escolares, atendimentos familiares e materiais escritos, essa prática reduz vergonhas.
 
-previne sofrimentos e devolve às meninas o domínio de seus corpos — resultado prático de excelência profissional. Cada passo em puberdade e transformações fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado constante com Menstruação, corpo e desmistificação em puberdade e transformações faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+previne sofrimentos e devolve às meninas o domínio de seus corpos — resultado prático de excelência profissional. A qualidade do atendimento se revela nos detalhes repetidos com constância, não em gestos isolados de efeito com método de forma consistente. Esse cuidado constante com Menstruação, corpo e desmistificação em puberdade e transformações faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. TRANSFORMAÇÕES EMOCIONAIS E IDENTIDADE
 
@@ -219,7 +219,7 @@ conflitos com pais, valorização de pares, e busca de privacidade fazem parte d
 
 prevalências crescentes em pesquisas brasileiras. Sinais de alerta — isolamento, queda de desempenho, marcas no corpo, mudanças drásticas de apetite ou sono — pedem avaliação profissional. Profissionais que atuam com adolescentes dominam esses sinais — e os fluxos de encaminhamento. Para o profissional, acompanhar transformações emocionais é clínica de desenvolvimento: normalizar sem negligenciar, proteger sem sufocar. Esta aula oferece repertório
 
-para essa postura — e propõe que você a desenvolva com estudo de psicologia do desenvolvimento e prática supervisionada com adolescentes e famílias. Ao aprofundar Transformações emocionais e identidade no contexto de puberdade e transformações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+para essa postura — e propõe que você a desenvolva com estudo de psicologia do desenvolvimento e prática supervisionada com adolescentes e famílias. Ao aprofundar Transformações emocionais e identidade no contexto de puberdade e transformações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 4. PRIMEIRAS RELAÇÕES E COMUNICAÇÃO
 
@@ -233,7 +233,7 @@ A literacia pornográfica — já trabalhada neste curso — aplicada a adolesce
 
 Ser esse adulto é papel que esta formação propõe que você exerça com competência. Para o profissional, o trabalho com primeiras relações é prevenção e formação: habilidades comunicativas, consentimento, e expectativas realistas — construídos antes do sofrimento. Essa prática — em escolas, grupos e atendimentos — é o que esta aula apresenta como campo de atuação profissional em sexualidade adolescente.
 
-Cada passo em puberdade e transformações fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Primeiras relações e comunicação, no estudo de puberdade e transformações, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+Dia após dia, estudo contínuo mantém o repertório profissional vivo e atualizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Primeiras relações e comunicação, no estudo de puberdade e transformações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 5. PREVENÇÃO: GRAVIDEZ, IST E VULNERABILIDADES
 
@@ -247,7 +247,7 @@ acesso reduzido a serviços. O profissional que conhece essas vulnerabilidades d
 
 e esta aula propõe integrar prevenção de IST e gravidez com prevenção de violência, em abordagem única e coerente. Para o profissional, a prevenção adolescente é campo de excelência: exige atualização de métodos, linguagem de jovens, e articulação de rede. Esta aula oferece o repertório técnico — e a próxima aula aprofundará a atuação em rede: família, escola e serviços articulados em proteção e prevenção.
 
-Cada passo em puberdade e transformações fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Prevenção: gravidez, ist e, no estudo de puberdade e transformações, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+Registrar decisões e seus fundamentos protege o trabalho e sustenta a confiança de quem recebe o atendimento profissional ao longo do tempo. Investir tempo em Prevenção: gravidez, ist e vulnerabilidades significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -255,14 +255,14 @@ Elabore um material de psicoeducação puberal para adolescentes de 10 a 12 anos
 
 conduza um workshop simulado de habilidades comunicativas: ensaiar com colegas três situações — dizer não a pressão por sexo, conversar sobre preservativo com parceiro, e pedir ajuda após rejeição. Grave ou registre as simulações e discuta estratégias de linguagem eficazes. Essa prática é essencial para formações em escolas. Pesquise os dados atuais de gravidez na adolescência e IST em jovens
 
-em sua região (boletins do Ministério da Saúde, secretarias estaduais). Produza um painel de uma página com dados, fatores de risco locais, e três ações de prevenção recomendadas. Esse painel é material de advocacy e de planejamento profissional. Analise um caso simulado: uma adolescente de 14 anos chega ao serviço pedindo pílula do dia seguinte pela terceira vez em dois meses.
+em sua região (boletins do Ministério da Saúde, secretarias estaduais). Produza um painel de uma página com dados, fatores de risco locais, e três ações de prevenção recomendadas. Esse painel é material de advocacy e de planejamento profissional. Análise um caso simulado: uma adolescente de 14 anos chega ao serviço pedindo pílula do dia seguinte pela terceira vez em dois meses.
 
 e diz que o namorado "não gosta de preservativo". Descreva sua conduta: acolhimento sem julgamento, informação sobre métodos, conversa sobre negociação e preservativo, e avaliação de risco (coerção?). Ensaiar com colegas é parte da atividade. Por fim, registre em seu caderno de formação suas memórias de puberdade e adolescência: que informações você recebeu (ou não), que sofreu, e como isso ressoa
 
 em sua prática com adolescentes. Profissionais que conhecem suas próprias histórias adolescentes atendem jovens com mais empatia e menos projeção — esse registro é autoconhecimento em serviço da excelência. Para consolidar, compartilhe com colegas os materiais e protocolos que você produziu — psicoeducação puberal, comunicação, prevenção — e construam juntos um acervo de recursos para adolescentes e famílias. A prática de prevenção
 
-e cuidado adolescente se sustenta em repertórios compartilhados — e profissionais que colaboram oferecem serviços mais completos e confiáveis a jovens e suas famílias. Esse cuidado com Atividade e prática profissional, no estudo de puberdade e transformações, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`ADOLESCÊNCIA, RELAÇÕES E PREVENÇÃO
+e cuidado adolescente se sustenta em repertórios compartilhados — e profissionais que colaboram oferecem serviços mais completos e confiáveis a jovens e suas famílias. Esse cuidado com Atividade e prática profissional, no estudo de puberdade e transformações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `ADOLESCÊNCIA, RELAÇÕES E PREVENÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -278,7 +278,7 @@ princípio de direitos: a Convenção sobre os Direitos da Criança (ONU) e o EC
 
 pares são contextos centrais: a família continua sendo referência — mesmo em meio a conflitos —, e os pares oferecem pertencimento e experimentação. O profissional que trabalha com adolescentes articula esses contextos — fortalecendo famílias e trabalhando dinâmicas de pares —, em vez de opor um ao outro. Esta aula apresenta a adolescência em sua complexidade — desenvolvimento, vulnerabilidades, diversidade
 
-e direitos —, e prepara para as aulas seguintes sobre relações, prevenção e rede de proteção. O objetivo é formar profissionais que entendam adolescentes — e que atuem com eles e suas famílias com competência e respeito. Cada passo em adolescência, relações e prevenção fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+e direitos —, e prepara para as aulas seguintes sobre relações, prevenção e rede de proteção. O objetivo é formar profissionais que entendam adolescentes — e que atuem com eles e suas famílias com competência e respeito. Cada passo em adolescência, relações e prevenção fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 2. RELAÇÕES, PRESSÕES E HABILIDADES SOCIAIS
 
@@ -306,7 +306,7 @@ com apoio informado. Adolescentes grávidas têm direito a decidir — e profiss
 
 e suporte psicológico para a transição à parentalidade precoce. Programas que incluem adolescentes pais — e não apenas mães — mostram melhores resultados familiares — e são prática que esta formação recomenda. Para o profissional, a gravidez na adolescência é campo de prevenção e cuidado integral: atuar antes — com educação e acesso —, e atuar depois — com acolhimento
 
-sem julgamento e articulação de rede. Essa dupla atuação é a prática de excelência que esta aula propõe desenvolver para jovens e famílias. Investir tempo em Gravidez na adolescência: dimensões, como se faz em adolescência, relações e prevenção, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sem julgamento e articulação de rede. Essa dupla atuação é a prática de excelência que esta aula propõe desenvolver para jovens e famílias. Investir tempo em Gravidez na adolescência: dimensões e cuidado significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. PREVENÇÃO PRIMÁRIA EM ESPAÇOS EDUCATIVOS
 
@@ -320,7 +320,7 @@ escolares melhora resultados: reuniões de apresentação de conteúdo, materiai
 
 questionários de conhecimento e atitudes, registros de indicadores (gravidez, IST, bullying), e feedback de educadores e famílias. Programas avaliados melhoram continuamente — e profissionais que avaliam suas intervenções oferecem serviços de qualidade mensurável, e não boas intenções. Para o profissional, a atuação em espaços educativos é prevenção em escala: uma formação de educadores alcança centenas de adolescentes; um programa escolar alcança milhares.
 
-Essa multiplicação de impacto — típica da prática educativa — é o que esta aula apresenta como campo de atuação privilegiado da sexologia profissional. A compreensao de Prevenção primária em espaços em adolescência, relações e prevenção nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+Essa multiplicação de impacto — típica da prática educativa — é o que esta aula apresenta como campo de atuação privilegiado da sexologia profissional. A compreensão de Prevenção primária em espaços educativos não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo.
 
 5. REDE DE PROTEÇÃO: FAMÍLIA, ESCOLA E SERVIÇOS
 
@@ -334,13 +334,13 @@ oferecem atendimento a adolescentes em sofrimento, violência, e demandas de sa�
 
 Redes que se encontram regularmente funcionam melhor em crises — e o profissional que participa desses encontros constrói confiança e eficácia de atuação conjunta. Essa prática de rede é o que esta aula propõe como hábito profissional. Para o profissional, a rede é ferramenta de proteção que multiplica cuidados: nenhuma intervenção isolada protege adolescente em risco. Articular rede — com conhecimento.
 
-contatos e prática — é competência de campo que esta formação estabelece como padrão de atuação — e que transforma profissionais isolados em agentes de proteção efetiva. Ao longo da formacao em adolescência, relações e prevenção, Rede de proteção: família, sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+contatos e prática — é competência de campo que esta formação estabelece como padrão de atuação — e que transforma profissionais isolados em agentes de proteção efetiva. Ao longo da formação em adolescência, relações e prevenção, Rede de proteção: família, será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Desenhe um programa de habilidades comunicativas para adolescentes de 13 a 16 anos: seis encontros com objetivos, atividades (ensaios de conversa, estudos de caso, dinâmicas de grupo) e avaliação. O programa deve abordar consentimento, preservativo, pressão de pares e reconhecimento de violência. Ensaiar um encontro com colegas é parte essencial da atividade. Em seguida, mapeie a rede de proteção de sua
 
-região: escolas com protocolos de violência, CRAS e CREAS, Conselhos Tutelares, serviços de saúde para adolescentes, e organizações da sociedade civil. Elabore um fluxo de encaminhamento para três situações — gravidez na adolescência, suspeita de violência, e sofrimento psíquico. Compartilhe o fluxo com colegas. Analise um caso simulado: uma professora relata que uma aluna de 15 anos apareceu com marcas no braço.
+região: escolas com protocolos de violência, CRAS e CREAS, Conselhos Tutelares, serviços de saúde para adolescentes, e organizações da sociedade civil. Elabore um fluxo de encaminhamento para três situações — gravidez na adolescência, suspeita de violência, e sofrimento psíquico. Compartilhe o fluxo com colegas. Análise um caso simulado: uma professora relata que uma aluna de 15 anos apareceu com marcas no braço.
 
 evita colegas, e o namorado de 20 anos espera na porta da escola todos os dias. Descreva sua conduta: avaliação de risco, acolhimento da adolescente, notificação, articulação com rede (Conselho Tutelar, saúde, família), e acompanhamento. Discuta em grupo. Produza um material de prevenção para adolescentes sobre gravidez e IST: um cartaz (ou post digital) com informações de métodos, onde obter.
 
@@ -348,8 +348,8 @@ e mensagem de cuidado — em linguagem de jovens, com design inclusivo. O materi
 
 de vulnerabilidade. Datada e assinada, essa declaração orienta sua atuação profissional com jovens — com excelência e responsabilidade. Para consolidar o módulo, releia suas declarações e planos produzidos — desenvolvimento, proteção, puberdade, relações, rede — e observe como sua prática com crianças e adolescentes já mudou, ou como se propõe a mudar. Essa revisão é o que transforma aulas em
 
-competência — e você está mais preparado para atuar com famílias, escolas e jovens com excelência técnica e sensibilidade humana. Ao aprofundar Atividade e prática profissional no contexto de adolescência, relações e prevenção, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.`,
-`FAMÍLIA, ESCOLA E REDE DE PROTEÇÃO
+competência — e você está mais preparado para atuar com famílias, escolas e jovens com excelência técnica e sensibilidade humana. Ao aprofundar Atividade e prática profissional no contexto de adolescência, relações e prevenção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
+  `FAMÍLIA, ESCOLA E REDE DE PROTEÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -365,7 +365,7 @@ cotidianos (banho, televisão, perguntas espontâneas), linguagem natural, e rep
 
 gerações com visões diferentes, crises de coming out —, a mediação profissional articula diálogo: identificar valores em disputa, buscar convergências de cuidado, e proteger crianças e adolescentes. Técnicas de mediação familiar — já trabalhadas neste curso — aplicam-se com excelência a esses contextos. Para o profissional, a família formada é multiplicadora: cada família que aprende a falar de sexualidade protege seus
 
-filhos — e influencia outras famílias. A prática de formação familiar — em consultórios, escolas e comunidades — é o que esta aula apresenta como campo de atuação prioritário da sexologia em infância e adolescência. Esse cuidado constante com Família como parceira de em família, escola e rede faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+filhos — e influencia outras famílias. A prática de formação familiar — em consultórios, escolas e comunidades — é o que esta aula apresenta como campo de atuação prioritário da sexologia em infância e adolescência. Esse cuidado constante com Família como parceira de em família, escola e rede faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. ESCOLA COMO ESPAÇO DE EDUCAÇÃO E PROTEÇÃO
 
@@ -377,9 +377,9 @@ conflitos com famílias, identificação de violência. Profissionais em sexuali
 
 com apoio profissional — é intervenção de proteção que esta aula apresenta. Os conflitos escola-família em torno de educação sexual — resistências religiosas, moralistas, ou por desconhecimento — são mediados com dados e diálogo: apresentar conteúdo, explicar diretrizes, escutar preocupações, e propor participação. A mediação profissional nesses conflitos — com competência cultural e firmeza técnica — transforma impasses em alianças de proteção.
 
-Para o profissional, a atuação em escolas é prevenção e proteção em escala — e exige competências específicas: planejamento pedagógico, formação de educadores, mediação de conflitos e avaliação de programas. Esta aula oferece esse repertório — e propõe que você o desenvolva com prática em contextos educativos reais de sua região. A compreensao de Escola como espaço de em família.
+Para o profissional, a atuação em escolas é prevenção e proteção em escala — e exige competências específicas: planejamento pedagógico, formação de educadores, mediação de conflitos e avaliação de programas. Esta aula oferece esse repertório — e propõe que você o desenvolva com prática em contextos educativos reais de sua região. A compreensão de Escola como espaço de educação e proteção em família.
 
-escola e rede nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Escola como espaço de e trabalhado em família, escola e rede com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+escola e rede não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Escola como espaço de e trabalhado em família, escola e rede com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 3. REDE INTERTORIAL: COMO ARTICULAR NA PRÁTICA
 
@@ -391,9 +391,9 @@ e linhas de comunicação em emergências. Fluxos escritos e ensaiados — com s
 
 — e essa competência técnica é valorizada por todos os atores envolvidos. A sustentação da rede inclui reconhecimento: encontros intersetoriais que valorizam contribuições, formação cruzada (profissionais de saúde em escolas, educadores em serviços), e construção conjunta de materiais. Redes que se reconhecem e se formam juntas resistem melhor a rotatividades e crises — e essa cultura de colaboração é o que esta aula propõe construir.
 
-Para o profissional, articular rede é prática de carreira — e não tarefa ocasional: demanda tempo, contatos, e competência relacional. Esta formação propõe que você invista nessa prática — com mapeamentos, fluxos e encontros regulares — como parte de sua excelência profissional em proteção de crianças e adolescentes. Esse cuidado com Rede intertorial: como articular, no estudo de família, escola e rede.
+Para o profissional, articular rede é prática de carreira — e não tarefa ocasional: demanda tempo, contatos, e competência relacional. Esta formação propõe que você invista nessa prática — com mapeamentos, fluxos e encontros regulares — como parte de sua excelência profissional em proteção de crianças e adolescentes. Investir tempo em Rede intertorial: como articular na prática com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Rede intertorial: como articular no contexto de família, escola e rede, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Rede intertorial: como articular na prática, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 4. SINAIS, RESPOSTAS E LIMITES PROFISSIONAIS
 
@@ -405,9 +405,9 @@ atua na escuta, no acolhimento, na notificação e no encaminhamento. Investiga�
 
 limites de jornada, e cuidado com a própria saúde mental — é competência profissional que esta formação estabelece como prática obrigatória — e não como luxo. A atualização permanente completa os limites: legislações mudam, protocolos se atualizam, e a realidade de violências se transforma (violência digital, novas formas de exploração). Profissionais que se atualizam — com formações, boletins e grupos de estudo — mantêm prática
 
-segura e eficaz ao longo de toda a carreira. Para o profissional, esta aula consolida o módulo: sinais reconhecidos, respostas treinadas, limites conhecidos e sustentação buscada. Essa é a prática de excelência em proteção de crianças e adolescentes — e é o que esta formação propõe que você leve para sua atuação, com responsabilidade e esperança fundamentada. Ao longo da formacao em família, escola e
+segura e eficaz ao longo de toda a carreira. Para o profissional, esta aula consolida o módulo: sinais reconhecidos, respostas treinadas, limites conhecidos e sustentação buscada. Essa é a prática de excelência em proteção de crianças e adolescentes — e é o que esta formação propõe que você leve para sua atuação, com responsabilidade e esperança fundamentada. Ao longo da formação em família, escola e
 
-rede, Sinais, respostas e limites sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Sinais, respostas e limites em família, escola e rede com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+rede, Sinais, respostas e limites será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Sinais, respostas e limites em família, escola e rede com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 5. POLÍTICAS PÚBLICAS E ADVOCACY PROFISSIONAL
 
@@ -421,7 +421,7 @@ violência, evasão escolar, acesso a serviços — orientam políticas e advoca
 
 — amplia a capacidade de advocacy: coalizões profissionais e comunitárias sustentam mudanças que profissionais isolados não alcançam. Essa articulação — técnica, respeitosa e baseada em dados — é o futuro da atuação profissional em proteção social. Para o profissional, o advocacy é prática que transcende o consultório: defender políticas de proteção, participação e prevenção é defender condições para que seu trabalho funcione.
 
-Esta aula convida você a desenvolver essa dimensão de atuação — com dados, técnica e persistência — como parte de sua identidade profissional em sexualidade. Investir tempo em Políticas públicas e advocacy, como se faz em família, escola e rede, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+Esta aula convida você a desenvolver essa dimensão de atuação — com dados, técnica e persistência — como parte de sua identidade profissional em sexualidade. Esse cuidado com Políticas públicas e advocacy profissional sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -429,7 +429,7 @@ Elabore seu plano de atuação em rede: descreva como você articilará família
 
 60 minutos sobre "como falar de sexualidade com seus filhos" — com dados, roteiros de conversa, e espaço de perguntas. Ensaiar com colegas — revezando papéis de pais e formador — e receber feedback sobre clareza, linguagem e acolhimento de dúvidas é parte essencial da atividade. Mapeie as políticas de infância e adolescência em sua cidade: que programas existem (de prevenção.
 
-de proteção, de atendimento), com que orçamento e que resultados? Escreva um diagnóstico de duas páginas com lacunas e oportunidades de advocacy profissional. Compartilhe com colegas e — se possível — com conselhos locais. Analise um caso simulado de articulação de rede: uma escola identifica três adolescentes com sinais de violência doméstica. Descreva a atuação articulada — escola, serviço de
+de proteção, de atendimento), com que orçamento e que resultados? Escreva um diagnóstico de duas páginas com lacunas e oportunidades de advocacy profissional. Compartilhe com colegas e — se possível — com conselhos locais. Análise um caso simulado de articulação de rede: uma escola identifica três adolescentes com sinais de violência doméstica. Descreva a atuação articulada — escola, serviço de
 
 saúde, Conselho Tutelar, família —, com papéis de cada ator, fluxos de comunicação, e cuidados com dados. Ensaiar uma reunião intersetorial simulada com colegas é parte da atividade. Por fim, registre em seu caderno de formação sua reflexão final deste módulo: o que você aprendeu sobre sexualidade na infância e adolescência, que práticas incorporará, e que pontos exige mais estudo.
 

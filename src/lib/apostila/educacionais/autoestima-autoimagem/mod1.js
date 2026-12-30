@@ -87,7 +87,6 @@ Repita o exercício na semana seguinte, ajustando gestos e palavras conforme o q
 Muitas vezes os outros enxergam evidências de autovalorização que a lente interna, ocupada demais com as próprias cobranças, deixou passar despercebidas. Registrar essas observações externas ao lado das suas amplia o inventário com dados preciosos de quem convive com a sua realidade todos os dias. Repita esse ciclo semanal de inventário, gestos escolhidos e balanço honesto ao longo das próximas semanas, ajustando
 
 os gestos conforme a vida real for ensinando o que funciona para você. Não existe conjunto correto universal de gestos de autovalorização: existe apenas o conjunto que cabe na sua rotina e fortalece a sua relação consigo. Ao final de um mês de prática, releia a primeira página do inventário e observe quanto da definição escrita no papel já se tornou comportamento vivido no cotidiano.`,
-
   `AUTOIMAGEM: A FOTO QUE TIRAMOS DE NÓS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ pesada. Guardem as três versões na pasta ou no caderno pessoal, para relê-las
 Compare os dois retratos com curiosidade, sem defensiva imediata, prestando atenção especial às qualidades que ela enxerga e que a sua versão dura jamais registraria. Essas diferenças são dados preciosos para a atualização, porque mostram contornos do rosto real que a sua lente interna ainda não aprendeu a incluir na pintura. Escolha, por fim, uma palavra herdada do passado que você decidiu aposentar
 
 do seu vocabulário interno a partir desta semana, registrando qual palavra entra no lugar dela. Não se trata de proibição teatral, mas de uma substituição consciente ensaiada nos momentos em que a palavra antiga tentar pintar sozinha. Releia as três versões dentro de um mês e observe quais palavras resistiram, quais perderam força e quais novas surgiram, celebrando cada milímetro de justiça incorporado ao retrato.`,
-
   `DE ONDE VÊM AS CRENÇAS SOBRE SI
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ Em um mês de prática, o inventário se tornará um mapa vivo das suas herança
 sobrevivem porque oferecem uma proteção real, ainda que cara, como a ilusão de que a autocrítica severa evita erros futuros ou rejeições sociais imprevisíveis. Nomear a proteção prometida permite negociar conscientemente alternativas mais baratas para a mesma segurança, em vez de declarar guerra total a uma parte vulnerável de você mesmo. Ao final do mês, releia as três fichas completas e observe quais
 
 crenças já perderam parte da sua autoridade automática apenas por terem sido examinadas por escrito. Acrescente uma crença nova ao inventário sempre que uma frase interna particularmente absoluta chamar a sua atenção em um dia difícil qualquer. Esse inventário vivo, mantido com paciência ao longo dos meses, transforma a pergunta de origem em um reflexo permanente de liberdade pessoal diante das próprias convicções mais antigas.`,
-
   `AUTOESTIMA NÃO É PERFEIÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ a sua voz perfeccionista exagerou com base apenas no medo. Guarde esse registro 
 para repetir o experimento de bom o suficiente nas semanas seguintes, começando por uma de menor importância emocional. Se a primeira área foi o trabalho, a segunda pode ser a apresentação doméstica, a correspondência pessoal atrasada ou um projeto criativo guardado há meses na gaveta. Cada experimento amplia o território governado pelo suficiente possível, em vez da perfeição exigida como condição para existir com dignidade.
 
 Ao final do mês, releia todos os registros de experimentos em uma única sessão e escreva uma avaliação geral do que a prática ensinou sobre a sua relação com a imperfeição. Observe como as consequências reais se compararam com os desastres previstos pela voz perfeccionista. Guarde essa avaliação como documento fundador de uma nova política interna: seu valor nunca mais dependerá de desempenho impecável.`,
-
   `O PRIMEIRO PASSO: SE CONHECER COM GENTILEZA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ que o diário revelou sobre você nesse primeiro ciclo. Peça que ela indique um
 
 Se o diário parecer intimidador, reduza o registro a uma única linha por noite, escolhendo o elemento mais marcante do dia entre gosto, limite e reação. A regularidade mínima vale mais do que registros longos abandonados na quarta noite. Com o hábito instalado em versão pequena, as entradas crescem naturalmente em profundidade, à medida que a atenção gentil se torna familiar. Ao
 
-final do primeiro mês, releia o diário em busca dos padrões mais persistentes nas três categorias observadas. Escolha então um gosto para cultivar, um limite para proteger com comunicação mais clara e uma reação para trabalhar com uma estratégia gentil específica. Guarde o diário e as três decisões no mesmo lugar, formando a base sobre a qual as aulas seguintes continuarão construindo a sua autoestima.`,
+final do primeiro mês, releia o diário em busca dos padrões mais persistentes nas três categorias observadas. Escolha então um gosto para cultivar, um limite para proteger com comunicação mais clara e uma reação para trabalhar com uma estratégia gentil específica. Guarde o diário e as três decisões no mesmo lugar, formando a base sobre a qual as aulas seguintes continuarão construindo a sua autoestima.`
 ];

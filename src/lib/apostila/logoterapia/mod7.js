@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`AUTOCONSCIÊNCIA E AUTODISTANCIAMENTO
+  `AUTOCONSCIÊNCIA E AUTODISTANCIAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -12,13 +12,13 @@ A autoconsciência — observar a própria experiência — e o autodistanciamen
 
 A autoconsciência — observar a própria experiência — é a capacidade de tomar a própria vida interior como objeto de atenção sem ser engolido por ela. O texto-base desta aula a define com a precisão devida: não é introspecção infinita sobre si, é a observação de si em exercício — ver o que se sente, o que se pensa, o que se repete, com a
 
-mesma honestidade com que se observaria outra pessoa. Frankl colocou a autoconsciência ao lado de sua capacidade complementar — o autodistanciamento — porque as duas juntas definem a liberdade interior do ser humano diante de si mesmo. Quem só se observa sem se distanciar fica colado aos próprios sintomas; quem só se distancia sem se observar perde o contato consigo. A saúde existencial é a
+mesma honestidade com que se observaria outra pessoa. Frankl colocou a autoconsciência ao lado de sua capacidade complementar — o autodistanciamento — porque as duas juntas definem a liberdade interior do ser humano diante de si mesmo. Quem só se observa sem se distanciar fica colado aos próprios sintomas; quem só se distância sem se observar perde o contato consigo. A saúde existencial é a
 
 oscilação competente entre os dois gestos. Note que observar a própria experiência não é avaliá-la sem cessar: a observação guarda a descrição, o julgamento fica para depois — e frequentemente nem vem. A clínica distingue a pessoa que se observa com interesse da que se vigia com tribunal: a primeira amplia o autoconhecimento; a segunda alimenta a hiperreflexão do módulo técnico. Para o aluno, a
 
 pergunta inaugural é a do modo de observar: esta pessoa se observa com curiosidade — ou se fiscaliza com ansiedade? A resposta desenha o trabalho de calibração dos tópicos seguintes. Por fim, a autoconsciência ensina que a própria experiência pode ser conhecida como um território: com mapas, descrições e revisões — e não apenas habitada às cegas ou fiscalizada com medo. Dessa forma, Observar a
 
-própria experiência — trabalhado aqui a partir de autoconsciência e autodistanciamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Observar a própria experiência em autoconsciência e autodistanciamento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+própria experiência — trabalhado aqui a partir de autoconsciência e autodistanciamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Observar a própria experiência em autoconsciência e autodistanciamento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. O AUTODISTANCIAMENTO: RIR DE SI, VER-SE DE FORA
 
@@ -30,9 +30,9 @@ autodistanciamento a usa para sentir sem ser governado. O riso de si que a logot
 
 há um aliado interno do trabalho — e a clínica deve nomeá-lo e fortalecê-lo. Por fim, o autodistanciamento ensina que a consciência humana pode tomar o próprio eu como objeto e até como piada: essa margem, pequena e decisiva, é o lugar de nascimento de toda liberdade interior. Dessa forma, O autodistanciamento: rir de — trabalhado aqui a partir de autoconsciência e autodistanciamento — deixa
 
-de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O autodistanciamento: rir de no contexto de autoconsciência e autodistanciamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O autodistanciamento: rir de si, ver-se de fora, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método.
 
-Esse cuidado com O autodistanciamento: rir de, no estudo de autoconsciência e autodistanciamento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com O autodistanciamento: rir de em autoconsciência e autodistanciamento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com O autodistanciamento: rir de si, ver-se de fora sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo. Esse cuidado constante com O autodistanciamento: rir de em autoconsciência e autodistanciamento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. PESSOAS COLADAS AOS SINTOMAS: O TRABALHO DE DISTANCIAR
 
@@ -42,11 +42,11 @@ sintoma em terceira pessoa como exercício, observar a própria reação com cur
 
 Quem se confunde inteiramente com o sintoma não pode examiná-lo, tratá-lo, conversar sobre ele — está dentro dele como o peixe está na água. Para o aluno, a verificação do progresso é linguística: a pessoa começa a dizer "minha ansiedade" onde antes dizia "eu, ansioso, sem resto"? A gramática registra a margem que a clínica construiu — e cada centímetro importa.
 
-Por fim, o trabalho de distanciar ensina que a primeira liberdade a restaurar é a de não ser inteiramente o próprio sofrimento: dela dependem todas as outras. Dessa forma, Pessoas coladas aos sintomas: — trabalhado aqui a partir de autoconsciência e autodistanciamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, o trabalho de distanciar ensina que a primeira liberdade a restaurar é a de não ser inteiramente o próprio sofrimento: dela dependem todas as outras. Dessa forma, Pessoas coladas aos sintomas: o trabalho de distanciar deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Pessoas coladas aos sintomas: no contexto de autoconsciência e autodistanciamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Pessoas coladas aos sintomas:, no estudo de autoconsciência e autodistanciamento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Pessoas coladas aos sintomas: o trabalho de distanciar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método. Investir tempo em Pessoas coladas aos sintomas: o trabalho de distanciar com método.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Pessoas coladas aos sintomas:, como se faz em autoconsciência e autodistanciamento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Pessoas coladas aos sintomas: o trabalho de distanciar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais de forma consistente.
 
 4. PESSOAS DISTANTES DE SI: O TRABALHO DE APROXIMAR
 
@@ -56,25 +56,25 @@ nomear o sentimento presente com exatidão crescente, registrar a própria exper
 
 com a cautela dos módulos de trauma: a aproximação é convite, nunca invasão — e o ritmo é o da pessoa, sempre. Para o aluno, a verificação é igualmente linguística: a pessoa começa a dizer "sinto" onde antes dizia apenas "acontece"? A gramática registra a aproximação construída — e a escuta deve celebrar os centímetros com sobriedade. Por fim, o
 
-trabalho de aproximar ensina que a segunda liberdade a restaurar é a de habitar a própria vida por dentro: sem ela, nem os sentidos descobertos terão dono. Dessa forma, Pessoas distantes de si: — trabalhado aqui a partir de autoconsciência e autodistanciamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+trabalho de aproximar ensina que a segunda liberdade a restaurar é a de habitar a própria vida por dentro: sem ela, nem os sentidos descobertos terão dono. Dessa forma, Pessoas distantes de si: o trabalho de aproximar deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Pessoas distantes de si: no contexto de autoconsciência e autodistanciamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Pessoas distantes de si:, como se faz em autoconsciência e autodistanciamento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Pessoas distantes de si: o trabalho de aproximar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método. Investir tempo em Pessoas distantes de si: o trabalho de aproximar de forma consistente.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Pessoas distantes de si: dentro de autoconsciência e autodistanciamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado com Pessoas distantes de si: o trabalho de aproximar sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
 5. O TREINO DAS DUAS CAPACIDADES
 
 O treino das duas capacidades é o trabalho prático que o texto-base anuncia, e seu desenho é o de uma oscilação deliberada: exercícios de observação de si alternados com exercícios de distância de si, calibrados à estrutura de cada pessoa — mais distanciamento para os colados, mais aproximação para os distantes. Os instrumentos são os do módulo de exercícios, adaptados: o diário de sentido.
 
-que aproxima pela escrita da própria experiência; a narrativa em terceira pessoa, que distancia com segurança; as retrospectivas com perguntas de observador — "o que você, de fora, diria que aquela pessoa buscava?" —, que treinam as duas capacidades num só gesto. Note que o treino tem seu termômetro: o sofrimento não deve aumentar com os exercícios. Se a aproximação amplia a dor sem elaboração.
+que aproxima pela escrita da própria experiência; a narrativa em terceira pessoa, que distância com segurança; as retrospectivas com perguntas de observador — "o que você, de fora, diria que aquela pessoa buscava?" —, que treinam as duas capacidades num só gesto. Note que o treino tem seu termômetro: o sofrimento não deve aumentar com os exercícios. Se a aproximação amplia a dor sem elaboração.
 
 a dosagem estava errada; se o distanciamento vira evasão, o gesto foi capturado pela defesa. O ajuste de dose, sessão a sessão, é a técnica propriamente dita. Para o aluno, a regra do treino é a da proporcionalidade declarada: qual capacidade falta mais a esta pessoa, neste momento — ver-se de fora ou habitar-se por dentro? A resposta organiza o repertório inteiro. Por fim, o
 
-treino das duas capacidades fecha a aula com sua tese de autoconhecimento: conhecer-se é aprender a mover-se entre o eu observado e o eu habitado — e a clínica logoterápica é, em parte, a escola dessa mobilidade. Dessa forma, O treino das duas — trabalhado aqui a partir de autoconsciência e autodistanciamento — deixa de ser apenas um conteudo da aula e se transforma em
+treino das duas capacidades fecha a aula com sua tese de autoconhecimento: conhecer-se é aprender a mover-se entre o eu observado e o eu habitado — e a clínica logoterápica é, em parte, a escola dessa mobilidade. Dessa forma, O treino das duas — trabalhado aqui a partir de autoconsciência e autodistanciamento — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O treino das duas no contexto de autoconsciência e autodistanciamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O treino das duas, no estudo de autoconsciência
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O treino das duas capacidades, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com O treino das duas, no estudo de autoconsciência
 
-e autodistanciamento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O treino das duas, como se faz em autoconsciência e autodistanciamento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+e autodistanciamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O treino das duas capacidades significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Caracterize a autoconsciência e o autodistanciamento em duas formulações para
 
 aproximação no outro — com sua dosagem e sua verificação linguística. Os dois gestos devem ser descritos em linguagem executável. Em seguida, desenhe um treino de duas semanas para um caso hipotético de fusão com o sintoma: exercícios alternados, termômetro de sofrimento e critério de ajuste. O treino deve terminar com a pergunta de revisão que você faria na sessão seguinte. Por último.
 
-redija um parágrafo sobre a diferença entre distanciar de si e fugir de si, declarando a regra de dosagem que você adotará. O parágrafo deve terminar com um sinal linguístico de margem restaurada. Dessa forma, Atividade e leitura — trabalhado aqui a partir de autoconsciência e autodistanciamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para
+redija um parágrafo sobre a diferença entre distanciar de si e fugir de si, declarando a regra de dosagem que você adotará. O parágrafo deve terminar com um sinal linguístico de margem restaurada. Dessa forma, Atividade e leitura — trabalhado aqui a partir de autoconsciência e autodistanciamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de autoconsciência e autodistanciamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em autoconsciência e autodistanciamento, significa construir uma base
+a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de autoconsciência e autodistanciamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em autoconsciência e autodistanciamento, significa construir uma base
 
-solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de autoconsciência e autodistanciamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo
+sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de autoconsciência e autodistanciamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo
 
-de autoconsciência e autodistanciamento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em autoconsciência e autodistanciamento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`CONSCIÊNCIA DE VALORES E CRENÇAS
+de autoconsciência e autodistanciamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em autoconsciência e autodistanciamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `CONSCIÊNCIA DE VALORES E CRENÇAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ a vida desta pessoa — os observáveis nas escolhas caras, nos ressentimentos, 
 
 As duas condições pedem trabalhos inteiramente distintos. Por fim, conhecer os próprios valores ensina que a liberdade de escolher pressupõe um mapa do interior: quem não sabe o que importa é escolhido pelas circunstâncias, pela época e pelos outros. Dessa forma, Conhecer os próprios valores — trabalhado aqui a partir de consciência de valores e — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Conhecer os próprios valores no contexto de consciência de valores e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Conhecer os próprios valores sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. MÉTODOS DE MAPEAMENTO DE VALORES
 
@@ -115,11 +115,11 @@ os valores em funcionamento; as evidências verificam a correspondência entre o
 
 confronto, revisão — ao longo do tratamento, como um documento vivo que o paciente vai assinando com a própria vida. Para o aluno, a condução é a da coautoria declarada: o mapa é da pessoa — o profissional apenas organiza as perguntas e os registros. Mapas impostos pelo profissional reproduzem, com outro nome, a imposição de valores já combatida. Por fim, os métodos de mapeamento
 
-ensinam que conhecer valores é um trabalho de cartografia paciente: desenha-se o território interior com evidências, revisa-se com a experiência, e decide-se sobre o mapa — nunca às cegas. Dessa forma, Métodos de mapeamento de — trabalhado aqui a partir de consciência de valores e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+ensinam que conhecer valores é um trabalho de cartografia paciente: desenha-se o território interior com evidências, revisa-se com a experiência, e decide-se sobre o mapa — nunca às cegas. Dessa forma, Métodos de mapeamento de valores deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Métodos de mapeamento de no contexto de consciência de valores e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Métodos de mapeamento de, como se faz em consciência de valores e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Métodos de mapeamento de valores, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Métodos de mapeamento de valores sustenta a prática realizada de forma consistente.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Métodos de mapeamento de dentro de consciência de valores e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Métodos de mapeamento de valores também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 3. VALORES VIVIDOS E DECLARADOS: O CONFRONTO ELABORATIVO
 
@@ -129,11 +129,11 @@ culpa difusa, em incoerência sentida, em conflitos internos sem nome. A pessoa 
 
 exame e possível recusa, trabalho sobre as condições, ou distinção entre a imagem buscada e a vida querida. Para o aluno, a devolução da divergência segue a regra do módulo socrático: pergunta-se pela contabilidade, não se acusa a incoerência. "O que tem comandado suas escolhas nestes meses?" — formulada como descoberta conjunta, é a pergunta que muda condutas. Por fim.
 
-o confronto elaborado ensina que a coerência percebida não nasce da perfeição, e sim da visibilidade: quem vê a própria divergência já começou a travessá-la. Dessa forma, Valores vividos e declarados: — trabalhado aqui a partir de consciência de valores e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+o confronto elaborado ensina que a coerência percebida não nasce da perfeição, e sim da visibilidade: quem vê a própria divergência já começou a travessá-la. Dessa forma, Valores vividos e declarados: o confronto elaborativo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Valores vividos e declarados: no contexto de consciência de valores e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Valores vividos e declarados:, no estudo de consciência de valores e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Valores vividos e declarados: o confronto elaborativo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Valores vividos e declarados: o confronto elaborativo ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Valores vividos e declarados:, como se faz em consciência de valores e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Valores vividos e declarados: o confronto elaborativo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 4. CRENÇAS QUE SUSTENTAM — E QUE BLOQUEIAM
 
@@ -145,9 +145,9 @@ as crenças bloqueadoras raramente se apresentam como crenças: apresentam-se co
 
 Para o aluno, a pergunta de escuta diante de declarações bloqueadoras é sempre a da origem: quando esta certeza foi aprendida, em que circunstância, servindo a que proteção? Crenças com biografia são crenças trabalháveis. Por fim, as crenças que bloqueiam ensinam que o caminho entre valor e realização passa por convicções examináveis: a elucidação as devolve à condição de hipóteses — e hipóteses.
 
-ao contrário de fados, podem ser revistas. Dessa forma, Crenças que sustentam — — trabalhado aqui a partir de consciência de valores e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Crenças que sustentam — no contexto de consciência de valores e, o
+ao contrário de fados, podem ser revistas. Dessa forma, Crenças que sustentam — e que bloqueiam deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Crenças que sustentam — no contexto de consciência de valores e, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Crenças que sustentam — dentro de consciência de valores e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Crenças que sustentam — e que bloqueiam também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 5. COERÊNCIA, DECISÃO E CONFLITO INTERNO REDUZIDO
 
@@ -157,11 +157,11 @@ ela pode assinar como sua. A incoerência, ao contrário, paga seu preço em arr
 
 feitas, e compreensíveis depois. A pessoa com mapa decide — e, decidindo, pode responder por sua decisão sem a corrosão da dúvida permanente sobre o que queria. Para o aluno, a verificação do trabalho é a das decisões: esta pessoa decide com mais assinatura própria do que no início do processo? A resposta, colhida em exemplos concretos de escolha, é a medida clínica do mapeamento.
 
-Por fim, conhecer valores fecha o módulo ligando autoconhecimento a liberdade: o mapa interior não decide pela pessoa — devolve-lhe a capacidade de decidir, o que é exatamente a definição de liberdade exercida. Dessa forma, Coerência, decisão e conflito — trabalhado aqui a partir de consciência de valores e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+Por fim, conhecer valores fecha o módulo ligando autoconhecimento a liberdade: o mapa interior não decide pela pessoa — devolve-lhe a capacidade de decidir, o que é exatamente a definição de liberdade exercida. Dessa forma, Coerência, decisão e conflito — trabalhado aqui a partir de consciência de valores e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Coerência, decisão e conflito no contexto de consciência de valores e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Coerência, decisão e conflito dentro de consciência de valores e
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Coerência, decisão e conflito interno reduzido, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Coerência, decisão e conflito dentro de consciência de valores e
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Coerência, decisão e conflito, no estudo de consciência de valores e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Coerência, decisão e conflito interno reduzido significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,20 +169,20 @@ Mapeie os valores de um personagem fictício pelos três métodos — declaraç�
 
 terminar com a crença reapresentada como hipótese revisável. Em seguida, construa a cadeia coerência-decisão-conflito sobre um caso hipotético de indecisão crônica, indicando onde o mapeamento interviria. O caso deve terminar com uma decisão assinada, descrita em concreto. Por último, redija um parágrafo sobre a diferença entre conhecer os próprios valores e fixá-los como identidade, declarando a cláusula de revisão do seu mapa.
 
-O parágrafo deve concluir com a pergunta que você faria a si mesmo sobre os próprios valores. Dessa forma, Atividade e leitura — trabalhado aqui a partir de consciência de valores e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta que você faria a si mesmo sobre os próprios valores. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de consciência de valores e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de consciência de valores e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de consciência de valores e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer
 
-de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de consciência de valores e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em consciência de valores e.
+de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente. Investir tempo em Atividade e leitura com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em consciência de valores e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`MEDOS, ANSIEDADE E LIBERDADE
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em consciência de valores e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `MEDOS, ANSIEDADE E LIBERDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. MEDOS QUE TRAVAM LIBERDADES
 
-Medos e ansiedades frequentemente travam liberdades — evitamentos, adiamentos, conformismos. A aula estuda os mecanismos — antecipação catastrófica, evitação experiencial — e apresenta intervenções logoterápicas: reorientação intencional, atitude paradoxal, engajamento gradual em valores. A liberdade diante do medo não é ausência de medo — é agir apesar dele, com método e suporte. Medos e ansiedades frequentemente travam liberdades — evitamentos, adiamentos, conformismos.
+Medos e ansiedades frequentemente travam liberdades — evitamentos, adiamentos, conformismos. A aula estuda os mecanismos — antecipação catastrófica, evitação experiencial — e apresenta intervenções logoterápicas: reorientação intencional, atitude paradoxal, engajamento gradual em valores. A liberdade diante do medo não é ausência de medo — é agir apesar dele, com método e suporte. Critério claro orienta intervenções seguras com método de forma consistente.
 
 Essa é a tese inaugural desta aula, e sua formulação já contém o mapa inteiro: o medo não apenas dói; ele governa, estreitando o perímetro da vida até que a pessoa viva apenas dentro do que não teme. O evitamento é a forma comportamental da prisão: a situação não vivida, a conversa não tida, o projeto não iniciado — porque o custo imaginado da
 
@@ -192,7 +192,7 @@ sua eliminação completa não é meta clínica alguma. O problema logoterápico
 
 sem consulta? O inventário dessa jurisdição é o ponto de partida do trabalho. Por fim, os medos que travam ensinam que a liberdade se mede pelo perímetro vivido: a clínica logoterápica trabalha para devolver à pessoa as decisões que seu medo vem tomando em seu nome. Dessa forma, Medos que travam liberdades — trabalhado aqui a partir de medos, ansiedade e liberdade — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Medos que travam liberdades no contexto de medos, ansiedade e liberdade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Medos que travam liberdades no contexto de medos, ansiedade e liberdade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. ANTECIPAÇÃO CATASTRÓFICA E EVITAÇÃO EXPERIENCIAL
 
@@ -204,9 +204,9 @@ O circuito se fecha perfeitamente — a antecipação produz a evitação, a evi
 
 A clínica precisa nomear esse reforço sem moralismo: a pessoa não é fraca; está presa num circuito bem desenhado — e circuitos se desmontam por engenharia, não por sermão. Para o aluno, a formulação do circuito no caso concreto é o primeiro gesto: onde a antecipação governa, onde a evitação administra, e que alívio imediato mantém a máquina funcionando? O mapa desenha a intervenção.
 
-Dessa forma, Antecipação catastrófica e evitação — trabalhado aqui a partir de medos, ansiedade e liberdade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Antecipação catastrófica e evitação no contexto de medos, ansiedade e liberdade, o aluno amplia seu
+Dessa forma, Antecipação catastrófica e evitação experiencial deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Antecipação catastrófica e evitação no contexto de medos, ansiedade e liberdade, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Antecipação catastrófica e evitação, no estudo de medos, ansiedade e liberdade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Antecipação catastrófica e evitação experiencial sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. REORIENTAÇÃO INTENCIONAL DIANTE DO MEDO
 
@@ -218,9 +218,9 @@ a reorientação pressupõe a elucidação prévia do valor: não se redireciona
 
 que valor a receberia? A resposta concreta, formulada antes de qualquer travessia, é o instrumento do trabalho. Por fim, a reorientação intencional ensina que a liberdade diante do medo não se conquista vencendo o medo: conquista-se devolvendo à pessoa uma direção maior que ele. Dessa forma, Reorientação intencional diante do — trabalhado aqui a partir de medos, ansiedade e liberdade — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Reorientação intencional diante do no contexto de medos, ansiedade e liberdade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Reorientação intencional diante do medo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir
 
-tempo em Reorientação intencional diante do, como se faz em medos, ansiedade e liberdade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Reorientação intencional diante do em medos, ansiedade e liberdade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Reorientação intencional diante do, como se faz em medos, ansiedade e liberdade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Reorientação intencional diante do em medos, ansiedade e liberdade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. ATITUDE PARADOXAL E ENGAJAMENTO GRADUAL
 
@@ -232,9 +232,9 @@ honrando a direção nomeada na reorientação. A gradualidade não é covardia 
 
 ou liberdade tentada sem desarme do sintoma. Para o aluno, a escolha entre elas — e sua combinação — obedece à estrutura do caso: o que domina, a expectativa ansiosa ou a jurisdição do medo sobre a vida? A resposta organiza o plano. Dessa forma, Atitude paradoxal e engajamento — trabalhado aqui a partir de medos, ansiedade e liberdade — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atitude paradoxal e engajamento no contexto de medos, ansiedade e liberdade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atitude paradoxal e engajamento gradual, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir
 
-tempo em Atitude paradoxal e engajamento, como se faz em medos, ansiedade e liberdade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Atitude paradoxal e engajamento em medos, ansiedade e liberdade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Atitude paradoxal e engajamento, como se faz em medos, ansiedade e liberdade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Atitude paradoxal e engajamento em medos, ansiedade e liberdade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. AGIR APESAR DO MEDO, COM MÉTODO E SUPORTE
 
@@ -246,9 +246,9 @@ Note que a fórmula protege o trabalho de seus dois desvios clássicos: o heroí
 
 há desenho, há acompanhamento? A ausência de qualquer um deles é uma hipótese de trabalho para a sessão seguinte. Por fim, agir apesar do medo fecha a aula com a definição logoterápica de liberdade: não é um estado sem obstáculos internos — é uma prática com direção, método e companhia, exercida exatamente dentro do perímetro que o medo havia confiscado.
 
-Dessa forma, Agir apesar do medo, — trabalhado aqui a partir de medos, ansiedade e liberdade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Agir apesar do medo, no contexto de medos, ansiedade e liberdade, o aluno amplia seu
+Esse cuidado com Agir apesar do medo, com método e suporte sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Agir apesar do medo, no contexto de medos, ansiedade e liberdade, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Agir apesar do medo,, no estudo de medos, ansiedade e liberdade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Agir apesar do medo, com método e suporte sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,14 +256,14 @@ Mapeie a jurisdição do medo na vida de um personagem fictício: situações ev
 
 ensina. Conclua marcando os três pontos onde a intervenção logoterápica poderia interromper a máquina. Em seguida, construa o plano completo de travessia para um medo fictício: reorientação intencional com valor nomeado, atitude paradoxal se indicada, engajamento gradual em etapas, suporte declarado. O plano deve poder ser executado sem heroísmo. Por último, redija um parágrafo sobre a diferença entre ausência de medo e liberdade diante do
 
-medo, declarando a fórmula de três elementos que você adotará. O parágrafo deve terminar com a pergunta que você fará ao avaliar qualquer plano de travessia. Dessa forma, Atividade e leitura — trabalhado aqui a partir de medos, ansiedade e liberdade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a
+medo, declarando a fórmula de três elementos que você adotará. O parágrafo deve terminar com a pergunta que você fará ao avaliar qualquer plano de travessia. Dessa forma, Atividade e leitura — trabalhado aqui a partir de medos, ansiedade e liberdade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a
 
-conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de medos, ansiedade e liberdade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de medos, ansiedade e liberdade, sustenta uma pratica mais consistente, porque organiza a observacao.
+condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de medos, ansiedade e liberdade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de medos, ansiedade e liberdade, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em medos, ansiedade e liberdade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de medos, ansiedade
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em medos, ansiedade e liberdade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de medos, ansiedade
 
-e liberdade tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em medos, ansiedade e liberdade que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`SENTIDOS DO COTIDIANO: TRABALHO, ESPERA E ENCONTRO
+e liberdade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em medos, ansiedade e liberdade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `SENTIDOS DO COTIDIANO: TRABALHO, ESPERA E ENCONTRO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ grande virada" está adiando a vida que poderia estar vivendo em escala comum. A
 
 nos encontros da semana — um sentido já comparece sem ser percebido? Por fim, os sentidos do cotidiano ensinam que a existência significativa não é uma exceção à vida comum: é a vida comum percebida em sua inteireza intencional. Dessa forma, Sentidos que moram no — trabalhado aqui a partir de sentidos do cotidiano: trabalho, — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sentidos que moram no no contexto de sentidos do cotidiano: trabalho,, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sentidos que moram no cotidiano, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. FENOMENOLOGIA DO COTIDIANO: ROTINAS, TÉDIOS, ESPERAS, ENCONTROS
 
@@ -291,9 +291,9 @@ cotidiana a cultivar atenção sobre. A espera é o tempo suspenso diante do que
 
 comum — a palavra do vizinho, o olhar da criança, o estranho que reconhece. Já estudados como categoria, aqui interessam como acontecimentos do dia: breves, frequentes, frequentemente desperdiçados por desatenção. Note que as quatro figuras se compõem em qualquer semana real: a rotina contém esperas, as esperas contêm encontros ou tédios, os tédios anestesiam os encontros. A clínica trabalha sobre a composição.
 
-e não sobre cada figura isolada. Para o aluno, o inventário semanal dessas quatro figuras — o que a semana desta pessoa contém de cada uma — é o documento inicial do trabalho sobre o cotidiano. Dessa forma, Fenomenologia do cotidiano: rotinas, — trabalhado aqui a partir de sentidos do cotidiano: trabalho, — deixa de ser apenas um conteudo da
+e não sobre cada figura isolada. Para o aluno, o inventário semanal dessas quatro figuras — o que a semana desta pessoa contém de cada uma — é o documento inicial do trabalho sobre o cotidiano. Dessa forma, Fenomenologia do cotidiano: rotinas, — trabalhado aqui a partir de sentidos do cotidiano: trabalho, — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Fenomenologia do cotidiano: rotinas, no contexto de sentidos do cotidiano: trabalho,, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Fenomenologia do cotidiano: rotinas, tédios, esperas, encontros, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 3. O TRABALHO BEM FEITO, A ESPERA PACIENTE, O ENCONTRO BREVE
 
@@ -305,9 +305,9 @@ a espera que se consome vigiando o relógio; sua saúde é a espera que continua
 
 Note que as três figuras compartilham um instrumento único: a atenção intencional. Cultivar qualquer uma delas é, tecnicamente, o mesmo gesto — devolver a consciência ao que está acontecendo, em vez de deixá-la vagar entre o passado e a antecipação. Para o aluno, a pergunta prática é sempre a do cultivo: que trabalho, que espera, que encontro desta semana merecem a atenção inteira
 
-— e que gesto os receberia assim? Dessa forma, O trabalho bem feito, — trabalhado aqui a partir de sentidos do cotidiano: trabalho, — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O trabalho bem feito, no contexto de sentidos do cotidiano: trabalho,, o
+— e que gesto os receberia assim? Dessa forma, O trabalho bem feito, a espera paciente, o encontro breve deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método de forma consistente. Ao aprofundar O trabalho bem feito, no contexto de sentidos do cotidiano: trabalho,, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O trabalho bem feito,, no estudo de sentidos do cotidiano: trabalho,, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O trabalho bem feito, a espera paciente, o encontro breve sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas com método com critério ao longo do tempo.
 
 4. CULTIVAR ATENÇÃO AO QUE COTIDIANAMENTE FAZ SENTIDO
 
@@ -319,9 +319,9 @@ Note que o cultivo da atenção não é uma técnica de felicidade: é uma disci
 
 é a do registro: os momentos significativos nomeados aparecem com regularidade crescente no diário? A evidência datada é o termômetro do treino — como em todos os exercícios deste curso. Por fim, cultivar atenção ao cotidiano ensina que o sentido não precisa ser encontrado — precisa, frequentemente, ser percebido: estava na tarefa, na espera e no encontro do dia, esperando uma consciência que o recebesse.
 
-Dessa forma, Cultivar atenção ao que — trabalhado aqui a partir de sentidos do cotidiano: trabalho, — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Cultivar atenção ao que no contexto de sentidos do cotidiano: trabalho,, o aluno amplia seu
+Dessa forma, Cultivar atenção ao que cotidianamente faz sentido deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Cultivar atenção ao que no contexto de sentidos do cotidiano: trabalho,, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Cultivar atenção ao que, no estudo de sentidos do cotidiano: trabalho,, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cultivar atenção ao que cotidianamente faz sentido sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 5. REGISTRAR MOMENTOS SIGNIFICATIVOS
 
@@ -333,9 +333,9 @@ sessão um material autoral sobre o qual a elucidação trabalha com evidências
 
 a condução é a do módulo dos exercícios, reaplicada: pergunta única, formato mínimo, três entradas bastam para começar. O ordinário registrado com atenção torna-se, em semanas, o arquivo mais persuasivo de uma vida com sentido. Por fim, registrar momentos significativos fecha a aula com sua tese prática: o cotidiano não é a matéria-prima pobre do sentido — é a sua morada principal.
 
-e a atenção treinada é a chave dessa morada. Dessa forma, Registrar momentos significativos — trabalhado aqui a partir de sentidos do cotidiano: trabalho, — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Registrar momentos significativos no contexto de sentidos do cotidiano: trabalho,.
+e a atenção treinada é a chave dessa morada. Dessa forma, Registrar momentos significativos — trabalhado aqui a partir de sentidos do cotidiano: trabalho, — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Registrar momentos significativos no contexto de sentidos do cotidiano: trabalho,.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Registrar momentos significativos, no estudo de sentidos do cotidiano: trabalho,, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Registrar momentos significativos, no estudo de sentidos do cotidiano: trabalho,, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,14 +343,14 @@ Inventarie a semana de um personagem fictício nas quatro figuras do cotidiano �
 
 duas semanas para um caso hipotético: pergunta única, formato mínimo, função perceptiva e evidencial declaradas. O desenho deve incluir a cláusula de propriedade do paciente. Por último, redija um parágrafo sobre a diferença entre encontrar o sentido e percebê-lo no cotidiano, declarando a tese que você sustentará diante de pacientes que aguardam uma grande virada. O parágrafo deve terminar com
 
-a pergunta de fim de dia que você proporia. Dessa forma, Atividade e leitura — trabalhado aqui a partir de sentidos do cotidiano: trabalho, — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de
+a pergunta de fim de dia que você proporia. Dessa forma, Atividade e leitura — trabalhado aqui a partir de sentidos do cotidiano: trabalho, — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de
 
-sentidos do cotidiano: trabalho,, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em sentidos do cotidiano: trabalho,, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui
+sentidos do cotidiano: trabalho,, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em sentidos do cotidiano: trabalho,, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui
 
-consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de sentidos do cotidiano: trabalho, tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de sentidos do cotidiano: trabalho,.
+consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de sentidos do cotidiano: trabalho, também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de sentidos do cotidiano: trabalho,.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em sentidos do cotidiano: trabalho, que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`AUTORRESPONSABILIDADE E AUTORREALIZAÇÃO
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em sentidos do cotidiano: trabalho, que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `AUTORRESPONSABILIDADE E AUTORREALIZAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -366,7 +366,7 @@ e a onipotência voluntarista, na qual tudo é da pessoa e o mundo é apenas des
 
 atribuindo ao mundo, ou tomando do mundo como seu? Por fim, responder por si ensina que a autorrealização não é um estado a alcançar fora da vida: é o modo de habitar a vida que se tem, com autoria. Dessa forma, Responder por si como — trabalhado aqui a partir de autorresponsabilidade e autorrealização — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Responder por si como no contexto de autorresponsabilidade e autorrealização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Responder por si como caminho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. RESPONSABILIDADE SEM CULPA
 
@@ -378,9 +378,9 @@ Note que a distinção tem uma consequência de linguagem decisiva: a clínica l
 
 formulação sobre si — culpa ou responsabilidade — movimenta a pessoa para a reparação e a escolha, ou a paralisa na autoacusação? O efeito decide a intervenção, qualquer que seja o nome que ela receba. Por fim, a responsabilidade sem culpa ensina que responder por si é um gesto de força, e não de penitência: a clínica a constrói deslocando
 
-a identidade acusada para os atos assumidos. Dessa forma, Responsabilidade sem culpa — trabalhado aqui a partir de autorresponsabilidade e autorrealização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Responsabilidade sem culpa no contexto de autorresponsabilidade e autorrealização.
+a identidade acusada para os atos assumidos. Dessa forma, Responsabilidade sem culpa — trabalhado aqui a partir de autorresponsabilidade e autorrealização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Responsabilidade sem culpa no contexto de autorresponsabilidade e autorrealização.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Responsabilidade sem culpa, no estudo de autorresponsabilidade e autorrealização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Responsabilidade sem culpa, no estudo de autorresponsabilidade e autorrealização, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 3. AUTORREALIZAÇÃO COMO PROCESSO, NÃO ESTADO
 
@@ -390,11 +390,11 @@ circunstâncias móveis: cada fase da vida redesenha o território — e a reali
 
 processo valha; precisa caminhar em direção ao que pode ser, com a evidência dos passos. Os marcadores de progresso do tópico seguinte são, exatamente, os sinais desse caminhar — não os certificados de uma chegada. Para o aluno, a pergunta de condução é a do processo: em que direção esta pessoa está se tornando — e que evidência dos últimos meses sustenta essa direção? Formulações
 
-assim substituem a utopia do estado final pela verificação do movimento. Por fim, a autorrealização como processo ensina que a vida não se completa: realiza-se — gerúndio permanente — em cada resposta assumida dentro de cada circunstância nova. Dessa forma, Autorrealização como processo, não — trabalhado aqui a partir de autorresponsabilidade e autorrealização — deixa de ser apenas um conteudo da aula e se transforma
+assim substituem a utopia do estado final pela verificação do movimento. Ao aprofundar Autorrealização como processo, não estado, o aluno amplia seu repertório de leitura da realidade clínica de forma consistente com registro cuidadoso ao longo do tempo. Dessa forma, Autorrealização como processo, não — trabalhado aqui a partir de autorresponsabilidade e autorrealização — deixa de ser apenas um conteúdo da aula e se transforma
 
-em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Autorrealização como processo, não no contexto de autorresponsabilidade e autorrealização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Autorrealização como processo, não, no estudo de
+em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Autorrealização como processo, não estado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Autorrealização como processo, não, no estudo de
 
-autorresponsabilidade e autorrealização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Autorrealização como processo, não em autorresponsabilidade e autorrealização que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+autorresponsabilidade e autorrealização, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Autorrealização como processo, não em autorresponsabilidade e autorrealização que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 4. MARCADORES DE PROGRESSO: COERÊNCIA, ENGAJAMENTO, PAZ
 
@@ -404,11 +404,11 @@ a decisão. A paz de espírito é o efeito subjetivo dos dois outros: a ausênci
 
 etapas concluídas e nas retomadas após interrupções; a paz aparece na gramática da fala — menos ruminação sentenciosa, mais narrativa habitada. A clínica os registra como registra qualquer sinal: com sobriedade e em sequência. Para o aluno, a avaliação periódica do processo é a da triangulação dos três: onde há coerência sem engajamento, há intenção sem projeto; onde há engajamento
 
-sem coerência, há ocupação sem autoria; onde há paz sem os dois, há provavelmente anestesia, e não realização. O mapa dos três desenha a intervenção seguinte. Dessa forma, Marcadores de progresso: coerência, — trabalhado aqui a partir de autorresponsabilidade e autorrealização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+sem coerência, há ocupação sem autoria; onde há paz sem os dois, há provavelmente anestesia, e não realização. O mapa dos três desenha a intervenção seguinte. Dessa forma, Marcadores de progresso: coerência, engajamento, paz deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Marcadores de progresso: coerência, no contexto de autorresponsabilidade e autorrealização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Marcadores de progresso: coerência,, como se faz em autorresponsabilidade e
+o planejamento e a condução do trabalho profissional. Ao aprofundar Marcadores de progresso: coerência, engajamento, paz, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Marcadores de progresso: coerência,, como se faz em autorresponsabilidade e
 
-autorrealização, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Tratar Marcadores de progresso: coerência, em autorresponsabilidade e autorrealização com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+autorrealização, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Tratar Marcadores de progresso: coerência, em autorresponsabilidade e autorrealização com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 5. PEQUENAS RESPONSABILIDADES QUE CONSTROEM IDENTIDADES
 
@@ -418,11 +418,11 @@ torna-se, por acúmulo verificável, alguém que responde por si. A clínica que
 
 A arte da calibração é a mesma dos experimentos de comportamento do módulo de exercícios. Para o aluno, o plano correspondente é o da sequência de responsabilidades: uma de cada vez, verificada, registrada, ampliada. A identidade realizadora é o nome do resultado acumulado — e o processo, como se disse, não tem ponto final. Por fim, as pequenas responsabilidades fecham o módulo ligando
 
-a antropologia ao ofício: a logoterapia não promete pessoas realizadas; ajuda pessoas a responder por si, em gestos ao alcance — e é desse acúmulo que a realização, processualmente, acontece. Dessa forma, Pequenas responsabilidades que constroem — trabalhado aqui a partir de autorresponsabilidade e autorrealização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+a antropologia ao ofício: a logoterapia não promete pessoas realizadas; ajuda pessoas a responder por si, em gestos ao alcance — e é desse acúmulo que a realização, processualmente, acontece. Esse cuidado com Pequenas responsabilidades que constroem identidades sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Pequenas responsabilidades que constroem no contexto de autorresponsabilidade e autorrealização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Pequenas responsabilidades que constroem dentro de autorresponsabilidade e autorrealização tambem protege
+o planejamento e a condução do trabalho profissional. Ao aprofundar Pequenas responsabilidades que constroem identidades, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Pequenas responsabilidades que constroem dentro de autorresponsabilidade e autorrealização também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Pequenas responsabilidades que constroem, no estudo de autorresponsabilidade e autorrealização, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Pequenas responsabilidades que constroem identidades significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Mapeie a jurisdição de autorresponsabilidade de um personagem fictício: o que
 
 atos descritos, reparação possível. A tradução deve preservar o sinal moral e abolir a punição. Em seguida, avalie um processo fictício de seis meses pelos três marcadores — coerência, engajamento, paz — com evidências concretas para cada um. Conclua desenhando a próxima responsabilidade pequena, calibrada ao alcance da pessoa. Por último, redija um parágrafo sobre a autorrealização como processo, sem nenhum ponto de chegada.
 
-usando o vocabulário do gerúndio permanente. O parágrafo deve terminar com a pergunta que você faria para verificar se uma identidade começa a se construir. Dessa forma, Atividade e leitura — trabalhado aqui a partir de autorresponsabilidade e autorrealização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+usando o vocabulário do gerúndio permanente. O parágrafo deve terminar com a pergunta que você faria para verificar se uma identidade começa a se construir. Dessa forma, Atividade e leitura — trabalhado aqui a partir de autorresponsabilidade e autorrealização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de autorresponsabilidade e autorrealização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de autorresponsabilidade e autorrealização, sustenta uma pratica mais consistente, porque organiza a observacao.
+a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de autorresponsabilidade e autorrealização, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de autorresponsabilidade e autorrealização, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em autorresponsabilidade e autorrealização, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de autorresponsabilidade
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em autorresponsabilidade e autorrealização, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de autorresponsabilidade
 
-e autorrealização tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em autorresponsabilidade e autorrealização que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
+e autorrealização também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em autorresponsabilidade e autorrealização que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`
 ];

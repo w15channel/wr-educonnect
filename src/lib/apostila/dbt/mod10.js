@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ESTUDOS DE CASO
+  `ESTUDOS DE CASO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. FORMAR COM CASOS COMPLETOS
 
-Estudos de caso integram a formação: avaliar, planejar e conduzir casos de desregulação emocional com o método DBT. A aula apresenta casos-tipo, discussões de formulação e decisões clínicas discutidas com supervisão. Casos estudados com método formam profissionais que decidem com segurança e precisão. Estudos de caso integram a formação: avaliar, planejar e conduzir casos de desregulação emocional com o método DBT.
+Estudos de caso integram a formação: avaliar, planejar e conduzir casos de desregulação emocional com o método DBT. A aula apresenta casos-tipo, discussões de formulação e decisões clínicas discutidas com supervisão. Casos estudados com método formam profissionais que decidem com segurança e precisão. Revisar condutas com honestidade fortalece a competência técnica de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a tríade inaugural do texto-base, e seus três verbos formam o arco completo do estudo de caso como instrumento de formação. Avaliar é o primeiro verbo: o caso desdobrado na admissão completa — a hierarquia de alvos, a avaliação de risco nos três territórios, a bateria de instrumentos, o mapa biossocial. Planejar é o segundo: o tratamento desenhado sobre a avaliação —
 
@@ -16,9 +16,9 @@ os modos acionados, as habilidades priorizadas, o plano de segurança e a rede a
 
 se verifica no caso; a habilidade aprendida no grupo se testa no caso. O caso é a sala onde todas as aulas se encontram — a integração antes da integração final do curso. Para o aluno, a pergunta inaugural diante do caso-tipo é a do arco completo: avaliar, planejar e conduzir estão desenhados — com os instrumentos de cada verbo nomeados? Por fim, os estudos
 
-de caso ensinam que formar é integrar no caso: avaliar, planejar e conduzir — o arco completo é o método em movimento. Dessa forma, Formar com casos completos — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+de caso ensinam que formar é integrar no caso: avaliar, planejar e conduzir — o arco completo é o método em movimento. Dessa forma, Formar com casos completos — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Formar com casos completos no contexto de estudos de caso, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Formar com casos completos em estudos de caso faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Ao aprofundar Formar com casos completos no contexto de estudos de caso, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Formar com casos completos em estudos de caso faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. CASOS-TIPO
 
@@ -28,11 +28,11 @@ O caso de comorbidade com substâncias é o segundo: o uso como comportamento-al
 
 desdobrado com a mesma completude: a ficha de avaliação, o plano e a condução nos marcos. Note que os casos-tipo têm a sua Progressão declarada: do caso grave clássico ao contexto adaptado — a formação avança do núcleo à fronteira, exatamente como o currículo do curso avançou. Para o aluno, o roteiro declara os casos-tipo do repertório: os três territórios
 
-com as fichas correspondentes — o mapa de casos desenhado. Por fim, os casos-tipo ensinam que formar é variar com completude: grave, comorbidade e contexto — cada caso é o método inteiro num território. Dessa forma, Casos-tipo — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteudo da aula e se transforma em criterio
+com as fichas correspondentes — o mapa de casos desenhado. Por fim, os casos-tipo ensinam que formar é variar com completude: grave, comorbidade e contexto — cada caso é o método inteiro num território. Dessa forma, Casos-tipo — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Casos-tipo no contexto de estudos de caso, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Casos-tipo, no estudo de estudos de caso.
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Casos-tipo no contexto de estudos de caso, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com fundamentação adequada. Esse cuidado com Casos-tipo, no estudo de estudos de caso.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Casos-tipo, como se faz em estudos de caso, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Casos-tipo, como se faz em estudos de caso, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com fundamentação adequada.
 
 3. DISCUSSÕES DE FORMULAÇÃO
 
@@ -42,11 +42,11 @@ ao material novo —; a identificação dos elos frágeis — os pontos de alava
 
 é a análise comportamental em versão coletiva: a cadeia que um olhar não vê, o olhar da equipe vê — a formulação compartilhada é a proteção contra o ponto cego do terapeuta envolvido. A supervisão do módulo de equipe encontra aqui a sua aplicação mais concreta. Para o aluno, o roteiro declara a discussão por caso: a apresentação, a formulação.
 
-os elos e o redesenho — o caso pensado em conjunto. Por fim, as discussões ensinam que formular é um gesto coletivo: apresentar, formular e redesenhar — o caso pensado por muitos erra menos. Dessa forma, Discussões de formulação — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteudo da aula e se transforma em criterio
+os elos e o redesenho — o caso pensado em conjunto. Por fim, as discussões ensinam que formular é um gesto coletivo: apresentar, formular e redesenhar — o caso pensado por muitos erra menos. Dessa forma, Discussões de formulação — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Discussões de formulação no contexto de estudos de caso, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Discussões de formulação, no estudo de estudos de caso.
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Discussões de formulação no contexto de estudos de caso, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Discussões de formulação, no estudo de estudos de caso.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Discussões de formulação, como se faz em estudos de caso, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Discussões de formulação, como se faz em estudos de caso, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. DECISÕES CLÍNICAS COM SUPERVISÃO
 
@@ -56,25 +56,25 @@ a decisão registrada — o gesto aprovado, ajustado ou substituído, com a raz�
 
 O profissional supervisionado não decide menos — decide com os dois cérebros do sistema. Para o aluno, o protocolo declara: a proposta, o exame e o registro por decisão relevante — a supervisão tornada procedimento. Por fim, as decisões supervisionadas ensinam que decidir é um gesto assistido: propor, examinar e registrar — a segurança da decisão nasce do segundo olhar. Dessa forma.
 
-Decisões clínicas com supervisão — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Decisões clínicas com supervisão no contexto de estudos de caso, o aluno amplia seu repertorio de leitura da realidade clinica e
+Dia após dia, registrar decisões, fundamentos e efeitos observados protege o trabalho realizado e sustenta a confiança de quem recebe o atendimento ao longo de todo o acompanhamento de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Decisões clínicas com supervisão no contexto de estudos de caso, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Decisões clínicas com supervisão, no estudo de estudos de caso, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Decisões clínicas com supervisão, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Dia após dia, registrar decisões, fundamentos e efeitos observados protege o trabalho realizado e sustenta a confiança de quem recebe o atendimento ao longo de todo o acompanhamento de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Decisões clínicas com supervisão, como se faz em
 
-estudos de caso, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Decisões clínicas com supervisão dentro de estudos de caso tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+estudos de caso, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Dia após dia, registrar decisões, fundamentos e efeitos observados protege o trabalho realizado e sustenta a confiança de quem recebe o atendimento ao longo de todo o acompanhamento de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. DECIDIR COM SEGURANÇA E PRECISÃO
 
-Casos estudados com método formam profissionais que decidem com segurança e precisão. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método de estudo é a formação do julgamento clínico. A segurança se verifica nos sinais: a decisão tomada com a avaliação completa na mesa —; a cadeia analisada antes do gesto —.
+Registro cuidadoso sustenta boas decisões tomadas com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método de estudo é a formação do julgamento clínico. A segurança se verifica nos sinais: a decisão tomada com a avaliação completa na mesa —; a cadeia analisada antes do gesto —.
 
 e o registro que sustenta a decisão nos marcos futuros. A precisão se verifica nos resultados: o elo tocado correspondendo ao efeito previsto — a previsão confirmada nas trajetórias da bateria. Cada sinal corresponde a um verbo da tríade inaugural funcionando no tempo. Note que a tese fecha o arco com a formação: o profissional que estuda casos com método
 
 dispõe do julgamento para os casos que nenhum repertório previu — o método de estudo é a última habilidade transferível do curso. As aulas seguintes desenham os instrumentos dessa prática: os grupos, a ética e o desenvolvimento. Para o aluno, a verificação final é a do julgamento: diante do caso novo, a decisão nasce do arco completo — avaliar, planejar, conduzir, supervisionar?
 
-Por fim, os casos estudados fecham a aula ligando método a julgamento: estudar com método forma o decidir — a segurança e a precisão são o produto do estudo. Dessa forma, Decidir com segurança e — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os casos estudados fecham a aula ligando método a julgamento: estudar com método forma o decidir — a segurança e a precisão são o produto do estudo. Esse cuidado com Decidir com segurança e precisão sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Decidir com segurança e no contexto de estudos de caso, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Decidir com segurança e, no estudo de estudos de caso.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Decidir com segurança e precisão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Decidir com segurança e precisão com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Decidir com segurança e, como se faz em estudos de caso, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Decidir com segurança e precisão significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,20 +82,20 @@ Construa a ficha completa de um caso-tipo fictício nos três verbos: a admissã
 
 desenho deve mostrar o núcleo e a fronteira. Em seguida, tome um caso fictício e produza sua discussão de formulação completa: a apresentação, a formulação biossocial revisitada, os elos frágeis e o redesenho registrado. A discussão deve terminar como decisão de equipe documentada. Por último, redija um parágrafo sobre o julgamento clínico formado pelo método de estudo, declarando o protocolo de
 
-decisões que você adotará. O parágrafo deve concluir com a pergunta de arco aplicada ao próximo caso que você estudar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+decisões que você adotará. O parágrafo deve concluir com a pergunta de arco aplicada ao próximo caso que você estudar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com fundamentação adequada.
 
-Ao aprofundar Atividade e leitura no contexto de estudos de caso, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estudos de caso, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a
+Ao aprofundar Atividade e leitura no contexto de estudos de caso, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com fundamentação adequada. Esse cuidado com Atividade e leitura, no estudo de estudos de caso, sustenta uma prática mais consistente, porque organiza a observação, orienta a
 
-escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estudos de caso, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de estudos de caso
+escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estudos de caso, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com fundamentação adequada. Esse aprofundamento em Atividade e leitura dentro de estudos de caso
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em estudos de caso que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`PLANEJAMENTO DE GRUPOS DE HABILIDADES
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em estudos de caso que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `PLANEJAMENTO DE GRUPOS DE HABILIDADES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PLANEJAR PARA ENSINAR O QUE SE SUSTENTA
 
-Grupos de habilidades se planejam: módulos, ordem de ensino, exercícios, dinâmicas e avaliação de aprendizagem. A aula apresenta formatos de grupo, roteiros de sessão e manejo de participantes em dificuldade. Grupos bem planejados ensinam habilidades que se sustentam — e habilidades sustentadas mudam vidas inteiras. Grupos bem planejados ensinam habilidades que se sustentam — e habilidades sustentadas mudam vidas inteiras. Essa é a tese de
+Grupos de habilidades se planejam: módulos, ordem de ensino, exercícios, dinâmicas e avaliação de aprendizagem. A aula apresenta formatos de grupo, roteiros de sessão e manejo de participantes em dificuldade. Grupos bem planejados ensinam habilidades que se sustentam — e habilidades sustentadas mudam vidas inteiras. Decisões fundamentadas protegem o processo terapêutico acompanhado com método com critério ao longo do tempo. Essa é a tese de
 
 fechamento do texto-base, antecipada aqui como a tese inaugural da aula: a qualidade do ensino grupal é a condição da sustentação das habilidades na vida. A sustentação começa no planejamento porque o grupo é o território da transferência: a habilidade ensinada na sala do grupo precisa chegar à crise da vida real — e chega melhor quando o ensino já foi desenhado para a travessia.
 
@@ -103,9 +103,9 @@ O planejamento declara: os módulos e a sua ordem, os exercícios de cada unidad
 
 prova sob ativação — desenhadorganizados como programa. O grupo bem planejado é um sistema de transferência, e não uma sequência de aulas. Para o aluno, a pergunta inaugural diante do grupo é a do desenho: o programa declara os módulos, a ordem, os exercícios, as dinâmicas e a avaliação — com a transferência desenhada? Por fim, o planejamento ensina que ensinar é desenhar transferências: módulos.
 
-ordem e exercícios com destino na vida — o grupo que planeja sustenta o que ensina. Dessa forma, Planejar para ensinar o — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+ordem e exercícios com destino na vida — o grupo que planeja sustenta o que ensina. Dessa forma, Planejar para ensinar o que se sustenta deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar
 
-Planejar para ensinar o no contexto de planejamento de grupos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Planejar para ensinar o em planejamento de grupos de faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com Planejar para ensinar o que se sustenta sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método de forma consistente. Esse cuidado constante com Planejar para ensinar o em planejamento de grupos de faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. FORMATOS DE GRUPO
 
@@ -115,11 +115,11 @@ O formato aberto rotativo é a adaptação de acesso: os participantes entram e 
 
 tem os seus requisitos nomeados: a composição do grupo, o tamanho, a frequência e a duração — e a sua evidência correspondente. A escolha do formato é uma decisão de desenho declarada, com a população e a estrutura como critérios. Para o aluno, a matriz declara: os formatos comparados em composição, ritmo e evidência — a escolha justificada por população e serviço.
 
-Por fim, os formatos ensinam que o grupo se desenha para a população: fechado, rotativo ou intensivo — o formato certo é o que a população sustenta. Dessa forma, Formatos de grupo — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os formatos ensinam que o grupo se desenha para a população: fechado, rotativo ou intensivo — o formato certo é o que a população sustenta. Dessa forma, Formatos de grupo — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Formatos de grupo no contexto de planejamento de grupos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Formatos de grupo, como se faz em planejamento de grupos de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Formatos de grupo no contexto de planejamento de grupos de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Formatos de grupo, como se faz em planejamento de grupos de.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Formatos de grupo dentro de planejamento de grupos de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formatos de grupo dentro de planejamento de grupos de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 3. ROTEIROS DE SESSÃO
 
@@ -129,11 +129,11 @@ exemplos e as demonstrações —; a prática guiada — os exercícios e as sim
 
 tem a sua disciplina de tempo: os quatro tempos cabem na sessão desenhada — a unidade que não cabe é dividida em dois encontros, e não comprimida. A sessão bem roteirizada é a unidade mínima do planejamento de grupo. Para o aluno, o desenho declara o roteiro-tipo: os quatro tempos com os minutos correspondentes — a sessão desenhada como sistema repetível.
 
-Por fim, os roteiros ensinam que a sessão é uma arquitetura: revisar, ensinar, praticar e transferir — o encontro repetido com método produz a aprendizagem. Dessa forma, Roteiros de sessão — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os roteiros ensinam que a sessão é uma arquitetura: revisar, ensinar, praticar e transferir — o encontro repetido com método produz a aprendizagem. Dessa forma, Roteiros de sessão — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Roteiros de sessão no contexto de planejamento de grupos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Roteiros de sessão, no estudo de planejamento de grupos de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Roteiros de sessão no contexto de planejamento de grupos de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Roteiros de sessão, no estudo de planejamento de grupos de.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Roteiros de sessão, como se faz em planejamento de grupos de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Roteiros de sessão, como se faz em planejamento de grupos de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. MANEJO DE PARTICIPANTES EM DIFICULDADE
 
@@ -143,11 +143,11 @@ permanente do método. Os manejos correspondentes são os do sistema: a não-pr�
 
 Note que o manejo tem a sua moldura: o participante cuja dificuldade excede o grupo é articulado à terapia individual — a hierarquia aplicada ao desenho do serviço. O grupo ensina; a individual aprofunda o que o grupo não comporta. Para o aluno, o plano declara: as dificuldades previstas, os manejos correspondentes e a articulação com a individual — o grupo protegido sem excluir.
 
-Por fim, o manejo ensina que a dificuldade é material do ensino: tarefa proporcional, crise laboratório e objeção dialética — o grupo que maneja ensina duas vezes. Dessa forma, Manejo de participantes em — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, o manejo ensina que a dificuldade é material do ensino: tarefa proporcional, crise laboratório e objeção dialética — o grupo que maneja ensina duas vezes. Dessa forma, Manejo de participantes em dificuldade deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Manejo de participantes em no contexto de planejamento de grupos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Manejo de participantes em, no estudo de planejamento de grupos de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Manejo de participantes em dificuldade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Manejo de participantes em dificuldade com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Manejo de participantes em, como se faz em planejamento de grupos de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Manejo de participantes em dificuldade sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. HABILIDADES SUSTENTADAS MUDAM VIDAS
 
@@ -157,11 +157,11 @@ programa —; e os participantes relatando a vida retomada nos registros dos di�
 
 — o ensino desenhado para sustentar é a versão grupal da habilidade generalizada. A aula seguinte desenha a moldura ética que governa todos os grupos. Para o aluno, a verificação final é a da sustentação: as habilidades deste grupo estão funcionando na vida dos participantes — com os registros que o demonstram? Por fim, as habilidades sustentadas fecham a aula
 
-ligando planejamento a vida: planejar bem é sustentar — e a sustentação é a mudança da vida inteira. Dessa forma, Habilidades sustentadas mudam vidas — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do
+ligando planejamento a vida: planejar bem é sustentar — e a sustentação é a mudança da vida inteira. Dessa forma, Habilidades sustentadas mudam vidas — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do
 
-trabalho profissional. Ao aprofundar Habilidades sustentadas mudam vidas no contexto de planejamento de grupos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Habilidades sustentadas mudam vidas, no estudo de planejamento de grupos de, sustenta uma pratica mais
+trabalho profissional. Ao aprofundar Habilidades sustentadas mudam vidas no contexto de planejamento de grupos de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Habilidades sustentadas mudam vidas, no estudo de planejamento de grupos de, sustenta uma prática mais
 
-consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Habilidades sustentadas mudam vidas, como se faz em planejamento de grupos de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Habilidades sustentadas mudam vidas, como se faz em planejamento de grupos de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,20 +169,20 @@ Construa o programa completo de um grupo fictício: os módulos na ordem, os exe
 
 a escolha justificada. Em seguida, tome um roteiro de sessão fictício completo nos quatro tempos e um participante em dificuldade hipotético com o manejo correspondente desenhado. Os dois devem demonstrar a sessão como sistema. Por último, redija um parágrafo sobre o planejamento como sustentação, declarando o programa que você desenhará primeiro. O parágrafo deve concluir com a pergunta de desenho
 
-aplicada ao próximo grupo que você conduzir. Dessa forma, Atividade e leitura — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de planejamento de
+aplicada ao próximo grupo que você conduzir. Dessa forma, Atividade e leitura — trabalhado aqui a partir de planejamento de grupos de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de planejamento de
 
-grupos de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de planejamento de grupos de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta
+grupos de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de planejamento de grupos de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta
 
-e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de planejamento de grupos de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em planejamento de grupos de, significa
+e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de planejamento de grupos de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em planejamento de grupos de, significa
 
-construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em planejamento de grupos de que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ÉTICA E RESPONSABILIDADE
+construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em planejamento de grupos de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ÉTICA E RESPONSABILIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PROTEÇÃO COMO COMPROMISSO PRIMÁRIO
 
-A prática ética em DBT trata de consentimento informado, sigilo, limites de atuação e dilemas com populações graves. A aula revisa códigos éticos, responsabilidades legais e cuidados com situações de risco. Ética praticada protege todos os envolvidos — e proteção é o compromisso primário do cuidado. Ética praticada protege todos os envolvidos — e proteção é o compromisso primário do cuidado. Essa é
+A prática ética em DBT trata de consentimento informado, sigilo, limites de atuação e dilemas com populações graves. A aula revisa códigos éticos, responsabilidades legais e cuidados com situações de risco. Ética praticada protege todos os envolvidos — e proteção é o compromisso primário do cuidado. Observar com método amplia a precisão com método de forma consistente ao longo do tempo. Essa é
 
 a tese de fechamento do texto-base, antecipada aqui como a tese inaugural da aula: a ética não é a moldura decorativa da prática — é o seu fundamento de proteção. A proteção tem os seus destinatários nomeados: a pessoa em tratamento — o consentimento informado, o sigilo, os limites declarados —; a equipe — a consulta, a supervisão, a documentação que protege o processo —.
 
@@ -190,9 +190,9 @@ e o profissional — o escopo conhecido, os limites sustentados, a responsabilid
 
 A ética é proporcional à vulnerabilidade — quanto mais grave o cuidado, mais densa a moldura. Para o aluno, a pergunta inaugural diante do caso é a da proteção: todos os envolvidos estão protegidos — com o consentimento, o sigilo e os limites declarados? Por fim, a ética ensina que proteger é o fundamento: pessoa, equipe e profissional — a
 
-proteção é o compromisso primário do cuidado. Dessa forma, Proteção como compromisso primário — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Proteção como compromisso primário no contexto de ética e responsabilidade.
+proteção é o compromisso primário do cuidado. Dessa forma, Proteção como compromisso primário — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Proteção como compromisso primário no contexto de ética e responsabilidade.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Proteção como compromisso primário, como se faz em ética e responsabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Proteção como compromisso primário, como se faz em ética e responsabilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 2. CONSENTIMENTO INFORMADO
 
@@ -202,11 +202,11 @@ com a autonomia preservada. O consentimento é revisitado nos marcos: as mudanç
 
 do caso. Note que os dois gestos formam a base da aliança ética: a pessoa que sabe o desenho e sabe o destino das suas informações dispõe da confiança para o trabalho mais difícil — a crise, a cadeia autolesiva, o diário inteiro. A confiança ética é a condição do material clínico completo. Para o aluno, o desenho declara: o termo de consentimento do serviço.
 
-as revisões por marco e a política de informação compartilhada — a proteção tornada documento. Por fim, o consentimento ensina que informar é proteger: o desenho consentido e o sigilo governado — a confiança nasce da moldura conhecida. Dessa forma, Consentimento informado — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteudo da aula e se
+as revisões por marco e a política de informação compartilhada — a proteção tornada documento. Por fim, o consentimento ensina que informar é proteger: o desenho consentido e o sigilo governado — a confiança nasce da moldura conhecida. Dessa forma, Consentimento informado — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteúdo da aula e se
 
-transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Consentimento informado no contexto de ética e responsabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Consentimento informado, no estudo de ética e responsabilidade.
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Consentimento informado no contexto de ética e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Consentimento informado, no estudo de ética e responsabilidade.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Consentimento informado, como se faz em ética e responsabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Consentimento informado, como se faz em ética e responsabilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. LIMITES DE ATUAÇÃO E DILEMAS
 
@@ -216,11 +216,11 @@ de deveres com as populações graves — a autonomia da pessoa que recusa o soc
 
 a decisão documentada com a justificativa. Note que o dilema não tem a solução algorítmica: tem o procedimento — consultar, referenciar, documentar. O profissional ético não é o que nunca enfrenta o dilema: é o que o enfrenta com o procedimento inteiro disponível. Para o aluno, o protocolo declara: os limites por caso, o procedimento de dilemas e a documentação das decisões — a ética
 
-tornada método de decisão. Por fim, os dilemas ensinam que ética é procedimento: consultar, referenciar e documentar — a decisão grave se toma com a equipe e com o registro. Dessa forma, Limites de atuação e — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+tornada método de decisão. Por fim, os dilemas ensinam que ética é procedimento: consultar, referenciar e documentar — a decisão grave se toma com a equipe e com o registro. Esse cuidado com Limites de atuação e dilemas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Limites de atuação e no contexto de ética e responsabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Limites de atuação e, no estudo de ética e responsabilidade.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Limites de atuação e dilemas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Limites de atuação e dilemas com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Limites de atuação e, como se faz em ética e responsabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Limites de atuação e dilemas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. CÓDIGOS E RESPONSABILIDADES LEGAIS
 
@@ -230,11 +230,11 @@ as obrigações jurídicas do cuidado com populações graves — o dever de pro
 
 Note que as três referências formam a moldura completa: o código orienta a conduta, a lei define a obrigação e a instituição sustenta o procedimento. O profissional que conhece as três pratica dentro da moldura. Para o aluno, o desenho declara: as referências do serviço nomeadas, os protocolos correspondentes e o acesso da equipe aos textos — a moldura tornada
 
-disponível. Por fim, os códigos ensinam que ética se referencia: código, lei e instituição — a decisão grave consulta as três molduras antes de agir. Dessa forma, Códigos e responsabilidades legais — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+disponível. Por fim, os códigos ensinam que ética se referencia: código, lei e instituição — a decisão grave consulta as três molduras antes de agir. Dessa forma, Códigos e responsabilidades legais — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Códigos e responsabilidades legais no contexto de ética e responsabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Códigos e responsabilidades legais, no estudo de ética e responsabilidade.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Códigos e responsabilidades legais no contexto de ética e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Códigos e responsabilidades legais, no estudo de ética e responsabilidade.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Códigos e responsabilidades legais, como se faz em ética e responsabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Códigos e responsabilidades legais, como se faz em ética e responsabilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. CUIDADOS COM SITUAÇÕES DE RISCO
 
@@ -244,11 +244,11 @@ documento construído com a pessoa, e não imposto sobre ela —; e a hierarquia
 
 se verifica aqui na sua forma máxima: a proteção é o compromisso primário — e nas situações de risco, a proteção é literalmente a vida. A moldura ética inteira convergindo para o gesto de proteger. Para o aluno, a verificação final é a da cadeia: diante da situação de risco deste caso, avaliação, plano e resposta estão éticos e documentados — com os códigos consultados?
 
-Por fim, os cuidados com o risco fecham a aula ligando moldura a vida: a ética protege a vida — o compromisso primário é a proteção em ato. Dessa forma, Cuidados com situações de — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os cuidados com o risco fecham a aula ligando moldura a vida: a ética protege a vida — o compromisso primário é a proteção em ato. Esse cuidado com Cuidados com situações de risco sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Cuidados com situações de no contexto de ética e responsabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Cuidados com situações de, no estudo de ética e responsabilidade.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com situações de risco, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Cuidados com situações de risco com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados com situações de, como se faz em ética e responsabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados com situações de risco significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,20 +256,20 @@ Construa o desenho ético completo de um caso fictício: o consentimento informa
 
 O protocolo deve demonstrar o procedimento inteiro. Em seguida, tome uma situação fictícia de risco e produza sua cadeia completa com a lente ética: a avaliação documentada, o plano consentido e a resposta proporcional — com as referências nomeadas. A cadeia deve terminar como registro protegido. Por último, redija um parágrafo sobre a proteção como compromisso primário, declarando a moldura que
 
-você instalará primeiro. O parágrafo deve concluir com a pergunta de proteção aplicada ao próximo caso grave que você atender. Dessa forma, Atividade e leitura — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+você instalará primeiro. O parágrafo deve concluir com a pergunta de proteção aplicada ao próximo caso grave que você atender. Dessa forma, Atividade e leitura — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de ética e responsabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em ética e responsabilidade, significa construir uma base solida para as proximas etapas da formacao.
+Ao aprofundar Atividade e leitura no contexto de ética e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em ética e responsabilidade, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de ética e responsabilidade tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de ética e responsabilidade.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ética e responsabilidade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de ética e responsabilidade.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em ética e responsabilidade que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`SUPERVISÃO E DESENVOLVIMENTO
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em ética e responsabilidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `SUPERVISÃO E DESENVOLVIMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PRÁTICA CALIBRADA NO TEMPO
 
-Supervisão contínua e desenvolvimento profissional permanente mantêm a prática DBT calibrada no tempo. A aula apresenta formatos de supervisão, formação continuada e autocuidado do profissional que atua com populações graves. Desenvolvimento contínuo sustenta carreiras longas — e carreiras sustentadas cuidam de mais pessoas por mais tempo. Supervisão contínua e desenvolvimento profissional permanente mantêm a prática DBT calibrada no tempo. Essa
+Supervisão contínua e desenvolvimento profissional permanente mantêm a prática DBT calibrada no tempo. A aula apresenta formatos de supervisão, formação continuada e autocuidado do profissional que atua com populações graves. Desenvolvimento contínuo sustenta carreiras longas — e carreiras sustentadas cuidam de mais pessoas por mais tempo. Registro claro sustenta decisões consistentes ao longo do tempo ao longo do tempo. Essa
 
 é a tese inaugural do texto-base, e sua palavra — calibrada — indica o mecanismo: a prática é um instrumento que deriva, e a supervisão é a recalibração permanente. A deriva é o fenômeno nomeado: o terapeuta que, sem o olhar externo, desliza dos gestos do método — a validação que some sob a pressão do caso, a hierarquia que
 
@@ -277,9 +277,9 @@ inverte por afinidade, a análise que vira conversa. A recalibração é o gesto
 
 — as adaptações novas, as populações novas, as evidências novas incorporadas. Note que os dois gestos se articulam: a supervisão calibra o presente; o desenvolvimento amplia o futuro. A prática calibrada é a que dispõe dos dois — o instrumento ajustado e o repertório crescendo. Para o aluno, a pergunta inaugural diante da própria prática é a da calibração: quando
 
-foi a última recalibração — e o desenvolvimento está desenhado com a sua agenda? Por fim, a supervisão ensina que praticar é calibrar: a deriva corrigida e o repertório ampliado — a prática se mantém precisa no tempo. Dessa forma, Prática calibrada no tempo — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteudo
+foi a última recalibração — e o desenvolvimento está desenhado com a sua agenda? Por fim, a supervisão ensina que praticar é calibrar: a deriva corrigida e o repertório ampliado — a prática se mantém precisa no tempo. Dessa forma, Prática calibrada no tempo — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteúdo
 
-da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Prática calibrada no tempo no contexto de supervisão e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prática calibrada no tempo no contexto de supervisão e desenvolvimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. FORMATOS DE SUPERVISÃO
 
@@ -289,11 +289,11 @@ profissionais com os casos trazidos em rodízio — a aprendizagem multiplicada 
 
 a de equipe calibra o sistema. A carreira madura combina os três na dosagem que o momento pede — a supervisão é uma arquitetura, e não um evento inaugural. Para o aluno, o desenho declara os formatos da sua trajetória: a individual, a de grupo e a de equipe — com as periodicidades correspondentes. Por fim, os formatos ensinam que supervisionar é desenhar olhares: individual.
 
-grupo e equipe — a recalibração acontece em todas as escalas. Dessa forma, Formatos de supervisão — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Formatos de supervisão no contexto de supervisão e desenvolvimento.
+grupo e equipe — a recalibração acontece em todas as escalas. Dessa forma, Formatos de supervisão — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Formatos de supervisão no contexto de supervisão e desenvolvimento.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Formatos de supervisão, como se faz em supervisão e desenvolvimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Formatos de supervisão, como se faz em supervisão e desenvolvimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
-Esse aprofundamento em Formatos de supervisão dentro de supervisão e desenvolvimento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Formatos de supervisão em supervisão e desenvolvimento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse aprofundamento em Formatos de supervisão dentro de supervisão e desenvolvimento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Formatos de supervisão em supervisão e desenvolvimento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. FORMAÇÃO CONTINUADA
 
@@ -303,11 +303,11 @@ A formação evidencial é a segunda: a leitura das revisões e dos ensaios novo
 
 Note que as três camadas formam a carreira em desenvolvimento: a técnica amplia o repertório, a evidência o corrige e a prática o prova. O profissional formado é o que dispõe das três em ciclo — a formação inicial é o primeiro capítulo, e não o livro inteiro. Para o aluno, o plano declara as três camadas com as agendas correspondentes: os cursos planejados.
 
-a leitura agendada e a prática supervisionada permanente. Por fim, a formação continuada ensina que desenvolver é um sistema: técnica, evidência e prática — a carreira se forma em camadas permanentes. Dessa forma, Formação continuada — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+a leitura agendada e a prática supervisionada permanente. Por fim, a formação continuada ensina que desenvolver é um sistema: técnica, evidência e prática — a carreira se forma em camadas permanentes. Dessa forma, Formação continuada — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Formação continuada no contexto de supervisão e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Formação continuada, no estudo de supervisão e desenvolvimento.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Formação continuada no contexto de supervisão e desenvolvimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Formação continuada, no estudo de supervisão e desenvolvimento.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Formação continuada, como se faz em supervisão e desenvolvimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Formação continuada, como se faz em supervisão e desenvolvimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. AUTOCUIDADO DO PROFISSIONAL
 
@@ -317,25 +317,25 @@ contato respeitados como parte do desenho do serviço —; e a sustentação pes
 
 O profissional sustentado valida melhor, analisa melhor e maneja melhor — o cuidado consigo é a primeira boa prática da aula anterior reaplicada ao cuidador. A equipe coesa do módulo de segurança é o instrumento institucional desse cuidado. Para o aluno, o desenho declara: a dosagem da carga, os limites protegidos e a sustentação pessoal nomeada — o autocuidado tornados
 
-rotina declarada. Por fim, o autocuidado ensina que quem cuida se cuida: dosar, limitar e sustentar — a proteção do profissional é a condição do paciente protegido. Dessa forma, Autocuidado do profissional — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a
+rotina declarada. Por fim, o autocuidado ensina que quem cuida se cuida: dosar, limitar e sustentar — a proteção do profissional é a condição do paciente protegido. Dessa forma, Autocuidado do profissional — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a
 
-leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Autocuidado do profissional no contexto de supervisão e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Autocuidado do profissional, como se faz em supervisão e desenvolvimento.
+leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Autocuidado do profissional no contexto de supervisão e desenvolvimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Autocuidado do profissional, como se faz em supervisão e desenvolvimento.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Autocuidado do profissional dentro de supervisão e desenvolvimento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Autocuidado do profissional dentro de supervisão e desenvolvimento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 5. CARREIRAS SUSTENTADAS CUIDAM POR MAIS TEMPO
 
-Desenvolvimento contínuo sustenta carreiras longas — e carreiras sustentadas cuidam de mais pessoas por mais tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a temporalidade é o argumento — a carreira é o instrumento de cuidado mais duradouro que existe. A sustentação da carreira se verifica nos sinais: o profissional que permanece no
+Escuta atenta evita conclusões apressadas e injustas com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a temporalidade é o argumento — a carreira é o instrumento de cuidado mais duradouro que existe. A sustentação da carreira se verifica nos sinais: o profissional que permanece no
 
 trabalho com a população grave por décadas —; o repertório que cresceu com as adaptações e as evidências do campo —; e a prática calibrada pela supervisão permanente, sem a deriva que encurta carreiras. Cada sinal corresponde a um gesto da aula funcionando no tempo: a recalibração, a formação em camadas, o autocuidado desenhado. Note que a tese fecha o arco com a proteção da
 
 aula anterior: a ética protege os envolvidos — e a carreira protegida é a proteção em escala temporal. O cuidado de mais pessoas por mais tempo é o produto acumulado das decisões de desenvolvimento de cada ano. Para o aluno, a verificação final é a da carreira: a sua trajetória dispõe da supervisão permanente, da formação em camadas e do autocuidado desenhado — para durar?
 
-Por fim, as carreiras sustentadas fecham a aula ligando desenvolvimento a duração: formar-se continuamente é durar — e durar cuidando é a medida da carreira. Dessa forma, Carreiras sustentadas cuidam por — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, as carreiras sustentadas fecham a aula ligando desenvolvimento a duração: formar-se continuamente é durar — e durar cuidando é a medida da carreira. Dessa forma, Carreiras sustentadas cuidam por mais tempo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Carreiras sustentadas cuidam por no contexto de supervisão e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Carreiras sustentadas cuidam por, no estudo de supervisão e desenvolvimento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Carreiras sustentadas cuidam por mais tempo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Carreiras sustentadas cuidam por mais tempo ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Carreiras sustentadas cuidam por, como se faz em supervisão e desenvolvimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Carreiras sustentadas cuidam por mais tempo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,20 +343,20 @@ Construa o desenho de supervisão permanente de um profissional fictício: os fo
 
 demonstrar o ciclo da carreira. Em seguida, tome um profissional fictício em risco de deriva e exaustão e produza seu redesenho completo: a recalibração supervisionada, a dosagem da carga e a sustentação pessoal instalada. O redesenho deve terminar com a rotina de autocuidado escrita. Por último, redija um parágrafo sobre a carreira sustentada como produto do desenvolvimento, declarando a calibração
 
-que você instalará primeiro. O parágrafo deve concluir com a pergunta de recalibração aplicada à sua própria prática. Dessa forma, Atividade e leitura — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+que você instalará primeiro. O parágrafo deve concluir com a pergunta de recalibração aplicada à sua própria prática. Dessa forma, Atividade e leitura — trabalhado aqui a partir de supervisão e desenvolvimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de supervisão e desenvolvimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de supervisão e desenvolvimento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a
+Ao aprofundar Atividade e leitura no contexto de supervisão e desenvolvimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de supervisão e desenvolvimento, sustenta uma prática mais consistente, porque organiza a observação, orienta a
 
-escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em supervisão e desenvolvimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de supervisão e desenvolvimento
+escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em supervisão e desenvolvimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de supervisão e desenvolvimento
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em supervisão e desenvolvimento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`INTEGRAÇÃO DOS APRENDIZADOS
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em supervisão e desenvolvimento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `INTEGRAÇÃO DOS APRENDIZADOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. UMA PRÁTICA COERENTE
 
-A integração final reúne fundamentos, habilidades, análise e ética em uma prática coerente. A aula sintetiza os percursos do curso e desenha próximos passos — especialização, prática supervisionada, contribuição profissional. Integrar é o fechamento da formação — e a abertura de uma prática responsável. A integração final reúne fundamentos, habilidades, análise e ética em uma prática coerente. Essa é a enumeração inaugural do texto-base.
+A integração final reúne fundamentos, habilidades, análise e ética em uma prática coerente. A aula sintetiza os percursos do curso e desenha próximos passos — especialização, prática supervisionada, contribuição profissional. Integrar é o fechamento da formação — e a abertura de uma prática responsável. Formação continuada sustenta o exercício profissional diário com método ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e seus quatro elementos formam o inventário do profissional formado ao final do curso. Os fundamentos são o primeiro conjunto: a linha histórica e as evidências, o modelo biossocial, a desregulação e a sua hierarquia, a estrutura do tratamento dialético — o mapa conceitual completo do método. As habilidades são o segundo: a atenção plena, a regulação emocional, a tolerância ao mal-estar e a efetividade
 
@@ -366,7 +366,7 @@ Os quatro juntos são a prática coerente. Note que a coerência é a palavra-ch
 
 Para o aluno, a pergunta inaugural da integração é a do inventário: os quatro conjuntos estão presentes na prática deste caso — com a coerência correspondente? Por fim, a integração ensina que formar é sistematizar: fundamentos, habilidades, análise e ética — a prática coerente é o curso inteiro em funcionamento. Dessa forma, Uma prática coerente — trabalhado aqui a partir de integração dos aprendizados —
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Uma prática coerente no contexto de integração dos aprendizados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Uma prática coerente no contexto de integração dos aprendizados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. PERCURSOS DO CURSO
 
@@ -378,9 +378,9 @@ a análise instalou o governo — as cadeias, o diário, a solução, a avaliaç
 
 Para o aluno, a síntese declara o mapa retrospectivo com a sua lógica: o edifício inteiro nomeado andar a andar — a formação tornada visível como sistema. Por fim, os percursos ensinam que o curso é um arco: fundamentos, repertório, governo, territórios e moldura — a retrospectiva revela a arquitetura. Dessa forma, Percursos do curso — trabalhado aqui a partir de integração dos aprendizados —
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Percursos do curso no contexto de integração dos aprendizados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Percursos do curso no contexto de integração dos aprendizados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
-Investir tempo em Percursos do curso, como se faz em integração dos aprendizados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Percursos do curso em integração dos aprendizados faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Percursos do curso, como se faz em integração dos aprendizados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Percursos do curso em integração dos aprendizados faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. PRÓXIMOS PASSOS: ESPECIALIZAÇÃO
 
@@ -390,11 +390,11 @@ com a leitura crítica como instrumento permanente. E o desenho da trajetória �
 
 caso difícil — a lacuna foi mapeada no plano. A formação continuada do módulo anterior encontra aqui o seu destino nomeado. Para o aluno, o plano declara: a especialização escolhida, os territórios correspondentes e a agenda inicial — o próximo passo tornado projeto. Por fim, a especialização ensina que formar nunca termina: o próximo andar desenhado — a trajetória continua com o mapa na mão.
 
-Dessa forma, Próximos passos: especialização — trabalhado aqui a partir de integração dos aprendizados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Próximos passos: especialização no contexto de integração dos aprendizados, o aluno amplia seu repertorio de leitura da realidade
+Dessa forma, Próximos passos: especialização — trabalhado aqui a partir de integração dos aprendizados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Próximos passos: especialização no contexto de integração dos aprendizados, o aluno amplia seu repertório de leitura da realidade
 
-clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Próximos passos: especialização, como se faz em integração dos aprendizados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Próximos passos: especialização dentro de integração
+clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Próximos passos: especialização, como se faz em integração dos aprendizados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Próximos passos: especialização dentro de integração
 
-dos aprendizados tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Próximos passos: especialização, no estudo de integração dos aprendizados, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+dos aprendizados também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Próximos passos: especialização, no estudo de integração dos aprendizados, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. PRÁTICA SUPERVISIONADA E CONTRIBUIÇÃO
 
@@ -404,25 +404,25 @@ o formado que devolve ao campo — a supervisão dos novos, o ensino das habilid
 
 entre o curso e a carreira: a formação que termina no diploma sem a prática supervisionada é um mapa sem o território — e a contribuição é o território devolvido ao mapa comum. O profissional integrado é o que atravessou a ponte nos dois sentidos. Para o aluno, o desenho declara: a prática supervisionada planejada e a primeira contribuição desenhada — a travessia tornada projeto.
 
-Por fim, os próximos passos ensinam que o curso abre a profissão: praticar supervisionado e contribuir — a formação se completa fora da sala de aula. Dessa forma, Prática supervisionada e contribuição — trabalhado aqui a partir de integração dos aprendizados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os próximos passos ensinam que o curso abre a profissão: praticar supervisionado e contribuir — a formação se completa fora da sala de aula. Dessa forma, Prática supervisionada e contribuição — trabalhado aqui a partir de integração dos aprendizados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Prática supervisionada e contribuição no contexto de integração dos aprendizados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Prática supervisionada e contribuição, como se faz em integração dos aprendizados.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Prática supervisionada e contribuição no contexto de integração dos aprendizados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Prática supervisionada e contribuição, como se faz em integração dos aprendizados.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Prática supervisionada e contribuição dentro de integração dos aprendizados tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Prática supervisionada e contribuição dentro de integração dos aprendizados também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 5. ABERTURA DE UMA PRÁTICA RESPONSÁVEL
 
-Integrar é o fechamento da formação — e a abertura de uma prática responsável. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo final e do curso inteiro. O fechamento se verifica no inventário: os quatro conjuntos presentes e coerentes — fundamentos, habilidades, análise e ética — funcionando como sistema na prática do formado.
+Observar com método amplia a precisão da intervenção com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo final e do curso inteiro. O fechamento se verifica no inventário: os quatro conjuntos presentes e coerentes — fundamentos, habilidades, análise e ética — funcionando como sistema na prática do formado.
 
 A abertura se verifica na trajetória: a especialização desenhada, a prática supervisionada em curso, a contribuição começando — o profissional que sai do curso com o mapa e com o próximo passo nomeado. Cada verificação corresponde a um conjunto do tópico inaugural em funcionamento. Note que a tese fecha o arco inteiro do curso: da linha histórica do módulo primeiro
 
 à integração do último — o sistema dialético completo, da evidência à ética, do conceito ao caso, da formação à profissão. A prática responsável é o produto — e o produto está desenhado. Para o aluno, a verificação final é a da coerência: a prática deste formado dispõe dos quatro conjuntos como sistema — com os próximos passos nomeados? Por fim.
 
-a integração fecha o curso ligando formação a profissão: integrar é fechar e abrir — a prática responsável é a abertura que o fechamento autoriza. Dessa forma, Abertura de uma prática — trabalhado aqui a partir de integração dos aprendizados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+a integração fecha o curso ligando formação a profissão: integrar é fechar e abrir — a prática responsável é a abertura que o fechamento autoriza. Esse cuidado com Abertura de uma prática responsável sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Abertura de uma prática no contexto de integração dos aprendizados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Abertura de uma prática, no estudo de integração dos aprendizados.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Abertura de uma prática responsável, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Abertura de uma prática responsável com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Abertura de uma prática, como se faz em integração dos aprendizados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Abertura de uma prática responsável significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Construa o inventário de integração de um profissional fictício nos quatro c
 
 mapa deve demonstrar a travessia da formação à profissão. Em seguida, tome o arco completo do curso e produza sua síntese retrospectiva em dez estações: cada módulo nomeado com a sua função no sistema. A síntese deve terminar com a lógica do arco declarada. Por último, redija um parágrafo sobre a integração como fechamento e abertura, declarando os próximos passos
 
-do seu desenho. O parágrafo deve concluir com a pergunta de coerência aplicada à prática que você abrirá. Dessa forma, Atividade e leitura — trabalhado aqui a partir de integração dos aprendizados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+do seu desenho. O parágrafo deve concluir com a pergunta de coerência aplicada à prática que você abrirá. Dessa forma, Atividade e leitura — trabalhado aqui a partir de integração dos aprendizados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de integração dos aprendizados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de integração dos aprendizados, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a
+Ao aprofundar Atividade e leitura no contexto de integração dos aprendizados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de integração dos aprendizados, sustenta uma prática mais consistente, porque organiza a observação, orienta a
 
-escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em integração dos aprendizados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de integração dos aprendizados
+escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em integração dos aprendizados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de integração dos aprendizados
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em integração dos aprendizados que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em integração dos aprendizados que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`
 ];

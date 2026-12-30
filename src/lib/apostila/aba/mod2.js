@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`VARIÁVEIS AMBIENTAIS E COMPORTAMENTO
+  `VARIÁVEIS AMBIENTAIS E COMPORTAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O OLHAR FUNCIONAL SOBRE O AMBIENTE
 
-Comportamentos acontecem em contextos — e variáveis ambientais os antecedem, mantêm e modificam. A aula estuda tipos de variáveis — estímulos, contingências, histórias — e formas de observá-las em ambientes reais. Ver o ambiente atrás do comportamento é o olhar funcional — e o olhar funcional muda intervenções. Comportamentos acontecem em contextos — e variáveis ambientais os antecedem, mantêm e modificam.
+Comportamentos acontecem em contextos — e variáveis ambientais os antecedem, mantêm e modificam. A aula estuda tipos de variáveis — estímulos, contingências, histórias — e formas de observá-las em ambientes reais. Ver o ambiente atrás do comportamento é o olhar funcional — e o olhar funcional muda intervenções. Teoria orienta a prática cotidiana realizada de forma consistente ao longo do tempo.
 
 O anteceder é a primeira função: os estímulos presentes antes do comportamento — o cenário, a instrução, o estado interno — anunciando a ocasião e puxando as respostas eliciadas. O manter é a segunda função: as consequências que se seguem e selecionam — a atenção obtida, a demanda retirada, o alívio que consolida — a manutenção como o veredito do ambiente sobre a frequência.
 
@@ -16,9 +16,9 @@ E o modificar é a terceira função: a intervenção redesenhando os dois lados
 
 o registro e com a análise funcional. Para o aluno, a pergunta inaugural diante do comportamento é a do ambiente: quais variáveis o antecedem, o mantêm e o modificariam — declaradas antes de qualquer plano? Por fim, as variáveis ensinam que comportamento é ambiente em ação: anteceder, manter e modificar — o olhar funcional é ver as três funções juntas.
 
-Dessa forma, O olhar funcional sobre — trabalhado aqui a partir de variáveis ambientais e comportamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O olhar funcional sobre no contexto de variáveis ambientais e comportamento, o aluno amplia
+Investir tempo em O olhar funcional sobre o ambiente significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O olhar funcional sobre no contexto de variáveis ambientais e comportamento, o aluno amplia
 
-seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de O olhar funcional sobre em variáveis ambientais e comportamento não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de O olhar funcional sobre o ambiente não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente.
 
 2. TIPOS DE VARIÁVEIS
 
@@ -44,13 +44,13 @@ Note que os três gestos têm a sua disciplina de fidedignidade: a observação 
 
 cenário e a escuta dos informantes desenhados. Por fim, observar ensina que o ambiente se lê no território: cenário real, mapa e relatos — o olhar funcional vai ao encontro do comportamento. Dessa forma, Observar variáveis em ambientes — trabalhado aqui a partir de variáveis ambientais e comportamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Observar variáveis em ambientes no contexto de variáveis ambientais e comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Observar variáveis em ambientes, no estudo de variáveis ambientais e comportamento.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Observar variáveis em ambientes reais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Observar variáveis em ambientes reais com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Observar variáveis em ambientes, como se faz em variáveis ambientais e comportamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Observar variáveis em ambientes reais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. DO AMBIENTE À INTERVENÇÃO
 
-Ver o ambiente atrás do comportamento é o olhar funcional — e o olhar funcional muda intervenções. Essa é a tese de fechamento do texto-base, e este tópico a formula na sua consequência: a intervenção redesenha o ambiente que a avaliação viu. A mudança de intervenção se verifica nos sinais: o plano desenhado sobre os antecedentes e as contingências mapeados
+Com método, observar com método amplia a precisão com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula na sua consequência: a intervenção redesenha o ambiente que a avaliação viu. A mudança de intervenção se verifica nos sinais: o plano desenhado sobre os antecedentes e as contingências mapeados
 
 — e não sobre a queixa isolada —; os estímulos do cenário reorganizados nas instruções e nos materiais —; e as consequências trocadas nas rotinas da casa, da escola e do trabalho. Cada sinal corresponde a uma função da tese inaugural trabalhando: o anteceder redesenhado, o manter substituído, o modificar executado. Note que a tese inverte a direção ingênua do
 
@@ -70,11 +70,11 @@ Cada elo corresponde a um tópico funcionando: a taxonomia, o gesto, a consequê
 
 Para o aluno, a verificação final é a do olhar: consigo declarar as três camadas do ambiente deste caso — e redesenhar a variável inaugural com a sua justificativa? Por fim, o olhar fecha a aula ligando princípio a método: o ambiente visto funcionalmente — a avaliação começa onde o comportamento acontece. Dessa forma, O olhar que muda — trabalhado aqui a
 
-partir de variáveis ambientais e comportamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O olhar que muda no contexto de variáveis ambientais e comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
+partir de variáveis ambientais e comportamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O olhar que muda intervenções, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método ao longo do tempo.
 
-riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O olhar que muda, no estudo de variáveis ambientais e comportamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O olhar que muda, como se faz em variáveis ambientais e comportamento.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O olhar que muda intervenções sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Esse cuidado com O olhar que muda intervenções sustenta a prática realizada de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O olhar que muda dentro de variáveis ambientais e comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O olhar que muda intervenções também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de variáveis ambientais e comport
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em variáveis ambientais e comportamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de variáveis ambientais
 
 e comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em variáveis ambientais e comportamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`MÉTODOS DE REGISTRO E OBSERVAÇÃO
+  `MÉTODOS DE REGISTRO E OBSERVAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CADA MEDIDA RESPONDE A UMA PERGUNTA
 
-Registros precisos sustentam análises: frequência, duração, latência, intervalos — cada medida responde a perguntas diferentes. A aula apresenta métodos de registro e observação, fidedignidade entre observadores e organização de dados. Registrar bem é ver bem — e ver bem é intervir com precisão. Registros precisos sustentam análises: frequência, duração, latência, intervalos — cada medida responde a perguntas diferentes. Essa é
+Registros precisos sustentam análises: frequência, duração, latência, intervalos — cada medida responde a perguntas diferentes. A aula apresenta métodos de registro e observação, fidedignidade entre observadores e organização de dados. Registrar bem é ver bem — e ver bem é intervir com precisão. Competência profissional se constrói na repetição orientada de boas práticas, com estudo, supervisão e honestidade. Essa é
 
 a enumeração inaugural do texto-base, e o seu princípio — cada medida, uma pergunta — organiza a aula inteira. A frequência é a primeira medida: quantas vezes o comportamento acontece no período — a pergunta do "quanto" respondida pela contagem simples. A duração é a segunda: por quanto tempo cada ocorrência se estende — a pergunta do "por quanto tempo".
 
@@ -103,9 +103,9 @@ E os intervalos são a quarta: a presença ou ausência do comportamento em jane
 
 o que preocupa pela extensão pede a duração. Medir sem a pergunta é contar por contar. Para o aluno, a pergunta inaugural diante do comportamento-alvo é a da medida: que pergunta o caso faz — e qual das quatro medidas a responde? Por fim, as medidas ensinam que medir é perguntar: frequência, duração, latência e intervalos — cada número responde a uma pergunta nomeada.
 
-Dessa forma, Cada medida responde a — trabalhado aqui a partir de métodos de registro e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cada medida responde a no contexto de métodos de registro e, o aluno amplia seu
+Investir tempo em Cada medida responde a uma pergunta significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Cada medida responde a no contexto de métodos de registro e, o aluno amplia seu
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Cada medida responde a, como se faz em métodos de registro e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Cada medida responde a uma pergunta significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 2. MÉTODOS DE REGISTRO
 
@@ -117,9 +117,9 @@ a duração para o contínuo, a amostragem para o cenário ocupado. Note que a c
 
 a medida correspondente e o método instalado — o registro tornado desenho. Por fim, os métodos ensinam que registrar é desenhar a medida: eventos, duração e amostragem — o método certo produz o número certo. Dessa forma, Métodos de registro — trabalhado aqui a partir de métodos de registro e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Métodos de registro no contexto de métodos de registro e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Métodos de registro, no estudo de métodos de registro e.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Métodos de registro sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Métodos de registro sustenta a prática realizada de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Métodos de registro, como se faz em métodos de registro e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Métodos de registro significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 3. FIDEDIGNIDADE ENTRE OBSERVADORES
 
@@ -129,11 +129,11 @@ e a concordância medida — a proporção de acordo entre os registros refeita 
 
 — a concordância protege o dado que sustentará a análise funcional e o plano inteiro. Sem fidedignidade, o registro é a impressão de quem olhou. Para o aluno, o desenho declara a fidedignidade do caso: as definições operacionais escritas, o treino realizado e a concordância medida nos marcos. Por fim, a fidedignidade ensina que medir com gente exige calibração: definir, treinar e medir
 
-a concordância — o número confiável é o número conferido. Dessa forma, Fidedignidade entre observadores — trabalhado aqui a partir de métodos de registro e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Fidedignidade entre observadores no contexto de métodos de registro e.
+a concordância — o número confiável é o número conferido. Dessa forma, Fidedignidade entre observadores deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Fidedignidade entre observadores com método ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Fidedignidade entre observadores, como se faz em métodos de registro e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Fidedignidade entre observadores significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
-Esse aprofundamento em Fidedignidade entre observadores dentro de métodos de registro e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Fidedignidade entre observadores em métodos de registro e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Esse aprofundamento em Fidedignidade entre observadores também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo. Esse cuidado constante com Fidedignidade entre observadores em métodos de registro e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 4. ORGANIZAÇÃO DE DADOS
 
@@ -143,15 +143,15 @@ desenhados —; e a leitura nos marcos — a trajetória do comportamento confro
 
 não sustenta nada. A aula seguinte desenhará o teste das hipóteses que os dados organizados autorizam. Para o aluno, o desenho declara a organização do caso: a folha instalada, a tabulação agendada e a leitura de marcos desenhada — o registro tornado sistema. Por fim, a organização ensina que dado se constrói: coletar, tabular e ler — a anotação vira evidência pela forma. Dessa forma.
 
-Organização de dados — trabalhado aqui a partir de métodos de registro e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Organização de dados no contexto de métodos de registro e, o aluno amplia seu repertório de leitura da realidade clínica e
+Investir tempo em Organização de dados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Organização de dados no contexto de métodos de registro e, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Organização de dados, como se faz em métodos de registro e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Organização de dados dentro de métodos de registro
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Organização de dados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Organização de dados dentro de métodos de registro
 
-e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Organização de dados, no estudo de métodos de registro e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Organização de dados deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 5. REGISTRAR BEM É VER BEM
 
-Registrar bem é ver bem — e ver bem é intervir com precisão. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão do registro é a condição da precisão da intervenção. A cadeia se verifica nos sinais: a medida escolhida pela pergunta do caso —; o método correspondente instalado
+Limites claros protegem o atendimento realizado de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão do registro é a condição da precisão da intervenção. A cadeia se verifica nos sinais: a medida escolhida pela pergunta do caso —; o método correspondente instalado
 
 com a definição operacional —; a fidedignidade medida entre os observadores —; e o dado organizado lido nos marcos. Cada sinal corresponde a um tópico funcionando: a medida, o método, a concordância, a organização. Note que a tese fecha o arco com o olhar funcional: ver o ambiente atrás do comportamento exige o registro preciso das variáveis e das ocorrências
 
@@ -159,9 +159,9 @@ com a definição operacional —; a fidedignidade medida entre os observadores 
 
 fecha a aula ligando medida a intervenção: registrar bem produz ver bem — e ver bem é o fundamento da intervenção precisa. Dessa forma, Registrar bem é ver — trabalhado aqui a partir de métodos de registro e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a condução do trabalho profissional. Ao aprofundar Registrar bem é ver no contexto de métodos de registro e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Registrar bem é ver, como se faz em métodos de registro e.
+e a condução do trabalho profissional. Ao aprofundar Registrar bem é ver bem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Registrar bem é ver bem sustenta a prática realizada de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Registrar bem é ver dentro de métodos de registro e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Registrar bem é ver bem também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,20 +169,20 @@ Construa o sistema de registro completo de um comportamento fictício: a pergunt
 
 plano deve demonstrar a calibração humana. Em seguida, tome registros fictícios de quatro semanas e produza sua organização completa: a tabulação, os gráficos e a leitura de marco correspondente. A leitura deve terminar como decisão de plano registrada. Por último, redija um parágrafo sobre o registro preciso como condição da intervenção, declarando a medida que você instalará primeiro. O parágrafo
 
-deve concluir com a pergunta de correspondência aplicada ao próximo comportamento que você medir. Dessa forma, Atividade e leitura — trabalhado aqui a partir de métodos de registro e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e
+deve concluir com a pergunta de correspondência aplicada ao próximo comportamento que você medir. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade e
 
 leitura no contexto de métodos de registro e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de métodos de registro e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece
 
-decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em métodos de registro e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de métodos de registro e também
+decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de métodos de registro e também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em métodos de registro e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ANÁLISE FUNCIONAL E DESENHO EXPERIMENTAL
+  `ANÁLISE FUNCIONAL E DESENHO EXPERIMENTAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. POR QUE ACONTECEM, O QUE OS MANTÉM
 
-A análise funcional testa hipóteses sobre funções de comportamentos — por que acontecem, o que os mantém. A aula apresenta desenhos experimentais simples, análise funcional em contexto natural e cuidados éticos. Analisar funcionalmente é o rigor que separa explicação de palpite. A análise funcional testa hipóteses sobre funções de comportamentos — por que acontecem, o que os mantém. Essa é a definição inaugural do texto-base.
+A análise funcional testa hipóteses sobre funções de comportamentos — por que acontecem, o que os mantém. A aula apresenta desenhos experimentais simples, análise funcional em contexto natural e cuidados éticos. Analisar funcionalmente é o rigor que separa explicação de palpite. Com método, registro cuidadoso sustenta boas decisões tomadas com método de forma consistente ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e as suas duas perguntas — o porquê e a manutenção — formam o interrogatório completo da função. O porquê é a primeira pergunta: a razão do comportamento no seu contexto — o que ele obtém, evita ou comunica na vida da pessoa — a função nomeada na linguagem do caso. O que os mantém é a segunda pergunta: as consequências que selecionam a sua
 
@@ -190,9 +190,9 @@ repetição — a atenção, o alívio, o objeto — o veredito do ambiente sobr
 
 sem o teste é o palpite com vocabulário — exatamente o contraste que o fecho desenha. A aula inteira é o desenho do teste. Para o aluno, a pergunta inaugural diante da hipótese funcional é a do teste: que desenho a submeterá — e que efeito a confirmará ou a refutará? Por fim, a análise ensina que função se testa: o porquê nomeado, a manutenção
 
-identificada — a hipótese vive do experimento que a examina. Dessa forma, Por que acontecem, o — trabalhado aqui a partir de análise funcional e desenho — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Por que acontecem, o no contexto de análise funcional
+identificada — a hipótese vive do experimento que a examina. Dessa forma, Por que acontecem, o que os mantém deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Por que acontecem, o no contexto de análise funcional
 
-e desenho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Por que acontecem, o em análise funcional e desenho não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
+e desenho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Por que acontecem, o que os mantém não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método.
 
 2. DESENHOS EXPERIMENTAIS SIMPLES
 
@@ -216,11 +216,11 @@ a leitura dos efeitos no território — o comportamento cedendo ou se mantendo 
 
 preço de rigor: as variáveis não controladas acompanham o teste — a leitura honesta declara os limites do desenho de campo. O rigor maduro sabe o que o seu experimento pode e o que ele não pode afirmar. Para o aluno, o desenho declara a análise de campo do caso: as manipulações nomeadas, os registros correspondentes e os limites declarados.
 
-Por fim, o contexto natural ensina que testar é tocar a contingência: variar, registrar e ler — a função se revela no território onde ela opera. Dessa forma, Análise funcional em contexto — trabalhado aqui a partir de análise funcional e desenho — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, o contexto natural ensina que testar é tocar a contingência: variar, registrar e ler — a função se revela no território onde ela opera. Dessa forma, Análise funcional em contexto natural deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Análise funcional em contexto no contexto de análise funcional e desenho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Análise funcional em contexto, no estudo de análise funcional e desenho.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Análise funcional em contexto natural, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Análise funcional em contexto natural com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Análise funcional em contexto, como se faz em análise funcional e desenho, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Análise funcional em contexto natural sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. CUIDADOS ÉTICOS DO TESTE
 
@@ -238,7 +238,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. EXPLICAÇÃO VERSUS PALPITE
 
-Analisar funcionalmente é o rigor que separa explicação de palpite. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o teste é a fronteira entre a clínica e a adivinhação. A separação se verifica nos sinais: a hipótese funcional declarada com o desenho que a testa —; o efeito conferido contra a linha de base —.
+Limites definidos protegem atendimentos com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o teste é a fronteira entre a clínica e a adivinhação. A separação se verifica nos sinais: a hipótese funcional declarada com o desenho que a testa —; o efeito conferido contra a linha de base —.
 
 e a função revista quando os dados a refutam — a hipótese corrigida sem defesa. Cada sinal corresponde a um elemento da definição inaugural funcionando: o porquê nomeado, a manutenção identificada, o teste executado. Note que a tese fecha o arco com o registro: sem a medida precisa, não há teste possível — a aula anterior construiu o instrumento; esta o pôs a serviço da
 
@@ -263,13 +263,13 @@ Atividade e leitura no contexto de análise funcional e desenho, o aluno amplia 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de análise funcional e desenho também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de análise funcional e desenho.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em análise funcional e desenho que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`HIPÓTESES FUNCIONAIS
+  `HIPÓTESES FUNCIONAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. FERRAMENTAS DE TRABALHO, NÃO VERDADES
 
-Hipóteses funcionais — "esse comportamento é mantido por atenção" — orientam intervenções. A aula trabalha formulação de hipóteses, testes empíricos e revisão com dados. Hipóteses funcionais são ferramentas de trabalho — não verdades — e tratá-las assim mantém a mente aberta. Hipóteses funcionais — "esse comportamento é mantido por atenção" — orientam intervenções. Essa é a definição inaugural do texto-base, e o seu exemplo —
+Hipóteses funcionais — "esse comportamento é mantido por atenção" — orientam intervenções. A aula trabalha formulação de hipóteses, testes empíricos e revisão com dados. Hipóteses funcionais são ferramentas de trabalho — não verdades — e tratá-las assim mantém a mente aberta. Método sustenta boas práticas com método com critério ao longo do tempo. Essa é a definição inaugural do texto-base, e o seu exemplo —
 
 a frase declarada entre aspas — já indica o estatuto: uma formulação de trabalho, escrita como hipótese e não como sentença. A orientação é a primeira função: a hipótese nomeada desenha a intervenção inteira — a consequência mantenedora identificada vira a contingência a redesenhar. O estatuto é a segunda leitura: "é mantido por atenção" é a forma gramatical da hipótese — o verbo no presente
 
@@ -277,7 +277,7 @@ da ferramenta, jamais o veredito da verdade. E a provisoriedade é o terceiro el
 
 do clínico para os dados que a refutam — a mente aberta do fecho é a postura científica da aula inaugural aplicada à formulação do caso. Para o aluno, a pergunta inaugural diante da formulação é a do estatuto: isto está escrito como hipótese testável — ou já virou verdade na cabeça da equipe? Por fim, as hipóteses ensinam que formular é propor: a frase
 
-de trabalho orienta o gesto — a ferramenta se usa, e não se adora. Dessa forma, Ferramentas de trabalho, não — trabalhado aqui a partir de hipóteses funcionais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ferramentas de trabalho, não no contexto de
+de trabalho orienta o gesto — a ferramenta se usa, e não se adora. Dessa forma, Ferramentas de trabalho, não verdades deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Ferramentas de trabalho, não no contexto de
 
 hipóteses funcionais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. É esse conjunto de atenção a Ferramentas de trabalho, não em hipóteses funcionais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
@@ -325,7 +325,7 @@ de hipóteses funcionais também protege o aluno de generalizações apressadas,
 
 5. MENTE ABERTA COMO DISCIPLINA
 
-Hipóteses funcionais são ferramentas de trabalho — não verdades — e tratá-las assim mantém a mente aberta. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a abertura mental é a disciplina que mantém as ferramentas úteis. A disciplina se verifica nos sinais: a formulação escrita como hipótese com o efeito
+O profissional consistente revê suas escolhas com regularidade, sem transformar avaliação em autojulgamento paralisante de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a abertura mental é a disciplina que mantém as ferramentas úteis. A disciplina se verifica nos sinais: a formulação escrita como hipótese com o efeito
 
 previsto —; o teste executado com a fidelidade conferida —; e a revisão registrada sem defesa quando os dados refutam. Cada sinal corresponde a um tempo do ciclo funcionando: formular, testar, revisar — a mente aberta é o ciclo completo, e não uma qualidade vaga. Note que a tese fecha o arco com a postura científica: observar, hipotetizar e verificar
 
@@ -350,13 +350,13 @@ e passa a reconhecer com mais clareza padrões, riscos e oportunidades de interv
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de hipóteses funcionais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de
 
 atenção a Atividade e leitura em hipóteses funcionais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário. Ao longo da formação em hipóteses funcionais, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`PLANEJAMENTO DE INTERVENÇÕES
+  `PLANEJAMENTO DE INTERVENÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. INTERVENÇÕES NASCEM DE HIPÓTESES FUNCIONAIS
 
-Intervenções nascem de hipóteses funcionais: mudar contingências, ensinar alternativas, ajustar ambientes. A aula apresenta o percurso da análise à intervenção, critérios de escolha e documentação de planos. Planejar com base funcional é planejar com mapa — e mapas evitam perdidos. Intervenções nascem de hipóteses funcionais: mudar contingências, ensinar alternativas, ajustar ambientes. Essa é a definição inaugural do texto-base, e a sua tríade de gestos —
+Intervenções nascem de hipóteses funcionais: mudar contingências, ensinar alternativas, ajustar ambientes. A aula apresenta o percurso da análise à intervenção, critérios de escolha e documentação de planos. Planejar com base funcional é planejar com mapa — e mapas evitam perdidos. A supervisão regular protege a qualidade do trabalho realizado com método. Essa é a definição inaugural do texto-base, e a sua tríade de gestos —
 
 mudar, ensinar, ajustar — forma o repertório do planejamento. O nascer é a primeira ideia: a intervenção não é escolhida pelo catálogo de técnicas — é derivada da hipótese testada sobre a função do comportamento. O mudar contingências é o primeiro gesto: as consequências que mantêm o comportamento-alvo são redesenhadas — suspensas, trocadas, reprogramadas. O ensinar alternativas é o segundo gesto: o comportamento aprovado que
 
@@ -364,9 +364,9 @@ produz a mesma função é construído e reforçado — a via nova para o mesmo 
 
 variáveis mapeadas, o registro instalado, a hipótese testada — o plano é o produto do sistema inteiro, e não o primeiro gesto do clínico. Para o aluno, a pergunta inaugural diante da intervenção é a do nascimento: ela nasceu da hipótese funcional testada — com os três gestos nomeados? Por fim, o planejamento ensina que intervir é derivar: a hipótese gera o plano — mudar.
 
-ensinar e ajustar são as três mãos do desenho. Dessa forma, Intervenções nascem de hipóteses — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Intervenções nascem de hipóteses no contexto de planejamento de intervenções.
+ensinar e ajustar são as três mãos do desenho. Investir tempo em Intervenções nascem de hipóteses funcionais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Intervenções nascem de hipóteses funcionais ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Intervenções nascem de hipóteses, no estudo de planejamento de intervenções, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Intervenções nascem de hipóteses funcionais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. O PERCURSO DA ANÁLISE À INTERVENÇÃO
 
@@ -376,11 +376,11 @@ hipótese — as contingências, o ensino e os ajustes nomeados —; e a execuç
 
 foi uma estação — o ambiente, o registro, o experimento, a hipótese — e o plano é a chegada desenhada. Pular estações é intervir sem mapa — exatamente o que o fecho recusa com a sua imagem final. Para o aluno, o desenho declara o percurso do caso: as estações nomeadas com os produtos correspondentes — a estrada tornada documento.
 
-Por fim, o percurso ensina que planejar é atravessar estações: avaliar, testar, desenhar e executar — o plano é a chegada do sistema de avaliação. Dessa forma, O percurso da análise — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, o percurso ensina que planejar é atravessar estações: avaliar, testar, desenhar e executar — o plano é a chegada do sistema de avaliação. Dessa forma, O percurso da análise à intervenção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O percurso da análise no contexto de planejamento de intervenções, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O percurso da análise, no estudo de planejamento de intervenções.
+o planejamento e a condução do trabalho profissional. Ao aprofundar O percurso da análise à intervenção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em O percurso da análise à intervenção ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O percurso da análise, como se faz em planejamento de intervenções, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O percurso da análise à intervenção significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 3. CRITÉRIOS DE ESCOLHA
 
@@ -412,15 +412,15 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. PLANEJAR COM MAPA EVITA PERDIDOS
 
-Planejar com base funcional é planejar com mapa — e mapas evitam perdidos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de avaliação inteiro. O mapa se verifica na cadeia: as variáveis inventariadas —; o registro preciso instalado —; a hipótese testada e revista —; o plano derivado com os critérios declarados
+Estudo constante qualifica práticas com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de avaliação inteiro. O mapa se verifica na cadeia: as variáveis inventariadas —; o registro preciso instalado —; a hipótese testada e revista —; o plano derivado com os critérios declarados
 
 —; e a documentação sustentando a execução. Cada elo corresponde a uma aula do módulo funcionando: o ambiente, a medida, o experimento, a ferramenta e a planta. Note que a tese fecha o arco com os princípios: a seleção pelas consequências, lida nas variáveis e registrada com precisão, torna-se o mapa do caso — a mecânica compreendida vira a rota desenhada. O módulo seguinte detalhará
 
 os procedimentos de ensino que o plano instala no território. Para o aluno, a verificação final é a do mapa: este plano nasceu da hipótese testada — com o percurso documentado e os critérios declarados? Por fim, o mapa fecha a aula ligando análise a intervenção: planejar com base funcional é planejar com rota — os perdidos são os que intervêm sem o mapa da
 
-função. Dessa forma, Planejar com mapa evita — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Planejar com mapa evita no contexto de planejamento de intervenções, o aluno amplia seu repertório de leitura da realidade
+função. Investir tempo em Planejar com mapa evita perdidos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Planejar com mapa evita no contexto de planejamento de intervenções, o aluno amplia seu repertório de leitura da realidade
 
-clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Planejar com mapa evita, como se faz em planejamento de intervenções, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Planejar com mapa evita dentro de
+clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Planejar com mapa evita perdidos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse aprofundamento em Planejar com mapa evita dentro de
 
 planejamento de intervenções também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em planejamento de intervenções, Planejar com mapa evita será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
 
@@ -436,5 +436,5 @@ e leitura no contexto de planejamento de intervenções, o aluno amplia seu repe
 
 cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de planejamento de intervenções também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de planejamento de intervenções.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em planejamento de intervenções que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em planejamento de intervenções que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

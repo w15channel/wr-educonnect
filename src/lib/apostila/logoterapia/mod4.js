@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ESCUTA EXISTENCIAL E A RELAÇÃO LOGOTERÁPICA
+  `ESCUTA EXISTENCIAL E A RELAÇÃO LOGOTERÁPICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -10,7 +10,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 A escuta existencial alcança o que a pessoa busca — não apenas o que sente. A aula trabalha a escuta dos sinais de sentido — entusiasmos, engajamentos, ressentimentos — e a relação logoterápica como parceria de elucidação. Estuda-se a postura do profissional: presença, respeito à liberdade, ausência de imposição de valores — e como a aliança de sentido amplia alianças já estabelecidas em outras abordagens.
 
-A escuta existencial alcança o que a pessoa busca — não apenas o que sente. Essa frase formula a diferença específica da escuta logoterápica: onde outras escutas perguntam pelo sofrimento e por sua história, esta pergunta também pela direção — pelo que a pessoa quer, valoriza, procura realizar, teme perder. Escutar a busca muda o que se ouve numa mesma frase.
+Perguntar com intenção clínica costuma abrir informações que a pressa em concluir tende a fechar. Essa frase formula a diferença específica da escuta logoterápica: onde outras escutas perguntam pelo sofrimento e por sua história, esta pergunta também pela direção — pelo que a pessoa quer, valoriza, procura realizar, teme perder. Escutar a busca muda o que se ouve numa mesma frase.
 
 "Estou insuportavelmente cansado" pode ser um relato de exaustão — e também, na escuta existencial, o sinal de uma vida dedicada a tarefas sem sentido, de um engajamento que não encontra objeto. A queixa continua sendo escutada em sua literalidade; o que se acrescenta é a pergunta pela intencionalidade que a atravessa. Note que escutar a busca não dispensa escutar o sentimento:
 
@@ -18,7 +18,7 @@ as duas escutas são complementares, não concorrentes. O paciente precisa ser o
 
 o que esta pessoa sente — e o que ela busca? A segunda deve poder ser formulada a propósito de qualquer material, inclusive do silêncio, da queixa repetida e da resistência. Buscas se escondem também onde nada parece ser buscado. Por fim, a escuta existencial ensina que o paciente chega à clínica não apenas com um problema, mas com uma direção — frequentemente obstruída.
 
-às vezes desconhecida do próprio sujeito. Ajudá-lo a escutar a própria busca é o gesto inaugural do método. Dessa forma, Escutar o que a — trabalhado aqui a partir de escuta existencial e a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+às vezes desconhecida do próprio sujeito. Ajudá-lo a escutar a própria busca é o gesto inaugural do método. Investir tempo em Escutar o que a pessoa busca significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. SINAIS DE SENTIDO NA FALA
 
@@ -30,9 +30,9 @@ a expectativa de reconhecimento. Ler ressentimentos como documentos de valores �
 
 qual a elucidação pode trabalhar. Para o aluno, o exercício correspondente é o inventário de sinais: registrar, por escrito, entusiasmos, engajamentos e ressentimentos de um caso em acompanhamento — e observar que mapa eles desenham quando postos lado a lado. Por fim, os sinais de sentido ensinam que a vontade de sentido raramente está ausente: está obstruída, desviada ou não reconhecida pelo próprio sujeito. A
 
-escuta os encontra onde a clínica comum só vê sintomas. Dessa forma, Sinais de sentido na — trabalhado aqui a partir de escuta existencial e a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sinais de sentido na no contexto de escuta existencial
+escuta os encontra onde a clínica comum só vê sintomas. Dessa forma, Sinais de sentido na fala deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Sinais de sentido na no contexto de escuta existencial
 
-e a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Tratar Sinais de sentido na em escuta existencial e a com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+e a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Tratar Sinais de sentido na em escuta existencial e a com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 3. A RELAÇÃO LOGOTERÁPICA COMO PARCERIA DE ELUCIDAÇÃO
 
@@ -44,9 +44,9 @@ tem um correlato técnico preciso: as intervenções logoterápicas são, predom
 
 e as próprias hipóteses como perguntas a verificar no material. A parceria se prova quando o paciente corrige o profissional — e é recebido por isso sem defesa. Por fim, a relação como parceria de elucidação ensina que a autoridade logoterápica é a do método, e não a da doutrina: quem pergunta bem pelo sentido alheio já fez a metade decisiva do trabalho.
 
-Dessa forma, A relação logoterápica como — trabalhado aqui a partir de escuta existencial e a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A relação logoterápica como no contexto de escuta existencial e a, o aluno amplia seu
+Dessa forma, A relação logoterápica como parceria de elucidação deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar A relação logoterápica como no contexto de escuta existencial e a, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com A relação logoterápica como, no estudo de escuta existencial e a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A relação logoterápica como parceria de elucidação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 4. POSTURA DO PROFISSIONAL: PRESENÇA E RESPEITO À LIBERDADE
 
@@ -58,9 +58,9 @@ e construir uma hierarquia de valores inteiramente distinta da do terapeuta. Tod
 
 Essa abertura é verificável pelo paciente, sessão após sessão, e é ela que funda a confiança específica deste trabalho. Para o aluno, as três disciplinas funcionam como um exame permanente: em que medida estive presente, em que medida respeitei a liberdade, em que medida impus sem perceber? A supervisão é o lugar onde esse exame se faz com testemunha. Dessa forma.
 
-Postura do profissional: presença — trabalhado aqui a partir de escuta existencial e a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Postura do profissional: presença no contexto de escuta existencial e a, o aluno amplia seu repertorio
+Esse cuidado com Postura do profissional: presença e respeito à liberdade sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Ao aprofundar Postura do profissional: presença no contexto de escuta existencial e a, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Postura do profissional: presença dentro de escuta existencial e a tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Postura do profissional: presença e respeito à liberdade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 5. A ALIANÇA DE SENTIDO
 
@@ -72,9 +72,9 @@ que a clínica deve vigiar: o profissional pode apaixonar-se pelo sentido que aj
 
 da aliança é simples e contínua: o paciente sente que a direção buscada é a sua — ou tornou-se a direção que o profissional espera dele? A resposta distingue a parceria da catequese, por mais sutil que esta última se apresente. Por fim, a aliança de sentido fecha o módulo com sua tese relacional: a logoterapia não trata pacientes de suas buscas; trata com eles.
 
-a partir delas. É nessa parceria — presente, livre e sem imposição — que os módulos técnicos seguintes operam. Dessa forma, A aliança de sentido — trabalhado aqui a partir de escuta existencial e a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+a partir delas. É nessa parceria — presente, livre e sem imposição — que os módulos técnicos seguintes operam. Dessa forma, A aliança de sentido — trabalhado aqui a partir de escuta existencial e a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
 
-A aliança de sentido no contexto de escuta existencial e a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com A aliança de sentido em escuta existencial e a faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+A aliança de sentido no contexto de escuta existencial e a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com A aliança de sentido em escuta existencial e a faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -84,12 +84,12 @@ Reescreva-a corrigindo o que falhou, preservando sua intenção clínica. O exer
 
 dupla que você fará diante de qualquer material. Por último, formule três perguntas de verificação da aliança de sentido para um caso hipotético de seis meses, incluindo uma sobre direção imposta pelo profissional. Para cada pergunta, anote o que uma resposta preocupante exigiria de você. Dessa forma, Atividade e leitura — trabalhado aqui a partir de escuta existencial e a
 
-— deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de escuta existencial e a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e
+— deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de escuta existencial e a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e
 
-oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de escuta existencial e a tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de escuta existencial e a, sustenta uma
+oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de escuta existencial e a também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de escuta existencial e a, sustenta uma
 
-pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em escuta existencial e a, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-`INTENCIONALIDADE E DERREFLEXÃO
+pratica mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em escuta existencial e a, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `INTENCIONALIDADE E DERREFLEXÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ a intencionalidade bloqueada produz a patologia característica que este módulo
 
 desloca a atenção aprisionada de volta ao mundo; a elucidação a orienta a valores. Quem compreende a estrutura compreende por que técnicas aparentemente simples — dirigir a atenção para uma tarefa — produzem efeitos clínicos desproporcionais ao seu tamanho. Por fim, a intencionalidade ensina que a consciência humana é uma seta e não um espelho: a clínica logoterápica trabalha, em grande parte.
 
-desobstruindo essa seta — devolvendo à pessoa a capacidade de olhar para o mundo em vez de apenas para si. Dessa forma, Intencionalidade: a consciência dirigida — trabalhado aqui a partir de intencionalidade e derreflexão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+desobstruindo essa seta — devolvendo à pessoa a capacidade de olhar para o mundo em vez de apenas para si. Dessa forma, Intencionalidade: a consciência dirigida ao mundo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 2. O EXCESSO DE INTROSPECÇÃO COMO AMPLIFICADOR
 
@@ -117,9 +117,9 @@ humana preciosa, exercida na narrativa, na avaliação, na decisão. A patologia
 
 a da direção: para onde esta atenção está voltada, e a que objeto real ela poderia ser devolvida? A resposta desenha a intervenção de derreflexão do tópico seguinte. Por fim, o excesso de introspecção como amplificador ensina que nem todo sofrimento pede mais exame de si: alguns pedem, exatamente, o contrário — a devolução da atenção ao mundo, sob orientação profissional.
 
-Dessa forma, O excesso de introspecção — trabalhado aqui a partir de intencionalidade e derreflexão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O excesso de introspecção no contexto de intencionalidade e derreflexão, o aluno amplia seu repertorio
+Dessa forma, O excesso de introspecção como amplificador deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar O excesso de introspecção no contexto de intencionalidade e derreflexão, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O excesso de introspecção, no estudo de intencionalidade e derreflexão, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O excesso de introspecção como amplificador sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 3. DERREFLEXÃO: DESLOCAR A ATENÇÃO PARA O QUE IMPORTA
 
@@ -131,9 +131,9 @@ intencionalidade possa ser redirigida — tese antropológica deste módulo. Se 
 
 a ansiedade social por hiperfocalização em si mesma — em cada caso, o alvo técnico é o mesmo: devolver a atenção ao objeto da ação, e não ao ator que se observa. Por fim, a derreflexão ensina que muitos sofrimentos se sustentam da atenção que recebem: retirá-la com direção, e não com negação, é um dos gestos técnicos mais logoterápicos que existem.
 
-Dessa forma, Derreflexão: deslocar a atenção — trabalhado aqui a partir de intencionalidade e derreflexão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Derreflexão: deslocar a atenção no contexto de intencionalidade e derreflexão, o aluno amplia seu repertorio
+Dessa forma, Derreflexão: deslocar a atenção para o que importa deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método ao longo do tempo. Ao aprofundar Derreflexão: deslocar a atenção no contexto de intencionalidade e derreflexão, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Derreflexão: deslocar a atenção, como se faz em intencionalidade e derreflexão, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Derreflexão: deslocar a atenção para o que importa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais de forma consistente.
 
 4. APLICAÇÕES CLÍNICAS DA REORIENTAÇÃO ATENCIONAL
 
@@ -145,9 +145,9 @@ Note que a indicação exige a avaliação da estrutura: nem todo sofrimento amp
 
 sofrimento em cena — a lesão, o conflito, ou a audiência permanente do eu? A terceira resposta é o território da derreflexão; as outras duas pedem outros gestos, em articulação. Por fim, as aplicações clínicas ensinam que a reorientação atencional é um instrumento preciso, e não um conselho genérico de "ocupar a cabeça": sua precisão está na avaliação da estrutura que sustenta o sintoma.
 
-Dessa forma, Aplicações clínicas da reorientação — trabalhado aqui a partir de intencionalidade e derreflexão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Aplicações clínicas da reorientação no contexto de intencionalidade e derreflexão, o aluno amplia seu repertorio
+Investir tempo em Aplicações clínicas da reorientação atencional significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Aplicações clínicas da reorientação no contexto de intencionalidade e derreflexão, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Aplicações clínicas da reorientação, como se faz em intencionalidade e derreflexão, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Aplicações clínicas da reorientação atencional significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. EVIDÊNCIAS CONTEMPORÂNEAS SOBRE REGULAÇÃO DA ATENÇÃO
 
@@ -159,9 +159,9 @@ e a tradução entre vocabulários é um trabalho, não uma equivalência. O que
 
 A técnica ganha credibilidade experimental; a tese da autotranscendência permanece uma hipótese antropológica fecunda, a examinar por seus frutos clínicos. Por fim, as evidências sobre regulação da atenção ensinam que intuições clínicas bem formuladas envelhecem melhor quando a ciência as alcança: Frankl descreveu, com a linguagem de seu tempo, mecanismos que o laboratório contemporâneo redescreve com a sua — e a clínica
 
-formada sabe habitar as duas descrições sem confundi-las. Dessa forma, Evidências contemporâneas sobre regulação — trabalhado aqui a partir de intencionalidade e derreflexão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Evidências contemporâneas sobre regulação no contexto de intencionalidade e derreflexão.
+formada sabe habitar as duas descrições sem confundi-las. Dessa forma, Evidências contemporâneas sobre regulação da atenção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Evidências contemporâneas sobre regulação da atenção de forma consistente.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Evidências contemporâneas sobre regulação, no estudo de intencionalidade e derreflexão, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências contemporâneas sobre regulação da atenção sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,14 +169,14 @@ Formule a intencionalidade em três frases: sua estrutura, seu bloqueio patogên
 
 O mapa deve terminar com uma tarefa, e não com uma interpretação. Em seguida, redija um parágrafo comparando hiperreflexão frankliana e ruminação depressiva contemporânea, declarando o que cada vocabulário ilumina e o que obscurce. O parágrafo deve concluir com a indicação responsável da derreflexão que você adotará. Por último, liste três situações em que a derreflexão não deve ser aplicada.
 
-justificando cada uma por sua estrutura clínica. A lista deve poder ser consultada antes de qualquer uso da técnica. Dessa forma, Atividade e leitura — trabalhado aqui a partir de intencionalidade e derreflexão — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+justificando cada uma por sua estrutura clínica. A lista deve poder ser consultada antes de qualquer uso da técnica. Dessa forma, Atividade e leitura — trabalhado aqui a partir de intencionalidade e derreflexão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de intencionalidade e derreflexão, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em intencionalidade e derreflexão, significa construir uma base solida para as proximas etapas da formacao.
+Ao aprofundar Atividade e leitura no contexto de intencionalidade e derreflexão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em intencionalidade e derreflexão, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de intencionalidade e derreflexão tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de intencionalidade e derreflexão.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de intencionalidade e derreflexão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de intencionalidade e derreflexão.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em intencionalidade e derreflexão que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ATITUDE PARADOXAL
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em intencionalidade e derreflexão que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ATITUDE PARADOXAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -192,7 +192,7 @@ da ansiedade antecipatória se alimenta da expectativa ansiosa do próprio sinto
 
 o aluno, a compreensão do mecanismo precede qualquer uso: a atitude paradoxal não é um truque de palco, mas uma intervenção sobre a economia da expectativa ansiosa. Quem não compreende o circuito que pretende interromper aplicará a técnica como piada — e colherá o descrédito da técnica, não o seu efeito. Por fim, o mecanismo da intencionalidade invertida ensina que alguns sintomas sãoistemicamente pacientes de
 
-sua própria expectativa — e que a clínica pode trabalhar sobre a expectativa com a mesma seriedade com que trabalha sobre o conteúdo. Dessa forma, O mecanismo da intencionalidade — trabalhado aqui a partir de atitude paradoxal — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+sua própria expectativa — e que a clínica pode trabalhar sobre a expectativa com a mesma seriedade com que trabalha sobre o conteúdo. Dessa forma, O mecanismo da intencionalidade invertida deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 2. USOS CLÁSSICOS: ANSIEDADE ANTECIPATÓRIA, INSÔNIA E FOBIAS
 
@@ -206,7 +206,7 @@ medo em vez de escondê-lo — desmonta a lacuna entre o temido e o acontecido. 
 
 tem alvo, e insistir nela é erro de indicação. Para o aluno, a pergunta de indicação é sempre estrutural: este sintoma se alimenta da expectativa de si mesmo? Se sim, a atitude paradoxal tem lugar; se não, o trabalho é outro. Dessa forma, Usos clássicos: ansiedade antecipatória, — trabalhado aqui a partir de atitude paradoxal — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Usos clássicos: ansiedade antecipatória, no contexto de atitude paradoxal, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Usos clássicos: ansiedade antecipatória, insônia e fobias, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método.
 
 3. CUIDADOS DE INDICAÇÃO E CONTEXTO
 
@@ -218,9 +218,9 @@ Note que certas condições contraindicam a técnica ou exigem sua adaptação r
 
 indicação é a de todas as técnicas deste curso: estrutura avaliada, vínculo construído, supervisão acessível — e, na dúvida, não aplicar. Técnicas breves e brilhantes são as que mais pedem a disciplina de não as usar fora de lugar. Por fim, os cuidados de indicação ensinam que o paradoxo clínico é uma ferramenta séria disfarçada de brincadeira: sua leveza aparente é
 
-exatamente o que exige a gravidade de seu manejo. Dessa forma, Cuidados de indicação e — trabalhado aqui a partir de atitude paradoxal — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Cuidados de indicação e no contexto de atitude paradoxal.
+exatamente o que exige a gravidade de seu manejo. Dessa forma, Cuidados de indicação e contexto deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Cuidados de indicação e contexto de forma consistente.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Cuidados de indicação e, no estudo de atitude paradoxal, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cuidados de indicação e contexto sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 4. PARENTESCO COM ACEITAÇÃO E EXPOSIÇÃO
 
@@ -232,9 +232,9 @@ a luta contra o sintoma amplifica — primo próximo da atitude paradoxal na ren
 
 repertório contemporâneo baseado em evidências, sem anacronismo nem subserviência. A atitude paradoxal é anterior a essas escolas e permanece clinicamente articulável com elas — desde que a indicação estrutural seja respeitada. Por fim, o parentesco com aceitação e exposição ensina que técnicas nascidas de antropologias distintas convergem quando descrevem o mesmo mecanismo — e que a clínica formada sabe reconhecer
 
-mecanismos sob vocabulários rivais. Dessa forma, Parentesco com aceitação e — trabalhado aqui a partir de atitude paradoxal — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Parentesco com aceitação e no contexto de atitude paradoxal, o aluno amplia
+mecanismos sob vocabulários rivais. Dessa forma, Parentesco com aceitação e exposição deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Parentesco com aceitação e no contexto de atitude paradoxal, o aluno amplia
 
-seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Parentesco com aceitação e, como se faz em atitude paradoxal, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Parentesco com aceitação e exposição significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 5. MODELO DE APLICAÇÃO PASSO A PASSO
 
@@ -248,7 +248,7 @@ a elaboração clínica atravessa-a. Nenhum dos cinco momentos pode ser saltado 
 
 a técnica é um momento do tratamento, e não o tratamento. Para o aluno, a regra de estudo é a do ensaio supervisionado: compreender o mecanismo, formular a instrução em voz alta, antecipar os efeitos possíveis — tudo antes da primeira aplicação real. Dessa forma, Modelo de aplicação passo — trabalhado aqui a partir de atitude paradoxal — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Modelo de aplicação passo no contexto de atitude paradoxal, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Modelo de aplicação passo a passo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,14 +256,14 @@ Formule o mecanismo da atitude paradoxal em três frases: o circuito que ela int
 
 condições do vínculo. A classificação deve declarar, nos casos limítrofes, a consulta de supervisão correspondente. Em seguida, compare atitude paradoxal, exposição e aceitação num quadro de três colunas: mecanismo compartilhado, gesto específico de cada uma, indicação estrutural. Conclua declarando a relação que você estabeleceria entre elas no seu repertório. Por último, redija o roteiro de aplicação dos cinco momentos para um caso fictício de insônia.
 
-com as falas literais da instrução e a observação prevista para cada sessão seguinte. O roteiro deve deixar evidente que a técnica é um momento dentro de um tratamento. Dessa forma, Atividade e leitura — trabalhado aqui a partir de atitude paradoxal — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+com as falas literais da instrução e a observação prevista para cada sessão seguinte. O roteiro deve deixar evidente que a técnica é um momento dentro de um tratamento. Dessa forma, Atividade e leitura — trabalhado aqui a partir de atitude paradoxal — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de atitude paradoxal, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em atitude paradoxal, significa construir uma base
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de atitude paradoxal, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em atitude paradoxal, significa construir uma base
 
-solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de atitude paradoxal tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura.
+sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de atitude paradoxal também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura.
 
-no estudo de atitude paradoxal, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em atitude paradoxal que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`DIÁLOGO SOCRÁTICO E ELUCIDAÇÃO DE VALORES
+no estudo de atitude paradoxal, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em atitude paradoxal que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `DIÁLOGO SOCRÁTICO E ELUCIDAÇÃO DE VALORES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -277,9 +277,9 @@ lhe parecia inegociável?" Cada resposta revela um valor em funcionamento — e 
 
 autoria ao paciente — inclusive a de surpreender o terapeuta com os próprios valores. Para o aluno, a disciplina é a da pergunta aberta com direção: nem o questionário fechado, nem a conversa sem rumo. A pergunta socrática tem um alvo — revelar um valor em funcionamento — e uma abertura — qualquer resposta do paciente é material legítimo. É
 
-essa combinação que a prática deve treinar. Por fim, a maiêutica aplicada ensina que os valores de uma pessoa raramente precisam ser importados: precisam ser reconhecidos onde já operam. O diálogo socrático é o instrumento dessa descoberta. Dessa forma, A maieutica aplicada: perguntas — trabalhado aqui a partir de diálogo socrático e elucidação — deixa de ser apenas um conteudo
+essa combinação que a prática deve treinar. Por fim, a maiêutica aplicada ensina que os valores de uma pessoa raramente precisam ser importados: precisam ser reconhecidos onde já operam. O diálogo socrático é o instrumento dessa descoberta. Dessa forma, A maieutica aplicada: perguntas — trabalhado aqui a partir de diálogo socrático e elucidação — deixa de ser apenas um conteúdo
 
-da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A maieutica aplicada: perguntas no contexto de diálogo socrático e elucidação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A maieutica aplicada: perguntas que revelam, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. MAPEAR O QUE A PESSOA CONSIDERA VALIOSO
 
@@ -291,9 +291,9 @@ os harmoniosos: liberdade e segurança, cuidado e projeto, lealdade e autonomia.
 
 um custo pago, um ressentimento sentido. Valores sem evidência vivida são, por ora, palavras do paciente sobre si mesmo: material legítimo para a formulação, sempre como hipótese. Por fim, mapear o valioso ensina que a elucidação de valores é um trabalho cartográfico: desenhar, com o paciente, o território real de sua existência axiológica — com suas fronteiras, suas tensões e suas terras ainda não exploradas.
 
-Dessa forma, Mapear o que a — trabalhado aqui a partir de diálogo socrático e elucidação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Mapear o que a no contexto de diálogo socrático e elucidação, o aluno amplia seu
+Dessa forma, Mapear o que a pessoa considera valioso deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Mapear o que a no contexto de diálogo socrático e elucidação, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Mapear o que a dentro de diálogo socrático e elucidação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Mapear o que a pessoa considera valioso também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 3. VALORES DECLARADOS E VALORES VIVIDOS
 
@@ -305,9 +305,9 @@ a marca de valores em conflito não elaborados, de condições que impõem custo
 
 e, na prática destes meses, Y tem comandado. O que essa divergência lhe diz?" A pergunta devolve a autoria da conclusão ao paciente — que é onde ela produz mudança. Por fim, a contradição entre declarar e viver ensina que os valores são conhecidos pelas escolhas que custam: a elucidação socrática apenas torna essa contabilidade visível para quem a paga.
 
-Dessa forma, Valores declarados e valores — trabalhado aqui a partir de diálogo socrático e elucidação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Valores declarados e valores no contexto de diálogo socrático e elucidação, o aluno amplia seu
+Dessa forma, Valores declarados e valores vividos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Valores declarados e valores no contexto de diálogo socrático e elucidação, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Valores declarados e valores, no estudo de diálogo socrático e elucidação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Valores declarados e valores vividos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. ONDE JÁ REALIZA, ONDE AINDA NÃO
 
@@ -319,9 +319,9 @@ O mapa das não realizações, por sua vez, deve ser lido com a triagem do evit�
 
 o realiza?" tem ainda uma função de restauração: pessoas em sofrimento existencial frequentemente esqueceram suas próprias realizações, e o inventário delas devolve uma imagem de si capaz — não como consolo, mas como evidência clínica. Para o aluno, o exercício correspondente é o inventário duplo sobre um caso: realizações presentes com suas evidências, e não realizações com sua triagem — adiáveis ou incontornáveis. O plano
 
-nasce da segunda coluna, apoiado na primeira. Dessa forma, Onde já realiza, onde — trabalhado aqui a partir de diálogo socrático e elucidação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Onde já realiza, onde no contexto de diálogo socrático e elucidação, o
+nasce da segunda coluna, apoiado na primeira. Investir tempo em Onde já realiza, onde ainda não significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Onde já realiza, onde no contexto de diálogo socrático e elucidação, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Onde já realiza, onde, no estudo de diálogo socrático e elucidação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Onde já realiza, onde ainda não significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. O DIÁLOGO SOCRÁTICO COMO MOTOR DE MUDANÇA
 
@@ -333,9 +333,9 @@ mudança que revelações espetaculares. Uma pergunta bem feita por sessão, res
 
 importa?" — em vez da interpretação que fecha. O diálogo que entrega conclusões produz concordância; o que entrega descobertas produz conduta. Por fim, o diálogo socrático como motor ensina que a mudança logoterápica não se instala por adesão à teoria do profissional: instala-se pela posse, pelo paciente, das próprias evidências axiológicas. É a maiêutica convertida em clínica. Dessa forma, O
 
-diálogo socrático como — trabalhado aqui a partir de diálogo socrático e elucidação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O diálogo socrático como no contexto de diálogo socrático e elucidação, o aluno amplia seu repertorio de
+diálogo socrático como — trabalhado aqui a partir de diálogo socrático e elucidação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O diálogo socrático como no contexto de diálogo socrático e elucidação, o aluno amplia seu repertório de
 
-leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O diálogo socrático como, no estudo de diálogo socrático e elucidação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O diálogo socrático como motor de mudança sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,14 +343,14 @@ Construa uma sequência de cinco perguntas maiêuticas para mapear os valores de
 
 de confronto: observação gentil, pergunta de contabilidade, devolução da divergência. Declare o que cada uma arrisca e o que permite. Em seguida, monte o inventário duplo de um caso hipotético: realizações presentes com evidências, não realizações com sua triagem em adiáveis e incontornáveis. O inventário deve terminar com a via de entrada do trabalho logoterápico, justificada. Por último, redija um parágrafo sobre a diferença entre
 
-persuadir um paciente de um sentido e ajudá-lo a encontrá-lo, declarando a regra de perguntas que você adotará. O parágrafo deve concluir com uma pergunta socrática dirigida a si mesmo, sobre o próprio trabalho. Dessa forma, Atividade e leitura — trabalhado aqui a partir de diálogo socrático e elucidação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+persuadir um paciente de um sentido e ajudá-lo a encontrá-lo, declarando a regra de perguntas que você adotará. O parágrafo deve concluir com uma pergunta socrática dirigida a si mesmo, sobre o próprio trabalho. Dessa forma, Atividade e leitura — trabalhado aqui a partir de diálogo socrático e elucidação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de diálogo socrático e elucidação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em diálogo socrático e elucidação.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de diálogo socrático e elucidação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em diálogo socrático e elucidação.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de diálogo socrático e elucidação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de diálogo socrático e elucidação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
-Esse cuidado com Atividade e leitura, no estudo de diálogo socrático e elucidação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em diálogo socrático e elucidação faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`EXERCÍCIOS DE DESCOBERTA DE SENTIDO
+Esse cuidado com Atividade e leitura, no estudo de diálogo socrático e elucidação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em diálogo socrático e elucidação faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `EXERCÍCIOS DE DESCOBERTA DE SENTIDO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -366,7 +366,7 @@ de otimismo. O parentesco é real e deve ser reconhecido sem diluir a especifici
 
 Exercícios que não respondem a essas três perguntas não devem ser propostos. Por fim, os exercícios estruturados ensinam que a descoberta de sentido pode ser auxiliada por dispositivos escritos e comportamentais — desde que permaneçam a serviço da escuta, e nunca a substituam. Dessa forma, Exercícios estruturados como apoio — trabalhado aqui a partir de exercícios de descoberta de — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Exercícios estruturados como apoio no contexto de exercícios de descoberta de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Exercícios estruturados como apoio à conversa, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. DIÁRIOS DE SENTIDO
 
@@ -378,9 +378,9 @@ sentido — a tarefa que acende, o encontro que sustenta, o momento que vaza. Le
 
 nunca cobra o documento inteiro — e a periodicidade é combinada, não fiscalizada. Um diário transformado em dever escolar produz falsificações piedosas; um diário livre produz evidências. Por fim, o diário de sentido ensina que a descoberta de sentido se alimenta de evidências acumuladas: a pessoa que não se lembra de nenhum momento significativo descobre, no registro, que eles existiram — e essa descoberta.
 
-por si, já é uma intervenção. Dessa forma, Diários de sentido — trabalhado aqui a partir de exercícios de descoberta de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Diários de sentido no contexto de exercícios de descoberta de.
+por si, já é uma intervenção. Dessa forma, Diários de sentido — trabalhado aqui a partir de exercícios de descoberta de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Diários de sentido no contexto de exercícios de descoberta de.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Diários de sentido, como se faz em exercícios de descoberta de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Diários de sentido, como se faz em exercícios de descoberta de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. RETROSPECTIVAS DE VIDA E INVENTÁRIOS DE VALORES
 
@@ -394,7 +394,7 @@ Uma retrospectiva que abre lutos não elaborados sem suporte é um instrumento m
 
 Por fim, retrospectivas e inventários ensinam que o passado de uma pessoa é um arquivo de sentidos realizados — e que a clínica pode aprender a consultá-lo com o método de quem escava, e não de quem apenas lamenta o presente. Dessa forma, Retrospectivas de vida e — trabalhado aqui a partir de exercícios de descoberta de — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Retrospectivas de vida e no contexto de exercícios de descoberta de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Retrospectivas de vida e inventários de valores, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 4. EXPERIMENTOS DE COMPORTAMENTO
 
@@ -406,9 +406,9 @@ que o aluno deve guardar: ele serve à descoberta de sentido, e não apenas à r
 
 prazo curto, custo baixo se falhar, observação simples. Experimentos grandiosos demais produzem fracasso teatral que confirma o vazio; experimentos mínimos produzem evidências que o sustentam. Por fim, os experimentos de comportamento ensinam que o sentido descoberto na conversa precisa ser provado na vida: a elucidação que nunca sai da sala é literatura — a que se testa em gestos concretos é clínica.
 
-Dessa forma, Experimentos de comportamento — trabalhado aqui a partir de exercícios de descoberta de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Experimentos de comportamento no contexto de exercícios de descoberta de, o aluno amplia seu repertorio
+Dessa forma, Experimentos de comportamento — trabalhado aqui a partir de exercícios de descoberta de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Experimentos de comportamento no contexto de exercícios de descoberta de, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Experimentos de comportamento, como se faz em exercícios de descoberta de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Experimentos de comportamento, como se faz em exercícios de descoberta de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. CRITÉRIOS DE ESCOLHA, AVALIAÇÃO E AJUSTES
 
@@ -420,9 +420,9 @@ Note que o abandono honesto de um exercício ineficaz é um sucesso clínico, e 
 
 plano que use exercícios: que instrumento, para que pergunta, com que prazo de avaliação, com que critério de troca. Planos sem essas declarações são intenções, não intervenções. Por fim, os critérios de uso ensinam que mesmo o instrumento mais simples exige método: aplicado sem avaliação, o exercício de descoberta de sentido vira dever de casa — e dever de casa não descobre nada.
 
-Dessa forma, Critérios de escolha, avaliação — trabalhado aqui a partir de exercícios de descoberta de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Critérios de escolha, avaliação no contexto de exercícios de descoberta de, o aluno amplia
+Investir tempo em Critérios de escolha, avaliação e ajustes significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Critérios de escolha, avaliação no contexto de exercícios de descoberta de, o aluno amplia
 
-seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Tratar Critérios de escolha, avaliação em exercícios de descoberta de com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Tratar Critérios de escolha, avaliação em exercícios de descoberta de com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Descreva um diário de sentido completo para um personagem fictício: a pergunta
 
 prazo, observação registrada, critério de avaliação conjunta. O experimento deve ser pequeno o bastante para não poder falhar teatralmente — e significativo o bastante para informar. Por último, redija um parágrafo sobre a diferença entre prescrever um exercício e propor um instrumento de descoberta, declarando o ciclo escolha-avaliação-ajuste que você adotará. O parágrafo deve terminar com a pergunta que você
 
-fará ao paciente antes de propor qualquer exercício. Dessa forma, Atividade e leitura — trabalhado aqui a partir de exercícios de descoberta de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de exercícios
+fará ao paciente antes de propor qualquer exercício. Dessa forma, Atividade e leitura — trabalhado aqui a partir de exercícios de descoberta de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de exercícios
 
-de descoberta de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de exercícios de descoberta de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor
+de descoberta de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de exercícios de descoberta de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor
 
-fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em exercícios de descoberta de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de exercícios de descoberta de tambem protege
+fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em exercícios de descoberta de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de exercícios de descoberta de também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em exercícios de descoberta de, Atividade e leitura sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em exercícios de descoberta de, Atividade e leitura será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`
 ];

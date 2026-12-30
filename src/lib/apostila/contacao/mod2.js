@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`INFÂNCIA: IMAGINAÇÃO, LINGUAGEM E VÍNCULO
+  `INFÂNCIA: IMAGINAÇÃO, LINGUAGEM E VÍNCULO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ alimentos se articulam: a criança que ouve histórias no vínculo imagina mais 
 
 recebe histórias — e onde o meu trabalho se insere nesse círculo? Por fim, as histórias na infância ensinam que narrar para crianças é nutrir desenvolvimento: imaginação, linguagem e vínculo são os três alimentos — e a cena da contação é o seu prato. Dessa forma, Histórias que alimentam a — trabalhado aqui a partir de infância: imaginação, linguagem e — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Histórias que alimentam a no contexto de infância: imaginação, linguagem e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Histórias que alimentam a infância, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. IMAGINAÇÃO E PENSAMENTO SIMBÓLICO
 
@@ -28,11 +28,11 @@ transita entre o real e o faz-de-conta sem confundi-los, na fronteira que o dese
 
 cada narrativa na zona onde ela trabalha. Para o aluno, a escuta da criança que ouve é instrumento de avaliação: onde ela sustenta a atenção, onde se perde, o que antecipa — o mapa dos próximos repertórios. Por fim, a imaginação simbólica ensina que ouvir histórias é treinar pensamento: a ficção partilhada é a academia cognitiva da infância — com o contador como treinador invisível.
 
-Dessa forma, Imaginação e pensamento simbólico — trabalhado aqui a partir de infância: imaginação, linguagem e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Imaginação e pensamento simbólico no contexto de infância: imaginação, linguagem e, o aluno amplia seu repertorio
+Dessa forma, Imaginação e pensamento simbólico deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Imaginação e pensamento simbólico no contexto de infância: imaginação, linguagem e, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Imaginação e pensamento simbólico, como se faz em infância: imaginação, linguagem e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Imaginação e pensamento simbólico significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse
 
-aprofundamento em Imaginação e pensamento simbólico dentro de infância: imaginação, linguagem e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Imaginação e pensamento simbólico em infância: imaginação, linguagem e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+aprofundamento em Imaginação e pensamento simbólico dentro de infância: imaginação, linguagem e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Imaginação e pensamento simbólico em infância: imaginação, linguagem e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. CRITÉRIOS DE SELEÇÃO POR FAIXA ETÁRIA
 
@@ -42,11 +42,11 @@ A complexidade é o segundo: a cadeia causal, o número de personagens e subtram
 
 criança: a que vive de imagens pede histórias visuais e gestuais; a que vive de palavras pede o faz-de-conta verbal denso. A faixa etária é o mapa; a criança concreta é o território. Para o aluno, a ficha de seleção declara: duração, complexidade, temas e canal — justificados pela etapa e pela criança presente. Por fim, os critérios por faixa
 
-ensinam que selecionar é dosar desenvolvimento: a história certa é a que trabalha na zona certa — nem abaixo do tédio, nem acima do abandono. Dessa forma, Critérios de seleção por — trabalhado aqui a partir de infância: imaginação, linguagem e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+ensinam que selecionar é dosar desenvolvimento: a história certa é a que trabalha na zona certa — nem abaixo do tédio, nem acima do abandono. Esse cuidado com Critérios de seleção por faixa etária sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Critérios de seleção por no contexto de infância: imaginação, linguagem e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Critérios de seleção por, no estudo de infância: imaginação, linguagem e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Critérios de seleção por faixa etária, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Critérios de seleção por faixa etária com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Critérios de seleção por, como se faz em infância: imaginação, linguagem e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Critérios de seleção por faixa etária significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. SEGURANÇA EMOCIONAL E APRENDIZAGEM
 
@@ -56,11 +56,11 @@ possíveis com a proteção do desfecho. A criança que ouve o lobo vencido ensa
 
 que os dois efeitos têm a sua verificação própria: a segurança, na conduta — o dormir, o brincar, o separar-se —; a aprendizagem, na linguagem e na brincadeira espontânea. A contação infantil séria declara o que observará. Para o aluno, o plano de contação infantil declara os dois alvos e as suas verificações: que segurança se constrói, que aprendizagem se observa — e em que
 
-prazo proporcional. Por fim, segurança e aprendizagem ensinam que contar para crianças é cuidar com linguagem de infância: a história desenhada para a etapa produz os dois efeitos — e o contador os verifica. Dessa forma, Segurança emocional e aprendizagem — trabalhado aqui a partir de infância: imaginação, linguagem e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+prazo proporcional. Por fim, segurança e aprendizagem ensinam que contar para crianças é cuidar com linguagem de infância: a história desenhada para a etapa produz os dois efeitos — e o contador os verifica. Dessa forma, Segurança emocional e aprendizagem — trabalhado aqui a partir de infância: imaginação, linguagem e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Segurança emocional e aprendizagem no contexto de infância: imaginação, linguagem e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Segurança emocional e aprendizagem, no estudo de infância: imaginação.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Segurança emocional e aprendizagem sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Segurança emocional e aprendizagem, no estudo de infância: imaginação.
 
-linguagem e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Segurança emocional e aprendizagem em infância: imaginação, linguagem e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+linguagem e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Segurança emocional e aprendizagem em infância: imaginação, linguagem e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 5. CUIDAR COM LINGUAGEM DE INFÂNCIA
 
@@ -70,11 +70,11 @@ que sustenta a atenção, o gesto e a voz como metade da narrativa, o humor que 
 
 tese fecha o arco da aula: dos três alimentos à linguagem do cuidado, todo o desenho serve ao mesmo fim — a criança que recebe, na sua linguagem, o que o seu desenvolvimento pede. Para o aluno, a verificação final é a da linguagem: esta contação falaria a língua desta criança — ou a língua de um adulto sobre ela? Por fim.
 
-cuidar com linguagem de infância fecha a aula ligando desenvolvimento a ofício: o contador de crianças é tradutor entre mundos — e a tradução é o seu cuidado. Dessa forma, Cuidar com linguagem de — trabalhado aqui a partir de infância: imaginação, linguagem e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+cuidar com linguagem de infância fecha a aula ligando desenvolvimento a ofício: o contador de crianças é tradutor entre mundos — e a tradução é o seu cuidado. Dessa forma, Cuidar com linguagem de infância deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Cuidar com linguagem de no contexto de infância: imaginação, linguagem e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Cuidar com linguagem de, no estudo de infância: imaginação, linguagem e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidar com linguagem de infância, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Cuidar com linguagem de infância com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidar com linguagem de, como se faz em infância: imaginação, linguagem e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Cuidar com linguagem de infância sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Mapeie a ecologia narrativa de uma criança fictícia: os vínculos, os cenário
 
 desenhe uma sessão de contação infantil completa com duplo alvo: a segurança emocional e a aprendizagem pretendidas, com as verificações correspondentes declaradas. O desenho deve respeitar a linguagem de infância em cada gesto. Por último, redija um parágrafo sobre a contação como linguagem do cuidado infantil, declarando as duas tentações que você recusará. O parágrafo deve concluir com a pergunta de
 
-tradução que você fará antes de escolher o repertório. Dessa forma, Atividade e leitura — trabalhado aqui a partir de infância: imaginação, linguagem e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de infância: imaginação.
+tradução que você fará antes de escolher o repertório. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade e leitura no contexto de infância: imaginação.
 
-linguagem e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de infância: imaginação, linguagem e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas
+linguagem e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de infância: imaginação, linguagem e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas
 
-ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em infância: imaginação, linguagem e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de infância: imaginação, linguagem e tambem protege o
+ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de infância: imaginação, linguagem e também protege o
 
-aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em infância: imaginação, linguagem e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ADOLESCÊNCIA: IDENTIDADE E NARRATIVAS DE SI
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em infância: imaginação, linguagem e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ADOLESCÊNCIA: IDENTIDADE E NARRATIVAS DE SI
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -103,9 +103,9 @@ Essa produção narrativa febril é o trabalho identitário da etapa — o estoq
 
 é a das três questões: que quem sou, que em que acredito e que aonde pertenço esta narrativa juvenil está trabalhando — declaradas a partir da escuta? Por fim, as narrativas de si ensinam que a adolescência é uma oficina identitária: as histórias são as ferramentas — e o contador entra na oficina como parceiro, e não como fiscal. Dessa forma.
 
-A fase das narrativas — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A fase das narrativas no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertorio
+Esse cuidado com A fase das narrativas de si sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar A fase das narrativas no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com A fase das narrativas, no estudo de adolescência: identidade e narrativas, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em A fase das narrativas de si significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. HISTÓRIAS E PERSONAGENS NA CONSTRUÇÃO IDENTITÁRIA
 
@@ -115,11 +115,11 @@ ainda não lhe ofereceu ocasião de testar. Usa-os, também, como modelos de est
 
 O contador competente respeita essa curadoria: oferece, provoca, mas não impõe o repertório — a imposição adulta é exatamente o que a etapa contesta. Para o aluno, a escuta dos personagens escolhidos pelo adolescente é um mapa identitário: quem ele admira, quem ele descarta, com quem se identifica — o retrato indireto das três perguntas em trabalho. Por fim, os
 
-personagens apoiam a identidade por espelho e ensaio: o repertório ficcional é o laboratório onde o adolescente testa quem pode ser. Dessa forma, Histórias e personagens na — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+personagens apoiam a identidade por espelho e ensaio: o repertório ficcional é o laboratório onde o adolescente testa quem pode ser. Dessa forma, Histórias e personagens na — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar Histórias e personagens na no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Histórias e personagens na, no estudo de adolescência: identidade e narrativas, sustenta uma
+a condução do trabalho profissional. Ao aprofundar Histórias e personagens na construção identitária, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Histórias e personagens na, no estudo de adolescência: identidade e narrativas, sustenta uma
 
-pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Histórias e personagens na, como se faz em adolescência: identidade e narrativas, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+pratica mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Histórias e personagens na construção identitária significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. DILEMAS POR NARRATIVAS
 
@@ -129,11 +129,11 @@ de si com a distância que a etapa exige. O contador constrói a cena do dilema 
 
 contador não usa o personagem como armadilha de confissão — não devolve "você está falando de você" como desmascaramento. A proteção do deslocamento é parte do método, e rompê-la destrói o dispositivo. Para o aluno, o desenho do trabalho com dilemas declara: o dilema trazido, o deslocamento construído, a palavra devolvida — e a proteção mantida até o fim. Por fim.
 
-os dilemas por narrativas ensinam que a ficção protege para pensar: o personagem carrega o conflito — e o adolescente ensaia a própria resposta com segurança. Dessa forma, Dilemas por narrativas — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+os dilemas por narrativas ensinam que a ficção protege para pensar: o personagem carrega o conflito — e o adolescente ensaia a própria resposta com segurança. Dessa forma, Dilemas por narrativas — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Dilemas por narrativas no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Dilemas por narrativas, como se faz em adolescência: identidade e narrativas.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Dilemas por narrativas no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Dilemas por narrativas, como se faz em adolescência: identidade e narrativas.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Dilemas por narrativas dentro de adolescência: identidade e narrativas tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Dilemas por narrativas dentro de adolescência: identidade e narrativas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 4. AUTENTICIDADE E LINGUAGEM
 
@@ -143,11 +143,11 @@ Os cuidados com autenticidade e linguagem completam o núcleo aplicado do texto-
 
 os seus cânones, as suas objeções — ganha o direito de oferecer as suas. A ordem é a do respeito desenvolvimental: primeiro o território deles, depois o repertório nosso. Para o aluno, o teste é o da detecção: esta linguagem, este material, passariam pelo crivo do grupo juvenil real — ou são a versão adulta do que os adolescentes supostamente querem?
 
-Por fim, autenticidade e linguagem ensinam que com adolescentes se entra pela escuta: a narrativa oferecida só funciona depois que as narrativas deles foram recebidas. Dessa forma, Autenticidade e linguagem — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, autenticidade e linguagem ensinam que com adolescentes se entra pela escuta: a narrativa oferecida só funciona depois que as narrativas deles foram recebidas. Dessa forma, Autenticidade e linguagem — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Autenticidade e linguagem no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Autenticidade e linguagem dentro de adolescência: identidade e narrativas tambem protege
+o planejamento e a condução do trabalho profissional. Ao aprofundar Autenticidade e linguagem no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Autenticidade e linguagem dentro de adolescência: identidade e narrativas também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Autenticidade e linguagem, no estudo de adolescência: identidade e narrativas, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Autenticidade e linguagem, no estudo de adolescência: identidade e narrativas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 5. FALAR A LÍNGUA DA BUSCA IDENTITÁRIA
 
@@ -157,32 +157,32 @@ são ensaiadas e revistas —; e é coletiva — os pares são a audiência que 
 
 sua formulação juvenil — o contador não diz ao adolescente quem ele é; acompanha, com histórias, o trabalho pelo qual ele se descobre. Para o aluno, a verificação final é a da língua: o meu trabalho com este adolescente sustenta a sua busca — ou tenta encerrá-la com respostas adultas? Por fim, a língua da busca fecha a aula ligando
 
-método a etapa: contar para adolescentes é conversar sobre quem se é — com as histórias como gramática dessa conversa. Dessa forma, Falar a língua da — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a
+método a etapa: contar para adolescentes é conversar sobre quem se é — com as histórias como gramática dessa conversa. Dessa forma, Falar a língua da — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a
 
-conducao do trabalho profissional. Ao aprofundar Falar a língua da no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Falar a língua da, no estudo de adolescência: identidade e narrativas, sustenta uma
+condução do trabalho profissional. Ao aprofundar Falar a língua da busca identitária, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Falar a língua da, no estudo de adolescência: identidade e narrativas, sustenta uma
 
-pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Falar a língua da, como se faz em adolescência: identidade e narrativas, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+pratica mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Falar a língua da busca identitária significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
-Mapeie as três perguntas de uma narrativa juvenil fictícia qualquer — quem sou, em que acredito, aonde pertenço — tal como trabalhadas pelo personagem. O mapa deve terminar com a evidência textual de cada leitura. Analise depois o cânone de personagens de um adolescente fictício: as identificações, os contrapontos e o retrato identitário indireto que o cânone desenha. A análise deve respeitar a curadoria
+Mapeie as três perguntas de uma narrativa juvenil fictícia qualquer — quem sou, em que acredito, aonde pertenço — tal como trabalhadas pelo personagem. O mapa deve terminar com a evidência textual de cada leitura. Análise depois o cânone de personagens de um adolescente fictício: as identificações, os contrapontos e o retrato identitário indireto que o cânone desenha. A análise deve respeitar a curadoria
 
 juvenil sem impor repertório. Em seguida, desenhe uma sessão de trabalho com um dilema juvenil fictício pelo deslocamento protegido: a cena construída, a palavra devolvida e a proteção mantida. O desenho deve declarar o que o contador jamais fará com a ficção produzida. Por último, redija um parágrafo sobre a autenticidade no trabalho com adolescentes, declarando a ordem — escuta primeiro — que você adotará.
 
-O parágrafo deve concluir com a pergunta de crivo que você fará antes de oferecer qualquer material. Dessa forma, Atividade e leitura — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta de crivo que você fará antes de oferecer qualquer material. Dessa forma, Atividade e leitura — trabalhado aqui a partir de adolescência: identidade e narrativas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de adolescência: identidade e narrativas, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de adolescência: identidade e narrativas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de adolescência: identidade e narrativas, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em adolescência: identidade e narrativas, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de adolescência: identidade
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em adolescência: identidade e narrativas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de adolescência: identidade
 
-e narrativas tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em adolescência: identidade e narrativas que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ADULTEZ: TRABALHO, FAMÍLIA E PROPÓSITO
+e narrativas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em adolescência: identidade e narrativas que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ADULTEZ: TRABALHO, FAMÍLIA E PROPÓSITO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. NARRATIVAS QUE ORGANIZAM A VIDA ADULTA
 
-Na adultez, narrativas organizam trabalho, família, escolhas e propósito — e narrativas travadas sustentam crises. A aula estuda o uso de histórias e escrita em contextos de transição adulta, reorientação profissional e conflitos familiares. Narrativas maduras integram perdas e conquistas — e a mediação narrativa apoia essa integração. Na adultez, narrativas organizam trabalho, família, escolhas e propósito — e narrativas travadas sustentam crises.
+Na adultez, narrativas organizam trabalho, família, escolhas e propósito — e narrativas travadas sustentam crises. A aula estuda o uso de histórias e escrita em contextos de transição adulta, reorientação profissional e conflitos familiares. Narrativas maduras integram perdas e conquistas — e a mediação narrativa apoia essa integração. Supervisão protege a prática clínica realizada com método de forma consistente ao longo do tempo.
 
 Essa é a tese inaugural desta aula, e sua estrutura dupla indica o trabalho: a narrativa adulta é a infraestrutura invisível das decisões — e o seu travamento é a matéria das crises. A narrativa do trabalho organiza a pergunta "o que eu faço da vida" em sequência e causalidade: a formação, as escolhas, os acasos, os méritos — a
 
@@ -192,7 +192,7 @@ perdem o eixo. Note que a organização é silenciosa: o adulto não percebe a p
 
 travou — trabalho, família ou propósito — e que gesto de revisão ela pede? Por fim, as narrativas adultas ensinam que a vida prática repousa sobre histórias: destravar a narrativa é destravar a vida — por dentro dela. Dessa forma, Narrativas que organizam a — trabalhado aqui a partir de adultez: trabalho, família e — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Narrativas que organizam a no contexto de adultez: trabalho, família e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Narrativas que organizam a vida adulta, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. TRANSIÇÕES E REORIENTAÇÃO PROFISSIONAL
 
@@ -204,9 +204,9 @@ competências vividas — as histórias de trabalho que revelam o que a pessoa s
 
 Transições narrativamente negadas voltam como sintomas. Para o aluno, o desenho da transição declara os três tempos: o capítulo honrado, o rasgo nomeado, o capítulo ensaiado — com os prazos proporcionais de cada um. Por fim, transições e reorientação ensinam que mudar de vida é reescrever o enredo: a escrita e a história são as ferramentas — e a travessia se faz narrando.
 
-Dessa forma, Transições e reorientação profissional — trabalhado aqui a partir de adultez: trabalho, família e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Transições e reorientação profissional no contexto de adultez: trabalho, família e, o aluno amplia seu
+Dessa forma, Transições e reorientação profissional deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Transições e reorientação profissional no contexto de adultez: trabalho, família e, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Transições e reorientação profissional, no estudo de adultez: trabalho, família e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Dessa forma, Transições e reorientação profissional deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 3. CONFLITOS FAMILIARES E LEALDADES NARRADAS
 
@@ -218,9 +218,9 @@ e o ensaio das cenas de convivência que a nova versão autoriza. Note que o tra
 
 este conflito — e que versão compartilhável o trabalho pode construir? Por fim, os conflitos familiares ensinam que famílias brigam também por autoria: quem conta a história comum decide quem pertence a ela — e o contador ajuda a reescrever sem apagar. Dessa forma, Conflitos familiares e lealdades — trabalhado aqui a partir de adultez: trabalho, família e — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Conflitos familiares e lealdades no contexto de adultez: trabalho, família e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Conflitos familiares e lealdades narradas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir
 
-tempo em Conflitos familiares e lealdades, como se faz em adultez: trabalho, família e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Conflitos familiares e lealdades em adultez: trabalho, família e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Conflitos familiares e lealdades, como se faz em adultez: trabalho, família e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Conflitos familiares e lealdades em adultez: trabalho, família e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. PERDAS, CONQUISTAS E INTEGRAÇÃO
 
@@ -230,11 +230,11 @@ por decreto —, e a conquista como capítulo sem a inflação que a descola da 
 
 e o passado inteiro é retrospectiva de luto — e a narrativa triunfalista — onde só a conquista conta, e a perda vira o segredo que a história esconde. A maturidade é a terceira via: a história inteira, contável. Para o aluno, a escuta da integração pergunta: esta narrativa adulta inclui as perdas e as conquistas — ou conta apenas metade da vida?
 
-Por fim, a integração ensina que matureza narrativa é completude contável: a vida inteira cabe na história — e a história inteira sustenta a vida. Dessa forma, Perdas, conquistas e integração — trabalhado aqui a partir de adultez: trabalho, família e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a integração ensina que matureza narrativa é completude contável: a vida inteira cabe na história — e a história inteira sustenta a vida. Esse cuidado com Perdas, conquistas e integração sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Perdas, conquistas e integração no contexto de adultez: trabalho, família e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Perdas, conquistas e integração, no estudo de adultez: trabalho, família e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Perdas, conquistas e integração sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Perdas, conquistas e integração sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Perdas, conquistas e integração, como se faz em adultez: trabalho, família e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Perdas, conquistas e integração significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 5. A MEDIAÇÃO NARRATIVA APOIA A INTEGRAÇÃO
 
@@ -244,11 +244,11 @@ a escuta das versões concorrentes —; a devolução da história com as pergun
 
 tese fecha o arco da aula e do módulo etário: da infância que recebe à adultez que reescreve, o contador acompanha o sujeito em cada etapa com o gesto correspondente — entregar repertório, sustentar a busca, mediar a integração. Para o aluno, a verificação final é a do papel: estou mediando a conversa desta pessoa com a sua história — ou tentando escrevê-la por ela?
 
-Por fim, a mediação narrativa fecha a aula ligando crise a método: as narrativas travadas sustentam crises — e destravá-las, com mediação e respeito, é o trabalho. Dessa forma, A mediação narrativa apoia — trabalhado aqui a partir de adultez: trabalho, família e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a mediação narrativa fecha a aula ligando crise a método: as narrativas travadas sustentam crises — e destravá-las, com mediação e respeito, é o trabalho. Esse cuidado com A mediação narrativa apoia a integração sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar A mediação narrativa apoia no contexto de adultez: trabalho, família e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com A mediação narrativa apoia, no estudo de adultez: trabalho, família e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar A mediação narrativa apoia a integração, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em A mediação narrativa apoia a integração com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A mediação narrativa apoia, como se faz em adultez: trabalho, família e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A mediação narrativa apoia a integração significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,14 +256,14 @@ Mapeie as três narrativas organizadoras de um adulto fictício em crise — tra
 
 O desenho deve respeitar a verdade do rasgo. Em seguida, tome um conflito familiar fictício e produza o mapa das versões concorrentes, terminando com a proposta de versão compartilhável e os seus limites declarados. O mapa deve mostrar quem a narrativa comum protege e quem exclui. Por último, redija um parágrafo sobre a narrativa integrada de perdas e conquistas, declarando os dois travamentos
 
-simétricos que você recusará. O parágrafo deve concluir com a pergunta de papel que você fará antes de mediar qualquer história adulta. Dessa forma, Atividade e leitura — trabalhado aqui a partir de adultez: trabalho, família e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+simétricos que você recusará. O parágrafo deve concluir com a pergunta de papel que você fará antes de mediar qualquer história adulta. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de adultez: trabalho, família e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de adultez: trabalho, família e, sustenta uma pratica mais consistente, porque organiza a observacao.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas com constância.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em adultez: trabalho, família e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de adultez: trabalho.
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de adultez: trabalho.
 
-família e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em adultez: trabalho, família e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ENVELHECIMENTO: MEMÓRIA, LEGADO E RESSIGNIFICAÇÃO
+família e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em adultez: trabalho, família e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ENVELHECIMENTO: MEMÓRIA, LEGADO E RESSIGNIFICAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -277,9 +277,9 @@ o uso sustenta —; obra, porque o relato construído permanece como o legado tr
 
 A pressa do profissional é a primeira contraindicação desta prática. Para o aluno, a pergunta inaugural é a da obra em construção: que vida esta pessoa está contando, para quem, e com que exercício correspondente? Por fim, contar a própria vida ensina que narrar-se na velhice é cuidar-se duas vezes: exercitar a mente e legar a história — no mesmo gesto.
 
-Dessa forma, Contar a própria vida — trabalhado aqui a partir de envelhecimento: memória, legado e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Contar a própria vida no contexto de envelhecimento: memória, legado e, o aluno amplia seu
+Dessa forma, Contar a própria vida deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Contar a própria vida no contexto de envelhecimento: memória, legado e, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Contar a própria vida dentro de envelhecimento: memória, legado e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Contar a própria vida também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 2. REMINISCÊNCIA COMO PRÁTICA
 
@@ -289,11 +289,11 @@ as perguntas que despertam a memória e a escuta que a organiza em narrativa. Os
 
 — o tema é oferecido, nunca imposto — e a escuta posterior preparada. A reminiscência mal conduzida pode reabrir o que a vida tinha acomodado — e o contador formado administra essa fronteira com o desenho correspondente. Para o aluno, o protocolo de reminiscência declara: os capítulos percorridos, as perguntas-guia, a dosagem dos temas dolorosos e a escuta que sustenta o processo.
 
-Por fim, a reminiscência ensina que lembrar com método é um cuidado completo: a vida revisitada em narrativa exerce, integra e consola — na medida certa. Dessa forma, Reminiscência como prática — trabalhado aqui a partir de envelhecimento: memória, legado e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a reminiscência ensina que lembrar com método é um cuidado completo: a vida revisitada em narrativa exerce, integra e consola — na medida certa. Esse cuidado com Reminiscência como prática sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Reminiscência como prática no contexto de envelhecimento: memória, legado e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Reminiscência como prática, no estudo de envelhecimento: memória, legado e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Reminiscência como prática sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Reminiscência como prática sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Reminiscência como prática, como se faz em envelhecimento: memória, legado e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Reminiscência como prática significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 3. LIVROS DE MEMÓRIA E NARRATIVAS DE LEGADO
 
@@ -303,11 +303,11 @@ legado é a versão condensada e orientada: o que a pessoa quer deixar dito — 
 
 do livro — quem o recebe, quem o lê, onde ele fica — e a autoria respeitada: o livro é da pessoa, o contador é o escriba que organiza. A memória de uma vida não é um produto do profissional. Para o aluno, a ficha do produto declara: formato, destinatários, autoria e destino — antes do primeiro encontro de colheita.
 
-Por fim, os livros de memória ensinam que a vida contada vira herança: o objeto construído sustenta a transmissão — e a transmissão é o desfecho do trabalho. Dessa forma, Livros de memória e — trabalhado aqui a partir de envelhecimento: memória, legado e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os livros de memória ensinam que a vida contada vira herança: o objeto construído sustenta a transmissão — e a transmissão é o desfecho do trabalho. Dessa forma, Livros de memória e narrativas de legado deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Livros de memória e no contexto de envelhecimento: memória, legado e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Livros de memória e, como se faz em envelhecimento: memória, legado e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Livros de memória e narrativas de legado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Livros de memória e narrativas de legado com método de forma consistente.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Livros de memória e dentro de envelhecimento: memória, legado e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Livros de memória e narrativas de legado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. EVIDÊNCIAS EM COGNIÇÃO, HUMOR E SENTIDO DE VIDA
 
@@ -317,25 +317,25 @@ identitária que a reminiscência estruturada produz — a vida reconhecida como
 
 as populações estudadas variam, e nenhuma narrativa substitui o cuidado clínico quando o quadro o pede. A proporcionalidade, aqui como em toda esta família de cursos, é a forma da honestidade. Para o aluno, a comunicação das evidências à família e à instituição segue a regra: efeitos nomeados com os seus tamanhos, fronteiras declaradas, e o trabalho desenhado dentro do escopo narrativo.
 
-Por fim, as evidências ensinam que contar a vida na velhice é um cuidado sustentado: cognição, humor e sentido têm dados — e os dados autorizam o desenho proporcional. Dessa forma, Evidências em cognição, humor — trabalhado aqui a partir de envelhecimento: memória, legado e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, as evidências ensinam que contar a vida na velhice é um cuidado sustentado: cognição, humor e sentido têm dados — e os dados autorizam o desenho proporcional. Esse cuidado com Evidências em cognição, humor e sentido de vida sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Evidências em cognição, humor no contexto de envelhecimento: memória, legado e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Evidências em cognição, humor, no estudo de envelhecimento: memória, legado e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências em cognição, humor e sentido de vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Investir tempo em Evidências em cognição, humor e sentido de vida de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências em cognição, humor, como se faz em envelhecimento: memória, legado e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências em cognição, humor e sentido de vida significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 5. PRESENTES QUE IDOSOS DÃO — E RECEBEM
 
-Histórias de vida bem contadas são presentes que idosos dão — e recebem. Essa é a tese de fechamento do texto-base, e este tópico a formula em sua dupla face: o presente dado às gerações e o presente recebido pelo próprio narrador. O presente dado é o legado: a história que continua a conversar com os descendentes depois que a voz se
+Escuta atenta evita equívocos frequentes com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula em sua dupla face: o presente dado às gerações e o presente recebido pelo próprio narrador. O presente dado é o legado: a história que continua a conversar com os descendentes depois que a voz se
 
 calou — os aprendizados, os afetos nomeados, a identidade da família contada em primeira pessoa. O presente recebido é a experiência de ser escutado na íntegra: a pessoa idosa, frequentemente reduzida a objeto de cuidados, reencontra-se como autora de uma vida — e essa experiência, documentada na literatura do envelhecimento, é um dos bens mais escassos das instituições. Note que a dupla
 
 face define a economia do trabalho: o contador não "extrai" histórias dos idosos — constrói com eles o presente que eles dão e o que recebem. A reciprocidade é o desenho, e a extração é o seu erro oposto. Para o aluno, a verificação final é a da economia: neste trabalho, quem dá e quem recebe o quê — declarado, com os gestos correspondentes?
 
-Por fim, o presente duplo fecha a aula ligando memória a relação: histórias de vida bem contadas circulam como presentes — e o contador é quem sustenta essa circulação. Dessa forma, Presentes que idosos dão — trabalhado aqui a partir de envelhecimento: memória, legado e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, o presente duplo fecha a aula ligando memória a relação: histórias de vida bem contadas circulam como presentes — e o contador é quem sustenta essa circulação. Dessa forma, Presentes que idosos dão — e recebem deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Presentes que idosos dão no contexto de envelhecimento: memória, legado e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Presentes que idosos dão dentro de envelhecimento: memória, legado e tambem
+o planejamento e a condução do trabalho profissional. Ao aprofundar Presentes que idosos dão — e recebem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse aprofundamento em Presentes que idosos dão dentro de envelhecimento: memória, legado e também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Presentes que idosos dão, no estudo de envelhecimento: memória, legado e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Presentes que idosos dão — e recebem sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,20 +343,20 @@ Desenhe um protocolo de reminiscência para um idoso fictício: os capítulos a 
 
 Em seguida, tome uma narrativa de legado fictícia e organize-a para os destinatários nomeados: os aprendizados, as advertências e os agradecimentos em sua ordem devida. A organização deve poder circular sem o contador presente. Por último, redija um parágrafo sobre a dupla face do presente narrativo na velhice, declarando a economia de reciprocidade que você adotará. O parágrafo deve concluir
 
-com a pergunta de autoria que você fará antes da primeira colheita. Dessa forma, Atividade e leitura — trabalhado aqui a partir de envelhecimento: memória, legado e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura
+com a pergunta de autoria que você fará antes da primeira colheita. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade e leitura
 
-no contexto de envelhecimento: memória, legado e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em envelhecimento: memória, legado e, significa construir uma base solida para as proximas etapas da formacao, pois cada
+no contexto de envelhecimento: memória, legado e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em envelhecimento: memória, legado e, significa construir uma base sólida para as próximas etapas da formação, pois cada
 
-conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de envelhecimento: memória, legado e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de envelhecimento: memória, legado e.
+conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo. Esse cuidado com Atividade e leitura sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em envelhecimento: memória, legado e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ADAPTAÇÃO DA NARRATIVA A CADA FASE
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em envelhecimento: memória, legado e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ADAPTAÇÃO DA NARRATIVA A CADA FASE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. LINGUAGEM, RITMO E REPERTÓRIO PRÓPRIOS
 
-Cada fase pede linguagem, ritmo e repertório próprios — e adaptar narrativas é competência central do contador. A aula apresenta princípios de adaptação: vocabulário, complexidade moral, temas, formatos — sempre com respeito ao desenvolvimento. Narrativa adaptada comunica; narrativa desajustada afasta. Adaptar é ato de cuidado. Cada fase pede linguagem, ritmo e repertório próprios — e adaptar narrativas é competência central do contador.
+Cada fase pede linguagem, ritmo e repertório próprios — e adaptar narrativas é competência central do contador. A aula apresenta princípios de adaptação: vocabulário, complexidade moral, temas, formatos — sempre com respeito ao desenvolvimento. Narrativa adaptada comunica; narrativa desajustada afasta. Adaptar é ato de cuidado. Formação continuada sustenta o exercício profissional diário de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a tese inaugural desta aula, e sua tríade indica o sistema: a adaptação opera simultaneamente sobre o como se diz, sobre o tempo da contação e sobre o que se conta. A linguagem própria de cada fase foi desenhada nas aulas anteriores deste módulo: a infância pede o concreto, o gesto e a repetição; a adolescência pede a ironia respeitosa e o
 
@@ -364,9 +364,9 @@ deslocamento protegido; a adultez pede a arquitetura de vida e o exame das vers�
 
 as histórias de vida maduras, os legados. Note que a tríade se compõe: a linguagem certa com o repertório errado falha; o repertório certo no ritmo errado falha. A adaptação competente declara os três elementos para cada público — a ficha que o módulo de contextos já ensinou a construir. Para o aluno, a pergunta inaugural de cada trabalho é a tripla: que linguagem.
 
-que ritmo, que repertório esta fase pede — declarados antes da primeira escolha. Por fim, a tríade ensina que adaptar é um sistema completo: linguagem, ritmo e repertório caminham juntos — ou a narrativa não chega. Dessa forma, Linguagem, ritmo e repertório — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteudo da
+que ritmo, que repertório esta fase pede — declarados antes da primeira escolha. Por fim, a tríade ensina que adaptar é um sistema completo: linguagem, ritmo e repertório caminham juntos — ou a narrativa não chega. Dessa forma, Linguagem, ritmo e repertório — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Linguagem, ritmo e repertório no contexto de adaptação da narrativa a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Linguagem, ritmo e repertório próprios, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. VOCABULÁRIO E COMPLEXIDADE MORAL
 
@@ -378,9 +378,9 @@ o adolescente pede o dilema sem a resposta decretada; o adulto pede as lealdades
 
 e não apenas de seleção do repertório. Para o aluno, cada narrativa escolhida passa pela dupla verificação: o vocabulário habita a fase — e a complexidade moral cabe no desenvolvimento presente? Por fim, vocabulário e moral ensinam que adaptar é respeitar por dentro: a palavra e o dilema são dosados pela fase — o respeito entra pela linguagem. Dessa forma.
 
-Vocabulário e complexidade moral — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Vocabulário e complexidade moral no contexto de adaptação da narrativa a, o aluno amplia seu repertorio
+Vocabulário e complexidade moral — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Vocabulário e complexidade moral no contexto de adaptação da narrativa a, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Vocabulário e complexidade moral, no estudo de adaptação da narrativa a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Vocabulário e complexidade moral, no estudo de adaptação da narrativa a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 3. TEMAS E FORMATOS
 
@@ -392,9 +392,9 @@ a roda de dilemas para os adolescentes; a escrita e a mediação para os adultos
 
 para o idoso fere pela infantilização, mesmo com o tema perfeito. Para o aluno, o desenho declara tema e formato como par: cada tema nomeado com o seu formato desenvolvimental — e a justificativa correspondente. Por fim, temas e formatos ensinam que a narrativa certa tem endereço completo: tema da fase, formato da fase — e o contador conhece o mapa inteiro.
 
-Dessa forma, Temas e formatos — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Temas e formatos no contexto de adaptação da narrativa a, o aluno amplia seu repertorio
+Dessa forma, Temas e formatos — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Temas e formatos no contexto de adaptação da narrativa a, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Temas e formatos, no estudo de adaptação da narrativa a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Temas e formatos, no estudo de adaptação da narrativa a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. RESPEITO AO DESENVOLVIMENTO
 
@@ -404,25 +404,25 @@ nem aquém, produzindo tédio ou ofensa. Significa, também, o respeito à traje
 
 que recebe o contador, a família que encomenda o livro — todos devem receber a declaração do desenho desenvolvimental. A adaptação não é um segredo do profissional: é parte da prestação de contas do trabalho. Para o aluno, o teste é o da zona: esta narrativa está na zona de desenvolvimento deste público — declarada com os critérios das três dimensões?
 
-Por fim, o respeito ao desenvolvimento ensina que adaptar é uma ética aplicada: a fase não é um limite a contornar — é a medida de todo o cuidado narrativo. Dessa forma, Respeito ao desenvolvimento — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, o respeito ao desenvolvimento ensina que adaptar é uma ética aplicada: a fase não é um limite a contornar — é a medida de todo o cuidado narrativo. Dessa forma, Respeito ao desenvolvimento — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Respeito ao desenvolvimento no contexto de adaptação da narrativa a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Respeito ao desenvolvimento, no estudo de adaptação da narrativa a.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Respeito ao desenvolvimento no contexto de adaptação da narrativa a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Respeito ao desenvolvimento, no estudo de adaptação da narrativa a.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Respeito ao desenvolvimento, como se faz em adaptação da narrativa a, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Respeito ao desenvolvimento, como se faz em adaptação da narrativa a, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. NARRATIVA ADAPTADA COMUNICA
 
-Narrativa adaptada comunica; narrativa desajustada afasta. Adaptar é ato de cuidado. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese do módulo etário inteiro. A comunicação da narrativa adaptada se verifica nos sinais do público: a atenção sustentada na duração certa, a emoção na dose certa, a conversa posterior na profundidade certa. O afastamento da desajustada
+Critério claro evita erros com método. Escuta atenta evita equívocos frequentes. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese do módulo etário inteiro. A comunicação da narrativa adaptada se verifica nos sinais do público: a atenção sustentada na duração certa, a emoção na dose certa, a conversa posterior na profundidade certa. O afastamento da desajustada
 
 também se verifica: o tédio, a ansiedade, a ofensa percebida, a dispersão — cada um nomeando a dimensão que falhou. O contador experiente lê esses sinais como instrumentos de ajuste contínuo. Note que a tese fecha o arco das quatro aulas etárias: da infância que recebe à velhice que lega, a mesma competência se exercita em registros distintos — conhecer a fase, adaptar a narrativa.
 
 verificar a comunicação. É essa competência transversal que define o contador formado. Para o aluno, a verificação final de cada trabalho é a da comunicação: a narrativa chegou — na linguagem, no ritmo e no repertório da fase — ou afastou, e por que dimensão? Por fim, a narrativa adaptada fecha o módulo ligando desenvolvimento a ofício: comunicar é adaptar — e adaptar.
 
-em cada fase, é a forma narrativa do cuidado. Dessa forma, Narrativa adaptada comunica — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Narrativa adaptada comunica no contexto de adaptação da narrativa a.
+em cada fase, é a forma narrativa do cuidado. Dessa forma, Narrativa adaptada comunica — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Narrativa adaptada comunica no contexto de adaptação da narrativa a.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Narrativa adaptada comunica, no estudo de adaptação da narrativa a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Narrativa adaptada comunica, no estudo de adaptação da narrativa a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
-Investir tempo em Narrativa adaptada comunica, como se faz em adaptação da narrativa a, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Narrativa adaptada comunica em adaptação da narrativa a faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Narrativa adaptada comunica, como se faz em adaptação da narrativa a, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Narrativa adaptada comunica em adaptação da narrativa a faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Construa a ficha tripla de adaptação para dois públicos fictícios de fases d
 
 As recontagens devem demonstrar a adaptação como reescrita trabalhada. Em seguida, desenhe um trabalho narrativo completo para um público idoso fictício: a ficha tripla, o tema, o formato e as verificações de respeito ao desenvolvimento. O desenho deve declarar a zona de cada escolha. Por último, redija um parágrafo sobre a adaptação como ato de cuidado, declarando os sinais pelos quais você verificará a comunicação.
 
-O parágrafo deve concluir com a pergunta de zona que você fará antes de contar qualquer história. Dessa forma, Atividade e leitura — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta de zona que você fará antes de contar qualquer história. Dessa forma, Atividade e leitura — trabalhado aqui a partir de adaptação da narrativa a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de adaptação da narrativa a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em adaptação da narrativa a, significa construir uma base solida para as proximas etapas da formacao.
+Ao aprofundar Atividade e leitura no contexto de adaptação da narrativa a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em adaptação da narrativa a, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de adaptação da narrativa a tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de adaptação da narrativa a.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de adaptação da narrativa a também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de adaptação da narrativa a.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em adaptação da narrativa a que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em adaptação da narrativa a que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`
 ];

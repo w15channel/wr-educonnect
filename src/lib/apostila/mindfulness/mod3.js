@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`MBSR: ESTRUTURA E EVIDÊNCIAS
+  `MBSR: ESTRUTURA E EVIDÊNCIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ As três ideias juntas são o padrão. Note que a definição funda a aula: a es
 
 com as práticas centrais e a evidência correspondentes nomeadas? Por fim, o MBSR ensina que o campo tem um padrão: estruturado, estudado e dirigido ao estresse — conhecer o padrão-ouro é conhecer a gramática dos programas. Dessa forma, O programa estruturado mais — trabalhado aqui a partir de mbsr: estrutura e evidências — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O programa estruturado mais no contexto de mbsr: estrutura e evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O programa estruturado mais estudado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. ESTRUTURA DE OITO SEMANAS
 
@@ -56,15 +56,15 @@ a confiança consolidada com os intervalos proporcionais —; e os desfechos de 
 
 do MBSR tem a sua fronteira própria: o programa estudado em contextos de pesquisa se transporta para os serviços com a fidelidade desenhada — a formação de instrutores como a variável que o transporte nem sempre preserva. Para o aluno, o desenho declara as evidências invocadas: os territórios nomeados, os tamanhos declarados e o monitoramento local correspondente desenhado. Por fim.
 
-as evidências ensinam que o padrão se sustenta ponderando: ensaios, sínteses e desfechos lidos com proporcionalidade — o programa-referência tem a sua borda declarada. Dessa forma, Evidências em estresse e — trabalhado aqui a partir de mbsr: estrutura e evidências — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+as evidências ensinam que o padrão se sustenta ponderando: ensaios, sínteses e desfechos lidos com proporcionalidade — o programa-referência tem a sua borda declarada. Dessa forma, Evidências em estresse e saúde deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências em estresse e no contexto de mbsr: estrutura e evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Evidências em estresse e, como se faz em mbsr: estrutura e evidências.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências em estresse e saúde, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Evidências em estresse e saúde sustenta a prática realizada de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Evidências em estresse e dentro de mbsr: estrutura e evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Evidências em estresse e saúde também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. O PADRÃO-OURO DOS PROGRAMAS
 
-Conhecer o MBSR é conhecer o padrão-ouro dos programas de atenção plena. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o padrão é a régua contra a qual os outros programas se leem. O padrão se verifica nos sinais: a estrutura de oito semanas reconhecida como a arquitetura de referência —; as práticas
+Escuta atenta evita conclusões apressadas e injustas com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o padrão é a régua contra a qual os outros programas se leem. O padrão se verifica nos sinais: a estrutura de oito semanas reconhecida como a arquitetura de referência —; as práticas
 
 centrais identificadas nos programas derivados —; e a evidência do programa invocada com os limites declarados nas comparações. Cada sinal corresponde a um gesto funcionando: a estrutura, as práticas, a evidência. Note que a tese fecha o arco com a definição inaugural: o mais estudado do campo é exatamente o padrão-ouro — o superlativo e a régua são a mesma posição vista de dois lados.
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de mbsr: estrutura e evidências, 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de mbsr: estrutura e evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de mbsr: estrutura e evidências.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em mbsr: estrutura e evidências que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`MBCT: PREVENÇÃO DE RECAÍDAS
+  `MBCT: PREVENÇÃO DE RECAÍDAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PREVENIR RECAÍDAS DEPRESSIVAS COM EVIDÊNCIAS
 
-O MBCT — terapia cognitiva baseada em mindfulness — previne recaídas depressivas com evidências consistentes. A aula apresenta a integração de mindfulness e terapia cognitiva, protocolos e aplicações. MBCT é exemplo maduro de como atenção e ciência cognitiva se encontram no cuidado. O MBCT — terapia cognitiva baseada em mindfulness — previne recaídas depressivas com evidências consistentes. Essa é a definição inaugural do texto-base, e
+O MBCT — terapia cognitiva baseada em mindfulness — previne recaídas depressivas com evidências consistentes. A aula apresenta a integração de mindfulness e terapia cognitiva, protocolos e aplicações. MBCT é exemplo maduro de como atenção e ciência cognitiva se encontram no cuidado. Com método, critério claro evita erros com método de forma consistente ao longo do tempo. Essa é a definição inaugural do texto-base, e
 
 o seu verbo — previne — posiciona o programa na prevenção, e não no tratamento agudo. A prevenção é a primeira ideia: o programa desenhado para quem saiu da crise — o alvo é a recaída que não aconteça, não o episódio já instalado. As evidências consistentes são a segunda ideia: os ensaios e as sínteses que sustentam o efeito preventivo com os tamanhos declarados.
 
@@ -103,9 +103,9 @@ E a integração é o terceiro elemento: a terapia cognitiva e o mindfulness fun
 
 do encontro maduro entre atenção e cognição. Para o aluno, a pergunta inaugural diante do programa é a da prevenção: o alvo é a recaída futura — com a evidência e a integração correspondentes nomeadas? Por fim, o MBCT ensina que prevenir é o alvo: a recaída evitada com evidências consistentes — o programa habita o espaço entre a crise e a sua volta.
 
-Dessa forma, Prevenir recaídas depressivas com — trabalhado aqui a partir de mbct: prevenção de recaídas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prevenir recaídas depressivas com no contexto de mbct: prevenção de recaídas, o aluno amplia seu
+Dessa forma, Prevenir recaídas depressivas com evidências deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Prevenir recaídas depressivas com no contexto de mbct: prevenção de recaídas, o aluno amplia seu
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Prevenir recaídas depressivas com, como se faz em mbct: prevenção de recaídas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Prevenir recaídas depressivas com evidências sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. INTEGRAÇÃO DE MINDFULNESS E TERAPIA COGNITIVA
 
@@ -115,11 +115,11 @@ a relação com a mente redesenhada —; e a fusão operacional — a sessão de
 
 juntas — o pensamento depressivo não é combatido pelo conteúdo, e sim pela relação redesenhada, exatamente a terceira onda da ACT encontrando a segunda neste protocolo. O encontro é maduro porque as duas gramáticas respeitam as suas fronteiras. Para o aluno, o desenho declara a integração do caso: os componentes nomeados, a sequência desenhada e as fronteiras correspondentes registradas. Por fim.
 
-a integração ensina que fundir é respeitar fronteiras: nomear o padrão e redesenhar a relação — o protocolo é as duas gramáticas em um só desenho. Dessa forma, Integração de mindfulness e — trabalhado aqui a partir de mbct: prevenção de recaídas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a integração ensina que fundir é respeitar fronteiras: nomear o padrão e redesenhar a relação — o protocolo é as duas gramáticas em um só desenho. Esse cuidado com Integração de mindfulness e terapia cognitiva sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Integração de mindfulness e no contexto de mbct: prevenção de recaídas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Integração de mindfulness e, como se faz em mbct: prevenção de recaídas.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Integração de mindfulness e terapia cognitiva, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Integração de mindfulness e terapia cognitiva com método ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Integração de mindfulness e dentro de mbct: prevenção de recaídas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Integração de mindfulness e terapia cognitiva também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 3. PROTOCOLOS E APLICAÇÕES
 
@@ -137,7 +137,7 @@ mbct: prevenção de recaídas, significa construir uma base sólida para as pr�
 
 4. ATENÇÃO E CIÊNCIA COGNITIVA NO CUIDADO
 
-MBCT é exemplo maduro de como atenção e ciência cognitiva se encontram no cuidado. Essa é a tese de fechamento do texto-base, e este tópico a formula na sua primeira metade: o encontro é o exemplo que a aula desenha. O encontro se verifica nos sinais: o pensamento depressivo nomeado pela cognição e desfusado pela atenção na mesma sessão —.
+Critério claro evita erros de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula na sua primeira metade: o encontro é o exemplo que a aula desenha. O encontro se verifica nos sinais: o pensamento depressivo nomeado pela cognição e desfusado pela atenção na mesma sessão —.
 
 a prática formal sustentando a leitura cognitiva dos padrões —; e o cuidado desenhado com os dois repertórios em sequência governada. Cada sinal corresponde a um componente funcionando: a nomeação, a relação, a sequência. Note que a maturidade do exemplo está nas fronteiras: a ciência cognitiva não invade a prática contemplativa, e a atenção não dissolve a análise dos padrões
 
@@ -145,9 +145,9 @@ a prática formal sustentando a leitura cognitiva dos padrões —; e o cuidado 
 
 o cuidado que soma respeitando: atenção e cognição no mesmo desenho — o exemplo é a fronteira bem guardada. Dessa forma, Atenção e ciência cognitiva — trabalhado aqui a partir de mbct: prevenção de recaídas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução
 
-do trabalho profissional. Ao aprofundar Atenção e ciência cognitiva no contexto de mbct: prevenção de recaídas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atenção e ciência cognitiva, no estudo de mbct: prevenção de recaídas, sustenta uma prática
+do trabalho profissional. Ao aprofundar Atenção e ciência cognitiva no cuidado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Atenção e ciência cognitiva, no estudo de mbct: prevenção de recaídas, sustenta uma prática
 
-mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atenção e ciência cognitiva, como se faz em mbct: prevenção de recaídas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atenção e ciência cognitiva no cuidado significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. EXEMPLO MADURO DE INTEGRAÇÃO
 
@@ -176,13 +176,13 @@ Ao aprofundar Atividade e leitura no contexto de mbct: prevenção de recaídas,
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em mbct: prevenção de recaídas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de mbct: prevenção
 
 de recaídas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em mbct: prevenção de recaídas que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ADAPTAÇÕES DE PROGRAMAS
+  `ADAPTAÇÕES DE PROGRAMAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PROGRAMAS QUE SE ADAPTAM SEM SE PERDER
 
-Programas se adaptam a populações, contextos e tempos diversos — sessões breves, formatos online, focos específicos. A aula apresenta princípios de adaptação, fidelidade aos mecanismos ativos e avaliação de adaptações. Adaptar bem preserva efeitos — e preservar efeitos é o critério de qualidade. Programas se adaptam a populações, contextos e tempos diversos — sessões breves, formatos online, focos específicos. Essa é a
+Programas se adaptam a populações, contextos e tempos diversos — sessões breves, formatos online, focos específicos. A aula apresenta princípios de adaptação, fidelidade aos mecanismos ativos e avaliação de adaptações. Adaptar bem preserva efeitos — e preservar efeitos é o critério de qualidade. A supervisão protege a prática realizada de forma consistente com registro cuidadoso ao longo do tempo. Essa é a
 
 enumeração inaugural do texto-base, e os seus três eixos — populações, contextos, tempos — formam o território da adaptação. As populações são o primeiro eixo: os grupos com as suas necessidades, linguagens e limites — o programa desenhado para quem o recebe, e não para o participante médio dos ensaios. Os contextos são o segundo eixo: os cenários de aplicação — a clínica.
 
@@ -190,9 +190,9 @@ a escola, o trabalho, a tela — cada um com as suas contingências próprias. E
 
 mecanismos ativos e a avaliação das adaptações são os três gestos desdobrados — a aula inteira é o desenho da adaptação que preserva efeitos. Para o aluno, a pergunta inaugural diante do programa é a dos eixos: população, contexto e tempo foram mapeados — com a adaptação correspondente desenhada? Por fim, as adaptações ensinam que programa tem três eixos de ajuste: quem recebe, onde acontece
 
-— adaptar é redesenhar nos três sem perder o mecanismo. Dessa forma, Programas que se adaptam — trabalhado aqui a partir de adaptações de programas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Programas que se adaptam no contexto de adaptações de programas.
+— adaptar é redesenhar nos três sem perder o mecanismo. Esse cuidado com Programas que se adaptam sem se perder sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Programas que se adaptam sem se perder com método.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Programas que se adaptam, no estudo de adaptações de programas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Programas que se adaptam sem se perder sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. PRINCÍPIOS DE ADAPTAÇÃO
 
@@ -238,17 +238,17 @@ de programas também protege o aluno de generalizações apressadas, pois cada o
 
 5. PRESERVAR EFEITOS É O CRITÉRIO
 
-Adaptar bem preserva efeitos — e preservar efeitos é o critério de qualidade. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a preservação é o critério que julga toda adaptação. O critério se verifica nos sinais: os mecanismos ativos intactos sob a forma ajustada —; os desfechos medidos no novo contexto com a régua
+Limites claros protegem o atendimento realizado de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a preservação é o critério que julga toda adaptação. O critério se verifica nos sinais: os mecanismos ativos intactos sob a forma ajustada —; os desfechos medidos no novo contexto com a régua
 
 original —; e as declarações de mudança auditáveis por qualquer leitor. Cada sinal corresponde a um gesto funcionando: equivaler, medir, declarar. Note que a tese fecha o arco com a enumeração inaugural: populações, contextos e tempos diversos são exatamente os territórios onde a preservação se prova — adaptar bem é produzir o efeito no lugar novo com o mecanismo antigo. A aula seguinte desenha os
 
 instrumentos que executam as adaptações no encontro: as práticas guiadas. Para o aluno, a verificação final é a do critério: a adaptação deste caso preserva os efeitos — com os mecanismos e as medições declarados? Por fim, preservar efeitos fecha a aula ligando ajuste a qualidade: o critério é o efeito preservado — adaptar bem é a forma nova com o motor intacto. Dessa forma.
 
-Preservar efeitos é o — trabalhado aqui a partir de adaptações de programas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Preservar efeitos é o no contexto de adaptações de programas, o aluno amplia seu repertório de leitura da realidade clínica e
+Esse cuidado com Preservar efeitos é o critério sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Preservar efeitos é o no contexto de adaptações de programas, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Preservar efeitos é o, como se faz em adaptações de programas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Preservar efeitos é o dentro de adaptações de
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Preservar efeitos é o critério significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse aprofundamento em Preservar efeitos é o dentro de adaptações de
 
-programas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Preservar efeitos é o, no estudo de adaptações de programas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+programas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Preservar efeitos é o critério significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ Ao aprofundar Atividade e leitura no contexto de adaptações de programas, o al
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em adaptações de programas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de adaptações de programas
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em adaptações de programas que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PRÁTICAS GUIADAS
+  `PRÁTICAS GUIADAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. INSTRUMENTOS DE ENSINO DA ATENÇÃO
 
-Práticas guiadas — respiração, escaneamento corporal, abertura atencional — são os instrumentos de ensino. A aula apresenta um repertório de práticas, critérios de escolha e condução para diferentes níveis. Práticas bem guiadas ensinam com precisão — e precisão de ensino acelera aprendizados. Práticas guiadas — respiração, escaneamento corporal, abertura atencional — são os instrumentos de ensino. Essa é a enumeração inaugural do texto-base.
+Práticas guiadas — respiração, escaneamento corporal, abertura atencional — são os instrumentos de ensino. A aula apresenta um repertório de práticas, critérios de escolha e condução para diferentes níveis. Práticas bem guiadas ensinam com precisão — e precisão de ensino acelera aprendizados. Estudo contínuo qualifica a prática profissional com método com critério ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e as suas três práticas formam o repertório instrumental do instrutor. A respiração é o primeiro instrumento: a atenção depositada no ar e no corpo — o objeto inaugural do foco, o gesto de retorno exercitado a cada dispersão. O escaneamento corporal é o segundo instrumento: a atenção percorrendo o corpo parte a parte — o perceber aberto às sensações
 
@@ -277,9 +277,9 @@ sem a eleição de um objeto único. E a abertura atencional é o terceiro instr
 
 diferentes níveis são os três gestos desdobrados — a aula inteira é o desenho do ensino guiado com precisão. Para o aluno, a pergunta inaugural diante da sessão é a do instrumento: qual das três práticas esta sessão ministra — com a condução correspondente desenhada? Por fim, as práticas guiadas ensinam que ensinar é instrumentalizar a atenção: respirar, escanear e abrir
 
-— o repertório do instrutor são os três instrumentos. Dessa forma, Instrumentos de ensino da — trabalhado aqui a partir de práticas guiadas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Instrumentos de ensino da no contexto de práticas guiadas.
+— o repertório do instrutor são os três instrumentos. Dessa forma, Instrumentos de ensino da atenção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Instrumentos de ensino da atenção de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Instrumentos de ensino da, no estudo de práticas guiadas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Instrumentos de ensino da atenção sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. UM REPERTÓRIO DE PRÁTICAS
 
@@ -325,17 +325,17 @@ Investir tempo em Condução para diferentes níveis, como se faz em práticas g
 
 5. PRECISÃO DE ENSINO ACELERA APRENDIZADOS
 
-Práticas bem guiadas ensinam com precisão — e precisão de ensino acelera aprendizados. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o produto da condução criteriosa. A aceleração se verifica nos sinais: a prática escolhida pelo diagnóstico da necessidade —; a condução ajustada ao nível com a instrução no ponto certo —.
+Escuta atenta evita equívocos frequentes com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o produto da condução criteriosa. A aceleração se verifica nos sinais: a prática escolhida pelo diagnóstico da necessidade —; a condução ajustada ao nível com a instrução no ponto certo —.
 
 e o aprendizado conferido nos marcos, com a próxima prática desenhada sobre a fluência. Cada sinal corresponde a um gesto funcionando: o repertório, o critério, a condução. Note que a tese fecha o arco com a enumeração inaugural: os três instrumentos ensinados com precisão são exatamente o repertório que acelera — a respiração, o escaneamento e a abertura bem guiados são a pedagogia inteira.
 
 A aula seguinte desenha a verificação dessa pedagogia: a avaliação do progresso. Para o aluno, a verificação final é a da precisão: as práticas deste programa são escolhidas e guiadas com os critérios declarados — acelerando os aprendizados dos praticantes? Por fim, a precisão fecha a aula ligando condução a aprendizado: guiar bem é ensinar com precisão — o atalho do ensino é o
 
-diagnóstico antes do exercício. Dessa forma, Precisão de ensino acelera — trabalhado aqui a partir de práticas guiadas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Precisão de ensino acelera no contexto de práticas guiadas, o aluno amplia seu repertório de leitura da
+diagnóstico antes do exercício. Dessa forma, Precisão de ensino acelera aprendizados deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Precisão de ensino acelera no contexto de práticas guiadas, o aluno amplia seu repertório de leitura da
 
-realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Precisão de ensino acelera, como se faz em práticas guiadas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Precisão de ensino acelera dentro de
+realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Precisão de ensino acelera aprendizados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente. Esse aprofundamento em Precisão de ensino acelera dentro de
 
-práticas guiadas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Precisão de ensino acelera, no estudo de práticas guiadas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+práticas guiadas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Precisão de ensino acelera aprendizados sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ passa a reconhecer com mais clareza padrões, riscos e oportunidades de interven
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em práticas guiadas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto
 
 de atenção a Atividade e leitura em práticas guiadas que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário. Tratar Atividade e leitura em práticas guiadas com esse nível de cuidado fortalece a identidade profissional em construção e demonstra respeito pelas pessoas atendidas, que esperam um trabalho sério, presente e bem orientado.`,
-`AVALIAÇÃO DE PROGRESSO
+  `AVALIAÇÃO DE PROGRESSO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PROGRESSOS QUE SE AVALIAM
 
-Progressos em mindfulness se avaliam: atenção percebida, estresse relatado, bem-estar, consistência de prática. A aula apresenta instrumentos de avaliação, registros de prática e critérios de continuidade. Avaliar progresso sustenta motivação — e motivação sustenta prática. Progressos percebidos consolidam hábitos de prática. Progressos em mindfulness se avaliam: atenção percebida, estresse relatado, bem-estar, consistência de prática. Essa é a enumeração inaugural do texto-base.
+Progressos em mindfulness se avaliam: atenção percebida, estresse relatado, bem-estar, consistência de prática. A aula apresenta instrumentos de avaliação, registros de prática e critérios de continuidade. Avaliar progresso sustenta motivação — e motivação sustenta prática. Progressos percebidos consolidam hábitos de prática. Critério claro orienta intervenções seguras com método com critério ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus quatro territórios formam o inventário da avaliação do progresso. A atenção percebida é o primeiro território: a capacidade atencional relatada e observada — o foco e a sustentação medidos nas escalas e nos desempenhos. O estresse relatado é o segundo território: a ativação percebida e os seus sintomas — a régua do módulo do estresse aplicada ao progresso.
 
@@ -412,17 +412,17 @@ prática mais consistente, porque organiza a observação, orienta a escuta e fa
 
 5. MOTIVAÇÃO SUSTENTADA PELA EVIDÊNCIA VISTA
 
-Avaliar progresso sustenta motivação — e motivação sustenta prática. Progressos percebidos consolidam hábitos de prática. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de programas inteiro. A sustentação se verifica nos sinais: os gráficos do praticante mostrando a trajetória nos quatro territórios —; os marcos lidos em conjunto.
+Estudo contínuo qualifica a prática profissional de forma consistente. Supervisão protege a prática clínica realizada. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de programas inteiro. A sustentação se verifica nos sinais: os gráficos do praticante mostrando a trajetória nos quatro territórios —; os marcos lidos em conjunto.
 
 com os progressos nomeados na sua biografia —; e a constância alimentada pela evidência pessoal do avanço. Cada sinal corresponde a um território funcionando: a capacidade percebida, o custo aliviado, o bem-estar vivido, a prática consistente. Note que a tese fecha o arco com a enumeração inaugural: os quatro territórios avaliados produzem exatamente a motivação que o fecho promete — o progresso percebido é o
 
 reforço que consolida o hábito. O módulo seguinte desce do programa à emoção: a abrangência, a autocompaixão e as práticas para os momentos difíceis. Para o aluno, a verificação final é a da sustentação: o progresso deste praticante está avaliado e partilhado — motivando a prática que o produz? Por fim, a motivação sustentada fecha a aula ligando avaliação a constância: avaliar progresso sustenta a
 
-prática — a evidência vista é o combustível do hábito. Dessa forma, Motivação sustentada pela evidência — trabalhado aqui a partir de avaliação de progresso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Motivação sustentada pela evidência no contexto de avaliação de progresso.
+prática — a evidência vista é o combustível do hábito. Investir tempo em Motivação sustentada pela evidência vista significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Motivação sustentada pela evidência vista ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Motivação sustentada pela evidência dentro de avaliação de progresso também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Motivação sustentada pela evidência vista também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
-Esse cuidado com Motivação sustentada pela evidência, no estudo de avaliação de progresso, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Motivação sustentada pela evidência em avaliação de progresso faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Investir tempo em Motivação sustentada pela evidência vista significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse cuidado constante com Motivação sustentada pela evidência em avaliação de progresso faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ e leitura no contexto de avaliação de progresso, o aluno amplia seu repertóri
 
 favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em avaliação de progresso, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de avaliação de progresso
 
-também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em avaliação de progresso que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em avaliação de progresso que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

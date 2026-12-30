@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`LINHA HISTÓRICA E EVIDÊNCIAS DA TERAPIA COMPORTAMENTAL DIALÉTICA
+  `LINHA HISTÓRICA E EVIDÊNCIAS DA TERAPIA COMPORTAMENTAL DIALÉTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -10,7 +10,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 A DBT, desenvolvida por Marsha Linehan nos anos 1980, integrou técnicas comportamentais a princípios dialéticos e de aceitação — originalmente para desregulação emocional grave. A aula percorre a linha histórica do método e apresenta as evidências de eficácia em comportamentos autolesivos, transtorno de personalidade borderline, depressão e uso de substâncias. Compreender a origem científica da DBT é a fundação da prática.
 
-A DBT, desenvolvida por Marsha Linehan nos anos 1980, integrou técnicas comportamentais a princípios dialéticos e de aceitação — originalmente para desregulação emocional grave. Essa é a apresentação do texto-base desta aula, e sua estrutura define o método: uma terapia comportamental que incorporou a aceitação como princípio organizador. A origem clínica é decisiva para compreender a DBT: Linehan trabalhava com pacientes que
+A escuta atenta, aliada a método, permite distinguir com clareza o que é urgência do que é apenas ruído com método de forma consistente. Essa é a apresentação do texto-base desta aula, e sua estrutura define o método: uma terapia comportamental que incorporou a aceitação como princípio organizador. A origem clínica é decisiva para compreender a DBT: Linehan trabalhava com pacientes que
 
 os tratamentos disponíveis não alcançavam — mulheres com comportamentos autolesivos graves, internamente desreguladas, que abandonavam ou sabotavam as terapias propostas. A terapia cognitivo-comportamental clássica, com a sua ênfase na mudança dos pensamentos, fracassava com esses pacientes — não por deficiência técnica, mas porque o tom invalidante da mudança pura colidia com a experiência dessas pessoas. Daí nasce a síntese: mudar, sim —
 
@@ -18,7 +18,7 @@ mas dentro de uma postura de aceitação radical da pessoa como ela é. Note que
 
 origem: que problema clínico esta terapia nasceu para resolver — e que síntese ela propõe para resolvê-lo? Por fim, a origem ensina que a DBT é uma terapia de síntese: comportamental na técnica, dialética na postura — compreender a origem científica é a fundação da prática. Dessa forma, Uma terapia que nasceu — trabalhado aqui a partir de linha histórica e evidências — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Uma terapia que nasceu no contexto de linha histórica e evidências, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Uma terapia que nasceu da clínica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. A LINHA HISTÓRICA DO MÉTODO
 
@@ -30,9 +30,9 @@ os contextos de saúde em geral — cada adaptação com o seu protocolo examina
 
 para manejar as três sem confundir os seus estatutos. Para o aluno, a consciência histórica é um antídoto contra o ineditismo ingênuo: quase todo gesto dialético contemporâneo tem precedentes examinados — e conhecê-los economiza erros já cometidos. Por fim, a linha histórica ensina que a DBT é uma herança trabalhada: protocolo, validação e adaptação — a prática séria conhece a sua genealogia.
 
-Dessa forma, A linha histórica do — trabalhado aqui a partir de linha histórica e evidências — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A linha histórica do no contexto de linha histórica e evidências, o aluno amplia seu
+Dessa forma, A linha histórica do método deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar A linha histórica do no contexto de linha histórica e evidências, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em A linha histórica do dentro de linha histórica e evidências tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em A linha histórica do método também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 3. EVIDÊNCIAS DE EFICÁCIA
 
@@ -42,11 +42,11 @@ a DBT permanece entre as terapias com o maior corpo de evidências para a reduç
 
 as populações estudadas nem sempre correspondem às do consultório, e a magnitude dos efeitos é, em geral, moderada a substantiva — o que, em quadros graves historicamente refratários, é um perfil relevante e honesto. Para o aluno, a comunicação das evidências segue a regra do campo: efeitos nomeados com os seus estratos, fronteiras declaradas, e nenhuma promessa além do tamanho do conjunto.
 
-Por fim, as evidências ensinam que a DBT contemporânea é uma prática examinável: autolesão, borderline, depressão e substâncias têm dados — e os dados têm limites que o profissional declara. Dessa forma, Evidências de eficácia — trabalhado aqui a partir de linha histórica e evidências — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, as evidências ensinam que a DBT contemporânea é uma prática examinável: autolesão, borderline, depressão e substâncias têm dados — e os dados têm limites que o profissional declara. Dessa forma, Evidências de eficácia — trabalhado aqui a partir de linha histórica e evidências — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Evidências de eficácia no contexto de linha histórica e evidências, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Evidências de eficácia, no estudo de linha histórica e evidências.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências de eficácia no contexto de linha histórica e evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências de eficácia, no estudo de linha histórica e evidências.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências de eficácia, como se faz em linha histórica e evidências, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências de eficácia, como se faz em linha histórica e evidências, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. PRINCÍPIOS DIALÉTICOS E DE ACEITAÇÃO
 
@@ -56,11 +56,11 @@ A integração de técnicas comportamentais a princípios dialéticos e de aceit
 
 Note que os três princípios formam um sistema: a dialética estrutura o pensamento do terapeuta; a aceitação estrutura a sua postura; a validação estrutura a sua palavra. O método inteiro decorre dessa tríade. Para o aluno, o exercício central é o da postura: diante da próxima sessão difícil, sustentei os dois polos — aceitando a pessoa e trabalhando a mudança — ou deslizei
 
-para um deles? Por fim, os princípios dialéticos ensinam que aceitar e mudar são um único gesto: a síntese é a técnica — e a técnica é a postura. Dessa forma, Princípios dialéticos e de — trabalhado aqui a partir de linha histórica e evidências — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+para um deles? Por fim, os princípios dialéticos ensinam que aceitar e mudar são um único gesto: a síntese é a técnica — e a técnica é a postura. Dessa forma, Princípios dialéticos e de aceitação deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Princípios dialéticos e de no contexto de linha histórica e evidências, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Princípios dialéticos e de dentro de linha histórica e evidências tambem
+o planejamento e a condução do trabalho profissional. Ao aprofundar Princípios dialéticos e de aceitação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Princípios dialéticos e de dentro de linha histórica e evidências também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Princípios dialéticos e de, no estudo de linha histórica e evidências, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Princípios dialéticos e de aceitação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. A FUNDAÇÃO DA PRÁTICA
 
@@ -70,11 +70,11 @@ economiza erros já cometidos; e o corpo de evidências que sustenta a comunica�
 
 aceitação e o que é mudança — e sabe declarar qual polo o seu gesto ocupa. A confusão dos polos é a raiz da maioria dos equívocos com o método. Para o aluno, a verificação final é a da declaração: diante do próximo paciente grave, sei dizer que síntese esta terapia propõe e onde exatamente o meu gesto se situa nela?
 
-Por fim, a fundação fecha a aula ligando origem a ofício: a DBT séria nasce de clínica difícil, protocolo examinado e evidência declarada — o alicerce deste curso inteiro. Dessa forma, A fundação da prática — trabalhado aqui a partir de linha histórica e evidências — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a fundação fecha a aula ligando origem a ofício: a DBT séria nasce de clínica difícil, protocolo examinado e evidência declarada — o alicerce deste curso inteiro. Dessa forma, A fundação da prática — trabalhado aqui a partir de linha histórica e evidências — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar A fundação da prática no contexto de linha histórica e evidências, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com A fundação da prática, no estudo de linha histórica e evidências.
+o planejamento e a condução do trabalho profissional. Ao aprofundar A fundação da prática no contexto de linha histórica e evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A fundação da prática, no estudo de linha histórica e evidências.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A fundação da prática, como se faz em linha histórica e evidências, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A fundação da prática, como se faz em linha histórica e evidências, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Mapeie a origem clínica da DBT nos seus três elementos: o fracasso das terapia
 
 tome um desfecho qualquer do corpo de evidências — autolesão, borderline, depressão ou substâncias — e produza sua comunicação proporcional: o efeito, o estrato e a fronteira declarada. A comunicação deve caber numa conversa com um paciente ou uma equipe. Por último, redija um parágrafo sobre os princípios dialéticos como postura clínica, declarando o gesto em que você mais desliza para um dos polos.
 
-O parágrafo deve concluir com a pergunta de síntese que você fará diante da próxima sessão difícil. Dessa forma, Atividade e leitura — trabalhado aqui a partir de linha histórica e evidências — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta de síntese que você fará diante da próxima sessão difícil. Dessa forma, Atividade e leitura — trabalhado aqui a partir de linha histórica e evidências — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de linha histórica e evidências, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de linha histórica e evidências, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de linha histórica e evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de linha histórica e evidências, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em linha histórica e evidências, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em linha histórica e evidências, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
-linha histórica e evidências tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. A compreensao de Atividade e leitura em linha histórica e evidências nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`O MODELO BIOSSOCIAL: VULNERABILIDADE EMOCIONAL E AMBIENTE INVALIDANTE
+linha histórica e evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. A compreensão de Atividade e leitura em linha histórica e evidências não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `O MODELO BIOSSOCIAL: VULNERABILIDADE EMOCIONAL E AMBIENTE INVALIDANTE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ modelo é profundamente anti-culpa: nem o paciente é o defeito — a vulnerabil
 
 que ambiente a recebeu — e que transação os dois produziram? Por fim, os dois lados ensinam que a desregulação é uma transação: biologia e ambiente se encontram no desenvolvimento — e o modelo reduz culpas de todos os lados. Dessa forma, Dois lados de uma — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado com Dois lados de uma, no estudo de o modelo biossocial: vulnerabilidade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Dois lados de uma equação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. VULNERABILIDADE EMOCIONAL INATA
 
@@ -115,11 +115,11 @@ retorno — o tempo prolongado para voltar à linha de base depois da ativação
 
 É o ambiente que decide o desfecho da transação — o segundo lado da equação. Para o aluno, a avaliação da vulnerabilidade pergunta pelas três marcas: que sensibilidade, que intensidade, que tempo de retorno este sistema emocional apresenta — declarados sem julgamento moral. Por fim, a vulnerabilidade ensina que a intensidade emocional tem base constitucional: perceber mais não é defeito — é
 
-o temperamento com que a transação começa. Dessa forma, Vulnerabilidade emocional inata — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Vulnerabilidade emocional inata no contexto de o modelo biossocial: vulnerabilidade.
+o temperamento com que a transação começa. Dessa forma, Vulnerabilidade emocional inata — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Vulnerabilidade emocional inata no contexto de o modelo biossocial: vulnerabilidade.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Vulnerabilidade emocional inata, no estudo de o modelo biossocial: vulnerabilidade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Vulnerabilidade emocional inata, no estudo de o modelo biossocial: vulnerabilidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
-Investir tempo em Vulnerabilidade emocional inata, como se faz em o modelo biossocial: vulnerabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Vulnerabilidade emocional inata em o modelo biossocial: vulnerabilidade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Vulnerabilidade emocional inata, como se faz em o modelo biossocial: vulnerabilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Vulnerabilidade emocional inata em o modelo biossocial: vulnerabilidade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. O AMBIENTE INVALIDANTE
 
@@ -129,11 +129,11 @@ O ambiente invalidante é o segundo lado da equação, e este tópico o desenha 
 
 mal-intencionado: cuidadores que invalidam são, frequentemente, pessoas que também nunca aprenderam a regular — a transmissão transgeracional da ausência de habilidade. O modelo biossocial, bem compreendido, produz compaixão pelos dois lados da equação. Para o aluno, a anamnese do ambiente pergunta pelas três formas: o que era feito com as emoções desta criança — punidas, minimizadas ou ignoradas — e por quem, em que contextos?
 
-Por fim, o ambiente invalidante ensina que regular se aprende: a ausência do ensino produz a desregulação — e o ensino pode vir, mais tarde, pela terapia. Dessa forma, O ambiente invalidante — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, o ambiente invalidante ensina que regular se aprende: a ausência do ensino produz a desregulação — e o ensino pode vir, mais tarde, pela terapia. Dessa forma, O ambiente invalidante — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar O ambiente invalidante no contexto de o modelo biossocial: vulnerabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O ambiente invalidante, no estudo de o modelo biossocial: vulnerabilidade.
+o planejamento e a condução do trabalho profissional. Ao aprofundar O ambiente invalidante no contexto de o modelo biossocial: vulnerabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O ambiente invalidante, no estudo de o modelo biossocial: vulnerabilidade.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O ambiente invalidante, como se faz em o modelo biossocial: vulnerabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O ambiente invalidante, como se faz em o modelo biossocial: vulnerabilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. INTERAÇÕES AO LONGO DO DESENVOLVIMENTO
 
@@ -143,11 +143,11 @@ cada ativação é vivida como catástrofe ou como nada — o tudo-ou-nada emoci
 
 pode ser alterada — o ambiente pode aprender a validar, a criança pode aprender a regular — e a terapia é a intervenção tardia sobre uma transação antiga. Conhecer o desenvolvimento é conhecer onde intervir. Para o aluno, a formulação do caso posiciona a transação no tempo: em que capítulo esta desregulação se instalou — e que intervenção o capítulo presente pede?
 
-Por fim, as interações ensinam que o desenvolvimento é a transação narrada: vulnerabilidade e ambiente se escrevem mutuamente — e a história pode ser reencaminhada. Dessa forma, Interações ao longo do — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, as interações ensinam que o desenvolvimento é a transação narrada: vulnerabilidade e ambiente se escrevem mutuamente — e a história pode ser reencaminhada. Dessa forma, Interações ao longo do desenvolvimento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Interações ao longo do no contexto de o modelo biossocial: vulnerabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Interações ao longo do, no estudo de o modelo biossocial: vulnerabilidade.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Interações ao longo do desenvolvimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Interações ao longo do desenvolvimento com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Interações ao longo do, como se faz em o modelo biossocial: vulnerabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Interações ao longo do desenvolvimento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. TREINAR HABILIDADES, MUDAR AMBIENTES
 
@@ -157,11 +157,11 @@ A mudança de ambientes ataca o lado social da equação: a família e os contex
 
 é o problema — é a pessoa a quem faltou o ensino —; o ambiente não é o vilão — é o contexto que também precisa aprender. Modelo compreendido orienta intervenções precisas — exatamente a promessa do texto-base. Para o aluno, o plano de tratamento declara as duas mãos: que habilidades serão treinadas, e que ambientes serão trabalhados — com as verificações correspondentes. Por fim.
 
-as implicações fecham a aula ligando modelo a tratamento: treinar e mudar ambientes são as duas respostas da equação — e a precisão nasce da equação bem compreendida. Dessa forma, Treinar habilidades, mudar ambientes — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+as implicações fecham a aula ligando modelo a tratamento: treinar e mudar ambientes são as duas respostas da equação — e a precisão nasce da equação bem compreendida. Dessa forma, Treinar habilidades, mudar ambientes — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Treinar habilidades, mudar ambientes no contexto de o modelo biossocial: vulnerabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Treinar habilidades, mudar ambientes, como se faz em o modelo biossocial: vulnerabilidade.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Treinar habilidades, mudar ambientes no contexto de o modelo biossocial: vulnerabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Treinar habilidades, mudar ambientes, como se faz em o modelo biossocial: vulnerabilidade.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Treinar habilidades, mudar ambientes dentro de o modelo biossocial: vulnerabilidade tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Treinar habilidades, mudar ambientes dentro de o modelo biossocial: vulnerabilidade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,14 +169,14 @@ Mapeie a equação biossocial de um caso fictício: as três marcas da vulnerabi
 
 em que a ausência de ensino se instalou. Em seguida, desenhe o plano de tratamento de um caso fictício nas duas mãos: as habilidades a treinar e os ambientes a trabalhar, com as verificações de cada uma. O plano deve poder ser examinado pela supervisão. Por último, redija um parágrafo sobre a redução de culpas pelo modelo, declarando como você formulará o
 
-caso diante do paciente e da família. O parágrafo deve concluir com a pergunta de equação aplicada ao seu próximo caso grave. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+caso diante do paciente e da família. O parágrafo deve concluir com a pergunta de equação aplicada ao seu próximo caso grave. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o modelo biossocial: vulnerabilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de o modelo biossocial: vulnerabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de o modelo biossocial: vulnerabilidade tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer
+Ao aprofundar Atividade e leitura no contexto de o modelo biossocial: vulnerabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de o modelo biossocial: vulnerabilidade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer
 
-de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de o modelo biossocial: vulnerabilidade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o modelo biossocial: vulnerabilidade.
+de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de o modelo biossocial: vulnerabilidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o modelo biossocial: vulnerabilidade.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em o modelo biossocial: vulnerabilidade que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`DESREGULAÇÃO EMOCIONAL: CONCEITOS CENTRAIS
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em o modelo biossocial: vulnerabilidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `DESREGULAÇÃO EMOCIONAL: CONCEITOS CENTRAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -192,7 +192,7 @@ compõem no sofrimento: a emoção intensa, instável e duradoura ocupa a vida i
 
 que labilidade, que tempo de retorno — declarados antes de qualquer plano. Por fim, o alvo central ensina que a desregulação tem retrato: intensidade, labilidade e lentidão — compreender o sofrimento é o primeiro gesto do tratamento preciso. Dessa forma, O alvo central da — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O alvo central da no contexto de desregulação emocional: conceitos centrais, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O alvo central da DBT, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. DIFERENCIAR DESREGULAÇÃO DE TEMPERAMENTO
 
@@ -202,11 +202,11 @@ ao longo do desenvolvimento — a ausência das habilidades de manejo que o ambi
 
 as habilidades ausentes —, não o temperamento — a constituição da pessoa, que se respeita e se maneja. A terapia que promete mudar o temperamento promete o impossível; a que ensina o manejo entrega o possível. Para o aluno, a formulação distingue sempre os dois planos: o que é constituição, a manejar — e o que é déficit de habilidade, a ensinar.
 
-Por fim, a diferenciação ensina que desregulação não é destino temperamental: é a história do manejo ausente — e histórias de habilidade podem ser ensinadas. Dessa forma, Diferenciar desregulação de temperamento — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a diferenciação ensina que desregulação não é destino temperamental: é a história do manejo ausente — e histórias de habilidade podem ser ensinadas. Dessa forma, Diferenciar desregulação de temperamento — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Diferenciar desregulação de temperamento no contexto de desregulação emocional: conceitos centrais, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Diferenciar desregulação de temperamento, no estudo de desregulação emocional: conceitos centrais.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Diferenciar desregulação de temperamento no contexto de desregulação emocional: conceitos centrais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Diferenciar desregulação de temperamento, no estudo de desregulação emocional: conceitos centrais.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Diferenciar desregulação de temperamento, como se faz em desregulação emocional: conceitos centrais, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Diferenciar desregulação de temperamento, como se faz em desregulação emocional: conceitos centrais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. REAÇÕES NORMAIS E SEUS LIMITES
 
@@ -216,11 +216,11 @@ e a preservação do funcionamento — a vida continua, com a emoção como pass
 
 diferem, e a terapia trabalha com o sistema presente. A distinção protege o paciente do julgamento e o terapeuta do equívoco diagnóstico. Para o aluno, a avaliação pergunta pelas três marcas: proporcionalidade, recuperabilidade e funcionamento — o mapa que separa o humano comum do quadro que pede a DBT. Por fim, as reações normais ensinam que a fronteira é funcional:
 
-a emoção que governa a vida inteira pede tratamento — a que passa pela vida é a vida. Dessa forma, Reações normais e seus — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do
+a emoção que governa a vida inteira pede tratamento — a que passa pela vida é a vida. Dessa forma, Reações normais e seus — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do
 
-trabalho profissional. Ao aprofundar Reações normais e seus no contexto de desregulação emocional: conceitos centrais, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Reações normais e seus, no estudo de desregulação emocional: conceitos centrais, sustenta uma pratica mais
+trabalho profissional. Ao aprofundar Reações normais e seus limites, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Reações normais e seus, no estudo de desregulação emocional: conceitos centrais, sustenta uma prática mais
 
-consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Reações normais e seus, como se faz em desregulação emocional: conceitos centrais, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Reações normais e seus limites sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. DESDOBRAMENTOS COMPORTAMENTAIS
 
@@ -230,40 +230,40 @@ o desdobramento defensivo: o que dispara a emoção é fugido — a situação, 
 
 Note que cada desdobramento é, funcionalmente, uma tentativa de regulação: o comportamento destrutivo é a habilidade ausente tentando existir. A DBT lê os comportamentos pela sua função — e é essa leitura que orienta o ensino das habilidades correspondentes. Para o aluno, a análise funcional de cada comportamento pergunta: que regulação este gesto tenta produzir — e que habilidade ensinável o substituiria?
 
-Por fim, os desdobramentos ensinam que o comportamento destrutivo é comunicação: a urgência, a fuga e o corpo são as tentativas — e o tratamento ensina as substituições. Dessa forma, Desdobramentos comportamentais — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para
+Por fim, os desdobramentos ensinam que o comportamento destrutivo é comunicação: a urgência, a fuga e o corpo são as tentativas — e o tratamento ensina as substituições. Dessa forma, Desdobramentos comportamentais — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Desdobramentos comportamentais no contexto de desregulação emocional: conceitos centrais, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Desdobramentos comportamentais, como se faz em desregulação emocional: conceitos centrais.
+a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desdobramentos comportamentais no contexto de desregulação emocional: conceitos centrais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Desdobramentos comportamentais, como se faz em desregulação emocional: conceitos centrais.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Desdobramentos comportamentais dentro de desregulação emocional: conceitos centrais tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Desdobramentos comportamentais dentro de desregulação emocional: conceitos centrais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 5. TRATAR COM PRECISÃO
 
-Compreender desregulação é compreender o sofrimento que a DBT trata — e tratar com precisão. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: os conceitos são o mapa — a precisão é o território percorrido com ele. A precisão se exerce na formulação: o alvo nomeado pelos três componentes — intensidade.
+Limites claros preservam a relação de trabalho e a autonomia com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: os conceitos são o mapa — a precisão é o território percorrido com ele. A precisão se exerce na formulação: o alvo nomeado pelos três componentes — intensidade.
 
 labilidade, lentidão — com os desdobramentos funcionais correspondentes. Exerce-se no plano: as habilidades ensinadas na correspondência dos déficits — cada módulo da DBT endereça um componente do retrato. E exerce-se na verificação: os marcos medindo o retorno à base, a oscilação, a intensidade — os dados que dizem se o mapa corresponde ao território. Note que a tese fecha o
 
 arco com o modelo biossocial: a equação explica a instalação — os conceitos nomeiam o quadro — e o tratamento preciso é a consequência dos dois. Conceito bem compreendido, intervenção bem desenhada. Para o aluno, a verificação final é a da correspondência: o meu plano endereça os três componentes e os desdobramentos deste caso — ou trata uma desregulação genérica?
 
-Por fim, tratar com precisão fecha a aula ligando conceito a intervenção: compreender o sofrimento é o primeiro gesto — e a precisão é a sua continuação. Dessa forma, Tratar com precisão — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, tratar com precisão fecha a aula ligando conceito a intervenção: compreender o sofrimento é o primeiro gesto — e a precisão é a sua continuação. Dessa forma, Tratar com precisão — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Tratar com precisão no contexto de desregulação emocional: conceitos centrais, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Tratar com precisão dentro de desregulação emocional: conceitos centrais tambem protege
+o planejamento e a condução do trabalho profissional. Ao aprofundar Tratar com precisão no contexto de desregulação emocional: conceitos centrais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Tratar com precisão dentro de desregulação emocional: conceitos centrais também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Tratar com precisão, no estudo de desregulação emocional: conceitos centrais, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Tratar com precisão, no estudo de desregulação emocional: conceitos centrais, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. ATIVIDADE E LEITURA
 
 Descreva o retrato da desregulação de um caso fictício nos três componentes: intensidade, labilidade e lentidão no retorno, com as evidências de cada um. O retrato deve terminar indicando o componente mais grave. Diferencie depois, num mesmo personagem fictício, o temperamento da desregulação: o que é constituição e o que é déficit de habilidade. A diferenciação deve orientar o plano
 
-de ensino correspondente. Em seguida, analise funcionalmente um comportamento destrutivo fictício: a regulação que ele tenta produzir e a habilidade ensinável que o substituiria. A análise deve terminar como desenho de ensino. Por último, redija um parágrafo sobre as três marcas da reação normal e a fronteira com a desregulação, declarando como você as avaliará. O parágrafo deve concluir com
+de ensino correspondente. Em seguida, análise funcionalmente um comportamento destrutivo fictício: a regulação que ele tenta produzir e a habilidade ensinável que o substituiria. A análise deve terminar como desenho de ensino. Por último, redija um parágrafo sobre as três marcas da reação normal e a fronteira com a desregulação, declarando como você as avaliará. O parágrafo deve concluir com
 
-a pergunta de retrato aplicada ao seu próximo caso grave. Dessa forma, Atividade e leitura — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto
+a pergunta de retrato aplicada ao seu próximo caso grave. Dessa forma, Atividade e leitura — trabalhado aqui a partir de desregulação emocional: conceitos centrais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto
 
-de desregulação emocional: conceitos centrais, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de desregulação emocional: conceitos centrais tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros.
+de desregulação emocional: conceitos centrais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de desregulação emocional: conceitos centrais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros.
 
-de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de desregulação emocional: conceitos centrais, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em desregulação emocional: conceitos centrais.
+de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de desregulação emocional: conceitos centrais, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em desregulação emocional: conceitos centrais.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em desregulação emocional: conceitos centrais que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`HIERARQUIA DE ALVOS TERAPÊUTICOS
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em desregulação emocional: conceitos centrais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `HIERARQUIA DE ALVOS TERAPÊUTICOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ e não uma burocracia sequencial: dentro de cada sessão, o terapeuta segue a or
 
 sessão é a hierárquica: onde, na ordem dos alvos, este momento se situa — e o que vem antes dele? Por fim, a hierarquia ensina que tratar é ordenar: risco, tratamento e qualidade de vida — a segurança é a base de qualquer trabalho com populações graves. Dessa forma, Alvos em ordem — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa
 
-de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Alvos em ordem no contexto de hierarquia de alvos terapêuticos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Alvos em ordem no contexto de hierarquia de alvos terapêuticos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. RISCO DE VIDA PRIMEIRO
 
@@ -289,11 +289,11 @@ a pergunta direta em cada sessão, a formulação compartilhada do risco, o plan
 
 não apaga os outros alvos: ela os ordena. A sessão que começa pelo risco e termina pelo problema de qualidade de vida cumpriu a hierarquia — as duas conversas acontecem, na ordem devida. Para o aluno, a disciplina é a da abertura hierárquica: cada sessão começa pela verificação do risco, declarada no registro — antes de qualquer outro tema. Por fim.
 
-o risco primeiro ensina que a hierarquia é uma ética em ordem: a vida antes de tudo — e tudo o resto depois dela. Dessa forma, Risco de vida primeiro — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+o risco primeiro ensina que a hierarquia é uma ética em ordem: a vida antes de tudo — e tudo o resto depois dela. Dessa forma, Risco de vida primeiro — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Risco de vida primeiro no contexto de hierarquia de alvos terapêuticos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Risco de vida primeiro, no estudo de hierarquia de alvos terapêuticos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Risco de vida primeiro no contexto de hierarquia de alvos terapêuticos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Risco de vida primeiro, no estudo de hierarquia de alvos terapêuticos.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Risco de vida primeiro, como se faz em hierarquia de alvos terapêuticos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Risco de vida primeiro, como se faz em hierarquia de alvos terapêuticos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. COMPORTAMENTOS QUE ATRAPALHAM O TRATAMENTO
 
@@ -303,11 +303,11 @@ Comportamentos que atrapalham o tratamento são o segundo nível da hierarquia, 
 
 todos os outros alvos — protegê-lo é proteger a possibilidade mesma do trabalho. A hierarquia, aqui, defende a terapia da sua própria dissolução. Para o aluno, a análise de cada comportamento-interferência pergunta pela sua função: o que este gesto protege ou evita — e que ajuste do desenho o endereça? Por fim, os comportamentos que atrapalham ensinam que o tratamento
 
-se protege a si mesmo: sem a moldura sustentada, nenhum alvo se alcança — a hierarquia guarda a sua própria condição. Dessa forma, Comportamentos que atrapalham o — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+se protege a si mesmo: sem a moldura sustentada, nenhum alvo se alcança — a hierarquia guarda a sua própria condição. Dessa forma, Comportamentos que atrapalham o — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar Comportamentos que atrapalham o no contexto de hierarquia de alvos terapêuticos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Comportamentos que atrapalham o dentro de hierarquia de alvos terapêuticos tambem protege o
+a condução do trabalho profissional. Ao aprofundar Comportamentos que atrapalham o tratamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Comportamentos que atrapalham o dentro de hierarquia de alvos terapêuticos também protege o
 
-aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Comportamentos que atrapalham o, no estudo de hierarquia de alvos terapêuticos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Comportamentos que atrapalham o tratamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. PROBLEMAS DE QUALIDADE DE VIDA
 
@@ -317,46 +317,46 @@ Problemas de qualidade de vida são o terceiro nível da hierarquia, e este tóp
 
 que o terceiro nível é onde a terapia se reconhece no seu fim: o paciente grave não busca apenas sobreviver — busca uma vida que valha a pena ser vivida, na formulação clássica do método. A hierarquia inteira aponta para aqui. Para o aluno, o plano de qualidade de vida declara: os itens-alvo deste caso, as articulações correspondentes e as verificações proporcionais.
 
-Por fim, a qualidade de vida ensina que a hierarquia tem um destino: sobreviver e tratar-se são o caminho — a vida construída é a chegada. Dessa forma, Problemas de qualidade de — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a qualidade de vida ensina que a hierarquia tem um destino: sobreviver e tratar-se são o caminho — a vida construída é a chegada. Dessa forma, Problemas de qualidade de vida deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Problemas de qualidade de no contexto de hierarquia de alvos terapêuticos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Problemas de qualidade de, no estudo de hierarquia de alvos terapêuticos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Problemas de qualidade de vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Problemas de qualidade de vida com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Problemas de qualidade de, como se faz em hierarquia de alvos terapêuticos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Problemas de qualidade de vida sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. SEGURANÇA COMO BASE
 
-Hierarquia clara é segurança — e segurança é a base de qualquer trabalho com populações graves. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a ordem dos alvos é o dispositivo que torna o trabalho grave praticável. A segurança hierárquica se exerce nos três tempos do tratamento: na sessão, com a abertura
+Decisões fundamentadas protegem a pessoa atendida e o profissional de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a ordem dos alvos é o dispositivo que torna o trabalho grave praticável. A segurança hierárquica se exerce nos três tempos do tratamento: na sessão, com a abertura
 
 pelo risco e a ordem das conversas —; no plano, com os alvos nomeados e revistos nos marcos —; e na equipe, com a consulta compartilhando a leitura das prioridades. Cada tempo tem o seu gesto — e todos derivam da mesma ordem. Note que a tese fecha o arco com a estrutura do tratamento da aula seguinte: a hierarquia é a
 
 lógica — a estrutura é a sua arquitetura. Compreender a ordem antes da arquitetura é o que este módulo propõe. Para o aluno, a verificação final é a da aplicação: nas minhas sessões, a hierarquia governa a ordem das conversas — ou o tema do dia a governa? Por fim, a segurança hierárquica fecha a aula ligando ordem a proteção: hierarquia clara é o
 
-chão — e o chão sustenta todo o trabalho grave. Dessa forma, Segurança como base — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Segurança como base no contexto de hierarquia de alvos terapêuticos.
+chão — e o chão sustenta todo o trabalho grave. Dessa forma, Segurança como base — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Segurança como base no contexto de hierarquia de alvos terapêuticos.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Segurança como base, no estudo de hierarquia de alvos terapêuticos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Segurança como base, no estudo de hierarquia de alvos terapêuticos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
-Investir tempo em Segurança como base, como se faz em hierarquia de alvos terapêuticos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Segurança como base em hierarquia de alvos terapêuticos faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Segurança como base, como se faz em hierarquia de alvos terapêuticos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Segurança como base em hierarquia de alvos terapêuticos faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
 Ordene os alvos de um caso fictício grave nos três níveis, justificando a posição de cada um e os gestos correspondentes. A ordenação deve poder orientar a primeira sessão. Desenhe depois a abertura hierárquica de uma sessão hipotética: a verificação do risco, o segundo nível e o tema do dia — na ordem devida, com os tempos de cada conversa.
 
-O desenho deve demonstrar a lógica da fila. Em seguida, analise um comportamento que atrapalha o tratamento num caso fictício: a sua função, o manejo dialético correspondente e o ajuste do desenho. A análise deve terminar como intervenção registrada. Por último, redija um parágrafo sobre a qualidade de vida como destino da hierarquia, declarando os itens-alvo do seu próximo caso.
+O desenho deve demonstrar a lógica da fila. Em seguida, análise um comportamento que atrapalha o tratamento num caso fictício: a sua função, o manejo dialético correspondente e o ajuste do desenho. A análise deve terminar como intervenção registrada. Por último, redija um parágrafo sobre a qualidade de vida como destino da hierarquia, declarando os itens-alvo do seu próximo caso.
 
-O parágrafo deve concluir com a pergunta de ordem aplicada à sua próxima sessão. Dessa forma, Atividade e leitura — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e
+O parágrafo deve concluir com a pergunta de ordem aplicada à sua próxima sessão. Dessa forma, Atividade e leitura — trabalhado aqui a partir de hierarquia de alvos terapêuticos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e
 
-leitura no contexto de hierarquia de alvos terapêuticos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de hierarquia de alvos terapêuticos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece
+leitura no contexto de hierarquia de alvos terapêuticos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de hierarquia de alvos terapêuticos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece
 
-decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em hierarquia de alvos terapêuticos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de hierarquia de alvos terapêuticos tambem
+decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em hierarquia de alvos terapêuticos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de hierarquia de alvos terapêuticos também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em hierarquia de alvos terapêuticos que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ESTRUTURA DO TRATAMENTO E COMPROMISSO
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em hierarquia de alvos terapêuticos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ESTRUTURA DO TRATAMENTO E COMPROMISSO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. UM TRATAMENTO COM ARQUITETURA COMPLETA
 
-O tratamento DBT tem estrutura definida: terapia individual, grupo de habilidades, coaching telefônico e consulta de equipe. A aula apresenta cada componente, o compromisso terapêutico e os instrumentos de contrato. Estrutura boa sustenta trabalhos difíceis — e compromissos claros sustentam estruturas. O tratamento DBT tem estrutura definida: terapia individual, grupo de habilidades, coaching telefônico e consulta de equipe. Essa é a
+O tratamento DBT tem estrutura definida: terapia individual, grupo de habilidades, coaching telefônico e consulta de equipe. A aula apresenta cada componente, o compromisso terapêutico e os instrumentos de contrato. Estrutura boa sustenta trabalhos difíceis — e compromissos claros sustentam estruturas. O manejo responsável dos limites do próprio saber protege a pessoa atendida de intervenções inadequadas com método. Essa é a
 
 enumeração do texto-base, e seus quatro componentes formam a arquitetura completa que este módulo entrega ao aluno. A terapia individual é a âncora: o encontro semanal onde a hierarquia de alvos governa a sessão, a formulação do caso se mantém viva e o plano se ajusta. O grupo de habilidades é o ensino: o currículo sistemático das habilidades de regulação — mindfulness.
 
@@ -366,7 +366,7 @@ Note que os quatro componentes são um sistema, e não um cardápio: a terapia s
 
 de tratamento dispõe dos quatro componentes — ou de quais deles, e com que compensações declaradas? Por fim, a arquitetura ensina que estrutura boa sustenta trabalhos difíceis: os quatro componentes se sustentam mutuamente — e o sistema é maior que a soma. Dessa forma, Um tratamento com arquitetura — trabalhado aqui a partir de estrutura do tratamento e — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Um tratamento com arquitetura no contexto de estrutura do tratamento e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Um tratamento com arquitetura completa, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. TERAPIA INDIVIDUAL
 
@@ -376,11 +376,11 @@ A terapia individual é o primeiro componente da enumeração, e este tópico de
 
 rede: articula o grupo, o coaching e os demais profissionais — a moldura que mantém o sistema inteiro conversando. Para o aluno, o desenho da terapia individual declara: a cadência, a abertura hierárquica e a coordenação dos demais componentes. Por fim, a terapia individual ensina que a âncora governa o porto: é nela que a hierarquia vive — e os outros componentes orbitam esse centro.
 
-Dessa forma, Terapia individual — trabalhado aqui a partir de estrutura do tratamento e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Terapia individual no contexto de estrutura do tratamento e, o aluno amplia seu repertorio de leitura da realidade clinica e
+Dessa forma, Terapia individual deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Terapia individual no contexto de estrutura do tratamento e, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Terapia individual dentro de estrutura do tratamento e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Terapia individual, no estudo de estrutura do tratamento e.
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Terapia individual também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo. Esse cuidado com Terapia individual sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Terapia individual, como se faz em estrutura do tratamento e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Terapia individual significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 3. GRUPO DE HABILIDADES
 
@@ -390,11 +390,11 @@ currículo família por família. A função do grupo é distinta da terapia: en
 
 sou só eu" que sustenta a persistência —; e a prática semanal como ritmo de consolidação. O grupo ensina, mas é a terapia individual que aplica o ensinado ao caso concreto. Para o aluno, o desenho do grupo declara: o currículo das famílias, a cadência semanal e a articulação com a terapia individual de cada participante. Por fim, o grupo
 
-de habilidades ensina que regular se aprende em escola: o currículo sistemático supre a ausência do ensino — e o ensino é o coração do método. Dessa forma, Grupo de habilidades — trabalhado aqui a partir de estrutura do tratamento e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+de habilidades ensina que regular se aprende em escola: o currículo sistemático supre a ausência do ensino — e o ensino é o coração do método. Esse cuidado com Grupo de habilidades sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Grupo de habilidades no contexto de estrutura do tratamento e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Grupo de habilidades, como se faz em estrutura do tratamento e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Grupo de habilidades sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Grupo de habilidades com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Grupo de habilidades dentro de estrutura do tratamento e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Grupo de habilidades também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 4. COACHING E CONSULTA DE EQUIPE
 
@@ -404,25 +404,25 @@ Coaching telefônico e consulta de equipe completam a enumeração do texto-base
 
 Note que os dois componentes compartilham a mesma lógica: sustentar a aplicação e sustentar o aplicador. O sistema protege o paciente na crise e o terapeuta no longo prazo — as duas pontas da mesma arquitetura. Para o aluno, o desenho declara: as regras do coaching — quando, quanto e para quê — e a cadência da consulta de equipe.
 
-Por fim, coaching e consulta ensinam que o sistema suporta os seus extremos: a crise do paciente e o desgaste do terapeuta — a estrutura boa cuida dos dois. Dessa forma, Coaching e consulta de — trabalhado aqui a partir de estrutura do tratamento e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, coaching e consulta ensinam que o sistema suporta os seus extremos: a crise do paciente e o desgaste do terapeuta — a estrutura boa cuida dos dois. Dessa forma, Coaching e consulta de equipe deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Coaching e consulta de no contexto de estrutura do tratamento e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Coaching e consulta de, como se faz em estrutura do tratamento e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Coaching e consulta de equipe, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Coaching e consulta de equipe sustenta a prática realizada de forma consistente.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Coaching e consulta de dentro de estrutura do tratamento e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Coaching e consulta de equipe também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. COMPROMISSOS CLAROS SUSTENTAM ESTRUTURAS
 
-Estrutura boa sustenta trabalhos difíceis — e compromissos claros sustentam estruturas. Essa é a tese de fechamento do texto-base, e este tópico detalha o segundo termo: o compromisso terapêutico e os seus instrumentos de contrato. O compromisso é a declaração mútua das condições do trabalho: a frequência, as regras dos componentes, os limites do coaching, as expectativas dos dois lados — o contrato
+A supervisão protege a prática realizada com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico detalha o segundo termo: o compromisso terapêutico e os seus instrumentos de contrato. O compromisso é a declaração mútua das condições do trabalho: a frequência, as regras dos componentes, os limites do coaching, as expectativas dos dois lados — o contrato
 
 que torna a estrutura habitável. Os instrumentos do contrato são os documentos já construídos nesta família de cursos: o consentimento informado, as declarações de escopo e de limites, os acordos de segurança. O compromisso claro previne os conflitos que a estrutura ambígua produz — as faltas discutidas sem contrato viram acusações pessoais; com contrato, são problemas de desenho a resolver. Note que o compromisso tem
 
 a sua dimensão dialética: é exigido do paciente — a presença, a prática, o esforço — e sustentado pelo terapeuta — a disponibilidade estruturada, a validação, a firmeza. O contrato é bilateral por desenho: os dois lados assinam, metaforicamente, a mesma arquitetura. Para o aluno, a verificação final é a do contrato: o meu tratamento tem os compromissos declarados, com os instrumentos correspondentes — ou
 
-pressupostos e descobertos nos conflitos? Por fim, os compromissos claros fecham a aula e o módulo ligando estrutura a acordo: a arquitetura sustenta o trabalho — e o acordo sustenta a arquitetura. Dessa forma, Compromissos claros sustentam estruturas — trabalhado aqui a partir de estrutura do tratamento e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+pressupostos e descobertos nos conflitos? Por fim, os compromissos claros fecham a aula e o módulo ligando estrutura a acordo: a arquitetura sustenta o trabalho — e o acordo sustenta a arquitetura. Dessa forma, Compromissos claros sustentam estruturas — trabalhado aqui a partir de estrutura do tratamento e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Compromissos claros sustentam estruturas no contexto de estrutura do tratamento e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Compromissos claros sustentam estruturas, no estudo de estrutura do tratamento e.
+para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Compromissos claros sustentam estruturas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Compromissos claros sustentam estruturas sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Compromissos claros sustentam estruturas, como se faz em estrutura do tratamento e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Compromissos claros sustentam estruturas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Desenhe a arquitetura completa de um tratamento DBT hipotético nos quatro compo
 
 construa as regras do coaching e o desenho da consulta de equipe para um programa fictício: quando, quanto, para quê — e a cadência do exame dos terapeutas. As regras devem poder ser declaradas ao paciente na abertura. Por último, redija o compromisso terapêutico de um tratamento hipotético: as condições bilaterais, os instrumentos de contrato e os gestos de sustentação
 
-de cada lado. O compromisso deve concluir com a pergunta de estrutura aplicada ao seu primeiro desenho de tratamento. Dessa forma, Atividade e leitura — trabalhado aqui a partir de estrutura do tratamento e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+de cada lado. O compromisso deve concluir com a pergunta de estrutura aplicada ao seu primeiro desenho de tratamento. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de estrutura do tratamento e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estrutura do tratamento e, sustenta uma pratica mais consistente, porque organiza a observacao.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas com critério.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estrutura do tratamento e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de estrutura do
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de estrutura do
 
-tratamento e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em estrutura do tratamento e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
+tratamento e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em estrutura do tratamento e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`
 ];

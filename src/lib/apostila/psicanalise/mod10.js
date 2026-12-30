@@ -1,6 +1,6 @@
 // Apostila de Psicanálise — Módulo 10: Integração e percurso de formação.
 export default [
-`COMPARAR NÃO É ESCOLHER UM VENCEDOR
+  `COMPARAR NÃO É ESCOLHER UM VENCEDOR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -58,7 +58,7 @@ contemporâneas acrescentam de verificável e de útil, sem demoler o edifício 
 
 O formado deve poder continuar nela. Abordagens relacionais, diálogos com o apego e estudos de mentalização trazem outras perguntas sobre vínculo, contexto e capacidade de compreender estados mentais. Algumas têm métodos de pesquisa próprios. Ao compará-las, diferencie conceitos teóricos de resultados empíricos e reconheça limites e críticas de cada proposta. Diálogos contemporâneos podem ampliar a atenção à participação do profissional, à segurança e à pesquisa.
 
-Isso não significa que apego ou mentalização sejam sinônimos de psicanálise. Métodos e evidências precisam ser examinados especificamente para cada intervenção e população. Dessa forma, Perspectivas contemporâneas — trabalhado aqui a partir de comparar não é escolher — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+Isso não significa que apego ou mentalização sejam sinônimos de psicanálise. Métodos e evidências precisam ser examinados especificamente para cada intervenção e população. Dessa forma, Perspectivas contemporâneas — trabalhado aqui a partir de comparar não é escolher — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. EXEMPLO FICTÍCIO
 
@@ -82,13 +82,12 @@ e por quê. Em seguida, escolha um fenômeno clínico qualquer e produza três f
 
 declarando a posição que você pretende ocupar no campo: quais vocabulários usará, com que declarações de escola, e que critérios mudarão essa posição. O parágrafo deve poder ser lido, daqui a dez anos, como o retrato honesto de um pensamento em formação. Construa uma tabela com autor, conceito, pergunta clínica e uma limitação. Aplique duas perguntas diferentes ao exemplo sem
 
-concluir qual é a verdadeira. Retome uma obra de Freud e uma de um autor pós-freudiano estudado neste curso, verificando as definições em suas fontes. Dessa forma, Atividade e leitura — trabalhado aqui a partir de comparar não é escolher — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+concluir qual é a verdadeira. Retome uma obra de Freud e uma de um autor pós-freudiano estudado neste curso, verificando as definições em suas fontes. Dessa forma, Atividade e leitura — trabalhado aqui a partir de comparar não é escolher — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de comparar não é escolher, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de comparar não é escolher.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de comparar não é escolher, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de comparar não é escolher.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formacao em comparar não é escolher, Atividade e leitura sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
-
-`O CASO COMO CONSTRUÇÃO
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em comparar não é escolher, Atividade e leitura será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
+  `O CASO COMO CONSTRUÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -118,7 +117,7 @@ e observar o que muda na formulação. Frequentemente, o que muda é tudo — po
 
 Comece pela demanda e pelo contexto: o que a pessoa busca, que dificuldades relata, quais recursos e apoios possui e que cuidados já recebe? Acrescente a evolução dos encontros e as intervenções realizadas. Evite detalhes identificáveis desnecessários, sobretudo em ensino, supervisão e discussão pública. Organizar dados não significa colecionar detalhes íntimos. Inclua o que é relevante para a pergunta de estudo.
 
-diferenciando informação fornecida pela pessoa de observações do profissional. Serviços e profissionais em discussão devem ser apresentados sem dados que possibilitem identificação desnecessária. Dessa forma, Organizar informações — trabalhado aqui a partir de o caso como construção — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+diferenciando informação fornecida pela pessoa de observações do profissional. Serviços e profissionais em discussão devem ser apresentados sem dados que possibilitem identificação desnecessária. Dessa forma, Organizar informações — trabalhado aqui a partir de o caso como construção — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 3. FORMULAR MAIS DE UMA HIPÓTESE
 
@@ -170,13 +169,12 @@ onde ordenou, onde interpretou sem declarar. Reescreva um parágrafo do caso sep
 
 sem que o supervisor precise adivinhar onde termina o fato. Por último, formule sua regra pessoal de escrita de casos: o que você sempre declarará, o que você nunca preencherá, como você datará suas hipóteses. A regra deve caber em cinco itens e sobreviver ao uso em qualquer caso real futuro. No caso de Marina, liste fatos, duas hipóteses e duas informações que ainda faltam.
 
-Proponha uma pergunta aberta e um possível recurso de apoio. Para aprofundar, compare um estudo de caso publicado com uma pesquisa de outro desenho, identificando o que cada método pode e não pode demonstrar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o caso como construção — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+Proponha uma pergunta aberta e um possível recurso de apoio. Para aprofundar, compare um estudo de caso publicado com uma pesquisa de outro desenho, identificando o que cada método pode e não pode demonstrar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o caso como construção — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o caso como construção, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em o caso como construção.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o caso como construção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em o caso como construção.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de o caso como construção tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-
-`TRÊS EIXOS DE FORMAÇÃO
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de o caso como construção também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `TRÊS EIXOS DE FORMAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -220,7 +218,7 @@ e não como recurso de emergência. O profissional que supervisiona regularmente
 
 A supervisão é esse alguém, institucionalizado. A supervisão se concentra no trabalho profissional: demanda, hipóteses, intervenções, enquadre, riscos e encaminhamentos. Não é uma sessão de terapia pessoal nem transfere a responsabilidade integral ao supervisor. Informações de pessoas atendidas devem ser protegidas e compartilhadas apenas de modo necessário e conforme as regras aplicáveis. Na supervisão, o foco é a qualidade do trabalho e a proteção
 
-de quem recebe cuidado. Uma boa pergunta apresenta contexto e incerteza, por exemplo: “Como retomar o acordo depois de uma falta sem presumir sua causa?”. A pessoa supervisora pode sugerir caminhos, mas não conhece diretamente tudo que ocorreu. Esse cuidado constante com O lugar da supervisão em três eixos de formação faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+de quem recebe cuidado. Uma boa pergunta apresenta contexto e incerteza, por exemplo: “Como retomar o acordo depois de uma falta sem presumir sua causa?”. A pessoa supervisora pode sugerir caminhos, mas não conhece diretamente tudo que ocorreu. Esse cuidado constante com O lugar da supervisão em três eixos de formação faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. TEORIA EM DIÁLOGO
 
@@ -234,7 +232,7 @@ do primário primeiro: texto original, depois comentário confiável, depois res
 
 autores diferentes ajuda a reconhecer pressupostos e limitações. A teoria se torna mais útil quando colocada em diálogo com dúvidas concretas, pesquisa e outras áreas, sem transformar cada caso em ilustração de um conceito. Formação também envolve conhecer contextos sociais, direitos e a rede de cuidado. Ler fontes primárias ajuda a distinguir o que um autor afirmou de resumos posteriores. Comentários críticos e pesquisas ampliam
 
-a discussão e podem revelar pontos cegos. Relacione o estudo com questões reais sem transformar um caso em comprovação automática da teoria. Dessa forma, Teoria em diálogo — trabalhado aqui a partir de três eixos de formação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+a discussão e podem revelar pontos cegos. Relacione o estudo com questões reais sem transformar um caso em comprovação automática da teoria. Dessa forma, Teoria em diálogo — trabalhado aqui a partir de três eixos de formação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. EXEMPLO FICTÍCIO
 
@@ -248,7 +246,7 @@ frequentemente, a intervenção mais importante — a que acontece antes da sess
 
 uma pessoa falta à sessão. Em análise pessoal, pode explorar questões próprias, se desejar; em supervisão, pode examinar o enquadre, suas reações e alternativas de manejo. Antes de concluir que a falta é resistência, deve considerar transporte, trabalho, saúde e possíveis falhas no combinado. Se a irritação decorre de um horário reservado ou de receio financeiro, esses fatores precisam ser reconhecidos. A profissional também pode
 
-revisar se comunicou a política de faltas. A supervisão permite pensar uma resposta transparente, enquanto a vida pessoal merece espaço próprio e protegido. Dessa forma, Exemplo fictício — trabalhado aqui a partir de três eixos de formação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+revisar se comunicou a política de faltas. A supervisão permite pensar uma resposta transparente, enquanto a vida pessoal merece espaço próprio e protegido. Dessa forma, Exemplo fictício — trabalhado aqui a partir de três eixos de formação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,13 +256,12 @@ primárias em sequência, modalidade de experiência pessoal, arranjo de supervi
 
 resumo achatou — esse registro é o seu primeiro exercício de teoria em diálogo. Por último, redija um parágrafo sobre a função de cada eixo na sua formação, concluindo com a pergunta distributiva que você fará diante de qualquer reação intensa futura no trabalho. O parágrafo deve poder orientar a primeira semana de prática clínica supervisionada. Diferencie uma pergunta para supervisão de uma questão que
 
-poderia ser explorada em análise pessoal. Escreva um plano de estudos com leituras, discussão ética e apoio adequado. Consulte os critérios da instituição de formação escolhida e as normas da sua profissão, quando houver. Dessa forma, Atividade e leitura — trabalhado aqui a partir de três eixos de formação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+poderia ser explorada em análise pessoal. Escreva um plano de estudos com leituras, discussão ética e apoio adequado. Consulte os critérios da instituição de formação escolhida e as normas da sua profissão, quando houver. Dessa forma, Atividade e leitura — trabalhado aqui a partir de três eixos de formação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de três eixos de formação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em três eixos de formação.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de três eixos de formação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em três eixos de formação.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de três eixos de formação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-
-`RESPONSABILIDADE NÃO TERMINA NA TEORIA
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de três eixos de formação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `RESPONSABILIDADE NÃO TERMINA NA TEORIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -274,13 +271,13 @@ A responsabilidade não termina na teoria é a tese-síntese deste módulo, e su
 
 O texto-base formula a cláusula jurídica com sobriedade: responsabilidade inclui não utilizar um título profissional regulamentado sem a habilitação correspondente. A psicanálise, como saber, pode ser estudada e ensinada por quem a ela se dedica; como prática clínica reservada, obedece às regulamentações de cada profissão e jurisdição. Confundir essas duas esferas — saber e exercício titulado — é o erro contra o qual
 
-todo este curso advertiu, do módulo 1 até aqui. Note que a cláusula vale também para o inverso: possuir um título regulamentado não confere, por si, a competência psicanalítica que a clínica exige. O psicólogo ou médico que não se formou na escuta psicanalítica não a pratica por decreto profissional; e o estudioso da psicanálise que não possui a habilitação correspondente não a exerce como
+todo este curso advertiu, do módulo 1 até aqui. Note que a cláusula vale também para o inverso: possuir um título regulamentado não confere, por si, a competência psicanalítica que a clínica exige. O psicólogo ou médico que não se formou na escuta psicanalítica não a prática por decreto profissional; e o estudioso da psicanálise que não possui a habilitação correspondente não a exerce como
 
 psicoterapia por profundidade teórica. Os dois registros são independentes — e a ética consiste em não misturá-los em nenhuma direção. Para o aluno, a regra final é a da declaração exata: o que estudo, o que posso fazer com esse estudo, o que não posso — dito com clareza a pacientes, instituições e colegas. A transparência de título e de alcance é a forma moderna
 
 da antiga virtude da honestidade profissional. A prática ética exige reconhecer o alcance de sua formação, comunicar qualificações reais e agir em benefício da pessoa atendida. O estudo de psicanálise não autoriza atos privativos de outras profissões. Normas legais, regras profissionais e institucionais precisam ser verificadas conforme a atuação e o contexto concreto. Responsabilidade inclui não utilizar um título profissional regulamentado sem a habilitação correspondente.
 
-As condições para cada atividade dependem da legislação e das normas pertinentes. Em vez de generalizar sobre o que um certificado permite, verifique o escopo efetivo de sua atuação e consulte orientação qualificada. Esse cuidado constante com Responsabilidade não termina na em responsabilidade não termina na faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+As condições para cada atividade dependem da legislação e das normas pertinentes. Em vez de generalizar sobre o que um certificado permite, verifique o escopo efetivo de sua atuação e consulte orientação qualificada. Esse cuidado constante com Responsabilidade não termina na em responsabilidade não termina na faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. AUTONOMIA E CONSENTIMENTO
 
@@ -294,7 +291,7 @@ acordada — com a mesma clareza da primeira conversa. A confiança construída 
 
 custos, limites do sigilo, alternativas e formas de encerramento em linguagem acessível. A pessoa pode fazer perguntas, discordar e decidir sobre seu acompanhamento. Consentimento é um processo contínuo, não apenas uma assinatura, e não elimina a responsabilidade do profissional por seus atos. A informação necessária ao consentimento muda ao longo do cuidado: uma nova modalidade, mudança de valor ou encaminhamento merece conversa. A pessoa pode
 
-interromper o acompanhamento e pedir esclarecimentos. Em situações de risco, deveres de proteção devem ser explicados sem usar o consentimento como ameaça. Dessa forma, Autonomia e consentimento — trabalhado aqui a partir de responsabilidade não termina na — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+interromper o acompanhamento e pedir esclarecimentos. Em situações de risco, deveres de proteção devem ser explicados sem usar o consentimento como ameaça. Dessa forma, Autonomia e consentimento — trabalhado aqui a partir de responsabilidade não termina na — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 3. FRONTEIRAS E PODER
 
@@ -308,7 +305,7 @@ o impulso obedecido é falta. Para o aluno, a regra pode ser formulada em sua fo
 
 — e contê-lo é a primeira técnica. A relação de cuidado envolve confiança e assimetria. Contatos íntimos, exploração financeira, pressão para decisões pessoais e uso das informações da pessoa em benefício próprio são incompatíveis com uma prática responsável. Dúvidas sobre relações duplas ou conflitos de interesse devem ser discutidas em supervisão e à luz das normas aplicáveis. Uma relação dupla pode ocorrer quando o
 
-profissional também ocupa outro papel relevante na vida da pessoa. Seus riscos dependem do contexto e das normas aplicáveis, exigindo reflexão e supervisão. A existência de vínculo não elimina o dever de manter fronteiras nem autoriza explorar a confiança. Esse cuidado constante com Fronteiras e poder em responsabilidade não termina na faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+profissional também ocupa outro papel relevante na vida da pessoa. Seus riscos dependem do contexto e das normas aplicáveis, exigindo reflexão e supervisão. A existência de vínculo não elimina o dever de manter fronteiras nem autoriza explorar a confiança. Esse cuidado constante com Fronteiras e poder em responsabilidade não termina na faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. RECONHECER QUANDO ENCAMINHAR
 
@@ -322,7 +319,7 @@ comunicá-lo sem vergonha corporativa e encaminhar com acompanhamento. A demora 
 
 que não faz à porta de quem faz. Se houver necessidade de avaliação médica, risco, violência ou uma demanda fora de sua competência, acione a rede adequada. Não se deve prometer cura, suspender medicação prescrita ou substituir o atendimento de urgência por interpretação. Considere acesso e preferências da pessoa, com compartilhamento mínimo de informações e continuidade quando possível. Encaminhar deve ser explicado como resposta a
 
-uma necessidade, não punição por uma dificuldade. Quando possível, apresente opções e combine a continuidade. Em perigo imediato, acione serviços de urgência; para outras situações, ajude a pessoa a acessar cuidado especializado respeitando sua decisão e os deveres legais. Esse cuidado constante com Reconhecer quando encaminhar em responsabilidade não termina na faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+uma necessidade, não punição por uma dificuldade. Quando possível, apresente opções e combine a continuidade. Em perigo imediato, acione serviços de urgência; para outras situações, ajude a pessoa a acessar cuidado especializado respeitando sua decisão e os deveres legais. Esse cuidado constante com Reconhecer quando encaminhar em responsabilidade não termina na faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. EXEMPLO FICTÍCIO
 
@@ -336,7 +333,7 @@ veio buscar. As três operações juntas são a resposta completa. Por fim, o pe
 
 Em vez de decidir por ela, é possível investigar o que deseja, os recursos disponíveis e eventuais situações de coerção ou violência. Se houver ameaça imediata, segurança e acesso à rede de proteção têm prioridade sobre uma discussão interpretativa. No exemplo do relacionamento, investigar segurança é diferente de ordenar que a pessoa permaneça ou saia. Pergunte sobre ameaças, apoio e
 
-o que ela considera possível. Uma resposta ética reconhece que decisões podem envolver riscos e barreiras materiais, em vez de atribuir a responsabilidade por uma violência à vítima. A compreensao de Exemplo fictício em responsabilidade não termina na nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o que ela considera possível. Uma resposta ética reconhece que decisões podem envolver riscos e barreiras materiais, em vez de atribuir a responsabilidade por uma violência à vítima. A compreensão de Exemplo fictício em responsabilidade não termina na não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 6. ATIVIDADE E LEITURA
 
@@ -346,13 +343,12 @@ frase de comunicação correspondente, formulada como resposta a uma necessidade
 
 de outra profissão — a declaração honesta deve sobreviver a essa leitura sem ajustes de vaidade. Por último, formule três regras pessoais de fronteira para o seu futuro trabalho, cobrindo contatos fora do setting, relações duplas e exceções ao enquadramento. Cada regra deve declarar também o dispositivo onde suas transgressões serão examinadas — supervisão, análise pessoal, ou ambos. Escreva uma resposta ao pedido do exemplo
 
-que preserve a autonomia sem ignorar segurança. Liste três limites de competência importantes para sua atuação pretendida. Consulte a legislação, os códigos profissionais pertinentes e os canais de proteção e urgência da sua região. Dessa forma, Atividade e leitura — trabalhado aqui a partir de responsabilidade não termina na — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+que preserve a autonomia sem ignorar segurança. Liste três limites de competência importantes para sua atuação pretendida. Consulte a legislação, os códigos profissionais pertinentes e os canais de proteção e urgência da sua região. Dessa forma, Atividade e leitura — trabalhado aqui a partir de responsabilidade não termina na — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de responsabilidade não termina na, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em responsabilidade não termina na.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de responsabilidade não termina na, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em responsabilidade não termina na.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de responsabilidade não termina na tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-
-`FORMAÇÃO COMO PROCESSO CONTÍNUO
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de responsabilidade não termina na também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `FORMAÇÃO COMO PROCESSO CONTÍNUO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -382,7 +378,7 @@ E reservar tempo para comparar visões é o terceiro: a comparação entre autor
 
 Defina perguntas, escolha fontes primárias e comentadores confiáveis e reserve tempo para comparar perspectivas. Alterne leituras introdutórias com textos originais, respeitando o contexto histórico. Grupos de estudo podem ajudar, desde que a discussão preserve o sigilo e não transforme experiências reais em material de exposição. Um cronograma realista pode reservar um período para leitura original, outro para comentários e outro para discussão supervisionada. Registre conceitos
 
-com suas fontes e anote dúvidas. Comparar autores evita que uma frase isolada se transforme em regra geral sobre desenvolvimento ou tratamento. Dessa forma, Planejar o estudo — trabalhado aqui a partir de formação como processo contínuo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+com suas fontes e anote dúvidas. Comparar autores evita que uma frase isolada se transforme em regra geral sobre desenvolvimento ou tratamento. Dessa forma, Planejar o estudo — trabalhado aqui a partir de formação como processo contínuo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 3. AVALIAR FONTES E PROMESSAS
 
@@ -396,7 +392,7 @@ sustentado por quê, a serviço de que interesse. Cinco perguntas que, incorpora
 
 Verifique autoria, data, referências, método e possíveis conflitos de interesse. Desconfie de formações que prometem curar qualquer sofrimento ou habilitar atos privativos de profissões regulamentadas sem a qualificação necessária. Ao ler pesquisas, considere população, comparação, resultados e limitações, evitando conclusões universais. Ao avaliar uma formação, procure informações verificáveis sobre corpo docente, conteúdo, supervisão e limites da certificação. Em pesquisas, confira também tamanho
 
-da amostra e perdas de participantes. Uma divulgação convincente ou muitos seguidores não demonstram qualidade científica nem habilitação legal. Dessa forma, Avaliar fontes e promessas — trabalhado aqui a partir de formação como processo contínuo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+da amostra e perdas de participantes. Uma divulgação convincente ou muitos seguidores não demonstram qualidade científica nem habilitação legal. Dessa forma, Avaliar fontes e promessas — trabalhado aqui a partir de formação como processo contínuo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 4. CUIDAR DA PRÁTICA E DE SI
 
@@ -410,7 +406,7 @@ por critério declarado, descanso protegido como cláusula de agenda. Quem adia 
 
 Supervisão, limites de carga de trabalho, descanso e acesso a apoio profissional contribuem para reconhecer impasses. Reavalie o que está oferecendo a partir da resposta da pessoa atendida e de suas necessidades. Cuidado pessoal não substitui medidas institucionais, formação específica ou encaminhamento quando necessário. A capacidade de escuta depende de condições individuais e institucionais. Apoio entre colegas e supervisão não justificam jornadas impossíveis ou
 
-ausência de recursos na rede. Quando o profissional percebe esgotamento, deve buscar apoio e avaliar se é necessário ajustar a prática para proteger quem atende. Ao aprofundar Cuidar da prática e no contexto de formação como processo contínuo, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ausência de recursos na rede. Quando o profissional percebe esgotamento, deve buscar apoio e avaliar se é necessário ajustar a prática para proteger quem atende. Ao aprofundar Cuidar da prática e de si, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. EXEMPLO DE PLANO
 
@@ -436,7 +432,7 @@ poder ser levada a uma supervisão real na primeira oportunidade. Por último, r
 
 e relido, com proveito, a cada revisão de si. Elabore um plano para os próximos três meses com duas leituras identificadas, um tema para supervisão, uma fonte de pesquisa e uma revisão dos limites legais de sua atuação. Indique como avaliará o que aprendeu e quando buscará apoio. Retome os conceitos do curso sem perder de vista a singularidade e
 
-os direitos de cada pessoa. Dessa forma, Atividade de encerramento — trabalhado aqui a partir de formação como processo contínuo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade de encerramento no contexto de formação como processo contínuo.
+os direitos de cada pessoa. Dessa forma, Atividade de encerramento — trabalhado aqui a partir de formação como processo contínuo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade de encerramento no contexto de formação como processo contínuo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Atividade de encerramento em formação como processo contínuo nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Atividade de encerramento em formação como processo contínuo não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`
 ];

@@ -30,7 +30,7 @@ A dificuldade central da história precisa ser clara o suficiente para que o ouv
 
 lugares e conversas exatas ocorridas naquele episódio. Detalhes concretos aumentam a credibilidade da história porque permitem ao ouvinte verificar coerência interna daquela narrativa apresentada. O desfecho da história deve mostrar a mudança produzida pela escolha do protagonista de maneira observável e concreta. Mudança vaga como tudo melhorou depois produz insatisfação em ouvintes que esperavam um fechamento narrativo satisfatório. Desfecho concreto nomeia um comportamento novo.
 
-uma conversa realizada ou um resultado verificável daquele episódio encerrado. Mostre o protagonista agindo de modo diferente na mesma situação que antes produzia dificuldade ou sofrimento evidente. Contraste entre começo e fim da história evidencia a transformação ocorrida ao longo daquele episódio narrado aos ouvintes. Termine a história logo depois desse contraste sem adicionar sermões longos sobre lições aprendidas naquele episódio.
+uma conversa realizada ou um resultado verificável daquele episódio encerrado. Mostre o protagonista agindo de modo diferente na mesma situação que antes produzia dificuldade ou sofrimento evidente. Contraste entre começo e fim da história evidência a transformação ocorrida ao longo daquele episódio narrado aos ouvintes. Termine a história logo depois desse contraste sem adicionar sermões longos sobre lições aprendidas naquele episódio.
 
 3. HISTÓRIAS REAIS VALEM MAIS QUE INVENÇÕES
 
@@ -87,7 +87,6 @@ episódios mais significativos da sua história pessoal. Sua história pessoal t
 uma mudança real sua que possa dialogar com a dificuldade atual de uma pessoa importante da sua rede relacional. Conte essa mudança sem cobrar nenhuma conclusão explícita do ouvinte sobre a vida pessoal dele naquele momento de conversa. Revisite a sua história pessoal periodicamente incorporando novos episódios de aprendizado construídos nas fases recentes da sua vida. Histórias antigas ganham novos sentidos quando relidas a partir
 
 de compreensões adquiridas em experiências posteriores importantes vividas por você. Atualize o seu repertório narrativo a cada ano acrescentando episódios recentes que representem valores atuais da sua vida adulta. Reescreva versões de histórias antigas percebendo como a sua interpretação daqueles fatos mudou ao longo dos anos passados. Compartilhe revisões narrativas atualizadas com pessoas próximas pedindo que confirmem se a nova versão continua reconhecível para elas.`,
-
   `CLAREZA E SIMPLICIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ Peça retorno honesto sobre a sua clareza a uma pessoa próxima escolhida pela f
 antes de explicar intenções que talvez tenham sido mal compreendidas naquelas mensagens específicas analisadas conjuntamente. Explicações defensivas imediatas ensinam interlocutores honestos a pouparem críticas futuras úteis ao seu desenvolvimento comunicativo contínuo pessoal. Clareza praticada diariamente também inclui saber quando silenciar em vez de preencher conversas com palavras que obscurecem mais do que esclarecem. Silêncios deliberados antes de respostas importantes organizam pensamentos complexos produzindo falas posteriores
 
 mais precisas e ponderadas entre interlocutores. Pausas assumidas publicamente como preciso pensar um momento sinalizam seriedade em vez de hesitação incompetente diante de perguntas difíceis recebidas. Interlocutores respeitam pausas transparentes quando elas precedem respostas substantivas em vez de evasivas prolongadas sem conteúdo útil algum apresentado. Pratique pausar três segundos antes de responder perguntas inesperadas em reuniões importantes observando a qualidade superior das suas respostas formuladas.`,
-
   `PEDIDOS BEM FEITOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ exigência sustenta pedidos adultos saudáveis aplicáveis a contextos familiare
 custo estimado, prazo flexível e liberdade explícita de resposta alheia. Formulações assim equilibradas podem ser memorizadas como roteiro pessoal reutilizável em solicitações variadas ao longo da sua rotina relacional semanal intensa. Praticar pedidos sem culpa nem exigência durante um mês transforma solicitações cotidianas em exercícios de respeito mútuo observáveis pelas pessoas próximas. Escolha duas pessoas importantes e formule a cada
 
 uma um pedido equilibrado seguindo o seu roteiro pessoal escrito previamente para aquela prática deliberada. Execute os pedidos registrando reações imediatas, prazos negociados e qualidade subsequente daquelas relações ao longo das semanas seguintes àquelas solicitações realizadas. Releia registros ao final do mês identificando ajustes finos de tom, escopo ou momento para futuras solicitações àquelas pessoas e a outras interlocutoras novas.`,
-
   `TIMING E CONTEXTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ apresentados prontamente durante janelas anuais recorrentes onde orçamentos sã
 Crises profissionais frequentes podem roubar fins de semana familiares planejados para conversas estruturais importantes adiadas sucessivamente até tornarem-se emergências domésticas caras emocionalmente para todos os membros. Familiares participantes daquelas convivências prolongadas mantidas continuamente entre parentes próximos responsáveis. Proteções temporais cruzadas envolvem comunicar antecipadamente a familiares períodos profissionais de sobrecarga excepcional negociando reagendamentos explícitos de compromissos domésticos importantes em vez de cancelamentos silenciosos repetidos.
 
 Dias e horários em que as suas decisões importantes prosperaram ou fracassaram sistematicamente entre contextos relacionais variados da sua vida adulta integral completa. Revisões anuais assim realizadas transformam experiências temporais dispersas em conhecimentos situacionais organizados aplicáveis a planejamentos futuros de conversas importantes em esferas familiares. Profissionais e comunitárias frequentadas regularmente ao longo da sua existência adulta contemporânea multifacetada vivida integralmente dedicada.`,
-
   `VOZ E CORPO QUE CONVENCEM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ durante os minutos finais daquelas exposições importantes realizadas publicame
 
 exposições reais importantes onde improvisações corretivas seriam. Impossíveis durante apresentações públicas críticas realizadas diante de decisores influentes presentes naquelas ocasiões importantes coletivas futuras agendadas. Pratique responder perguntas hostis simuladas mantendo respiração serena. Avaliações periódicas através de mentores ou colegas experientes oferecem perspectivas externas indispensáveis a identificações de pontos cegos vocais e corporais invisíveis autoobservações realizadas em contextos isolados. De prática
 
-solitária doméstica insuficiente para desenvolvimentos comunicativos completos sustentáveis ao longo de trajetórias profissionais prolongadas exigentes contemporâneas. Mentores comunicativos experientes identificam padrões corporais habituais inconscientes através de observações comparativas acumuladas ao longo de décadas de atuação profissional em ambientes variados onde comportamentos comunicativos. Específicos produzem efeitos relacionais recorrentes observáveis empiricamente entre plateias e interlocutores diversos participantes daquelas interações importantes realizadas publicamente.`,
+solitária doméstica insuficiente para desenvolvimentos comunicativos completos sustentáveis ao longo de trajetórias profissionais prolongadas exigentes contemporâneas. Mentores comunicativos experientes identificam padrões corporais habituais inconscientes através de observações comparativas acumuladas ao longo de décadas de atuação profissional em ambientes variados onde comportamentos comunicativos. Específicos produzem efeitos relacionais recorrentes observáveis empiricamente entre plateias e interlocutores diversos participantes daquelas interações importantes realizadas publicamente.`
 ];

@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`MEDIÇÃO DE FLEXIBILIDADE PSICOLÓGICA
+  `MEDIÇÃO DE FLEXIBILIDADE PSICOLÓGICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. MEDIR PARA ORIENTAR
 
-Flexibilidade psicológica se mede com instrumentos validados que avaliam os seis processos e seus desdobramentos comportamentais. A aula apresenta escalas de medição, aplicações clínicas e interpretação de perfis de flexibilidade por processo. Medir flexibilidade orienta intervenções — e intervenções orientadas por dados alcançam resultados mais precisos. Flexibilidade psicológica se mede com instrumentos validados que avaliam os seis processos e seus desdobramentos comportamentais.
+Flexibilidade psicológica se mede com instrumentos validados que avaliam os seis processos e seus desdobramentos comportamentais. A aula apresenta escalas de medição, aplicações clínicas e interpretação de perfis de flexibilidade por processo. Medir flexibilidade orienta intervenções — e intervenções orientadas por dados alcançam resultados mais precisos. O profissional consistente revê suas escolhas com regularidade, sem transformar avaliação em autojulgamento paralisante com método.
 
 Essa é a tese inaugural do texto-base, e o seu propósito é declarado no fecho: medir orienta intervenções. A medição é o primeiro gesto: a flexibilidade tornada número — os seis processos avaliados com os instrumentos próprios, os desdobramentos comportamentais registrados no cotidiano. A validação é o segundo: os instrumentos com as suas propriedades conhecidas — a força e os limites declarados
 
@@ -56,25 +56,25 @@ o perfil importa mais que o escore isolado — a configuração das facetas é o
 
 o perfil lido decide a faceta inaugural e a ordem de trabalho — o hexágono medido é o plano em uma figura. A comunicação do perfil à pessoa — com os gráficos da aula de avaliação — completa o uso. Para o aluno, a leitura declara: o perfil desenhado, a faceta inaugural indicada e a trajetória comparada — o número tornado decisão.
 
-Por fim, a interpretação ensina que perfis se leem em configuração: os seis vértices, a série e a triangulação — o hexágono medido orienta a intervenção. Dessa forma, Interpretação de perfis de — trabalhado aqui a partir de medição de flexibilidade psicológica — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a interpretação ensina que perfis se leem em configuração: os seis vértices, a série e a triangulação — o hexágono medido orienta a intervenção. Dessa forma, Interpretação de perfis de flexibilidade por processo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Interpretação de perfis de no contexto de medição de flexibilidade psicológica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Interpretação de perfis de dentro de medição de flexibilidade psicológica também
+o planejamento e a condução do trabalho profissional. Ao aprofundar Interpretação de perfis de flexibilidade por processo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse aprofundamento em Interpretação de perfis de dentro de medição de flexibilidade psicológica também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Interpretação de perfis de, no estudo de medição de flexibilidade psicológica, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Interpretação de perfis de flexibilidade por processo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 5. INTERVENÇÕES ORIENTADAS POR DADOS ALCANÇAM MAIS
 
-Medir flexibilidade orienta intervenções — e intervenções orientadas por dados alcançam resultados mais precisos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o produto da orientação. A precisão se verifica nos sinais: a faceta certa trabalhada primeiro, porque o perfil a indicou —; a trajetória verificada nos marcos, porque a régua a
+Estudo contínuo qualifica a escuta profissional com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o produto da orientação. A precisão se verifica nos sinais: a faceta certa trabalhada primeiro, porque o perfil a indicou —; a trajetória verificada nos marcos, porque a régua a
 
 mede —; e os ajustes decididos pelos dados, e não pelas impressões da sessão. Cada sinal corresponde a um uso da medição funcionando: o diagnóstico, o marco, a comunicação. Note que a tese fecha o arco com a avaliação da DBT: avaliar progresso sustenta decisões mais informadas — a mesma cultura evidencial, agora com a régua do hexágono. A aula seguinte desenha o instrumento qualitativo
 
 que complementa os números: a análise funcional. Para o aluno, a verificação final é a da orientação: as intervenções deste caso nasceram dos perfis medidos — com as trajetórias verificadas? Por fim, a precisão fecha a aula ligando medida a resultado: medir orienta, orientar acerta — a intervenção precisa é a que o dado desenhou. Dessa forma, Intervenções orientadas por dados — trabalhado aqui a
 
-partir de medição de flexibilidade psicológica — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Intervenções orientadas por dados no contexto de medição de flexibilidade psicológica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
+partir de medição de flexibilidade psicológica — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Intervenções orientadas por dados alcançam mais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método de forma consistente.
 
-riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Intervenções orientadas por dados, como se faz em medição de flexibilidade psicológica, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Intervenções orientadas por dados dentro de medição de flexibilidade psicológica também
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Intervenções orientadas por dados alcançam mais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse aprofundamento em Intervenções orientadas por dados dentro de medição de flexibilidade psicológica também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Intervenções orientadas por dados, no estudo de medição de flexibilidade psicológica, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Intervenções orientadas por dados alcançam mais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,13 +89,13 @@ leitura no contexto de medição de flexibilidade psicológica, o aluno amplia s
 decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em medição de flexibilidade psicológica, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de medição de flexibilidade psicológica também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em medição de flexibilidade psicológica que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ANÁLISE FUNCIONAL NA ACT
+  `ANÁLISE FUNCIONAL NA ACT
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. FUNÇÕES EM CONTEXTOS
 
-A análise funcional — identificar funções de comportamentos em contextos — é a base da avaliação na ACT. A aula apresenta métodos de análise funcional, integração com o modelo de flexibilidade e uso para escolha de alvos. Analisar funções é o rigor que sustenta intervenções precisas. A análise funcional — identificar funções de comportamentos em contextos — é a base da avaliação na ACT.
+A análise funcional — identificar funções de comportamentos em contextos — é a base da avaliação na ACT. A aula apresenta métodos de análise funcional, integração com o modelo de flexibilidade e uso para escolha de alvos. Analisar funções é o rigor que sustenta intervenções precisas. Com método, supervisão protege a prática clínica realizada de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a definição inaugural do texto-base, e a sua posição — a base — é o que a aula inteira desenha: o instrumento qualitativo que complementa a régua da aula anterior. A identificação é o gesto inaugural: a função do comportamento nomeada — o que ele realiza na vida da pessoa: evitar, controlar, proteger, aproximar. O contexto é o segundo: a
 
@@ -129,9 +129,9 @@ aos valores enevoados. A análise funcional fornece o "porquê" comportamental; 
 
 O sistema é o mesmo instrumento lido nas duas direções. Para o aluno, o desenho declara a integração por caso: as funções identificadas traduzidas em facetas, com a ordem de trabalho correspondente — os dois mapas em um só plano. Por fim, a integração ensina que função e processo são o mesmo mapa: o "porquê" e o "onde" juntos — a formulação
 
-completa nasce da articulação. Dessa forma, Integração com o modelo — trabalhado aqui a partir de análise funcional na act — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Integração com o modelo no contexto de análise funcional na act, o aluno
+completa nasce da articulação. Investir tempo em Integração com o modelo de flexibilidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Integração com o modelo no contexto de análise funcional na act, o aluno
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Integração com o modelo, no estudo de análise funcional na act, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Integração com o modelo de flexibilidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir
 
 tempo em Integração com o modelo, como se faz em análise funcional na act, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Integração com o modelo em análise funcional na act faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -143,9 +143,9 @@ a função mais custosa em seguida. Cada alvo é declarado com a sua função, a
 
 confirmada valida a análise; a refutada a corrige — a ciência da sessão em miniatura, exatamente como a análise de cadeias da DBT desenhava. Para o aluno, o plano declara: os alvos por função, as facetas correspondentes e as verificações previstas — a análise tornada plano. Por fim, a escolha ensina que alvos nascem da função: contexto, processo e verificação — o plano é
 
-a análise em forma de gestos. Dessa forma, Uso para escolha de — trabalhado aqui a partir de análise funcional na act — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Uso para escolha de no contexto de análise funcional na act, o aluno
+a análise em forma de gestos. Dessa forma, Uso para escolha de alvos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Uso para escolha de no contexto de análise funcional na act, o aluno
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Uso para escolha de dentro de análise funcional na act também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Uso para escolha de alvos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente. Esse
 
 cuidado com Uso para escolha de, no estudo de análise funcional na act, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Uso para escolha de em análise funcional na act faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -157,9 +157,9 @@ não pela preferência do terapeuta. E se verifica na verificabilidade: a análi
 
 a avaliação completa do caso. A aula seguinte desenha o planejamento que consome as duas. Para o aluno, a verificação final é a do rigor: diante deste caso, as funções estão nomeadas com os contextos — e os alvos nasceram delas? Por fim, o rigor fecha a aula ligando análise a precisão: funções analisadas sustentam intervenções exatas — a exatidão é o produto do rigor.
 
-Dessa forma, Rigor que sustenta intervenções — trabalhado aqui a partir de análise funcional na act — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Rigor que sustenta intervenções no contexto de análise funcional na act, o aluno amplia seu repertório
+Dessa forma, Rigor que sustenta intervenções precisas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Rigor que sustenta intervenções no contexto de análise funcional na act, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Rigor que sustenta intervenções, no estudo de análise funcional na act, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Rigor que sustenta intervenções precisas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir
 
 tempo em Rigor que sustenta intervenções, como se faz em análise funcional na act, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Rigor que sustenta intervenções em análise funcional na act faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -176,13 +176,13 @@ e leitura no contexto de análise funcional na act, o aluno amplia seu repertór
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de análise funcional na act, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em análise funcional na act.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em análise funcional na act que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PLANEJAMENTO DE INTERVENÇÕES
+  `PLANEJAMENTO DE INTERVENÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PLANEJAR BEM É CUIDAR MELHOR
 
-Intervenções na ACT se planejam: alvos de processo, técnicas escolhidas, ritmos, critérios de revisão. A aula apresenta modelos de planejamento, flexibilidade diante de respostas inesperadas e documentação de planos. Planejar bem é cuidar melhor — e cuidados planejados produzem resultados. Planejar bem é cuidar melhor — e cuidados planejados produzem resultados. Essa é a tese de fechamento do texto-base, antecipada
+Intervenções na ACT se planejam: alvos de processo, técnicas escolhidas, ritmos, critérios de revisão. A aula apresenta modelos de planejamento, flexibilidade diante de respostas inesperadas e documentação de planos. Planejar bem é cuidar melhor — e cuidados planejados produzem resultados. Registro cuidadoso sustenta decisões clínicas com método ao longo do tempo. Essa é a tese de fechamento do texto-base, antecipada
 
 aqui como a tese inaugural da aula: o planejamento é ele mesmo um gesto de cuidado, porque organiza a intervenção antes que ela aconteça. O planejar é o primeiro gesto: a intervenção desenhada no papel antes da sessão — os alvos, as técnicas, os ritmos e os critérios escritos com antecedência — a sessão executando a planta, e não improvisando sobre ela.
 
@@ -190,9 +190,9 @@ O cuidar melhor é o segundo: a planta garante que nada essencial seja esquecido
 
 e a frase de fechamento é o seu programa. As próximas aulas detalharão a avaliação que verifica e o ajuste que corrige a planta. Para o aluno, a pergunta inaugural diante do caso é a da planta: a intervenção está desenhada antes da sessão — com alvos, técnicas, ritmos e critérios nomeados? Por fim, o planejamento ensina que planejar já é cuidar: a planta
 
-escrita antes do gesto — o cuidado organizado produz melhor. Dessa forma, Planejar bem é cuidar — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Planejar bem é cuidar no contexto de planejamento de intervenções.
+escrita antes do gesto — o cuidado organizado produz melhor. Investir tempo em Planejar bem é cuidar melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Planejar bem é cuidar melhor ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Planejar bem é cuidar, no estudo de planejamento de intervenções, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Planejar bem é cuidar melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. MODELOS DE PLANEJAMENTO
 
@@ -218,9 +218,9 @@ Note que a flexibilidade não é o abandono do plano: é a sua revisão governad
 
 desenhados — a flexibilidade tornada protocolo. Por fim, a flexibilidade ensina que o plano se revisa sem se abandonar: trocar a técnica, rever a formulação, redesenhar o alvo — a planta viva responde ao terreno. Dessa forma, Flexibilidade diante de respostas — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Flexibilidade diante de respostas no contexto de planejamento de intervenções, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Flexibilidade diante de respostas, no estudo de planejamento de intervenções.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Flexibilidade diante de respostas inesperadas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Flexibilidade diante de respostas inesperadas com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Flexibilidade diante de respostas, como se faz em planejamento de intervenções, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Flexibilidade diante de respostas inesperadas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. DOCUMENTAÇÃO DE PLANOS
 
@@ -263,7 +263,7 @@ riscos e oportunidades de intervenção em cada encontro realizado. Investir tem
 pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de planejamento de intervenções, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a
 
 Atividade e leitura em planejamento de intervenções que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário. Ao longo da formação em planejamento de intervenções, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`AVALIAÇÃO DE RESULTADOS
+  `AVALIAÇÃO DE RESULTADOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -277,7 +277,7 @@ a gramática identitária mudando nas falas. E as metas de valor definidas em co
 
 de realidade do tratamento: a impressão clínica isolada é o dado mais frágil do sistema — as três fontes trianguladas sustentam as decisões. Para o aluno, a pergunta inaugural nos marcos é a das fontes: o progresso do período está demonstrado nas três — escalas, observação e metas? Por fim, a avaliação ensina que resultados se triangulam: processo, observação e valor —
 
-os dados substituem a impressão nos marcos. Dessa forma, Resultados se avaliam com — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Resultados se avaliam com no contexto de avaliação de resultados.
+os dados substituem a impressão nos marcos. Investir tempo em Resultados se avaliam com dados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Resultados se avaliam com dados ao longo do tempo.
 
 o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Ao longo da formação em avaliação de resultados, Resultados se avaliam com será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
 
@@ -305,9 +305,9 @@ a continuidade dos recursos próprios. Note que as três decisões são exercíc
 
 ajustar ou transicionar, sempre com a evidência nomeada. Por fim, os critérios ensinam que o plano se governa pelos dados: continuar, ajustar ou transicionar — a decisão madura é a revisão baseada em evidência. Dessa forma, Critérios de continuidade do — trabalhado aqui a partir de avaliação de resultados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Critérios de continuidade do no contexto de avaliação de resultados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Critérios de continuidade do, no estudo de avaliação de resultados.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Critérios de continuidade do tratamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Critérios de continuidade do tratamento com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Critérios de continuidade do, como se faz em avaliação de resultados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Critérios de continuidade do tratamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. COMUNICAÇÃO HONESTA DE PROGRESSOS
 
@@ -325,7 +325,7 @@ de resultados, sustenta uma prática mais consistente, porque organiza a observa
 
 5. DECISÕES SUSTENTADAS CUIDAM MELHOR
 
-Avaliar resultados sustenta decisões clínicas — e decisões sustentadas por dados cuidam melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sustentação evidencial é a condição do cuidado melhor. A sustentação se verifica nos sinais: o plano ajustado onde os dados apontam, e não onde a preferência empurra —.
+Registro cuidadoso sustenta boas decisões tomadas de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sustentação evidencial é a condição do cuidado melhor. A sustentação se verifica nos sinais: o plano ajustado onde os dados apontam, e não onde a preferência empurra —.
 
 a meta redesenhada onde a trajetória resiste —; e a alta declarada com a régua da admissão. E o cuidado melhor se verifica no produto: os desfechos medidos melhorando nos marcos seguintes — a evidência acumulada como o argumento contra a desesperança nos dias difíceis. Note que a tese fecha o arco com a medição: o hexágono medido na admissão
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de avaliação de resultados, o al
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em avaliação de resultados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de avaliação de resultados
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em avaliação de resultados que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`AJUSTE DE ESTRATÉGIAS
+  `AJUSTE DE ESTRATÉGIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PRÁTICA VIVA RESPONDE AO QUE ENCONTRA
 
-Estratégias se ajustam quando os dados pedem: trocar alvos, mudar técnicas, revisar ritmos de trabalho. A aula apresenta critérios de ajuste, manejo de estagnações clínicas e reavaliações periódicas de plano. Ajustar é sinal de prática viva — e práticas vivas respondem com precisão ao que encontram. Ajustar é sinal de prática viva — e práticas vivas respondem com precisão ao que encontram.
+Estratégias se ajustam quando os dados pedem: trocar alvos, mudar técnicas, revisar ritmos de trabalho. A aula apresenta critérios de ajuste, manejo de estagnações clínicas e reavaliações periódicas de plano. Ajustar é sinal de prática viva — e práticas vivas respondem com precisão ao que encontram. Observar com método amplia a precisão da intervenção com método com critério ao longo do tempo.
 
 Essa é a tese de fechamento do texto-base, antecipada aqui como a tese inaugural da aula: o ajuste não é o fracasso do plano — é a prova de que o plano está vivo. O ajuste é o sinal: a estratégia trocada quando os dados a refutam, o alvo redesenhado quando a função se revela outra — a prática que
 
@@ -366,7 +366,7 @@ terreno corrigiu e que por isso funciona. Note que a tese inverte a valoração 
 
 do ajuste: os dados pedem a troca do alvo, da técnica ou do ritmo — e qual dos três? Por fim, o ajuste ensina que práticas vivas se corrigem: responder ao que se encontra — a precisão nasce da revisão. Dessa forma, Prática viva responde ao — trabalhado aqui a partir de ajuste de estratégias — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prática viva responde ao no contexto de ajuste de estratégias, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prática viva responde ao que encontra, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. CRITÉRIOS DE AJUSTE
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de ajuste de estratégias, o aluno
 
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em ajuste de estratégias, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ajuste de estratégias
 
-também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em ajuste de estratégias que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em ajuste de estratégias que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

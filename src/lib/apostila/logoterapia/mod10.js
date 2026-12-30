@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ESTUDOS DE CASO SUPERVISIONADOS
+  `ESTUDOS DE CASO SUPERVISIONADOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ Note que a supervisão não é um exame de admissão disfarçado: é um disposit
 
 disposto a conduzir casos reais com o meu trabalho visível — documentado, discutido, corrigível? A formação final começa nessa disposição. Por fim, os casos supervisionados ensinam que a competência clínica se forma em companhia: ninguém aprende a cuidar de vidas reais sozinho, diante de um manual. Dessa forma, Conduzir casos reais sob — trabalhado aqui a partir de estudos de caso supervisionados — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Conduzir casos reais sob no contexto de estudos de caso supervisionados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Conduzir casos reais sob supervisão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. FORMATO DE SUPERVISÃO LOGOTERÁPICA
 
@@ -28,11 +28,11 @@ regulares têm uma cadência: suficientemente próximos para que o caso não se 
 
 nem a transfere integralmente ao supervisor. As fronteiras — o que o aluno decide, o que consulta, o que o supervisor intervém — são acordadas por escrito no início do processo, com os mecanismos de urgência para as situações que não podem esperar o próximo encontro. Para o aluno, a primeira tarefa do formato é a do contrato de supervisão: periodicidade, apresentação, responsabilidades e
 
-urgências — declarados antes do primeiro caso. Por fim, o formato de supervisão ensina que o acompanhamento da formação é um desenho, e não um favor: tem cadência, método e responsabilidades nomeadas. Dessa forma, Formato de supervisão logoterápica — trabalhado aqui a partir de estudos de caso supervisionados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+urgências — declarados antes do primeiro caso. Por fim, o formato de supervisão ensina que o acompanhamento da formação é um desenho, e não um favor: tem cadência, método e responsabilidades nomeadas. Dessa forma, Formato de supervisão logoterápica — trabalhado aqui a partir de estudos de caso supervisionados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Formato de supervisão logoterápica no contexto de estudos de caso supervisionados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Formato de supervisão logoterápica, no estudo de estudos de caso supervisionados.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Formato de supervisão logoterápica no contexto de estudos de caso supervisionados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Formato de supervisão logoterápica, no estudo de estudos de caso supervisionados.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Formato de supervisão logoterápica, como se faz em estudos de caso supervisionados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Formato de supervisão logoterápica, como se faz em estudos de caso supervisionados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. APRESENTAÇÃO ESTRUTURADA DE CASOS
 
@@ -44,9 +44,9 @@ deve ajudar a responder. Note que a apresentação estruturada protege o tempo d
 
 Para o aluno, a regra de apresentação é a da pergunta em primeiro lugar: formular antes do encontro a dúvida que se quer responder — e deixar a narrativa servi-la, e não substituí-la. Por fim, a apresentação estruturada ensina que falar de casos é um ato clínico: a clareza da apresentação é a clareza do raciocínio, e a supervisão a exercita sessão após sessão.
 
-Dessa forma, Apresentação estruturada de casos — trabalhado aqui a partir de estudos de caso supervisionados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Apresentação estruturada de casos no contexto de estudos de caso supervisionados, o aluno amplia seu
+Dessa forma, Apresentação estruturada de casos — trabalhado aqui a partir de estudos de caso supervisionados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Apresentação estruturada de casos no contexto de estudos de caso supervisionados, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Apresentação estruturada de casos, no estudo de estudos de caso supervisionados, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Apresentação estruturada de casos, no estudo de estudos de caso supervisionados, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. DILEMAS CLÍNICOS NO TRABALHO SUPERVISIONADO
 
@@ -58,9 +58,9 @@ com as falas literais do aluno postas à mesa. O dilema da dependência é o mai
 
 Para o aluno, a disciplina é a da nomeação precoce: o dilema nomeado na supervisão seguinte é um dilema manejado; o dilema escondido por meses é um risco ao paciente e à formação. Por fim, os dilemas clínicos ensinam que a formação final não elimina as dificuldades da prática: ensina onde levá-las — ao exame compartilhado, com método e sem vergonha.
 
-Dessa forma, Dilemas clínicos no trabalho — trabalhado aqui a partir de estudos de caso supervisionados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Dilemas clínicos no trabalho no contexto de estudos de caso supervisionados, o aluno amplia seu
+Dessa forma, Dilemas clínicos no trabalho supervisionado deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Dilemas clínicos no trabalho no contexto de estudos de caso supervisionados, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Dilemas clínicos no trabalho, como se faz em estudos de caso supervisionados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Dilemas clínicos no trabalho supervisionado sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. AUTONOMIA PROGRESSIVA E FEEDBACK ESTRUTURADO
 
@@ -72,9 +72,9 @@ falas, planos e condutas — com evidências dos casos, alternativas oferecidas 
 
 produtiva — que é a definição mesma de formação. Para o aluno, a verificação é a do percurso: em que decisões já posso responder sozinho, em quais ainda consulto, e que evidência sustenta essa fronteira hoje? Por fim, autonomia e feedback fecham a aula com a síntese da formação prática: o aluno se torna profissional na medida em que o acompanhamento se torna desnecessário —
 
-e sabe exatamente quando chamá-lo de volta. Dessa forma, Autonomia progressiva e feedback — trabalhado aqui a partir de estudos de caso supervisionados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Autonomia progressiva e feedback no contexto de estudos de caso supervisionados, o
+e sabe exatamente quando chamá-lo de volta. Dessa forma, Autonomia progressiva e feedback estruturado deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Autonomia progressiva e feedback no contexto de estudos de caso supervisionados, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Autonomia progressiva e feedback, como se faz em estudos de caso supervisionados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Autonomia progressiva e feedback estruturado sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Desenhe um contrato de supervisão completo para a sua formação prática: peri
 
 dependência ou contratransferência — e redija sua nomeação para supervisão: o que aconteceu, que risco ele representa, que ajuda se pede. A nomeação deve ser feita sem vergonha e com pedidos concretos. Por último, mapeie sua fronteira atual de autonomia: decisões que já responde sozinho, decisões que ainda consulta, evidências de cada lado da fronteira. O mapa deve terminar com
 
-o próximo passo de transferência que você propõe ao supervisor. Dessa forma, Atividade e leitura — trabalhado aqui a partir de estudos de caso supervisionados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto
+o próximo passo de transferência que você propõe ao supervisor. Dessa forma, Atividade e leitura — trabalhado aqui a partir de estudos de caso supervisionados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto
 
-de estudos de caso supervisionados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estudos de caso supervisionados, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes
+de estudos de caso supervisionados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estudos de caso supervisionados, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões
 
-tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estudos de caso supervisionados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de estudos de caso supervisionados tambem
+técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estudos de caso supervisionados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de estudos de caso supervisionados também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em estudos de caso supervisionados que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`PLANEJAMENTO DE INTERVENÇÕES
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em estudos de caso supervisionados que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `PLANEJAMENTO DE INTERVENÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -103,9 +103,9 @@ revisão. Um plano sem alvos nomeados é uma agenda; um plano sem estratégias �
 
 são de sentido, não apenas de sintomas, e as estratégias são escolhidas pela estrutura existencial do caso, e não por preferência do profissional. Para o aluno, a pergunta inaugural diante de qualquer plano é a da justificativa: cada ação deste plano pode dizer a que formulação serve — e que evidência a revisará? Por fim, traduzir formulações em ações ensina que planejar é pensar com
 
-as mãos: o plano é a formulação vestida de calendário, gesto e critério. Dessa forma, Traduzir formulações em ações — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Traduzir formulações em ações no contexto de
+as mãos: o plano é a formulação vestida de calendário, gesto e critério. Dessa forma, Traduzir formulações em ações — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Traduzir formulações em ações no contexto de
 
-planejamento de intervenções, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Tratar Traduzir formulações em ações em planejamento de intervenções com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+planejamento de intervenções, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Tratar Traduzir formulações em ações em planejamento de intervenções com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 2. ALVOS DE SENTIDO E ESTRATÉGIAS CORRESPONDENTES
 
@@ -115,11 +115,11 @@ os experimentos de comportamento e a engenharia de etapas; a restauração da vi
 
 o plano de sua patologia mais comum: a coleção de técnicas estimadas aplicadas ao caso por afinidade do profissional. A derreflexão aplicada porque o aluno gosta dela, o diário porque é simples — técnicas sem alvo correspondente são gestos sem justificativa, e gestos sem justificativa não se revisam. Para o aluno, a verificação é tabular: cada linha do plano declara alvo, estratégia e critério —
 
-a ausência de qualquer coluna denuncia a linha como enfeite. Por fim, alvos e estratégias ensinam que planejar é casar diagnóstico existencial com gesto técnico: o plano certo é o casamento dessas duas colunas, linha por linha. Dessa forma, Alvos de sentido e — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteudo da aula e se transforma em
+a ausência de qualquer coluna denuncia a linha como enfeite. Por fim, alvos e estratégias ensinam que planejar é casar diagnóstico existencial com gesto técnico: o plano certo é o casamento dessas duas colunas, linha por linha. Dessa forma, Alvos de sentido e — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Alvos de sentido e no contexto de planejamento de intervenções, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Alvos de sentido e, como se faz em
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Alvos de sentido e estratégias correspondentes, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Alvos de sentido e, como se faz em
 
-planejamento de intervenções, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Alvos de sentido e dentro de planejamento de intervenções tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+planejamento de intervenções, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Alvos de sentido e estratégias correspondentes também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 3. PLANEJAMENTO PERSONALIZADO: METAS E PRAZOS
 
@@ -131,9 +131,9 @@ A flexibilidade informada é a cláusula de revisão: o plano muda quando as evi
 
 proporcionalidade examina condições reais — saúde, tempo, recursos — e não concede à evitação o direito de redigir o plano. Para o aluno, a verificação tripla é obrigatória em cada plano: a meta cabe na estrutura da pessoa, o prazo cabe no tempo da elaboração, a revisão está declarada? Dessa forma, Planejamento personalizado: metas e — trabalhado aqui a partir de planejamento de intervenções —
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Planejamento personalizado: metas e no contexto de planejamento de intervenções, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Planejamento personalizado: metas e no contexto de planejamento de intervenções, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro
 
-realizado. Investir tempo em Planejamento personalizado: metas e, como se faz em planejamento de intervenções, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Planejamento personalizado: metas e em planejamento de intervenções faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+realizado. Investir tempo em Planejamento personalizado: metas e prazos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse cuidado constante com Planejamento personalizado: metas e em planejamento de intervenções faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. RITMOS DO TRABALHO E CRITÉRIOS DE REVISÃO
 
@@ -143,11 +143,11 @@ as retrospectivas quando há segurança para abri-las. O profissional propõe te
 
 seu prazo de leitura e sua consequência declarada: manter, ajustar, intensificar ou rever a formulação. Note que critérios sem consequência declarada são decoração metodológica: a revisão que não pode mudar o plano não é revisão — é cerimônia. O plano sério sabe de antemão o que cada resultado o faria fazer de diferente. Para o aluno, a pergunta de condução é sempre a
 
-da consequência: se este critério não se mover até o prazo, o que exatamente farei de distinto? A resposta prévia é o que separa o plano da lista de intenções. Dessa forma, Ritmos do trabalho e — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+da consequência: se este critério não se mover até o prazo, o que exatamente farei de distinto? A resposta prévia é o que separa o plano da lista de intenções. Esse cuidado com Ritmos do trabalho e critérios de revisão sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Ritmos do trabalho e no contexto de planejamento de intervenções, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Ritmos do trabalho e, no estudo de planejamento de intervenções.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Ritmos do trabalho e critérios de revisão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Investir tempo em Ritmos do trabalho e critérios de revisão de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Ritmos do trabalho e, como se faz em planejamento de intervenções, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Ritmos do trabalho e critérios de revisão significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 5. DOCUMENTAÇÃO DE PLANOS E PLANEJAR BEM
 
@@ -159,9 +159,9 @@ cabeça do profissional — a proteção contra o esquecimento, a deriva e a aut
 
 ou só faz sentido dentro da minha cabeça? Por fim, documentar planos fecha a aula com a síntese prática do curso: a formulação vira ação, a ação vira verificação, a verificação vira revisão — e o ciclo documentado é o que separa o cuidado planejado da boa intenção. Dessa forma, Documentação de planos e — trabalhado aqui a partir de planejamento de intervenções — deixa
 
-de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Documentação de planos e no contexto de planejamento de intervenções, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Documentação de planos e planejar bem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
-Investir tempo em Documentação de planos e, como se faz em planejamento de intervenções, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Documentação de planos e em planejamento de intervenções faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Documentação de planos e planejar bem significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente. Esse cuidado constante com Documentação de planos e em planejamento de intervenções faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,14 +169,14 @@ Traduza a formulação de um caso fictício qualquer em plano completo: alvos de
 
 se torna. O exercício deve mostrar por que as três colunas são inseparáveis. Em seguida, submeta um plano hipotético ao teste triplo: a meta cabe na estrutura da pessoa, o prazo cabe no tempo da elaboração, a revisão está declarada com consequência? Para cada resposta negativa, produza a correção. Por último, redija um parágrafo sobre a documentação de planos como cuidado, sem reduzi-la a burocracia.
 
-declarando os elementos mínimos que você registrará. O parágrafo deve concluir com a pergunta de leitura por terceiros aplicada ao seu último plano. Dessa forma, Atividade e leitura — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+declarando os elementos mínimos que você registrará. O parágrafo deve concluir com a pergunta de leitura por terceiros aplicada ao seu último plano. Dessa forma, Atividade e leitura — trabalhado aqui a partir de planejamento de intervenções — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de planejamento de intervenções, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em planejamento de intervenções, significa construir uma base solida para as proximas etapas da formacao.
+Ao aprofundar Atividade e leitura no contexto de planejamento de intervenções, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em planejamento de intervenções, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de planejamento de intervenções tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de planejamento de intervenções.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de planejamento de intervenções também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de planejamento de intervenções.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em planejamento de intervenções que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ÉTICA, LIMITES E ENCAMINHAMENTOS
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em planejamento de intervenções que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ÉTICA, LIMITES E ENCAMINHAMENTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -192,7 +192,7 @@ mais perigoso: o profissional que não sabe o que não sabe produz intervençõe
 
 o que pede que não é meu papel dar, e o que pede que me toca onde não devo responder? Por fim, conhecer os limites ensina que a ética começa antes da técnica: é a fronteira examinada que autoriza o trabalho dentro dela. Dessa forma, Conhecer os próprios limites — trabalhado aqui a partir de ética, limites e encaminhamentos — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Conhecer os próprios limites no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Conhecer os próprios limites no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. QUANDO E COMO ENCAMINHAR
 
@@ -204,9 +204,9 @@ com o paciente — o que se constatou, por que outro cuidado é necessário, com
 
 encaminhar não encerra a responsabilidade: encerra um papel e abre outro — o de acompanhar a transição, sustentar o vínculo onde ele cabe, e retomar o trabalho logoterápico quando a rede o reassumir. Para o aluno, o protocolo mental é o de quatro passos: reconhecer o sinal, nomear o destino, conversar com a pessoa, documentar e articular. Saltar qualquer passo produz os fracassos conhecidos.
 
-Dessa forma, Quando e como encaminhar — trabalhado aqui a partir de ética, limites e encaminhamentos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Quando e como encaminhar no contexto de ética, limites e encaminhamentos, o aluno amplia seu
+Dessa forma, Quando e como encaminhar — trabalhado aqui a partir de ética, limites e encaminhamentos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Quando e como encaminhar no contexto de ética, limites e encaminhamentos, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Quando e como encaminhar, como se faz em ética, limites e encaminhamentos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Quando e como encaminhar, como se faz em ética, limites e encaminhamentos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. SIGILO E CONSENTIMENTO
 
@@ -216,11 +216,11 @@ grave, proteção de vulneráveis, determinações formais — declaradas ao pac
 
 prestação de contas, proporcionais à necessidade, guardados com o rigor que o material íntimo exige. Note que os três deveres se articulam: o sigilo define o que pode sair da sala; o consentimento define o que pode ser feito dentro dela; a documentação define o que fica registrado dos dois. Quebrar qualquer um deles compromete os outros dois — e o paciente percebe a quebra
 
-muito antes de poder nomeá-la. Para o aluno, a verificação é operacional: este caso tem sigilo declarado com suas exceções, consentimento informado e vivo, documentação proporcional e segura? Três respostas afirmativas são a condição mínima de qualquer plano. Dessa forma, Sigilo e consentimento — trabalhado aqui a partir de ética, limites e encaminhamentos — deixa de ser apenas um conteudo da aula e se transforma
+muito antes de poder nomeá-la. Para o aluno, a verificação é operacional: este caso tem sigilo declarado com suas exceções, consentimento informado e vivo, documentação proporcional e segura? Três respostas afirmativas são a condição mínima de qualquer plano. Dessa forma, Sigilo e consentimento — trabalhado aqui a partir de ética, limites e encaminhamentos — deixa de ser apenas um conteúdo da aula e se transforma
 
-em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sigilo e consentimento no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Sigilo e consentimento, no estudo de ética.
+em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sigilo e consentimento no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sigilo e consentimento, no estudo de ética.
 
-limites e encaminhamentos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Sigilo e consentimento em ética, limites e encaminhamentos que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+limites e encaminhamentos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Sigilo e consentimento em ética, limites e encaminhamentos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 4. DILEMAS ÉTICOS COMUNS
 
@@ -230,11 +230,11 @@ desde o módulo de ética com a disciplina da pergunta aberta e da autoria do pa
 
 o profissional que se compensa com essa centralidade — a ser trabalhado na supervisão, com os gestos de autonomia progressiva já estudados. Note que nenhum dos três dilemas se resolve por intenção pura: resolvem-se por estruturas — supervisão, contratos claros, revisão de casos — que tornam o desvio visível antes de se tornar dano. A ética da prática é, em grande parte, a arquitetura que
 
-facilita fazer o certo. Para o aluno, a regra é a da nomeação precoce: o dilema nomeado na supervisão é manejável; o dilema escondido torna-se conduta. E condutas escondidas são o material de que os processos éticos são feitos. Dessa forma, Dilemas éticos comuns — trabalhado aqui a partir de ética, limites e encaminhamentos — deixa de ser apenas um conteudo da aula e se
+facilita fazer o certo. Para o aluno, a regra é a da nomeação precoce: o dilema nomeado na supervisão é manejável; o dilema escondido torna-se conduta. E condutas escondidas são o material de que os processos éticos são feitos. Dessa forma, Dilemas éticos comuns — trabalhado aqui a partir de ética, limites e encaminhamentos — deixa de ser apenas um conteúdo da aula e se
 
-transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Dilemas éticos comuns no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Dilemas éticos comuns, no estudo de
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Dilemas éticos comuns no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Dilemas éticos comuns, no estudo de
 
-ética, limites e encaminhamentos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formacao em ética, limites e encaminhamentos, Dilemas éticos comuns sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+ética, limites e encaminhamentos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em ética, limites e encaminhamentos, Dilemas éticos comuns será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 5. ÉTICA COMO PRÁTICA DIÁRIA
 
@@ -244,11 +244,11 @@ de escopo antes de aceitar um caso novo; a revisão do consentimento quando o tr
 
 supervisão continuada, revisão de casos, documentação examinável — o próximo módulo deste curso as desenha como desenvolvimento profissional. A ética solitária, sem estruturas, depende da força de vontade do profissional no seu pior dia. Para o aluno, a verificação é a da rotina: que gestos éticos diários compõem minha prática atual — e quais deles faltam, por preguiça, pressa ou estrutura ausente? Por fim, a
 
-ética como prática diária fecha a aula com a definição operacional do curso inteiro: ser logoterapeuta responsável não é saber a teoria — é repetir, a cada sessão, os gestos que a teoria exige. Dessa forma, Ética como prática diária — trabalhado aqui a partir de ética, limites e encaminhamentos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+ética como prática diária fecha a aula com a definição operacional do curso inteiro: ser logoterapeuta responsável não é saber a teoria — é repetir, a cada sessão, os gestos que a teoria exige. Dessa forma, Ética como prática diária — trabalhado aqui a partir de ética, limites e encaminhamentos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Ética como prática diária no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Ética como prática diária, no estudo de ética, limites
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ética como prática diária no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Ética como prática diária, no estudo de ética, limites
 
-e encaminhamentos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Ética como prática diária em ética, limites e encaminhamentos que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+e encaminhamentos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Ética como prática diária em ética, limites e encaminhamentos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,12 +258,12 @@ e a articulação. O protocolo deve terminar com a frase de continuidade que sus
 
 não apenas em intenção. Por último, redija um parágrafo sobre o sigilo com suas exceções declaradas, incluindo a conversa inicial com um paciente fictício sobre os limites do sigilo. O parágrafo deve concluir com a pergunta que você fará a si mesmo antes de quebrar qualquer sigilo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de ética, limites
 
-e encaminhamentos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+e encaminhamentos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de ética, limites e encaminhamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de ética, limites e encaminhamentos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em ética, limites e encaminhamentos.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de ética, limites e encaminhamentos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em ética, limites e encaminhamentos.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de ética, limites e encaminhamentos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`SUPERVISÃO E DESENVOLVIMENTO CONTINUADO
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ética, limites e encaminhamentos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `SUPERVISÃO E DESENVOLVIMENTO CONTINUADO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ não é punição nem desconfiança institucional: é a condição de qualquer o
 
 da formação — e o que acontece com ela sem nenhuma? Por fim, a supervisão continuada ensina que a formação termina; a calibração, não: o profissional formado é o que mantém o próprio instrumento examinado pela vida inteira da prática. Dessa forma, Supervisão continuada como calibração — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Supervisão continuada como calibração no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Supervisão continuada como calibração no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. FORMATOS DE SUPERVISÃO
 
@@ -289,11 +289,11 @@ formação equivalente examinando os casos uns dos outros, com a vantagem da ide
 
 a intervisão e os grupos na prática consolidada, como manutenção e aprofundamento. O profissional que só conhece um formato empobrece sua calibração — e o que não conhece nenhum a abandonou. Para o aluno, o desenho pessoal combina os formatos em sequência: supervisão densa na entrada da prática, formatos coletivos na consolidação, retorno à supervisão individual diante de territórios novos — contextos, populações, dilemas.
 
-Por fim, os formatos de supervisão ensinam que calibrar-se é uma decisão arquitetônica: escolhem-se os espaços, as cadências e as pessoas — antes que a descalibração os escolha a nós. Dessa forma, Formatos de supervisão — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os formatos de supervisão ensinam que calibrar-se é uma decisão arquitetônica: escolhem-se os espaços, as cadências e as pessoas — antes que a descalibração os escolha a nós. Dessa forma, Formatos de supervisão — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Formatos de supervisão no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Formatos de supervisão, como se faz em supervisão e desenvolvimento continuado.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Formatos de supervisão no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Formatos de supervisão, como se faz em supervisão e desenvolvimento continuado.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Formatos de supervisão dentro de supervisão e desenvolvimento continuado tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formatos de supervisão dentro de supervisão e desenvolvimento continuado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 3. GRUPOS DE ESTUDO E FORMAÇÃO CONTINUADA
 
@@ -303,11 +303,11 @@ examinada pela prática, a prática interrogada pela teoria. A formação contin
 
 formulações que se tornaram mais finas, as técnicas melhor indicadas, as comunicações mais proporcionais — e não pelos títulos acumulados. Para o aluno, o programa de desenvolvimento continuado declara suas frentes: o que estudar, com quem, com que cadência, e como a prática será examinada à luz do estudo. Programas sem essa declaração são intenções de consumo. Por fim, grupos de estudo e formação continuada
 
-ensinam que a atualização é um ciclo, e não um evento: lê-se, examina-se a prática, ajusta-se a prática, lê-se de novo — com a supervisão a arbitrar o ciclo. Dessa forma, Grupos de estudo e — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+ensinam que a atualização é um ciclo, e não um evento: lê-se, examina-se a prática, ajusta-se a prática, lê-se de novo — com a supervisão a arbitrar o ciclo. Esse cuidado com Grupos de estudo e formação continuada sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Grupos de estudo e no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Grupos de estudo e, no estudo de supervisão e desenvolvimento continuado.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Grupos de estudo e formação continuada, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Grupos de estudo e formação continuada com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Grupos de estudo e, como se faz em supervisão e desenvolvimento continuado, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Grupos de estudo e formação continuada significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. AUTOCUIDADO DO PROFISSIONAL
 
@@ -317,11 +317,11 @@ de carga e de temas — os casos que me desorganizam e devem ser supervisionados
 
 a supervisão, e a supervisão não substitui o autocuidado: são calibrações distintas — uma examina o trabalho, a outra sustenta o trabalhador. Confundi-las produz profissionais bem supervisionados e esgotados, ou bem descansados e descalibrados. Para o aluno, o plano de autocuidado é pessoal e declarado: carga, temas-limite, rede, trabalho pessoal quando indicado — revisto com a mesma periodicidade da supervisão. O que não é examinado.
 
-na prática, não existe. Por fim, o autocuidado fecha a frente prática da aula com sua tese de ofício: cuidar do instrumento é parte do cuidado com quem é cuidado por ele. Dessa forma, Autocuidado do profissional — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+na prática, não existe. Por fim, o autocuidado fecha a frente prática da aula com sua tese de ofício: cuidar do instrumento é parte do cuidado com quem é cuidado por ele. Dessa forma, Autocuidado do profissional — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Autocuidado do profissional no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Autocuidado do profissional, no estudo de supervisão e desenvolvimento continuado.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Autocuidado do profissional no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Autocuidado do profissional, no estudo de supervisão e desenvolvimento continuado.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Autocuidado do profissional, como se faz em supervisão e desenvolvimento continuado, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Autocuidado do profissional, como se faz em supervisão e desenvolvimento continuado, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. SEGURANÇA CONTRA A ESTAGNAÇÃO
 
@@ -333,9 +333,9 @@ não é o oposto da humildade: é a sua consequência. O profissional que se sab
 
 está dentro de um ciclo vivo de supervisão, estudo e autocuidado — ou estacionada na zona de conforto da experiência acumulada? Por fim, a segurança contra a estagnação fecha a aula ligando o desenvolvimento ao caráter: o logoterapeuta formado é o que continua se formando — e a prática, essa é a tese, é o lugar onde essa formação permanente se verifica.
 
-Dessa forma, Segurança contra a estagnação — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Segurança contra a estagnação no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu
+Dessa forma, Segurança contra a estagnação — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Segurança contra a estagnação no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Segurança contra a estagnação, no estudo de supervisão e desenvolvimento continuado, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Segurança contra a estagnação, no estudo de supervisão e desenvolvimento continuado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,14 +343,14 @@ Desenhe seu sistema pessoal de calibração para os primeiros cinco anos de prá
 
 uma de prática examinada — com a cadência e o produto verificável de cada uma. O programa deve mostrar como cada frente alimenta as outras. Em seguida, tome os sinais de estagnação e aplique-os, com honestidade declarada, a um profissional fictício experiente: que carimbos, que hábitos, que perguntas abandonadas — e que gesto de desenvolvimento corresponderia a cada um. O exercício deve terminar sem autocomplacência.
 
-Por último, redija um parágrafo sobre o autocuidado como manutenção do instrumento, declarando suas frentes pessoais. O parágrafo deve concluir com a pergunta de revisão periódica que você fará sobre a própria carga e os próprios temas-limite. Dessa forma, Atividade e leitura — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um conteudo da aula e se transforma em
+Por último, redija um parágrafo sobre o autocuidado como manutenção do instrumento, declarando suas frentes pessoais. O parágrafo deve concluir com a pergunta de revisão periódica que você fará sobre a própria carga e os próprios temas-limite. Dessa forma, Atividade e leitura — trabalhado aqui a partir de supervisão e desenvolvimento continuado — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de supervisão e
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de supervisão e desenvolvimento continuado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de supervisão e
 
-desenvolvimento continuado, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em supervisão e desenvolvimento continuado, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+desenvolvimento continuado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em supervisão e desenvolvimento continuado, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
-Esse aprofundamento em Atividade e leitura dentro de supervisão e desenvolvimento continuado tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Atividade e leitura em supervisão e desenvolvimento continuado faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`INTEGRAÇÃO EXISTENCIAL PROFISSIONAL
+Esse aprofundamento em Atividade e leitura dentro de supervisão e desenvolvimento continuado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em supervisão e desenvolvimento continuado faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `INTEGRAÇÃO EXISTENCIAL PROFISSIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -366,7 +366,7 @@ Note que a dimensão existencial integrada não profissionaliza a vida pessoal n
 
 campo: em que território profissional principal exercerei esta dimensão — e com que escopo, método e rede? Por fim, integrar a dimensão existencial ensina que o curso não formou um técnico de aplicação: formou um profissional cuja escuta passou a ouvir, também, a direção das vidas que atende. Dessa forma, Integrar a dimensão existencial — trabalhado aqui a partir de integração existencial profissional — deixa
 
-de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Integrar a dimensão existencial no contexto de integração existencial profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Integrar a dimensão existencial à prática, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. SÍNTESE DOS PERCURSOS DO CURSO
 
@@ -378,9 +378,9 @@ o repertório de gestos e suas indicações. O arco aplicado: clínica, educaç�
 
 Diante de um caso real, a pergunta é sempre a de localização: em que arco este sofrimento se situa — e que gestos esse arco autoriza? Para o aluno, a síntese é um exercício de nomeação: poder dizer, sobre a própria prática, que gesto vem de que arco — e por que aquele arco é o território correto do gesto.
 
-Dessa forma, Síntese dos percursos do — trabalhado aqui a partir de integração existencial profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Síntese dos percursos do no contexto de integração existencial profissional, o aluno amplia seu repertorio
+Investir tempo em Síntese dos percursos do curso significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Síntese dos percursos do no contexto de integração existencial profissional, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Síntese dos percursos do, no estudo de integração existencial profissional, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Síntese dos percursos do curso significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 3. COERÊNCIA ENTRE VALORES PROFISSIONAIS E PESSOAIS
 
@@ -392,9 +392,9 @@ a anestesiar os dos outros com otimismo. Note que a coerência não é simetria:
 
 o exercício correspondente é o inventário honesto: que valores pessoais sustentam minha escolha profissional, onde eles divergem do que pratico, e que material meu os pacientes tocarão com mais força — para levar à supervisão e ao trabalho pessoal. Por fim, a coerência entre valores ensina que o profissional é a primeira elucidação do seu trabalho: quem se examina escuta melhor; quem se esconde, projeta.
 
-Dessa forma, Coerência entre valores profissionais — trabalhado aqui a partir de integração existencial profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Coerência entre valores profissionais no contexto de integração existencial profissional, o aluno amplia seu repertorio
+Dessa forma, Coerência entre valores profissionais e pessoais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Coerência entre valores profissionais no contexto de integração existencial profissional, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Coerência entre valores profissionais, no estudo de integração existencial profissional, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Coerência entre valores profissionais e pessoais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 4. PRÓXIMOS PASSOS: ESPECIALIZAÇÃO, PRÁTICA, COMUNIDADE
 
@@ -404,25 +404,25 @@ A prática supervisionada prolongada é o adensamento do ofício: casos reais, s
 
 modestas da própria prática. O logoterapeuta formado não é apenas um consumidor de formação: é um produtor de condições de sentido nos seus territórios. Note que os três passos se articulam em qualquer ordem, conforme a trajetória: a especialização pode preceder a prática intensa, a contribuição pode começar cedo. O que não se adia é o exame: cada passo é acompanhado de supervisão e documentação.
 
-como este curso estabeleceu desde o primeiro módulo. Para o aluno, o plano de próximos passos declara: território de especialização, formato de prática supervisionada, primeira contribuição comunitária — com prazos proporcionais e revisão declarada. Dessa forma, Próximos passos: especialização, prática, — trabalhado aqui a partir de integração existencial profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+como este curso estabeleceu desde o primeiro módulo. Para o aluno, o plano de próximos passos declara: território de especialização, formato de prática supervisionada, primeira contribuição comunitária — com prazos proporcionais e revisão declarada. Dessa forma, Próximos passos: especialização, prática, — trabalhado aqui a partir de integração existencial profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Próximos passos: especialização, prática, no contexto de integração existencial profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Próximos passos: especialização, prática,, como se faz em integração existencial profissional.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Próximos passos: especialização, prática, comunidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Próximos passos: especialização, prática, comunidade com método ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Próximos passos: especialização, prática, dentro de integração existencial profissional tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Próximos passos: especialização, prática, comunidade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 5. A FORMAÇÃO É COMEÇO; A PRÁTICA, O LUGAR DA REALIZAÇÃO
 
-A formação é começo — a prática, o lugar onde o sentido se realiza. Essa é a tese de fechamento do curso inteiro, e sua formulação devolve ao aluno a responsabilidade que os módulos foram construindo: nenhum certificado realiza sentido algum; sentidos realizam-se em vidas — as dos pacientes, dos alunos, das organizações — e na vida do próprio profissional. A prática
+Observar com método amplia a precisão com método com critério ao longo do tempo. Essa é a tese de fechamento do curso inteiro, e sua formulação devolve ao aluno a responsabilidade que os módulos foram construindo: nenhum certificado realiza sentido algum; sentidos realizam-se em vidas — as dos pacientes, dos alunos, das organizações — e na vida do próprio profissional. A prática
 
 como lugar da realização tem uma consequência que o aluno deve guardar: o que foi aprendido aqui só se verifica no exercício — nas formulações examinadas, nos planos revisados, nos dilemas levados à supervisão, nos engajamentos dos outros que renasceram sob o seu acompanhamento. A teoria sem prática é erudição; a prática sem teoria é hábito. O logoterapeuta é a síntese disciplinada das duas.
 
-Note que o fechamento não é uma cerimônia de conclusão: é uma transferência de jurisdição. A formação entrega ao aluno o método, as fronteiras e os instrumentos; a prática lhe devolve, sessão após sessão, as perguntas que a formação não podia antecipar — e a supervisão, o estudo e o autocuidado são os lugares onde essas perguntas serão trabalhadas pela vida inteira. Para o aluno.
+Note que o fechamento não é uma cerimônia de conclusão: é uma transferência de jurisdição. Compreender o contexto de vida da pessoa atendida amplia a precisão das interpretações e das escolhas técnicas. Com método, a observação sistemática dos efeitos do trabalho orienta ajustes finos que melhoram resultados ao longo do tempo com método de forma consistente ao longo do tempo.
 
 a última pergunta do curso é a primeira da prática: diante da próxima pessoa que o procurar, o que a minha escuta fará com a busca dela — e de que arco do mapa ela virá? Por fim, a integração existencial fecha a formação com a sua tese antropológica repetida como compromisso profissional: o ser humano busca sentido — e o logoterapeuta existe para ajudar
 
-essa busca a encontrar, nas vidas concretas, os seus endereços. Dessa forma, A formação é começo; — trabalhado aqui a partir de integração existencial profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A formação é começo; no contexto de integração existencial profissional.
+essa busca a encontrar, nas vidas concretas, os seus endereços. Dessa forma, A formação é começo; a prática, o lugar da realização deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional ao longo do tempo. Ao aprofundar esse tema, o aluno amplia seu repertório.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em A formação é começo;, como se faz em integração existencial profissional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A formação é começo; a prática, o lugar da realização sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
 6. ATIVIDADE E LEITURA
 
@@ -432,9 +432,9 @@ que seus pacientes tocarão com mais força — com o destino de supervisão ou 
 
 escopo e na sua vida real. Por último, redija a página de fechamento do seu percurso: o que a formação lhe entregou, o que a prática lhe exigirá, e a primeira pergunta que você fará à próxima pessoa que procurar o seu cuidado. O texto deve terminar sem cerimônia — com a pergunta aberta. Dessa forma, Atividade e leitura —
 
-trabalhado aqui a partir de integração existencial profissional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de integração existencial profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com
+trabalhado aqui a partir de integração existencial profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de integração existencial profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com
 
-mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de integração existencial profissional, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em integração existencial profissional.
+mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de integração existencial profissional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em integração existencial profissional.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de integração existencial profissional tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de integração existencial profissional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`
 ];

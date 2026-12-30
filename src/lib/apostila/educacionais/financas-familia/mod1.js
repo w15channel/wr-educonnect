@@ -30,7 +30,7 @@ e preserve a liberdade de quem teme a rigidez. Acordos assim funcionam porque na
 
 precisam ser conhecidos. Quando cada pessoa sabe o que o dinheiro representa para as outras, as decisões deixam de parecer capricho ou teimosia e passam a ser lidas como tentativas legítimas de proteger o que importa. Dessa forma, Cada pessoa traz uma — trabalhado aqui a partir de dinheiro, emoções e conversas — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cada pessoa traz uma no contexto de dinheiro, emoções e conversas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cada pessoa traz uma história sobre dinheiro, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 3. ESCOLHA O MOMENTO CALMO PARA CONVERSAR
 
@@ -44,7 +44,7 @@ Famílias que aprendem a pausar em vez de explodir constroem um histórico de co
 
 cada um anotará três despesas esquecidas até lá — dá à família a sensação de movimento, que é o oposto exato da paralisia que as brigas financeiras costumam produzir. Conversas difíceis bem conduzidas terminam em tarefas, não em mágoas arquivadas. Dessa forma, Escolha o momento calmo — trabalhado aqui a partir de dinheiro, emoções e conversas — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escolha o momento calmo no contexto de dinheiro, emoções e conversas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escolha o momento calmo para conversar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 4. FRASES NA PRIMEIRA PESSOA, SEM ACUSAÇÕES
 
@@ -58,7 +58,7 @@ porque grande parte dos conflitos nasce de conclusões apressadas sobre intenç�
 
 Regras assim, combinadas em um momento calmo, protegem as conversas difíceis futuras dos dois maiores venenos: a decisão unilateral e a cobrança retroativa. Com essas proteções, até os assuntos mais delicados encontram um caminho menos doloroso para serem resolvidos. Dessa forma, Frases na primeira pessoa, — trabalhado aqui a partir de dinheiro, emoções e conversas — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Frases na primeira pessoa, no contexto de dinheiro, emoções e conversas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Frases na primeira pessoa, sem acusações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. QUANDO O TABU CAI, A FAMÍLIA RESOLVE JUNTO
 
@@ -72,7 +72,7 @@ A educação financeira mais poderosa não acontece em aulas formais: acontece n
 
 Cada conversa tranquila sobre dinheiro é uma prova, arquivada pela família, de que o tema pode ser falado sem desastre. É esse histórico que, com o tempo, transforma o assunto mais evitado da casa no mais bem administrado deles. Dessa forma, Quando o tabu cai, — trabalhado aqui a partir de dinheiro, emoções e conversas — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Quando o tabu cai, no contexto de dinheiro, emoções e conversas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Quando o tabu cai, a família resolve junto, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente.
 
 6. ATIVIDADE PRÁTICA: SUA PRIMEIRA CONVERSA
 
@@ -86,8 +86,7 @@ acessível à família: na próxima conversa, ele será o ponto de partida, não
 
 e o tabu definitivamente cai quando o tema ganha endereço fixo na agenda da família. Dinheiro com conversa vira problema administrável; dinheiro sem conversa vira sofrimento silencioso — e a escolha está, literalmente, na sua agenda. Dessa forma, Atividade prática: sua primeira — trabalhado aqui a partir de dinheiro, emoções e conversas — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: sua primeira no contexto de dinheiro, emoções e conversas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: sua primeira conversa, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.`,
   `O ORÇAMENTO DA FAMÍLIA: POR ONDE COMEÇAR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -118,7 +117,7 @@ vazamentos que somados equivalem a uma conta inteira. A família que faz esse le
 
 morais ao lado de cada item. Julgamento nesta etapa envenena o processo inteiro: as pessoas passam a esconder informações, e o mapa volta a ser ficção bem-intencionada, em vez de fotografia útil para decidir o mês seguinte. Dessa forma, Anote a renda e — trabalhado aqui a partir de o orçamento da família: — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Anote a renda e no contexto de o orçamento da família:, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Anote a renda e liste os gastos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 3. SEPARE EM CATEGORIAS COMPREENSÍVEIS
 
@@ -146,7 +145,7 @@ sustentada, vira em um ano a base de uma reserva que muda a relação da famíli
 
 e famílias com boa renda quebram exatamente assim. Destinar a sobra a metas, reservas e lazer consciente é o outro lado da mesma sabedoria: orçamento não serve apenas para cortar, serve para direcionar o que entra rumo ao que a família realmente valoriza. Dessa forma, Compare os dois lados — trabalhado aqui a partir de o orçamento da família: — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Compare os dois lados no contexto de o orçamento da família:, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Compare os dois lados com calma, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. O ORÇAMENTO QUE SE REVISA TODO MÊS
 
@@ -160,7 +159,7 @@ esses ajustes transformam a fotografia financeira da família de forma profunda 
 
 começou, a conversa que aconteceu sem briga — alimenta a motivação para continuar revisando. Orçamentos sobrevivem nos lares onde são tratados como ferramentas de parceria, e morrem naqueles onde viram instrumentos de vigilância e cobrança mútua. Dessa forma, O orçamento que se — trabalhado aqui a partir de o orçamento da família: — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O orçamento que se no contexto de o orçamento da família:, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O orçamento que se revisa todo mês, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: O MAPA EM UMA PÁGINA
 
@@ -174,8 +173,7 @@ O hábito começa com uma data, não com uma promessa genérica de melhorar. Par
 
 por todos. E quando o próximo mês chegar com seus desvios naturais, você terá exatamente o que o perfeccionismo nunca entrega: um ponto de partida honesto, do qual melhorar é apenas questão de repetir a revisão. Dessa forma, Atividade prática: o mapa — trabalhado aqui a partir de o orçamento da família: — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: o mapa no contexto de o orçamento da família:, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: o mapa em uma página, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.`,
   `RENDA, GASTOS E CLAREZA FINANCEIRA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -206,7 +204,7 @@ sobre os totais — evita a situação clássica em que a renda mensal é sufici
 
 ano passado produzem decisões fantasiosas para o mês presente. A fotografia financeira precisa ser refeita a cada mudança relevante de renda, porque o mapa de ontem não navega o território de hoje sem ajustes honestos e rápidos. Dessa forma, Liste todas as fontes — trabalhado aqui a partir de renda, gastos e clareza — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Liste todas as fontes no contexto de renda, gastos e clareza, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Liste todas as fontes de renda, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 3. OS PEQUENOS GASTOS QUE SOMAM MUITO
 
@@ -220,7 +218,7 @@ por exemplo — e compare o total com as grandes despesas do mês. Para a maiori
 
 Cortar um grande gasto dói e exige negociação familiar; eliminar dez pequenos vazamentos invisíveis pode gerar a mesma economia com o conforto de ninguém perceber qualquer perda real de qualidade de vida. Clareza sobre o miúdo é a vitória mais sustentável do orçamento doméstico. Dessa forma, Os pequenos gastos que — trabalhado aqui a partir de renda, gastos e clareza — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Os pequenos gastos que no contexto de renda, gastos e clareza, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Os pequenos gastos que somam muito, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 4. A FOTOGRAFIA HONESTA DA FAMÍLIA
 
@@ -234,7 +232,7 @@ problema de trajetória, não de um mês ruim isolado. E trajetórias se corrige
 
 de um padrão que precisa mudar. Finanças domésticas melhoram quando são observadas com regularidade; pioram quando são evitadas com esperança de que o problema se resolva sozinho no próximo mês, o que raramente acontece em qualquer lar. Dessa forma, A fotografia honesta da — trabalhado aqui a partir de renda, gastos e clareza — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A fotografia honesta da no contexto de renda, gastos e clareza, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A fotografia honesta da família, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 5. COM OS MESMOS NÚMEROS, DECISÕES MELHORES
 
@@ -246,9 +244,9 @@ conjunto. A confiança cresce junto com a organização, porque transparência r
 
 E decisões melhores incluem saber dizer não com serenidade: quando a fotografia mostra a margem real, recusar um gasto além dela deixa de ser mesquinhez aos olhos da família e passa a ser fidelidade ao plano comum. Ninguém se sente pessoalmente rejeitado por um não que nasce dos números compartilhados. Clareza protege relacionamentos exatamente assim: tira as decisões do terreno da vontade pessoal e
 
-as coloca no terreno dos acordos coletivos. Dessa forma, Com os mesmos números, — trabalhado aqui a partir de renda, gastos e clareza — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Com os mesmos números, no contexto de renda, gastos e clareza, o
+as coloca no terreno dos acordos coletivos. Investir tempo em Com os mesmos números, decisões melhores significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Com os mesmos números, no contexto de renda, gastos e clareza, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Com os mesmos números,, como se faz em renda, gastos e clareza, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Com os mesmos números, decisões melhores significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: RAIO-X FINANCEIRO
 
@@ -263,7 +261,6 @@ Esse exercício de comparação mensal é o coração da clareza financeira dom�
 memória consegue contar com precisão: a trajetória real da sua família entre a confusão e a clareza. E quando a próxima decisão difícil sobre dinheiro aparecer, a pasta estará lá para transformá-la de briga de opiniões em decisão informada por evidências compartilhadas. Dessa forma, Atividade prática: raio-x financeiro — trabalhado aqui a partir de renda, gastos e clareza — deixa de ser
 
 apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: raio-x financeiro no contexto de renda, gastos e clareza, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
   `METAS FINANCEIRAS CONSTRUÍDAS EM CONJUNTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -294,7 +291,7 @@ doce na fila do caixa: ela participa do plano em vez de apenas sofrer as restri�
 
 memória coletiva da conversa e impede que, semanas depois, alguém afirme que nunca concordou com determinada meta. Metas escritas com autoria são compromissos; metas apenas faladas são intenções sujeitas a reinterpretação conveniente de cada membro conforme a conveniência do momento. Dessa forma, Pergunte o que todos — trabalhado aqui a partir de metas financeiras construídas em — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Pergunte o que todos no contexto de metas financeiras construídas em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Pergunte o que todos desejam, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 3. TRANSFORME DESEJOS EM METAS COM PRAZO
 
@@ -308,7 +305,7 @@ quando a realidade cobra a diferença, e essa frustração é uma das principais
 
 chegar perto da conclusão que motiva a continuar. Uma meta concluída por vez, com comemoração real ao final, treina a família inteira no ciclo completo de desejar, poupar, conquistar e celebrar — o ciclo que sustenta a motivação por anos. Dessa forma, Transforme desejos em metas — trabalhado aqui a partir de metas financeiras construídas em — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Transforme desejos em metas no contexto de metas financeiras construídas em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Transforme desejos em metas com prazo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 4. DIVIDA EM PASSOS MENSAIS POSSÍVEIS
 
@@ -320,7 +317,7 @@ Revise os passos quando a vida real desviar do plano — porque desviará. Um m�
 
 E proteja os passos mensais como compromissos com nome e data, iguais às contas que não podem atrasar. Transferir o valor da meta no mesmo dia em que o salário cai, antes de qualquer gasto voluntário, é a técnica mais testada de famílias que realmente concluem metas: o que é separado primeiro não compete com o resto do mês, e
 
-o plano avança mesmo quando a vontade de gastar aparece no caminho. Dessa forma, Divida em passos mensais — trabalhado aqui a partir de metas financeiras construídas em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Divida em passos
+o plano avança mesmo quando a vontade de gastar aparece no caminho. Dessa forma, Divida em passos mensais possíveis deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Divida em passos
 
 mensais no contexto de metas financeiras construídas em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Divida em passos mensais em metas financeiras construídas em faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -350,8 +347,7 @@ um jantar, uma experiência que todos valorizem. Saber o que espera no fim do ca
 
 construídas juntas motivam muito mais do que regras impostas: elas transformam cada economia invisível em um ato de construção coletiva, com destino, prazo, passos e celebrações. É assim que uma família sai do modo de sobrevivência financeira e entra no modo de projeto de vida compartilhado. Dessa forma, Atividade prática: a meta — trabalhado aqui a partir de metas financeiras construídas em — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: a meta no contexto de metas financeiras construídas em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: a meta da família, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.`,
   `CADA FAMÍLIA TEM UM JEITO: ADAPTAR OS PRINCÍPIOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ depois a revisão mensal, depois a reserva de emergência, conforme a sua realid
 
 o sonho da viagem finalmente com data. Essa frase é o norte ao qual voltar sempre que o sistema pedir ajustes ou a motivação oscilar. Cada família tem um jeito — e, a partir de hoje, a sua família tem o seu, começando pelo possível, sustentado pelos princípios, e feito sob medida para a vida que vocês realmente levam. Dessa forma, Atividade prática: seu orçamento
 
-— trabalhado aqui a partir de cada família tem um — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Atividade prática: seu orçamento em cada família tem um faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
+— trabalhado aqui a partir de cada família tem um — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Atividade prática: seu orçamento em cada família tem um faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`
 ];

@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`CONTATO COM O AGORA
+  `CONTATO COM O AGORA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -44,9 +44,9 @@ são oferecidas com os seus indicadores declarados e medidos — exatamente como
 
 Por fim, as evidências ensinam que presença se mede e prediz: regulação melhor onde o contato cresce — o processo central tem dados. Dessa forma, Evidências sobre presença e — trabalhado aqui a partir de contato com o agora — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a condução do trabalho profissional. Ao aprofundar Evidências sobre presença e no contexto de contato com o agora, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências sobre presença e, no estudo de contato com o agora.
+planejamento e a condução do trabalho profissional. Ao aprofundar Evidências sobre presença e atenção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Evidências sobre presença e atenção com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências sobre presença e, como se faz em contato com o agora, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Evidências sobre presença e atenção sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. PRESENÇA VERSUS DISTRAÇÃO
 
@@ -72,9 +72,9 @@ fecha o arco com a aceitação do módulo anterior: a abertura contata a experi�
 
 com o resíduo do momento percebido? Por fim, o solo fecha a aula ligando presença a ação: o contato com o agora fundamenta o fazer — a ação efetiva só acontece no presente. Dessa forma, O solo da ação — trabalhado aqui a partir de contato com o agora — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O solo da ação no contexto de contato com o agora, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O solo da ação, como se faz em contato com
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O solo da ação efetiva, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em O solo da ação, como se faz em contato com
 
-o agora, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O solo da ação dentro de contato com o agora também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+o agora, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O solo da ação efetiva também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,7 +89,7 @@ Ao aprofundar Atividade e leitura no contexto de contato com o agora, o aluno am
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em contato com o agora, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de contato com
 
 o agora também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em contato com o agora que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`FLEXIBILIDADE ATENCIONAL
+  `FLEXIBILIDADE ATENCIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -151,7 +151,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. RECURSO DE VIDA
 
-Atenção flexível é recurso de vida — e treiná-la melhora tudo o que se faz. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a capacidade atencional é o recurso transversal da vida inteira. A transversalidade se verifica nos territórios: o desempenho que melhora com os três verbos —; a regulação que se sustenta
+O registro cuidadoso das sessões sustenta a memória do processo e qualifica as decisões seguintes. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a capacidade atencional é o recurso transversal da vida inteira. A transversalidade se verifica nos territórios: o desempenho que melhora com os três verbos —; a regulação que se sustenta
 
 pela atenção governada —; e a vida cotidiana que se alarga quando o presente é habitado. Cada território corresponde a uma aplicação funcionando — o recurso é o mesmo, os endereços são todos os da vida. Note que a tese fecha o arco com o hexágono: a flexibilidade atencional é a versão operacional do contato com o presente — o processo central tornado habilidade treinável.
 
@@ -176,7 +176,7 @@ passa a reconhecer com mais clareza padrões, riscos e oportunidades de interven
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de flexibilidade atencional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de
 
 atenção a Atividade e leitura em flexibilidade atencional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário. Ao longo da formação em flexibilidade atencional, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`PRÁTICAS DE PRESENÇA
+  `PRÁTICAS DE PRESENÇA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -190,9 +190,9 @@ no agora — a sensação dos pés no chão, a água na mão, o som da sala — 
 
 Note que os três formatos compartilham a mesma gradação: o formal constrói a versão; a ancoragem a mantém; a atividade a transfere. A presença instalada é a composição dos três. Para o aluno, a pergunta inaugural diante do repertório é a do cotidiano: que prática cabe na vida desta pessoa — no seu tempo, no seu corpo, nas suas rotinas? Por fim.
 
-as práticas ensinam que o presente se instala no cotidiano: formal, ancorado e em atividades — o agora mora nos dias comuns. Dessa forma, Instalar o agora no — trabalhado aqui a partir de práticas de presença — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+as práticas ensinam que o presente se instala no cotidiano: formal, ancorado e em atividades — o agora mora nos dias comuns. Investir tempo em Instalar o agora no cotidiano significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Instalar o agora no no contexto de práticas de presença, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Instalar o agora no em práticas de presença faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Ao aprofundar Instalar o agora no cotidiano, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado constante com Instalar o agora no em práticas de presença faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. UM REPERTÓRIO DE PRÁTICAS
 
@@ -238,7 +238,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. HÁBITOS DE PRESENÇA REGULAM VIDAS
 
-Presença praticada se torna hábito — e hábitos de presença regulam vidas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a prática sustentada muda a relação com o tempo — e a relação mudada regula a vida. O hábito se verifica nos sinais: a prática que acontece sem a decisão
+Limites claros protegem o atendimento realizado com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a prática sustentada muda a relação com o tempo — e a relação mudada regula a vida. O hábito se verifica nos sinais: a prática que acontece sem a decisão
 
 diária — a rotina instalada —; a atenção que retorna ao presente nas capturas, pelo gesto já aprendido —; e a vida cotidiana percebida com o resíduo completo dos momentos. Cada sinal corresponde a um formato do repertório funcionando: o formal consolidado, a ancoragem automática, a atividade plena tornada modo de vida. Note que a tese fecha o arco com
 
@@ -246,9 +246,9 @@ a flexibilidade atencional: as práticas são os exercícios da capacidade — a
 
 Por fim, os hábitos fecham a aula ligando prática a regulação: presença praticada vira hábito — e o hábito regula a vida inteira. Dessa forma, Hábitos de presença regulam — trabalhado aqui a partir de práticas de presença — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a condução do trabalho profissional. Ao aprofundar Hábitos de presença regulam no contexto de práticas de presença, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Hábitos de presença regulam, no estudo de práticas de presença, sustenta uma
+e a condução do trabalho profissional. Ao aprofundar Hábitos de presença regulam vidas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Hábitos de presença regulam, no estudo de práticas de presença, sustenta uma
 
-prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Hábitos de presença regulam, como se faz em práticas de presença, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Hábitos de presença regulam vidas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,7 +263,7 @@ Ao aprofundar Atividade e leitura no contexto de práticas de presença, o aluno
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em práticas de presença, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de práticas de presença
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em práticas de presença que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PRESENTE E DESEMPENHO
+  `PRESENTE E DESEMPENHO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -331,11 +331,11 @@ chega como consequência do processo, e não como obsessão capturante. Cada sin
 
 Para o aluno, a verificação final é a do segredo: diante da próxima execução deste caso, a atenção está no processo — com a rotina instalada e os verbos exercitados? Por fim, o segredo fecha a aula ligando presença a resultado: presente no que se faz — os bons resultados são a consequência, e não a preocupação. Dessa forma, O segredo dos bons — trabalhado
 
-aqui a partir de presente e desempenho — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O segredo dos bons no contexto de presente e desempenho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
+aqui a partir de presente e desempenho — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O segredo dos bons resultados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método de forma consistente.
 
-riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O segredo dos bons, no estudo de presente e desempenho, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O segredo dos bons, como se faz em presente e desempenho.
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O segredo dos bons resultados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em O segredo dos bons resultados com método ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O segredo dos bons dentro de presente e desempenho também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O segredo dos bons resultados também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de presente e desempenho, o aluno 
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de presente e desempenho, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em presente e desempenho.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em presente e desempenho que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PRESENÇA NAS RELAÇÕES
+  `PRESENÇA NAS RELAÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. RELAÇÕES SE NUTREM DE PRESENÇA
 
-Relações se nutrem de presença — escutar de verdade, estar junto com atenção plena. A aula trabalha presença relacional, seus efeitos sobre vínculos e práticas de encontros conscientes. Presença nas relações é o presente mais simples e mais rico que se oferece. Relações se nutrem de presença — escutar de verdade, estar junto com atenção plena. Essa é a tese inaugural do texto-base.
+Relações se nutrem de presença — escutar de verdade, estar junto com atenção plena. A aula trabalha presença relacional, seus efeitos sobre vínculos e práticas de encontros conscientes. Presença nas relações é o presente mais simples e mais rico que se oferece. Prática reflexiva melhora resultados ao longo do tempo com método ao longo do tempo. Essa é a tese inaugural do texto-base.
 
 e seus dois gestos — escutar de verdade e estar junto — formam a nutrição relacional. Escutar de verdade é o primeiro gesto: a palavra do outro recebida com a atenção instalada — o corpo presente, a escuta sem a preparação simultânea da resposta, a compreensão construída no encontro. Estar junto com atenção plena é o segundo: a presença física e atencional
 
@@ -364,9 +364,9 @@ coincidindo no encontro — o tempo partilhado percebido pelos dois lados, e nã
 
 instala-se no encontro — e o encontro é o laboratório mais exigente da presença, porque o outro captura a atenção com o seu próprio sequestro. Para o aluno, a pergunta inaugural diante do encontro é a da presença: estou escutando de verdade — ou preparando a resposta enquanto o outro fala? Por fim, a presença ensina que relações se alimentam de presença: escutar e estar
 
-junto — o encontro presente é a nutrição do vínculo. Dessa forma, Relações se nutrem de — trabalhado aqui a partir de presença nas relações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Relações se nutrem de no contexto de presença nas relações.
+junto — o encontro presente é a nutrição do vínculo. Investir tempo em Relações se nutrem de presença significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Relações se nutrem de presença ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Relações se nutrem de, no estudo de presença nas relações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Relações se nutrem de presença significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. PRESENÇA RELACIONAL
 
@@ -420,9 +420,9 @@ efeitos e as práticas. Note que a tese fecha o arco do módulo: do contato com 
 
 presença instala. Para o aluno, a verificação final é a do dom: diante do próximo encontro importante, a presença foi oferecida — com o resíduo partilhado correspondente? Por fim, o presente mais rico fecha a aula e o módulo ligando momento a dom: presença nas relações é o dom — o agora oferecido ao outro é a riqueza simples da convivência.
 
-Dessa forma, O presente mais simples — trabalhado aqui a partir de presença nas relações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O presente mais simples no contexto de presença nas relações, o aluno amplia seu repertório
+Esse cuidado com O presente mais simples e mais rico sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O presente mais simples no contexto de presença nas relações, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O presente mais simples, no estudo de presença nas relações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O presente mais simples e mais rico sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ leitura no contexto de presença nas relações, o aluno amplia seu repertório 
 
 decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em presença nas relações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de presença nas relações também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em presença nas relações que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em presença nas relações que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

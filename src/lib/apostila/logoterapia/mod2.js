@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`AS DIMENSÕES BIOPSICOSSOCIAL E NOÉTICA DO SER HUMANO
+  `AS DIMENSÕES BIOPSICOSSOCIAL E NOÉTICA DO SER HUMANO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ impulsos, memórias, fantasias e mecanismos de defesa — o território clássic
 
 papéis, instituições e cultura: ninguém existe fora das relações que o constituem e o atravessam. Pertencimento, reconhecimento, exclusão e deveres sociais são matéria dessa dimensão — e sofrimentos de qualquer camada se expressam, invariavelmente, também nela. Para o aluno, o mapa das quatro dimensões é um instrumento de avaliação integral: diante de qualquer sofrimento, perguntar em que camadas ele se expressa e em que
 
-camadas a intervenção pode alcançar a pessoa. Formulações de uma só camada tratam, no máximo, de uma só camada do problema. Dessa forma, As quatro dimensões da — trabalhado aqui a partir de as dimensões biopsicossocial e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+camadas a intervenção pode alcançar a pessoa. Formulações de uma só camada tratam, no máximo, de uma só camada do problema. Dessa forma, As quatro dimensões da pessoa deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. A DIMENSÃO NOÉTICA: CONSCIÊNCIA, VALORES E SENTIDO
 
@@ -30,9 +30,9 @@ Frankl insistia que essa dimensão nunca é patologizada: não existem sintomas 
 
 isolamento: a consciência se forma na linguagem, na cultura e nas relações — dimensões sociais e psíquicas a alimentam. A tese frankliana é de irredutibilidade, não de separação: o sentido não se deduz das pulsões nem das condições sociais, embora seja profundamente influenciado por ambas. Para o aluno, a dimensão noética é o território próprio da análise existencial: é nela que o trabalho logoterápico acontece.
 
-Conhecê-la com precisão é saber onde a intervenção logoterápica pode chegar — e onde ela deve articular outros saberes. Dessa forma, A dimensão noética: consciência, — trabalhado aqui a partir de as dimensões biopsicossocial e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+Conhecê-la com precisão é saber onde a intervenção logoterápica pode chegar — e onde ela deve articular outros saberes. Dessa forma, A dimensão noética: consciência, valores e sentido deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar
 
-A dimensão noética: consciência, no contexto de as dimensões biopsicossocial e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com A dimensão noética: consciência, em as dimensões biopsicossocial e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com A dimensão noética: consciência, valores e sentido sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método de forma consistente. Esse cuidado constante com A dimensão noética: consciência, em as dimensões biopsicossocial e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. INTERAÇÕES ENTRE AS DIMENSÕES
 
@@ -46,7 +46,7 @@ o esforço de segurar as projeções juntas sem confundi-las. Para o aluno, a pe
 
 Por fim, as interações entre as dimensões ensinam que a pessoa é indivisível na experiência e multifacetada na análise: a clínica divide para conhecer, e reúne para cuidar. Saber fazer os dois movimentos é a competência que este módulo funda. Dessa forma, Interações entre as dimensões — trabalhado aqui a partir de as dimensões biopsicossocial e — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Interações entre as dimensões no contexto de as dimensões biopsicossocial e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Interações entre as dimensões sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 4. SOFRIMENTO DE SENTIDO EM TODAS AS CAMADAS
 
@@ -58,9 +58,9 @@ Note que a expressão do sofrimento de sentido em todas as camadas explica um fe
 
 integrada pergunta sempre pela camada do problema antes de insistir na camada do tratamento. Para o aluno, a formulação em camadas deve ser explícita em qualquer apresentação de caso: o que é corporal, o que é psíquico, o que é social, o que é noético — com a evidência que sustenta cada atribuição. Formulações assim são auditáveis e, sobretudo, orientam intervenções proporcionais a cada camada.
 
-Por fim, o sofrimento de sentido expresso em todas as camadas ensina que a pessoa inteira adoece quando o sentido falha — e que a recuperação integral passa, necessariamente, pelo território noético que a logoterapia habita. Dessa forma, Sofrimento de sentido em — trabalhado aqui a partir de as dimensões biopsicossocial e — deixa de ser apenas um conteudo da
+Por fim, o sofrimento de sentido expresso em todas as camadas ensina que a pessoa inteira adoece quando o sentido falha — e que a recuperação integral passa, necessariamente, pelo território noético que a logoterapia habita. Dessa forma, Sofrimento de sentido em — trabalhado aqui a partir de as dimensões biopsicossocial e — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sofrimento de sentido em no contexto de as dimensões biopsicossocial e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sofrimento de sentido em todas as camadas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 5. INTERVENÇÕES INTEGRAIS E A PESSOA INTEIRA
 
@@ -72,9 +72,9 @@ integralidade não é um profissional onipotente — é uma rede de competência
 
 abstratas perdeu as outras três camadas de seu próprio paciente. Para o aluno, a pergunta de planejamento é sempre a do mapa: que camadas este caso exige, que profissionais e intervenções cada camada pede, e qual é a minha parte nesse desenho? Responder a essa pergunta antes de começar é a forma mais simples de evitar tratamentos parciais disfarçados de completos.
 
-Por fim, as intervenções integrais fecham o módulo com sua tese prática: a pessoa é uma unidade em quatro dimensões, e o cuidado digno desse nome a alcança inteira — por uma rede, não por um salvador. Dessa forma, Intervenções integrais e a — trabalhado aqui a partir de as dimensões biopsicossocial e — deixa de ser apenas um conteudo
+Por fim, as intervenções integrais fecham o módulo com sua tese prática: a pessoa é uma unidade em quatro dimensões, e o cuidado digno desse nome a alcança inteira — por uma rede, não por um salvador. Dessa forma, Intervenções integrais e a — trabalhado aqui a partir de as dimensões biopsicossocial e — deixa de ser apenas um conteúdo
 
-da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Intervenções integrais e a no contexto de as dimensões biopsicossocial e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Intervenções integrais e a pessoa inteira, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Tome um sofrimento fictício qualquer — insônia persistente, apatia no trabal
 
 de uma camada. Escreva um parágrafo avaliando se a classificação do autor sustenta suas intervenções. Em seguida, formule a tese da autonomia noética em uma frase própria, seguida de um contraexemplo possível e da resposta que Frankl daria a ele. O exercício deve mostrar que a tese é discutível — e que sua discussão a fortalece. Por último, redija um parágrafo sobre a diferença entre
 
-irredutibilidade e isolamento das dimensões, usando a imagem do cilindro de Frankl. O parágrafo deve terminar com uma regra de formulação de casos que você adotará daqui por diante. Dessa forma, Atividade e leitura — trabalhado aqui a partir de as dimensões biopsicossocial e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o
+irredutibilidade e isolamento das dimensões, usando a imagem do cilindro de Frankl. O parágrafo deve terminar com uma regra de formulação de casos que você adotará daqui por diante. Dessa forma, Atividade e leitura — trabalhado aqui a partir de as dimensões biopsicossocial e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de as dimensões biopsicossocial e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de as dimensões biopsicossocial e, sustenta uma pratica mais consistente, porque
+planejamento e a condução do trabalho profissional. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Atividade e leitura, no estudo de as dimensões biopsicossocial e, sustenta uma prática mais consistente, porque
 
-organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em as dimensões biopsicossocial e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de
+organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de
 
-as dimensões biopsicossocial e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. A compreensao de Atividade e leitura em as dimensões biopsicossocial e nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`LIBERDADE E RESPONSABILIDADE
+as dimensões biopsicossocial e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. A compreensão de Atividade e leitura em as dimensões biopsicossocial e não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `LIBERDADE E RESPONSABILIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -117,9 +117,9 @@ então o futuro não está integralmente escrito pelo passado. A mesma tese que 
 
 neste momento, consegue sustentar sem converter-se em culpa paralisante? A resposta muda a cada fase do tratamento — e é medida pelo material, não pela teoria do profissional. Por fim, o peso da responsabilidade existencial ensina que a liberdade frankliana não é leveza: é a dignidade de responder pela própria existência. O trabalho logoterápico devolve essa dignidade sem cobrar seu
 
-preço de uma só vez. Dessa forma, O peso da responsabilidade — trabalhado aqui a partir de liberdade e responsabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O peso da responsabilidade no contexto de liberdade e responsabilidade.
+preço de uma só vez. Investir tempo em O peso da responsabilidade existencial significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em O peso da responsabilidade existencial ao longo do tempo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Ao longo da formacao em liberdade e responsabilidade, O peso da responsabilidade sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Ao longo da formação em liberdade e responsabilidade, O peso da responsabilidade será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. MECANISMOS DE FUGA DA RESPONSABILIDADE
 
@@ -131,9 +131,9 @@ O adiamento é a terceira fuga: a decisão permanentemente adiada para um futuro
 
 moral: são proteções contra um peso real — o da autoria da própria vida. A escuta logoterápica os recebe como tais: primeiro compreende o que protegem, depois ajuda a sustentar o que protegiam contra. Para o aluno, o diagnóstico dessas fugas deve ser sempre acompanhado da pergunta econômica: o que esta fuga poupa, e a que custo? Sem a primeira metade da pergunta.
 
-a intervenção vira acusação; sem a segunda, vira conivência. Dessa forma, Mecanismos de fuga da — trabalhado aqui a partir de liberdade e responsabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Mecanismos de fuga da no contexto de liberdade e responsabilidade.
+a intervenção vira acusação; sem a segunda, vira conivência. Investir tempo em Mecanismos de fuga da responsabilidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Mecanismos de fuga da responsabilidade ao longo do tempo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Mecanismos de fuga da, como se faz em liberdade e responsabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Mecanismos de fuga da responsabilidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. DEVOLVER AGÊNCIA SEM CULPAR
 
@@ -143,11 +143,11 @@ por perguntas que apontam para a margem de liberdade ainda disponível, sem medi
 
 reconhecimento pleno do que não foi escolha — a história, a doença, a violência, as condições. Só depois, sobre esse reconhecimento, a convocação à resposta possível. Inverter a ordem produz o efeito moralizante que este módulo inteiro combate. Para o aluno, o treino correspondente é linguístico: revisar suas intervenções sobre responsabilidade e classificá-las — convocam ou cobram? Nomear a própria linguagem é o primeiro passo
 
-para refiná-la. Por fim, devolver agência sem culpar ensina que a liberdade logoterápica só é terapêutica quando chega como dignidade restituída — e nunca como dívida apresentada. É a diferença entre "você pode responder" e "você deveria ter respondido". Dessa forma, Devolver agência sem culpar — trabalhado aqui a partir de liberdade e responsabilidade — deixa de ser apenas um conteudo da aula e se
+para refiná-la. Por fim, devolver agência sem culpar ensina que a liberdade logoterápica só é terapêutica quando chega como dignidade restituída — e nunca como dívida apresentada. É a diferença entre "você pode responder" e "você deveria ter respondido". Dessa forma, Devolver agência sem culpar — trabalhado aqui a partir de liberdade e responsabilidade — deixa de ser apenas um conteúdo da aula e se
 
-transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Devolver agência sem culpar no contexto de liberdade e responsabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Devolver agência sem culpar, como se
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Devolver agência sem culpar no contexto de liberdade e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Devolver agência sem culpar, como se
 
-faz em liberdade e responsabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Ao longo da formacao em liberdade e responsabilidade, Devolver agência sem culpar sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+faz em liberdade e responsabilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em liberdade e responsabilidade, Devolver agência sem culpar será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 5. LIBERDADE E RESPONSABILIDADE NA PRÁTICA CLÍNICA
 
@@ -159,9 +159,9 @@ clínicos opostos: o fatalismo, que trata o paciente como efeito integral de sua
 
 de formulação: nenhum plano de tratamento está completo sem declarar, ao lado das condições do paciente, a margem de liberdade que o plano pretende exercitar. Planos sem essa declaração tratam pessoas como efeitos — ou como culpadas. Por fim, liberdade e responsabilidade na prática ensinam que a logoterapia é, em seu gesto central, uma clínica da resposta: menos interessada no que fizeram com a pessoa.
 
-mais interessada no que a pessoa ainda pode fazer — sem jamais esquecer o que lhe fizeram. Dessa forma, Liberdade e responsabilidade na — trabalhado aqui a partir de liberdade e responsabilidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+mais interessada no que a pessoa ainda pode fazer — sem jamais esquecer o que lhe fizeram. Dessa forma, Liberdade e responsabilidade na prática clínica deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
-Ao aprofundar Liberdade e responsabilidade na no contexto de liberdade e responsabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Liberdade e responsabilidade na em liberdade e responsabilidade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Ao aprofundar Liberdade e responsabilidade na prática clínica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse cuidado constante com Liberdade e responsabilidade na em liberdade e responsabilidade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,14 +169,14 @@ Formule a liberdade condicionada em três frases: a tese, sua cláusula de reali
 
 incluindo o que ele poupa e o que ele custa. Conclua com uma pergunta logoterápica que o trabalhasse sem acusar. Em seguida, tome três intervenções suas hipotéticas sobre responsabilidade e classifique-as: convocam ou cobram? Reescreva as que cobram na forma de convocação, preservando a força do conteúdo. O exercício deve terminar com uma regra de dosagem formulada por você. Por último, redija um parágrafo
 
-sobre a diferença entre responsabilizar e culpar, usando a distinção entre resposta ao futuro e julgamento do passado. O parágrafo deve concluir com a frase que você usaria para devolver agência a um paciente sem cobrar-lhe a história. Dessa forma, Atividade e leitura — trabalhado aqui a partir de liberdade e responsabilidade — deixa de ser apenas um conteudo da aula e se transforma em
+sobre a diferença entre responsabilizar e culpar, usando a distinção entre resposta ao futuro e julgamento do passado. O parágrafo deve concluir com a frase que você usaria para devolver agência a um paciente sem cobrar-lhe a história. Dessa forma, Atividade e leitura — trabalhado aqui a partir de liberdade e responsabilidade — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de liberdade e responsabilidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de liberdade e responsabilidade.
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de liberdade e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de liberdade e responsabilidade.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em liberdade e responsabilidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em liberdade e responsabilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
-Esse aprofundamento em Atividade e leitura dentro de liberdade e responsabilidade tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Atividade e leitura em liberdade e responsabilidade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`VALOR, SIGNIFICADO E ESCOLHA
+Esse aprofundamento em Atividade e leitura dentro de liberdade e responsabilidade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em liberdade e responsabilidade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `VALOR, SIGNIFICADO E ESCOLHA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -192,7 +192,7 @@ valer alguma coisa além de satisfazer-me. Note que a distinção não autoriza 
 
 Para o aluno, a pergunta inaugural é a da fenda: onde, nesta vida, preferência e valor divergem — e qual dos dois comanda as escolhas concretas? A resposta desenha o mapa logoterápico do caso com mais precisão que qualquer inventário de sintomas. Por fim, valor objetivo e preferência subjetiva ensinam que desejar não é o mesmo que ter razões: a clínica logoterápica trabalha na
 
-fronteira onde os desejos podem ser examinados à luz do que vale — sem que o exame se converta em sermão. Dessa forma, Valor objetivo e preferência — trabalhado aqui a partir de valor, significado e escolha — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+fronteira onde os desejos podem ser examinados à luz do que vale — sem que o exame se converta em sermão. Dessa forma, Valor objetivo e preferência subjetiva deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. AS CATEGORIAS DE VALORES DE FRANKL
 
@@ -206,7 +206,7 @@ pode ser mudado. Frankl os considerava a via mais profunda — e a última que r
 
 ser reabertas ou se o trabalho deve concentrar-se nas que permanecem vivas. Por fim, as categorias de valores ensinam que o sentido tem portas múltiplas: quem só conhece uma porta declara a vida sem sentido quando ela se fecha — e a clínica existe, em parte, para mostrar as outras. Dessa forma, As categorias de valores — trabalhado aqui a partir de valor, significado e
 
-escolha — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Tratar As categorias de valores em valor, significado e escolha com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+escolha — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Tratar As categorias de valores em valor, significado e escolha com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 3. CONFLITOS DE VALOR E SOFRIMENTO
 
@@ -218,9 +218,9 @@ valores orienta decisões exatamente aqui: tornar explícitos os valores em disp
 
 Para o aluno, a pergunta correspondente é a da contabilidade honesta: que valores este paciente está tentando realizar simultaneamente, e que custo cada realização impõe às demais? Formulações assim devolvem inteligibilidade a comportamentos que o senso comum chama de irracionais. Por fim, os conflitos de valor ensinam que o sofrimento humano é frequentemente o preço de bens reais em disputa — e que a
 
-clínica não promete uma vida sem esse preço, mas uma vida em que o preço é escolhido com consciência. Dessa forma, Conflitos de valor e — trabalhado aqui a partir de valor, significado e escolha — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+clínica não promete uma vida sem esse preço, mas uma vida em que o preço é escolhido com consciência. Dessa forma, Conflitos de valor e sofrimento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-Conflitos de valor e no contexto de valor, significado e escolha, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Conflitos de valor e em valor, significado e escolha faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Conflitos de valor e sofrimento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse cuidado constante com Conflitos de valor e em valor, significado e escolha faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. ELUCIDAÇÃO DE VALORES E DECISÕES
 
@@ -232,9 +232,9 @@ nunca os substitui pelos seus. Um logoterapeuta que orienta decisões pela próp
 
 hierarquia do paciente — "o que vale mais, aqui, para você?" — e nunca como conclusões sobre o que deveria valer. A pergunta devolve a autoria; a conclusão a transfere ao profissional. Por fim, a elucidação de valores ensina que decidir bem não é escolher o valor certo em abstrato: é conhecer os próprios valores em disputa e pagar, conscientemente, o preço da escolha realizada.
 
-Dessa forma, Elucidação de valores e — trabalhado aqui a partir de valor, significado e escolha — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Elucidação de valores e no contexto de valor, significado e escolha, o aluno amplia seu
+Dessa forma, Elucidação de valores e decisões deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Elucidação de valores e no contexto de valor, significado e escolha, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Elucidação de valores e, no estudo de valor, significado e escolha, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Elucidação de valores e decisões sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. ESCOLHAS PEQUENAS E GRANDES
 
@@ -246,9 +246,9 @@ uma vantagem clínica decisiva: ele é verificável. O paciente que elucida seus
 
 escolha: diante da situação concreta que o paciente narra, que valores estão em jogo e que margem de liberdade ele conserva? Formulações assim transformam cada sessão num laboratório de escolhas — e cada semana, num teste da elucidação. Por fim, as escolhas pequenas e grandes ensinam que o sentido se realiza em prestações: ninguém vive a existência num único ato de decisão, mas na soma
 
-das respostas cotidianas às interpelações da vida. Dessa forma, Escolhas pequenas e grandes — trabalhado aqui a partir de valor, significado e escolha — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Escolhas pequenas e grandes no contexto de valor, significado e escolha, o
+das respostas cotidianas às interpelações da vida. Dessa forma, Escolhas pequenas e grandes — trabalhado aqui a partir de valor, significado e escolha — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escolhas pequenas e grandes no contexto de valor, significado e escolha, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Escolhas pequenas e grandes, no estudo de valor, significado e escolha, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Escolhas pequenas e grandes, no estudo de valor, significado e escolha, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,12 +258,12 @@ realiza sentido, quais estão bloqueadas, e por que circunstâncias. Escreva um 
 
 A contabilidade deve terminar sem declarar um vencedor. Por último, redija três perguntas de elucidação de valores para um caso hipotético de decisão profissional, formuladas de modo que a hierarquia do paciente — e não a sua — comande as respostas. Declare, para cada pergunta, o que uma resposta boa permitiria trabalhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de valor.
 
-significado e escolha — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de valor, significado e escolha, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+significado e escolha — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de valor, significado e escolha, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em valor, significado e escolha, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de valor, significado e escolha tambem protege
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em valor, significado e escolha, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de valor, significado e escolha também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de valor, significado e escolha, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`SOLIDÃO EXISTENCIAL E PERTENCIMENTO
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de valor, significado e escolha, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `SOLIDÃO EXISTENCIAL E PERTENCIMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ companhia: uma pessoa pode estar rodeada e continuar existencialmente só, porqu
 
 é a de linguagem: o paciente que diz "ninguém me entende" pode estar nomeando a solidão existencial, a falta de vínculo, ou as duas — e a escuta deve distinguir antes de responder. A pergunta "o que você gostaria que fosse diferente?" abre a distinção que a queixa fechou. Por fim, a solidão existencial como condição ensina que ser pessoa é, também, ser insubstituível:
 
-ninguém pode responder pela minha existência no meu lugar. Essa insubstituibilidade é a face solitária da responsabilidade estudada no módulo anterior. Dessa forma, Solidão existencial como condição — trabalhado aqui a partir de solidão existencial e pertencimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+ninguém pode responder pela minha existência no meu lugar. Essa insubstituibilidade é a face solitária da responsabilidade estudada no módulo anterior. Dessa forma, Solidão existencial como condição humana deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. SOLIDÃO EXISTENCIAL, ISOLAMENTO E SOLIDÃO DOLOROSA
 
@@ -291,9 +291,9 @@ Ela pede escuta do desamparo e trabalho sobre as expectativas de vínculo — se
 
 Para o aluno, a pergunta de triagem é a das três condições: o que falta aqui — estrutura, contatos ou experiência de ser acompanhado? A resposta orienta se o trabalho é existencial, relacional ou afetivo — e frequentemente os três, em ordem declarada. Por fim, a diferenciação das solidões ensina que a palavra "sozinho" é uma das mais ambíguas da
 
-clínica: escutá-la bem é recusar sua primeira tradução e perguntar qual solidão está falando. Dessa forma, Solidão existencial, isolamento e — trabalhado aqui a partir de solidão existencial e pertencimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Solidão existencial.
+clínica: escutá-la bem é recusar sua primeira tradução e perguntar qual solidão está falando. Investir tempo em Solidão existencial, isolamento e solidão dolorosa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Solidão existencial.
 
-isolamento e no contexto de solidão existencial e pertencimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Solidão existencial, isolamento e em solidão existencial e pertencimento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+isolamento e no contexto de solidão existencial e pertencimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Solidão existencial, isolamento e em solidão existencial e pertencimento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. DESDOBRAMENTOS PSÍQUICOS DA SOLIDÃO
 
@@ -307,7 +307,7 @@ A clínica que os nomeia como sintomas a suprimir perde a inteligibilidade de su
 
 um gesto pequeno e real? Por fim, os desdobramentos psíquicos ensinam que a solidão adoece menos pela falta de pessoas do que pelos modos de habitar a falta: é sobre os modos que o trabalho pode incidir, mesmo quando a falta permanece. Dessa forma, Desdobramentos psíquicos da solidão — trabalhado aqui a partir de solidão existencial e pertencimento — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Desdobramentos psíquicos da solidão no contexto de solidão existencial e pertencimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desdobramentos psíquicos da solidão no contexto de solidão existencial e pertencimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 4. PERTENCIMENTO COMO RESPOSTA À SOLIDÃO
 
@@ -319,9 +319,9 @@ si. Essa forma de pertencimento combina o vínculo com o sentido: a pessoa não 
 
 mesmo escassas, são o material sobre o qual o pertencimento se reconstrói. Por fim, o pertencimento como resposta ensina que a cura da solidão dolorosa raramente é uma revelação interior: é um tecido de vínculos e tarefas recomposto, fio a fio, na vida concreta — com a solidão existencial pacificada ao fundo, como condição digna de ser habitada. Dessa forma.
 
-Pertencimento como resposta à — trabalhado aqui a partir de solidão existencial e pertencimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Pertencimento como resposta à no contexto de solidão existencial e pertencimento, o aluno amplia seu repertorio
+Pertencimento como resposta à solidão deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Pertencimento como resposta à no contexto de solidão existencial e pertencimento, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Pertencimento como resposta à, como se faz em solidão existencial e pertencimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Pertencimento como resposta à solidão sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. UNICIDADE SEM ISOLAMENTO
 
@@ -333,9 +333,9 @@ só sem estar isolado — de sustentar a própria consciência sem a companhia p
 
 de habitar sua unicidade em vínculos que a reconhecem. Formulações assim substituem a pergunta ingênua "como curar a solidão?" pela pergunta precisa: "que forma de pertencimento esta singularidade pode sustentar?". Por fim, a unicidade sem isolamento fecha o módulo com a imagem completa da pessoa logoterápica: insubstituível em sua existência, convocada em seus vínculos, capaz de responder — só, porque ninguém pode responder por ela.
 
-acompanhada, porque ninguém responde sozinho o tempo todo. Dessa forma, Unicidade sem isolamento — trabalhado aqui a partir de solidão existencial e pertencimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Unicidade sem isolamento no contexto de solidão existencial e pertencimento.
+acompanhada, porque ninguém responde sozinho o tempo todo. Dessa forma, Unicidade sem isolamento — trabalhado aqui a partir de solidão existencial e pertencimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Unicidade sem isolamento no contexto de solidão existencial e pertencimento.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Unicidade sem isolamento, no estudo de solidão existencial e pertencimento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Unicidade sem isolamento, no estudo de solidão existencial e pertencimento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,14 +343,14 @@ Diferencie solidão existencial, isolamento social e solidão dolorosa usando um
 
 Escreva o gesto em uma frase, sem vocabulário técnico. Em seguida, monte o inventário de pertencimento de um paciente hipotético: onde ele já é esperado, onde sua ausência seria notada, a que projetos comuns poderia pertencer. Conclua indicando onde o trabalho logoterápico começaria, e com que pergunta. Por último, redija um parágrafo sobre a diferença entre curar a solidão e habitá-la, declarando o horizonte que
 
-você propõe aos seus futuros pacientes. O parágrafo deve terminar com uma frase que distingua unicidade de isolamento em linguagem acessível a um leigo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de solidão existencial e pertencimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do
+você propõe aos seus futuros pacientes. O parágrafo deve terminar com uma frase que distingua unicidade de isolamento em linguagem acessível a um leigo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de solidão existencial e pertencimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do
 
-trabalho profissional. Ao aprofundar Atividade e leitura no contexto de solidão existencial e pertencimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em solidão existencial e pertencimento, significa construir uma base solida para as proximas etapas da
+trabalho profissional. Ao aprofundar Atividade e leitura no contexto de solidão existencial e pertencimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em solidão existencial e pertencimento, significa construir uma base sólida para as próximas etapas da
 
-formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de solidão existencial e pertencimento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de solidão existencial e pertencimento.
+formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de solidão existencial e pertencimento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de solidão existencial e pertencimento.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em solidão existencial e pertencimento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`FINITUDE, MORTE E SENTIDO
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em solidão existencial e pertencimento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `FINITUDE, MORTE E SENTIDO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -366,7 +366,7 @@ Note que essa tese não é consolação retórica: é uma antropologia do tempo.
 
 Para o aluno, a pergunta inaugural é a da relação do paciente com seu prazo: a finitude é vivida como urgência mobilizadora, como terror paralisante, como negação tranquila — ou nunca foi pensada? Cada resposta desenha um território de trabalho inteiramente distinto. Por fim, a finitude como intensificador ensina que a logoterapia não foge da morte com otimismo: ela a
 
-coloca no centro da economia do sentido, como a condição que torna todas as demais escolhas significativas. Dessa forma, A finitude como intensificador — trabalhado aqui a partir de finitude, morte e sentido — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+coloca no centro da economia do sentido, como a condição que torna todas as demais escolhas significativas. Investir tempo em A finitude como intensificador de sentido significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. ANSIEDADE DE MORTE E NEGAÇÃO
 
@@ -378,9 +378,9 @@ fantasia de um tempo que não envelhece. Note que entre o terror e a negação h
 
 consciências de mortalidade forçadas produzem crise, não serenidade. Para o aluno, o manejo da ansiedade de morte exige a dosagem já aprendida: perguntar pelo tema sem impô-lo, escutar suas formas sem patologizá-las, e distinguir a ansiedade existencial — que pede elaboração — da ansiedade clínica, que pode pedir avaliação e tratamento específicos. As duas podem coexistir na mesma pessoa. Por fim.
 
-ansiedade de morte e negação ensinam que a finitude só intensifica o sentido quando pode ser olhada: a logoterapia oferece, ao tema mais evitado, o espaço protegido onde ele pode ser pensado sem catastrofismo nem eufemismo. Dessa forma, Ansiedade de morte e — trabalhado aqui a partir de finitude, morte e sentido — deixa de ser apenas um conteudo da
+ansiedade de morte e negação ensinam que a finitude só intensifica o sentido quando pode ser olhada: a logoterapia oferece, ao tema mais evitado, o espaço protegido onde ele pode ser pensado sem catastrofismo nem eufemismo. Dessa forma, Ansiedade de morte e — trabalhado aqui a partir de finitude, morte e sentido — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Ansiedade de morte e no contexto de finitude, morte e sentido, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ansiedade de morte e negação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 3. CONSCIÊNCIA DA FINITUDE E PRIORIDADES
 
@@ -392,9 +392,9 @@ vive menos o presente — vive-o menos desperdiçado. A clínica encontra essa s
 
 a pergunta pela mortalidade é matéria de cuidado e proteção — nunca um exercício de clarificação de prioridades. A ordem das operações, aqui, é a já estabelecida: segurança primeiro, elaboração depois. Por fim, a consciência da finitude e as prioridades ensinam que a morte, pensada com calma, é uma aliada da vida: ela devolve às escolhas o peso que o adiamento infinito lhes roubava.
 
-Dessa forma, Consciência da finitude e — trabalhado aqui a partir de finitude, morte e sentido — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Consciência da finitude e no contexto de finitude, morte e sentido, o aluno amplia seu
+Dessa forma, Consciência da finitude e prioridades deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Consciência da finitude e no contexto de finitude, morte e sentido, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Consciência da finitude e, como se faz em finitude, morte e sentido, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Consciência da finitude e prioridades sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. TRABALHAR A FINITUDE COM CUIDADO
 
@@ -408,7 +408,7 @@ A aula anterior deste curso, sobre risco, é a referência obrigatória aqui. Pa
 
 Por fim, trabalhar a finitude com cuidado ensina que os temas mais profundos da clínica são também os que mais exigem dosagem: profundidade sem ritmo é invasão, ritmo sem profundidade é superficialidade — e a arte consiste em não trocar um pelo outro. Dessa forma, Trabalhar a finitude com — trabalhado aqui a partir de finitude, morte e sentido — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Trabalhar a finitude com no contexto de finitude, morte e sentido, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Trabalhar a finitude com cuidado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 5. ENGAJAMENTOS QUE O PRAZO TORNA POSSÍVEIS
 
@@ -422,7 +422,7 @@ substitui a negação, sem que nada tenha sido elaborado. Para o aluno, a pergun
 
 prazo torna possíveis fecham o módulo com sua tese prática: a finitude, bem trabalhada, não fecha a vida — abre-a para as decisões que o adiamento infinito impedia. É a contribuição mais paradoxal e mais característica da logoterapia. Dessa forma, Engajamentos que o prazo — trabalhado aqui a partir de finitude, morte e sentido — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Engajamentos que o prazo no contexto de finitude, morte e sentido, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Engajamentos que o prazo torna possíveis, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -432,9 +432,9 @@ finitude e consciência serena da mortalidade usando três vinhetas fictícias. 
 
 O parágrafo deve concluir com a regra de introdução do tema que você adotará. Por último, formule três engajamentos que a consciência da finitude poderia despertar num caso hipotético de adiamento crônico, declarando para cada um como você distinguiria engajamento escolhido de engajamento por pânico. A distinção deve poder ser acompanhada ao longo de um tratamento. Dessa forma, Atividade e leitura — trabalhado aqui
 
-a partir de finitude, morte e sentido — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de finitude, morte e sentido, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+a partir de finitude, morte e sentido — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de finitude, morte e sentido, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de finitude, morte e sentido, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em finitude, morte e sentido.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de finitude, morte e sentido, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em finitude, morte e sentido.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de finitude, morte e sentido tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de finitude, morte e sentido também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`
 ];

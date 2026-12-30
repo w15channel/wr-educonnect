@@ -1,7 +1,7 @@
 // Apostila de Sexologia — Módulo 8: Parafilias e cuidado responsável.
 // A ordem acompanha as aulas de sexualityCurriculum.js.
 export default [
-`CONCEITOS E DIFERENCIAÇÕES
+  `CONCEITOS E DIFERENCIAÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -15,9 +15,9 @@ CID-11 da Organização Mundial da Saúde — as classificações vigentes que t
 
 sem alarmismo e sem banalização — é prática clínica cotidiana em sexologia. A linguagem profissional importa: "parafilia" é termo técnico descritivo, e não xingamento clínico; "perversão" é termo moral histórico, e não categoria diagnóstica. Profissionais que confundem vocabulários produzem estigmatização — e afastam pacientes que precisam de cuidado. A precisão conceitual é, aqui, proteção clínica. Esta aula apresenta os conceitos
 
-de parafilia e transtorno parafílico, suas classificações vigentes, e as diferenciações essenciais para a prática profissional. O objetivo é formar profissionais capazes de avaliar com precisão, falar com linguagem técnica, e atuar sem estigmatizar — padrão de excelência desta formação. Investir tempo em O que são parafilias:, como se faz em conceitos e diferenciações, significa construir uma base solida para
+de parafilia e transtorno parafílico, suas classificações vigentes, e as diferenciações essenciais para a prática profissional. O objetivo é formar profissionais capazes de avaliar com precisão, falar com linguagem técnica, e atuar sem estigmatizar — padrão de excelência desta formação. Investir tempo em O que são parafilias:, como se faz em conceitos e diferenciações, significa construir uma base sólida para
 
-as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Dessa forma, O que são parafilias: — trabalhado aqui a partir de conceitos e diferenciações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Dessa forma, O que são parafilias: definição técnica deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 2. O QUE A CLASSIFICAÇÃO DIAGNÓSTICA DIZ
 
@@ -31,7 +31,7 @@ de dano a terceiros é categoria própria — e de maior gravidade: interesses q
 
 — debates sobre inclusão de novas categorias, despatologização de práticas consensuais, e critérios de risco continuam em discussão na literatura. Profissionais sérios acompanham essas revisões — e usam as edições vigentes com consciência de sua historicidade, como sustentado neste curso. Para o profissional, dominar a classificação diagnóstica é competência técnica obrigatória: avaliar com critérios vigentes, documentar com precisão, e não patologizar variações.
 
-Esta aula oferece esse repertório — e propõe que você o mantenha atualizado, com leitura das edições atuais e supervisão de casos. Esse aprofundamento em O que a classificação dentro de conceitos e diferenciações tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+Esta aula oferece esse repertório — e propõe que você o mantenha atualizado, com leitura das edições atuais e supervisão de casos. Esse aprofundamento em O que a classificação diagnóstica diz também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 3. FETICHES, FANTASIAS E REPERTÓRIO COMUM
 
@@ -43,9 +43,9 @@ praticado com códigos de segurança, comunicação e consentimento. Diversas cl
 
 Respostas a essas perguntas orientam a avaliação — e não impressões morais do profissional. A psicoeducação sobre repertório erótico é prática de normalização seletiva: muitas pessoas sofrem por interesses que consideram "anormais" — e a informação sobre diversidade humana alivia sofrimentos desnecessários. Profissionais que oferecem essa psicoeducação — com dados e naturalidade — devolvem paz a pacientes envergonhados. Para o profissional.
 
-avaliar fetiches e fantasias com precisão é prática cotidiana: distinguir repertório de transtorno, trabalhar sofrimento quando existe, e nunca patologizar por desconhecimento. Esta aula propõe desenvolver essa competência — com estudo de classificação e prática supervisionada — como campo central da atuação em sexualidade. Esse cuidado com Fetiches, fantasias e repertório, no estudo de conceitos e diferenciações, sustenta uma pratica
+avaliar fetiches e fantasias com precisão é prática cotidiana: distinguir repertório de transtorno, trabalhar sofrimento quando existe, e nunca patologizar por desconhecimento. Esta aula propõe desenvolver essa competência — com estudo de classificação e prática supervisionada — como campo central da atuação em sexualidade. Esse cuidado com Fetiches, fantasias e repertório, no estudo de conceitos e diferenciações, sustenta uma prática
 
-mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Fetiches, fantasias e repertório no contexto de conceitos e diferenciações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Fetiches, fantasias e repertório comum, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 4. HISTÓRIA, ESTIGMA E LINGUAGEM
 
@@ -59,7 +59,7 @@ sem usar estigma como instrumento de avaliação. Essa dupla competência — ac
 
 Para o profissional, trabalhar estigma é prática permanente: linguagem, acolhimento, e informação pública. Esta aula propõe desenvolver essa competência — com consciência histórica e prática de comunicação — como campo de atuação em sexualidade responsável. Essa prática contínua de atualização e comunicação qualifica cada atendimento ao longo de toda a carreira. Esse cuidado com História, estigma e linguagem, no estudo de conceitos e diferenciações.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar História, estigma e linguagem no contexto de conceitos e diferenciações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar História, estigma e linguagem no contexto de conceitos e diferenciações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 5. DIVERSIDADE DE PAPÉIS E DINÂMICAS
 
@@ -69,11 +69,11 @@ prévia, cuidados pós-sessão (aftercare), e comunicação contínua — são p
 
 intensidades menores do que fantaseiam. Essa gradação é normal — e a avaliação clínica pergunta sobre fantasia e prática separadamente, com precisão. Os riscos de práticas intensas — lesões, acidentes, dependência de dinâmica — são avaliados com técnica: práticas consensuais têm riscos que praticantes informados gerenciam — e quando há escalada compulsiva ou lesões recorrentes, a avaliação clínica é pertinente.
 
-Profissionais avaliam riscos com naturalidade — e sem moralismo. A diversidade de formatos — casais que praticam ocasionalmente, comunidades com códigos próprios, praticantes solitários — é ampla. Presumir uniformidade — "quem pratica BDSM é assim" — é erro de leitura que profissionais competentes evitam. A avaliação é sempre individual, contextual e baseada em critérios — como sustentado neste curso. Para o profissional.
+Profissionais avaliam riscos com naturalidade — e sem moralismo. A diversidade de formatos — casais que praticam ocasionalmente, comunidades com códigos próprios, praticantes solitários — é ampla. Presumir uniformidade — "quem pratica BDSM é assim" — é erro de leitura que profissionais competentes evitam. A avaliação é sempre individual, contextual e baseada em critérios — como sustentado neste curso. Observação cuidadosa reduz incertezas.
 
 dominar a linguagem de dinâmicas e papéis é repertório de avaliação: precisão técnica, respeito a códigos de segurança, e avaliação de riscos sem moralismo. Esta aula oferece esse repertório — e propõe que você o desenvolva com estudo e supervisão — como competência em sexualidade contemporânea. Esse cuidado com Diversidade de papéis e, no estudo de conceitos e diferenciações, sustenta uma
 
-pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Diversidade de papéis e no contexto de conceitos e diferenciações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+pratica mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Diversidade de papéis e dinâmicas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -81,14 +81,14 @@ Elabore seu glossário técnico de parafilias e repertório erótico: definiçõ
 
 escreva duas versões — uma acolhedora e uma técnica — e combine-as em uma resposta integrada. Ensaiar em voz alta, com colegas, e receber feedback sobre tom e clareza é parte essencial da atividade. Pesquise as classificações vigentes: localize, no DSM-5-TR e na CID-11, os critérios de transtorno parafílico — e transcreva os critérios de sofrimento, prejuízo e dano em um documento de referência profissional.
 
-Compare as duas classificações — semelhanças e diferenças — em uma tabela. Esse documento é material de consulta para avaliações. Analise um caso simulado: um paciente relata fetiche por sapatos — consome horas diárias de pornografia sobre o tema, e sua parceira não sabe. Descreva sua avaliação: critérios de sofrimento, prejuízo e risco; perguntas de anamnese; e plano de cuidado. Discuta com colegas em grupo.
+Compare as duas classificações — semelhanças e diferenças — em uma tabela. Esse documento é material de consulta para avaliações. Análise um caso simulado: um paciente relata fetiche por sapatos — consome horas diárias de pornografia sobre o tema, e sua parceira não sabe. Descreva sua avaliação: critérios de sofrimento, prejuízo e risco; perguntas de anamnese; e plano de cuidado. Discuta com colegas em grupo.
 
 Por fim, registre em seu caderno de formação suas reflexões: que concepções morais você carrega sobre interesses sexuais atípicos, e como elas podem influenciar sua avaliação profissional. Esse registro de autoconhecimento é pré-requisito ético para atuar nesse campo — e será retomado nas próximas aulas. Para consolidar, compartilhe com colegas seus glossários e roteiros, comparando abordagens e refinando linguagens para diferentes contextos clínicos.
 
-A prática de avaliação precisa se aprimora com a troca profissional — e o acervo construído em conjunto torna-se recurso permanente de sua atuação em sexualidades complexas. Esse aprofundamento em Atividade e prática profissional dentro de conceitos e diferenciações tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+A prática de avaliação precisa se aprimora com a troca profissional — e o acervo construído em conjunto torna-se recurso permanente de sua atuação em sexualidades complexas. Esse aprofundamento em Atividade e prática profissional dentro de conceitos e diferenciações também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
-Ao longo da formacao em conceitos e diferenciações, Atividade e prática profissional sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Esse cuidado constante com Atividade e prática profissional em conceitos e diferenciações faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`SOFRIMENTO, PREJUÍZO E AVALIAÇÃO CLÍNICA
+Ao longo da formação em conceitos e diferenciações, Atividade e prática profissional será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Esse cuidado constante com Atividade e prática profissional em conceitos e diferenciações faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `SOFRIMENTO, PREJUÍZO E AVALIAÇÃO CLÍNICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -104,7 +104,7 @@ lei: interesses que envolvem pessoas incapazes de consentir (crianças, pessoas 
 
 sem sofrimento nem dano (não são pacientes); pessoas com sofrimento por estigma (trabalho de acolhimento e valores); pessoas com prejuízo real (trabalho clínico de contenção e reorganização); e pessoas com dano (proteção e encaminhamento legal). Cada quadro exige conduta própria. Para o profissional, dominar os três critérios é competência de avaliação: precisão técnica, documentação adequada, e condutas proporcionais. Esta aula
 
-oferece esse repertório — e propõe que você o desenvolva com prática supervisionada e estudo de classificação — como campo central da atuação em sexualidade clínica. A compreensao de Os três critérios de em sofrimento, prejuízo e avaliação nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+oferece esse repertório — e propõe que você o desenvolva com prática supervisionada e estudo de classificação — como campo central da atuação em sexualidade clínica. A compreensão de Os três critérios de avaliação não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo.
 
 2. ANAMNESE: PERGUNTAR COM PRECISÃO E RESPEITO
 
@@ -116,9 +116,9 @@ detalhada — e possíveis causas orgânicas ou psicológicas são investigadas 
 
 pacientes que se sentem seguros revelam informações que pacientes assustados escondem — e a avaliação de risco sem informação verdadeira é avaliação comprometida. Construir segurança — com sigilo explicado, linguagem respeitosa e tempo adequado — é competência técnica que esta aula treina. Para o profissional, a anamnese precisa é prática de excelência: estrutura, linguagem e aliança. Esta aula oferece esse repertório — e propõe que
 
-você o desenvolva com ensaios de linguagem e supervisão de avaliações — como campo central da atuação em sexualidade clínica. Dessa forma, Anamnese: perguntar com precisão — trabalhado aqui a partir de sofrimento, prejuízo e avaliação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse
+você o desenvolva com ensaios de linguagem e supervisão de avaliações — como campo central da atuação em sexualidade clínica. Investir tempo em Anamnese: perguntar com precisão e respeito significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Esse
 
-aprofundamento em Anamnese: perguntar com precisão dentro de sofrimento, prejuízo e avaliação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Anamnese: perguntar com precisão em sofrimento, prejuízo e avaliação faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+aprofundamento em Anamnese: perguntar com precisão dentro de sofrimento, prejuízo e avaliação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Anamnese: perguntar com precisão em sofrimento, prejuízo e avaliação faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. SOFRIMENTO POR CONFLITO DE VALORES
 
@@ -130,9 +130,9 @@ sofrimento de estigma: muitas pessoas descobrem que "não são as únicas" — e
 
 O objetivo é reduzir sofrimento — sem trair valores, e sem aceitar sofrimento como punição legítima. Quando o conflito é moral interno — "isso é errado mesmo sem religião" —, o trabalho é exploração de origens: que mensagens a pessoa recebeu sobre sexualidade? Que normas internalizou? A reavaliação consciente de normas — com informação e reflexão — é trabalho de autonomia.
 
-e não de imposição de valores do profissional. Para o profissional, trabalhar sofrimento por valores é prática de mediação: escuta, psicoeducação e sustentação de autonomia. Esta aula propõe desenvolver essa competência — com estudo de ética e prática supervisionada — como campo de atuação em sexualidade clínica responsável. Ao aprofundar Sofrimento por conflito de no contexto de sofrimento, prejuízo e avaliação.
+e não de imposição de valores do profissional. Para o profissional, trabalhar sofrimento por valores é prática de mediação: escuta, psicoeducação e sustentação de autonomia. Esta aula propõe desenvolver essa competência — com estudo de ética e prática supervisionada — como campo de atuação em sexualidade clínica responsável. Investir tempo em Sofrimento por conflito de valores com método de forma consistente.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Sofrimento por conflito de em sofrimento, prejuízo e avaliação nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Sofrimento por conflito de valores não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo.
 
 4. PREJUÍZO FUNCIONAL: AVALIAÇÃO E DOCUMENTAÇÃO
 
@@ -144,9 +144,9 @@ de compulsão (avaliação será trabalhada em aula sobre comportamento compulsi
 
 A reavaliação periódica acompanha a evolução: prejuízos mudam com tratamento e com vida — e avaliações repetidas monitoram progressos e ajustam condutas. Profissionais que reavaliam oferecem acompanhamento de qualidade — e não diagnósticos fixos e abandonados. Reavaliar é sustentar cuidado vivo — e não diagnosticar uma única vez para nunca mais voltar ao tema. Para o profissional, avaliar prejuízo com
 
-precisão é competência de diagnóstico: instrumentos, documentação e reavaliação. Esta aula oferece esse repertório — e propõe que você o desenvolva com prática supervisionada — como campo central da atuação em sexualidade clínica. Essa consistência avaliativa é o que garante tratamentos ajustados e pacientes devidamente acompanhados. Esse aprofundamento em Prejuízo funcional: avaliação e dentro de sofrimento, prejuízo e avaliação tambem
+precisão é competência de diagnóstico: instrumentos, documentação e reavaliação. Esta aula oferece esse repertório — e propõe que você o desenvolva com prática supervisionada — como campo central da atuação em sexualidade clínica. Essa consistência avaliativa é o que garante tratamentos ajustados e pacientes devidamente acompanhados. Esse aprofundamento em Prejuízo funcional: avaliação e dentro de sofrimento, prejuízo e avaliação também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em sofrimento, prejuízo e avaliação, Prejuízo funcional: avaliação e sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em sofrimento, prejuízo e avaliação, Prejuízo funcional: avaliação e será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 5. QUANDO A AVALIAÇÃO É AMEAÇADORA: RISCOS E SEGURANÇA
 
@@ -158,15 +158,15 @@ avaliação de fatores de proteção. Profissionais que dominam essas técnicas 
 
 supervisão — são deveres profissionais que esta formação apresenta com clareza. A segurança do próprio profissional é parte da avaliação: contextos de risco — revelações de comportamentos ilegais, pacientes em crise — exigem sustentação — supervisão, protocolos de segurança, e cuidado próprio. Profissionais sustentados avaliam melhor — e cuidam de si enquanto cuidam de outros. Para o profissional, avaliar riscos
 
-com segurança é competência de proteção: técnica, deveres legais e sustentação própria. Esta aula oferece esse repertório — e propõe que você o desenvolva com formação em avaliação de risco e supervisão permanente — como prática obrigatória em sexualidade clínica. Investir tempo em Quando a avaliação é, como se faz em sofrimento, prejuízo e avaliação, significa construir uma base solida para
+com segurança é competência de proteção: técnica, deveres legais e sustentação própria. Esta aula oferece esse repertório — e propõe que você o desenvolva com formação em avaliação de risco e supervisão permanente — como prática obrigatória em sexualidade clínica. Investir tempo em Quando a avaliação é, como se faz em sofrimento, prejuízo e avaliação, significa construir uma base sólida para
 
-as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Dessa forma, Quando a avaliação é — trabalhado aqui a partir de sofrimento, prejuízo e avaliação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado com Quando a avaliação é ameaçadora: riscos e segurança sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Elabore seu roteiro de anamnese para interesses sexuais atípicos: quinze perguntas organizadas por dimensão — descrição do interesse, história de práticas, impactos (sofrimento, prejuízo) e riscos — com linguagem de precisão e respeito. Ensaiar o roteiro com colegas, revezando papéis de profissional e paciente, e recebendo feedback sobre clareza e acolhimento é parte essencial. Em seguida, produza seu instrumento de documentação: um modelo
 
-de registro de avaliação — com campos para descrição objetiva de impactos, critérios de sofrimento, prejuízo e risco, e linguagem não estigmatizante. O modelo deve ser testado em simulações e revisto com colegas. Analise três quadros simulados e descreva a conduta de cada um: (a) paciente com fetiche sem sofrimento nem dano; (b) paciente com culpa religiosa intensa por fantasias atípicas; (c) paciente com comportamento
+de registro de avaliação — com campos para descrição objetiva de impactos, critérios de sofrimento, prejuízo e risco, e linguagem não estigmatizante. O modelo deve ser testado em simulações e revisto com colegas. Análise três quadros simulados e descreva a conduta de cada um: (a) paciente com fetiche sem sofrimento nem dano; (b) paciente com culpa religiosa intensa por fantasias atípicas; (c) paciente com comportamento
 
 compulsivo que já prejudicou o emprego. Para cada quadro: avaliação, diagnóstico (ou ausência) e plano de cuidado. Discuta em grupo. Pesquise protocolos de avaliação de risco em saúde sexual e mental disponíveis em literatura profissional — e avalie dois com critérios: fundamentação, praticidade e adequação ao contexto brasileiro. Escreva uma resenha de cada — e compartilhe com colegas seu parecer sobre uso prático. Por fim.
 
@@ -174,8 +174,8 @@ registre em seu caderno de formação suas reflexões sobre avaliação: que sit
 
 critérios de risco, documentação técnica — e inclua-os em seu plano de formação continuada. A avaliação de sexualidades complexas é responsabilidade séria e contínua — e esta aula é etapa de preparação que se completa com prática supervisionada. Dessa forma, Atividade e prática profissional — trabalhado aqui a partir de sofrimento, prejuízo e avaliação — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Atividade e prática profissional dentro de sofrimento, prejuízo e avaliação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`CONSENTIMENTO E PROTEÇÃO DE TERCEIROS
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Atividade e prática profissional dentro de sofrimento, prejuízo e avaliação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `CONSENTIMENTO E PROTEÇÃO DE TERCEIROS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -189,9 +189,9 @@ e pessoas com capacidade decisória comprometida não podem consentir — e prá
 
 A dissociação entre fantasia e prática protege: fantasiar com cenários não consensuais não é crime nem transtorno — e é experiência comum; praticar sem consentimento é violação. Profissionais que trabalham essa dissociação — com naturalidade e técnica — aliviam culpa desnecessária e protegem pessoas reais. Para o profissional, o consentimento é ferramenta de avaliação e de proteção: avaliar consentimento em
 
-práticas relatadas, trabalhar consentimento como competência, e proteger pessoas quando há violação. Esta aula propõe desenvolver essa dupla competência — acolhimento e proteção — como padrão ético da atuação em sexualidade. Esse cuidado constante com O consentimento como limite em consentimento e proteção de faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo
+práticas relatadas, trabalhar consentimento como competência, e proteger pessoas quando há violação. Esta aula propõe desenvolver essa dupla competência — acolhimento e proteção — como padrão ético da atuação em sexualidade. Esse cuidado constante com O consentimento como limite em consentimento e proteção de faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo
 
-em consentimento e proteção de fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com O consentimento como limite, no estudo de consentimento e proteção de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+em consentimento e proteção de fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse cuidado com O consentimento como limite absoluto sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. PEDOFILIA, ABUSO E A QUESTÃO DA PROTEÇÃO
 
@@ -205,7 +205,7 @@ Profissionais que atuam nesse campo sem formação específica comprometem prote
 
 a prevenção — é prática de proteção que esta aula apresenta. Para o profissional, o trabalho com proteção de crianças é dever permanente: notificar, proteger, e — quando possível — prevenir. Esta aula oferece esse repertório — com clareza de deveres legais e técnicas de avaliação — como campo de responsabilidade profissional em sexualidade. Esse aprofundamento em Pedofilia, abuso e a dentro de consentimento e
 
-proteção de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em consentimento e proteção de, Pedofilia, abuso e a sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+proteção de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em consentimento e proteção de, Pedofilia, abuso e a será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. VOYEURISMO, EXIBICIONISMO E CONSENTIMENTO AUSENTE
 
@@ -219,7 +219,7 @@ A prevenção primária dessas práticas é campo de atuação possível: educa�
 
 Esta aula oferece esse repertório — e propõe que você o desenvolva com formação especializada e supervisão — como campo de atuação em sexualidade responsável. Quando Voyeurismo, exibicionismo e consentimento e trabalhado em consentimento e proteção de com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Voyeurismo.
 
-exibicionismo e consentimento, como se faz em consentimento e proteção de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Voyeurismo, exibicionismo e consentimento em consentimento e proteção de faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+exibicionismo e consentimento, como se faz em consentimento e proteção de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Voyeurismo, exibicionismo e consentimento em consentimento e proteção de faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. PRÁTICAS DE RISCO: ESCALA, LESÃO E COMPULSÃO
 
@@ -231,9 +231,9 @@ fronteiras — com histórico, contexto e critérios clínicos — oferecem cond
 
 A redução de danos é princípio de prática: quando a pessoa mantém práticas de risco apesar da orientação, profissionais oferecem informação de segurança — nunca normalização de riscos extremos, e nunca abandono. Essa postura — de cuidado contínuo em meio a comportamentos de risco — é prática ética que esta aula apresenta. Para o profissional, avaliar práticas de risco é competência de segurança: informação.
 
-redução de danos, e encaminhamento quando há escalada. Esta aula oferece esse repertório — e propõe que você o desenvolva com formação em avaliação de risco e supervisão permanente — como prática obrigatória em sexualidade clínica. E esse conjunto de atencao a Práticas de risco: escala, em consentimento e proteção de que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada.
+redução de danos, e encaminhamento quando há escalada. Esta aula oferece esse repertório — e propõe que você o desenvolva com formação em avaliação de risco e supervisão permanente — como prática obrigatória em sexualidade clínica. E esse conjunto de atencao a Práticas de risco: escala, em consentimento e proteção de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada.
 
-capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Práticas de risco: escala, em consentimento e proteção de faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em consentimento e proteção de fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Práticas de risco: escala, em consentimento e proteção de faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em consentimento e proteção de fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 5. LIMITES ÉTICOS DO PROFISSIONAL
 
@@ -245,9 +245,9 @@ Profissionais que atuam sem formação em campos de risco comprometem pacientes 
 
 O autocuidado profissional é limite que se conhece: atuar com sofrimento intenso, riscos e violências expõe profissionais a desgaste — e sustentação (supervisão, limites de jornada, cuidado com saúde mental) é competência profissional obrigatória — e não luxo. Profissionais sustentados oferecem cuidado de qualidade por carreiras inteiras. Para o profissional, os limites éticos são infraestrutura de prática: formação, supervisão, e autocuidado.
 
-Esta aula propõe desenvolver essa infraestrutura — com planejamento e persistência — como base de excelência em atuação com sexualidades complexas. Essa infraestrutura — construída com tempo e disciplina — sustenta atuações seguras em demandas de alta complexidade. Esse cuidado constante com Limites éticos do profissional em consentimento e proteção de faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esta aula propõe desenvolver essa infraestrutura — com planejamento e persistência — como base de excelência em atuação com sexualidades complexas. Essa infraestrutura — construída com tempo e disciplina — sustenta atuações seguras em demandas de alta complexidade. Esse cuidado constante com Limites éticos do profissional em consentimento e proteção de faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
-Cada passo em consentimento e proteção de fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Limites éticos do profissional, no estudo de consentimento e proteção de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+Constância no método permite comparar evolução, reconhecer impasses e ajustar a condução com fundamento com método de forma consistente ao longo do tempo. Esse cuidado com Limites éticos do profissional, no estudo de consentimento e proteção de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -255,14 +255,14 @@ Elabore seu protocolo de avaliação de consentimento: critérios de consentimen
 
 — e pede ajuda para parar. Conduzir quinze minutos de avaliação — sofrimento, prejuízo, risco, e deveres legais — com colegas revezando papéis, e discutir condutas de proteção e notificação é parte essencial. Pesquise os marcos legais brasileiros sobre consentimento, crimes sexuais e deveres de notificação — Código Penal, ECA, Lei Maria da Penha. Produza um resumo de referência profissional
 
-de duas páginas — com artigos relevantes e interpretações práticas para atendimentos. Compartilhe com colegas de sua rede. Analise um caso simulado de fronteira: uma paciente relata práticas de BDSM com marcas corporais — e diz que é tudo consensual e prazeroso. Descreva sua avaliação: critérios de consentimento, códigos de segurança, riscos, e sofrimento. Discuta em grupo como avaliar sem
+de duas páginas — com artigos relevantes e interpretações práticas para atendimentos. Compartilhe com colegas de sua rede. Análise um caso simulado de fronteira: uma paciente relata práticas de BDSM com marcas corporais — e diz que é tudo consensual e prazeroso. Descreva sua avaliação: critérios de consentimento, códigos de segurança, riscos, e sofrimento. Discuta em grupo como avaliar sem
 
 moralismo e sem ingenuidade. Por fim, registre em seu caderno de formação suas reflexões sobre consentimento e proteção: que situações você considera mais desafiadoras éticamente, e que sustentação precisa para atuar com segurança. Profissionais que refletem sobre limites oferecem cuidado mais maduro — e protegem a si e aos pacientes. Esse registro é autoconhecimento em serviço da excelência. Para consolidar.
 
-compartilhe com colegas os protocolos e materiais produzidos — consentimento, proteção, limites éticos — e discuta casos em supervisão. A atuação com consentimento e proteção é campo de alta responsabilidade — e profissionais que trabalham em rede e com supervisão oferecem cuidado mais seguro e mais completo. Ao longo da formacao em consentimento e proteção de, Atividade e prática profissional
+compartilhe com colegas os protocolos e materiais produzidos — consentimento, proteção, limites éticos — e discuta casos em supervisão. A atuação com consentimento e proteção é campo de alta responsabilidade — e profissionais que trabalham em rede e com supervisão oferecem cuidado mais seguro e mais completo. Ao longo da formação em consentimento e proteção de, Atividade e prática profissional
 
-sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Atividade e prática profissional em consentimento e proteção de com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.`,
-`ESTIGMA E ABORDAGEM ÉTICA
+será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Atividade e prática profissional em consentimento e proteção de com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.`,
+  `ESTIGMA E ABORDAGEM ÉTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -278,7 +278,7 @@ Profissionais que oferecem esse trabalho devolvem dignidade a pacientes envergon
 
 estigma é prática permanente: linguagem, psicoeducação e trabalho clínico. Esta aula propõe desenvolver essa competência — com consciência histórica e prática de comunicação — como campo de atuação em sexualidade responsável e humanizada. Essa renúncia ao julgamento apressado é prática diária que transforma experiências de atendimento e devolve confiança. Quando Estigma: como se constrói e trabalhado em estigma e abordagem ética com
 
-rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Estigma: como se constrói, como se faz em estigma e abordagem ética, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Estigma: como se constrói e como se combate significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 2. ABORDAGEM ÉTICA: PRINCÍPIOS EM AÇÃO
 
@@ -292,7 +292,7 @@ interesses atípicos sem tratamento. A justiça é equidade de cuidado: paciente
 
 cada decisão profissional. Para o profissional, os princípios éticos são ferramentas de decisão: aplicados a cada caso, orientam condutas em situações difíceis. Esta aula propõe desenvolver essa aplicação — com estudo de bioética e prática de discussão de casos — como competência em sexualidade clínica responsável. Quando Abordagem ética: princípios em e trabalhado em estigma e abordagem ética com rigor
 
-e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Abordagem ética: princípios em, como se faz em estigma e abordagem ética, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado com Abordagem ética: princípios em ação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. O PROFISSIONAL DIANTE DA REJEIÇÃO SOCIAL
 
@@ -304,9 +304,9 @@ Profissionais que trabalham esses processos oferecem suporte em crises reais. O 
 
 cada etapa dessa reconstrução. A reconstrução de autoestima perpassa todos esses trabalhos: pessoas rejeitadas por seus interesses carregam ferimentos de dignidade — e o trabalho terapêutico de reconstrução é possível, com técnicas de acolhimento, psicoeducação e valorização. Profissionais que oferecem esse trabalho devolvem a pessoas a possibilidade de viver-se com respeito. Para o profissional, acolher pessoas rejeitadas é prática de justiça: escuta, mediação e reconstrução.
 
-Esta aula propõe desenvolver essa competência — com sensibilidade e técnica — como campo de atuação em sexualidade humanizada. Acolher quem foi rejeitado é prática de hospitalidade profissional — cotidiana, concreta e transformadora de trajetórias marcadas por exclusão. Cada passo em estigma e abordagem ética fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse
+Esta aula propõe desenvolver essa competência — com sensibilidade e técnica — como campo de atuação em sexualidade humanizada. Acolher quem foi rejeitado é prática de hospitalidade profissional — cotidiana, concreta e transformadora de trajetórias marcadas por exclusão. Cada passo em estigma e abordagem ética fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse
 
-cuidado com O profissional diante da, no estudo de estigma e abordagem ética, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com O profissional diante da em estigma e abordagem ética faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+cuidado com O profissional diante da, no estudo de estigma e abordagem ética, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com O profissional diante da em estigma e abordagem ética faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. CONFLITOS ÉTICOS FREQUENTES
 
@@ -318,9 +318,9 @@ contra crianças. Profissionais que dominam esses marcos — com supervisão —
 
 famílias. Os limites de sigilo em riscos a terceiros são conflitos de proteção: quando avaliação indica risco iminente, a proteção precede — com acionamento de rede e documentação. Profissionais que conduzem essas decisões — com supervisão e marcos legais — protegem pessoas e cumprem funções éticas centrais. Para o profissional, os conflitos éticos são prática de decisão: princípios, marcos legais e supervisão. Esta aula propõe
 
-desenvolver essa competência — com estudo de bioética e prática de discussão de casos — como campo de atuação em sexualidade responsável. A compreensao de Conflitos éticos frequentes em estigma e abordagem ética nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Conflitos éticos frequentes e trabalhado em estigma
+desenvolver essa competência — com estudo de bioética e prática de discussão de casos — como campo de atuação em sexualidade responsável. A compreensão de Conflitos éticos frequentes em estigma e abordagem ética não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Conflitos éticos frequentes e trabalhado em estigma
 
-e abordagem ética com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Conflitos éticos frequentes, como se faz em estigma e abordagem ética, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+e abordagem ética com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Conflitos éticos frequentes, como se faz em estigma e abordagem ética, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. CULTURA INSTITUCIONAL E RESPONSABILIDADE COLETIVA
 
@@ -334,22 +334,22 @@ conselhos profissionais, e sociedade — completa a atuação: políticas públi
 
 atuação — com liderança e persistência — como contribuição para cuidado de qualidade em escala institucional e social. Essa atuação ampliada — para além do consultório — multiplica benefícios e constrói serviços verdadeiramente acolhedores para todas as pessoas. Dessa forma, Cultura institucional e responsabilidade — trabalhado aqui a partir de estigma e abordagem ética — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Cultura institucional e responsabilidade dentro de estigma e abordagem ética tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Cultura institucional e responsabilidade coletiva também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Elabore seu guia de linguagem não estigmatizante: dez termos estigmatizantes comuns em sexualidade ("pervertido", "doente", "monstro", entre outros) com substitutos técnicos precisos — e justificativas de uso. Esse guia é material de formação de equipes e de prática permanente — e deve ser discutido com colegas. Em seguida, conduza uma formação simulada para equipe de serviço de saúde: 45 minutos sobre "acolhimento de pacientes
 
-com interesses sexuais atípicos" — com dados, protocolos, e discussão de casos. Ensaiar com colegas — revezando papéis de formador e equipe — e receber feedback é parte essencial. Analise um caso simulado de conflito ético: um paciente revela que observa pessoas sem consentimento — e pede sigilo absoluto. Descreva sua conduta: limites do sigilo, avaliação de risco, deveres de proteção, e comunicação ao paciente.
+com interesses sexuais atípicos" — com dados, protocolos, e discussão de casos. Ensaiar com colegas — revezando papéis de formador e equipe — e receber feedback é parte essencial. Análise um caso simulado de conflito ético: um paciente revela que observa pessoas sem consentimento — e pede sigilo absoluto. Descreva sua conduta: limites do sigilo, avaliação de risco, deveres de proteção, e comunicação ao paciente.
 
 Discuta em grupo — com supervisão se possível. Pesquise como serviços de sua região acolhem pessoas com interesses sexuais atípicos: existem protocolos? Formação de equipes? Produza um diagnóstico de uma página com lacunas e recomendações — e discuta com colegas de sua rede. Essa conversa com a rede é o que transforma diagnósticos individuais em melhorias concretas de atendimento e de política local.
 
 Por fim, registre em seu caderno de formação sua declaração de prática ética: que compromissos você assume — linguagem não estigmatizante, não patologização, não normalização de danos, supervisão em conflitos, e formação continuada. Datada e assinada, essa declaração orienta sua atuação profissional — com excelência ética em sexualidade. Para consolidar, compartilhe com colegas os guias e formações produzidos — linguagem, ética.
 
-cultura institucional — e avalie como aplicá-los em serviços reais de sua região. A atuação contra o estigma e pela ética é contribuição duradoura — e profissionais que a praticam constroem serviços e culturas mais maduras. E esse conjunto de atencao a Atividade e prática profissional em estigma e abordagem ética que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada.
+cultura institucional — e avalie como aplicá-los em serviços reais de sua região. A atuação contra o estigma e pela ética é contribuição duradoura — e profissionais que a praticam constroem serviços e culturas mais maduras. E esse conjunto de atencao a Atividade e prática profissional em estigma e abordagem ética que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada.
 
-capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Atividade e prática profissional em estigma e abordagem ética faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em estigma e abordagem ética fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.`,
-`ENCAMINHAMENTO ESPECIALIZADO
+capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Atividade e prática profissional em estigma e abordagem ética faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. A supervisão regular oferece um espaço protegido para rever condutas, corrigir rotas e sustentar decisões difíceis de forma consistente ao longo do tempo.`,
+  `ENCAMINHAMENTO ESPECIALIZADO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -365,7 +365,7 @@ competência profissional que esta formação estabelece como prática obrigató
 
 respostas rápidas quando elas realmente importam. Para o profissional, encaminhar com competência é prática de rede: critérios, limites, processos e contatos. Esta aula propõe desenvolver essa competência — com mapeamento e articulação — como campo de atuação em sexualidade responsável. Essa prática de rede — contínua e deliberada — distingue profissionais que apenas encaminham de profissionais que cuidam com continuidade.
 
-E esse conjunto de atencao a Quando encaminhar: critérios profissionais em encaminhamento especializado que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Quando encaminhar: critérios profissionais em encaminhamento especializado faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+E esse conjunto de atencao a Quando encaminhar: critérios profissionais em encaminhamento especializado que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Quando encaminhar: critérios profissionais em encaminhamento especializado faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. SERVIÇOS ESPECIALIZADOS: O QUE EXISTE
 
@@ -377,9 +377,9 @@ Os serviços de avaliação forense — psicológica e psiquiátrica — atendem
 
 de cometer violências — são campo de prevenção documentado em programas internacionais. Profissionais que conhecem esses programas oferecem prevenção — e encaminhamentos que reduzem crimes. Para o profissional, conhecer serviços especializados é trabalho de campo permanente: mapear, visitar, e articular. Esta aula propõe desenvolver essa prática — com mapeamentos atualizados e contatos construídos — como infraestrutura de excelência em encaminhamento.
 
-Infraestrutura de rede não se improvisa — ela se constrói com planejamento, contatos e revisão sistemática ao longo do tempo. Ao aprofundar Serviços especializados: o que no contexto de encaminhamento especializado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Serviços
+Infraestrutura de rede não se improvisa — ela se constrói com planejamento, contatos e revisão sistemática ao longo do tempo. Ao aprofundar Serviços especializados: o que existe, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. A compreensão de Serviços
 
-especializados: o que em encaminhamento especializado nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Serviços especializados: o que e trabalhado em encaminhamento especializado com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+especializados: o que em encaminhamento especializado não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Serviços especializados: o que e trabalhado em encaminhamento especializado com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 3. TRATAMENTO: ABORDAGENS BASEADAS EM EVIDÊNCIAS
 
@@ -391,9 +391,9 @@ de articulação: modulação hormonal e psiquiátrica de impulsos, com acompanh
 
 oferecem tratamentos monitorados — e ajustam condutas com dados. Tratamentos monitorados protegem pacientes — e permitem ajustar condutas com base em dados reais de evolução clínica. Para o profissional, conhecer abordagens de tratamento é repertório de articulação: encaminhar com precisão, acompanhar tratamentos, e trabalhar em equipe. Esta aula oferece esse repertório — e propõe que você o desenvolva com estudo
 
-de terapia sexual e articulação de rede — como campo de atuação em sexualidade clínica. Esse aprofundamento em Tratamento: abordagens baseadas em dentro de encaminhamento especializado tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em encaminhamento especializado, Tratamento:
+de terapia sexual e articulação de rede — como campo de atuação em sexualidade clínica. Esse aprofundamento em Tratamento: abordagens baseadas em evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente. Ao longo da formação em encaminhamento especializado, Tratamento:
 
-abordagens baseadas em sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Tratamento: abordagens baseadas em em encaminhamento especializado com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+abordagens baseadas em será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Tratamento: abordagens baseadas em em encaminhamento especializado com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 4. REDE DE CUIDADO: ARTICULAÇÃO NA PRÁTICA
 
@@ -407,7 +407,7 @@ os que funcionam quando as situações se tornam urgentes e complexas. A reavali
 
 Para o profissional, articular rede é prática de carreira: contatos, curadoria, comunicação, e reavaliação. Esta aula propõe desenvolver essa prática — com planejamento e persistência — como infraestrutura de excelência em encaminhamento especializado. Essa infraestrutura de encaminhamento — construída com cuidado — é patrimônio de sua prática profissional e proteção para quem busca ajuda. Quando Rede de cuidado: articulação e trabalhado em
 
-encaminhamento especializado com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Rede de cuidado: articulação, como se faz em encaminhamento especializado, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+encaminhamento especializado com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Rede de cuidado: articulação na prática significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 5. SÍNTESE DO MÓDULO: CUIDADO RESPONSÁVEL EM SEXUALIDADES COMPLEXAS
 
@@ -419,21 +419,21 @@ supervisão, e autocuidado — permanecem: profissionais que sustentam essas pr�
 
 possibilidade — construída em consultórios, serviços e políticas — é o objetivo que este módulo estabelece para sua prática profissional. Para o profissional, a síntese deste módulo é convocação: atuar em sexualidades complexas — com técnica, ética e humanidade. As próximas aulas do curso aprofundarão assoalho pélvico e educação em sexualidade — e o percurso que você faz aqui é
 
-formação de excelência. Continue com o mesmo compromisso. Quando Síntese do módulo: cuidado e trabalhado em encaminhamento especializado com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Síntese do módulo: cuidado, como se faz em encaminhamento especializado, significa construir uma base solida
+formação de excelência. Continue com o mesmo compromisso. Quando Síntese do módulo: cuidado e trabalhado em encaminhamento especializado com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Síntese do módulo: cuidado, como se faz em encaminhamento especializado, significa construir uma base sólida
 
-para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Dessa forma, Síntese do módulo: cuidado — trabalhado aqui a partir de encaminhamento especializado — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Dessa forma, Síntese do módulo: cuidado responsável em sexualidades complexas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método de forma consistente.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Elabore seu plano de encaminhamento especializado: mapeie serviços de sua região — saúde sexual, saúde mental, programas de compulsão sexual, avaliação forense, e prevenção de violência — com contatos, fluxos e critérios de seleção. Esse plano é infraestrutura de prática — e deve ser atualizado semestralmente. Em seguida, simule um atendimento de encaminhamento: um paciente com compulsão sexual — que perdeu
 
-emprego por comportamentos — busca ajuda. Conduzir quinze minutos de avaliação — sofrimento, prejuízo, risco — e descrever encaminhamento para serviço especializado, com acompanhamento, é parte essencial. Ensaiar com colegas revezando papéis. Analise um caso simulado de articulação de rede: um paciente com risco de cometer violência sexual precisa de avaliação e intervenção urgente. Descreva a atuação articulada — profissional, serviço especializado.
+emprego por comportamentos — busca ajuda. Conduzir quinze minutos de avaliação — sofrimento, prejuízo, risco — e descrever encaminhamento para serviço especializado, com acompanhamento, é parte essencial. Ensaiar com colegas revezando papéis. Análise um caso simulado de articulação de rede: um paciente com risco de cometer violência sexual precisa de avaliação e intervenção urgente. Descreva a atuação articulada — profissional, serviço especializado.
 
 e — quando necessário — instâncias legais —, com papéis, fluxos e cuidados com dados. Discuta em grupo. Produza seu material de psicoeducação sobre parafilias: um folheto com definições precisas — parafilia × transtorno, critérios de avaliação, e quando buscar ajuda — em linguagem acessível a leigos. O material deve ser revisado por colegas e — se possível — testado com público. Por fim.
 
 registre em seu caderno de formação sua reflexão final deste módulo: o que você aprendeu sobre sexualidades complexas, que práticas incorporará, e que pontos exige mais estudo. Essa revisão — honesta e específica — consolida aprendizados e orienta sua formação continuada — em cuidado responsável com sexualidades. Para consolidar este módulo, releia suas declarações e planos produzidos — conceitos, avaliação, consentimento, ética, encaminhamento — e
 
-observe como sua prática já mudou, ou como se propõe a mudar. Essa revisão final transforma aulas em competência — e você está mais preparado para atuar com sexualidades complexas com excelência e responsabilidade. Cada passo em encaminhamento especializado fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Atividade e prática profissional, no estudo de
+observe como sua prática já mudou, ou como se propõe a mudar. Essa revisão final transforma aulas em competência — e você está mais preparado para atuar com sexualidades complexas com excelência e responsabilidade. Cada passo em encaminhamento especializado fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse cuidado com Atividade e prática profissional, no estudo de
 
-encaminhamento especializado, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Atividade e prática profissional no contexto de encaminhamento especializado, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.`
+encaminhamento especializado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Atividade e prática profissional no contexto de encaminhamento especializado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`
 ];

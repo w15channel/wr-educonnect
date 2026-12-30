@@ -1,7 +1,7 @@
 // Apostila de Terapia TRG — Módulo 6: Corpo, emoção e memória.
 // A ordem acompanha behavioralCurricula.js ('terapia-trg').
 export default [
-`O CORPO COMO ARQUIVO DO TRAUMA
+  `O CORPO COMO ARQUIVO DO TRAUMA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -15,9 +15,9 @@ tinha disponível naquele momento. Compreender essa fisiologia alivia a pessoa d
 
 se proteger por meio do corpo. Tratar essas expressões com seriedade é o primeiro ato de cuidado com o corpo do trauma. Para o profissional, a leitura corporal do trauma amplia o repertório de avaliação. Perguntar pelo corpo — "onde você sente isso?", "seu corpo reage quando isso acontece?" — frequentemente alcança informação que a pergunta sobre sentimentos não alcança.
 
-O corpo não mente sobre o que viveu; ele apenas fala em outra língua — e aprender essa língua é competência técnica deste módulo. E esse conjunto de atencao a O que o corpo em o corpo como arquivo que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+O corpo não mente sobre o que viveu; ele apenas fala em outra língua — e aprender essa língua é competência técnica deste módulo. E esse conjunto de atencao a O que o corpo em o corpo como arquivo que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
-Esse cuidado constante com O que o corpo em o corpo como arquivo faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em o corpo como arquivo fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse estudo de o corpo como arquivo reforca a base tecnica do aluno.
+Esse cuidado constante com O que o corpo em o corpo como arquivo faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em o corpo como arquivo fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse estudo de o corpo como arquivo reforca a base técnica do aluno.
 
 2. CORPO E MEMÓRIA IMPLÍCITA
 
@@ -27,11 +27,11 @@ de fundamentos, ganha agora dimensão prática. Uma pessoa pode narrar o evento 
 
 A tensão permanente é vigilância encarnada; a respiração rasa é prontidão constante; o embotamento corporal é distância da dor. Cada padrão foi adaptação — e cada um pode ser atualizado quando a segurança se torna experiência consistente. O corpo aprende a novidade com a mesma fidelidade com que aprendeu o perigo. A atualização do arquivo corporal acontece por novas experiências corporais.
 
-Relaxamento aprendido, respiração recuperada, movimento seguro, toque respeitoso — cada experiência nova contradiz o padrão antigo e amplia o repertório do corpo. É por isso que o reprocessamento trabalha sensações durante a recordação: o corpo precisa estar presente na experiência nova para registrar a mudança. Esse cuidado com Corpo e memória implícita, no estudo de o corpo como arquivo, sustenta uma pratica mais consistente.
+Relaxamento aprendido, respiração recuperada, movimento seguro, toque respeitoso — cada experiência nova contradiz o padrão antigo e amplia o repertório do corpo. É por isso que o reprocessamento trabalha sensações durante a recordação: o corpo precisa estar presente na experiência nova para registrar a mudança. Esse cuidado com Corpo e memória implícita, no estudo de o corpo como arquivo, sustenta uma prática mais consistente.
 
-porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Corpo e memória implícita no contexto de o corpo como arquivo, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Corpo e memória implícita no contexto de o corpo como arquivo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
-A compreensao de Corpo e memória implícita em o corpo como arquivo nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Esse cuidado constante com Corpo e memória implícita em o corpo como arquivo faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+A compreensão de Corpo e memória implícita em o corpo como arquivo não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Esse cuidado constante com Corpo e memória implícita em o corpo como arquivo faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. SINTOMAS CORPORAIS DO TRAUMA
 
@@ -41,11 +41,11 @@ não por sintomas isolados. Quando a tensão aumenta, em que situações; o que 
 
 condições clínicas — e reconhecer quando dor, fadiga ou alterações exigem avaliação médica é responsabilidade. Trabalhar sintomas corporais de trauma sem descartar causas orgânicas é erro técnico e ético. A rede de cuidado inclui a medicina, sempre que necessária. A psicoeducação sobre sintomas corporais é intervenção de alto impacto. Explicar por que o corpo reage assim — "seu corpo aprendeu a proteger você"
 
-— transforma a relação com os sintomas: de inimigos a comunicações. Pessoas que compreendem seus sintomas corporais os observam com menos medo e respondem com mais recursos. Compreender é o primeiro cuidado. Investir tempo em Sintomas corporais do trauma, como se faz em o corpo como arquivo, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado.
+— transforma a relação com os sintomas: de inimigos a comunicações. Pessoas que compreendem seus sintomas corporais os observam com menos medo e respondem com mais recursos. Compreender é o primeiro cuidado. Investir tempo em Sintomas corporais do trauma, como se faz em o corpo como arquivo, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado.
 
-ampliado e aplicado em situacoes reais. Dessa forma, Sintomas corporais do trauma — trabalhado aqui a partir de o corpo como arquivo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Sintomas corporais do trauma dentro de o corpo como
+ampliado e aplicado em situações reais. Dessa forma, Sintomas corporais do trauma — trabalhado aqui a partir de o corpo como arquivo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Sintomas corporais do trauma dentro de o corpo como
 
-arquivo tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em o corpo como arquivo, Sintomas corporais do trauma sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+arquivo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em o corpo como arquivo, Sintomas corporais do trauma será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 4. O CORPO NA HISTÓRIA DE VIDA
 
@@ -55,11 +55,11 @@ As experiências corporais precoces merecem atenção especial. Bebês que não 
 
 um toque, um cheiro, um estado fisiológico podem reativar memórias inteiras. Mapear gatilhos corporais com a pessoa — o que é, quando aparece, o que reativa — dá ao trabalho de reprocessamento alvos precisos e acessíveis pelo corpo. A narrativa corporal — como a pessoa conta a própria história através do corpo — completa a leitura. "Meu corpo nunca foi meu".
 
-"eu vivo tensa", "não confio nas minhas sensações" — frases assim revelam a relação corpo-identidade que o trauma construiu. Trabalhar essas frases é trabalhar a relação de uma pessoa consigo mesma — a mais íntima das relações. Cada passo em o corpo como arquivo fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+"eu vivo tensa", "não confio nas minhas sensações" — frases assim revelam a relação corpo-identidade que o trauma construiu. Trabalhar essas frases é trabalhar a relação de uma pessoa consigo mesma — a mais íntima das relações. A escuta atenta, aliada a método, permite distinguir com clareza o que é urgência do que é apenas ruído ao longo do tempo.
 
-Esse estudo de o corpo como arquivo reforca a base tecnica do aluno. A pratica supervisionada consolida O corpo na história no dia a dia. Revisar O corpo na história em o corpo como arquivo evita erros e fortalece a conducao. Esse cuidado com O corpo na história, no estudo de o corpo como arquivo, sustenta uma pratica mais consistente.
+Na leitura corporal da história de vida, respiração, postura e tensão muscular contam como o passado segue presente no corpo. Observar esses sinais no ritmo da sessão permite dosar a exposição, respeitar limites e escolher o momento adequado de intervir ou de apenas sustentar a escuta com presença. Sinais corporais, quando lidos com critério, viram informação clínica sobre defesas e recursos atuais.
 
-porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar O corpo na história no contexto de o corpo como arquivo, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar O corpo na história de vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. RESGATAR A RELAÇÃO COM O CORPO
 
@@ -69,11 +69,11 @@ Convidar a pessoa a perceber o corpo sem julgamento — o que sente, onde, como 
 
 mover-se com prazer, alimentar-se com cuidado, permitir descanso — essas práticas não são "bem-estar genérico"; são atos de reconciliação com o corpo. Pessoas traumatizadas frequentemente cuidam mal do corpo como continuação da punição que internalizaram — e inverter esse padrão é trabalho terapêutico concreto. O prazer corporal — em suas formas simples: um banho quente, um alongamento, o sol na pele, uma refeição gostosa
 
-— merece lugar no trabalho. O trauma rouba o prazer junto com a segurança; restaurá-lo é restaurar a humanidade inteira. O profissional que inclui o prazer legítimo no plano de cuidado trabalha pela vida plena — não apenas pela ausência de sintomas. Esse cuidado com Resgatar a relação com, no estudo de o corpo como arquivo, sustenta uma pratica mais consistente, porque organiza a observacao.
+— merece lugar no trabalho. O trauma rouba o prazer junto com a segurança; restaurá-lo é restaurar a humanidade inteira. O profissional que inclui o prazer legítimo no plano de cuidado trabalha pela vida plena — não apenas pela ausência de sintomas. Esse cuidado com Resgatar a relação com o corpo sustenta a prática realizada de forma consistente com registro cuidadoso ao longo do tempo.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Resgatar a relação com no contexto de o corpo como arquivo, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Resgatar a relação com
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Resgatar a relação com o corpo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. A compreensão de Resgatar a relação com
 
-em o corpo como arquivo nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Resgatar a relação com e trabalhado em o corpo como arquivo com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+em o corpo como arquivo não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Resgatar a relação com e trabalhado em o corpo como arquivo com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 6. CORPO COMO ALIADO NA RECUPERAÇÃO
 
@@ -85,10 +85,10 @@ respiração mais livre, menos tensão cotidiana — mudanças corporais mensur�
 
 os pilares cotidianos de recuperação e a integração corpo-mente no reprocessamento. Com o corpo reconhecido como arquivo, o cuidado ganha um território inteiro — o território onde a memória vive e onde a recuperação se instala. Tratar Corpo como aliado na em o corpo como arquivo com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas.
 
-que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Corpo como aliado na em o corpo como arquivo que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Corpo como aliado na em o corpo como arquivo
+que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Corpo como aliado na em o corpo como arquivo que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Corpo como aliado na em o corpo como arquivo
 
-faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em o corpo como arquivo fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse estudo de o corpo como arquivo reforca a base tecnica do aluno. A pratica supervisionada consolida Corpo como aliado na no dia a dia.`,
-`REGULAÇÃO FISIOLÓGICA E JANELA DE TOLERÂNCIA
+faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Competência profissional se constrói na repetição orientada de boas práticas, com estudo, supervisão e honestidade com método com critério ao longo do tempo. Teoria orienta a prática cotidiana realizada de forma consistente ao longo do tempo. A prática supervisionada consolida Corpo como aliado na no dia a dia.`,
+  `REGULAÇÃO FISIOLÓGICA E JANELA DE TOLERÂNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -100,11 +100,11 @@ estados de ativação. Os ramos simpático e parassimpático, em interação din
 
 intervalos entre batimentos — é um dos marcadores fisiológicos da capacidade de regulação. Pesquisas associam maior variabilidade a maior flexibilidade emocional e melhor recuperação de estresse. Para o profissional, esses dados sustentam a psicoeducação: regulação é fisiologia mensurável, não estado de espírito. A regulação fisiológica se treina como se treina qualquer capacidade: com prática repetida, progressão gradual e feedback. Respiração.
 
-movimento, práticas de atenção, biofeedback em contextos apropriados — cada modalidade oferece caminhos de treino. O profissional conhece os caminhos e orienta a prática — sempre dentro dos limites de atuação, sem substituir acompanhamento médico quando necessário. A pratica supervisionada consolida A fisiologia da regulação no dia a dia. Revisar A fisiologia da regulação em regulação fisiológica e janela evita
+movimento, práticas de atenção, biofeedback em contextos apropriados — cada modalidade oferece caminhos de treino. O profissional conhece os caminhos e orienta a prática — sempre dentro dos limites de atuação, sem substituir acompanhamento médico quando necessário. A prática supervisionada consolida A fisiologia da regulação no dia a dia. Revisar A fisiologia da regulação em regulação fisiológica e janela evita
 
-erros e fortalece a conducao. Esse cuidado com A fisiologia da regulação, no estudo de regulação fisiológica e janela, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar A fisiologia da regulação no contexto de regulação fisiológica e janela, o aluno amplia
+erros e fortalece a condução. Esse cuidado com A fisiologia da regulação, no estudo de regulação fisiológica e janela, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar A fisiologia da regulação no contexto de regulação fisiológica e janela, o aluno amplia
 
-seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de A fisiologia da regulação em regulação fisiológica e janela nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de A fisiologia da regulação em regulação fisiológica e janela não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 2. JANELA DE TOLERÂNCIA NA PRÁTICA DIÁRIA
 
@@ -114,11 +114,11 @@ inquietação, irritabilidade — e de hipoativação — desânimo, fadiga pesa
 
 recursos, suporte e retorno ao equilíbrio —, a janela cresce um pouco. A ampliação é gradual e cumulativa: não há salto, há progressão. Profissionais pacientes medem ampliação em semanas e meses, não em sessões. Os fatores que estreitam a janela são antecipados e gerenciados. Privação de sono, estresse acumulado, doença, substâncias, conflitos — cada fator reduz a capacidade de regulação.
 
-Planejar períodos de maior vulnerabilidade — datas, mudanças, pressões — com recursos reforçados é autocuidado técnico. A janela não é estática; é dinâmica — e gerenciá-la dinamicamente é a prática da regulação. Revisar Janela de tolerância na em regulação fisiológica e janela evita erros e fortalece a conducao. Esse cuidado com Janela de tolerância na, no estudo de regulação fisiológica e janela.
+Planejar períodos de maior vulnerabilidade — datas, mudanças, pressões — com recursos reforçados é autocuidado técnico. A janela não é estática; é dinâmica — e gerenciá-la dinamicamente é a prática da regulação. Revisar Janela de tolerância na em regulação fisiológica e janela evita erros e fortalece a condução. Investir tempo em Janela de tolerância na prática diária com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Janela de tolerância na no contexto de regulação fisiológica e janela, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Janela de tolerância na prática diária, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
-A compreensao de Janela de tolerância na em regulação fisiológica e janela nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Esse cuidado constante com Janela de tolerância na em regulação fisiológica e janela faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+A compreensão de Janela de tolerância na prática diária não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente. Esse cuidado constante com Janela de tolerância na em regulação fisiológica e janela faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. RESPIRAÇÃO: O COMANDO MANUAL DA REGULAÇÃO
 
@@ -128,11 +128,11 @@ Para acalmar: expiração mais longa que a inspiração, ritmo lento. Para centr
 
 por dia tem acesso mais rápido à respiração reguladora quando precisa. A prática prévia é o que torna a técnica disponível sob estresse — porque, sob estresse, a memória de acesso diminui e o treino responde. Treinar antes de precisar é a regra. Os cuidados com a respiração incluem respeito aos limites. Pessoas com histórico de pânico podem se sentir desconfortáveis com foco respiratório intenso.
 
-pessoas com condições respiratórias precisam de adaptações. Introduzir práticas gradualmente, com verificação de conforto, evita desconfortos desnecessários. A técnica serve à pessoa — nunca o contrário. Ao longo da formacao em regulação fisiológica e janela, Respiração: o comando manual sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+pessoas com condições respiratórias precisam de adaptações. Introduzir práticas gradualmente, com verificação de conforto, evita desconfortos desnecessários. A técnica serve à pessoa — nunca o contrário. Ao longo da formação em regulação fisiológica e janela, Respiração: o comando manual será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
-Tratar Respiração: o comando manual em regulação fisiológica e janela com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Respiração: o comando manual em regulação fisiológica e janela que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada.
+Tratar Respiração: o comando manual em regulação fisiológica e janela com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Respiração: o comando manual em regulação fisiológica e janela que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada.
 
-capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Respiração: o comando manual em regulação fisiológica e janela faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em regulação fisiológica e janela fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Respiração: o comando manual em regulação fisiológica e janela faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em regulação fisiológica e janela fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 4. MOVIMENTO, POSTURA E REGULAÇÃO
 
@@ -142,11 +142,11 @@ eretas estimulam sensação de presença e capacidade; posturas fechadas protege
 
 alongar — ajuda o corpo a completar o ciclo de ativação e descanso que o trabalho interrompeu. É a fisiologia do fechamento: o corpo precisa terminar o que começou. Incluir movimento no pós-sessão é cuidado técnico comprovado. A consistência do movimento cotidiano importa mais que a intensidade. Movimento diário moderado regula o sistema nervoso de forma cumulativa — melhorando sono.
 
-humor e capacidade de recuperação. Prescrever movimento como prescreve-se qualquer intervenção: adequado à pessoa, progressivo, sustentável. Movimento que se sustenta regula; movimento abandonado não. Ao longo da formacao em regulação fisiológica e janela, Movimento, postura e regulação sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+humor e capacidade de recuperação. Prescrever movimento como prescreve-se qualquer intervenção: adequado à pessoa, progressivo, sustentável. Movimento que se sustenta regula; movimento abandonado não. Ao longo da formação em regulação fisiológica e janela, Movimento, postura e regulação será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
-Tratar Movimento, postura e regulação em regulação fisiológica e janela com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Movimento, postura e regulação em regulação fisiológica e janela que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada.
+Tratar Movimento, postura e regulação em regulação fisiológica e janela com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Movimento, postura e regulação em regulação fisiológica e janela que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada.
 
-capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Movimento, postura e regulação em regulação fisiológica e janela faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em regulação fisiológica e janela fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Movimento, postura e regulação em regulação fisiológica e janela faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. O profissional consistente revê suas escolhas com regularidade, sem transformar avaliação em autojulgamento paralisante com método de forma consistente ao longo do tempo.
 
 5. O AMBIENTE COMO REGULADOR
 
@@ -156,11 +156,11 @@ rotinas de transição entre trabalho e descanso, horários protegidos de silên
 
 regulador mais poderoso que existe. Cultivar relações reguladoras — e reduzir exposição a relações desreguladoras — é gerenciamento ambiental da vida afetiva. Ecossistemas regulam indivíduos. Os ambientes de trabalho e estudo merecem a mesma atenção. Ajustes ergonômicos, pausas programadas, gestão de estímulos digitais — pequenas mudanças ambientais reduzem a carga regulatória do dia. O profissional orienta ajustes ambientais com realismo — pequenos.
 
-sustentáveis, adequados à vida real. Ambiente ajustado é aliado silencioso da recuperação. Esse aprofundamento em O ambiente como regulador dentro de regulação fisiológica e janela tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em regulação fisiológica e janela.
+sustentáveis, adequados à vida real. Ambiente ajustado é aliado silencioso da recuperação. Esse aprofundamento em O ambiente como regulador dentro de regulação fisiológica e janela também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em regulação fisiológica e janela.
 
-O ambiente como regulador sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar O ambiente como regulador em regulação fisiológica e janela com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+O ambiente como regulador será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar O ambiente como regulador em regulação fisiológica e janela com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
-E esse conjunto de atencao a O ambiente como regulador em regulação fisiológica e janela que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com O ambiente como regulador em regulação fisiológica e janela faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+E esse conjunto de atencao a O ambiente como regulador em regulação fisiológica e janela que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com O ambiente como regulador em regulação fisiológica e janela faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. REGULAÇÃO COMO COMPETÊNCIA DE VIDA
 
@@ -170,12 +170,12 @@ sono mais estável, paciência maior, sensação de controle sobre os próprios 
 
 se apoia na capacidade de modular estados. Por isso, este módulo dedicou uma aula inteira à regulação: ela é o alicerce fisiológico sobre o qual o restante se constrói. Esta aula fechou a regulação fisiólica. A próxima trata das emoções como informação — como ler, nomear e usar as emoções que o corpo sinaliza. Regulação dá a estabilidade; emoção dá a direção.
 
-Juntas, formam a bússola interna que a recuperação restaura. Esse aprofundamento em Regulação como competência de dentro de regulação fisiológica e janela tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em regulação fisiológica e janela, Regulação como competência
+Juntas, formam a bússola interna que a recuperação restaura. Esse aprofundamento em Regulação como competência de vida também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente. Ao longo da formação em regulação fisiológica e janela, Regulação como competência
 
-de sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Regulação como competência de em regulação fisiológica e janela com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+de será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Regulação como competência de em regulação fisiológica e janela com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
-E esse conjunto de atencao a Regulação como competência de em regulação fisiológica e janela que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Regulação como competência de em regulação fisiológica e janela faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`EMOÇÕES COMO INFORMAÇÃO
+E esse conjunto de atencao a Regulação como competência de em regulação fisiológica e janela que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Regulação como competência de em regulação fisiológica e janela faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `EMOÇÕES COMO INFORMAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -189,9 +189,9 @@ não é para ter medo, mas meu corpo não escuta". Restaurar a função informac
 
 reconstrói com técnica, prática e paciência. A psicoeducação emocional sustenta o trabalho. Explicar funções das emoções, nomear estados, diferenciar emoções primárias de secundárias — esse vocabulário dá à pessoa instrumentos de leitura interna. Pessoas que entendem suas emoções as atravessam com mais suporte e menos medo do próprio sentir. Nomear é dominar — não a emoção, mas a relação com ela.
 
-Tratar Para que servem as em emoções como informação com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Para que servem as em emoções como informação que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada.
+Tratar Para que servem as em emoções como informação com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Para que servem as em emoções como informação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada.
 
-capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Para que servem as em emoções como informação faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em emoções como informação fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Para que servem as em emoções como informação faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em emoções como informação fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 2. NOMEAR O QUE SE SENTE
 
@@ -201,11 +201,11 @@ Além de "bem" e "mal", existem dezenas de distinções úteis: angústia difere
 
 Por fim, refinar — "estou frustrado e um pouco triste". Essa progressão respeita os tempos da pessoa e constrói competência sem exigência. Nomear bem é resultado de prática, não de talento. A nomeação compartilhada — "eu estou sentindo isso" — reorganiza relações. Pessoas que nomeiam suas emoções comunicam-se com mais clareza, conflitam com mais inteligência e recebem cuidado mais adequado.
 
-A linguagem emocional precisa é uma das vias mais rápidas para relações melhores — e o trabalho com trauma frequentemente passa por essa via. Ao longo da formacao em emoções como informação, Nomear o que se sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+A linguagem emocional precisa é uma das vias mais rápidas para relações melhores — e o trabalho com trauma frequentemente passa por essa via. Ao longo da formação em emoções como informação, Nomear o que se será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
-Tratar Nomear o que se em emoções como informação com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Nomear o que se em emoções como informação que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada.
+Tratar Nomear o que se em emoções como informação com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Nomear o que se em emoções como informação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada.
 
-capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Nomear o que se em emoções como informação faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em emoções como informação fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Nomear o que se em emoções como informação faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Experiência acompanhada de supervisão tende a produzir profissionais mais seguros, precisos e conscientes dos próprios limites com método ao longo do tempo.
 
 3. EMOÇÕES PRIMÁRIAS E SECUNDÁRIAS
 
@@ -215,11 +215,11 @@ a indiferença que cobre a tristeza; a culpa que cobre o desejo. Cada exemplo il
 
 sentir raiva num mundo que perseguiu a raiva gera culpa. Essas camadas secundárias se acumulam e formam o emaranhado emocional que pessoas traumatizadas descrevem — "eu não sei mais o que sinto". Desemaranhar é trabalho de precisão — camada por camada. A técnica do reprocessamento alcança essas camadas. Quando memórias de punição emocional — "não chore", "não se irrite" — são reprocessadas, as emoções primárias
 
-recuperam o direito de existir. A pessoa redescobre que pode sentir medo sem vergonha, raiva sem culpa, tristeza sem colapso. Liberdade emocional é a soma dessas permissões reconquistadas. E esse conjunto de atencao a Emoções primárias e secundárias em emoções como informação que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+recuperam o direito de existir. A pessoa redescobre que pode sentir medo sem vergonha, raiva sem culpa, tristeza sem colapso. Liberdade emocional é a soma dessas permissões reconquistadas. E esse conjunto de atencao a Emoções primárias e secundárias em emoções como informação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
-Esse cuidado constante com Emoções primárias e secundárias em emoções como informação faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em emoções como informação fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse estudo de emoções como informação reforca a base tecnica do aluno.
+Esse cuidado constante com Emoções primárias e secundárias em emoções como informação faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Sustentar o método nos momentos difíceis diferencia trabalho técnico consistente de improviso reativo e disperso de forma consistente ao longo do tempo. Esse estudo de emoções como informação reforca a base técnica do aluno.
 
-A pratica supervisionada consolida Emoções primárias e secundárias no dia a dia. Revisar Emoções primárias e secundárias em emoções como informação evita erros e fortalece a conducao. A compreensao de Emoções primárias e secundárias em emoções como informação nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+A prática supervisionada consolida Emoções primárias e secundárias no dia a dia. Revisar Emoções primárias e secundárias em emoções como informação evita erros e fortalece a condução. A compreensão de Emoções primárias e secundárias em emoções como informação não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 4. EMOÇÕES E DECISÕES
 
@@ -229,11 +229,11 @@ essa leitura. Medo generalizado veta possibilidades; entusiasmo bloqueado anula 
 
 A sensação corporal diante de uma escolha — abertura ou fechamento, leveza ou peso — complementa a informação emocional. Pessoas treinadas em leitura corpo-emoção decidem com bússola dupla — e a precisão aumenta. Decidir com corpo e emoção é decidir com o sistema inteiro. O equilíbrio entre emoção e razão não é guerra — é colaboração. A emoção informa valores e riscos.
 
-a razão analisa consequências e viabilidades; a decisão madura integra ambas. O trabalho com trauma restaura essa colaboração quando o trauma a desorganizou — e a decisão madura é um dos frutos mais cotidianos da recuperação. Dessa forma, Emoções e decisões — trabalhado aqui a partir de emoções como informação — deixa de ser apenas um conteudo da aula e se
+a razão analisa consequências e viabilidades; a decisão madura integra ambas. O trabalho com trauma restaura essa colaboração quando o trauma a desorganizou — e a decisão madura é um dos frutos mais cotidianos da recuperação. Dessa forma, Emoções e decisões — trabalhado aqui a partir de emoções como informação — deixa de ser apenas um conteúdo da aula e se
 
-transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Emoções e decisões dentro de emoções como informação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em emoções como informação.
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Emoções e decisões dentro de emoções como informação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em emoções como informação.
 
-Emoções e decisões sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Emoções e decisões em emoções como informação com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+Emoções e decisões será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Emoções e decisões em emoções como informação com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 5. REGULAR SEM SUPRIMIR
 
@@ -243,11 +243,11 @@ As estratégias de regulação emocional têm famílias conhecidas. As de acolhi
 
 é uma das estratégias mais usadas — e mais mal-entendidas. Não se trata de positividade forçada; trata-se de ampliar o enquadre — "o que mais pode estar acontecendo?" — sem negar o que se sente. Reenquadrar com respeito à emoção amplia opções; reenquadrar contra a emoção reforça supressão. A diferença está na atitude interna. A expressão emocional adequada completa as estratégias. Chorar quando se precisa.
 
-falar quando se precisa, criar quando se precisa — expressão canaliza a energia emocional de forma construtiva. Pessoas que se expressam com adequação processam emoções mais rápido e acumulam menos carga. Expressão é metabolismo emocional. E esse conjunto de atencao a Regular sem suprimir em emoções como informação que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia
+falar quando se precisa, criar quando se precisa — expressão canaliza a energia emocional de forma construtiva. Pessoas que se expressam com adequação processam emoções mais rápido e acumulam menos carga. Expressão é metabolismo emocional. E esse conjunto de atencao a Regular sem suprimir em emoções como informação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência
 
-e de corrigir rotas quando necessario. Esse cuidado constante com Regular sem suprimir em emoções como informação faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em emoções como informação fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse estudo de emoções como informação reforca a base tecnica do aluno.
+e de corrigir rotas quando necessario. Esse cuidado constante com Regular sem suprimir em emoções como informação faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. A prática consistente nasce de observação cuidadosa, supervisão adequada e estudo contínuo dos casos acompanhados de forma consistente ao longo do tempo. Decisões fundamentadas protegem a pessoa atendida e o profissional de forma consistente.
 
-A pratica supervisionada consolida Regular sem suprimir no dia a dia. Revisar Regular sem suprimir em emoções como informação evita erros e fortalece a conducao. Esse cuidado com Regular sem suprimir, no estudo de emoções como informação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+A prática supervisionada consolida Regular sem suprimir no dia a dia. Revisar Regular sem suprimir em emoções como informação evita erros e fortalece a condução. Esse cuidado com Regular sem suprimir, no estudo de emoções como informação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. EMOÇÕES RECUPERADAS E A VIDA INTEIRA
 
@@ -257,12 +257,12 @@ que atravessa tristeza sem colapso; que usa raiva para estabelecer limites; que 
 
 cotidianos de recuperação — sono, alimentação, rotinas — e da integração corpo-mente no reprocessamento. O território está mapeado; agora a vida cotidiana que o sustenta. O compromisso desta formação permanece: tratar o corpo e as emoções com a mesma seriedade técnica com que se trata a memória. São dimensões integradas de pessoas inteiras — e o cuidado que as integra é o cuidado que transforma.
 
-A compreensao de Emoções recuperadas e a em emoções como informação nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Emoções recuperadas e a e trabalhado em emoções como informação com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela
+A compreensão de Emoções recuperadas e a vida inteira não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método. Quando Emoções recuperadas e a e trabalhado em emoções como informação com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela
 
-singularidade de cada pessoa atendida no seu processo. Investir tempo em Emoções recuperadas e a, como se faz em emoções como informação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Dessa forma, Emoções recuperadas e a — trabalhado aqui a partir de emoções como informação —
+singularidade de cada pessoa atendida no seu processo. Investir tempo em Emoções recuperadas e a vida inteira significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente. Dessa forma, Emoções recuperadas e a — trabalhado aqui a partir de emoções como informação —
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Emoções recuperadas e a dentro de emoções como informação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`SONO, ALIMENTAÇÃO E ROTINAS DE RECUPERAÇÃO
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Emoções recuperadas e a vida inteira também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.`,
+  `SONO, ALIMENTAÇÃO E ROTINAS DE RECUPERAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -274,11 +274,11 @@ o descanso restaura recursos. Cada pilar tem mecanismos conhecidos — e cada um
 
 pela evitação; o descanso não recupera porque o alerta não desliga. Restaurar pilares é restaurar as fundações fisiológicas da vida. O trabalho com pilares é trabalho de realismo. Prescrições ambiciosas não se sustentam; mudanças pequenas e consistentes se sustentam. O profissional ajusta os pilares um de cada vez, com metas proporcionais à vida real da pessoa — e celebra cada
 
-pilar restaurado como a conquista que é. Fundações se constroem pedra por pedra. A pratica supervisionada consolida Os pilares cotidianos da no dia a dia. Revisar Os pilares cotidianos da em sono, alimentação e rotinas evita erros e fortalece a conducao. Esse cuidado com Os pilares cotidianos da, no estudo de sono, alimentação e rotinas, sustenta uma pratica mais consistente.
+pilar restaurado como a conquista que é. Fundações se constroem pedra por pedra. A prática supervisionada consolida Os pilares cotidianos da no dia a dia. Revisar Os pilares cotidianos da em sono, alimentação e rotinas evita erros e fortalece a condução. Ao aprofundar Os pilares cotidianos da recuperação, o aluno amplia seu repertório de leitura da realidade clínica com método.
 
-porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Os pilares cotidianos da no contexto de sono, alimentação e rotinas, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Os pilares cotidianos da recuperação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
-A compreensao de Os pilares cotidianos da em sono, alimentação e rotinas nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Esse cuidado constante com Os pilares cotidianos da em sono, alimentação e rotinas faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+A compreensão de Os pilares cotidianos da recuperação não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo. Esse cuidado constante com Os pilares cotidianos da em sono, alimentação e rotinas faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. SONO: A FERRAMENTA DE RECUPERAÇÃO MAIS PODEROSA
 
@@ -288,11 +288,11 @@ memórias ativadas, ritmos desregulados — e cada um tem intervenções. Higien
 
 Pesadelos bem manejados perdem o poder de estragar noites — e noites preservadas sustentam dias melhores. O trabalho noturno faz parte do trabalho diurno. Quando os distúrbios de sono persistem apesar das intervenções, o encaminhamento médico se faz necessário — insônia crônica e apneias têm tratamentos específicos. O profissional reconhece os limites do próprio alcance e articula o cuidado médico.
 
-Sono é saúde — e cuidar de sono é cuidado interdisciplinar. Esse cuidado constante com Sono: a ferramenta de em sono, alimentação e rotinas faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em sono, alimentação e rotinas fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+Sono é saúde — e cuidar de sono é cuidado interdisciplinar. Esse cuidado constante com Sono: a ferramenta de em sono, alimentação e rotinas faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em sono, alimentação e rotinas fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
-Esse estudo de sono, alimentação e rotinas reforca a base tecnica do aluno. A pratica supervisionada consolida Sono: a ferramenta de no dia a dia. Revisar Sono: a ferramenta de em sono, alimentação e rotinas evita erros e fortalece a conducao. Esse cuidado com Sono: a ferramenta de, no estudo de sono, alimentação e rotinas, sustenta uma pratica mais consistente.
+Esse estudo de sono, alimentação e rotinas reforca a base técnica do aluno. A prática supervisionada consolida Sono: a ferramenta de no dia a dia. Revisar Sono: a ferramenta de em sono, alimentação e rotinas evita erros e fortalece a condução. Esse cuidado com Sono: a ferramenta de recuperação mais poderosa sustenta a prática realizada com método de forma consistente.
 
-porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Sono: a ferramenta de no contexto de sono, alimentação e rotinas, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Sono: a ferramenta de recuperação mais poderosa, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 3. ALIMENTAÇÃO E REGULAÇÃO EMOCIONAL
 
@@ -302,11 +302,11 @@ e regularidade. Refeições em horários mais estáveis, atenção às sensaçõ
 
 — cada padrão comunica estados emocionais. Trabalhar os padrões — o que se sente quando isso acontece — alcança as camadas emocionais por trás da alimentação. Comida é também linguagem — e ler essa linguagem amplia o cuidado. Quando há transtornos alimentares ou condições clínicas, o encaminhamento especializado é obrigatório. O profissional desta formação orienta hábitos saudáveis — não trata transtornos.
 
-Reconhecer limites e articular nutricionistas, médicos e psicólogos é responsabilidade. Alimentação é território interdisciplinar — e o cuidado sério respeita as especialidades. Investir tempo em Alimentação e regulação emocional, como se faz em sono, alimentação e rotinas, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+Reconhecer limites e articular nutricionistas, médicos e psicólogos é responsabilidade. Alimentação é território interdisciplinar — e o cuidado sério respeita as especialidades. Investir tempo em Alimentação e regulação emocional, como se faz em sono, alimentação e rotinas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
-Dessa forma, Alimentação e regulação emocional — trabalhado aqui a partir de sono, alimentação e rotinas — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Alimentação e regulação emocional dentro de sono, alimentação e rotinas tambem protege o
+Dessa forma, Alimentação e regulação emocional — trabalhado aqui a partir de sono, alimentação e rotinas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Alimentação e regulação emocional dentro de sono, alimentação e rotinas também protege o
 
-aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em sono, alimentação e rotinas, Alimentação e regulação emocional sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em sono, alimentação e rotinas, Alimentação e regulação emocional será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 4. ROTINA, MOVIMENTO E DESCANSO
 
@@ -316,11 +316,11 @@ na aula de regulação — ganha aqui função estrutural. Caminhar diariamente,
 
 dias protegidos de exigências, práticas de quietude. Pessoas traumatizadas frequentemente não descansam — o alerta não permite — e reaprender a descansar é reaprender a viver. O descanso recuperado é um dos sinais mais claros de recuperação avançada. Os rituais de transição organizam o dia. Ritual de manhã — como o dia começa; ritual de fim de trabalho — como o trabalho termina.
 
-ritual noturno — como a noite começa. Cada ritual é uma ponte entre estados — e pontes bem-feitas reduzem desregulações de transição. Ritualizar é domesticar o tempo — e o tempo domesticado regula. Ao aprofundar Rotina, movimento e descanso no contexto de sono, alimentação e rotinas, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+ritual noturno — como a noite começa. Cada ritual é uma ponte entre estados — e pontes bem-feitas reduzem desregulações de transição. Ritualizar é domesticar o tempo — e o tempo domesticado regula. Ao aprofundar Rotina, movimento e descanso no contexto de sono, alimentação e rotinas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Rotina, movimento e descanso em sono, alimentação e rotinas nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Rotina, movimento e descanso e trabalhado em sono, alimentação e rotinas com rigor e
+riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Rotina, movimento e descanso em sono, alimentação e rotinas não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Rotina, movimento e descanso e trabalhado em sono, alimentação e rotinas com rigor e
 
-sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Rotina, movimento e descanso, como se faz em sono, alimentação e rotinas, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Rotina, movimento e descanso, como se faz em sono, alimentação e rotinas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. ROTINAS DE RECUPERAÇÃO: O PLANO COTIDIANO
 
@@ -330,11 +330,11 @@ como comi, o que me moveu, como me senti — revelam padrões e progressos. Pess
 
 mesmo sem energia — mantêm a estrutura em tempos de tempestade. O plano mínimo é o que impede que dias difíceis virem semanas perdidas. Modéstia técnica salva recuperações. A celebração dos pilares mantidos completa o ciclo. Reconhecer — "faz uma semana que durmo no horário" — consolida hábitos e sustenta motivação. A recuperação cotidiana se alimenta de pequenas vitórias percebidas. Celebrar é metabolizar o progresso.
 
-Esse estudo de sono, alimentação e rotinas reforca a base tecnica do aluno. A pratica supervisionada consolida Rotinas de recuperação: o no dia a dia. Revisar Rotinas de recuperação: o em sono, alimentação e rotinas evita erros e fortalece a conducao. Esse cuidado com Rotinas de recuperação: o, no estudo de sono, alimentação e rotinas, sustenta uma pratica mais consistente, porque organiza a observacao.
+Escuta atenta evita equívocos frequentes com método com critério ao longo do tempo. A prática supervisionada consolida Rotinas de recuperação: o no dia a dia. Revisar Rotinas de recuperação: o em sono, alimentação e rotinas evita erros e fortalece a condução. Esse cuidado com Rotinas de recuperação: o plano cotidiano sustenta a prática realizada de forma consistente com registro cuidadoso ao longo do tempo.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Rotinas de recuperação: o no contexto de sono, alimentação e rotinas, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Rotinas de recuperação: o em sono.
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Rotinas de recuperação: o plano cotidiano, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Rotinas de recuperação: o plano cotidiano.
 
-alimentação e rotinas nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Rotinas de recuperação: o e trabalhado em sono, alimentação e rotinas com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+alimentação e rotinas não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Rotinas de recuperação: o e trabalhado em sono, alimentação e rotinas com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 6. COTIDIANO COMO TERRENO DA TRANSFORMAÇÃO
 
@@ -342,14 +342,14 @@ O cotidiano é o terreno onde a transformação se instala. Técnicas de sessão
 
 Bases fisiológicas que sustentam o trabalho profundo e são, elas mesmas, trabalho profundo. A próxima e última aula integra tudo: corpo, emoção e memória no reprocessamento — como os três territórios se encontram na prática que transforma. Para o profissional em formação, a mensagem é prática: nunca prescreva reprocessamento sem cuidar dos pilares; nunca trate pilares como preliminar dispensável. Corpo que descansa.
 
-come bem e se move processa memórias melhor — e recupera-se melhor. O cuidado cotidiano é o solo onde a recuperação floresce. A compreensao de Cotidiano como terreno da em sono, alimentação e rotinas nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Cotidiano como terreno
+come bem e se move processa memórias melhor — e recupera-se melhor. O cuidado cotidiano é o solo onde a recuperação floresce. A compreensão de Cotidiano como terreno da transformação não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo. Quando Cotidiano como terreno
 
-da e trabalhado em sono, alimentação e rotinas com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Cotidiano como terreno da, como se faz em sono, alimentação e rotinas, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado.
+da e trabalhado em sono, alimentação e rotinas com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado com Cotidiano como terreno da transformação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
-ampliado e aplicado em situacoes reais. Dessa forma, Cotidiano como terreno da — trabalhado aqui a partir de sono, alimentação e rotinas — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Cotidiano como terreno da dentro de sono, alimentação e
+ampliado e aplicado em situações reais. Dessa forma, Cotidiano como terreno da transformação deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Esse aprofundamento em Cotidiano como terreno da dentro de sono, alimentação e
 
-rotinas tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em sono, alimentação e rotinas, Cotidiano como terreno da sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
-`INTEGRAÇÃO CORPO-MENTE NO REPROCESSAMENTO
+rotinas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em sono, alimentação e rotinas, Cotidiano como terreno da será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
+  `INTEGRAÇÃO CORPO-MENTE NO REPROCESSAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -363,9 +363,9 @@ Para o profissional, a integração orienta a prática. Cada sessão pergunta pe
 
 A integração também explica por que diferentes técnicas convergem. Trabalhos focados em corpo, em emoção ou em memória produzem resultados sobrepostos — porque todos alcançam, em algum ponto, o sistema integrado. O reprocessamento generativo trabalha explicitamente o encontro — e por isso pode ser mais direto: vai onde os três se cruzam. Tratar Os três territórios que em integração corpo-mente no reprocessamento
 
-com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Os três territórios que em integração corpo-mente no reprocessamento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Os três territórios que em integração corpo-mente no reprocessamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
-Esse cuidado constante com Os três territórios que em integração corpo-mente no reprocessamento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em integração corpo-mente no reprocessamento fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse estudo de integração corpo-mente no reprocessamento reforca a base tecnica do aluno.
+Esse cuidado constante com Os três territórios que em integração corpo-mente no reprocessamento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em integração corpo-mente no reprocessamento fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse estudo de integração corpo-mente no reprocessamento reforca a base técnica do aluno.
 
 2. CORPO PRESENTE NA RECORDAÇÃO
 
@@ -375,11 +375,11 @@ A presença corporal durante a recordação é o que diferencia reprocessamento 
 
 ajusta a condução — sustentando quando o processamento flui, regulando quando excede. Leitura corporal contínua é a espinha dorsal da condução segura. Quando o corpo se fecha — tensão, frio, embotamento — a condução recua, ancora e reavalia. O corpo fechado comunica limite — e respeitar esse limite é o que constrói confiança para o próximo ciclo. O corpo conduz o ritmo
 
-do trabalho quando a condução o escuta. Escuta corporal é técnica de condução. Esse cuidado constante com Corpo presente na recordação em integração corpo-mente no reprocessamento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em integração corpo-mente no reprocessamento fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+do trabalho quando a condução o escuta. Escuta corporal é técnica de condução. Esse cuidado constante com Corpo presente na recordação em integração corpo-mente no reprocessamento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Compreender o contexto de vida da pessoa atendida amplia a precisão das interpretações e das escolhas técnicas com método ao longo do tempo.
 
-Esse estudo de integração corpo-mente no reprocessamento reforca a base tecnica do aluno. A pratica supervisionada consolida Corpo presente na recordação no dia a dia. Revisar Corpo presente na recordação em integração corpo-mente no reprocessamento evita erros e fortalece a conducao. Esse cuidado com Corpo presente na recordação, no estudo de integração corpo-mente no reprocessamento, sustenta uma pratica mais consistente.
+Supervisão regular corrige rotas com método de forma consistente ao longo do tempo. A prática supervisionada consolida Corpo presente na recordação no dia a dia. Revisar Corpo presente na recordação em integração corpo-mente no reprocessamento evita erros e fortalece a condução. Esse cuidado com Corpo presente na recordação, no estudo de integração corpo-mente no reprocessamento, sustenta uma prática mais consistente.
 
-porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Corpo presente na recordação no contexto de integração corpo-mente no reprocessamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Corpo presente na recordação no contexto de integração corpo-mente no reprocessamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 3. EMOÇÃO COMO VIA DE INTEGRAÇÃO
 
@@ -389,11 +389,11 @@ Permitir que a emoção nova surja — "deixe acontecer" — e sustentá-la — 
 
 tristeza, raiva — são acolhidas como parte do processamento, não como obstáculos. Cada emoção difícil atravessada com suporte amplia a janela e enriquece a experiência de recuperação. A pessoa aprende que pode sentir tudo — e que tudo passa. Essa aprendizagem emocional é libertação prática. A integração emocional se confirma quando a emoção nova se torna acessível fora da sessão.
 
-A pessoa percebe que consegue sentir segurança em situações que antes desregulavam; que a compaixão por si mesma surge espontaneamente; que a raiva não explode mais. Emoções novas no cotidiano são a prova da integração acontecendo. Dessa forma, Emoção como via de — trabalhado aqui a partir de integração corpo-mente no reprocessamento — deixa de ser apenas um conteudo da aula e se
+A pessoa percebe que consegue sentir segurança em situações que antes desregulavam; que a compaixão por si mesma surge espontaneamente; que a raiva não explode mais. Emoções novas no cotidiano são a prova da integração acontecendo. Dessa forma, Emoção como via de — trabalhado aqui a partir de integração corpo-mente no reprocessamento — deixa de ser apenas um conteúdo da aula e se
 
-transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Emoção como via de dentro de integração corpo-mente no reprocessamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em integração corpo-mente no reprocessamento.
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Emoção como via de integração também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente. Ao longo da formação em integração corpo-mente no reprocessamento.
 
-Emoção como via de sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Emoção como via de em integração corpo-mente no reprocessamento com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+Emoção como via de será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Emoção como via de em integração corpo-mente no reprocessamento com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 4. MEMÓRIA REORGANIZADA: O RESULTADO INTEGRADO
 
@@ -403,11 +403,11 @@ consegue pensar na cena sem desorganização; os gatilhos relacionados perderam 
 
 para situações similares, para crenças relacionadas, para o futuro imaginado. A memória processada libera energia — e a energia liberada vai para a vida. Essa é a economia da recuperação: menos energia presa no passado, mais energia disponível para o presente. Quando memórias não processam completamente, a reavaliação orienta. Talvez a memória central seja outra; talvez os pilares precisem de mais sustentação.
 
-talvez o ritmo precise de ajuste. A reavaliação técnica — nunca a cobrança — é a resposta aos processamentos incompletos. Humildade técnica é parte da integração. A compreensao de Memória reorganizada: o resultado em integração corpo-mente no reprocessamento nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias
+talvez o ritmo precise de ajuste. A reavaliação técnica — nunca a cobrança — é a resposta aos processamentos incompletos. Humildade técnica é parte da integração. A compreensão de Memória reorganizada: o resultado em integração corpo-mente no reprocessamento não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias
 
-condutas adotadas. Quando Memória reorganizada: o resultado e trabalhado em integração corpo-mente no reprocessamento com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Memória reorganizada: o resultado, como se faz em integração corpo-mente no reprocessamento, significa construir uma base solida para as
+condutas adotadas. Quando Memória reorganizada: o resultado e trabalhado em integração corpo-mente no reprocessamento com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Memória reorganizada: o resultado, como se faz em integração corpo-mente no reprocessamento, significa construir uma base sólida para as
 
-proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Dessa forma, Memória reorganizada: o resultado — trabalhado aqui a partir de integração corpo-mente no reprocessamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Dessa forma, Memória reorganizada: o resultado integrado deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. A SESSÃO INTEGRADA: COMO ISSO PARECE NA PRÁTICA
 
@@ -417,11 +417,11 @@ O fechamento integrado pergunta pelos três: o que o corpo sente agora, o que a 
 
 de reorganização de memória documentam o trabalho — e orientam os próximos passos. Registro integrado é instrumento de continuidade — e de supervisão. Profissionais que registram bem aprendem mais rápido. A sessão integrada se adapta à pessoa. Algumas pessoas trabalham mais pelo corpo — outras, pela emoção — outras, pela narrativa. A condução integra usando o canal predominante como porta e os demais como aprofundamento.
 
-Integração não significa rigidez de forma — significa consciência dos três territórios em qualquer forma. E esse conjunto de atencao a A sessão integrada: como em integração corpo-mente no reprocessamento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com A sessão integrada:
+Integração não significa rigidez de forma — significa consciência dos três territórios em qualquer forma. E esse conjunto de atencao a A sessão integrada: como em integração corpo-mente no reprocessamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com A sessão integrada:
 
-como em integração corpo-mente no reprocessamento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em integração corpo-mente no reprocessamento fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse estudo de integração corpo-mente no reprocessamento reforca a base tecnica do aluno. A pratica supervisionada consolida A
+como em integração corpo-mente no reprocessamento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Experiência acompanhada de supervisão tende a produzir profissionais mais seguros, precisos e conscientes dos próprios limites de forma consistente ao longo do tempo. A supervisão regular protege a qualidade do trabalho realizado ao longo do tempo. A prática supervisionada consolida A
 
-sessão integrada: como no dia a dia. Revisar A sessão integrada: como em integração corpo-mente no reprocessamento evita erros e fortalece a conducao. Esse cuidado com A sessão integrada: como, no estudo de integração corpo-mente no reprocessamento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+sessão integrada: como no dia a dia. Revisar A sessão integrada: como em integração corpo-mente no reprocessamento evita erros e fortalece a condução. Esse cuidado com A sessão integrada: como isso parece na prática sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. INTEGRAÇÃO COMO DESTINO DO MÉTODO
 
@@ -431,9 +431,9 @@ as emoções como informação, os pilares cotidianos e a integração no métod
 
 presentes, cuidar dos pilares cotidianos, ler as emoções como informação e habitar o corpo como aliado. Essa integração — prática, diária, técnica — é o que transforma conhecimento em competência. A formação segue para o módulo sobre relação terapêutica e comunicação — aprofundando a plataforma relacional que sustenta todo este trabalho. Com o corpo, a emoção e a memória integrados.
 
-a relação de cuidado ganha ainda mais centralidade: é nela que a integração acontece — e se sustenta. E esse conjunto de atencao a Integração como destino do em integração corpo-mente no reprocessamento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Integração como
+a relação de cuidado ganha ainda mais centralidade: é nela que a integração acontece — e se sustenta. E esse conjunto de atencao a Integração como destino do em integração corpo-mente no reprocessamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Integração como
 
-destino do em integração corpo-mente no reprocessamento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em integração corpo-mente no reprocessamento fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse estudo de integração corpo-mente no reprocessamento reforca a base tecnica do aluno. A pratica supervisionada consolida Integração
+destino do em integração corpo-mente no reprocessamento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. A qualidade do atendimento se revela nos detalhes repetidos com constância, não em gestos isolados de efeito com método ao longo do tempo. Critério claro orienta intervenções seguras com método com critério ao longo do tempo. A prática supervisionada consolida Integração
 
-como destino do no dia a dia. Revisar Integração como destino do em integração corpo-mente no reprocessamento evita erros e fortalece a conducao. Esse cuidado com Integração como destino do, no estudo de integração corpo-mente no reprocessamento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+como destino do no dia a dia. Revisar Integração como destino do em integração corpo-mente no reprocessamento evita erros e fortalece a condução. Esse cuidado com Integração como destino do método sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.`
 ];

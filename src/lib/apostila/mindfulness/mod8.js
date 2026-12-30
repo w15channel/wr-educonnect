@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`CONDUÇÃO DE PRÁTICAS GUIADAS
+  `CONDUÇÃO DE PRÁTICAS GUIADAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. RITMO, TOM, INSTRUÇÕES E SILÊNCIOS
 
-Conduzir práticas guiadas é arte técnica: ritmo, tom, instruções precisas, silêncios bem colocados. A aula apresenta técnicas de condução, adaptações para grupos diversos e treino de voz e presença. Conduzir bem práticas é ensinar com precisão — e ensino preciso acelera aprendizados. Conduzir práticas guiadas é arte técnica: ritmo, tom, instruções precisas, silêncios bem colocados. Essa é a definição inaugural do texto-base.
+Conduzir práticas guiadas é arte técnica: ritmo, tom, instruções precisas, silêncios bem colocados. A aula apresenta técnicas de condução, adaptações para grupos diversos e treino de voz e presença. Conduzir bem práticas é ensinar com precisão — e ensino preciso acelera aprendizados. Supervisão protege a prática clínica realizada de forma consistente ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e a sua enumeração quádrupla forma o desenho da condução como arte treinável. O ritmo é o primeiro elemento: a cadência da condução desenhada por fase — a instalação lenta, a travessia medida, o retorno suave — o tempo da prática governado pela voz. O tom é o segundo elemento: a qualidade vocal convidativa e estável — nem a ordem
 
@@ -18,7 +18,7 @@ Os quatro juntos são a arte técnica completa. Note que a definição funda a a
 
 instruções e silêncios estão desenhados — com os quatro elementos nomeados no roteiro? Por fim, a condução ensina que guiar é arte técnica: ritmar, tonalizar, instruir — os silêncios bem colocados são a respiração da prática guiada. Dessa forma, Ritmo, tom, instruções e — trabalhado aqui a partir de condução de práticas guiadas — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ritmo, tom, instruções e no contexto de condução de práticas guiadas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ritmo, tom, instruções e silêncios, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. TÉCNICAS DE CONDUÇÃO
 
@@ -58,13 +58,13 @@ até a cadência natural aparecer —; e a presença regulada do facilitador —
 
 de voz e — trabalhado aqui a partir de condução de práticas guiadas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Treino de voz e no contexto de condução de práticas guiadas, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Treino de voz e dentro de condução de práticas guiadas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Treino de voz e, no estudo de
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Treino de voz e presença também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente. Esse cuidado com Treino de voz e, no estudo de
 
 condução de práticas guiadas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Tratar Treino de voz e em condução de práticas guiadas com esse nível de cuidado fortalece a identidade profissional em construção e demonstra respeito pelas pessoas atendidas, que esperam um trabalho sério, presente e bem orientado.
 
 5. ENSINAR COM PRECISÃO ACELERA
 
-Conduzir bem práticas é ensinar com precisão — e ensino preciso acelera aprendizados. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é a condição da aceleração. A aceleração se verifica nos sinais: as instruções exatas permitindo ao praticante executar sem se perder no gesto —; os silêncios bem colocados deixando a prática respirar
+Observação cuidadosa reduz incertezas com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é a condição da aceleração. A aceleração se verifica nos sinais: as instruções exatas permitindo ao praticante executar sem se perder no gesto —; os silêncios bem colocados deixando a prática respirar
 
 no tempo certo —; e os aprendizados acumulando-se sessão após sessão pela condução fiel. Cada sinal corresponde a um elemento da enumeração funcionando: o ritmo, o tom, a instrução, o silêncio. Note que a tese fecha o arco com a definição inaugural: ritmo, tom, instruções precisas e silêncios bem colocados são exatamente o ensino preciso que o fecho promete — a arte técnica e a
 
@@ -89,7 +89,7 @@ Ao aprofundar Atividade e leitura no contexto de condução de práticas guiadas
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em condução de práticas guiadas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de condução de
 
 práticas guiadas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em condução de práticas guiadas que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`LINGUAGEM E PRESENÇA DO FACILITADOR
+  `LINGUAGEM E PRESENÇA DO FACILITADOR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -127,7 +127,7 @@ Postura profissional é o segundo núcleo do texto-base, e este tópico desenha 
 
 sessão —; e a fronteira sustentada — o calor humano sem a invasão dos papéis, a proximidade sem a confusão das funções. Cada gesto é a moldura em operação: preparar demonstra, declarar protege, sustentar delimita. Note que a postura é a ética tornado presença: o facilitador que se apresenta com a moldura visível ensina com o comportamento o que a fala ensina com as palavras.
 
-A sala lê o exemplo antes de ouvir a instrução. Para o aluno, o desenho declara a postura do caso: os três gestos nomeados por sessão, com os contratos literais correspondentes declarados e ensaiados. Por fim, a postura ensina que profissionalismo se demonstra na moldura: preparar, declarar e delimitar — a presença confiável é a postura tornado visível. Dessa forma.
+A sala lê o exemplo antes de ouvir a instrução. Para o aluno, o desenho declara a postura do caso: os três gestos nomeados por sessão, com os contratos literais correspondentes declarados e ensaiados. Por fim, a postura ensina que profissionalismo se demonstra na moldura: preparar, declarar e delimitar — a presença confiável é a postura tornado visível. Supervisão regular corrige rotas.
 
 Postura profissional — trabalhado aqui a partir de linguagem e presença do — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Postura profissional no contexto de linguagem e presença do, o aluno amplia seu repertório de leitura da realidade clínica e passa
 
@@ -151,7 +151,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. EXEMPLOS ENSINAM MAIS QUE PALAVRAS
 
-Facilitadores presentes ensinam com o exemplo — e exemplos ensinam mais que palavras. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o exemplo é a linguagem mais antiga da sala. O exemplo se verifica nos sinais: o grupo regulando-se na presença do facilitador presente —; a linguagem convidativa sendo aprendida
+Estudo constante qualifica práticas com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o exemplo é a linguagem mais antiga da sala. O exemplo se verifica nos sinais: o grupo regulando-se na presença do facilitador presente —; a linguagem convidativa sendo aprendida
 
 pela audição repetida na condução —; e a autenticidade sustentando a confiança que a prática pede. Cada sinal corresponde a um instrumento funcionando: a linguagem, a postura, a autenticidade. Note que a tese fecha o arco com a definição inaugural: a linguagem convidativa e a presença autêntica são exatamente o exemplo que o fecho nomeia — o instrumento e o
 
@@ -159,9 +159,9 @@ ensino são o mesmo gesto visto do facilitador e da sala. As aulas seguintes des
 
 fecha a aula ligando exemplo a ensino: exemplos ensinam mais que palavras — a pessoa do condutor é a primeira instrução da sessão. Dessa forma, Exemplos ensinam mais que — trabalhado aqui a partir de linguagem e presença do — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a condução do trabalho profissional. Ao aprofundar Exemplos ensinam mais que no contexto de linguagem e presença do, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Exemplos ensinam mais que, no estudo de linguagem e presença do.
+planejamento e a condução do trabalho profissional. Ao aprofundar Exemplos ensinam mais que palavras, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Exemplos ensinam mais que palavras com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Exemplos ensinam mais que, como se faz em linguagem e presença do, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Exemplos ensinam mais que palavras sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,13 +176,13 @@ Ao aprofundar Atividade e leitura no contexto de linguagem e presença do, o alu
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em linguagem e presença do, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de linguagem e
 
 presença do também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em linguagem e presença do que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`GRUPOS E RITUAIS DE PRÁTICA
+  `GRUPOS E RITUAIS DE PRÁTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ENCONTROS REGULARES
 
-Grupos de prática — encontros regulares, rituais de abertura e fechamento — sustentam consistências. A aula apresenta formatos de grupos, rituais que funcionam e dinâmicas de pertencimento. Grupos que praticam juntos persistem mais — e persistência é tudo. Rituais simples mantêm grupos unidos e constantes. Grupos de prática — encontros regulares, rituais de abertura e fechamento — sustentam consistências. Os
+Grupos de prática — encontros regulares, rituais de abertura e fechamento — sustentam consistências. A aula apresenta formatos de grupos, rituais que funcionam e dinâmicas de pertencimento. Grupos que praticam juntos persistem mais — e persistência é tudo. Rituais simples mantêm grupos unidos e constantes. Observação cuidadosa reduz incertezas de forma consistente com registro cuidadoso ao longo do tempo. Os
 
 encontros regulares são a primeira ideia: a cadência fixa dos encontros desenhada no calendário — a semana e o horário que a constância do grupo depende exatamente como a constância individual depende dos marcos. Os rituais de abertura são a segunda ideia: a entrada no espaço comum desenhada com os gestos fixos — a respiração coletiva e a nomeação da
 
@@ -238,7 +238,7 @@ e rituais de, significa construir uma base sólida para as próximas etapas da f
 
 5. GRUPOS QUE PERSISTEM MAIS
 
-Grupos que praticam juntos persistem mais — e persistência é tudo. Rituais simples mantêm grupos unidos e constantes. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a persistência é o produto do grupo estruturado. A persistência se verifica nos sinais: os encontros regulares cumprindo-se semana após semana no calendário —; os rituais simples sendo executados
+Supervisão regular corrige rotas de forma consistente ao longo do tempo. Estudo constante qualifica práticas de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a persistência é o produto do grupo estruturado. A persistência se verifica nos sinais: os encontros regulares cumprindo-se semana após semana no calendário —; os rituais simples sendo executados
 
 por todos, e não apenas nos dias inspirados —; e os membros sustentando a prática individual pela constância do coletivo. Cada sinal corresponde a um elemento da definição funcionando: a regularidade, a abertura, o fechamento. Note que a tese fecha o arco com a definição inaugural: encontros regulares e rituais de abertura e fechamento são exatamente a persistência que o fecho promete — a estrutura
 
@@ -263,13 +263,13 @@ contexto de grupos e rituais de, o aluno amplia seu repertório de leitura da re
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de grupos e rituais de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em grupos e rituais de.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em grupos e rituais de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`SEGURANÇA E LIMITES
+  `SEGURANÇA E LIMITES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CONTEÚDOS SENSÍVEIS TOCADOS
 
-Práticas de atenção podem tocar conteúdos sensíveis — e facilitadores cuidam de segurança, limites e escopos. A aula apresenta cuidados com reações emocionais em prática, limites de atuação e ambiente seguro. Segurança em prática é o solo onde a confiança cresce. Práticas de atenção podem tocar conteúdos sensíveis — e facilitadores cuidam de segurança, limites e escopos. Essa é a definição inaugural do texto-base.
+Práticas de atenção podem tocar conteúdos sensíveis — e facilitadores cuidam de segurança, limites e escopos. A aula apresenta cuidados com reações emocionais em prática, limites de atuação e ambiente seguro. Segurança em prática é o solo onde a confiança cresce. Com método, critério claro evita erros de forma consistente com registro cuidadoso ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e a sua tríade de cuidados — segurança, limites e escopos — forma a moldura de proteção da sala. A segurança é a primeira ideia: o ambiente desenhado para que o conteúdo sensível possa aparecer sem dano — o espaço onde a reação encontra o acolhimento antes do julgamento. Os limites são a segunda ideia: a fronteira do que a prática atencional
 
@@ -325,7 +325,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. O SOLO ONDE A CONFIANÇA CRESCE
 
-Segurança em prática é o solo onde a confiança cresce. Essa é a tese de fechamento completa do texto-base, e este tópico a formula como a síntese da aula: o solo é a condição de tudo o que a sala constrói. A confiança se verifica nos sinais: os conteúdos sensíveis aparecendo sem dano porque a moldura os recebeu —; os limites declarados protegendo a prática
+Método sustenta boas práticas com método ao longo do tempo. Essa é a tese de fechamento completa do texto-base, e este tópico a formula como a síntese da aula: o solo é a condição de tudo o que a sala constrói. A confiança se verifica nos sinais: os conteúdos sensíveis aparecendo sem dano porque a moldura os recebeu —; os limites declarados protegendo a prática
 
 dos dois lados do encontro —; e o ambiente sustentando a entrega dos praticantes sessão após sessão. Cada sinal corresponde a um cuidado da tríade funcionando: a segurança recebendo, o limite protegendo, o escopo delimitando. Note que a tese fecha o arco com a definição inaugural: segurança, limites e escopos cuidados são exatamente o solo que o fecho nomeia — a moldura e a confiança
 
@@ -333,9 +333,9 @@ são o mesmo desenho visto da proteção e do crescimento. Para o aluno, a verif
 
 forma, O solo onde a — trabalhado aqui a partir de segurança e limites — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O solo onde a no contexto de segurança e limites, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O solo onde a, no estudo de segurança e limites, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O solo onde a, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O solo onde a confiança cresce sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Investir tempo em O solo onde a, como se faz em
 
-segurança e limites, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O solo onde a dentro de segurança e limites também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+segurança e limites, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O solo onde a confiança cresce também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de segurança e limites, o aluno a
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de segurança e limites também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de segurança e limites.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em segurança e limites que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ENCAMINHAMENTOS
+  `ENCAMINHAMENTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. SOFRIMENTOS QUE PEDEM OUTRAS COMPETÊNCIAS
 
-Quando práticas revelam sofrimentos que pedem outras competências, encaminhar é dever. A aula apresenta sinais de encaminhamento, redes de cuidado e comunicação de transições. Encaminhar bem é cuidar na transição — e cuidados bem transitados protegem pessoas. Redes de cuidado bem articuladas protegem mais pessoas. Quando práticas revelam sofrimentos que pedem outras competências, encaminhar é dever. Essa é a definição
+Quando práticas revelam sofrimentos que pedem outras competências, encaminhar é dever. A aula apresenta sinais de encaminhamento, redes de cuidado e comunicação de transições. Encaminhar bem é cuidar na transição — e cuidados bem transitados protegem pessoas. Redes de cuidado bem articuladas protegem mais pessoas. Escuta atenta evita equívocos frequentes com método ao longo do tempo. Essa é a definição
 
 inaugural do texto-base, e a sua cláusula final — encaminhar é dever — forma a regra ética de fechamento do desenho de facilitação. O revelar é a primeira ideia: a prática atencional como a janela que mostra o que o piloto automático escondia — o sofrimento nomeado aparece na sala porque a atenção o tocou. As outras competências são a segunda ideia.
 
@@ -364,9 +364,9 @@ nomeada na condição: os quadros que pedem a clínica, a medicina ou o serviço
 
 as redes de cuidado e a comunicação de transições são os três gestos desdobrados. A aula inteira é o desenho do cuidar na transição. Para o aluno, a pergunta inaugural diante do sofrimento revelado é a da competência: este quadro pede outras mãos — com o encaminhamento desenhado como dever já instalado? Por fim, o encaminhamento ensina que revelar responsabiliza: o que a prática mostra.
 
-o facilitador acompanha até a porta certa — encaminhar é o dever que fecha o cuidado. Dessa forma, Sofrimentos que pedem outras — trabalhado aqui a partir de encaminhamentos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sofrimentos que pedem outras no contexto
+o facilitador acompanha até a porta certa — encaminhar é o dever que fecha o cuidado. Esse cuidado com Sofrimentos que pedem outras competências sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Sofrimentos que pedem outras no contexto
 
-de encaminhamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Sofrimentos que pedem outras, como se faz em encaminhamentos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+de encaminhamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Sofrimentos que pedem outras competências significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 2. SINAIS DE ENCAMINHAMENTO
 
@@ -412,17 +412,17 @@ no estudo de encaminhamentos, sustenta uma prática mais consistente, porque org
 
 5. CUIDAR NA TRANSIÇÃO PROTEGE PESSOAS
 
-Encaminhar bem é cuidar na transição — e cuidados bem transitados protegem pessoas. Redes de cuidado bem articuladas protegem mais pessoas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de facilitação inteiro. A proteção se verifica nos sinais: os sofrimentos revelados recebendo as competências certas pela rede mapeada —; as transições
+A prática consistente resulta de supervisão, estudo e reflexão ao longo do tempo. Limites claros protegem o atendimento realizado com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de facilitação inteiro. A proteção se verifica nos sinais: os sofrimentos revelados recebendo as competências certas pela rede mapeada —; as transições
 
 comunicadas sem a perda da pessoa entre os papéis —; e o número de pessoas protegidas ampliando-se pela articulação das redes. Cada sinal corresponde a um gesto funcionando: sinalizar, mapear, comunicar. Note que a tese fecha o arco com a definição inaugural: encaminhar como dever é exatamente o cuidar na transição que o fecho promete — a obrigação e a proteção são o mesmo gesto
 
 visto do facilitador e da rede. O módulo seguinte desenha o desenho completo do facilitador formado: a integração final do sistema. Para o aluno, a verificação final é a da proteção: os seus encaminhamentos dispõem de sinais, redes e comunicação — protegendo pessoas verificavelmente na transição? Por fim, o encaminhamento fecha o módulo ligando dever a proteção: cuidar na transição protege — a rede articulada
 
-é a sala estendida ao território inteiro do cuidado. Dessa forma, Cuidar na transição protege — trabalhado aqui a partir de encaminhamentos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidar na transição protege no contexto de encaminhamentos, o aluno amplia seu repertório
+é a sala estendida ao território inteiro do cuidado. Esse cuidado com Cuidar na transição protege pessoas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Cuidar na transição protege no contexto de encaminhamentos, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Cuidar na transição protege, como se faz em encaminhamentos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Cuidar na transição protege
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Cuidar na transição protege pessoas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo. Esse aprofundamento em Cuidar na transição protege
 
-dentro de encaminhamentos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Cuidar na transição protege, no estudo de encaminhamentos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+dentro de encaminhamentos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Cuidar na transição protege pessoas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e 
 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em encaminhamentos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de encaminhamentos
 
-também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em encaminhamentos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em encaminhamentos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

@@ -30,7 +30,7 @@ ele está grande demais ou o slide está congestionado demais. Use contraste for
 
 palavras-chave — e a sua voz entrega a carne: explicações, histórias e exemplos. Dividir o trabalho assim mantém cada canal no seu melhor papel: a tela ancora, a voz desenvolve. Tela lotada e voz redundante são o oposto dessa divisão saudável de tarefas. Dessa forma, Poucas palavras por tela — trabalhado aqui a partir de slides que ajudam (e — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Poucas palavras por tela no contexto de slides que ajudam (e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Poucas palavras por tela sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 3. NUNCA LEIA O QUE ESTÁ ESCRITO
 
@@ -44,7 +44,7 @@ reeduca o hábito antes da apresentação real. Ler a tela é um vício de segur
 
 você transforma a sala em copiadores do seu documento. Avance os slides com discrição, com o controle na mão, os olhos na plateia e o roteiro em palavras-chave à disposição em papel, se necessário. A tela é cenário; quem está em cena é você. Dessa forma, Nunca leia o que — trabalhado aqui a partir de slides que ajudam (e — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Nunca leia o que no contexto de slides que ajudam (e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Nunca leia o que está escrito, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 4. UM SLIDE POR IDEIA PRINCIPAL
 
@@ -56,9 +56,9 @@ Atenção dividida entre blocos é atenção perdida. A transição entre slides
 
 condução que a sala sente como profissionalismo, ainda que não saiba nomeá-lo. E resista à tentação de transformar cada detalhe do documento completo em slide próprio. A apresentação não é o relatório: é a conversa sobre o relatório. Detalhes completos pertencem ao material de apoio, enviado depois ou disponibilizado para quem quiser aprofundar. Quem separa apresentação de documento fala melhor e ainda entrega mais.
 
-porque a plateia recebe o essencial ao vivo e o completo por escrito, cada um no seu formato ideal. Dessa forma, Um slide por ideia — trabalhado aqui a partir de slides que ajudam (e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
+porque a plateia recebe o essencial ao vivo e o completo por escrito, cada um no seu formato ideal. Dessa forma, Um slide por ideia principal deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-Um slide por ideia no contexto de slides que ajudam (e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Um slide por ideia em slides que ajudam (e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Investir tempo em Um slide por ideia principal significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse cuidado constante com Um slide por ideia em slides que ajudam (e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 5. IMAGENS QUE SERVEM À IDEIA
 
@@ -72,7 +72,7 @@ o seu cliente com permissão, o antes e o depois do seu trabalho. Imagens reais 
 
 ou fica em um canto discreto enquanto o título manda no slide. Design limpo não é luxo de designer: é a diferença entre uma plateia que entende em segundos e uma que gasta a apresentação inteira decifrando a sua tela. Dessa forma, Imagens que servem à — trabalhado aqui a partir de slides que ajudam (e — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Imagens que servem à no contexto de slides que ajudam (e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Imagens que servem à ideia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: REFORME TRÊS SLIDES
 
@@ -86,8 +86,7 @@ você olhou para a plateia em vez de para a projeção. Slides enxutos devolvem 
 
 imagens reais sempre que possível. Padrão repetido vira assinatura, e assinatura visual consistente comunica profissionalismo antes da primeira palavra. Slides devem ajudar você a ser ouvido — e, reformados assim, é exatamente isso que passam a fazer. Dessa forma, Atividade prática: reforme três — trabalhado aqui a partir de slides que ajudam (e — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: reforme três no contexto de slides que ajudam (e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: reforme três slides, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.`,
   `REUNIÕES: PARTICIPAR E CONDUZIR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -104,7 +103,7 @@ Preparação breve é a diferença entre participar de uma reunião e apenas ocu
 
 habilidade que líderes valorizam tanto quanto conhecimento técnico. Brevidade certa é etiqueta profissional de alto valor. E feche cada intervenção com uma frase de entrega: o que você propõe, o que precisa dos outros ou o que está decidindo. Intervenções sem fecho deixam a sala flutuando, sem saber se você terminou, se espera réplica ou se apenas se cansou. Um fecho claro devolve
 
-a palavra à pessoa certa no momento certo, e a reunião avança em ritmo de quem sabe para onde está indo. Dessa forma, Em reuniões, falar bem — trabalhado aqui a partir de reuniões: participar e conduzir — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+a palavra à pessoa certa no momento certo, e a reunião avança em ritmo de quem sabe para onde está indo. Investir tempo em Em reuniões, falar bem economiza tempo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. PARTICIPAR: BREVE E PREPARADO
 
@@ -130,9 +129,9 @@ atenção ao longo do encontro. Durante a condução, nomeie as transições ent
 
 abrir e fechar portas com clareza. E proteja o objetivo de desvios simpáticos: assuntos importantes mas fora da pauta merecem registro e destino próprio, não sequestro da reunião inteira. Frases como isso é importante, mas não é o tema de hoje — vou anotar para tratarmos na quinta — validam o assunto sem permitir que ele devore a agenda. Quem conduz assim preserva o tempo
 
-de todos sem parecer autoritário, apenas organizado. Dessa forma, Conduzir: objetivo e pauta — trabalhado aqui a partir de reuniões: participar e conduzir — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Conduzir: objetivo e pauta no contexto de reuniões: participar e conduzir, o
+de todos sem parecer autoritário, apenas organizado. Dessa forma, Conduzir: objetivo e pauta simples deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Conduzir: objetivo e pauta no contexto de reuniões: participar e conduzir, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Conduzir: objetivo e pauta, no estudo de reuniões: participar e conduzir, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Conduzir: objetivo e pauta simples sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. CUIDE DO TEMPO E DAS PESSOAS
 
@@ -144,9 +143,9 @@ com o resultado. Agradeça contribuições específicas enquanto elas acontecem,
 
 E intervenha nas tangentes longas com firmeza educada: para não perdermos o fio, o que precisamos decidir sobre este ponto é. Quem conduz protege a reunião de si mesma, inclusive de intervenções excessivas de pessoas importantes. A firmeza com sorriso mantém o respeito e devolve segundos preciosos ao objetivo comum, que é a razão de todos terem parado o que faziam para estar naquela sala.
 
-Dessa forma, Cuide do tempo e — trabalhado aqui a partir de reuniões: participar e conduzir — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuide do tempo e no contexto de reuniões: participar e conduzir, o aluno amplia seu
+Investir tempo em Cuide do tempo e das pessoas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Cuide do tempo e no contexto de reuniões: participar e conduzir, o aluno amplia seu
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cuide do tempo e, no estudo de reuniões: participar e conduzir, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Cuide do tempo e das pessoas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. ENCERRE COM ACORDOS REGISTRADOS
 
@@ -172,10 +171,9 @@ onde coisas realmente acontecem e ninguém perde tempo. Se você raramente condu
 
 porque ensina o ritmo que reuniões boas têm. Para fechar, anote no caderno o seu estilo de reunião ideal em cinco linhas: objetivo sempre declarado, pauta sempre visível, tempo sempre protegido, todos sempre ouvidos, acordos sempre registrados. Use a lista como checklist antes de cada encontro que conduzir. Quem conduz com clareza é sempre lembrado — e lembrado como alguém que faz
 
-o tempo dos outros valer a pena. Dessa forma, Atividade prática: conduza uma — trabalhado aqui a partir de reuniões: participar e conduzir — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: conduza uma no contexto de reuniões: participar e conduzir, o
+o tempo dos outros valer a pena. Investir tempo em Atividade prática: conduza uma reunião curta significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade prática: conduza uma no contexto de reuniões: participar e conduzir, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade prática: conduza uma, no estudo de reuniões: participar e conduzir, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade prática: conduza uma reunião curta significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.`,
   `APRESENTAR DADOS SEM ENTEDIAR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -192,7 +190,7 @@ provavelmente ainda não sabe o que está mostrando — e a plateia perceberá e
 
 em evidência de algo que a plateia já se importa, em vez de um objeto frio que precisa justificar a própria presença no slide. Por fim, lembre-se de que o cérebro lembra de histórias e esquece listas, mesmo quando as listas são importantes. Se a sua apresentação tem dez conclusões numéricas, a plateia reterá talvez duas, e elas serão as que estiverem embaladas em narrativa.
 
-Escolha quais conclusões merecem história completa e trate as demais como apoio: apresentar dados sem entediar é, sobretudo, decidir o que merece ser história. Ao aprofundar Números só interessam quando no contexto de apresentar dados sem entediar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+Escolha quais conclusões merecem história completa e trate as demais como apoio: apresentar dados sem entediar é, sobretudo, decidir o que merece ser história. Ao aprofundar Números só interessam quando contam história, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. DIGA O QUE PROCURAR NO GRÁFICO
 
@@ -204,9 +202,9 @@ sobre ele: um gráfico com quatro linhas coloridas e três eixos compete por uma
 
 E se o gráfico for inevitavelmente complexo, construa-o em camadas durante a fala: comece mostrando apenas o eixo principal, depois acrescente a primeira linha, depois a comparação. Softwares de apresentação permitem animar essa montagem, mas mesmo sem animação, a sua narração pode revelar o gráfico em etapas verbais. Revelar aos poucos é guiar o olhar; mostrar tudo de uma vez é abandoná-lo à própria sorte.
 
-Dessa forma, Diga o que procurar — trabalhado aqui a partir de apresentar dados sem entediar — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Diga o que procurar no contexto de apresentar dados sem entediar, o aluno amplia
+Investir tempo em Diga o que procurar no gráfico significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Diga o que procurar no contexto de apresentar dados sem entediar, o aluno amplia
 
-seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Diga o que procurar em apresentar dados sem entediar não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Diga o que procurar no gráfico não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente.
 
 3. POUCOS DADOS, BEM ESCOLHIDOS
 
@@ -232,9 +230,9 @@ próprio cotidiano. E tenha cuidado com as bases: porcentagens sem denominador s
 
 é persuasão de longo prazo. Por fim, destaque o que é decisivo na tradução: nem todo número precisa virar cena, apenas aqueles que sustentam a sua conclusão. Traduzir tudo cansa a sala e transforma a apresentação em um desfile de equivalências curiosas. Escolha os dois ou três dados centrais, vista-os de realidade com comparações cuidadosas e deixe os demais em linguagem direta. Hierarquia também se
 
-aplica à tradução de dados em situações. Dessa forma, Traduza porcentagens em situações — trabalhado aqui a partir de apresentar dados sem entediar — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Traduza porcentagens em situações no contexto de apresentar dados sem entediar, o
+aplica à tradução de dados em situações. Dessa forma, Traduza porcentagens em situações reais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Traduza porcentagens em situações no contexto de apresentar dados sem entediar, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Traduza porcentagens em situações, no estudo de apresentar dados sem entediar, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Traduza porcentagens em situações reais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. O DETALHE FICA NO MATERIAL DE APOIO
 
@@ -246,9 +244,9 @@ acervo confiável para consulta. Essa divisão também protege você em debates 
 
 E lembre-se de avisar a plateia, desde o início, que o material completo estará disponível. Saber que nada se perderá relaxa a atenção dos ouvintes, que não precisam anotar freneticamente cada número mostrado. Atenção liberada da tarefa de copiar volta inteira para escutar, participar e pensar. O material de apoio bem usado não compete com a sua fala: ele a libera para ser uma conversa.
 
-não uma ditada coletiva de dados. Dessa forma, O detalhe fica no — trabalhado aqui a partir de apresentar dados sem entediar — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O detalhe fica no no contexto de apresentar dados sem entediar, o
+não uma ditada coletiva de dados. Dessa forma, O detalhe fica no material de apoio deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar O detalhe fica no no contexto de apresentar dados sem entediar, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O detalhe fica no, no estudo de apresentar dados sem entediar, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O detalhe fica no material de apoio sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: UM GRÁFICO, UMA HISTÓRIA
 
@@ -262,8 +260,7 @@ Quem separa conclusão de evidência completa apresenta com leveza e documenta c
 
 Números não precisam entediar ninguém: quando contam uma história clara, com poucos dados bem escolhidos e traduções reais, eles se tornam exatamente o que sempre deveriam ter sido — evidências a serviço de uma conversa que vale a pena acompanhar até o fim. Dessa forma, Atividade prática: um gráfico, — trabalhado aqui a partir de apresentar dados sem entediar — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: um gráfico, no contexto de apresentar dados sem entediar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: um gráfico, uma história, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.`,
   `ENTREVISTAS E PROCESSOS SELETIVOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -320,9 +317,9 @@ dita com leveza, é um sinal de maturidade profissional raro e valorizado. Equil
 
 em que precisará defender uma opinião difícil. Por fim, conecte cada conquista ao que a vaga pede, sem forçar encaixes evidentes. A seleção de exemplos deve responder, implicitamente, à pergunta que a instituição está fazendo: por que esta pessoa, para esta função, neste momento? Quem escolhe as histórias certas para a plateia certa demonstra não apenas competência passada, mas leitura inteligente do trabalho futuro que
 
-a espera do outro lado da mesa. Dessa forma, Fale de conquistas com — trabalhado aqui a partir de entrevistas e processos seletivos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Fale de conquistas com no contexto de entrevistas e processos seletivos, o
+a espera do outro lado da mesa. Dessa forma, Fale de conquistas com simplicidade deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Fale de conquistas com no contexto de entrevistas e processos seletivos, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Fale de conquistas com, no estudo de entrevistas e processos seletivos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Fale de conquistas com simplicidade sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. PRESENÇA: POSTURA, OLHAR E APERTO DE MÃOS
 
@@ -334,9 +331,9 @@ muitas vezes a primeira impressão real acontece na recepção, não na sala da 
 
 E ao final, agradeça pela oportunidade com sinceridade breve, reiterando o seu interesse específico pela vaga em uma frase. Um fechamento assim cristaliza a impressão que você quer deixar: pessoa preparada, interessada e fácil de imaginar trabalhando naquela equipe. Entrevistas são vencidas também nas despedidas, porque a última sensação costuma colorir a lembrança inteira da conversa para quem decide. Dessa forma.
 
-Presença: postura, olhar e — trabalhado aqui a partir de entrevistas e processos seletivos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Presença: postura, olhar e no contexto de entrevistas e processos seletivos, o aluno amplia seu repertório
+Presença: postura, olhar e aperto de mãos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Presença: postura, olhar e no contexto de entrevistas e processos seletivos, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Presença: postura, olhar e, no estudo de entrevistas e processos seletivos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Presença: postura, olhar e aperto de mãos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: SIMULE A ENTREVISTA
 
@@ -350,8 +347,7 @@ de susto diante do recrutador real. Para fechar, prepare também o seu ritual de
 
 Quem se apresenta desse jeito não precisa de perfeição: precisa apenas ser, com clareza, quem realmente é. Um último cuidado de presença nas despedidas: levante-se com calma, agradeça pelo tempo e pela consideração, e confirme o próximo passo com naturalidade, perguntando como será a sequência do processo. Essa pergunta final transmite organização e interesse contínuo, sem ansiedade. Saia da sala com
 
-a sensação de ter sido você mesmo, preparado e inteiro: é a melhor lembrança que um candidato pode deixar em quem decide. Ao aprofundar Atividade prática: simule a no contexto de entrevistas e processos seletivos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+a sensação de ter sido você mesmo, preparado e inteiro: é a melhor lembrança que um candidato pode deixar em quem decide. Ao aprofundar Atividade prática: simule a entrevista, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.`,
   `DISCURSOS DE OCASIÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -382,7 +378,7 @@ em ordem de data: escolha a cena que melhor representa a pessoa ou o momento hom
 
 manhãs em que você aparecia com café antes de qualquer um saber do problema difícil é inesquecível. Especificidade é a assinatura da sinceridade em discursos de ocasião: quem foi específico foi verdadeiro, e quem foi verdadeiro foi sentido pela plateia inteira. Dessa forma, Comece com lembrança ou — trabalhado aqui a partir de discursos de ocasião — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comece com lembrança ou no contexto de discursos de ocasião, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comece com lembrança ou agradecimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 3. DESTAQUE O VALOR DA PESSOA OU DO MOMENTO
 
@@ -394,9 +390,9 @@ Em brindes e homenagens festivas, o valor aparece melhor quando contado como his
 
 conectando o valor destacado ao sentimento presente na sala: é por isso que estamos todos aqui hoje, é isso que vamos sentir falta, é essa qualidade que celebramos nesta noite. A ponte explícita entre o passado da pessoa e o sentimento do momento presente é o que converte um discurso bonito em um momento coletivo de emoção compartilhada — exatamente a função
 
-de um discurso de ocasião bem feito. Dessa forma, Destaque o valor da — trabalhado aqui a partir de discursos de ocasião — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Destaque o valor da no contexto de discursos de ocasião.
+de um discurso de ocasião bem feito. Dessa forma, Destaque o valor da pessoa ou do momento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método ao longo do tempo. Investir tempo em Destaque o valor da pessoa ou do momento.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Destaque o valor da, no estudo de discursos de ocasião, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Destaque o valor da pessoa ou do momento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
 4. CINCO MINUTOS QUE MARCAM MAIS QUE MEIA HORA
 
@@ -408,7 +404,7 @@ porque você sempre sabe em que parte do caminho está. Ensaie cronometrando, po
 
 cima da hora, diante da plateia, são amputações nervosas. E lembre-se de que brevidade em discursos de ocasião não é frieza: é intensidade bem dosada. Uma fala curta e verdadeira permanece na memória dos presentes por anos, citada em conversas futuras como aquele brinde bonito que o primo fez. O contrário — a fala longa e sinuosa — se dissolve na mesma noite. Em celebrações.
 
-menos é quase sempre mais, desde que o menos seja verdadeiro. Dessa forma, Cinco minutos que marcam — trabalhado aqui a partir de discursos de ocasião — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cinco minutos que marcam no contexto de discursos de
+menos é quase sempre mais, desde que o menos seja verdadeiro. Dessa forma, Cinco minutos que marcam mais que meia hora deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método ao longo do tempo. Ao aprofundar Cinco minutos que marcam no contexto de discursos de
 
 ocasião, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. É esse conjunto de atenção a Cinco minutos que marcam em discursos de ocasião que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
@@ -424,7 +420,7 @@ emocionada costuma ser lembrada como o momento mais bonito do discurso, porque p
 
 ser exatamente quem você é, à nossa amizade de sempre. Fechamentos simples, verdadeiros e direcionados valem mais do que qualquer elaboração retórica. O discurso acaba; a emoção que ele nomeou continua morando na sala por muito tempo depois do brinde. Dessa forma, Deixe espaço para a — trabalhado aqui a partir de discursos de ocasião — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Deixe espaço para a no contexto de discursos de ocasião, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Deixe espaço para a emoção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 6. ATIVIDADE PRÁTICA: SEU PRÓXIMO BRINDE
 
@@ -438,5 +434,5 @@ há vergonha alguma em consultar um cartão em momentos emocionais: a plateia en
 
 Mesmo cinco minutos de preparação transformam um nervosismo paralisante em emoção bem dita, capaz de ficar na memória da família, dos amigos ou da equipe por anos. Coração e brevidade se preparam assim: com verdade específica, estrutura simples e espaço respeitoso para o sentimento do momento falar junto com você. Se faltar inspiração na hora de montar o seu brinde, comece por esta pergunta simples:
 
-o que eu sentirei falta de dizer se essa pessoa sair da sala sem ouvir? A resposta honesta a essa pergunta é, quase sempre, o coração do seu discurso. Escreva-a em uma frase, construa a homenagem em torno dela e encerre repetindo-a com outras palavras. Discursos de ocasião memoráveis nascem menos de talento retórico e mais dessa coragem de dizer, em voz alta, o essencial.`,
+o que eu sentirei falta de dizer se essa pessoa sair da sala sem ouvir? A resposta honesta a essa pergunta é, quase sempre, o coração do seu discurso. Escreva-a em uma frase, construa a homenagem em torno dela e encerre repetindo-a com outras palavras. Discursos de ocasião memoráveis nascem menos de talento retórico e mais dessa coragem de dizer, em voz alta, o essencial.`
 ];

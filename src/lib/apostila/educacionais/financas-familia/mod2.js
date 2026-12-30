@@ -42,9 +42,9 @@ entregas de comida que viraram rotina disfarçada de exceção. Duplicações s�
 
 pequena e datada: cancelar tal assinatura até sexta, limitar deliveries a duas vezes por semana, revisar o valor da categoria de lazer no próximo mês. Números olhados com curiosidade geram decisões; números olhados com culpa geram apenas a promessa vaga de melhorar no invisível, que nunca se cumpre. A revisão mensal é o momento em que o registro vira governo.
 
-Dessa forma, Olhe os números com — trabalhado aqui a partir de anotar para entender — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Olhe os números com no contexto de anotar para entender, o aluno amplia seu repertório
+Investir tempo em Olhe os números com curiosidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Olhe os números com no contexto de anotar para entender, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Olhe os números com, no estudo de anotar para entender, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Olhe os números com curiosidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 4. SURPRESAS E GASTOS DUPLICADOS
 
@@ -72,7 +72,7 @@ O caderno aberto sobre a mesa é um conselheiro silencioso que não precisa fala
 
 história completa das estações financeiras do lar. Quem mantém o registro ao longo do tempo descobre que a pergunta para onde foi o dinheiro perde a urgência ansiosa, porque sempre haverá uma resposta escrita, pronta para informar a próxima decisão com calma e evidência. Dessa forma, O que é medido — trabalhado aqui a partir de anotar para entender — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O que é medido no contexto de anotar para entender, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O que é medido é gerenciado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: DESAFIO DOS 30 DIAS
 
@@ -87,7 +87,6 @@ em conjunto, três ajustes para o mês seguinte — apenas três, os de maior re
 apenas as colunas úteis. Muitas famílias descobrem que, depois dos trinta dias intensivos, um registro semanal resumido sustenta o mesmo nível de consciência com uma fração do esforço. O que não pode parar é o princípio: o que é medido é gerenciado — e a família que registrou uma vez já sabe que nunca mais quer voltar a decidir no escuro. Dessa forma, Atividade prática:
 
 desafio dos — trabalhado aqui a partir de anotar para entender — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Atividade prática: desafio dos em anotar para entender faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-
   `CONTAS FIXAS, VARIÁVEIS E SURPRESAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -118,7 +117,7 @@ para sempre, com um único esforço bem feito. Poucas horas de negociação bem 
 
 que consomem exatamente a margem que a família luta para construir. Automatizar o esqueleto do orçamento libera a atenção de todos para o que realmente precisa de decisão semana a semana: as variáveis e as surpresas da vida real. Dessa forma, Contas fixas: as que — trabalhado aqui a partir de contas fixas, variáveis e — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Contas fixas: as que no contexto de contas fixas, variáveis e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Contas fixas: as que quase não mudam, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 3. CONTAS VARIÁVEIS: OSCILAM TODO MÊS
 
@@ -132,7 +131,7 @@ consumido por hábito em vez de necessidade, as compras por impulso classificada
 
 Quando cada membro ajuda a desenhar os tetos flexíveis das categorias que usa, o limite vira acordo coletivo, e acordos coletivos são respeitados por uma razão simples: quem ajudou a construir a regra se sente dono dela, e não vítima dela nas semanas de aperto inevitável. Dessa forma, Contas variáveis: oscilam todo — trabalhado aqui a partir de contas fixas, variáveis e — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Contas variáveis: oscilam todo no contexto de contas fixas, variáveis e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Contas variáveis: oscilam todo mês, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 4. SURPRESAS APARECEM SEM CONVITE
 
@@ -146,7 +145,7 @@ Esse inventário de imprevistos passados é um retrato estatístico surpreendent
 
 um mês à prova de imprevistos, e sim um mês em que o imprevisto não derruba o plano inteiro como um castelo de cartas. Reservas bem dimensionadas transformam o inesperado de ameaça existencial em linha orçamentária conhecida, com nome próprio e valor provisionado todo mês. Dessa forma, Surpresas aparecem sem convite — trabalhado aqui a partir de contas fixas, variáveis e — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Surpresas aparecem sem convite no contexto de contas fixas, variáveis e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Surpresas aparecem sem convite sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. RESERVA PARA IMPREVISTOS, SEM TRAGÉDIA
 
@@ -160,7 +159,7 @@ sem cartão acoplado, é o equilíbrio clássico entre liquidez e proteção. Ca
 
 tem o seu lugar no planejamento, os imprevistos deixam de ser tragédias e viram apenas contratempos administráveis. Essa frase resume o prêmio inteiro desta organização em três grupos: não uma vida sem problemas, mas uma vida em que os problemas chegam com endereço orçamentário conhecido, valor provisionado e plano de reposição combinado. A partir daí, uma geladeira que morre é
 
-um fim de semana de decisões práticas, e não o começo de um mês de ansiedade doméstica. Dessa forma, Reserva para imprevistos, sem — trabalhado aqui a partir de contas fixas, variáveis e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+um fim de semana de decisões práticas, e não o começo de um mês de ansiedade doméstica. Dessa forma, Reserva para imprevistos, sem tragédia deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: CLASSIFIQUE SUAS CONTAS
 
@@ -174,8 +173,7 @@ tempo: as fixas diminuíram com renegociações? As variáveis estão sob limite
 
 ou no caderno orçamentário a síntese dos três grupos e os valores de referência de cada um. Quando qualquer membro da família mencionar uma despesa nova, a pergunta classificatória — isto é fixo, variável ou surpresa? — se tornará automática, e com ela a pergunta seguinte: qual é o lugar disso no plano? Famílias que nomeiam assim os próprios gastos raramente voltam
 
-a tratar imprevistos como tragédias, porque aprenderam a dar a cada despesa o seu endereço certo no orçamento. Dessa forma, Atividade prática: classifique suas — trabalhado aqui a partir de contas fixas, variáveis e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
-
+a tratar imprevistos como tragédias, porque aprenderam a dar a cada despesa o seu endereço certo no orçamento. Dessa forma, Atividade prática: classifique suas contas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.`,
   `FERRAMENTAS SIMPLES: PAPEL, PLANILHA E APLICATIVOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -220,7 +218,7 @@ por gasto, ele será abandonado na primeira semana corrida. Se a revisão mensal
 
 E simplifique retroativamente, sem vergonha: se o sistema atual está morrendo de complexidade, destrua-o com carinho e comece um novo menor, hoje, com metade das categorias e um terço dos campos. Famílias que simplificam depois de um abandono costumam manter o sistema simples por anos, porque aprenderam na prática a diferença entre um instrumento de governo e uma obra de
 
-engenharia doméstica desnecessária. O melhor sistema é sempre o próximo, menor, que cabe no bolso da vida real. Dessa forma, Sistema complicado não se — trabalhado aqui a partir de ferramentas simples: papel, planilha — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+engenharia doméstica desnecessária. O melhor sistema é sempre o próximo, menor, que cabe no bolso da vida real. Dessa forma, Sistema complicado não se mantém deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 4. DEFINA QUEM REGISTRA E ONDE GUARDA
 
@@ -234,7 +232,7 @@ inimigos clássicos: o esquecimento dos pequenos valores e a reinterpretação p
 
 Famílias onde todos sabem operar a ferramenta nunca ficam reféns de uma única memória: o controle financeiro sobrevive a viagens, doenças e semanas horríveis exatamente por ser uma função da casa, e não de uma pessoa só. Dessa forma, Defina quem registra e — trabalhado aqui a partir de ferramentas simples: papel, planilha — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Defina quem registra e no contexto de ferramentas simples: papel, planilha, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Defina quem registra e onde guarda, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. ROTINA QUE VIRA HÁBITO NATURAL
 
@@ -248,7 +246,7 @@ manhã de sábado, revisar saldos logo depois de receber, fechar o mês na mesma
 
 o hábito nas semanas ruins com a regra do mínimo viável: mesmo sem tempo para o registro completo, anote ao menos os gastos acima de um valor combinado, ou fotografe os comprovantes para lançar depois. Sistemas que admitem versões reduzidas sobrevivem a crises; sistemas tudo-ou-nada morrem na primeira emergência real da família. A constância imperfeita ao longo de um ano
 
-importa infinitamente mais do que cem por cento de perfeição durante três semanas de entusiasmo inicial. Dessa forma, Rotina que vira hábito — trabalhado aqui a partir de ferramentas simples: papel, planilha — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+importa infinitamente mais do que cem por cento de perfeição durante três semanas de entusiasmo inicial. Dessa forma, Rotina que vira hábito natural deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: MONTE SEU SISTEMA
 
@@ -262,8 +260,7 @@ com três perguntas apenas: a ferramenta continua sendo usada por todos? Os pap�
 
 descrição do arquivo compartilhado — a frase que resume a filosofia do sistema da sua família: ferramenta simples, registro de todos, revisão mensal sem drama. Essa frase, relida nas semanas difíceis, protege o hábito melhor do que qualquer aplicativo: lembra a todos que o objetivo nunca foi perfeição contábil, e sim uma família que sabe para onde o dinheiro vai.
 
-decide junta o que fazer com ele, e transforma controle em parte natural da vida em casa. Dessa forma, Atividade prática: monte seu — trabalhado aqui a partir de ferramentas simples: papel, planilha — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
-
+decide junta o que fazer com ele, e transforma controle em parte natural da vida em casa. Dessa forma, Atividade prática: monte seu sistema deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.`,
   `REUNIÕES FINANCEIRAS EM FAMÍLIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -308,7 +305,7 @@ ainda não falou sobre este item distribuem o poder da conversa e revelam inform
 
 a economia simples que a família inteira não tinha enxergado por estar ocupada demais defendendo as próprias teses. Reuniões financeiras funcionam quando todos se sentem autores das decisões, e autoria se constrói com escuta real, não com tolerância fingida. Dessa forma, Todos falam, inclusive as — trabalhado aqui a partir de reuniões financeiras em família — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Todos falam, inclusive as no contexto de reuniões financeiras em família, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Todos falam, inclusive as crianças, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 4. REGISTRE DECISÕES E RESPONSABILIDADES
 
@@ -350,8 +347,7 @@ antes de todos se levantarem, a data e o horário da próxima sessão mensal, be
 
 da família o que a primeira reunião ensinou: o que facilitou a conversa, o que a atrapalhou, qual item mereceu mais tempo do que o previsto. Ajuste a pauta e o formato com base nessa experiência real, não em modelos importados. Uma reunião financeira mensal, com trinta minutos e todos falando, é o investimento de tempo mais barato e de maior retorno que uma família
 
-pode fazer na própria tranquilidade — e a partir de agora, a sua família tem data, pauta e método para fazê-lo. Dessa forma, Atividade prática: primeira reunião — trabalhado aqui a partir de reuniões financeiras em família — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
-
+pode fazer na própria tranquilidade — e a partir de agora, a sua família tem data, pauta e método para fazê-lo. Dessa forma, Atividade prática: primeira reunião financeira deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.`,
   `ROTINA DE ACOMPANHAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -410,7 +406,7 @@ em semanas de emergência, doença ou viagem, exatamente quando o acompanhamento
 
 e não com a perfeição de cada sexta-feira. Famílias que tratam o próprio sistema com essa tolerância madura mantêm os rituais por anos; as que exigem perfeição abandonam tudo na primeira semana em que a vida real atropelou a agenda combinada. Dessa forma, Lembretes e o mesmo — trabalhado aqui a partir de rotina de acompanhamento — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Lembretes e o mesmo no contexto de rotina de acompanhamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Lembretes e o mesmo dia sempre, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 5. SEM SURPRESAS, SEM PRESSA FINAL
 
@@ -438,5 +434,5 @@ fazem sentido depois de evidência de uso real: talvez os quinze minutos peçam 
 
 financeiro a frase que resume a filosofia da rotina da sua família: pouco tempo, toda semana, vale mais do que um esforço enorme uma vez por ano. Relê-la nos meses difíceis, quando a vontade de pular conferências aparecer, lembrará a todos que o objetivo nunca foi perfeição contábil: foi uma família que, quinze minutos por semana, conversa sobre o próprio
 
-dinheiro com calma, decide junta o rumo e dorme tranquila sabendo onde está — e para onde está indo. Dessa forma, Atividade prática: sua rotina — trabalhado aqui a partir de rotina de acompanhamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
+dinheiro com calma, decide junta o rumo e dorme tranquila sabendo onde está — e para onde está indo. Investir tempo em Atividade prática: sua rotina semanal significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.`
 ];

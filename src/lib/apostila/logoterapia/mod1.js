@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`VIKTOR FRANKL: VIDA, OBRA E CONTEXTO HISTÓRICO
+  `VIKTOR FRANKL: VIDA, OBRA E CONTEXTO HISTÓRICO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -32,7 +32,7 @@ essa trajetória é instrutiva sobre o que significa fundar uma abordagem: Frank
 
 à beira do leito. Por fim, a formação médica de Frankl oferece ao aluno um modelo de relação entre teoria e clínica: conceitos que nascem de observações repetidas, são testados na prática e revisados diante dos impasses. É o mesmo padrão que este curso vem exigindo em todos os módulos — agora visto no fundador de uma escola inteira. Dessa forma, Formação médica e primeiros
 
-— trabalhado aqui a partir de viktor frankl: vida, obra — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Formação médica e primeiros em viktor frankl: vida, obra faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+— trabalhado aqui a partir de viktor frankl: vida, obra — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Formação médica e primeiros em viktor frankl: vida, obra faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. DEPORTAÇÃO E A EXPERIÊNCIA DOS CAMPOS
 
@@ -46,7 +46,7 @@ Para o aluno, estudar esse período exige a dupla postura que este curso já ens
 
 toda a logoterapia: o ser humano pode ser privado de quase tudo — liberdade, bens, saúde, pessoas amadas — sem ser privado, enquanto vivo, da última liberdade: a de escolher a atitude diante do que lhe acontece. Essa tese, formulada no limite, é a pedra angular da abordagem. Dessa forma, Deportação e a experiência — trabalhado aqui a partir de viktor frankl: vida, obra —
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. E esse conjunto de atencao a Deportação e a experiência em viktor frankl: vida, obra que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. E esse conjunto de atencao a Deportação e a experiência em viktor frankl: vida, obra que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 4. O HOMEM EM BUSCA DE SENTIDO
 
@@ -60,7 +60,7 @@ encontrar um porquê muda a relação com qualquer como. Para o aluno, ler O Hom
 
 sem converter suas observações extremas em slogans de autoajuda. Por fim, a obra frankliana ensina que um livro pode fundar uma escola inteira quando articula uma experiência-limite, uma hipótese antropológica e um método clínico embrionário. As aulas seguintes desenvolverão esse método; esta aula registrou sua origem. Dessa forma, O homem em busca — trabalhado aqui a partir de viktor frankl: vida, obra — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O homem em busca no contexto de viktor frankl: vida, obra, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O homem em busca de sentido, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. DA EXPERIÊNCIA-LIMITE À HIPÓTESE CLÍNICA
 
@@ -68,13 +68,13 @@ A passagem da experiência dos campos para a hipótese clínica é o gesto intel
 
 mental. Essa hipótese tem implicações clínicas imediatas que o aluno deve saber enunciar. Se a motivação fundamental é a busca de sentido, então sintomas como apatia, tédio crônico e sensação de vazio podem ser lidos, em certos casos, como frustração existencial — e não apenas como falhas de satisfação pulsional ou de adaptação. A logoterapia acrescenta, assim, uma camada diagnóstica às anteriores, sem pretender substituí-las.
 
-Note que a passagem do limite à clínica exige uma prudência que Frankl praticou: a hipótese nascida nos campos foi testada, ao longo de décadas, em consultórios, clínicas e pesquisas com pacientes comuns. O aluno deve reproduzir essa prudência: receber a hipótese frankliana como fecunda e historicamente fundada — e, ao mesmo tempo, submetê-la ao exame crítico que qualquer hipótese clínica merece. Para o estudante.
+Note que a passagem do limite à clínica exige uma prudência que Frankl praticou: a hipótese nascida nos campos foi testada, ao longo de décadas, em consultórios, clínicas e pesquisas com pacientes comuns. O registro cuidadoso das sessões sustenta a memória do processo e qualifica as decisões seguintes. Limites claros protegem o atendimento realizado com método ao longo do tempo.
 
 o exercício transferível é o da formulação em camadas já treinado neste curso: o que a experiência-limite autoriza afirmar, o que a observação clínica comum confirma, e o que permanece como extrapolação a verificar. Frankl merece ser lido com a admiração devida a um fundador — e com a distância devida a um teórico. Por fim, da experiência-limite à hipótese clínica há uma ponte
 
 que só o trabalho de uma vida constrói: Frankl atravessou-a com textos, clínicas e pesquisas ao longo de cinco décadas. A logoterapia que o aluno recebe pronta é o resultado dessa travessia — e compreendê-la é compreender a travessia, e não apenas a margem de chegada. Dessa forma, Da experiência-limite à hipótese — trabalhado aqui a partir de viktor frankl: vida, obra — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Da experiência-limite à hipótese no contexto de viktor frankl: vida, obra, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Da experiência-limite à hipótese clínica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -84,12 +84,12 @@ Leia o relato memorialístico de O Homem em Busca de Sentido e sublinhe três ob
 
 da logoterapia em uma frase própria, sem usar o vocabulário de Frankl: o que ela afirma sobre a motivação humana, e que observação clínica a confirmaria ou a enfraqueceria? Compare sua formulação com a original e declare o que a tradução ganhou e o que perdeu. Por último, escolha uma obra de outro fundador de escola psicológica e repita com ela o
 
-exercício desta aula: contexto histórico, problema clínico de origem, hipótese central. O exercício deve terminar com uma frase sobre o que estudar fundadores ensina que estudar manuais não ensina. Dessa forma, Atividade e leitura — trabalhado aqui a partir de viktor frankl: vida, obra — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+exercício desta aula: contexto histórico, problema clínico de origem, hipótese central. O exercício deve terminar com uma frase sobre o que estudar fundadores ensina que estudar manuais não ensina. Dessa forma, Atividade e leitura — trabalhado aqui a partir de viktor frankl: vida, obra — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de viktor frankl: vida, obra, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de viktor frankl: vida, obra.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de viktor frankl: vida, obra, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de viktor frankl: vida, obra.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em viktor frankl: vida, obra, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-`A VONTADE DE SENTIDO COMO MOTIVAÇÃO HUMANA
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em viktor frankl: vida, obra, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `A VONTADE DE SENTIDO COMO MOTIVAÇÃO HUMANA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ O sentido pode ser encontrado no trabalho realizado, na pessoa amada, no sofrime
 
 Para o aluno, a prioridade do conceito tem uma consequência clínica imediata: diante de um paciente, a primeira pergunta antropológica não é "o que ele deseja?", e sim "o que lhe dá sentido — ou o que ele sente que falta para que a vida faça sentido?". A segunda pergunta abre um território que a primeira fecha. Por fim, a vontade de
 
-sentido é o conceito que dá nome à escola: logoterapia é, literalmente, terapia pelo sentido. Quem não compreende essa prioridade compreende o vocabulário, mas não a abordagem. E esse conjunto de atencao a A vontade de sentido em a vontade de sentido que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+sentido é o conceito que dá nome à escola: logoterapia é, literalmente, terapia pelo sentido. Quem não compreende essa prioridade compreende o vocabulário, mas não a abordagem. E esse conjunto de atencao a A vontade de sentido em a vontade de sentido que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 2. DIFERENÇA PARA PULSÕES E VONTADE DE PODER
 
@@ -119,7 +119,7 @@ quem nega Freud e Adler é não lê-lo: ele os discute como interlocutores séri
 
 uma frustração pulsional, desconstruir uma compulsão de poder ou elucidar um sentido ausente são três clínicas diferentes. Por fim, a diferenciação das motivações ensina que antropologias rivais podem coexistir num mesmo campo clínico, desde que cada uma declare seu território. A logoterapia reclama o território do sentido — sem invadir os outros, e sem consentir que invadam o seu. Dessa forma, Diferença para pulsões e
 
-— trabalhado aqui a partir de a vontade de sentido — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Diferença para pulsões e em a vontade de sentido faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+— trabalhado aqui a partir de a vontade de sentido — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Diferença para pulsões e em a vontade de sentido faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. EVIDÊNCIAS DA MOTIVAÇÃO DE SENTIDO
 
@@ -131,9 +131,9 @@ e saúde mental não decidem, sozinhas, a direção causal — pessoas saudávei
 
 uma metafísica. A vontade de sentido é uma hipótese com suporte empírico crescente e limites declarados, como toda hipótese científica respeitável. Por fim, as evidências da motivação de sentido ensinam que a logoterapia não pede fé: pede exame. Frankl foi um médico que publicou, testou e respondeu a críticas — e sua abordagem deve ser recebida no mesmo espírito com que pede para ser lida.
 
-Dessa forma, Evidências da motivação de — trabalhado aqui a partir de a vontade de sentido — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Evidências da motivação de no contexto de a vontade de sentido, o aluno amplia seu
+Dessa forma, Evidências da motivação de sentido deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Evidências da motivação de no contexto de a vontade de sentido, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Evidências da motivação de, como se faz em a vontade de sentido, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências da motivação de sentido sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. FRUSTRAÇÃO EXISTENCIAL E SEUS SINTOMAS
 
@@ -145,9 +145,9 @@ fenômeno; a avaliação clínica completa decide o tratamento. A frustração e
 
 nos pacientes contemporâneos, que dispõem de substitutos digitais ainda mais eficientes. Para o aluno, a pergunta clínica correspondente à frustração existencial é a mais simples e a mais profunda deste curso: o que, na vida desta pessoa, ainda a faz levantar de manhã? A resposta — encontrada, buscada ou declaradamente ausente — é o mapa inicial de qualquer trabalho logoterápico.
 
-Por fim, a frustração existencial ensina que o sofrimento humano tem uma dimensão que nenhuma satisfação material resolve sozinha: a dimensão do porquê. A clínica que a ignora trata sintomas de um vazio que continua produzindo-os. Dessa forma, Frustração existencial e seus — trabalhado aqui a partir de a vontade de sentido — deixa de ser apenas um conteudo da
+Por fim, a frustração existencial ensina que o sofrimento humano tem uma dimensão que nenhuma satisfação material resolve sozinha: a dimensão do porquê. A clínica que a ignora trata sintomas de um vazio que continua produzindo-os. Dessa forma, Frustração existencial e seus — trabalhado aqui a partir de a vontade de sentido — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Frustração existencial e seus no contexto de a vontade de sentido, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Frustração existencial e seus sintomas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 5. FELICIDADE COMO EFEITO, NÃO COMO META
 
@@ -161,7 +161,7 @@ encontra pacientes presos à primeira, frustrados exatamente por ela. Para o alu
 
 a felicidade como efeito ensina a humildade antropológica de não perseguir o próprio estado interior como troféu. O sentido está sempre um passo além de si — num trabalho, numa pessoa, numa causa — e é essa direção para fora que a logoterapia devolve aos pacientes. Dessa forma, Felicidade como efeito, não — trabalhado aqui a partir de a vontade de sentido — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Felicidade como efeito, não no contexto de a vontade de sentido, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Felicidade como efeito, não como meta, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -171,12 +171,12 @@ direta — um consumo, uma relação, uma conquista exibida — e reescreva-o na
 
 como achado experimental, correlação observada ou extrapolação retórica. Para a terceira, redija a forma honesta que ela deveria assumir. Por último, redija um parágrafo sobre a distinção entre frustração existencial e depressão clínica, declarando em que condições você encaminharia uma avaliação médica e em que condições trabalharia apenas com a elucidação de sentido. O parágrafo deve poder ser lido por um psiquiatra sem parecer invasão
 
-de território. Dessa forma, Atividade e leitura — trabalhado aqui a partir de a vontade de sentido — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de a vontade de sentido, o aluno amplia seu repertorio de leitura da
+de território. Dessa forma, Atividade e leitura — trabalhado aqui a partir de a vontade de sentido — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de a vontade de sentido, o aluno amplia seu repertório de leitura da
 
-realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em a vontade de sentido, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de
+realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em a vontade de sentido, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
-a vontade de sentido tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. A compreensao de Atividade e leitura em a vontade de sentido nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`PRESSUPOSTOS DA ANÁLISE EXISTENCIAL
+a vontade de sentido também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. A compreensão de Atividade e leitura em a vontade de sentido não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `PRESSUPOSTOS DA ANÁLISE EXISTENCIAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -184,7 +184,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 A análise existencial examina as condições fundamentais da existência — liberdade, responsabilidade, finitude, isolamento e sentido — como estruturas que antecedem qualquer diagnóstico. A aula apresenta os pressupostos franklianos da antropologia logoterápica: a autonomia da consciência, a capacidade de distanciamento e a intencionalidade da experiência. Compreende-se como esses pressupostos orientam a avaliação clínica e diferenciam a análise existencial de leituras
 
-puramente causais do comportamento humano. A análise existencial examina as condições fundamentais da existência — liberdade, responsabilidade, finitude, isolamento e sentido — como estruturas que antecedem qualquer diagnóstico. Antes de ser um caso de depressão ou de ansiedade, a pessoa é um existente: livre para responder, responsável por suas respostas, finita em seu tempo, só em última instância e chamada
+puramente causais do comportamento humano. A clareza sobre objetivos compartilhados orienta o ritmo do trabalho e evita desvios desnecessários ao longo do caminho com método de forma consistente. Antes de ser um caso de depressão ou de ansiedade, a pessoa é um existente: livre para responder, responsável por suas respostas, finita em seu tempo, só em última instância e chamada
 
 a dar sentido ao que lhe acontece. A liberdade, nessa antropologia, tem um sentido preciso e limitado: não é liberdade de escolher as circunstâncias — ninguém escolhe seu corpo, sua época, suas perdas —, mas a liberdade de posicionar-se diante delas. Frankl a chamou de liberdade da vontade: mesmo o prisioneiro do campo conservava a escolha da atitude interior. A
 
@@ -204,9 +204,9 @@ Note que essa capacidade tem um correlato clínico imediato: todo trabalho terap
 
 e a compulsão: neles, a distância colapsa — o sujeito é engolido pelo conteúdo. O trabalho consiste, em parte, em reconstruir a margem de distanciamento que permite dizer "estou tendo este pensamento" em vez de apenas pensá-lo. Por fim, a autonomia da consciência ensina que a pessoa nunca é apenas o que lhe acontece psiquicamente: há nela uma instância capaz de posicionar-se diante do acontecimento.
 
-Essa instância é a aliada permanente de todo tratamento — inclusive dos que não se chamam logoterapia. Dessa forma, Autonomia da consciência e — trabalhado aqui a partir de pressupostos da análise existencial — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+Essa instância é a aliada permanente de todo tratamento — inclusive dos que não se chamam logoterapia. Dessa forma, Autonomia da consciência e distanciamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-Autonomia da consciência e no contexto de pressupostos da análise existencial, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Autonomia da consciência e em pressupostos da análise existencial faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Autonomia da consciência e distanciamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse cuidado constante com Autonomia da consciência e em pressupostos da análise existencial faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. INTENCIONALIDADE DA EXPERIÊNCIA
 
@@ -220,7 +220,7 @@ da auto-observação para uma pessoa amada. Para o aluno, essa leitura muda o ma
 
 a intencionalidade ensina que a consciência humana não é um espelho fechado, mas uma seta: aponta sempre para além de si. A clínica que trabalha com essa seta — em vez de apenas polir o espelho — está no coração do método frankliano. Dessa forma, Intencionalidade da experiência — trabalhado aqui a partir de pressupostos da análise existencial — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Intencionalidade da experiência no contexto de pressupostos da análise existencial, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Intencionalidade da experiência no contexto de pressupostos da análise existencial, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 4. PRESSUPOSTOS E AVALIAÇÃO CLÍNICA
 
@@ -232,9 +232,9 @@ que sofrimentos suportados com dignidade sustentam esta pessoa? A avaliação ex
 
 da existência, com seus sentidos, valores e respostas. Um plano de tratamento construído só sobre o primeiro mapa trata metade da pessoa. Por fim, os pressupostos e a avaliação ensinam que diagnosticar, em logoterapia, é primeiro compreender a existência que adoece — e só depois classificar a doença que a aflige. A ordem importa: é ela que impede a redução do paciente ao seu diagnóstico.
 
-Dessa forma, Pressupostos e avaliação clínica — trabalhado aqui a partir de pressupostos da análise existencial — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Pressupostos e avaliação clínica no contexto de pressupostos da análise existencial, o aluno amplia seu
+Dessa forma, Pressupostos e avaliação clínica — trabalhado aqui a partir de pressupostos da análise existencial — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Pressupostos e avaliação clínica no contexto de pressupostos da análise existencial, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Pressupostos e avaliação clínica, como se faz em pressupostos da análise existencial, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Pressupostos e avaliação clínica, como se faz em pressupostos da análise existencial, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. ANÁLISE EXISTENCIAL VERSUS LEITURAS CAUSAIS
 
@@ -248,7 +248,7 @@ o equilíbrio correto é o já aprendido em outros módulos: causas reais existe
 
 versus as leituras causais ensina que a logoterapia não é uma psicologia sem causas, mas uma psicologia com pessoa: as causas explicam o terreno, a existência responde sobre ele — e é sobre a resposta que o tratamento se constrói. Dessa forma, Análise existencial versus leituras — trabalhado aqui a partir de pressupostos da análise existencial — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Análise existencial versus leituras no contexto de pressupostos da análise existencial, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Análise existencial versus leituras causais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,12 +258,12 @@ uma infância difícil" — e reescreva-a acrescentando a dimensão da resposta:
 
 Escreva o resultado em um parágrafo sem nenhum vocabulário diagnóstico. Por último, redija um parágrafo sobre a fronteira entre frustração existencial e quadro clínico, declarando os sinais que o levariam a encaminhar uma avaliação médica. O parágrafo deve terminar com a frase que você usaria para propor esse encaminhamento a um paciente hipotético. Dessa forma, Atividade e leitura — trabalhado aqui a
 
-partir de pressupostos da análise existencial — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de pressupostos da análise existencial, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+partir de pressupostos da análise existencial — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de pressupostos da análise existencial, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de pressupostos da análise existencial, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em pressupostos da análise existencial.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de pressupostos da análise existencial, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em pressupostos da análise existencial.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de pressupostos da análise existencial tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`LOGOTERAPIA E OUTRAS ABORDAGENS: DIFERENÇAS E DIÁLOGOS
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de pressupostos da análise existencial também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `LOGOTERAPIA E OUTRAS ABORDAGENS: DIFERENÇAS E DIÁLOGOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ perdia exatamente a dimensão que ele considerava decisiva: a pessoa como ser es
 
 reconhecem mutuamente, e é exatamente por serem distintas que o diálogo produz algo. Para o aluno, a consequência prática é a do bilinguismo disciplinado já aprendido: saber formular um fenômeno na linguagem pulsional e na linguagem do sentido, declarando qual linguagem está falando e por quê. Quem confunde as duas perde a precisão de ambas; quem as distingue ganha duas óticas sobre o mesmo paciente.
 
-Por fim, logoterapia e psicanálise ensinam que divergências antropológicas fundadas não são guerras: são o motor histórico de um campo que se corrige mutuamente há mais de um século. Ao longo da formacao em logoterapia e outras abordagens:, Logoterapia e psicanálise sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+Por fim, logoterapia e psicanálise ensinam que divergências antropológicas fundadas não são guerras: são o motor histórico de um campo que se corrige mutuamente há mais de um século. Ao longo da formação em logoterapia e outras abordagens:, Logoterapia e psicanálise será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 2. LOGOTERAPIA E PSICOLOGIA HUMANISTA
 
@@ -293,7 +293,7 @@ Na prática contemporânea, as fronteiras se tornaram porosas: terapeutas humani
 
 a da convergência sem confusão: reconhecer na psicologia humanista uma aliada contra o reducionismo, e na logoterapia a correção dessa aliada quando ela se volta demais para dentro. As duas escolas, juntas, desenham um arco completo da pessoa — que se atualiza ao transcender-se. Por fim, logoterapia e humanismo ensinam que as escolas mais próximas são as que mais precisam
 
-de diferenciação explícita: sem ela, a convergência vira sincretismo, e o sincretismo vira perda de precisão clínica. Dessa forma, Logoterapia e psicologia humanista — trabalhado aqui a partir de logoterapia e outras abordagens: — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+de diferenciação explícita: sem ela, a convergência vira sincretismo, e o sincretismo vira perda de precisão clínica. Dessa forma, Logoterapia e psicologia humanista — trabalhado aqui a partir de logoterapia e outras abordagens: — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 3. LOGOTERAPIA E TCC: CONVERGÊNCIAS E DIFERENÇAS
 
@@ -307,7 +307,7 @@ abordagens isoladas declararia: pacientes cujos pensamentos foram reestruturados
 
 elucidação de sentido onde o problema é existencial — e saber dizer, em cada momento, qual registro está operando e por quê. Por fim, logoterapia e TCC ensinam que divergências antropológicas não impedem cooperações clínicas honestas: impedem apenas a fusão preguiçosa. Declarar as camadas é o que torna a integração ciência em vez de ecletismo. Dessa forma, Logoterapia e tcc: convergências —
 
-trabalhado aqui a partir de logoterapia e outras abordagens: — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Logoterapia e tcc: convergências em logoterapia e outras abordagens: faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+trabalhado aqui a partir de logoterapia e outras abordagens: — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Logoterapia e tcc: convergências em logoterapia e outras abordagens: faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. LOGOTERAPIA E PSICOLOGIA POSITIVA
 
@@ -321,7 +321,7 @@ crítica não diminui o diálogo: é o que o torna produtivo. A logoterapia ofer
 
 conhecer a história das ideias liberta tanto da moda quanto da nostalgia. A logoterapia não precisa vencer a psicologia positiva; precisa conversar com ela de igual para igual, sabendo o que cada uma sabe fazer melhor. Por fim, logoterapia e psicologia positiva ensinam que uma abordagem envelhece bem quando continua dialogando: Frankl escreveu para um século que ainda não tinha
 
-os instrumentos para testá-lo — e o diálogo atual é a continuação dessa conversa, não sua substituição. Dessa forma, Logoterapia e psicologia positiva — trabalhado aqui a partir de logoterapia e outras abordagens: — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+os instrumentos para testá-lo — e o diálogo atual é a continuação dessa conversa, não sua substituição. Dessa forma, Logoterapia e psicologia positiva — trabalhado aqui a partir de logoterapia e outras abordagens: — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. INTEGRAÇÕES CONTEMPORÂNEAS BASEADAS EM EVIDÊNCIAS
 
@@ -333,9 +333,9 @@ Ampliação, e não substituição — a logoterapia integrada não deixa de ser
 
 O profissional integrado é o que sabe diagnosticar a camada antes de escolher a técnica — e não o que aplica o repertório inteiro a todos os casos. Por fim, as integrações contemporâneas ensinam que nenhuma escola envelhece sozinha: o campo clínico se move por combinações examinadas, e a logoterapia que o aluno praticará será, inevitavelmente, uma logoterapia em diálogo — desde que
 
-o diálogo tenha centro, método e declaração. Dessa forma, Integrações contemporâneas baseadas em — trabalhado aqui a partir de logoterapia e outras abordagens: — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Integrações contemporâneas baseadas em no contexto de logoterapia e outras abordagens:, o
+o diálogo tenha centro, método e declaração. Dessa forma, Integrações contemporâneas baseadas em evidências deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Integrações contemporâneas baseadas em no contexto de logoterapia e outras abordagens:, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Integrações contemporâneas baseadas em, como se faz em logoterapia e outras abordagens:, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Integrações contemporâneas baseadas em evidências sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -345,12 +345,12 @@ declarando para cada formulação o que ela ilumina e o que ela deixa invisível
 
 a regra que você adotará para suas próprias integrações clínicas. Por último, formule três perguntas que você faria a um pesquisador contemporâneo sobre as integrações entre logoterapia e TCC, indicando para cada uma que desenho de estudo seria necessário para respondê-la. O exercício deve separar o que já se sabe do que ainda é promessa. Dessa forma, Atividade e leitura — trabalhado aqui
 
-a partir de logoterapia e outras abordagens: — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de logoterapia e outras abordagens:, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+a partir de logoterapia e outras abordagens: — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de logoterapia e outras abordagens:, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de logoterapia e outras abordagens:, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em logoterapia e outras abordagens:.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de logoterapia e outras abordagens:, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em logoterapia e outras abordagens:.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de logoterapia e outras abordagens: tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`ÉTICA E LIMITES DA ATUAÇÃO LOGOTERÁPICA
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de logoterapia e outras abordagens: também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `ÉTICA E LIMITES DA ATUAÇÃO LOGOTERÁPICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -366,7 +366,7 @@ aluno deve guardar: o profissional elucida sentidos, nunca os dita. A diferença
 
 Para o aluno, o escopo se aprende nas duas direções: o que a logoterapia faz melhor que outras abordagens — e o que ela não faz, e que deve ser confiado a outros saberes. Conhecer as duas listas é conhecer a abordagem; conhecer só a primeira é conhecê-la pela metade. Por fim, o escopo de atuação ensina que toda fronteira profissional honesta tem
 
-dois lados: o do que se pode oferecer e o do que se deve encaminhar. As próximas aulas detalharão cada lado. Dessa forma, Escopo de atuação logoterápica — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+dois lados: o do que se pode oferecer e o do que se deve encaminhar. As próximas aulas detalharão cada lado. Dessa forma, Escopo de atuação logoterápica — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 2. SIGILO, CONSENTIMENTO E ENQUADRE
 
@@ -378,9 +378,9 @@ valores convida à intimidade filosófica, e essa intimidade pode dissolver fron
 
 o trabalho oferece, o que não oferece, como o sigilo é protegido, como o processo pode ser encerrado. A conversa sobre sentido começa melhor quando o contrato está claro — porque a liberdade de falar do essencial pressupõe a segurança do setting. Por fim, sigilo, consentimento e enquadramento ensinam que a profundidade existencial do tema não dispensa nenhuma cláusula ordinária da ética clínica: pelo contrário.
 
-as exige com mais rigor. É no ordinário que a confiança no extraordinário se constrói. Dessa forma, Sigilo, consentimento e enquadre — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sigilo.
+as exige com mais rigor. É no ordinário que a confiança no extraordinário se constrói. Dessa forma, Sigilo, consentimento e enquadre — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sigilo.
 
-consentimento e enquadre no contexto de ética e limites da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Sigilo, consentimento e enquadre em ética e limites da faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+consentimento e enquadre no contexto de ética e limites da, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Sigilo, consentimento e enquadre em ética e limites da faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. ELUCIDAR SENTIDOS SEM IMPÔ-LOS
 
@@ -392,9 +392,9 @@ o logoterapeuta não é um espectador neutro diante dos valores do paciente: ele
 
 o erro mais comum a evitar é o da imposição piedosa: oferecer ao paciente o sentido que o profissional considera nobre — a família, a fé, o trabalho — como se fosse um remédio universal. Sentidos impostos não funcionam como sentidos: funcionam como obediência, e desmoronam na primeira dificuldade real. Por fim, elucidar sem impor ensina que a autoridade do logoterapeuta é metodológica, não
 
-doutrinária: ele é especialista em perguntar pelo sentido, não em fornecê-lo. Essa distinção é a alma ética da abordagem. Dessa forma, Elucidar sentidos sem impô-los — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+doutrinária: ele é especialista em perguntar pelo sentido, não em fornecê-lo. Essa distinção é a alma ética da abordagem. Dessa forma, Elucidar sentidos sem impô-los — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
 
-Elucidar sentidos sem impô-los no contexto de ética e limites da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Elucidar sentidos sem impô-los em ética e limites da faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Elucidar sentidos sem impô-los no contexto de ética e limites da, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Elucidar sentidos sem impô-los em ética e limites da faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. RISCOS DE MORALIZAÇÃO DO SOFRIMENTO
 
@@ -402,13 +402,13 @@ O risco de moralização do sofrimento é o perigo específico da logoterapia, e
 
 e o aluno deve conhecer a distinção com exatidão: a vontade de sentido é uma antropologia, não um tribunal. Dizer que o ser humano busca sentido não significa culpar quem não o encontra — significa compreender que a frustração dessa busca é uma forma de sofrimento, muitas vezes produzida por condições que nenhuma atitude individual controla. A moralização inverte exatamente essa compreensão.
 
-Note que a tentação moralizante tem uma fonte profissional compreensível: o logoterapeuta testemunha pacientes que encontram sentido em condições adversas e conclui, apressadamente, que todos podem fazê-lo sempre. A conclusão é falsa e cruel: ela transforma uma observação sobre possibilidades humanas em exigência sobre pessoas concretas — muitas das quais enfrentam doença, violência e privação que nenhuma elucidação resolve sozinha. Para o aluno.
+Note que a tentação moralizante tem uma fonte profissional compreensível: o logoterapeuta testemunha pacientes que encontram sentido em condições adversas e conclui, apressadamente, que todos podem fazê-lo sempre. A conclusão é falsa e cruel: ela transforma uma observação sobre possibilidades humanas em exigência sobre pessoas concretas — muitas das quais enfrentam doença, violência e privação que nenhuma elucidação resolve sozinha. Limites definidos protegem atendimentos.
 
 o antídoto é a cláusula de realidade deste curso inteiro: fato antes de sentido, escopo antes de técnica, encaminhamento antes de sermão. Quando o sofrimento é produzido por condições materiais e clínicas, o trabalho logoterápico começa por reconhecê-las — e nunca por cobrar atitudes de quem as suporta. Por fim, os riscos de moralização ensinam que toda abordagem centrada em valores carrega um risco de
 
-sermão: a vigilância contra esse risco é parte permanente da formação logoterápica, e a supervisão é seu lugar institucional. Dessa forma, Riscos de moralização do — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+sermão: a vigilância contra esse risco é parte permanente da formação logoterápica, e a supervisão é seu lugar institucional. Dessa forma, Riscos de moralização do sofrimento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-Riscos de moralização do no contexto de ética e limites da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Riscos de moralização do em ética e limites da faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Riscos de moralização do sofrimento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse cuidado constante com Riscos de moralização do em ética e limites da faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. ENCAMINHAMENTO E ARTICULAÇÃO DE REDE
 
@@ -420,9 +420,9 @@ da outra. Note que a rede de articulação do logoterapeuta inclui, tipicamente,
 
 o aluno, a regra é a da prontidão declarada: saber de antemão para onde encaminhar cada classe de demanda, e ter a disposição de fazê-lo assim que os sinais aparecem. A demora em encaminhar por apego ao caso é uma falta clínica — e, nos temas deste módulo, frequentemente uma falta com vocabulário inspirador. Por fim, encaminhamento e rede fecham
 
-o módulo ligando o escopo à prática: a fronteira declarada no primeiro tópico se cumpre, sessão a sessão, nas decisões de articular o cuidado. É assim que a ética deixa de ser declaração e se torna conduta. Dessa forma, Encaminhamento e articulação de — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteudo
+o módulo ligando o escopo à prática: a fronteira declarada no primeiro tópico se cumpre, sessão a sessão, nas decisões de articular o cuidado. É assim que a ética deixa de ser declaração e se torna conduta. Dessa forma, Encaminhamento e articulação de — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteúdo
 
-da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Encaminhamento e articulação de no contexto de ética e limites da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Encaminhamento e articulação de rede, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -432,9 +432,9 @@ e classifique-a: pergunta que devolve a autoria ou conclusão que a confisca. Re
 
 por impor valores do profissional — e, para cada uma, o antídoto correspondente em escopo, fato ou rede. Por último, monte seu mapa mínimo de rede: psiquiatria, clínica médica, psicologia, assistência social e um serviço comunitário de sua escolha, com canal de contato e regra de consentimento para cada encaminhamento. O mapa deve poder orientar sua primeira semana de prática supervisionada. Dessa forma.
 
-Atividade e leitura — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de ética e limites da, o aluno amplia seu repertorio de leitura da realidade clinica e
+Atividade e leitura — trabalhado aqui a partir de ética e limites da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de ética e limites da, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em ética e limites da, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de ética e limites
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em ética e limites da, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ética e limites
 
-da tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de ética e limites da, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+da também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de ética e limites da, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`
 ];

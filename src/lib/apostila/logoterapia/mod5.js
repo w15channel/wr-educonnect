@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`VALORES CRIATIVOS: CRIAR E REALIZAR
+  `VALORES CRIATIVOS: CRIAR E REALIZAR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ e sim da direção intencional: o que importa é que algo seja dado ao mundo por
 
 saber ler a segunda como a primeira. Para o aluno, a pergunta inaugural diante de um paciente é a da via criativa: o que esta pessoa dá ao mundo, hoje — e onde esse dar está bloqueado, empobrecido ou reduzido a obrigação sem autoria? O mapa das respostas orienta o trabalho seguinte. Por fim, os valores criativos ensinam que o sentido pode
 
-ser construído com as mãos: a existência humana se realiza também fazendo — e a logoterapia clínica começa, frequentemente, por aí. Dessa forma, Dar ao mundo algo — trabalhado aqui a partir de valores criativos: criar e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+ser construído com as mãos: a existência humana se realiza também fazendo — e a logoterapia clínica começa, frequentemente, por aí. Esse cuidado com Dar ao mundo algo por meio da obra sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. COMO PROJETOS CRIATIVOS ESTRUTURAM DIAS E VIDAS
 
@@ -30,9 +30,9 @@ estrutura não precisa ser monumental: um projeto criativo pequeno e sustentado 
 
 na semana desta pessoa, tem a forma de tarefa com sentido — e o que é preenchimento sem autoria? O inventário dessa proporção é o ponto de partida do trabalho de reconstrução. Por fim, os projetos criativos ensinam que o sentido tem uma dimensão arquitetônica: ele sustenta o tempo. Uma vida sem projetos definidos é uma vida cujo tempo foi ocupado por outros.
 
-Dessa forma, Como projetos criativos estruturam — trabalhado aqui a partir de valores criativos: criar e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Como projetos criativos estruturam no contexto de valores criativos: criar e, o aluno amplia seu
+Dessa forma, Como projetos criativos estruturam dias e vidas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Como projetos criativos estruturam no contexto de valores criativos: criar e, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Como projetos criativos estruturam, como se faz em valores criativos: criar e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Como projetos criativos estruturam dias e vidas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 3. BLOQUEIOS DE CRIAÇÃO NA CLÍNICA
 
@@ -44,9 +44,9 @@ perfeccionismo — que valor ele protege, contra que exposição ele defende. A 
 
 sem margem de decisão — pede o trabalho sobre os valores de atitude e, quando possível, sobre as condições concretas. Note que todos os bloqueios compartilham uma estrutura: a via criativa está objetada por algo que a clínica precisa nomear antes de remover. Remover bloqueios sem nomeá-los produz novas obstruções com outro nome. Para o aluno, a pergunta diante de cada bloqueio é a da
 
-proteção: o que este bloqueio está protegendo esta pessoa de sentir, arriscar ou perder? A resposta orienta a intervenção. Dessa forma, Bloqueios de criação na — trabalhado aqui a partir de valores criativos: criar e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+proteção: o que este bloqueio está protegendo esta pessoa de sentir, arriscar ou perder? A resposta orienta a intervenção. Dessa forma, Bloqueios de criação na clínica deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-Bloqueios de criação na no contexto de valores criativos: criar e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Bloqueios de criação na em valores criativos: criar e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Bloqueios de criação na clínica significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse cuidado constante com Bloqueios de criação na em valores criativos: criar e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. DESENGANOS DE REALIZAÇÃO E SENTIDO PERDIDO
 
@@ -58,9 +58,9 @@ Note que o trabalho com desenganos exige a dupla escuta já estabelecida: avalia
 
 As duas leituras pedem condutas articuladas, e nenhuma dispensa a outra. Para o aluno, a pergunta de elucidação é a da distribuição: que outros lugares de sentido existiam — ou poderiam existir — além deste projeto, e por que todo o peso foi concentrado nele? A resposta desenha o trabalho de redistribuição axiológica. Por fim, os desenganos de realização ensinam
 
-que o valor criativo precisa de companhia na hierarquia: uma vida sustentada por um único sentido é uma vida a um desengano da ruína — e a clínica logoterápica trabalha, também, diversificando as fontes de sentido. Dessa forma, Desenganos de realização e — trabalhado aqui a partir de valores criativos: criar e — deixa de ser apenas um conteudo da
+que o valor criativo precisa de companhia na hierarquia: uma vida sustentada por um único sentido é uma vida a um desengano da ruína — e a clínica logoterápica trabalha, também, diversificando as fontes de sentido. Dessa forma, Desenganos de realização e — trabalhado aqui a partir de valores criativos: criar e — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Desenganos de realização e no contexto de valores criativos: criar e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desenganos de realização e sentido perdido, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. VALOR CRIATIVO NAS ATIVIDADES SIMPLES
 
@@ -74,7 +74,7 @@ que a clínica deve saber valorizar sem infantilizar. Para o aluno, a pergunta c
 
 fecha o módulo com sua tese igualitária: o sentido pode ser construído com as mãos de qualquer pessoa, em qualquer tarefa — desde que haja uma direção ao mundo que a tarefa execute, e uma autoria que a habite. Dessa forma, Valor criativo nas atividades — trabalhado aqui a partir de valores criativos: criar e — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Valor criativo nas atividades no contexto de valores criativos: criar e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Valor criativo nas atividades simples, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Caracterize os valores criativos em três frases — a direção intencional, a 
 
 deve terminar nomeado, e não removido por decreto. Em seguida, tome um desengano de realização hipotético e construa sua dupla escuta: avaliação clínica paralela e pergunta de distribuição axiológica. Conclua declarando a conduta articulada que o caso exigiria. Por último, redija um parágrafo sobre a escala mínima do valor criativo no trabalho com pessoas limitadas pela idade ou pela doença.
 
-sem infantilização. O parágrafo deve terminar com uma tarefa concreta proposta a um personagem assim descrito. Dessa forma, Atividade e leitura — trabalhado aqui a partir de valores criativos: criar e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao
+sem infantilização. O parágrafo deve terminar com uma tarefa concreta proposta a um personagem assim descrito. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao
 
-aprofundar Atividade e leitura no contexto de valores criativos: criar e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de valores criativos: criar e, sustenta uma pratica mais consistente, porque organiza a observacao.
+aprofundar Atividade e leitura no contexto de valores criativos: criar e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em valores criativos: criar e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de valores criativos:
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de valores criativos:
 
-criar e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em valores criativos: criar e que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`VALORES DE EXPERIÊNCIA: RECEBER E AMAR
+criar e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em valores criativos: criar e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `VALORES DE EXPERIÊNCIA: RECEBER E AMAR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ frequentemente a primeira a ser perdida no sofrimento: a depressão apaga o frui
 
 a pergunta inaugural sobre esta categoria é a do inventário: o que, na vida desta pessoa, ainda é recebido com fruição — uma beleza, um saber, um encontro — e o que foi perdido no caminho do adoecimento? O mapa desenha a segunda metade do plano logoterápico. Por fim, os valores de experiência ensinam que a existência não é apenas produção: é também acolhida.
 
-Quem só sabe dar ao mundo, sem saber recebê-lo, vive uma metade — e a logoterapia nomeia a outra. Dessa forma, Receber o mundo: beleza, — trabalhado aqui a partir de valores de experiência: receber — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+Quem só sabe dar ao mundo, sem saber recebê-lo, vive uma metade — e a logoterapia nomeia a outra. Dessa forma, Receber o mundo: beleza, verdade e natureza deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 2. EXPERIÊNCIA PASSIVA E ACOLHIMENTO INTENCIONAL
 
@@ -117,9 +117,9 @@ a mesma conversa ouvida com o corpo presente. Frankl insistia que essa disponibi
 
 reconhecível — a pessoa consome o mundo sem recebê-lo, e sente exatamente o vazio que esse regime produz. A intervenção correspondente não é "expor-se mais", e sim recuperar o modo de receber. Para o aluno, a pergunta é sempre a do modo: esta experiência foi vivida como encontro ou apenas atravessada? A resposta, colecionada no diário de sentido, desenha o trabalho de restauração da fruição.
 
-Dessa forma, Experiência passiva e acolhimento — trabalhado aqui a partir de valores de experiência: receber — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Experiência passiva e acolhimento no contexto de valores de experiência: receber, o aluno amplia seu
+Dessa forma, Experiência passiva e acolhimento intencional deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Experiência passiva e acolhimento no contexto de valores de experiência: receber, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Experiência passiva e acolhimento dentro de valores de experiência: receber tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Experiência passiva e acolhimento intencional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 3. A PERDA DA CAPACIDADE DE FRUIÇÃO
 
@@ -131,9 +131,9 @@ A anedonia depressiva pede avaliação e tratamento do quadro — a elucidação
 
 quanto desta perda é sintoma a tratar, quanto é proteção a afrouxar no seu tempo, quanto é empobrecimento a reconstruir por elucidação e exercício? As três respostas podem coexistir — e o plano as articula. Por fim, a perda da fruição ensina que receber é uma capacidade que adoece e se recupera como qualquer função humana: a clínica a avalia, a protege e a reconstrói
 
-— sem confundir suas três patologias possíveis. Dessa forma, A perda da capacidade — trabalhado aqui a partir de valores de experiência: receber — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A perda da capacidade no contexto de valores de experiência: receber, o
+— sem confundir suas três patologias possíveis. Investir tempo em A perda da capacidade de fruição significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar A perda da capacidade no contexto de valores de experiência: receber, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com A perda da capacidade, no estudo de valores de experiência: receber, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em A perda da capacidade de fruição significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 4. AMAR E SER AMADO COMO VALOR DE MÁXIMA DENSIDADE
 
@@ -145,9 +145,9 @@ perde-se a testemunha da própria unicidade. O luto por um amor é também um lu
 
 onde essas vias estão abertas, bloqueadas ou empobrecidas. O mapa das relações de unicidade é o documento mais importante da via de experiência. Por fim, amar e ser amado ensina que a existência se realiza também recebendo-se: ser visto na própria insubstituibilidade é um sentido que nenhum projeto criativo pode substituir — e cuja perda, quando ocorre, a clínica deve nomear com essa exatidão.
 
-Dessa forma, Amar e ser amado — trabalhado aqui a partir de valores de experiência: receber — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Amar e ser amado no contexto de valores de experiência: receber, o aluno amplia seu
+Dessa forma, Amar e ser amado como valor de máxima densidade deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método ao longo do tempo. Ao aprofundar Amar e ser amado no contexto de valores de experiência: receber, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Amar e ser amado, como se faz em valores de experiência: receber, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Amar e ser amado como valor de máxima densidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais de forma consistente.
 
 5. RESTAURAÇÃO DO RECEBER NA CLÍNICA
 
@@ -159,9 +159,9 @@ A pessoa que recebe sob obrigação de registrar, avaliar e relatar perde exatam
 
 A distinção é fina, e a escuta do diário de fruições a torna trabalhável. Por fim, a restauração do receber fecha o módulo com seu gesto clínico: devolver à pessoa a capacidade de ser visitada pelo mundo — pela beleza, pela verdade, pelo amor — é metade do trabalho de reconstrução do sentido, e a outra metade é deixar que esse recebimento a transforme.
 
-Dessa forma, Restauração do receber na — trabalhado aqui a partir de valores de experiência: receber — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Restauração do receber na no contexto de valores de experiência: receber, o aluno amplia seu
+Dessa forma, Restauração do receber na clínica deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Restauração do receber na no contexto de valores de experiência: receber, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Restauração do receber na, no estudo de valores de experiência: receber, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Restauração do receber na clínica sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -171,12 +171,12 @@ proteção, empobrecimento — indicando a conduta correspondente a cada parcela
 
 a elaborar ou possibilidade a reconstruir. Por último, redija um parágrafo sobre a restauração do receber sem transformá-la em tarefa, declarando a cláusula de proteção da fruição que você adotará. O parágrafo deve terminar com um experimento comportamental de encontro, descrito em linguagem mínima. Dessa forma, Atividade e leitura — trabalhado aqui a partir de valores de experiência: receber —
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de valores de experiência: receber, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de valores de experiência: receber, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades
 
-de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em valores de experiência: receber, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de valores de experiência: receber tambem protege o aluno
+de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em valores de experiência: receber, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de valores de experiência: receber também protege o aluno
 
-de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de valores de experiência: receber, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`VALORES DE ATITUDE: A POSTURA DIANTE DO INCONTORNÁVEL
+de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de valores de experiência: receber, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `VALORES DE ATITUDE: A POSTURA DIANTE DO INCONTORNÁVEL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -192,7 +192,7 @@ paciente nos dois sentidos. Protege-o da resignação prematura — "aceite com 
 
 da via possível: ainda há o que criar, o que receber — ou resta apenas a postura? A resposta, revisada a cada fase do caso, é o mapa de trabalho desta categoria. Por fim, os valores de atitude ensinam que a liberdade humana tem um último território — a resposta interior — e que esse território é tanto mais precioso quanto
 
-mais tarde se chega a ele. Chegar cedo demais é o erro que este módulo existe para prevenir. Dessa forma, A categoria mais conhecida — trabalhado aqui a partir de valores de atitude: a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+mais tarde se chega a ele. Chegar cedo demais é o erro que este módulo existe para prevenir. Esse cuidado com A categoria mais conhecida — e mais mal-entendida sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. CASOS-LIMITE: DOENÇA TERMINAL, PERDA IRREVERSÍVEL, FINITUDE
 
@@ -204,9 +204,9 @@ modo de habitar a ausência: a pessoa amada não volta, mas a relação com sua 
 
 acompanhamento de luto, suporte familiar e social. A atitude nunca substitui esses cuidados; ela os acompanha como a dimensão de sentido do que está sendo cuidado. Para o aluno, a pergunta em cada caso-limite é dupla: o que ainda pode ser criado e recebido neste território — mesmo em escala mínima — e o que pertence, de fato, apenas à postura? A segunda lista só
 
-é legítima depois de esgotada a primeira. Dessa forma, Casos-limite: doença terminal, perda — trabalhado aqui a partir de valores de atitude: a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Casos-limite: doença terminal, perda no contexto de valores de atitude: a, o
+é legítima depois de esgotada a primeira. Investir tempo em Casos-limite: doença terminal, perda irreversível, finitude significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Casos-limite: doença terminal, perda no contexto de valores de atitude: a, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Casos-limite: doença terminal, perda, como se faz em valores de atitude: a, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Casos-limite: doença terminal, perda irreversível, finitude significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. O EFEITO FORMATIVO DA ATITUDE ESCOLHIDA
 
@@ -218,9 +218,9 @@ quando comparece, como desdobramento da postura livremente escolhida — jamais 
 
 a presença refeita do enlutado — sem os converter em lições para outros pacientes. Por fim, o efeito formativo da atitude ensina que há uma realização possível exatamente onde nenhuma produção é possível: a de continuar sendo pessoa inteira onde a circunstância tentaria reduzir a pessoa a resto. É a categoria mais extrema da antropologia frankliana — e a mais humana.
 
-Dessa forma, O efeito formativo da — trabalhado aqui a partir de valores de atitude: a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O efeito formativo da no contexto de valores de atitude: a, o aluno amplia seu
+Investir tempo em O efeito formativo da atitude escolhida significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O efeito formativo da no contexto de valores de atitude: a, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em O efeito formativo da, como se faz em valores de atitude: a, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O efeito formativo da atitude escolhida significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. NUNCA DESCULPA PARA DEIXAR DE ALIVIAR
 
@@ -232,9 +232,9 @@ com a mesma força: diante de um sofrimento, a pergunta pelo alívio possível p
 
 de propor trabalho sobre a atitude? Se a resposta for negativa, o plano está invertido — e a inversão, aqui, tem nome clínico: abandono com vocabulário existencial. Por fim, nunca desculpa para não aliviar ensina a fronteira ética da categoria mais profunda da logoterapia: ela existe para a liberdade da pessoa que sofre — jamais para o conforto de quem poderia aliviar e prefere elogiar.
 
-Dessa forma, Nunca desculpa para deixar — trabalhado aqui a partir de valores de atitude: a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Nunca desculpa para deixar no contexto de valores de atitude: a, o aluno amplia seu
+Investir tempo em Nunca desculpa para deixar de aliviar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Nunca desculpa para deixar no contexto de valores de atitude: a, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Nunca desculpa para deixar, como se faz em valores de atitude: a, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Nunca desculpa para deixar de aliviar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. TRABALHAR A POSTURA SEM ROMANTIZAR O SOFRIMENTO
 
@@ -246,9 +246,9 @@ Note que a romantização aparece frequentemente como elogio: "que força a sua"
 
 da exigência: estou ajudando esta pessoa a encontrar sua postura — ou cobrando dela a postura que minha teoria considera digna? A resposta distingue o trabalho logoterápico do sermão edificante. Por fim, trabalhar a postura sem romantizar fecha o módulo com a ética de todas as categorias: a liberdade do paciente é o único autor legítimo de sua atitude — e o profissional existe para
 
-proteger esse território, e não para ocupá-lo. Dessa forma, Trabalhar a postura sem — trabalhado aqui a partir de valores de atitude: a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Trabalhar a postura sem no contexto de valores de atitude: a, o
+proteger esse território, e não para ocupá-lo. Dessa forma, Trabalhar a postura sem romantizar o sofrimento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Trabalhar a postura sem no contexto de valores de atitude: a, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Trabalhar a postura sem, no estudo de valores de atitude: a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Trabalhar a postura sem romantizar o sofrimento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,12 +258,12 @@ seu plano articulado: cuidados e rede em primeiro lugar, escada das vias em segu
 
 a pergunta que lhe permite distinguir testemunho de elogio cobrador. Por último, liste cinco alvos de alívio que um plano mal ordenado poderia deixar de esgotar ao invocar cedo demais os valores de atitude. Para cada um, declare o gesto de alívio correspondente. A lista deve poder revisar qualquer plano seu. Dessa forma, Atividade e leitura — trabalhado aqui a partir de
 
-valores de atitude: a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de valores de atitude: a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+valores de atitude: a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de valores de atitude: a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em valores de atitude: a, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de valores de atitude: a tambem protege
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em valores de atitude: a, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de valores de atitude: a também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de valores de atitude: a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`METAS, PROJETOS E ENGAJAMENTO
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de valores de atitude: a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `METAS, PROJETOS E ENGAJAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ pessoa à espera de que a vida aconteça. Note que o projeto não precisa ser gr
 
 o aluno, a pergunta inaugural é sempre a da junção: que valor, nesta vida, ainda não encontrou seu projeto — e que projeto, nesta vida, perdeu seu valor e virou apenas ocupação? As duas respostas desenham o trabalho do módulo. Por fim, sentidos em projetos ensina que a vontade de sentido se realiza tendo endereço: um valor sem forma concreta
 
-é uma fome sem alimento possível, e a clínica existe para ajudar a dar-lhe a forma. Dessa forma, Sentidos que se realizam — trabalhado aqui a partir de metas, projetos e engajamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+é uma fome sem alimento possível, e a clínica existe para ajudar a dar-lhe a forma. Investir tempo em Sentidos que se realizam em projetos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. TRADUZIR VALORES EM PROJETOS CONCRETOS
 
@@ -291,9 +291,9 @@ projetos com etapas excessivas são cronogramas de fracasso. A arte da divisão 
 
 contrário: o número que não serve ao valor é burocracia, por mais preciso que seja. Note que o itinerário pressupõe o mapa de valores do módulo de diálogo socrático: traduzir valores que não foram elucidados é planificar a partir de palavras de ordem alheias. A sequência clínica é sempre elucidar primeiro, projetar depois. Para o aluno, a verificação é simples: este projeto declara seu valor.
 
-suas etapas e sua medida — ou é apenas uma lista de desejos com verbo no futuro? Dessa forma, Traduzir valores em projetos — trabalhado aqui a partir de metas, projetos e engajamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+suas etapas e sua medida — ou é apenas uma lista de desejos com verbo no futuro? Dessa forma, Traduzir valores em projetos concretos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-Traduzir valores em projetos no contexto de metas, projetos e engajamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Traduzir valores em projetos em metas, projetos e engajamento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Traduzir valores em projetos concretos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse cuidado constante com Traduzir valores em projetos em metas, projetos e engajamento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. SUSTENTAR O ENGAJAMENTO AO LONGO DO TEMPO
 
@@ -305,9 +305,9 @@ reforço dos progressos, revisão periódica da direção — e deve usá-los se
 
 As etapas são andáveis? A direção continua reconhecível pela pessoa? Três respostas desenham três intervenções distintas. Por fim, sustentar o engajamento ensina que a motivação não é um combustível que se tem ou não se tem: é uma propriedade do sistema projeto-valor-pessoa — e a clínica trabalha sobre o sistema, e não sobre a culpa de quem desenganja. Dessa forma.
 
-Sustentar o engajamento ao — trabalhado aqui a partir de metas, projetos e engajamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sustentar o engajamento ao no contexto de metas, projetos e engajamento, o aluno amplia seu repertorio
+Sustentar o engajamento ao longo do tempo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Sustentar o engajamento ao no contexto de metas, projetos e engajamento, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Sustentar o engajamento ao dentro de metas, projetos e engajamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Sustentar o engajamento ao longo do tempo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. DESENGAJAMENTOS: OSCILAÇÃO, PROCRASTINAÇÃO E MEDO DO FRACASSO
 
@@ -321,7 +321,7 @@ identificação entre o valor do projeto e o valor da pessoa: o fracasso de uma 
 
 Para o aluno, a triagem é a do mapa: este desengajamento é de ritmo, de conflito de valores ou de identidade ameaçada? Cada resposta abre uma porta de trabalho diferente — e nenhuma delas é um sermão sobre força de vontade. Dessa forma, Desengajamentos: oscilação, procrastinação e — trabalhado aqui a partir de metas, projetos e engajamento — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Desengajamentos: oscilação, procrastinação e no contexto de metas, projetos e engajamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desengajamentos: oscilação, procrastinação e medo do fracasso, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 5. PLANEJAMENTO COM SENTIDO, SEM PERDER O SENTIDO
 
@@ -331,11 +331,11 @@ a pergunta pelo valor servido; a cada dificuldade, a recondução à direção n
 
 de indicadores que ninguém mais reconhece como vida. A clínica logoterápica revisa o planejamento com a pergunta frankliana: este projeto ainda responde a uma interpelação real desta pessoa — ou apenas à inércia de um plano antigo? Para o aluno, o plano de projeto bem formado declara quatro elementos: o valor servido, as etapas andáveis, as metas de verificação e
 
-o ritmo de revisão do sentido. A ausência de qualquer um deles é uma hipótese de trabalho para a sessão seguinte. Por fim, planejar com sentido fecha o módulo com sua tese prática: a vontade de sentido se realiza em projetos — e projetos se sustentam quando alguém, ao concluí-los por dentro, ainda sabe por que os começou. Dessa forma.
+o ritmo de revisão do sentido. A ausência de qualquer um deles é uma hipótese de trabalho para a sessão seguinte. Por fim, planejar com sentido fecha o módulo com sua tese prática: a vontade de sentido se realiza em projetos — e projetos se sustentam quando alguém, ao concluí-los por dentro, ainda sabe por que os começou. Escuta protege o vínculo.
 
-Planejamento com sentido, sem — trabalhado aqui a partir de metas, projetos e engajamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Planejamento com sentido, sem no contexto de metas, projetos e engajamento, o aluno amplia seu repertorio
+Planejamento com sentido, sem perder o sentido deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Planejamento com sentido, sem no contexto de metas, projetos e engajamento, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Planejamento com sentido, sem dentro de metas, projetos e engajamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Planejamento com sentido, sem perder o sentido também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,14 +343,14 @@ Tome um valor fictício qualquer e traduza-o em projeto completo: direção nome
 
 correspondente a cada parcela. A decomposição deve terminar com o circuito completo mapeado. Em seguida, examine um projeto hipotético de seis meses e produza sua revisão de sentido em três perguntas: o valor continua elucidad, as etapas continuam andáveis, a medida continua servindo à direção? Para cada resposta negativa, declare o ajuste correspondente. Por último, redija um parágrafo sobre a diferença entre motivar um paciente
 
-e sustentar seu engajamento, declarando o sistema projeto-valor-pessoa sobre o qual você trabalhará. O parágrafo deve concluir com a pergunta que você fará diante de qualquer desengajamento. Dessa forma, Atividade e leitura — trabalhado aqui a partir de metas, projetos e engajamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+e sustentar seu engajamento, declarando o sistema projeto-valor-pessoa sobre o qual você trabalhará. O parágrafo deve concluir com a pergunta que você fará diante de qualquer desengajamento. Dessa forma, Atividade e leitura — trabalhado aqui a partir de metas, projetos e engajamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de metas, projetos e engajamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em metas, projetos e engajamento, significa construir uma base solida para as
+a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de metas, projetos e engajamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em metas, projetos e engajamento, significa construir uma base sólida para as
 
-proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de metas, projetos e engajamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de metas.
+próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de metas, projetos e engajamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de metas.
 
-projetos e engajamento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em metas, projetos e engajamento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`TRABALHO, VOCAÇÃO E REALIZAÇÃO
+projetos e engajamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em metas, projetos e engajamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `TRABALHO, VOCAÇÃO E REALIZAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -358,7 +358,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 O trabalho é o principal palco dos valores criativos — e a vocação, seu modo mais maduro. A aula diferencia emprego, ocupação e vocação, estuda sofrimentos do trabalho sem sentido — tédio, esgotamento, alienação — e intervém na reorganização de sentido do trabalho, inclusive quando trocar de atividade é a resposta correta. Realização profissional é trabalhada como componente central da saúde mental.
 
-O trabalho é o principal palco dos valores criativos — e a vocação, seu modo mais maduro. Essa tese inaugural ordena o módulo: a maior parte da vida adulta transcorre trabalhando, e portanto a maior parte das realizações criativas de sentido acontece — ou deixa de acontecer — no trabalho. A clínica que ignora esse território ignora o endereço principal do sofrimento
+Com método, limites claros protegem o atendimento realizado com método de forma consistente ao longo do tempo. Essa tese inaugural ordena o módulo: a maior parte da vida adulta transcorre trabalhando, e portanto a maior parte das realizações criativas de sentido acontece — ou deixa de acontecer — no trabalho. A clínica que ignora esse território ignora o endereço principal do sofrimento
 
 e do sentido contemporâneos. Frankl trabalhou sobre essa tese em seus escritos sobre o homem em busca de sentido no trabalho e na sociedade de massas: a pessoa moderna organiza sua identidade em torno da ocupação, e a perda — ou o empobrecimento — dessa ocupação é uma crise existencial, e não apenas econômica. A observação permanece atual com uma intensidade que
 
@@ -366,7 +366,7 @@ o aluno deve reconhecer em cada caso de sofrimento laboral que escutar. Note que
 
 Para o aluno, a pergunta inaugural é sempre a do palco: onde, na vida desta pessoa, o trabalho — em suas formas amplas — ocupa o lugar central, e que sentido ele carrega ou deixou de carregar? Por fim, o trabalho como palco ensina que a crise de sentido contemporânea é, em grande parte, uma crise do trabalhar: a logoterapia
 
-clínica precisa saber habitar esse território com a mesma competência com que habita o luto e a doença. Dessa forma, O trabalho como principal — trabalhado aqui a partir de trabalho, vocação e realização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+clínica precisa saber habitar esse território com a mesma competência com que habita o luto e a doença. Esse cuidado com O trabalho como principal palco dos valores criativos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. EMPREGO, OCUPAÇÃO E VOCAÇÃO
 
@@ -380,7 +380,7 @@ A vocação não é um privilégio raro: pode habitar uma ocupação modesta, qu
 
 ao sentido — ou ser apenas emprego, com a ocupação empobrecida e nenhum traço de chamado. O mapa dessa composição é o documento inicial do trabalho clínico sobre o trabalhar. Para o aluno, a pergunta é sempre a da composição: em que medida esta atividade é sustento, tecido e chamado — e onde estão os vazios de cada camada? Dessa forma, Emprego, ocupação e vocação
 
-— trabalhado aqui a partir de trabalho, vocação e realização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Emprego, ocupação e vocação em trabalho, vocação e realização faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+— trabalhado aqui a partir de trabalho, vocação e realização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Emprego, ocupação e vocação em trabalho, vocação e realização faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. SOFRIMENTOS DO TRABALHO SEM SENTIDO
 
@@ -394,7 +394,7 @@ substitui o juízo. A alienação é, das três formas, a que mais exige a artic
 
 Para o aluno, a pergunta de triagem é a da fonte: quanto deste sofrimento é desenho da atividade, quanto é condição de trabalho, quanto é quadro clínico a avaliar? As três respostas pedem gestos articulados — e nenhuma dispensa as outras. Dessa forma, Sofrimentos do trabalho sem — trabalhado aqui a partir de trabalho, vocação e realização — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sofrimentos do trabalho sem no contexto de trabalho, vocação e realização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sofrimentos do trabalho sem sentido, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 4. REORGANIZAÇÃO DE SENTIDO DO TRABALHO
 
@@ -408,7 +408,7 @@ A clínica deve evitar tanto a fuga impulsiva — trocar para escapar do primeir
 
 guardar: nem todo trabalho empobrecido admite recuperação subjetiva suficiente, e declarar que "o sentido está na atitude" diante de condições indignas é a violação já combatida no módulo das atitudes. A clínica reconhece quando a resposta é estrutural — e a sustenta como tal. Para o aluno, a pergunta de planejamento é sempre a da via: este trabalho pode ser ressignificado por autoria recuperada.
 
-precisa ser transformado em suas condições, ou deve ser trocado com projeto sustentado? A resposta desenha o plano inteiro. Dessa forma, Reorganização de sentido do — trabalhado aqui a partir de trabalho, vocação e realização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+precisa ser transformado em suas condições, ou deve ser trocado com projeto sustentado? A resposta desenha o plano inteiro. Dessa forma, Reorganização de sentido do trabalho deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. REALIZAÇÃO PROFISSIONAL COMO COMPONENTE DA SAÚDE MENTAL
 
@@ -420,9 +420,9 @@ trabalho na saúde mental contemporânea tem uma consequência clínica direta: 
 
 clínica que mede a recuperação por desempenho trocou a logoterapia pela gestão. A realização de que este módulo fala é existencial — a de uma intencionalidade exercida e recebida — e não a de uma curva de produtividade. Por fim, a realização profissional fecha o módulo ligando o conceito ao ofício: o trabalho é o palco principal dos valores criativos, e a clínica logoterápica é.
 
-em grande parte, o trabalho de ajudar pessoas a ocupá-lo — com autoria, direção e sentido — outra vez. Dessa forma, Realização profissional como componente — trabalhado aqui a partir de trabalho, vocação e realização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+em grande parte, o trabalho de ajudar pessoas a ocupá-lo — com autoria, direção e sentido — outra vez. Dessa forma, Realização profissional como componente da saúde mental deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar
 
-Realização profissional como componente no contexto de trabalho, vocação e realização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Realização profissional como componente em trabalho, vocação e realização faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com Realização profissional como componente da saúde mental sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método de forma consistente. Esse cuidado constante com Realização profissional como componente em trabalho, vocação e realização faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Mapeie a composição emprego-ocupação-vocação de um personagem fictício em
 
 e não apenas classificada. Em seguida, construa a reorganização de sentido de um trabalho empobrecido hipotético seguindo o itinerário das três vias, declarando para cada uma seu alcance e seu limite. Inclua explicitamente o caso em que a resposta correta seria trocar de atividade com projeto sustentado. Por último, redija um parágrafo sobre a realização profissional como componente da saúde mental, sem deslizar para
 
-o produtivismo, declarando a definição existencial que você adotará. O parágrafo deve terminar com a pergunta que você fará sobre o trabalho de todo paciente novo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de trabalho, vocação e realização — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a
+o produtivismo, declarando a definição existencial que você adotará. O parágrafo deve terminar com a pergunta que você fará sobre o trabalho de todo paciente novo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de trabalho, vocação e realização — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a
 
-conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de trabalho, vocação e realização, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de trabalho, vocação e realização, sustenta uma pratica mais consistente, porque organiza a observacao.
+condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de trabalho, vocação e realização, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de trabalho, vocação e realização, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em trabalho, vocação e realização, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de trabalho, vocação
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em trabalho, vocação e realização, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de trabalho, vocação
 
-e realização tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em trabalho, vocação e realização que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
+e realização também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em trabalho, vocação e realização que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`
 ];

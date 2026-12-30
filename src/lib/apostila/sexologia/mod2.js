@@ -1,7 +1,7 @@
 // Apostila de Sexologia — Módulo 2: História e cultura da sexualidade.
 // A ordem acompanha as aulas de sexualityCurriculum.js.
 export default [
-`SEXUALIDADE EM PERSPECTIVA HISTÓRICA
+  `SEXUALIDADE EM PERSPECTIVA HISTÓRICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -17,7 +17,7 @@ linguagens culturais: desejos, condutas, vínculos e prazeres ganham forma e sen
 
 o profissional que conhece a historicidade dessas normas consegue relativizá-las terapeuticamente, sem desrespeitar as crenças de quem atende — uma operação delicada, técnica e ética que veremos ao longo desta aula. Nesta aula, percorreremos momentos decisivos dessa trajetória: o mundo clássico, as religiões e seus códigos, a modernidade médica, o século dos direitos e a atual paisagem tecnológica. O objetivo
 
-não é erudição vazia, mas formar um profissional capaz de situar historicamente cada caso, cada norma e cada silêncio que encontra em seu consultório. A compreensao de Sexualidade como construção histórica em sexualidade em perspectiva histórica nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+não é erudição vazia, mas formar um profissional capaz de situar historicamente cada caso, cada norma e cada silêncio que encontra em seu consultório. A compreensão de Sexualidade como construção histórica em sexualidade em perspectiva histórica não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 2. O MUNDO CLÁSSICO E SEUS LIMITES DOCUMENTAIS
 
@@ -31,7 +31,7 @@ e enviesadas: provêm quase sempre de elite masculina letrada — filosofia, dir
 
 histeria feminina — repertórios que dominariam o Ocidente por mais de um milênio. A relação entre corpo, sexo e saúde já aparecia ali como campo de saber médico, com consequências práticas sobre o que se considerava doença ou desvio a corrigir. Para o profissional contemporâneo, o principal legado clássico é a lição de método: antes de julgar qualquer prática sexual como natural ou antinatural.
 
-pergunte qual sistema de valores organiza aquele julgamento. Essa pergunta — genealógica por excelência — é a primeira ferramenta de uma sexologia culturalmente competente e responsável. Investir tempo em O mundo clássico e, como se faz em sexualidade em perspectiva histórica, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+pergunte qual sistema de valores organiza aquele julgamento. Essa pergunta — genealógica por excelência — é a primeira ferramenta de uma sexologia culturalmente competente e responsável. Investir tempo em O mundo clássico e seus limites documentais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 3. RELIGIÕES, DOUTRINAS E CONTROLE MORAL
 
@@ -59,7 +59,7 @@ produziu a ideia de que existe, em cada sujeito, uma "verdade sexual" a confessa
 
 acompanharam essas classificações importadas, adaptando-as ao contexto local de moral católica, escravidão recente e forte hierarquia de gênero e raça — matrizes que ainda ecoam no imaginário social contemporâneo e no atendimento clínico. A lição para o profissional é de alerta: categorias que hoje parecem óbvias — "homossexual", "perverso", "ninfomaníaca", "impotente" — têm data de nascimento, função política e efeitos de poder.
 
-Usá-las sem reflexão reproduz violência simbólica; historicizá-las abre espaço para uma clínica que devolve autonomia e dignidade a quem sofre com essas heranças. Esse cuidado com Modernidade, medicina e inventário, no estudo de sexualidade em perspectiva histórica, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+Usá-las sem reflexão reproduz violência simbólica; historicizá-las abre espaço para uma clínica que devolve autonomia e dignidade a quem sofre com essas heranças. Investir tempo em Modernidade, medicina e inventário das perversões significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. SÉCULO XX: DIREITOS, DESPATOLOGIZAÇÃO E TECNOLOGIA
 
@@ -71,9 +71,9 @@ e que associa saúde sexual, direitos humanos e política pública. O ativismo L
 
 Direitos sexuais tornaram-se, progressivamente, linguagem pública de cidadania. A internet, as redes sociais e os aplicativos de relacionamento reconfiguraram o acesso à informação, ao parceiro e às comunidades — para adolescentes, jovens e pessoas LGBTQIA+ isoladas, inclusive em regiões conservadoras, com efeitos ambivalentes: mais autonomia e circulação de saberes, mais exposição a riscos, desinformação e violência digital. Para o profissional.
 
-esse século lega três compromissos: atualizar-se cientificamente, atuar com perspectiva de direitos e compreender as tecnologias como parte da experiência sexual contemporânea. Quem atende hoje precisa dominar tanto a história das patologias quanto a gramática dos aplicativos — o vocabulário da clínica e o das telas. Esse aprofundamento em Século xx: direitos, despatologização dentro de sexualidade em perspectiva histórica tambem
+esse século lega três compromissos: atualizar-se cientificamente, atuar com perspectiva de direitos e compreender as tecnologias como parte da experiência sexual contemporânea. Quem atende hoje precisa dominar tanto a história das patologias quanto a gramática dos aplicativos — o vocabulário da clínica e o das telas. Esse aprofundamento em Século xx: direitos, despatologização dentro de sexualidade em perspectiva histórica também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em sexualidade em perspectiva histórica, Século xx: direitos, despatologização sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em sexualidade em perspectiva histórica, Século xx: direitos, despatologização será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -83,12 +83,12 @@ de atendimento — real ou simulado — em que a pessoa manifeste sofrimento por
 
 agora identifica como historicamente datados (por exemplo, "perversão", "frigidez", "instinto"). Ao lado, escreva um termo contemporâneo, técnico e não estigmatizante para substituir cada um, a ser usado em prontuários e conversas profissionais. Pesquise em sua região como a história local aparece nos discursos sobre sexualidade: existem expressões populares, ditos ou "saberes de vovó" que revelam heranças médicas antigas (histeria, útero, "sangue ruim")?
 
-Registre cinco exemplos e analise que matriz histórica cada um carrega — isso será matéria-prima rica para psicoeducação comunitária. Para fixar a pesquisa histórica, leia um artigo acadêmico recente (últimos cinco anos) sobre história da sexualidade no Brasil, disponível em repositórios como SciELO. Faça fichamento com: pergunta do autor, fontes utilizadas, principal achado e uma crítica metodológica sua. Discuta esse fichamento com colegas, comparando abordagens.
+Registre cinco exemplos e análise que matriz histórica cada um carrega — isso será matéria-prima rica para psicoeducação comunitária. Para fixar a pesquisa histórica, leia um artigo acadêmico recente (últimos cinco anos) sobre história da sexualidade no Brasil, disponível em repositórios como SciELO. Faça fichamento com: pergunta do autor, fontes utilizadas, principal achado e uma crítica metodológica sua. Discuta esse fichamento com colegas, comparando abordagens.
 
 Por fim, atualize seu caderno de formação com um parágrafo final: que profissional você quer ser ao cruzar história e clínica — alguém que repete classificações herdadas, ou alguém que as conhece para libertar seus pacientes delas? Escreva sua resposta como compromisso de prática, datado e assinado por você mesmo. Ao aprofundar Atividade e prática profissional no contexto de sexualidade em perspectiva histórica.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Atividade e prática profissional em sexualidade em perspectiva histórica nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`COSTUMES E NORMAS SOCIAIS
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Atividade e prática profissional em sexualidade em perspectiva histórica não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `COSTUMES E NORMAS SOCIAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -104,7 +104,7 @@ norma social de norma clínica. Existe sofrimento, disfunção, risco, violaçã
 
 sociais: como se formam, como hierarquias de gênero, classe e raça as moldam, e qual papel cabe ao profissional diante delas. O objetivo é formar um olhar que não normatiza por hábito — e que tampouco ignora normas com que a pessoa convive e que fazem parte de seu mundo de significados. Tratar Normal, norma e normalização em costumes e normas sociais
 
-com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Normal, norma e normalização em costumes e normas sociais que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Normal, norma e normalização em costumes e normas sociais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 2. CLASSE, RAÇA, GÊNERO E INTERSECCIONALIDADE
 
@@ -118,7 +118,7 @@ desempenho e silêncio emocional; as feminilidades, cuidado, contenção do dese
 
 Um homem negro gay periférico, uma mulher trans nordestina idosa, uma adolescente indígena com deficiência — cada caso exige leitura específica, sem generalizações de classe média urbana que a formação acadêmica costuma impor como padrão universal. Para o profissional, a consequência prática é dupla: primeiro, mapear como normas e marcadores sociais operam no caso concreto; segundo, auditar seus próprios privilégios e vieses
 
-— todos os profissionais os têm. Essa autoavaliação contínua, discutida em supervisão, protege o atendimento de reproduzir, em escala íntima, as desigualdades do mundo lá fora. Esse aprofundamento em Classe, raça, gênero e dentro de costumes e normas sociais tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+— todos os profissionais os têm. Essa autoavaliação contínua, discutida em supervisão, protege o atendimento de reproduzir, em escala íntima, as desigualdades do mundo lá fora. Esse aprofundamento em Classe, raça, gênero e interseccionalidade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 3. NORMAS DE GÊNERO E SCRIPTS SEXUAIS
 
@@ -146,7 +146,7 @@ adolescente por homossexualidade, ou recusa de preservativo por norma religiosa 
 
 asa de julgamento — cada uma dessas escolhas modifica sutilmente o campo normativo do atendimento, abrindo possibilidades que a linguagem do paciente não conhecia antes de chegar até você. Por fim, a postura recomendada é de humildade cultural ativa: perguntar quais normas orientam a vida da pessoa, quais ela questiona, quais deseja manter. O profissional que pergunta mais do que afirma coleta melhor informação, constrói
 
-aliança terapêutica mais sólida e evita o fracasso mais comum da sexologia: tratar como problema clínico o que é, na verdade, batalha moral legítima do paciente com seu mundo. A compreensao de O profissional diante das em costumes e normas sociais nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+aliança terapêutica mais sólida e evita o fracasso mais comum da sexologia: tratar como problema clínico o que é, na verdade, batalha moral legítima do paciente com seu mundo. A compreensão de O profissional diante das normas não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo.
 
 5. COSTUMES BRASILEIROS: CONTRADIÇÕES E MUTAÇÕES
 
@@ -166,16 +166,16 @@ sem fórmulas prontas e sem simplificações ideológicas. O objetivo desta form
 
 Elabore seu mapa normativo pessoal: escreva em três colunas — "normas que recebi", "normas que questiono", "normas que escolhi manter" — pelo menos três itens em cada coluna, referentes a sexualidade, gênero e casamento. Esse exercício de autoconhecimento é pré-requisito ético: você não pode trabalhar as normas do outro sem conhecer as suas. Em seguida, escolha uma pesquisa simples: entreviste três pessoas
 
-de gerações diferentes (avó, mãe, colega, por exemplo) sobre uma mesma norma sexual — por exemplo, "mulher deve casar virgem?" — e registre as respostas literalmente. Analise que mudanças de costume as respostas revelam, e que permanências. Discuta com colegas as diferenças regionais e de classe observadas. Para treinar a não normatização, escreva duas versões de uma mesma fala clínica: a primeira.
+de gerações diferentes (avó, mãe, colega, por exemplo) sobre uma mesma norma sexual — por exemplo, "mulher deve casar virgem?" — e registre as respostas literalmente. Análise que mudanças de costume as respostas revelam, e que permanências. Discuta com colegas as diferenças regionais e de classe observadas. Para treinar a não normatização, escreva duas versões de uma mesma fala clínica: a primeira.
 
-normativa ("isso não é saudável"); a segunda, exploratória ("o que essa prática significa para você? como você se sente depois?"). Compare o efeito provável de cada versão na aliança terapêutica. Esse exercício de linguagem deve ser repetido semanalmente durante sua formação. Analise um caso simulado de interseccionalidade: uma mulher negra, bissexual, moradora de periferia, com queixa de "frieza sexual". Mapeie.
+normativa ("isso não é saudável"); a segunda, exploratória ("o que essa prática significa para você? como você se sente depois?"). Compare o efeito provável de cada versão na aliança terapêutica. Esse exercício de linguagem deve ser repetido semanalmente durante sua formação. Análise um caso simulado de interseccionalidade: uma mulher negra, bissexual, moradora de periferia, com queixa de "frieza sexual". Mapeie.
 
 em tópicos, como classe, raça, gênero e orientação se cruzam nessa queixa, e quais suposições ingênuas (de classe média branca) o profissional desavisado cometeria ao ouvi-la. Liste três perguntas culturalmente competentes para esse primeiro atendimento. Por fim, construa um mini-glossário profissional: reúna dez termos comuns do discurso popular sobre sexualidade ("fogo no rabo", "marmanjo", "sapatão", "macho alfa", entre outros) e, ao lado.
 
 escreva como você os acolheria em sessão — reconhecendo o termo sem reproduzi-lo, e oferecendo vocabulário técnico não estigmatizante. Esse glossário é ferramenta de campo, não exercício escolar. Encerre a aula registrando, em seu caderno de formação, um caso concreto (preservado o anonimato) em que você já viu — na vida, no estágio, na família — uma norma sexual causar sofrimento. Descreva o caso
 
-em dez linhas e responda: que intervenção profissional, hoje, você seria capaz de oferecer? Guarde essa resposta; ela será retomada ao final do curso, para medir seu crescimento. Ao longo da formacao em costumes e normas sociais, Atividade e prática profissional sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
-`MEDICINA E CONHECIMENTO SEXUAL
+em dez linhas e responda: que intervenção profissional, hoje, você seria capaz de oferecer? Guarde essa resposta; ela será retomada ao final do curso, para medir seu crescimento. Ao longo da formação em costumes e normas sociais, Atividade e prática profissional será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
+  `MEDICINA E CONHECIMENTO SEXUAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -233,7 +233,7 @@ A revisão crítica desses abusos ensina três princípios permanentes: o consen
 
 recusas, encaminhar quando a demanda excede sua competência. Humildade técnica e transparência não são fraqueza — são o padrão-ouro de uma profissão que carrega histórico de abusos e que se redime, caso a caso, por condutas éticas verificáveis. Esta formação propõe que você estude esses casos não para culpar predecessores, e sim para reconhecer padrões: todo abuso médico foi, em seu tempo, considerado ciência legítima.
 
-O antídoto é a cultura de questionamento, a ética do cuidado e a atualização permanente — hábitos que esta aula pretende instalar desde já em sua prática profissional. A compreensao de Erros, abusos e revisão em medicina e conhecimento sexual nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+O antídoto é a cultura de questionamento, a ética do cuidado e a atualização permanente — hábitos que esta aula pretende instalar desde já em sua prática profissional. A compreensão de Erros, abusos e revisão crítica não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo.
 
 5. SEXOLOGIA BASEADA EM EVIDÊNCIAS HOJE
 
@@ -247,7 +247,7 @@ sexologia tem respaldo fraco ou moderado, e práticas populares — óleos, supl
 
 e meta-análise; reconhecer viés de amostra, conflito de interesse e tamanho de efeito. Essa formação fornece bases para essa leitura — e recomenda a prática continuada, em cursos de atualização e grupos de leitura, como parte da carreira profissional. A sexologia baseada em evidências não é frieza tecnocrática: é respeito por quem busca ajuda. Pacientes merecem condutas testadas, riscos conhecidos e honestidade sobre incertezas —
 
-e profissionais merecem repertório seguro para oferecer exatamente isso. É o padrão que esta aula estabelece para o restante de sua formação e de sua prática em sexologia. Ao longo da formacao em medicina e conhecimento sexual, Sexologia baseada em evidências sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+e profissionais merecem repertório seguro para oferecer exatamente isso. É o padrão que esta aula estabelece para o restante de sua formação e de sua prática em sexologia. Ao longo da formação em medicina e conhecimento sexual, Sexologia baseada em evidências será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -255,14 +255,14 @@ Selecione uma crença popular sobre sexualidade muito frequente em sua região (
 
 oficial brasileira — por exemplo, o Manual Técnico para Atenção Integral à Saúde de Adolescentes no SUS ou diretrizes de DST/AIDS do Ministério da Saúde. Mapeie em tópicos: definições usadas, condutas recomendadas e lacunas que você identifica para a sexologia profissional. Compare com a definição da OMS estudada nesta aula. Para treinar a leitura de evidência, escolha um estudo científico sobre sexualidade (de preferência brasileiro.
 
-dos últimos cinco anos) e preencha uma ficha crítica: amostra, método, principais resultados, limites apontados pelos autores e uma crítica sua. Traga essa ficha para discussão em grupo — a leitura crítica se aprende em comunidade, não sozinho. Analise um caso de diagnóstico: descreva como você documentaria, em prontuário, uma queixa de "baixo desejo" — quais informações coletaria, que categorias diagnósticas consideraria (sem fixá-las prematuramente).
+dos últimos cinco anos) e preencha uma ficha crítica: amostra, método, principais resultados, limites apontados pelos autores e uma crítica sua. Traga essa ficha para discussão em grupo — a leitura crítica se aprende em comunidade, não sozinho. Análise um caso de diagnóstico: descreva como você documentaria, em prontuário, uma queixa de "baixo desejo" — quais informações coletaria, que categorias diagnósticas consideraria (sem fixá-las prematuramente).
 
 e como explicaria à pessoa o significado e os limites de um eventual diagnóstico. Revise sua redação com foco em precisão descritiva e não estigmatização. Construa sua "carteira de fontes confiáveis": liste cinco fontes de informação científica e técnica em sexualidade (portais, periódicos, instituições) que você passa a acompanhar regularmente — e cinco fontes que identifica como desinformação a evitar.
 
 Discuta essa carteira com colegas e professores, e atualize-a anualmente. Por fim, escreva em seu caderno de formação sua declaração de prática baseada em evidências: o que você se compromete a nunca fazer sem evidência ou sem supervisão (por exemplo, prescrever, prometer cura, improvisar técnicas invasivas). Datada e assinada, essa declaração é compromisso ético pessoal — e matéria-prima para sua futura prática profissional responsável. Esse
 
-cuidado com Atividade e prática profissional, no estudo de medicina e conhecimento sexual, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e prática profissional em medicina e conhecimento sexual faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`DIREITOS E TRANSFORMAÇÕES SOCIAIS
+cuidado com Atividade e prática profissional, no estudo de medicina e conhecimento sexual, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e prática profissional em medicina e conhecimento sexual faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `DIREITOS E TRANSFORMAÇÕES SOCIAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -292,7 +292,7 @@ e o SUS oferece, desde 2008, a Política Nacional de Saúde Integral de Lésbica
 
 A formação jurídica básica em sexualidade é parte da competência profissional integral. A leitura desses marcos exige atualização permanente: leis mudam, súmulas são editadas, projetos em tramitação alteram cenários. O profissional responsável acompanha boletins jurídicos especializados, participa de formações em rede e mantém contato com profissionais do direito de sua região — a competência legal em sexualidade é viva, e não conteúdo aprendido uma
 
-única vez na formação. Cada passo em direitos e transformações sociais fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Marcos legais brasileiros, no estudo de direitos e transformações sociais, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+única vez na formação. Cada passo em direitos e transformações sociais fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse cuidado com Marcos legais brasileiros, no estudo de direitos e transformações sociais, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 3. REPRODUÇÃO, AUTONOMIA E POLÍTICAS PÚBLICAS
 
@@ -334,7 +334,7 @@ o profissional contribui com a perspectiva da saúde sexual e dos direitos: dado
 
 reproduzem estigmas — sobre pessoas trans, sobre poliamor, sobre deficiência — causam dano duplo. A supervisão, o autoconhecimento e a escuta de pacientes são instrumentos de coerência permanente, que esta formação recomenda como hábito de carreira. Por fim, ser agente de direitos é também cuidar de si: profissionais expostos a histórias de violência e sofrimento precisam de rede de apoio, supervisão e limites saudáveis. Sustentar
 
-a prática de direitos a longo prazo exige sustentabilidade emocional — e ela também é parte da competência profissional que esta aula convoca você a desenvolver. Investir tempo em O profissional como agente, como se faz em direitos e transformações sociais, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+a prática de direitos a longo prazo exige sustentabilidade emocional — e ela também é parte da competência profissional que esta aula convoca você a desenvolver. Investir tempo em O profissional como agente de direitos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -346,10 +346,10 @@ formas de violência ela tipifica, que medidas protetivas existem, que papel tê
 
 três direitos explicados em linguagem simples, e três mitos desconstruídos. Ensaiar a palestra com colegas é parte da atividade. Por fim, escreva em seu caderno de formação sua "declaração de agente de direitos": quais compromissos práticos você assume — nome social, notificação, encaminhamento, não discriminação, atualização legal. Datada e assinada, essa declaração completa sua formação nesta aula e orienta sua conduta profissional cotidiana.
 
-Por fim, celebre o que já é possível: cada nome social respeitado, cada denúncia acolhida, cada direito explicado muda uma trajetória individual. A transformação social se sustenta em milhares dessas micro-decisões profissionais cotidianas — e você passa, a partir desta aula, a tomar essas decisões com mais consciência, mais técnica e mais coragem ética informada. A compreensao de Atividade e prática profissional
+Por fim, celebre o que já é possível: cada nome social respeitado, cada denúncia acolhida, cada direito explicado muda uma trajetória individual. A transformação social se sustenta em milhares dessas micro-decisões profissionais cotidianas — e você passa, a partir desta aula, a tomar essas decisões com mais consciência, mais técnica e mais coragem ética informada. A compreensão de Atividade e prática profissional
 
-em direitos e transformações sociais nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Atividade e prática profissional e trabalhado em direitos e transformações sociais com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.`,
-`MÍDIA E REPRESENTAÇÕES
+em direitos e transformações sociais não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Atividade e prática profissional e trabalhado em direitos e transformações sociais com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.`,
+  `MÍDIA E REPRESENTAÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -365,7 +365,7 @@ gratuito e influencers de "educação sexual" sem formação. Essa fragmentaçã
 
 ao consultório com gramática midiática ("não consigo fazer como nos filmes", "meu corpo não é como deveria"). Saber decodificar essa gramática, e oferecer linguagem mais rica e realista, é intervenção clínica de primeira linha — e é o que esta aula propõe desenvolver. A escola e a família permanecem agências importantes, mas sua influência depende da capacidade de falar a linguagem das
 
-mídias que as pessoas consomem. O profissional que atua em contextos educativos e familiares pode mediar esse diálogo — traduzindo conteúdos midiáticos, informando adultos e oferecendo repertório crítico —, função cada vez mais demandada por escolas e conselhos de direitos. Cada passo em mídia e representações fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+mídias que as pessoas consomem. O profissional que atua em contextos educativos e familiares pode mediar esse diálogo — traduzindo conteúdos midiáticos, informando adultos e oferecendo repertório crítico —, função cada vez mais demandada por escolas e conselhos de direitos. Cada passo em mídia e representações fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 2. PORNOGRAFIA: EVIDÊNCIAS, RISCOS E DEBATE
 
@@ -393,7 +393,7 @@ intensificam o fenômeno: corpos digitais impossíveis tornam-se referência de 
 
 e sim ampliar repertório: trabalhar autocompaixão corporal, diversidade de corpos, prazer além da aparência, e comunicação de casal sobre expectativas. A "body positivity" e a "neutralidade corporal" oferecem linguagens de trabalho úteis, que esta formação recomenda conhecer e aplicar com critério clínico. Os homens e meninos não estão imunes: a pressão por massa muscular, desempenho e virilidade produz sofrimento silencioso.
 
-consumo de suplementos e esteróides, e ansiedade sexual documentada em pesquisas com jovens. O profissional amplia o olhar para além das mulheres — padrões de corpo e desempenho atingem todos os gêneros, com linguagens específicas para cada grupo. Esse cuidado constante com Publicidade, corpo e padrões em mídia e representações faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+consumo de suplementos e esteróides, e ansiedade sexual documentada em pesquisas com jovens. O profissional amplia o olhar para além das mulheres — padrões de corpo e desempenho atingem todos os gêneros, com linguagens específicas para cada grupo. Esse cuidado constante com Publicidade, corpo e padrões em mídia e representações faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. REDES SOCIAIS, ADOLESCENTES E PROTEÇÃO
 
@@ -435,5 +435,5 @@ Escreva um parágrafo para cada risco, com: descrição, população mais vulner
 
 colegas um encontro mensal de discussão de mídia — formato de grupo de estudo aplicado. A cultura de atualização compartilhada é o que sustenta profissionais atualizados por toda a carreira. Encerre a aula com uma reflexão final em seu caderno: que influência a mídia teve em sua própria sexualidade — expectativas, padrões, medos? Escrever essa resposta, com honestidade e sem julgamento.
 
-é exercício de autoconhecimento que melhora sua escuta profissional: você só consegue ler o outro com profundidade se conhece as marcas que o mundo deixou em si mesmo. A compreensao de Atividade e prática profissional em mídia e representações nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`
+é exercício de autoconhecimento que melhora sua escuta profissional: você só consegue ler o outro com profundidade se conhece as marcas que o mundo deixou em si mesmo. A compreensão de Atividade e prática profissional em mídia e representações não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`
 ];

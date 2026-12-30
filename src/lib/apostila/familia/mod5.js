@@ -1,7 +1,7 @@
 // Apostila de Aconselhamento Familiar — Módulo 5: Direitos da Criança e do Adolescente.
 // A ordem acompanha as aulas de familyCurriculum.js.
 export default [
-`FUNDAMENTOS DO ESTATUTO DA CRIANÇA E DO ADOLESCENTE (ECA)
+  `FUNDAMENTOS DO ESTATUTO DA CRIANÇA E DO ADOLESCENTE (ECA)
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -31,7 +31,7 @@ adolescente (entre 12 e 18 anos), e o próprio conceito de violação de direito
 
 Lei 13.010/2014 — Lei Menino Bernardo — sobre castigos) — mostra que o paradigma de 1990 segue em construção. Profissionais que atualizam-se continuamente atuam com leis vivas — e que famílias recebem orientação corrente. Para o profissional, conhecer a história é competência de consciência: paradigmas, marcos, conceitos e atualizações. Esta aula propõe desenvolver essa competência — com estudo histórico e
 
-reflexão crítica — como fundamento de atuação progressista e humanizada. O reconhecimento dessas dimensões permite intervenções proporcionais e verdadeiramente úteis para famílias em momentos decisivos. A compreensao de Da situação irregular à em fundamentos do estatuto da nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+reflexão crítica — como fundamento de atuação progressista e humanizada. O reconhecimento dessas dimensões permite intervenções proporcionais e verdadeiramente úteis para famílias em momentos decisivos. Esse cuidado com Da situação irregular à proteção integral: histórico e mudança de paradigma sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado.
 
 3. CONCEITOS OPERACIONAIS: CRIANÇA, ADOLESCENTE E VIOLAÇÃO DE DIREITOS
 
@@ -59,7 +59,7 @@ e espaços pessoais — e o direito ao respeito sem castigos (art. 18-A, incluí
 
 não separação; separações são últimos recursos, com direito a convivências preservadas. Profissionais que trabalham convivência atuam com prioridade legal — e protegem vínculos. Profissionais que trabalham essas dimensões cotidianas produzem mudanças que famílias sentem imediatamente em suas vidas. Para o profissional, dominar direitos é competência de marco: vida e saúde, educação, respeito e convivência. Esta aula propõe desenvolver essa competência — com estudo sistemático de
 
-direitos e prática de orientação — como núcleo de atuação profissional. O acompanhamento dessas orientações, com ajustes e reforços, sustenta aprendizados que famílias levam para a vida inteira. Ao longo da formacao em fundamentos do estatuto da, Direitos fundamentais: o núcleo sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+direitos e prática de orientação — como núcleo de atuação profissional. O acompanhamento dessas orientações, com ajustes e reforços, sustenta aprendizados que famílias levam para a vida inteira. Ao longo da formação em fundamentos do estatuto da, Direitos fundamentais: o núcleo será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 5. O ECA NA PRÁTICA DO ACONSELHAMENTO: FERRAMENTA DE TRABALHO
 
@@ -73,22 +73,22 @@ Ministério Público, Defensoria — é prática que o ECA organiza: profissiona
 
 proteção sem discriminação, e humanização de atendimentos. Profissionais que trabalham com ECA como ética atuam com excelência — e que crianças e adolescentes beneficiam. Para o profissional, usar o ECA como ferramenta é competência de prática: orientação, identificação, articulação e ética. Esta aula propõe desenvolver essa competência — com casos práticos e aplicação legal — como ferramenta cotidiana de aconselhamento familiar.
 
-Profissionais que trabalham com esse rigor oferecem serviços responsáveis, rastreáveis e verdadeiramente comprometidos com famílias. Esse cuidado constante com O eca na prática em fundamentos do estatuto da faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada. Cada passo em fundamentos do estatuto da fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+Profissionais que trabalham com esse rigor oferecem serviços responsáveis, rastreáveis e verdadeiramente comprometidos com famílias. Esse cuidado constante com O eca na prática em fundamentos do estatuto da faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada. Cada passo em fundamentos do estatuto da fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Elabore seu caderno de referência do ECA: conceitos fundamentais, direitos essenciais (arts. 7º a 23), medidas de proteção (art. 101), e deveres de comunicação (art. 13) — com linguagem de consulta rápida. Esse caderno é ferramenta permanente de trabalho — e deve ser atualizado com alterações legislativas. Em seguida, estude o histórico da infância no Brasil: compare o Código de
 
-Menores (1979) com o ECA (1990) — em paradigmas, conceitos e direitos. Produza um quadro comparativo — discutindo em sala como mudanças de paradigma moldam práticas profissionais até hoje. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Analise três situações (fornecidas pelo professor) identificando conceitos do ECA aplicáveis: uma criança sem
+Menores (1979) com o ECA (1990) — em paradigmas, conceitos e direitos. Produza um quadro comparativo — discutindo em sala como mudanças de paradigma moldam práticas profissionais até hoje. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Análise três situações (fornecidas pelo professor) identificando conceitos do ECA aplicáveis: uma criança sem
 
 matrícula escolar, um adolescente em trabalho infantil, e uma família que usa castigos físicos — com artigos legais e condutas de orientação. Discuta com colegas — comparando aplicações legais. Pesquise uma alteração recente do ECA (leis complementares como Lei 13.010/2014 ou Lei 13.431/2017) e produza uma ficha de atualização: o que mudou, como afeta o aconselhamento familiar, e que orientações
 
-profissionais decorrem. Essa ficha entra em seu dossiê de formação. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Por fim, registre em seu caderno de formação suas reflexões sobre direitos: que concepções sobre infância você carrega, como o ECA as transforma, e que compromissos de atuação legal assume. Profissionais que refletem
+profissionais decorrem. Essa ficha entra em seu dossiê de formação. Decisões bem fundamentadas consideram evidências disponíveis, contexto da pessoa e limites do próprio papel profissional com método. Por fim, registre em seu caderno de formação suas reflexões sobre direitos: que concepções sobre infância você carrega, como o ECA as transforma, e que compromissos de atuação legal assume. Profissionais que refletem
 
 sobre direitos atuam com consciência — e excelência. Esse registro é autoconhecimento em serviço da prática profissional. Para consolidar, compartilhe com colegas seus cadernos e dossiês de fundamentação legal, refinando aplicações em discussão supervisionada. O domínio do ECA se aprofunda com a troca profissional — e o acervo construído em conjunto torna-se recurso permanente de sua atuação com famílias. Essa
 
-prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Dessa forma, Atividade e prática profissional — trabalhado aqui a partir de fundamentos do estatuto da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.`,
-`DIREITOS FUNDAMENTAIS DE CRIANÇAS E ADOLESCENTES
+prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Dessa forma, Atividade e prática profissional — trabalhado aqui a partir de fundamentos do estatuto da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
+  `DIREITOS FUNDAMENTAIS DE CRIANÇAS E ADOLESCENTES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -100,11 +100,11 @@ Famílias que conhecem direitos acessam serviços completos — e profissionais 
 
 de propósito e precisão técnica em cada atendimento realizado. As violações de direitos de saúde — falta de acesso, negligência de cuidados, e interrupção de tratamentos — configuram violações que profissionais reconhecem e atuam: famílias que não cumprem cuidados essenciais recebem apoio — e proteção quando necessário. Profissionais que trabalham violações de saúde atuam com marco legal — e protegem desenvolvimentos. Essa base de conhecimento
 
-orienta aplicações que respeitam singularidades sem abrir mão de rigor profissional necessário. A articulação saúde-família — parcerias entre serviços de saúde e aconselhamento familiar — qualifica cuidados: famílias apoiadas cuidam melhor; serviços informados atendem melhor. Profissionais que constroem articulações atuam com rede — e que crianças atravessam cuidados com continuidade. A fundamentação apresentada sustenta decisões profissionais seguras em situações de alta complexidade legal e familiar.
+orienta aplicações que respeitam singularidades sem abrir mão de rigor profissional necessário. A articulação saúde-família — parcerias entre serviços de saúde e aconselhamento familiar — qualifica cuidados: famílias apoiadas cuidam melhor; serviços informados atendem melhor. Profissionais que constroem articulações atuam com rede — e que crianças atravessam cuidados com continuidade. Critério técnico orienta escolhas em situações difíceis com método com critério ao longo do tempo.
 
 Profissionais que dominam esses conceitos trabalham com clareza de propósito e precisão técnica em cada atendimento realizado. Para o profissional, trabalhar direitos de saúde é competência de acesso: atenção integral, adolescência, violações e articulação. Esta aula propõe desenvolver essa competência — com estudo de direitos e prática de articulação — como campo de proteção essencial. Essa base de conhecimento orienta aplicações que
 
-respeitam singularidades sem abrir mão de rigor profissional necessário. A fundamentação apresentada sustenta decisões profissionais seguras em situações de alta complexidade legal e familiar. Esse cuidado com Direito à vida, saúde, no estudo de direitos fundamentais de crianças, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+respeitam singularidades sem abrir mão de rigor profissional necessário. A supervisão regular protege a qualidade do trabalho realizado com método ao longo do tempo. Esse cuidado com Direito à vida, saúde e atenção integral sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. DIREITO À EDUCAÇÃO: ESCOLA COMO ESPAÇO DE DIREITOS
 
@@ -118,7 +118,7 @@ situações de faltas injustificadas persistentes e evasão (art. 56) — quando
 
 apoio integrado. Profissionais que observam com método enxergam necessidades que avaliações superficiais deixam passar despercebidas por completo. Esta aula propõe desenvolver essa competência — com estudo de direitos e prática de mediação — como campo de garantia educacional. Essa sensibilidade de leitura se desenvolve com prática supervisionada e dedicação constante ao estudo de direitos efetivos. E esse conjunto de atencao
 
-a Direito à educação: escola em direitos fundamentais de crianças que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Direito à educação: escola em direitos fundamentais de crianças faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+a Direito à educação: escola em direitos fundamentais de crianças que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Direito à educação: escola em direitos fundamentais de crianças faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. DIREITO À CONVIVÊNCIA FAMILIAR E COMUNITÁRIA
 
@@ -132,7 +132,7 @@ separações não apagam histórias. Profissionais que trabalham preservação d
 
 Profissionais que articulam convivências comunitárias atuam com integralidade — e que crianças recebem infâncias completas. Profissionais que ensinam essas ferramentas oferecem a famílias recursos concretos de proteção e de exercício de direitos. Para o profissional, trabalhar convivência é competência de prioridade: separações, acolhimentos, famílias substitutas e vínculos. Esta aula propõe desenvolver essa competência — com estudo de direitos e prática de
 
-acompanhamento — como campo de proteção de vínculos. A prática deliberada dessas técnicas, em supervisão e com colegas, é o que as transforma em competência consolidada. A compreensao de Direito à convivência familiar em direitos fundamentais de crianças nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+acompanhamento — como campo de proteção de vínculos. A prática deliberada dessas técnicas, em supervisão e com colegas, é o que as transforma em competência consolidada. A compreensão de Direito à convivência familiar e comunitária não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente.
 
 4. DIREITO AO RESPEITO E À DIGNIDADE: SEM VIOLÊNCIAS
 
@@ -146,7 +146,7 @@ Profissionais que trabalham identidades atuam com dignidade — e que crianças 
 
 o que famílias buscam quando decidem procurar ajuda profissional qualificada. Para o profissional, trabalhar respeito é competência de dignidade: identidades, castigos, violências e privacidade. Esta aula propõe desenvolver essa competência — com estudo de direitos e prática de orientação — como campo de humanização de relações familiares. Profissionais que trabalham essas dimensões cotidianas produzem mudanças que famílias sentem imediatamente em suas vidas.
 
-E esse conjunto de atencao a Direito ao respeito e em direitos fundamentais de crianças que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Direito ao respeito e em direitos fundamentais de crianças faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+E esse conjunto de atencao a Direito ao respeito e em direitos fundamentais de crianças que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Direito ao respeito e em direitos fundamentais de crianças faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. DIREITOS DE PARTICIPAÇÃO: VOZ, OPINIÃO E ESCUTA
 
@@ -160,22 +160,22 @@ A opinião de crianças e adolescentes em processos judiciais — ouvidas com re
 
 decisões familiares, comunidade e justiça. Esta aula propõe desenvolver essa competência — com estudo de direitos e prática de escuta — como campo de cidadania infantil e juvenil. Essa cultura de qualidade e acompanhamento é o que distingue serviços profissionais de intervenções informais e descuidadas. Quando Direitos de participação: voz, e trabalhado em direitos fundamentais de crianças com rigor e
 
-sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Direitos de participação: voz,, como se faz em direitos fundamentais de crianças, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Direitos de participação: voz, opinião e escuta significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Elabore seu guia de direitos fundamentais para famílias: vida e saúde, educação, convivência, respeito e participação — com linguagem acessível e exemplos cotidianos. Esse guia é material de trabalho — e deve ser testado com famílias reais ou simuladas. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Em seguida, mapeie os
 
-serviços de direitos de saúde e educação de sua cidade: UBS, CAPS infantil, escolas com educação inclusiva, e serviços de apoio — com contatos e fluxos de acesso. Esse mapeamento é trabalho de campo — e ferramenta permanente de atuação. Analise dois casos (fornecidos pelo professor) envolvendo violações de direitos — uma criança fora da escola e uma família com
+serviços de direitos de saúde e educação de sua cidade: UBS, CAPS infantil, escolas com educação inclusiva, e serviços de apoio — com contatos e fluxos de acesso. Esse mapeamento é trabalho de campo — e ferramenta permanente de atuação. Análise dois casos (fornecidos pelo professor) envolvendo violações de direitos — uma criança fora da escola e uma família com
 
-castigos físicos — identificando direitos violados, artigos aplicáveis, e condutas de orientação e proteção. Discuta com colegas — comparando aplicações legais. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Produza um roteiro de escuta de crianças e adolescentes: técnicas de escuta adequadas à idade, proteção de experiências, e registro respeitoso —
+castigos físicos — identificando direitos violados, artigos aplicáveis, e condutas de orientação e proteção. Discuta com colegas — comparando aplicações legais. Decisões bem fundamentadas consideram evidências disponíveis, contexto da pessoa e limites do próprio papel profissional com método. Produza um roteiro de escuta de crianças e adolescentes: técnicas de escuta adequadas à idade, proteção de experiências, e registro respeitoso —
 
-para uso em atendimentos familiares. Ensaiar o roteiro com colegas é parte essencial da atividade. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Por fim, registre em seu caderno de formação suas reflexões sobre direitos fundamentais: que direitos mais chamam sua atenção, como pretende operacionalizá-los em atendimentos, e que dificuldades antecipa
+para uso em atendimentos familiares. Ensaiar o roteiro com colegas é parte essencial da atividade. Com método, a supervisão protege a prática realizada com método de forma consistente ao longo do tempo. Por fim, registre em seu caderno de formação suas reflexões sobre direitos fundamentais: que direitos mais chamam sua atenção, como pretende operacionalizá-los em atendimentos, e que dificuldades antecipa
 
 em garantir direitos em contextos reais. Profissionais que refletem sobre direitos atuam com consciência — e excelência. Esse registro é autoconhecimento em serviço da prática profissional. Para consolidar, compartilhe com colegas os guias de direitos fundamentais que você produziu — e discuta aplicações difíceis em supervisão. A garantia de direitos é campo de alta responsabilidade — e profissionais que trocam experiências oferecem
 
-proteção mais completa e mais eficaz. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Esse aprofundamento em Atividade e prática profissional dentro de direitos fundamentais de crianças tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`DIREITO À CONVIVÊNCIA FAMILIAR E COMUNITÁRIA
+proteção mais completa e mais eficaz. Com método, estudo contínuo qualifica a prática profissional com método de forma consistente ao longo do tempo. Esse aprofundamento em Atividade e prática profissional dentro de direitos fundamentais de crianças também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `DIREITO À CONVIVÊNCIA FAMILIAR E COMUNITÁRIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -189,9 +189,9 @@ Quando a separação é inevitável — em situações de risco grave —, a lei
 
 propósito e precisão técnica em cada atendimento realizado. O direito de convivência preservada — visitas, contato, e identidade de origem — protege pertencimentos: crianças separadas mantêm vínculos com famílias de origem quando seguro. Profissionais que trabalham convivências preservadas atuam com desenvolvimento — e que crianças sustentam histórias. Essa base de conhecimento orienta aplicações que respeitam singularidades sem abrir mão de rigor profissional necessário.
 
-A fundamentação apresentada sustenta decisões profissionais seguras em situações de alta complexidade legal e familiar. Profissionais que trabalham famílias ampliadas atuam com rede — e que crianças permanecem em vínculos conhecidos e seguros. Para o profissional, trabalhar convivência é competência de prioridade: apoio a famílias, excepcionalidade, preservação de vínculos e famílias ampliadas. Esta aula propõe desenvolver essa competência — com estudo de direitos e
+Estudo contínuo qualifica a escuta profissional com método de forma consistente ao longo do tempo. Profissionais que trabalham famílias ampliadas atuam com rede — e que crianças permanecem em vínculos conhecidos e seguros. Para o profissional, trabalhar convivência é competência de prioridade: apoio a famílias, excepcionalidade, preservação de vínculos e famílias ampliadas. Esta aula propõe desenvolver essa competência — com estudo de direitos e
 
-prática de acompanhamento — como campo de proteção de vínculos familiares. Profissionais que dominam esses conceitos trabalham com clareza de propósito e precisão técnica em cada atendimento realizado. Ao longo da formacao em direito à convivência familiar, Convivência familiar como direito sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+prática de acompanhamento — como campo de proteção de vínculos familiares. Profissionais que dominam esses conceitos trabalham com clareza de propósito e precisão técnica em cada atendimento realizado. Ao longo da formação em direito à convivência familiar, Convivência familiar como direito será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 2. ACOLHIMENTO INSTITUCIONAL E FAMILIAR: MEDIDAS TRANSITÓRIAS
 
@@ -203,9 +203,9 @@ melhor do que em instituições — quando acolhedores são preparados e apoiado
 
 crianças em acolhimento recebem cuidados de excelência. O reconhecimento dessas dimensões permite intervenções proporcionais e verdadeiramente úteis para famílias em momentos decisivos. As revisões periódicas de acolhimentos — avaliações constantes de necessidade e progresso — garantem temporariedade: acolhimentos que não revertem-se ou evoluem para famílias substitutas são falhas do sistema. Para o profissional, trabalhar acolhimentos é competência de exceção: medidas.
 
-planos, famílias acolhedoras e revisões. Esta aula propõe desenvolver essa competência — com estudo de medidas e prática de acompanhamento — como campo de proteção transitória. Profissionais que observam com método enxergam necessidades que avaliações superficiais deixam passar despercebidas por completo. Esse cuidado com Acolhimento institucional e familiar:, no estudo de direito à convivência familiar, sustenta uma pratica mais consistente.
+planos, famílias acolhedoras e revisões. Esta aula propõe desenvolver essa competência — com estudo de medidas e prática de acompanhamento — como campo de proteção transitória. Profissionais que observam com método enxergam necessidades que avaliações superficiais deixam passar despercebidas por completo. Investir tempo em Acolhimento institucional e familiar: medidas transitórias de forma consistente com registro cuidadoso ao longo do tempo.
 
-porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Acolhimento institucional e familiar: no contexto de direito à convivência familiar, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Acolhimento institucional e familiar: medidas transitórias, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 3. FAMÍLIAS SUBSTITUTAS: GUARDA, TUTELA E ADOÇÃO
 
@@ -217,9 +217,9 @@ por crianças com responsabilidades legais. Profissionais que acompanham tutelas
 
 Profissionais que orientam adoções atuam com legalidade — e que crianças encontram famílias com segurança. Os direitos de crianças em famílias substitutas incluem a preservação da identidade de origem — o direito de conhecer suas origens biológicas é assegurado em lei e em prática profissional. Profissionais que trabalham direitos de identidade atuam com dignidade — e que crianças constroem histórias integradas.
 
-Para o profissional, trabalhar famílias substitutas é competência de legalidade: guardas, tutelas, adoções e identidades. Esta aula propõe desenvolver essa competência — com estudo de procedimentos e prática de orientação — como campo de cuidado definitivo. A prática deliberada dessas técnicas, em supervisão e com colegas, é o que as transforma em competência consolidada. A compreensao de Famílias substitutas: guarda, tutela em
+Para o profissional, trabalhar famílias substitutas é competência de legalidade: guardas, tutelas, adoções e identidades. Esta aula propõe desenvolver essa competência — com estudo de procedimentos e prática de orientação — como campo de cuidado definitivo. A prática deliberada dessas técnicas, em supervisão e com colegas, é o que as transforma em competência consolidada. A compreensão de Famílias substitutas: guarda, tutela em
 
-direito à convivência familiar nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas. Quando Famílias substitutas: guarda, tutela e trabalhado em direito à convivência familiar com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+direito à convivência familiar não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas. Quando Famílias substitutas: guarda, tutela e trabalhado em direito à convivência familiar com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 4. REDE DE CONVIVÊNCIA: SERVIÇOS QUE SUSTENTAM FAMÍLIAS
 
@@ -231,9 +231,9 @@ sentem. Profissionais que trabalham essas dimensões cotidianas produzem mudanç
 
 e reforços, sustenta aprendizados que famílias levam para a vida inteira. A participação comunitária de famílias — associações, conselhos, e redes de apoio mútuo — amplia proteções: famílias integradas a comunidades desenvolvem recursos que as protegem. Profissionais que articulam comunidades atuam com rede — e que famílias constroem pertencimentos. Essa orientação prática e fundamentada é o que famílias buscam quando
 
-decidem procurar ajuda profissional qualificada. Para o profissional, articular rede de convivência é competência de sistema: serviços, programas, articulações e comunidade. Esta aula propõe desenvolver essa competência — com mapeamento de rede e prática de articulação — como infraestrutura de proteção familiar. Profissionais que trabalham essas dimensões cotidianas produzem mudanças que famílias sentem imediatamente em suas vidas. Quando Rede de
+decidem procurar ajuda profissional qualificada. Para o profissional, articular rede de convivência é competência de sistema: serviços, programas, articulações e comunidade. Esta aula propõe desenvolver essa competência — com mapeamento de rede e prática de articulação — como infraestrutura de proteção familiar. Cuidado ético sustenta a confiança profissional construída com método com critério ao longo do tempo. Quando Rede de
 
-convivência: serviços e trabalhado em direito à convivência familiar com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado constante com Rede de convivência: serviços em direito à convivência familiar faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+convivência: serviços e trabalhado em direito à convivência familiar com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Esse cuidado constante com Rede de convivência: serviços em direito à convivência familiar faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. QUANDO CONVIVÊNCIA NÃO É SEGURA: DECISÕES DIFÍCEIS
 
@@ -247,22 +247,22 @@ O luto de separações — crianças, famílias de origem, e famílias acolhedor
 
 processos, pós-separação e lutos. Esta aula propõe desenvolver essa competência — com estudo de critérios e prática de decisões — como campo de proteção responsável. Profissionais que trabalham com esse rigor oferecem serviços responsáveis, rastreáveis e verdadeiramente comprometidos com famílias. Dessa forma, Quando convivência não é — trabalhado aqui a partir de direito à convivência familiar — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Quando convivência não é dentro de direito à convivência familiar tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Quando convivência não é segura: decisões difíceis também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Elabore seu mapa de serviços de convivência familiar: CRAS, CREAS, entidades de acolhimento, e programas de apoio — com contatos, fluxos, e critérios de acesso. Esse mapa é trabalho de campo — e ferramenta permanente de atuação profissional. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Produza pareceres técnicos fundamentados —
 
-discutindo com colegas critérios e decisões. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Analise o processo de adoção: pesquise procedimentos legais (cadastro, avaliação, e decisão judicial) e produza um guia de orientação para famílias pretendentes — com etapas, direitos, e cuidados. Esse guia é material de prática — e deve
+discutindo com colegas critérios e decisões. Cuidado ético sustenta a confiança profissional construída de forma consistente com registro cuidadoso ao longo do tempo. Análise o processo de adoção: pesquise procedimentos legais (cadastro, avaliação, e decisão judicial) e produza um guia de orientação para famílias pretendentes — com etapas, direitos, e cuidados. Esse guia é material de prática — e deve
 
 ser testado com famílias reais ou simuladas. Desenhe um plano de trabalho com uma família em risco de separação (caso fornecido pelo professor) — com apoios, articulação de rede, e critérios de acompanhamento — que vise preservar a convivência com segurança. Discuta o plano com colegas e professor. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula
 
 em competência profissional verdadeiramente consolidada. Por fim, registre em seu caderno de formação suas reflexões sobre convivência: que experiências de separação e acolhimento você conhece, como elas afetam seu olhar, e que cuidados pretende desenvolver em decisões difíceis. Profissionais que refletem sobre convivência atuam com humanidade — e excelência. Esse registro é autoconhecimento em serviço da prática profissional. Para consolidar.
 
-compartilhe com colegas os mapas de rede e planos de convivência produzidos, refinando critérios em discussão. O trabalho de convivência familiar exige prática contínua — e cada atendimento é oportunidade de refinamento profissional. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Esse cuidado com Atividade e prática profissional, no estudo de direito à convivência familiar.
+compartilhe com colegas os mapas de rede e planos de convivência produzidos, refinando critérios em discussão. O trabalho de convivência familiar exige prática contínua — e cada atendimento é oportunidade de refinamento profissional. Cuidado ético sustenta a confiança profissional construída de forma consistente na prática supervisionada ao longo do tempo. Esse cuidado com Atividade e prática profissional, no estudo de direito à convivência familiar.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensao de Atividade e prática profissional em direito à convivência familiar nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`PROTEÇÃO CONTRA NEGLIGÊNCIA, VIOLÊNCIA, EXPLORAÇÃO E ABUSO
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensão de Atividade e prática profissional em direito à convivência familiar não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `PROTEÇÃO CONTRA NEGLIGÊNCIA, VIOLÊNCIA, EXPLORAÇÃO E ABUSO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -274,11 +274,11 @@ Violências contra crianças e adolescentes manifestam-se em formas que a lei e 
 
 Marcas, medos, e justificativas inconsistentes são sinais que profissionais reconhecem. Profissionais que dominam esses conceitos trabalham com clareza de propósito e precisão técnica em cada atendimento realizado. A violência psicológica — humilhações constantes, rejeição, terror, e isolamento — causa danos documentados em desenvolvimento: crianças sob violência psicológica adoecem emocionalmente. Essa base de conhecimento orienta aplicações que respeitam singularidades sem abrir
 
-mão de rigor profissional necessário. A fundamentação apresentada sustenta decisões profissionais seguras em situações de alta complexidade legal e familiar. A violência sexual — abuso e exploração sexual — é crime gravíssimo (ECA, arts. 240 a 244-A) com danos profundos: abuso ocorre em relações de confiança e poder; exploração inclui turismo, prostituição e pornografia infantil. Profissionais que reconhecem sinais de
+mão de rigor profissional necessário. Perguntar com intenção clínica costuma abrir informações que a pressa em concluir tende a fechar. A violência sexual — abuso e exploração sexual — é crime gravíssimo (ECA, arts. 240 a 244-A) com danos profundos: abuso ocorre em relações de confiança e poder; exploração inclui turismo, prostituição e pornografia infantil. Profissionais que reconhecem sinais de
 
-violência sexual atuam com emergência — e articulam proteção imediata. Profissionais que dominam esses conceitos trabalham com clareza de propósito e precisão técnica em cada atendimento realizado. Para o profissional, classificar violências é competência de reconhecimento: negligência, física, psicológica, sexual e exploração. Esta aula propõe desenvolver essa competência — com estudo de classificações e prática de identificação — como base
+violência sexual atuam com emergência — e articulam proteção imediata. Critério técnico orienta escolhas em situações difíceis de forma consistente com registro cuidadoso ao longo do tempo. Para o profissional, classificar violências é competência de reconhecimento: negligência, física, psicológica, sexual e exploração. Esta aula propõe desenvolver essa competência — com estudo de classificações e prática de identificação — como base
 
-de proteção efetiva. Essa base de conhecimento orienta aplicações que respeitam singularidades sem abrir mão de rigor profissional necessário. A fundamentação apresentada sustenta decisões profissionais seguras em situações de alta complexidade legal e familiar. Esse cuidado constante com Formas de violência contra em proteção contra negligência, violência, faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+de proteção efetiva. Essa base de conhecimento orienta aplicações que respeitam singularidades sem abrir mão de rigor profissional necessário. Competência profissional se constrói na repetição orientada de boas práticas, com estudo, supervisão e honestidade. Esse cuidado constante com Formas de violência contra em proteção contra negligência, violência, faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. SINAIS E IDENTIFICAÇÃO: OBSERVAR PARA PROTEGER
 
@@ -288,11 +288,11 @@ físicos — marcas, hematomas, queimaduras, e lesões com explicações inconsi
 
 sinais comportamentais — mudanças de comportamento, medos intensos, regressões, comportamentos sexualizados inadequados, e isolamento — comunicam sofrimentos: crianças comunicam violências por comportamento. Profissionais que leem comportamentos como linguagem acessam sofrimentos — e protegem com sensibilidade. Essa sensibilidade de leitura se desenvolve com prática supervisionada e dedicação constante ao estudo de direitos efetivos. O reconhecimento dessas dimensões permite intervenções proporcionais e
 
-verdadeiramente úteis para famílias em momentos decisivos. Os sinais relacionais — medo de pessoas específicas, recusas de contato, e dinâmicas familiares tensas — indicam contextos de violência: profissionais que observam relações reconhecem contextos — e trabalham proteção em sistema. Profissionais que observam com método enxergam necessidades que avaliações superficiais deixam passar despercebidas por completo. Essa sensibilidade de leitura se desenvolve
+verdadeiramente úteis para famílias em momentos decisivos. Os sinais relacionais — medo de pessoas específicas, recusas de contato, e dinâmicas familiares tensas — indicam contextos de violência: profissionais que observam relações reconhecem contextos — e trabalham proteção em sistema. Observar com método amplia a precisão da intervenção de forma consistente ao longo do tempo. Essa sensibilidade de leitura se desenvolve
 
 com prática supervisionada e dedicação constante ao estudo de direitos efetivos. Os procedimentos de identificação — observação, registro, e comunicação — organizam condutas: profissionais que seguem procedimentos atuam com método — e que comunicações ao Conselho Tutelar (art. 13) são documentadas e efetivas. Identificar sem comunicar falha em proteger — e a lei exige comunicação. O reconhecimento dessas dimensões permite
 
-intervenções proporcionais e verdadeiramente úteis para famílias em momentos decisivos. Para o profissional, identificar sinais é competência de observação: físicos, comportamentais, relacionais e procedimentos. Esta aula propõe desenvolver essa competência — com estudo de sinais e prática de identificação — como dever de proteção profissional. Profissionais que observam com método enxergam necessidades que avaliações superficiais deixam passar despercebidas por completo.
+intervenções proporcionais e verdadeiramente úteis para famílias em momentos decisivos. Para o profissional, identificar sinais é competência de observação: físicos, comportamentais, relacionais e procedimentos. Esta aula propõe desenvolver essa competência — com estudo de sinais e prática de identificação — como dever de proteção profissional. A supervisão protege a prática realizada com método de forma consistente ao longo do tempo.
 
 3. ABUSO SEXUAL: RECONHECER, ACOLHER E PROTEGER
 
@@ -306,7 +306,7 @@ A prevenção de abuso sexual — educação em proteção corporal, comunicaç�
 
 acolhimento, procedimentos e prevenção. Esta aula propõe desenvolver essa competência — com estudo especializado e prática de condução — como campo de proteção vital. A prática deliberada dessas técnicas, em supervisão e com colegas, é o que as transforma em competência consolidada. Dessa forma, Abuso sexual: reconhecer, acolher — trabalhado aqui a partir de proteção contra negligência, violência, — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Abuso sexual: reconhecer, acolher dentro de proteção contra negligência, violência, tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Abuso sexual: reconhecer, acolher e proteger também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 4. EXPLORAÇÃO, TRABALHO INFANTIL E VIOLÊNCIAS CONTEMPORÂNEAS
 
@@ -318,9 +318,9 @@ A exploração sexual comercial — turismo sexual, prostituição, e pornografi
 
 crianças e adolescentes vivem em mundo digital — e violências digitais causam danos reais. Profissionais que educam sobre violências digitais atuam em proteção contemporânea — campo de demanda crescente. Profissionais que atuam em prevenção trabalham transformação — com efeitos duradouros. Essa orientação prática e fundamentada é o que famílias buscam quando decidem procurar ajuda profissional qualificada. Para o profissional, trabalhar
 
-exploração é competência de proteção: trabalho infantil, exploração sexual, violências digitais e prevenção. Esta aula propõe desenvolver essa competência — com estudo de tipos e prática de reconhecimento — como campo de dever profissional. Profissionais que trabalham essas dimensões cotidianas produzem mudanças que famílias sentem imediatamente em suas vidas. Ao aprofundar Exploração, trabalho infantil e no contexto de proteção contra negligência, violência,.
+exploração é competência de proteção: trabalho infantil, exploração sexual, violências digitais e prevenção. Esta aula propõe desenvolver essa competência — com estudo de tipos e prática de reconhecimento — como campo de dever profissional. Profissionais que trabalham essas dimensões cotidianas produzem mudanças que famílias sentem imediatamente em suas vidas. Investir tempo em Exploração, trabalho infantil e violências contemporâneas ao longo do tempo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Exploração, trabalho infantil e em proteção contra negligência, violência, nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Exploração, trabalho infantil e violências contemporâneas não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente.
 
 5. ACOLHIMENTO DE VÍTIMAS: CUIDADO QUE NÃO REVITIMIZA
 
@@ -330,26 +330,26 @@ protegem vítimas: profissionais que dominam princípios atuam com técnica — 
 
 seguras revelam-se — e recebem proteção. Profissionais que acolhem emocionalmente atuam com humanidade — e curam experiências. Profissionais que trabalham com esse rigor oferecem serviços responsáveis, rastreáveis e verdadeiramente comprometidos com famílias. Profissionais que articulam rede atuam com integralidade — e que crianças atravessam cuidados com continuidade. Essa cultura de qualidade e acompanhamento é o que distingue serviços profissionais de
 
-intervenções informais e descuidadas. O acompanhamento pós-acolhimento — continuidade de cuidados, prevenção de recaídas, e fortalecimento de vínculos seguros — sustenta proteções: vítimas acompanhadas recuperam-se melhor. Profissionais que acompanham atuam com continuidade — e que crianças constroem futuros seguros. A articulação cuidadosa desses elementos é o que sustenta proteções eficazes ao longo de processos longos e exigentes. Para o profissional.
+intervenções informais e descuidadas. O acompanhamento pós-acolhimento — continuidade de cuidados, prevenção de recaídas, e fortalecimento de vínculos seguros — sustenta proteções: vítimas acompanhadas recuperam-se melhor. Profissionais que acompanham atuam com continuidade — e que crianças constroem futuros seguros. Experiência acompanhada de supervisão tende a produzir profissionais mais seguros, precisos e conscientes dos próprios limites com método. Para o profissional.
 
-acolher vítimas é competência de cuidado: princípios, emoção, rede e acompanhamento. Esta aula propõe desenvolver essa competência — com estudo de técnicas e prática de acolhimento — como campo de cura e proteção. Profissionais que trabalham com esse rigor oferecem serviços responsáveis, rastreáveis e verdadeiramente comprometidos com famílias. Ao longo da formacao em proteção contra negligência, violência,, Acolhimento de vítimas:
+acolher vítimas é competência de cuidado: princípios, emoção, rede e acompanhamento. Esta aula propõe desenvolver essa competência — com estudo de técnicas e prática de acolhimento — como campo de cura e proteção. Supervisão adequada sustenta a prática consistente com método de forma consistente ao longo do tempo. Ao longo da formação em proteção contra negligência, violência,, Acolhimento de vítimas:
 
-cuidado sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Acolhimento de vítimas: cuidado em proteção contra negligência, violência, com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+cuidado será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Acolhimento de vítimas: cuidado em proteção contra negligência, violência, com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Elabore seu caderno de sinais de violências: negligência, física, psicológica, sexual e exploração — com indicadores observáveis e condutas de comunicação para cada forma. Esse caderno é ferramenta de triagem — e deve ser revisto com protocolos atualizados anualmente. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Em seguida, conduza uma simulação de acolhimento de
 
-revelação: uma criança revela abuso sexual (caso fornecido pelo professor) — ensaiando escuta técnica, acolhimento emocional, e procedimentos de proteção. Receber feedback de colegas e professor é parte essencial. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Analise dois casos (fornecidos pelo professor) — um caso de negligência e um caso de sinais de exploração sexual
+revelação: uma criança revela abuso sexual (caso fornecido pelo professor) — ensaiando escuta técnica, acolhimento emocional, e procedimentos de proteção. Receber feedback de colegas e professor é parte essencial. Com método, escuta atenta evita equívocos frequentes de forma consistente com registro cuidadoso ao longo do tempo. Análise dois casos (fornecidos pelo professor) — um caso de negligência e um caso de sinais de exploração sexual
 
-comercial — produzindo planos de proteção com articulação de rede. Discuta com colegas — comparando prioridades e procedimentos. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Desenhe uma ação preventiva de proteção contra violências para uma escola ou comunidade: educação em proteção corporal, redes de confiança, e sensibilização de adultos — com objetivos, metodologia e avaliação.
+comercial — produzindo planos de proteção com articulação de rede. Discuta com colegas — comparando prioridades e procedimentos. Estudar casos com método transforma experiências individuais em repertório técnico reutilizável com segurança ao longo do tempo. Desenhe uma ação preventiva de proteção contra violências para uma escola ou comunidade: educação em proteção corporal, redes de confiança, e sensibilização de adultos — com objetivos, metodologia e avaliação.
 
 Esse plano é proposta profissional — e pode ser implementado em seu contexto. Por fim, registre em seu caderno de formação suas reflexões sobre violências: que experiências de violência você conhece, como elas afetam seu trabalho emocional, e que cuidados de sustentação pretende desenvolver. Profissionais que refletem sobre violências sustentam cuidado — e excelência. Esse registro é autoconhecimento em serviço da prática profissional.
 
-Para consolidar, compartilhe com colegas os cadernos de sinais e planos de proteção produzidos — e cuide de sua sustentação emocional. O trabalho com violências é campo de alta exigência — e profissionais que se sustentam oferecem proteção duradoura. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Dessa forma, Atividade e prática profissional
+Para consolidar, compartilhe com colegas os cadernos de sinais e planos de proteção produzidos — e cuide de sua sustentação emocional. O trabalho com violências é campo de alta exigência — e profissionais que se sustentam oferecem proteção duradoura. Compreender o contexto de vida da pessoa atendida amplia a precisão das interpretações e das escolhas técnicas. Dessa forma, Atividade e prática profissional
 
-— trabalhado aqui a partir de proteção contra negligência, violência, — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Atividade e prática profissional em proteção contra negligência, violência, faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`RESPONSABILIDADES DA FAMÍLIA, DA SOCIEDADE E DO ESTADO
+— trabalhado aqui a partir de proteção contra negligência, violência, — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Atividade e prática profissional em proteção contra negligência, violência, faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `RESPONSABILIDADES DA FAMÍLIA, DA SOCIEDADE E DO ESTADO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -359,13 +359,13 @@ O ECA (art. 4º) estabelece que a garantia de direitos de crianças e adolescent
 
 os envolvidos. Profissionais que orientam famílias trabalham responsabilidades — e sustentam cuidados com apoio. A fundamentação apresentada sustenta decisões profissionais seguras em situações de alta complexidade legal e familiar. Profissionais que dominam esses conceitos trabalham com clareza de propósito e precisão técnica em cada atendimento realizado. As responsabilidades comunitárias — comunidades que protegem, vigilâncias solidárias, e redes de apoio —
 
-ampliam proteções: crianças cuidadas por comunidades desenvolvem-se com rede. Profissionais que articulam comunidades atuam com participação — e que proteções se ampliam. Essa base de conhecimento orienta aplicações que respeitam singularidades sem abrir mão de rigor profissional necessário. A fundamentação apresentada sustenta decisões profissionais seguras em situações de alta complexidade legal e familiar. As responsabilidades estatais — políticas públicas de
+ampliam proteções: crianças cuidadas por comunidades desenvolvem-se com rede. Profissionais que articulam comunidades atuam com participação — e que proteções se ampliam. Essa base de conhecimento orienta aplicações que respeitam singularidades sem abrir mão de rigor profissional necessário. Com método, método sustenta boas práticas com método de forma consistente ao longo do tempo. As responsabilidades estatais — políticas públicas de
 
-saúde, educação, assistência, e proteção — são deveres legais: o Estado garante direitos por serviços e políticas. Profissionais que exigem responsabilidades estatais atuam com cidadania — e que direitos se efetivam. Profissionais que dominam esses conceitos trabalham com clareza de propósito e precisão técnica em cada atendimento realizado. Essa base de conhecimento orienta aplicações que respeitam singularidades sem abrir mão
+saúde, educação, assistência, e proteção — são deveres legais: o Estado garante direitos por serviços e políticas. Profissionais que exigem responsabilidades estatais atuam com cidadania — e que direitos se efetivam. Com método, escuta atenta evita equívocos frequentes de forma consistente com registro cuidadoso ao longo do tempo. Essa base de conhecimento orienta aplicações que respeitam singularidades sem abrir mão
 
-de rigor profissional necessário. A prioridade absoluta (art. 3º e art. 4º) organiza prioridades: quando recursos e atenções são decididos, crianças e adolescentes vêm primeiro. Profissionais que invocam prioridade absoluta atuam com marco — e que decisões públicas e privadas protegem infâncias. A fundamentação apresentada sustenta decisões profissionais seguras em situações de alta complexidade legal e familiar. Profissionais que dominam
+de rigor profissional necessário. A prioridade absoluta (art. 3º e art. 4º) organiza prioridades: quando recursos e atenções são decididos, crianças e adolescentes vêm primeiro. Profissionais que invocam prioridade absoluta atuam com marco — e que decisões públicas e privadas protegem infâncias. A supervisão protege a prática realizada com método de forma consistente ao longo do tempo. Profissionais que dominam
 
-esses conceitos trabalham com clareza de propósito e precisão técnica em cada atendimento realizado. Para o profissional, trabalhar responsabilidades é competência de teia: famílias, comunidades, Estado e prioridade absoluta. Essa base de conhecimento orienta aplicações que respeitam singularidades sem abrir mão de rigor profissional necessário. A fundamentação apresentada sustenta decisões profissionais seguras em situações de alta complexidade legal e familiar.
+esses conceitos trabalham com clareza de propósito e precisão técnica em cada atendimento realizado. Para o profissional, trabalhar responsabilidades é competência de teia: famílias, comunidades, Estado e prioridade absoluta. Limites claros protegem o atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Estudo contínuo qualifica a prática profissional com método de forma consistente ao longo do tempo.
 
 2. RESPONSABILIDADES PARENTAIS: DEVERES LEGAIS E AFETIVOS
 
@@ -373,13 +373,13 @@ As responsabilidades parentais — poder familiar (Código Civil, arts. 1.630 a 
 
 enxergam necessidades que avaliações superficiais deixam passar despercebidas por completo. Os deveres de cuidado — alimentação, saúde, educação, e afeto — são exigíveis: famílias que não cumprem deveres recebem apoio — e, quando necessário, responsabilidades legais. Profissionais que trabalham deveres atuam com exigência — e proteção de crianças. Essa sensibilidade de leitura se desenvolve com prática supervisionada e dedicação constante
 
-ao estudo de direitos efetivos. O reconhecimento dessas dimensões permite intervenções proporcionais e verdadeiramente úteis para famílias em momentos decisivos. Profissionais que observam com método enxergam necessidades que avaliações superficiais deixam passar despercebidas por completo. Essa sensibilidade de leitura se desenvolve com prática supervisionada e dedicação constante ao estudo de direitos efetivos. A coparentalidade em famílias reorganizadas — coordenação de
+ao estudo de direitos efetivos. Decisões fundamentadas protegem a pessoa atendida e o profissional com método ao longo do tempo. Profissionais que observam com método enxergam necessidades que avaliações superficiais deixam passar despercebidas por completo. Essa sensibilidade de leitura se desenvolve com prática supervisionada e dedicação constante ao estudo de direitos efetivos. A coparentalidade em famílias reorganizadas — coordenação de
 
-responsabilidades entre pais separados — é dever que profissionais trabalham: pais que coordenam cuidados protegem desenvolvimentos. Profissionais que treinam coparentalidade atuam com proteção — e que crianças atravessam reorganizações com suporte. O reconhecimento dessas dimensões permite intervenções proporcionais e verdadeiramente úteis para famílias em momentos decisivos. Profissionais que observam com método enxergam necessidades que avaliações superficiais deixam passar despercebidas por completo.
+responsabilidades entre pais separados — é dever que profissionais trabalham: pais que coordenam cuidados protegem desenvolvimentos. Profissionais que treinam coparentalidade atuam com proteção — e que crianças atravessam reorganizações com suporte. A prática consistente nasce de observação cuidadosa, supervisão adequada e estudo contínuo dos casos acompanhados. Registro cuidadoso sustenta boas decisões tomadas com método de forma consistente ao longo do tempo.
 
-Os direitos de pais e mães — serem apoiados quando precisam — completam responsabilidades: famílias que recebem apoio cuidam melhor. Profissionais que trabalham apoio familiar atuam em prevenção — e que responsabilidades parentais se sustentam. Essa sensibilidade de leitura se desenvolve com prática supervisionada e dedicação constante ao estudo de direitos efetivos. O reconhecimento dessas dimensões permite intervenções proporcionais e
+Os direitos de pais e mães — serem apoiados quando precisam — completam responsabilidades: famílias que recebem apoio cuidam melhor. Profissionais que trabalham apoio familiar atuam em prevenção — e que responsabilidades parentais se sustentam. Critério técnico orienta escolhas em situações difíceis de forma consistente com registro cuidadoso ao longo do tempo. O reconhecimento dessas dimensões permite intervenções proporcionais e
 
-verdadeiramente úteis para famílias em momentos decisivos. Para o profissional, trabalhar responsabilidades parentais é competência de exigência: deveres, perda, coparentalidade e apoio. Esta aula propõe desenvolver essa competência — com estudo de deveres e prática de orientação — como campo de sustentação familiar. Essa sensibilidade de leitura se desenvolve com prática supervisionada e dedicação constante ao estudo de direitos efetivos.
+verdadeiramente úteis para famílias em momentos decisivos. Para o profissional, trabalhar responsabilidades parentais é competência de exigência: deveres, perda, coparentalidade e apoio. Esta aula propõe desenvolver essa competência — com estudo de deveres e prática de orientação — como campo de sustentação familiar. Constância no método permite comparar evolução, reconhecer impasses e ajustar a condução com fundamento de forma consistente.
 
 3. RESPONSABILIDADES DO ESTADO: POLÍTICAS PÚBLICAS DE PROTEÇÃO
 
@@ -393,7 +393,7 @@ e duradouras. As políticas de educação — escolas públicas, educação incl
 
 Ministério Público, e sistema socioeducativo — garantem proteção: crianças em risco recebem proteção estatal. Profissionais que articulam proteção atuam com sistema — e que direitos se efetivam. Este sistema será aprofundado no próximo módulo deste curso. Esta aula propõe desenvolver essa competência — com estudo de políticas e prática de articulação — como campo de efetivação de direitos. A prática
 
-deliberada dessas técnicas, em supervisão e com colegas, é o que as transforma em competência consolidada. Dessa forma, Responsabilidades do estado: políticas — trabalhado aqui a partir de responsabilidades da família, da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+deliberada dessas técnicas, em supervisão e com colegas, é o que as transforma em competência consolidada. Dessa forma, Responsabilidades do estado: políticas públicas de proteção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 4. O PROFSSIONAL COMO ARTICULADOR DE RESPONSABILIDADES
 
@@ -403,11 +403,11 @@ exigência — é prática diária: famílias mobilizadas cuidam melhor. Profiss
 
 articulam comunidades atuam com participação — e que proteções se ampliam. O acompanhamento dessas orientações, com ajustes e reforços, sustenta aprendizados que famílias levam para a vida inteira. A exigência de responsabilidades estatais — cobrar políticas, serviços, e atenções — é dever profissional: profissionais que exigem atuam com cidadania — e que direitos se efetivam. A exigência é prática de
 
-direitos — e não conflito. Essa orientação prática e fundamentada é o que famílias buscam quando decidem procurar ajuda profissional qualificada. A documentação de articulações — registros de contatos, encaminhamentos, e cobranças — sustenta responsabilizações: profissionais que documentam atuam com rastreabilidade — e decisões fundamentadas. Profissionais que trabalham essas dimensões cotidianas produzem mudanças que famílias sentem imediatamente em suas vidas.
+direitos — e não conflito. Estudo contínuo qualifica a prática profissional de forma consistente com registro cuidadoso ao longo do tempo. A documentação de articulações — registros de contatos, encaminhamentos, e cobranças — sustenta responsabilizações: profissionais que documentam atuam com rastreabilidade — e decisões fundamentadas. Com método, método sustenta boas práticas com método com registro cuidadoso ao longo do tempo.
 
-O acompanhamento dessas orientações, com ajustes e reforços, sustenta aprendizados que famílias levam para a vida inteira. Para o profissional, comunidades, Estado e documentação. Esta aula propõe desenvolver essa competência — com prática de articulação e registro — como campo de atuação integral. Essa orientação prática e fundamentada é o que famílias buscam quando decidem procurar ajuda profissional qualificada. Cada
+Com método, critério claro orienta intervenções seguras de forma consistente com registro cuidadoso ao longo do tempo. Para o profissional, comunidades, Estado e documentação. Esta aula propõe desenvolver essa competência — com prática de articulação e registro — como campo de atuação integral. Com método, escuta atenta evita equívocos frequentes com método de forma consistente ao longo do tempo. Cada
 
-passo em responsabilidades da família, da fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com O profssional como articulador, no estudo de responsabilidades da família, da, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+passo em responsabilidades da família, da fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Investir tempo em O profssional como articulador de responsabilidades significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. SÍNTESE DO MÓDULO: DIREITOS COMO FUNDAMENTO DE PRÁTICA
 
@@ -421,19 +421,19 @@ e supervisão atuam com excelência continuada — e que direitos se efetivam. O
 
 consolidar direitos é competência de fundamentação: marcos, direitos, proteções e responsabilidades. Esta aula propõe essa consolidação — com revisão, reflexão e planejamento — como fechamento de módulo fundador de sua formação legal. Essa cultura de qualidade e acompanhamento é o que distingue serviços profissionais de intervenções informais e descuidadas. Quando Síntese do módulo: direitos e trabalhado em responsabilidades da família.
 
-da com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Ao longo da formacao em responsabilidades da família, da, Síntese do módulo: direitos sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+da com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Ao longo da formação em responsabilidades da família, da, Síntese do módulo: direitos será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
-Elabore seu dossiê de fundamentação legal: ECA (estrutura e conceitos), direitos fundamentais, medidas de proteção, e deveres de comunicação — com artigos essenciais e aplicações práticas. Esse dossiê é ferramenta permanente de trabalho — e deve ser atualizado legislativamente. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Em seguida, analise três situações (fornecidas pelo
+Elabore seu dossiê de fundamentação legal: ECA (estrutura e conceitos), direitos fundamentais, medidas de proteção, e deveres de comunicação — com artigos essenciais e aplicações práticas. Esse dossiê é ferramenta permanente de trabalho — e deve ser atualizado legislativamente. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Em seguida, análise três situações (fornecidas pelo
 
 professor) aplicando a teia de responsabilidades: uma criança sem saúde garantida, um adolescente fora da escola, e uma família sem apoio em crise — identificando responsabilidades de família, comunidade e Estado, e condutas de articulação. Discuta com colegas. Pesquise as políticas públicas de proteção infantojuvenil de sua cidade: saúde (CAPS infantil), assistência (CRAS/CREAS), e proteção (Conselho Tutelar) — com contatos, fluxos, e realidades de atendimento.
 
-Esse mapeamento é trabalho de campo — e ferramenta permanente. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Desenhe um plano de articulação de responsabilidades para uma família (caso fornecido pelo professor) — mobilizando família, comunidade e Estado — com objetivos, ações e acompanhamento. Esse plano é proposta profissional — e será
+Esse mapeamento é trabalho de campo — e ferramenta permanente. Com método, critério claro orienta intervenções seguras de forma consistente na prática supervisionada ao longo do tempo. Desenhe um plano de articulação de responsabilidades para uma família (caso fornecido pelo professor) — mobilizando família, comunidade e Estado — com objetivos, ações e acompanhamento. Esse plano é proposta profissional — e será
 
-revisto com colegas e professor. Essa prática deliberada e acompanhada é o que transforma conteúdo de aula em competência profissional verdadeiramente consolidada. Por fim, registre em seu caderno de formação suas reflexões sobre responsabilidades: que compromissos você assume como articulador, que desafios antecipa em exigir responsabilidades, e que práticas pretende desenvolver. Profissionais que refletem sobre responsabilidades atuam com compromisso — e excelência.
+revisto com colegas e professor. Revisar hipóteses diante de novos sinais é sinal de maturidade técnica, não de fragilidade profissional com método. Por fim, registre em seu caderno de formação suas reflexões sobre responsabilidades: que compromissos você assume como articulador, que desafios antecipa em exigir responsabilidades, e que práticas pretende desenvolver. Profissionais que refletem sobre responsabilidades atuam com compromisso — e excelência.
 
 Esse registro é autoconhecimento em serviço da prática profissional. Para consolidar este módulo, releia seus dossiês, mapas e planos produzidos — fundamentos, direitos, convivência, proteção e responsabilidades — e observe como sua atuação legal já mudou. Essa revisão é o que transforma módulos em competências — e você está mais preparado para atuar com excelência jurídica. E esse conjunto de
 
-atencao a Atividade e prática profissional em responsabilidades da família, da que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Atividade e prática profissional em responsabilidades da família, da faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`
+atencao a Atividade e prática profissional em responsabilidades da família, da que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Atividade e prática profissional em responsabilidades da família, da faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`
 ];

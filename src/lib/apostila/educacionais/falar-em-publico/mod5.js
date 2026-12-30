@@ -42,7 +42,7 @@ escadas íngremes para quem está aprendendo a subir. Escolha o público inicial
 
 torna o avanço estável e duradouro, em vez de um salto frágil seguido de uma queda assustadora. E se um degrau sair mal, volte um nível sem drama e consolide ali antes de tentar de novo. Recuar temporariamente não é fracasso: é a estratégia de qualquer treinador sensato diante de uma lesão ou de um limite técnico. Quem progride com paciência chega longe sem interrupções.
 
-quem força degraus grandes demais costuma abandona o treino na primeira experiência realmente assustadora. Dessa forma, Comece em situações de — trabalhado aqui a partir de treinar como treina um — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comece em
+quem força degraus grandes demais costuma abandona o treino na primeira experiência realmente assustadora. Investir tempo em Comece em situações de baixo risco significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Comece em
 
 situações de no contexto de treinar como treina um, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Comece em situações de em treinar como treina um faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -58,7 +58,7 @@ os primeiros trinta segundos, e esses trinta segundos compram a calma necessári
 
 partes isoladas se encaixam em um todo fluente. A alternância entre treino de partes e treino completo é o ciclo clássico de qualquer atleta — e funciona para a voz exatamente como funciona para os músculos. Dessa forma, Treine as partes difíceis — trabalhado aqui a partir de treinar como treina um — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Treine as partes difíceis no contexto de treinar como treina um, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Treine as partes difíceis separadas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 5. GRAVE E COMPARE SUA EVOLUÇÃO
 
@@ -72,7 +72,7 @@ dissolve, em poucas semanas de prática, o estranhamento inicial de ouvir a pró
 
 Reassistir a essa linha a cada trimestre mostra uma transformação que nenhum elogio externo poderia convencer você a acreditar. Atletas medem tempos e distâncias; oradores medem gravações. O número que importa aqui é o seu passado vencido, documentado pela sua própria voz. Dessa forma, Grave e compare sua — trabalhado aqui a partir de treinar como treina um — deixa de ser
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Grave e compare sua no contexto de treinar como treina um, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Grave e compare sua evolução, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: SEU TREINO SEMANAL
 
@@ -86,8 +86,7 @@ primeiro dia é suficiente para sentir o peso do caminho percorrido. Atletas cel
 
 Treino sem revisão vira rotina cega; treino com revisão vira método. Você já sabe treinar como treina um atleta: pratique em partes, progrida por degraus, grave tudo e deixe a consistência fazer o trabalho pesado por você. Dessa forma, Atividade prática: seu treino — trabalhado aqui a partir de treinar como treina um — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: seu treino no contexto de treinar como treina um, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: seu treino semanal, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.`,
   `FEEDBACK QUE AJUDA A MELHORAR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -104,7 +103,7 @@ feedback específico constrói. Peça opinião a pessoas honestas que queiram o 
 
 franca, e você sinaliza que ouvirá sem represália emocional. Depois de receber, agradeça sem se defender, mesmo que por dentro doa um pouco. Debates imediatos sobre o feedback fecham portas: quem discute cada observação ensina aos outros que é melhor não opinar da próxima vez. Acolher, anotar e decidir depois, com calma, o que realmente merece virar ajuste é a
 
-postura de quem trata feedback como combustível, e não como julgamento pessoal sobre a própria capacidade. Dessa forma, Feedback é combustível, se — trabalhado aqui a partir de feedback que ajuda a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+postura de quem trata feedback como combustível, e não como julgamento pessoal sobre a própria capacidade. Investir tempo em Feedback é combustível, se bem pedido significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. PERGUNTE ESPECÍFICO, NÃO GENÉRICO
 
@@ -130,7 +129,7 @@ amigo atento repara no ritmo, um colega de trabalho repara na clareza dos argume
 
 os resultados: conte a elas, nas semanas seguintes, o que você mudou a partir do que disseram. Quem vê o próprio conselho virar melhoria sente que o seu tempo investido valeu a pena, e tende a continuar ajudando com o mesmo empenho. Feedback é uma relação de troca: quem recebe bem continua recebendo, e quem recebe bem cresce mais rápido.
 
-Dessa forma, Escolha pessoas honestas e — trabalhado aqui a partir de feedback que ajuda a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escolha pessoas honestas e no contexto de feedback que ajuda a, o aluno amplia
+Dessa forma, Escolha pessoas honestas e generosas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Escolha pessoas honestas e no contexto de feedback que ajuda a, o aluno amplia
 
 seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. É esse conjunto de atenção a Escolha pessoas honestas e em feedback que ajuda a que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
@@ -160,7 +159,7 @@ por exemplo, melhora ritmo, volume e calma de uma só vez. Escolher bem um ponto
 
 em que o progresso parecer invisível. Quem aprende a receber feedback com maturidade cresce muito mais rápido do que quem treina sozinho, porque cada ciclo de escuta encurta o caminho entre o erro e a correção. Dessa forma, Um ponto de melhora — trabalhado aqui a partir de feedback que ajuda a — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Um ponto de melhora no contexto de feedback que ajuda a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Um ponto de melhora por vez, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 6. ATIVIDADE PRÁTICA: PEÇA E ANOTE
 
@@ -174,8 +173,7 @@ comparar — é o motor mais rápido de evolução que um orador pode construir,
 
 mês e observe os temas que se repetem — eles são o retrato mais fiel do seu próximo degrau de evolução. Quem pede bem, ouve bem e anota tudo transforma cada conversa em aula, e cada aula em progresso mensurável. Dessa forma, Atividade prática: peça e — trabalhado aqui a partir de feedback que ajuda a — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: peça e no contexto de feedback que ajuda a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: peça e anote, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.`,
   `OPORTUNIDADES REAIS DE FALAR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -192,7 +190,7 @@ como as cicatrizes e medalhas de um atleta. Por isso, quem espera estar perfeita
 
 próprio mecanismo pelo qual se aprende a falar, degrau a degrau, em contextos cada vez mais exigentes. E trate cada oportunidade real como aula com data marcada: antes, prepare-se com roteiro e ensaio; durante, observe a plateia e a si mesmo com atenção de aluno; depois, anote o que funcionou e o que pede ajuste. Quem estuda as próprias apresentações reais evolui
 
-em velocidade muito superior à de quem apenas acumula experiências sem revisitar nenhuma delas com olhos de aprendiz. Dessa forma, A melhor sala de — trabalhado aqui a partir de oportunidades reais de falar — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+em velocidade muito superior à de quem apenas acumula experiências sem revisitar nenhuma delas com olhos de aprendiz. Dessa forma, A melhor sala de aula é a vida real deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método ao longo do tempo.
 
 2. OFEREÇA-SE PARA APRESENTAR
 
@@ -234,7 +232,7 @@ permitindo planejar contramedidas sob medida para o seu funcionamento. Quem conh
 
 mostrou fixa o aprendizado duas vezes — uma por ter vivido, outra por ter articulado. Quem troca lições de palco com outros aprendizes constrói uma rede de apoio que sustenta a motivação nos dias em que a coragem rareia e a vontade de se expor diminui. Dessa forma, Cada oportunidade ensina algo — trabalhado aqui a partir de oportunidades reais de falar — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cada oportunidade ensina algo no contexto de oportunidades reais de falar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cada oportunidade ensina algo único, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 5. PROCURE DESAFIOS COM PROPÓSITO
 
@@ -262,8 +260,7 @@ Esse ciclo de agir, revisar e ajustar em degraus é o motor completo da evoluç�
 
 da teoria para a vida real: a melhor sala de aula que existe, aquela onde nenhum exercício substitui a experiência de ser ouvido de verdade por pessoas reais, com tudo o que isso ensina ao corpo e à confiança de quem fala. Dessa forma, Atividade prática: sua primeira — trabalhado aqui a partir de oportunidades reais de falar — deixa de ser
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: sua primeira no contexto de oportunidades reais de falar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: sua primeira oportunidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.`,
   `MEDO, VERGONHA E AUTOCOMPAIXÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -294,7 +291,7 @@ porque eu decidi decorar demais; na próxima, levo o roteiro em palavras-chave e
 
 parágrafo de aprendizado específico, um parágrafo de incentivo para a próxima tentativa. Esse equilíbrio proporcional impede tanto a negligência de quem varre o erro para debaixo do tapete quanto a crueldade de quem transforma um deslize em sentença de incapacidade definitiva sobre a própria pessoa inteira. Dessa forma, Troque a autocrítica cruel — trabalhado aqui a partir de medo, vergonha e autocompaixão — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Troque a autocrítica cruel no contexto de medo, vergonha e autocompaixão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Troque a autocrítica cruel por compaixão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 3. EXTRAIA O APRENDIZADO E SIGA EM FRENTE
 
@@ -308,7 +305,7 @@ Quem estuda os próprios erros com esse método transforma vergonha em currícul
 
 sua moradia definitiva, se for deixada sem oposição. Agendar o próximo passo — uma sessão de treino, uma microfala para amigos — devolve o controle da narrativa ao aprendizado, e não ao fantasma do vexame recente. Dessa forma, Extraia o aprendizado e — trabalhado aqui a partir de medo, vergonha e autocompaixão — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Extraia o aprendizado e no contexto de medo, vergonha e autocompaixão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Extraia o aprendizado e siga em frente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 4. VERGONHA FAZ PARTE DO PROCESSO
 
@@ -320,7 +317,7 @@ O manejo saudável da vergonha não é suprimi-la à força, e sim dar-lhe o tam
 
 em silêncio absoluto cresce até parecer sentença. E use a vergonha como bússola, não como coleira: ela pode apontar um ponto real a melhorar — preparação insuficiente, roteiro confuso, ensaio negligenciado — sem precisar comandar a sua agenda de exposição. Quem aprende a extrair a informação da vergonha e descartar o resto transforma cada episódio constrangedor em financiamento do próprio crescimento.
 
-em vez de dívida emocional que se acumula até a desistência. Dessa forma, Vergonha faz parte do — trabalhado aqui a partir de medo, vergonha e autocompaixão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Vergonha faz parte
+em vez de dívida emocional que se acumula até a desistência. Dessa forma, Vergonha faz parte do processo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Vergonha faz parte
 
 do no contexto de medo, vergonha e autocompaixão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Vergonha faz parte do em medo, vergonha e autocompaixão faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -336,7 +333,7 @@ enxergar a sala com mais justiça e leveza, respondendo às reações reais das 
 
 reprogramam gradualmente a resposta automática da vergonha, do colapso para o aprendizado. Grandes oradores não são os que nunca sentem medo ou vergonha: são os que construíram, com autocompaixão praticada, a capacidade de continuar falando exatamente através deles. Dessa forma, Autocompaixão que mantém de — trabalhado aqui a partir de medo, vergonha e autocompaixão — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Autocompaixão que mantém de no contexto de medo, vergonha e autocompaixão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Autocompaixão que mantém de pé, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: CARTA PARA O PRÓXIMO TROPEÇO
 
@@ -350,8 +347,7 @@ sem dramatização; o que esse episódio ensina de específico para o próximo t
 
 vez por mês, independentemente de tropeços, e atualize a lista de progressos reconhecidos. Quem se trata com essa constância gentil constrói algo raro: uma relação consigo mesmo que sustenta esforços longos sem se romper nos dias difíceis. Medo, vergonha e autocompaixão fazem parte do mesmo caminho — e quem aprende a caminhar com os três, sem ser arrastado por nenhum deles.
 
-descobre que falar em público é menos um palco de julgamento e mais um lugar de crescimento contínuo. Dessa forma, Atividade prática: carta para — trabalhado aqui a partir de medo, vergonha e autocompaixão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
-
+descobre que falar em público é menos um palco de julgamento e mais um lugar de crescimento contínuo. Dessa forma, Atividade prática: carta para o próximo tropeço deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.`,
   `SEU PLANO PESSOAL DE ORATÓRIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -382,7 +378,7 @@ reais transforma o objetivo abstrato em compromissos concretos com data e rosto,
 
 sem perder o fio dos antigos. O importante é que, em qualquer fase, exista uma resposta honesta e atual para a pergunta: para que estou investindo tempo em aprender a falar melhor? Quem tem essa resposta nunca treina no escuro. Dessa forma, Defina para que você — trabalhado aqui a partir de seu plano pessoal de — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Defina para que você no contexto de seu plano pessoal de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Defina para que você quer falar melhor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 3. TRÊS HABILIDADES PRIORITÁRIAS
 
@@ -424,7 +420,7 @@ Quem compara com atenção aprende a reconhecer o próprio progresso também no 
 
 transformação é visível — e a pessoa que antes tremia diante de cinco pessoas passa a ser aquela em quem todos confiam para falar diante de cinquenta, porque a confiança alheia se constrói exatamente sobre progresso documentado. Dessa forma, Compare o antes e — trabalhado aqui a partir de seu plano pessoal de — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Compare o antes e no contexto de seu plano pessoal de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Compare o antes e o depois, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 6. ATIVIDADE PRÁTICA: PLANO DE 90 DIAS
 
@@ -438,5 +434,5 @@ se necessário, e a gravação de comparação ao final dos noventa dias. Planos
 
 mesmo o projeto da sua voz para o próximo trimestre, e assine embaixo, com a data de hoje. Esse pequeno cerimonial privado marca a transição de aluno para praticante autônomo: daqui em diante, você não depende de um curso para evoluir, apenas do seu plano, do seu caderno e da sua disposição de continuar aparecendo para treinar. Falar bem é
 
-uma habilidade que se constrói vivendo — e agora você tem o mapa do seu caminho. Dessa forma, Atividade prática: plano de — trabalhado aqui a partir de seu plano pessoal de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
+uma habilidade que se constrói vivendo — e agora você tem o mapa do seu caminho. Investir tempo em Atividade prática: plano de 90 dias significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.`
 ];

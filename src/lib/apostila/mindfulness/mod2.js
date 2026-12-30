@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`A FISIOLOGIA DO ESTRESSE
+  `A FISIOLOGIA DO ESTRESSE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ Note que a definição funda a aula: a fisiologia do estresse agudo e crônico, 
 
 passou — e os sistemas se desligaram, ou continuam ligados? Por fim, a fisiologia ensina que estresse é sobrevivência com desligamento: hormônios, alerta e energia mobilizados e depois liberados — o sistema saudável é o que desliga. Dessa forma, Sistemas de sobrevivência em — trabalhado aqui a partir de a fisiologia do estresse — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sistemas de sobrevivência em no contexto de a fisiologia do estresse, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sistemas de sobrevivência em ação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. O ESTRESSE AGUDO
 
@@ -64,15 +64,15 @@ fisiologia do estresse, significa construir uma base sólida para as próximas e
 
 5. COMPREENDER O QUE SE REGULA
 
-Compreender a fisiologia do estresse é compreender o que se regula. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a regulação começa pela compreensão do sistema. A compreensão se verifica nos sinais: o episódio agudo reconhecido como mobilização saudável —; o desligamento conferido como o gesto restaurador —; e os sinais de sobrecarga lidos
+Teoria orienta a prática cotidiana realizada com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a regulação começa pela compreensão do sistema. A compreensão se verifica nos sinais: o episódio agudo reconhecido como mobilização saudável —; o desligamento conferido como o gesto restaurador —; e os sinais de sobrecarga lidos
 
 como o alarme do crônico nascendo. Cada sinal corresponde a um tempo da definição funcionando: ativar, responder, desligar. Note que a tese fecha o arco com a definição inaugural: os sistemas de sobrevivência que se desligam quando o perigo passa são exatamente o que a prática regula — a atenção plena como o gesto que restaura o desligamento. A aula seguinte desenha o mapa dessa
 
 regulação: a janela de tolerância. Para o aluno, a verificação final é a da compreensão: consigo declarar o episódio, o desligamento e os sinais deste caso — antes de desenhar a regulação? Por fim, compreender o sistema fecha a aula ligando fisiologia a regulação: entender o que se regula é o primeiro gesto de regular — a fisiologia é o mapa do território do estresse.
 
-Dessa forma, Compreender o que se — trabalhado aqui a partir de a fisiologia do estresse — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Compreender o que se no contexto de a fisiologia do estresse, o aluno amplia seu repertório
+Dessa forma, Compreender o que se regula deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Compreender o que se no contexto de a fisiologia do estresse, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Compreender o que se, no estudo de a fisiologia do estresse, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Compreender o que se regula sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir
 
 tempo em Compreender o que se, como se faz em a fisiologia do estresse, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Compreender o que se em a fisiologia do estresse faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -89,7 +89,7 @@ Ao aprofundar Atividade e leitura no contexto de a fisiologia do estresse, o alu
 de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de a fisiologia do estresse, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em a fisiologia do estresse.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em a fisiologia do estresse que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`JANELA DE TOLERÂNCIA
+  `JANELA DE TOLERÂNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ governa no lugar da pessoa. Note que a definição funda a aula: o conceito, os 
 
 a da faixa: estou dentro da janela — com os sinais correspondentes conferidos? Por fim, a janela ensina que funcionar bem tem faixa: a ativação na dose certa, ampliável com prática — o mapa da autorregulação cotidiana mora na faixa. Dessa forma, A faixa onde se — trabalhado aqui a partir de janela de tolerância — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A faixa onde se no contexto de janela de tolerância, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A faixa onde se funciona bem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. SINAIS DE SAÍDA DA JANELA
 
@@ -115,11 +115,11 @@ a dissociação leve — os sinais do sistema se retirando do campo. E a leitura
 
 A janela é o desenho que unifica os dois territórios do estresse. Para o aluno, o desenho declara os sinais do caso: as duas fronteiras nomeadas com os sinais correspondentes e o monitoramento instalado. Por fim, os sinais ensinam que sair da janela se anuncia: por cima no transbordo, por baixo no desligamento — ler a fronteira é o primeiro retorno. Dessa forma.
 
-Sinais de saída da — trabalhado aqui a partir de janela de tolerância — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sinais de saída da no contexto de janela de tolerância, o aluno amplia seu repertório de leitura da realidade clínica e
+Esse cuidado com Sinais de saída da janela sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Sinais de saída da no contexto de janela de tolerância, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sinais de saída da, no estudo de janela de tolerância, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sinais de saída da, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Sinais de saída da janela significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Sinais de saída da, como se faz em
 
-janela de tolerância, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Sinais de saída da dentro de janela de tolerância também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+janela de tolerância, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Sinais de saída da janela também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 3. FORMAS DE RETORNO: RESPIRAÇÃO, ANCORAGEM, MOVIMENTO
 
@@ -131,9 +131,9 @@ o movimento completa o episódio. Note que os três caminhos são a prática ini
 
 com as instruções literais correspondentes. Por fim, os retornos ensinam que voltar à faixa tem três caminhos: respirar, ancorar e mover — o mapa da janela inclui as estradas de volta. Dessa forma, Formas de retorno: respiração, — trabalhado aqui a partir de janela de tolerância — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Formas de retorno: respiração, no contexto de janela de tolerância, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Formas de retorno: respiração,, como se faz em janela de tolerância.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Formas de retorno: respiração, ancoragem, movimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Formas de retorno: respiração, ancoragem, movimento com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formas de retorno: respiração, dentro de janela de tolerância também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formas de retorno: respiração, ancoragem, movimento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. AMPLIAR A JANELA COM PRÁTICA
 
@@ -141,27 +141,27 @@ Se amplia com prática completa a definição inaugural, e este tópico desenha 
 
 com os retornos exercitados —; e a recuperação mais rápida — a saída breve e o retorno curto, a estrada de volta encurtada pelo treino. Cada mecanismo é uma forma da prática alargando o território da tolerância. Note que a ampliação é a versão atencional da dessensibilização: o sistema aprende que os disparos não são o perigo — exatamente o desligamento restaurado da fisiologia.
 
-agora como habilidade treinada. A janela maior é a liberdade maior: mais vida cabe na faixa. Para o aluno, o desenho declara a ampliação do caso: os mecanismos nomeados, os exercícios correspondentes e os marcos de verificação previstos. Por fim, a ampliação ensina que tolerância se treina: exercitar dentro, graduar nos limites — a faixa que cresce é a prática que dura. Dessa forma.
+agora como habilidade treinada. A janela maior é a liberdade maior: mais vida cabe na faixa. Para o aluno, o desenho declara a ampliação do caso: os mecanismos nomeados, os exercícios correspondentes e os marcos de verificação previstos. Decisões fundamentadas protegem a pessoa atendida e o profissional. Critério claro orienta intervenções seguras com método com critério ao longo do tempo.
 
-Ampliar a janela com — trabalhado aqui a partir de janela de tolerância — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ampliar a janela com no contexto de janela de tolerância, o aluno amplia seu repertório de leitura da realidade clínica e
+Esse cuidado com Ampliar a janela com prática sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Ampliar a janela com no contexto de janela de tolerância, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Ampliar a janela com, como se faz em janela de tolerância, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Ampliar a janela com dentro de janela de
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Ampliar a janela com prática significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse aprofundamento em Ampliar a janela com dentro de janela de
 
-tolerância também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Ampliar a janela com, no estudo de janela de tolerância, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+tolerância também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Ampliar a janela com prática significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. O MAPA DA AUTORREGULAÇÃO COTIDIANA
 
-Conhecer a própria janela é o mapa da autorregulação cotidiana. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é o conjunto do conceito, dos sinais e dos retornos. O mapa se verifica nos sinais: a faixa nomeada com as fronteiras pessoais —; os sinais de saída reconhecidos nos dois lados —.
+Cuidado ético sustenta a confiança profissional construída de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é o conjunto do conceito, dos sinais e dos retornos. O mapa se verifica nos sinais: a faixa nomeada com as fronteiras pessoais —; os sinais de saída reconhecidos nos dois lados —.
 
 e os retornos exercitados nos três caminhos. Cada sinal corresponde a um gesto funcionando: conhecer, ler e voltar. Note que a tese fecha o arco com a definição: a faixa de ativação ampliável pela prática é exatamente o que o mapa torna governável no cotidiano — conhecer a própria janela é dispor da autorregulação como leitura e como retorno. Para o aluno.
 
 a verificação final é a do mapa: consigo declarar a minha janela, os seus sinais e os meus retornos — antes da próxima saída? Por fim, a janela conhecida fecha a aula ligando mapa a governo: conhecer a faixa é autorregular-se — o mapa pessoal é a bússola da ativação. Dessa forma, O mapa da autorregulação — trabalhado aqui a partir
 
-de janela de tolerância — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O mapa da autorregulação no contexto de janela de tolerância, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
+de janela de tolerância — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O mapa da autorregulação cotidiana, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método de forma consistente.
 
-riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O mapa da autorregulação, no estudo de janela de tolerância, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O mapa da autorregulação, como se faz em janela de tolerância.
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O mapa da autorregulação cotidiana significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em O mapa da autorregulação cotidiana com método ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O mapa da autorregulação dentro de janela de tolerância também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O mapa da autorregulação cotidiana também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,13 +176,13 @@ Ao aprofundar Atividade e leitura no contexto de janela de tolerância, o aluno 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de janela de tolerância também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de janela de tolerância.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em janela de tolerância que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PROCESSOS DE REGULAÇÃO EMOCIONAL
+  `PROCESSOS DE REGULAÇÃO EMOCIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. IDENTIFICAR, COMPREENDER, MODULAR, RESPONDER
 
-Regulação emocional envolve identificar, compreender, modular e responder emoções com flexibilidade. A aula apresenta modelos de regulação, estratégias baseadas em mindfulness e evidências de efeitos. Regulação treinada melhora decisões, relacionamentos e saúde — efeitos que se verificam no dia a dia. Regulação emocional envolve identificar, compreender, modular e responder emoções com flexibilidade. Essa é a definição inaugural do texto-base, e os seus quatro verbos formam
+Regulação emocional envolve identificar, compreender, modular e responder emoções com flexibilidade. A aula apresenta modelos de regulação, estratégias baseadas em mindfulness e evidências de efeitos. Regulação treinada melhora decisões, relacionamentos e saúde — efeitos que se verificam no dia a dia. A supervisão protege a prática realizada com método de forma consistente. Essa é a definição inaugural do texto-base, e os seus quatro verbos formam
 
 o ciclo completo da regulação. O identificar é o primeiro verbo: a emoção notada e nomeada no seu surgimento — o sinal corporal e mental lido sem a confusão com o fato. O compreender é o segundo verbo: a emoção lida na sua função e na sua história — o que ela sinaliza, de onde vem, o que pede. O modular é o terceiro verbo:
 
@@ -238,17 +238,17 @@ prática mais consistente, porque organiza a observação, orienta a escuta e fa
 
 5. EFEITOS VERIFICADOS NO DIA A DIA
 
-Regulação treinada melhora decisões, relacionamentos e saúde — efeitos que se verificam no dia a dia. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a verificação cotidiana é a prova do ciclo treinado. A melhora se verifica nos sinais: as decisões tomadas de dentro da janela, com a emoção como informação —.
+Constância no método permite comparar evolução, reconhecer impasses e ajustar a condução com fundamento com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a verificação cotidiana é a prova do ciclo treinado. A melhora se verifica nos sinais: as decisões tomadas de dentro da janela, com a emoção como informação —.
 
 os relacionamentos sustentados pela resposta escolhida em vez da reação —; e a saúde protegida pelo desligamento restaurado entre os episódios. Cada sinal corresponde a um verbo do ciclo funcionando: identificar, compreender, modular e responder sedimentados no dia. Note que a tese fecha o arco com a definição inaugural: os quatro verbos flexíveis, treinados com as estratégias atencionais, produzem exatamente as melhoras que
 
 o fecho promete — o ciclo é a causa, o dia a dia é a evidência. A aula seguinte desenha o território onde o ciclo falha e adoece: o estresse crônico e a saúde. Para o aluno, a verificação final é a do dia a dia: os quatro verbos deste caso estão treinados — com as melhoras verificáveis nas decisões, nos relacionamentos e na saúde?
 
-Por fim, a regulação treinada fecha a aula ligando ciclo a vida: efeitos verificados são a prova — o ciclo completo é a regulação tornada cotidiano. Dessa forma, Efeitos verificados no dia — trabalhado aqui a partir de processos de regulação emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a regulação treinada fecha a aula ligando ciclo a vida: efeitos verificados são a prova — o ciclo completo é a regulação tornada cotidiano. Esse cuidado com Efeitos verificados no dia a dia sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Efeitos verificados no dia no contexto de processos de regulação emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Efeitos verificados no dia dentro de processos de regulação emocional também
+o planejamento e a condução do trabalho profissional. Ao aprofundar Efeitos verificados no dia a dia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Efeitos verificados no dia dentro de processos de regulação emocional também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Efeitos verificados no dia, no estudo de processos de regulação emocional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Efeitos verificados no dia a dia significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ Ao aprofundar Atividade e leitura no contexto de processos de regulação emocio
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em processos de regulação emocional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de processos de
 
 regulação emocional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em processos de regulação emocional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ESTRESSE E SAÚDE
+  `ESTRESSE E SAÚDE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O CORPO QUE PAGA A PERMANÊNCIA
 
-Estresse crônico afeta saúde: sono, imunidade, cardiovascular, humor. A aula estuda a relação estresse-saúde, mecanismos de dano e proteção e o papel de práticas de atenção plena na prevenção. Cuidar do estresse é cuidar da saúde — e saúde cuidada vive mais e melhor. Estresse crônico afeta saúde: sono, imunidade, cardiovascular, humor. O sono é o primeiro território: o descanso fragmentado pela
+Estresse crônico afeta saúde: sono, imunidade, cardiovascular, humor. A aula estuda a relação estresse-saúde, mecanismos de dano e proteção e o papel de práticas de atenção plena na prevenção. Cuidar do estresse é cuidar da saúde — e saúde cuidada vive mais e melhor. Cuidado contínuo traz clareza ao longo do tempo. O sono é o primeiro território: o descanso fragmentado pela
 
 vigilância que não desliga — a noite como o turno extra do sistema de alerta. A imunidade é o segundo território: as defesas rebaixadas pela mobilização contínua — o corpo gastando em vigilância o recurso da proteção. O cardiovascular é o terceiro território: o coração e os vasos sob a tensão permanente — a bomba trabalhando no regime do episódio sem o episódio.
 
@@ -277,7 +277,7 @@ E o humor é o quarto território: a mente pagando na irritabilidade, na apatia 
 
 gestos desdobrados — a aula inteira é o desenho do custo e da sua prevenção. Para o aluno, a pergunta inaugural diante do quadro de saúde é a da permanência: há um sistema que não desliga — e quais territórios já pagam o preço? Por fim, o estresse crônico ensina que a permanência adoece: sono, imunidade, cardiovascular e humor cobram — o
 
-corpo é a contabilidade do alarme ligado. Dessa forma, O corpo que paga — trabalhado aqui a partir de estresse e saúde — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O corpo que paga no contexto de estresse e saúde.
+corpo é a contabilidade do alarme ligado. Dessa forma, O corpo que paga a permanência deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em O corpo que paga a permanência de forma consistente.
 
 o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Tratar O corpo que paga em estresse e saúde com esse nível de cuidado fortalece a identidade profissional em construção e demonstra respeito pelas pessoas atendidas, que esperam um trabalho sério, presente e bem orientado.
 
@@ -303,11 +303,11 @@ A proteção tem a sua mecânica oposta: o desligamento restaurado pelo sono pro
 
 a aula inaugural descreveu como sistema, esta a lê como dano e como prevenção — a mesma mecânica, dois arquivos. A prática de atenção plena entra exatamente na via da proteção, como o tópico seguinte desenhará. Para o aluno, o desenho declara as vias do caso: os mecanismos de dano nomeados com os territórios correspondentes e os de proteção desenhados.
 
-Por fim, os mecanismos ensinam que dano e proteção são duas vias do mesmo sistema: corroer pela permanência, proteger pelo desligamento — a via escolhida é o desenho da intervenção. Dessa forma, Mecanismos de dano e — trabalhado aqui a partir de estresse e saúde — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os mecanismos ensinam que dano e proteção são duas vias do mesmo sistema: corroer pela permanência, proteger pelo desligamento — a via escolhida é o desenho da intervenção. Esse cuidado com Mecanismos de dano e proteção sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Mecanismos de dano e no contexto de estresse e saúde, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Mecanismos de dano e, no estudo de estresse e saúde.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Mecanismos de dano e proteção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Mecanismos de dano e proteção com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Mecanismos de dano e, como se faz em estresse e saúde, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Mecanismos de dano e proteção significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. ATENÇÃO PLENA NA PREVENÇÃO
 
@@ -325,17 +325,17 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. SAÚDE CUIDADA VIVE MAIS E MELHOR
 
-Cuidar do estresse é cuidar da saúde — e saúde cuidada vive mais e melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cuidado do estresse é o cuidado da saúde inteira. O cuidado se verifica nos sinais: os quatro territórios protegidos pelo desligamento restaurado —; o sono protegido.
+A supervisão protege a prática realizada com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cuidado do estresse é o cuidado da saúde inteira. O cuidado se verifica nos sinais: os quatro territórios protegidos pelo desligamento restaurado —; o sono protegido.
 
 a imunidade sustentada, o coração poupado, o humor estável —; e a vida vivida na faixa, com a presença nos dias. Cada sinal corresponde a um território da enumeração funcionando sob a proteção: o sono, a imunidade, o cardiovascular, o humor. Note que a tese fecha o arco com a enumeração inaugural: os quatro territórios que o estresse crônico afeta
 
 são exatamente os que o cuidado protege — o inventário do custo é o inventário do cuidado, lido do outro lado. A aula final do módulo desenha os gestos cotidianos dessa proteção: as micropráticas. Para o aluno, a verificação final é a do cuidado: o estresse deste caso está cuidado nos quatro territórios — com a prevenção desenhada por elo?
 
-Por fim, a saúde cuidada fecha a aula ligando estresse a vida: cuidar do alarme é cuidar do corpo — a saúde protegida vive mais e melhor pela faixa. Dessa forma, Saúde cuidada vive mais — trabalhado aqui a partir de estresse e saúde — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a saúde cuidada fecha a aula ligando estresse a vida: cuidar do alarme é cuidar do corpo — a saúde protegida vive mais e melhor pela faixa. Dessa forma, Saúde cuidada vive mais e melhor deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Saúde cuidada vive mais no contexto de estresse e saúde, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Saúde cuidada vive mais, no estudo de estresse e saúde.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Saúde cuidada vive mais e melhor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Saúde cuidada vive mais e melhor ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Saúde cuidada vive mais, como se faz em estresse e saúde, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Saúde cuidada vive mais e melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de estresse e saúde, o aluno ampl
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de estresse e saúde, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estresse e saúde.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em estresse e saúde que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PRÁTICAS DE REGULAÇÃO NO COTIDIANO
+  `PRÁTICAS DE REGULAÇÃO NO COTIDIANO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A REGULAÇÃO INSTALADA NO DIA A DIA
 
-Regulação se instala no cotidiano: respirações curtas, pausas conscientes, check-ins emocionais, transições atentas. A aula apresenta micropráticas para o dia a dia, integração com rotinas e efeitos cumulativos. Práticas pequenas e constantes regulam mais que grandes esforços ocasionais. Micropráticas consistentes constroem regulação duradoura. Regulação se instala no cotidiano: respirações curtas, pausas conscientes, check-ins emocionais, transições atentas. Essa é a enumeração inaugural do texto-base.
+Regulação se instala no cotidiano: respirações curtas, pausas conscientes, check-ins emocionais, transições atentas. A aula apresenta micropráticas para o dia a dia, integração com rotinas e efeitos cumulativos. Práticas pequenas e constantes regulam mais que grandes esforços ocasionais. Micropráticas consistentes constroem regulação duradoura. A supervisão regular protege a qualidade do trabalho realizado ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e as suas quatro micropráticas formam o inventário da regulação diária. As respirações curtas são a primeira microprática: os ciclos de ar prolongados nos momentos de ativação — a expiração como o sinal de desligamento desenhado em segundos. As pausas conscientes são a segunda microprática: os instantes de parada instalados entre as tarefas — o corpo notado, a mente reancorada antes do próximo gesto.
 
@@ -366,7 +366,7 @@ As quatro juntas são a regulação instalada. Note que a enumeração funda a a
 
 micropráticas: onde as quatro cabem na rotina real — com os momentos correspondentes nomeados? Por fim, as micropráticas ensinam que regular é instalar gestos pequenos: respirar, pausar, checar e transitar — o cotidiano é o campo da regulação. Dessa forma, A regulação instalada no — trabalhado aqui a partir de práticas de regulação no — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A regulação instalada no no contexto de práticas de regulação no, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A regulação instalada no dia a dia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. MICROPRÁTICAS PARA O DIA A DIA
 
@@ -376,11 +376,11 @@ o check-in emocional ritualizado — a leitura breve do estado interno nos marco
 
 a sua disciplina de desenho: o gesto menor que a rotina sustenta é o gesto certo — a microprática perfeita abandonada na segunda semana é o monumento à boa intenção. A dose mínima sustentável é a régua do desenho, exatamente como os ritmos inaugurais ensinaram. Para o aluno, o desenho declara as micropráticas do caso: os quatro gestos nomeados com os momentos e as instruções
 
-literais correspondentes. Por fim, as micropráticas ensinam que regular pequeno é regular sempre: respirar, pausar, checar e transitar em gestos breves — a miniatura diária carrega a prática inteira. Dessa forma, Micropráticas para o dia — trabalhado aqui a partir de práticas de regulação no — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+literais correspondentes. Por fim, as micropráticas ensinam que regular pequeno é regular sempre: respirar, pausar, checar e transitar em gestos breves — a miniatura diária carrega a prática inteira. Esse cuidado com Micropráticas para o dia a dia sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Micropráticas para o dia no contexto de práticas de regulação no, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Micropráticas para o dia, como se faz em práticas de regulação no.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Micropráticas para o dia a dia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Micropráticas para o dia a dia com método ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Micropráticas para o dia dentro de práticas de regulação no também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Micropráticas para o dia a dia também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 3. INTEGRAÇÃO COM ROTINAS
 
@@ -412,7 +412,7 @@ práticas de regulação no, significa construir uma base sólida para as próxi
 
 5. MICROPRÁTICAS CONSTROEM REGULAÇÃO DURADOURA
 
-Práticas pequenas e constantes regulam mais que grandes esforços ocasionais. Micropráticas consistentes constroem regulação duradoura. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de estresse e regulação inteiro. A duração se verifica nos sinais: as quatro micropráticas instaladas nos marcos da rotina —; a janela alargada pelos
+Cuidado contínuo traz clareza com método ao longo do tempo. Registro cuidadoso sustenta decisões clínicas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de estresse e regulação inteiro. A duração se verifica nos sinais: as quatro micropráticas instaladas nos marcos da rotina —; a janela alargada pelos
 
 retornos repetidos —; e o piloto automático rareando nos dias regulados. Cada sinal corresponde a um gesto funcionando: respirar, pausar, checar, transitar — a soma dos quatro é a regulação duradoura. Note que a tese fecha o arco com a enumeração inaugural: as micropráticas instaladas no cotidiano são exatamente a regulação que o módulo desenhou na fisiologia, na janela e
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de práticas de regulação no, o 
 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em práticas de regulação no, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de práticas de
 
-regulação no também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em práticas de regulação no que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+regulação no também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em práticas de regulação no que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

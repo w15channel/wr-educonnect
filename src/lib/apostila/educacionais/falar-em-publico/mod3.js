@@ -28,9 +28,9 @@ Comunidades pedem proximidade: saber quem você é, por que se importa com o tem
 
 E há plateias mistas, onde convivem níveis e interesses diferentes na mesma sala. Para elas, vale a técnica da camada dupla: apresente a ideia em linguagem acessível para todos e, em seguida, aprofunde um nível para quem já sabe mais, sinalizando claramente quando o aprofundamento começa. Assim ninguém se sente perdido nem entediado, e a fala atende à sala inteira sem perder profundidade.
 
-Dessa forma, A mesma mensagem, plateias — trabalhado aqui a partir de conhecer quem ouve — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A mesma mensagem, plateias no contexto de conhecer quem ouve, o aluno amplia seu repertório
+Investir tempo em A mesma mensagem, plateias diferentes significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar A mesma mensagem, plateias no contexto de conhecer quem ouve, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A mesma mensagem, plateias, no estudo de conhecer quem ouve, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em A mesma mensagem, plateias diferentes significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 3. ANTECIPE DÚVIDAS DE QUEM ESCUTA
 
@@ -42,9 +42,9 @@ no seu slide favorito. Há dúvidas que não são sobre o conteúdo, mas sobre a
 
 mais generosidade e paciência. E quando, mesmo antecipando, surgir uma dúvida que você não previu, trate-a como informação valiosa, não como ataque. Agradeça pela pergunta, responda o que souber e comprometa-se a buscar o restante, cumprindo o compromisso depois. Quem recebe perguntas difíceis com serenidade ganha a plateia inteira, porque demonstra exatamente a confiança que estava tentando transmitir desde a primeira frase.
 
-Dessa forma, Antecipe dúvidas de quem — trabalhado aqui a partir de conhecer quem ouve — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Antecipe dúvidas de quem no contexto de conhecer quem ouve, o aluno amplia seu repertório
+Investir tempo em Antecipe dúvidas de quem escuta significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Antecipe dúvidas de quem no contexto de conhecer quem ouve, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Antecipe dúvidas de quem, como se faz em conhecer quem ouve, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Antecipe dúvidas de quem escuta significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. PALAVRAS E EXEMPLOS SOB MEDIDA
 
@@ -56,9 +56,9 @@ Se não, troque-o por um que aconteça. O tom também se ajusta à plateia: form
 
 como um dos seus, não como um visitante de outro planeta. Por fim, evite explicações que não fazem sentido para aquelas pessoas, mesmo que sejam corretas. Detalhes técnicos irrelevantes para a decisão da plateia, biografias desnecessárias e rodeios internos da sua área ocupam o tempo que deveria servir ao entendimento de quem ouve. Conhecer o público é, em última análise, saber o que omitir com
 
-a mesma naturalidade com que se escolhe o que dizer. Dessa forma, Palavras e exemplos sob — trabalhado aqui a partir de conhecer quem ouve — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Palavras e exemplos sob no contexto de conhecer quem ouve.
+a mesma naturalidade com que se escolhe o que dizer. Investir tempo em Palavras e exemplos sob medida significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Palavras e exemplos sob medida ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Palavras e exemplos sob, no estudo de conhecer quem ouve, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Palavras e exemplos sob medida significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. SERVIR QUEM ESTÁ DO OUTRO LADO
 
@@ -70,9 +70,9 @@ Ouvir a plateia durante a fala faz parte do serviço. Olhares vagos pedem um exe
 
 E lembre-se de que o retorno do serviço aparece depois que você sai da sala: alguém aplica a sua ideia, repete o seu exemplo para outra pessoa, muda uma decisão por causa da sua fala. Esse efeito só acontece quando a comunicação foi desenhada para a vida de quem ouve. Servir quem escuta é a estratégia mais prática de todas: é como
 
-a sua mensagem ganha pernas e continua andando sem você. Dessa forma, Servir quem está do — trabalhado aqui a partir de conhecer quem ouve — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Servir quem está do no contexto de conhecer quem ouve.
+a sua mensagem ganha pernas e continua andando sem você. Dessa forma, Servir quem está do outro lado deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Servir quem está do outro lado de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Servir quem está do, no estudo de conhecer quem ouve, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Servir quem está do outro lado sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: O PERFIL DA SUA PLATEIA
 
@@ -84,10 +84,9 @@ Se você não souber responder alguma linha do perfil, descubra antes de falar: 
 
 não luxo opcional. Para fechar, escolha a sua próxima oportunidade de fala — uma reunião, uma aula, uma conversa importante — e aplique o perfil completo. Você perceberá que as decisões de preparação ficam mais rápidas e mais acertadas quando há um rosto claro do outro lado. Falar bem começa sempre na mesma pergunta: para quem estou falando? Quem responde
 
-bem a essa pergunta já está a meio caminho de ser ouvido. Dessa forma, Atividade prática: o perfil — trabalhado aqui a partir de conhecer quem ouve — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: o
+bem a essa pergunta já está a meio caminho de ser ouvido. Esse cuidado com Atividade prática: o perfil da sua plateia sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade prática: o
 
 perfil no contexto de conhecer quem ouve, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Atividade prática: o perfil em conhecer quem ouve faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-
   `LINGUAGEM QUE APROXIMA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -116,9 +115,9 @@ tipo mais apreciam em um orador. Evite falar para a sala como quem dita uma pale
 
 E experimente dirigir trechos inteiros a uma pessoa imaginária da plateia, como se conversasse com ela um a um. Esse gesto muda o seu olhar, a sua voz e o seu ritmo de forma imediata, porque o corpo inteiro se organiza para dialogar. A plateia percebe a diferença entre quem fala para todos em abstrato e quem fala para alguém concreto: a
 
-segunda entrega sempre soa mais viva e mais próxima. Dessa forma, O poder do você — trabalhado aqui a partir de linguagem que aproxima — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O poder do você no contexto de linguagem que aproxima.
+segunda entrega sempre soa mais viva e mais próxima. Dessa forma, O poder do você e do tom de conversa deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método de forma consistente. Investir tempo em O poder do você e do tom de conversa.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O poder do você dentro de linguagem que aproxima também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O poder do você e do tom de conversa também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 3. FORA COM JARGÕES E DISTÂNCIAS
 
@@ -130,9 +129,9 @@ Um bom teste para os seus textos falados é lê-los em voz alta e perguntar: eu 
 
 conhecem e se estimam. E preste atenção nas muletas de distância mais sutis: expressões como no que concerne a, cabe ressaltar que e faz-se necessário em uma fala oral quase sempre denunciam alguém escrevendo em vez de conversando. Troque-as por construções faladas: sobre isso, vale notar, é preciso. A linguagem que aproxima não é a linguagem menor: é a linguagem em que
 
-a sua voz verdadeira consegue morar sem disfarce. Dessa forma, Fora com jargões e — trabalhado aqui a partir de linguagem que aproxima — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Fora com jargões e no contexto de linguagem que aproxima.
+a sua voz verdadeira consegue morar sem disfarce. Investir tempo em Fora com jargões e distâncias significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Fora com jargões e distâncias ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Fora com jargões e, no estudo de linguagem que aproxima, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Fora com jargões e distâncias significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 4. GESTOS QUE APROXIMAM TANTO QUANTO PALAVRAS
 
@@ -144,9 +143,9 @@ quem aprende a alinhar gesto e palavra ganha uma plateia inteira como aliada. O 
 
 exatamente naquele momento em que o seu olhar pousa sobre ela. E lembre-se de que aproximar não é invadir. Gestos expansivos demais, invasões do espaço alheio ou intimidade forçada com a plateia criam o efeito contrário ao desejado. A linguagem que aproxima respeita a distância saudável de cada pessoa, apenas removendo as barreiras desnecessárias. Proximidade verdadeira se constrói com presença e respeito.
 
-nunca com insistência ou encenação de intimidade. Dessa forma, Gestos que aproximam tanto — trabalhado aqui a partir de linguagem que aproxima — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Gestos que aproximam tanto no contexto de linguagem que aproxima.
+nunca com insistência ou encenação de intimidade. Dessa forma, Gestos que aproximam tanto quanto palavras deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Gestos que aproximam tanto quanto palavras de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Gestos que aproximam tanto, no estudo de linguagem que aproxima, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Gestos que aproximam tanto quanto palavras sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 5. ABERTURA QUE CRIA RAÍZES
 
@@ -174,8 +173,7 @@ Ensaie a nova abertura em voz alta algumas vezes, até que o tom de conversa se 
 
 Regras assim, repetidas a cada preparação, transformam o que hoje parece técnica em hábito natural. E hábitos naturais de aproximação são exatamente o que faz uma plateia continuar ouvindo quando o tema fica difícil ou o tempo, longo. Dessa forma, Atividade prática: reescreva com — trabalhado aqui a partir de linguagem que aproxima — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: reescreva com no contexto de linguagem que aproxima, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: reescreva com calor humano, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.`,
   `PERGUNTAS E INTERAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -192,7 +190,7 @@ estações de respiro que recarregam a atenção geral e devolvem vida à sala i
 
 maneira mais segura de manter a atenção viva do início ao fim da fala. E a interação carrega um segundo presente: informação. Cada resposta da plateia revela o que as pessoas já sabem, o que ainda não entenderam e o que realmente importa para elas naquele momento. Quem escuta essas respostas com atenção pode ajustar o restante da fala em tempo real.
 
-usando exatamente o material que a sala acabou de lhe entregar de bandeja. Interagir é, ao mesmo tempo, inspirar e diagnosticar. Dessa forma, Falar em público não — trabalhado aqui a partir de perguntas e interação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+usando exatamente o material que a sala acabou de lhe entregar de bandeja. Interagir é, ao mesmo tempo, inspirar e diagnosticar. Dessa forma, Falar em público não é monólogo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 2. PERGUNTAS SIMPLES PARA COMEÇAR
 
@@ -218,9 +216,9 @@ resista ao impulso de corrigir na hora. Agradeça, reconheça o ponto e, se nece
 
 em um papel — das respostas mais ricas, porque elas são matéria-prima para o restante da fala. Um exemplo dado por alguém da plateia vale mais, em credibilidade, do que três exemplos preparados por você, porque a sala inteira testemunha que a ideia funciona na vida real das pessoas presentes. Quem usa o material da plateia transforma ouvintes em coautores da apresentação.
 
-Dessa forma, Escute as respostas de — trabalhado aqui a partir de perguntas e interação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escute as respostas de no contexto de perguntas e interação, o aluno amplia seu repertório
+Investir tempo em Escute as respostas de verdade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Escute as respostas de no contexto de perguntas e interação, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Escute as respostas de, no estudo de perguntas e interação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Escute as respostas de verdade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 4. QUANDO NÃO SOUBER A RESPOSTA
 
@@ -232,9 +230,9 @@ o vínculo com a plateia depois da apresentação. Cumprir o compromisso assumid
 
 demonstrada vale mais do que perfeição encenada. E lembre-se de que não saber tudo é a condição normal de qualquer especialista honesto. Você conhece o seu tema em profundidade, mas o mundo sempre terá perguntas laterais, casos extremos e situações novas. Admitir fronteiras do próprio conhecimento não diminui a sua autoridade sobre o que você domina; pelo contrário, delimita com precisão onde a sua autoridade
 
-realmente está, o que torna cada afirmação sua mais confiável. Dessa forma, Quando não souber a — trabalhado aqui a partir de perguntas e interação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Quando não souber a no contexto de perguntas e interação.
+realmente está, o que torna cada afirmação sua mais confiável. Investir tempo em Quando não souber a resposta significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Quando não souber a resposta ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Quando não souber a, como se faz em perguntas e interação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Quando não souber a resposta significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. INTERAÇÃO QUE TORNA A FALA MEMORÁVEL
 
@@ -246,9 +244,9 @@ A interação também humaniza o orador aos olhos da plateia. Quem pergunta, esc
 
 E para fechar o círculo, retome as participações no fechamento da sua fala, mencionando exemplos e respostas que a sala lhe deu. Quem é lembrado no final por ter contribuído no meio entende que a sua voz importou de verdade, e essa sensação é o que transforma ouvintes em divulgadores da sua mensagem. Interação bem amarrada no começo e reconhecida no
 
-fim cria um arco completo de pertencimento. Dessa forma, Interação que torna a — trabalhado aqui a partir de perguntas e interação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Interação que torna a no contexto de perguntas e interação.
+fim cria um arco completo de pertencimento. Dessa forma, Interação que torna a fala memorável deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Interação que torna a fala memorável de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Interação que torna a dentro de perguntas e interação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Interação que torna a fala memorável também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 6. ATIVIDADE PRÁTICA: TRÊS PERGUNTAS PREPARADAS
 
@@ -260,10 +258,9 @@ Durante a sua próxima fala, execute as três perguntas nos momentos planejados 
 
 em qualquer tema. Para fechar, comprometa-se com uma regra simples para todas as suas falas futuras: nunca mais finalize uma apresentação sem ao menos um momento de participação real da plateia. Mesmo em contextos formais, uma pergunta de mão levantada ou um minuto de reflexão anotada já muda a natureza do encontro. Falar em público não é monólogo: é conversa com uma plateia que.
 
-quando convidada, sempre tem algo a dizer. Dessa forma, Atividade prática: três perguntas — trabalhado aqui a partir de perguntas e interação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: três perguntas no contexto de perguntas e interação.
+quando convidada, sempre tem algo a dizer. Investir tempo em Atividade prática: três perguntas preparadas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Atividade prática: três perguntas preparadas ao longo do tempo.
 
 o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. É esse conjunto de atenção a Atividade prática: três perguntas em perguntas e interação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-
   `LIDAR COM SILÊNCIOS, ERROS E IMPREVISTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -280,7 +277,7 @@ O que para você é um abismo, para eles é apenas uma respiração entre ideias
 
 porque recebe a informação em porções digeríveis, em vez de uma enxurrada contínua que cansa qualquer atenção. Se o silêncio lhe causar aflição, pratique-o em casa propositalmente. Leia um parágrafo em voz alta inserindo pausas deliberadas de dois ou três segundos nos lugares de transição, e acostume o corpo à sensação de parar sem desespero. O silêncio ensaiado vira ferramenta.
 
-o silêncio temido vira armadilha. Quem domina as próprias pausas domina metade do ritmo de qualquer apresentação. Dessa forma, Silêncios parecem maiores por — trabalhado aqui a partir de lidar com silêncios, erros — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+o silêncio temido vira armadilha. Quem domina as próprias pausas domina metade do ritmo de qualquer apresentação. Dessa forma, Silêncios parecem maiores por dentro deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. PAUSAS COM CALMA DÃO RITMO
 
@@ -292,7 +289,7 @@ jeito que nenhuma palavra consegue imitar. O silêncio breve faz a sala inteira 
 
 pausas com muletas nervosas como né, então, hum e outras interjeições que denunciam a pressa de não parecer parado. O silêncio limpo, assumido, comunica muito mais autoridade do que o ruído de preenchimento. Se você treinar pausas limpas nos ensaios, elas aparecerão naturais em público, e a sua fala ganhará a elegância de quem sabe que não precisa correr para ser ouvido.
 
-Dessa forma, Pausas com calma dão — trabalhado aqui a partir de lidar com silêncios, erros — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Pausas com calma dão no contexto de lidar com silêncios, erros, o aluno amplia
+Dessa forma, Pausas com calma dão ritmo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Pausas com calma dão no contexto de lidar com silêncios, erros, o aluno amplia
 
 seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Quando Pausas com calma dão é trabalhado em lidar com silêncios, erros com rigor e sensibilidade, o aluno desenvolve segurança para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
@@ -350,8 +347,7 @@ não depende de cenário ideal. Quem já falou em condições difíceis em casa 
 
 Quando o imprevisto chegar — e ele sempre chega, em alguma forma —, você não precisará inventar uma resposta: apenas executará a que já decidiu, com a serenidade de quem planejou inclusive para o que não estava no plano. Dessa forma, Atividade prática: simule o — trabalhado aqui a partir de lidar com silêncios, erros — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: simule o no contexto de lidar com silêncios, erros, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
-
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: simule o imprevisto, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.`,
   `FALAR ONLINE: CÂMERA, MICROFONE E PRESENÇA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -382,7 +378,7 @@ para a lente, passando a impressão de que você conversa com a sua própria tel
 
 A plateia online sente essa diferença de conexão mesmo sem saber nomeá-la. Olhar para a câmera é, no fundo, o equivalente digital do olhar distribuído pela sala: a maneira mais simples de dizer a cada pessoa que ela está sendo vista por você. Dessa forma, Olhe para a câmera, — trabalhado aqui a partir de falar online: câmera, microfone — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Olhe para a câmera, no contexto de falar online: câmera, microfone, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Olhe para a câmera, crie contato, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 3. LUZ, SOM E FUNDO: O BÁSICO QUE FUNCIONA
 
@@ -396,7 +392,7 @@ estante arrumada, fundo virtual sóbrio quando necessário — mantém o foco on
 
 e grave um trecho curto para avaliar o resultado com os seus próprios olhos e ouvidos. Cinco minutos de teste evitam os constrangimentos que dominam a memória da plateia quando acontecem ao vivo. Na fala online, preparo técnico é presença. Dessa forma, Luz, som e fundo: — trabalhado aqui a partir de falar online: câmera, microfone — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Luz, som e fundo: no contexto de falar online: câmera, microfone, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Luz, som e fundo: o básico que funciona, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente.
 
 4. RITMO MAIS LENTO PARA A CONEXÃO
 
@@ -410,7 +406,7 @@ próximo chega intacto, em vez de arrastar a plateia confusa por uma oração su
 
 e comentários que estão a caminho pela rede. Falar online é aprender a conversar com um pequeno rio de tempo entre você e cada ouvinte — e a fluir com ele, em vez de brigar contra a corrente. Dessa forma, Ritmo mais lento para — trabalhado aqui a partir de falar online: câmera, microfone — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ritmo mais lento para no contexto de falar online: câmera, microfone, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ritmo mais lento para a conexão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. OS MESMOS PRINCÍPIOS DO PALCO
 
@@ -422,9 +418,9 @@ Fundamento bom dispensa reinvenção. A interação online, por sua vez, tem fer
 
 Por fim, lembre-se de que presença é presença em qualquer meio: quem escuta com atenção, olha nos olhos — ainda que sejam olhos de câmera — e serve ao outro lado com clareza, funciona na tela exatamente como funciona no palco. A tecnologia muda a moldura; a substância da boa comunicação permanece a mesma. Dominar os dois meios é, hoje, parte elementar
 
-de quem fala em público com frequência. Dessa forma, Os mesmos princípios do — trabalhado aqui a partir de falar online: câmera, microfone — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Os mesmos princípios do no contexto de falar online: câmera, microfone, o
+de quem fala em público com frequência. Dessa forma, Os mesmos princípios do palco deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Os mesmos princípios do no contexto de falar online: câmera, microfone, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Os mesmos princípios do, no estudo de falar online: câmera, microfone, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Os mesmos princípios do palco sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE PRÁTICA: TESTE TÉCNICO COMPLETO
 
@@ -438,5 +434,5 @@ e impressiona a plateia pela serenidade. E prepare um plano B concreto: materiai
 
 reflexo elimina a ansiedade técnica que rouba a energia que deveria ir para a mensagem. Com o posto montado e o ritual pronto, falar online deixa de ser improviso tecnológico e vira simplesmente mais um palco — menor, sem dúvida, mas nem um pouco menos seu. Dessa forma, Atividade prática: teste técnico — trabalhado aqui a partir de falar online: câmera, microfone — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: teste técnico no contexto de falar online: câmera, microfone, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade prática: teste técnico completo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.`
 ];

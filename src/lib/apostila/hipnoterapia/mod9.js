@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ESTADO DA ARTE DA PESQUISA EM HIPNOSE
+  `ESTADO DA ARTE DA PESQUISA EM HIPNOSE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -16,9 +16,9 @@ mapeando as redes de atenção e agência; e a linha de pesquisa sobre sugestão
 
 o papel da sugestão e a interpretação dos dados de neuroimagem permanecem ativos — exatamente como em qualquer ciência viva. O profissional formado conhece o consenso e as controvérsias, e sabe onde termina um e começam as outras. Para o aluno, a situação do campo é a primeira competência desta aula: poder dizer, sobre qualquer afirmação hipnótica, em que estrato
 
-de evidência ela se apoia. Por fim, o campo amadurecido ensina que a hipnose contemporânea é um objeto científico público: praticar com base nele é orientar-se pela melhor evidência disponível — e declarar as suas fronteiras. Dessa forma, Um campo que amadureceu — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteudo da
+de evidência ela se apoia. Por fim, o campo amadurecido ensina que a hipnose contemporânea é um objeto científico público: praticar com base nele é orientar-se pela melhor evidência disponível — e declarar as suas fronteiras. Dessa forma, Um campo que amadureceu — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Um campo que amadureceu no contexto de estado da arte da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Um campo que amadureceu no contexto de estado da arte da, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. O QUE SE SABE COM CONFIANÇA
 
@@ -28,11 +28,11 @@ pessoas altamente sugestionáveis, com suporte de metanálises; a hipnose modula
 
 sua fronteira correspondente: a analgesia varia com o tipo de dor e com o protocolo; a neuroimagem descreve correlatos, não certificados de mecanismo único; a sugestionabilidade prediz imperfeitamente os efeitos clínicos individuais. O conhecimento confiável é exatamente o que carrega as suas fronteiras declaradas. Para o aluno, o núcleo consensual é o texto que ele pode afirmar a pacientes, instituições e público — com a
 
-proporcionalidade de cada item. Por fim, o que se sabe com confiança ensina que a hipnose tem um núcleo duro de ciência: praticar dentro dele é praticar com a melhor evidência disponível. Dessa forma, O que se sabe — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+proporcionalidade de cada item. Por fim, o que se sabe com confiança ensina que a hipnose tem um núcleo duro de ciência: praticar dentro dele é praticar com a melhor evidência disponível. Dessa forma, O que se sabe — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O que se sabe no contexto de estado da arte da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O que se sabe, no estudo de estado da arte da.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O que se sabe com confiança, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em O que se sabe com confiança com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O que se sabe, como se faz em estado da arte da, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O que se sabe com confiança significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. O QUE SE DISCUTE
 
@@ -44,9 +44,9 @@ os desenhos são heterogêneos e as sínteses, provisórias. Note que os debates
 
 Para o aluno, a regra é a da declaração de estrato: afirmações do núcleo dizem-se como consenso; afirmações disputadas dizem-se como debates abertos, com os modelos nomeados. Por fim, o que se discute ensina que a ciência viva tem fronteiras móveis: o profissional formado habita o território entre o consenso e a controvérsia com a declaração honesta de onde está pisando.
 
-Dessa forma, O que se discute — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O que se discute no contexto de estado da arte da, o aluno amplia seu
+Dessa forma, O que se discute — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O que se discute no contexto de estado da arte da, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O que se discute, no estudo de estado da arte da, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O que se discute, no estudo de estado da arte da, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. O QUE SE IGNORA AINDA
 
@@ -56,11 +56,11 @@ permanecem parcialmente inferidas. Ignora-se a durabilidade fina dos efeitos em 
 
 vergonhas: são o programa de trabalho do campo — e o profissional que as conhece formula as suas promessas exatamente até a fronteira do conhecimento, declarando o restante como hipótese monitorada. Para o aluno, a leitura das lacunas é um exercício de comunicação: diante de qualquer afirmação forte sobre hipnose, procurar a lacuna que ela omite — e completar a frase com honestidade. Por fim.
 
-o que se ignora ainda ensina que a prática com evidências inclui a prática na fronteira: com o que se sabe, declarando o que não se sabe, e documentando o que se faz. Dessa forma, O que se ignora — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+o que se ignora ainda ensina que a prática com evidências inclui a prática na fronteira: com o que se sabe, declarando o que não se sabe, e documentando o que se faz. Dessa forma, O que se ignora — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O que se ignora no contexto de estado da arte da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O que se ignora, no estudo de estado da arte
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O que se ignora ainda, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com O que se ignora, no estudo de estado da arte
 
-da, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O que se ignora, como se faz em estado da arte da, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+da, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com O que se ignora ainda sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. CIÊNCIA VIVA GUIA PRÁTICA VIVA
 
@@ -68,13 +68,13 @@ Orientação pela melhor evidência disponível — e ciência viva guia prátic
 
 do módulo seguinte —; substituir as técnicas e afirmações quando a evidência acumulada as desmente, ainda que tenham sido queridas —; e contribuir modestamente com a evidência, documentando a própria prática com instrumentos que permitam avaliá-la. O profissional é, ao mesmo tempo, consumidor e produtor da ciência que o guia. Note que a ciência viva não dispensa a experiência clínica: dispensa a experiência sem exame.
 
-A prática que documenta, mede e revisa é a experiência que alimenta o campo — e a que se deixa alimentar por ele. Para o aluno, a verificação final é a da atualização declarada: o que, na minha prática atual, a evidência mais recente sustentaria — e o que ela já deixou para trás sem o meu conhecimento? Por fim.
+A prática que documenta, mede e revisa é a experiência que alimenta o campo — e a que se deixa alimentar por ele. Para o aluno, a verificação final é a da atualização declarada: o que, na minha prática atual, a evidência mais recente sustentaria — e o que ela já deixou para trás sem o meu conhecimento? Método sustenta boas práticas.
 
-a ciência viva fecha a aula ligando campo a ofício: a hipnose amadureceu como objeto de pesquisa — e a prática amadurece exatamente com ela, revisão após revisão. Dessa forma, Ciência viva guia prática — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+a ciência viva fecha a aula ligando campo a ofício: a hipnose amadureceu como objeto de pesquisa — e a prática amadurece exatamente com ela, revisão após revisão. Dessa forma, Ciência viva guia prática viva deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Ciência viva guia prática no contexto de estado da arte da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Ciência viva guia prática dentro de estado da arte da tambem
+o planejamento e a condução do trabalho profissional. Ao aprofundar Ciência viva guia prática viva, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Ciência viva guia prática dentro de estado da arte da também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Ciência viva guia prática, no estudo de estado da arte da, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Ciência viva guia prática viva sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -84,18 +84,18 @@ texto profissional e para uma conversa com paciente. A classificação deve decl
 
 Por último, redija um parágrafo sobre a sua prática atual à luz do estado da arte, declarando o que você manterá, revisará e deixará de afirmar. O parágrafo deve concluir com a pergunta de atualização que você fará a si mesmo ao ler a próxima revisão do campo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de estado
 
-da arte da — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de estado da arte da, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+da arte da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de estado da arte da, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estado da arte da, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estado da arte da.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estado da arte da, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estado da arte da.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de estado da arte da tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`LEITURA CRÍTICA DE ESTUDOS
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de estado da arte da também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `LEITURA CRÍTICA DE ESTUDOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. FERRAMENTAS PARA AVALIAR A EVIDÊNCIA
 
-Ler estudos de hipnose exige ferramentas: avaliar desenhos experimentais, amostras, medidas de sugestibilidade e vieses de publicação. A aula treina a leitura crítica — hierarquias de evidência, sinais de fraqueza metodológica, comunicação honesta de resultados. Profissionais que leem críticos protegem pessoas de promessas sem fundamento. Ler estudos de hipnose exige ferramentas: avaliar desenhos experimentais, amostras, medidas de sugestibilidade e vieses de publicação.
+Ler estudos de hipnose exige ferramentas: avaliar desenhos experimentais, amostras, medidas de sugestibilidade e vieses de publicação. A aula treina a leitura crítica — hierarquias de evidência, sinais de fraqueza metodológica, comunicação honesta de resultados. Profissionais que leem críticos protegem pessoas de promessas sem fundamento. Transparência sobre possibilidades e limites fortalece a aliança e reduz expectativas irreais sobre o processo com método.
 
 Essa é a enumeração do texto-base, e seus quatro objetos formam o kit mínimo do leitor crítico que esta aula treina. O desenho experimental é a arquitetura da prova: o que o estudo pode demonstrar dado o seu formato — o ensaio randomizado que sustenta causalidade, o estudo correlacional que descreve associação, o relato de caso que gera hipótese. A amostra é
 
@@ -105,7 +105,7 @@ filtro invisível do arquivo: os resultados positivos publicados, os negativos a
 
 inaugural diante de qualquer estudo é a das quatro: que desenho, que amostra, que medida de sugestionabilidade, que vieses — respondidas antes dos resultados. Por fim, as ferramentas ensinam que ler criticamente é um procedimento, e não um talento: quatro avaliações sistemáticas antes de qualquer conclusão. Dessa forma, Ferramentas para avaliar a — trabalhado aqui a partir de leitura crítica de estudos — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Ferramentas para avaliar a no contexto de leitura crítica de estudos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ferramentas para avaliar a evidência, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. HIERARQUIAS DE EVIDÊNCIA
 
@@ -117,9 +117,9 @@ com efeitos grandes, e os demais, com efeitos pequenos — e a hierarquia, sozin
 
 certa — a ponderação é sempre desenho mais pertinência. Para o aluno, o uso é o da citação proporcional: cada afirmação carrega o rótulo do seu estrato — "metanálise de ensaios", "ensaio único", "estudo correlacional", "relato clínico" — em vez do genérico "a ciência comprovou". Por fim, as hierarquias ensinam que nem toda evidência pesa o mesmo: a leitura crítica é uma arte da ponderação
 
-— com o ajuste específico da sugestionabilidade no campo hipnótico. Dessa forma, Hierarquias de evidência — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Hierarquias de evidência no contexto de leitura crítica de estudos.
+— com o ajuste específico da sugestionabilidade no campo hipnótico. Dessa forma, Hierarquias de evidência — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Hierarquias de evidência no contexto de leitura crítica de estudos.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Hierarquias de evidência, no estudo de leitura crítica de estudos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Hierarquias de evidência, no estudo de leitura crítica de estudos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 3. SINAIS DE FRAQUEZA METODOLÓGICA
 
@@ -129,11 +129,11 @@ afirmações de durabilidade; conclusões que excedem os dados em entusiasmo; pr
 
 geradora e citado como tal, é uma peça legítima. O dano está no uso desproporcional — a técnica adotada, o programa vendido, a promessa feita sobre uma base que não sustenta o peso. Para o aluno, a lista de sinais funciona como triagem: diante de qualquer afirmação forte, procurá-los antes de acreditar — e declarar o resultado da procura nas comunicações profissionais. Por fim, os
 
-sinais de fraqueza ensinam que a aparência científica é barata: a competência do leitor está em distinguir o formato da prova — e em pesar as afirmações exatamente pelo formato que as sustenta. Dessa forma, Sinais de fraqueza metodológica — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+sinais de fraqueza ensinam que a aparência científica é barata: a competência do leitor está em distinguir o formato da prova — e em pesar as afirmações exatamente pelo formato que as sustenta. Dessa forma, Sinais de fraqueza metodológica — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sinais de fraqueza metodológica no contexto de leitura crítica de estudos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Sinais de fraqueza metodológica, no estudo de leitura crítica de
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sinais de fraqueza metodológica no contexto de leitura crítica de estudos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sinais de fraqueza metodológica, no estudo de leitura crítica de
 
-estudos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sinais de fraqueza metodológica, como se faz em leitura crítica de estudos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+estudos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sinais de fraqueza metodológica, como se faz em leitura crítica de estudos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. COMUNICAÇÃO HONESTA DE RESULTADOS
 
@@ -145,9 +145,9 @@ adesão — nomeada como moderadora. Note que a comunicação honesta protege o 
 
 suas cautelas, sobreviveria à leitura de quem conhece o campo melhor do que eu? Por fim, a comunicação honesta fecha o arco leitura-afirmação: quem lê criticamente e comunica proporcionalmente transformou a literatura em proteção — de quem recebe o cuidado e de quem o oferece. Dessa forma, Comunicação honesta de resultados — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Comunicação honesta de resultados no contexto de leitura crítica de estudos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comunicação honesta de resultados no contexto de leitura crítica de estudos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse
 
-aprofundamento em Comunicação honesta de resultados dentro de leitura crítica de estudos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Comunicação honesta de resultados em leitura crítica de estudos faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+aprofundamento em Comunicação honesta de resultados dentro de leitura crítica de estudos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Comunicação honesta de resultados em leitura crítica de estudos faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. PROTEÇÃO CONTRA PROMESSAS SEM FUNDAMENTO
 
@@ -159,9 +159,9 @@ aplicar — com a evidência na mesa como argumento. Note que a proteção não 
 
 Para o aluno, a verificação final é a do papel social: diante da próxima promessa sem fundamento que chegar aos meus ouvidos, terei a leitura crítica para respondê-la — ou o silêncio cúmplice? Por fim, a proteção contra promessas fecha a aula ligando leitura a cuidado: ler bem a literatura é uma forma de cuidar — das pessoas, das instituições e da própria profissão.
 
-Dessa forma, Proteção contra promessas sem — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Proteção contra promessas sem no contexto de leitura crítica de estudos, o aluno amplia seu
+Dessa forma, Proteção contra promessas sem fundamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Proteção contra promessas sem no contexto de leitura crítica de estudos, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Proteção contra promessas sem, como se faz em leitura crítica de estudos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Proteção contra promessas sem fundamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,20 +169,20 @@ Submeta um estudo fictício qualquer às quatro ferramentas — desenho, amostra
 
 adaptação do mapa ao campo. Em seguida, tome uma afirmação forte qualquer de marketing hipnótico e produza sua resposta de proteção: a leitura crítica resumida, a desmontagem proporcional e a alternativa honesta oferecida. A resposta deve caber numa conversa real com um paciente. Por último, redija um parágrafo sobre a comunicação honesta de um resultado que você leu criticamente, declarando o estrato.
 
-a cautela e a tradução clínica. O parágrafo deve concluir com a frase "ainda não se sabe" usada corretamente num contexto novo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+a cautela e a tradução clínica. O parágrafo deve concluir com a frase "ainda não se sabe" usada corretamente num contexto novo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de leitura crítica de estudos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de leitura crítica de estudos, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de leitura crítica de estudos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com fundamentação adequada. Esse cuidado com Atividade e leitura, no estudo de leitura crítica de estudos, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em leitura crítica de estudos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de leitura crítica
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Dia após dia, registrar decisões, fundamentos e efeitos observados protege o trabalho realizado e sustenta a confiança de quem recebe o atendimento ao longo de todo o acompanhamento de forma consistente com registro cuidadoso ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de leitura crítica
 
-de estudos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em leitura crítica de estudos que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ATUALIZAÇÃO PROFISSIONAL CONTINUADA
+de estudos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em leitura crítica de estudos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ATUALIZAÇÃO PROFISSIONAL CONTINUADA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A ATUALIZAÇÃO É DEVER
 
-A atualização é dever: novas evidências, técnicas refinadas, regulamentações atualizadas. A aula apresenta rotinas de formação continuada — leitura, cursos, supervisão, comunidades profissionais — e critérios de seleção de fontes. Profissionais atualizados praticam com segurança — e segurança é o que a prática com influência exige. A atualização é dever: novas evidências, técnicas refinadas, regulamentações atualizadas. Essa é a tese inaugural desta aula, e sua
+A atualização é dever: novas evidências, técnicas refinadas, regulamentações atualizadas. A aula apresenta rotinas de formação continuada — leitura, cursos, supervisão, comunidades profissionais — e critérios de seleção de fontes. Profissionais atualizados praticam com segurança — e segurança é o que a prática com influência exige. Escuta atenta evita equívocos frequentes com método de forma consistente. Essa é a tese inaugural desta aula, e sua
 
 forma de dever é deliberada: atualizar-se não é um luxo do entusiasta, é uma obrigação do profissional que exerce influência sobre pessoas — porque o conhecimento que sustenta a prática se move, e a prática que não se move com ele degrada-se em rotina. As três frentes nomeadas — evidências, técnicas, regulamentações — correspondem aos três vetores do envelhecimento profissional: o que a ciência descobre
 
@@ -190,9 +190,9 @@ de novo, o que o ofício refina na prática, e o que a lei e os códigos passam 
 
 um sistema sustentável de acompanhamento dos territórios onde ele efetivamente pratica. A atualização é uma rotina desenhada, e não uma voracidade sem foco. Para o aluno, a pergunta inaugural é a do sistema: que rotina de atualização sustenta hoje a minha prática — e o que ela deixa sistematicamente de fora? Por fim, a atualização como dever ensina que a competência tem manutenção: como todo
 
-instrumento, ela se calibra continuamente — ou se descalibra silenciosamente. Dessa forma, A atualização é dever — trabalhado aqui a partir de atualização profissional continuada — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A atualização é dever no contexto de atualização profissional continuada.
+instrumento, ela se calibra continuamente — ou se descalibra silenciosamente. Dessa forma, A atualização é dever — trabalhado aqui a partir de atualização profissional continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A atualização é dever no contexto de atualização profissional continuada.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em A atualização é dever, como se faz em atualização profissional continuada, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em A atualização é dever, como se faz em atualização profissional continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 2. ROTINAS DE FORMAÇÃO CONTINUADA
 
@@ -202,11 +202,11 @@ acúmulo de textos sem ponderação. Os cursos são a rotina de profundidade: a 
 
 a rotina de pertença e troca: grupos, associações e redes onde circulam casos, evidências e padrões — com a vigilância conhecida sobre os clubes de concordância. Note que as quatro rotinas se articulam: a leitura informa a supervisão, a supervisão identifica as necessidades de curso, a comunidade sustenta as quatro. O profissional que mantém apenas uma empobrece o sistema — e o que não mantém
 
-nenhuma pratica sobre memória decrescente. Para o aluno, o desenho é o de um calendário anual proporcional: cada rotina com a sua cadência, o seu custo e o seu produto verificável — examinado e ajustado a cada ano. Dessa forma, Rotinas de formação continuada — trabalhado aqui a partir de atualização profissional continuada — deixa de ser apenas um conteudo da aula e se transforma
+nenhuma pratica sobre memória decrescente. Para o aluno, o desenho é o de um calendário anual proporcional: cada rotina com a sua cadência, o seu custo e o seu produto verificável — examinado e ajustado a cada ano. Dessa forma, Rotinas de formação continuada — trabalhado aqui a partir de atualização profissional continuada — deixa de ser apenas um conteúdo da aula e se transforma
 
-em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Rotinas de formação continuada no contexto de atualização profissional continuada, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Rotinas de formação continuada, no estudo de
+em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Rotinas de formação continuada no contexto de atualização profissional continuada, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Rotinas de formação continuada, no estudo de
 
-atualização profissional continuada, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Rotinas de formação continuada em atualização profissional continuada que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+atualização profissional continuada, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Rotinas de formação continuada em atualização profissional continuada que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 3. CRITÉRIOS DE SELEÇÃO DE FONTES
 
@@ -218,9 +218,9 @@ prática — o estudo exótico lido com entusiasmo enquanto o território própr
 
 Para o aluno, a lista de fontes é um documento de trabalho: os veículos acompanhados, os critérios que os sustentam e a periodicidade de revisão da própria lista — examinável como qualquer plano. Por fim, os critérios de seleção ensinam que atualizar-se é um ato editorial: a qualidade da prática que vem depende da qualidade das fontes que se escolheu deixar entrar.
 
-Dessa forma, Critérios de seleção de — trabalhado aqui a partir de atualização profissional continuada — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Critérios de seleção de no contexto de atualização profissional continuada, o aluno amplia seu repertorio
+Investir tempo em Critérios de seleção de fontes significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Critérios de seleção de no contexto de atualização profissional continuada, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Critérios de seleção de, no estudo de atualização profissional continuada, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Critérios de seleção de fontes significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 4. REGULAMENTAÇÕES ATUALIZADAS
 
@@ -230,15 +230,15 @@ territórios de prática — as resoluções, os códigos, as alterações de es
 
 Note que a regulação é um piso móvel: a prática eticamente desenhada pode ser mais restritiva que a lei, mas nunca menos. O profissional que conhece apenas o piso pratica no limite dele — e os limites se movem. Para o aluno, o mapa regulatório é um documento vivo do seu plano de prática: jurisdição, normas aplicáveis, exigências e prazos — revisado
 
-na mesma cadência da leitura das evidências. Por fim, as regulamentações ensinam que a atualização normativa é parte da competência: exercer a influência dentro da lei vigente é a condição mínima — e conhecê-la é um dever continuamente renovado. Dessa forma, Regulamentações atualizadas — trabalhado aqui a partir de atualização profissional continuada — deixa de ser apenas um conteudo da aula e se
+na mesma cadência da leitura das evidências. Por fim, as regulamentações ensinam que a atualização normativa é parte da competência: exercer a influência dentro da lei vigente é a condição mínima — e conhecê-la é um dever continuamente renovado. Dessa forma, Regulamentações atualizadas — trabalhado aqui a partir de atualização profissional continuada — deixa de ser apenas um conteúdo da aula e se
 
-transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Regulamentações atualizadas no contexto de atualização profissional continuada, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Regulamentações atualizadas, no estudo de atualização profissional continuada.
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Regulamentações atualizadas no contexto de atualização profissional continuada, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Regulamentações atualizadas, no estudo de atualização profissional continuada.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Regulamentações atualizadas, como se faz em atualização profissional continuada, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Regulamentações atualizadas, como se faz em atualização profissional continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. SEGURANÇA COMO EXIGÊNCIA DA PRÁTICA
 
-Profissionais atualizados praticam com segurança — e segurança é o que a prática com influência exige. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese do módulo de evidências inteiro: a atualização não é um ornamento do currículo, é a condição de segurança de quem trabalha sobre mentes absorvidas. A segurança construída pela atualização tem três faces.
+Com método, critério claro orienta intervenções seguras com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese do módulo de evidências inteiro: a atualização não é um ornamento do currículo, é a condição de segurança de quem trabalha sobre mentes absorvidas. A segurança construída pela atualização tem três faces.
 
 A face técnica: as técnicas refinadas pela evidência acumulada substituem os hábitos herdados sem exame. A face diagnóstica: os territórios e riscos melhor compreendidos produzem indicações mais precisas e recusas mais fundamentadas. A face comunicacional: o profissional atualizado afirma proporcionalmente — e a proporcionalidade é, ela mesma, uma proteção, como os módulos de comunicação estabeleceram. Note que a segurança não é certeza:
 
@@ -246,9 +246,9 @@ A face técnica: as técnicas refinadas pela evidência acumulada substituem os 
 
 fontes selecionadas, supervisão e revisão regulatória — ou depende do entusiasmo do momento? Por fim, a atualização fecha o módulo ligando estudo a segurança: quem pratica com influência sobre pessoas deve àquelas pessoas — e a si mesmo — a prática examinada pelo conhecimento mais atualizado disponível. Dessa forma, Segurança como exigência da — trabalhado aqui a partir de atualização profissional continuada — deixa
 
-de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Segurança como exigência da no contexto de atualização profissional continuada, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Segurança como exigência da prática, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
-Investir tempo em Segurança como exigência da, como se faz em atualização profissional continuada, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Segurança como exigência da em atualização profissional continuada faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Segurança como exigência da prática significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse cuidado constante com Segurança como exigência da em atualização profissional continuada faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,20 +256,20 @@ Desenhe sua rotina de formação continuada para um ano: as quatro rotinas com c
 
 que contrarie as suas convicções atuais. Em seguida, tome uma mudança regulatória hipotética qualquer e produza o ajuste correspondente no plano de prática: documentos, contratos e comunicação revistos. O ajuste deve mostrar a tradução da norma em desenho operacional. Por último, redija um parágrafo sobre a diferença entre acumular certificados e atualizar-se de facto, declarando a rotina que você adotará.
 
-O parágrafo deve concluir com a pergunta de sistema que você fará ao revisar o seu ano de formação. Dessa forma, Atividade e leitura — trabalhado aqui a partir de atualização profissional continuada — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta de sistema que você fará ao revisar o seu ano de formação. Dessa forma, Atividade e leitura — trabalhado aqui a partir de atualização profissional continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de atualização profissional continuada, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em atualização profissional continuada, significa construir uma base solida para as proximas etapas da formacao.
+Ao aprofundar Atividade e leitura no contexto de atualização profissional continuada, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em atualização profissional continuada, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de atualização profissional continuada tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de atualização profissional continuada.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de atualização profissional continuada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de atualização profissional continuada.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em atualização profissional continuada que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`INTEGRAÇÃO COM OUTRAS ABORDAGENS
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em atualização profissional continuada que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `INTEGRAÇÃO COM OUTRAS ABORDAGENS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. INTEGRAR SEM SE CONFUNDIR
 
-A hipnose se integra a abordagens comportamentais, cognitivas, médicas e educacionais — ampliando resultados sem se confundir com nenhuma. A aula estuda integrações comprovadas — hipnose cognitivo-comportamental, preparação médica integrada — e princípios de articulação interprofissional. Integrar bem é multiplicar cuidados. A hipnose se integra a abordagens comportamentais, cognitivas, médicas e educacionais — ampliando resultados sem se confundir com nenhuma.
+A hipnose se integra a abordagens comportamentais, cognitivas, médicas e educacionais — ampliando resultados sem se confundir com nenhuma. A aula estuda integrações comprovadas — hipnose cognitivo-comportamental, preparação médica integrada — e princípios de articulação interprofissional. Integrar bem é multiplicar cuidados. Dia após dia, supervisão protege a prática clínica realizada de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a tese inaugural desta aula, e sua segunda metade é a cláusula: integrar não é dissolver-se na abordagem vizinha, nem absorvê-la na própria. A hipnose integrada permanece hipnose — um componente com mecanismos próprios dentro de planos maiores. As quatro abordagens nomeadas correspondem aos quatro territórios de articulação mais frequentes: o comportamental, com os planos de mudança de
 
@@ -279,7 +279,7 @@ de repertório: o plano integrado declara quais componentes vêm de onde, quem o
 
 hipnose ocupa neste plano — e quem conduz o resto? Por fim, integrar sem se confundir ensina que a força da hipnose está na sua especificidade: componente reconhecível dentro de cuidados maiores — nunca substituto deles, nunca sinônimo deles. Dessa forma, Integrar sem se confundir — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Integrar sem se confundir no contexto de integração com outras abordagens, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Integrar sem se confundir no contexto de integração com outras abordagens, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. HIPNOSE COGNITIVO-COMPORTAMENTAL
 
@@ -289,11 +289,11 @@ da combinação é mecânica: o ensaio em transe acelera a aprendizagem que a ex
 
 os territórios onde a combinação demonstra vantagem — ansiedade, dor, hábitos — e os limites onde o componente não acrescenta. O profissional formado conhece esse mapa e indica a combinação onde ela se sustenta, e a abordagem isolada onde ela basta. Para o aluno, o desenho do plano integrado declara as duas colunas: o esqueleto cognitivo-comportamental e os componentes hipnóticos inseridos.
 
-com o mecanismo de cada inserção justificado. Por fim, a integração cognitivo-comportamental ensina que as abordagens se amplificam por articulação declarada: a estrutura de uma, os instrumentos da outra — e a formulação comum sustentando as duas. Dessa forma, Hipnose cognitivo-comportamental — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteudo da aula e se transforma em
+com o mecanismo de cada inserção justificado. Por fim, a integração cognitivo-comportamental ensina que as abordagens se amplificam por articulação declarada: a estrutura de uma, os instrumentos da outra — e a formulação comum sustentando as duas. Dessa forma, Hipnose cognitivo-comportamental — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Hipnose cognitivo-comportamental no contexto de integração com outras abordagens, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Hipnose cognitivo-comportamental, no estudo de integração com outras abordagens.
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Hipnose cognitivo-comportamental no contexto de integração com outras abordagens, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Hipnose cognitivo-comportamental, no estudo de integração com outras abordagens.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Hipnose cognitivo-comportamental, como se faz em integração com outras abordagens, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Hipnose cognitivo-comportamental, como se faz em integração com outras abordagens, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. PREPARAÇÃO MÉDICA INTEGRADA
 
@@ -303,11 +303,11 @@ entra como componente declarado — a ansiedade antecipatória regulada, o desco
 
 tempos e responsabilidades formais, o componente que não se declara e não se monitora simplesmente não existe. A legitimidade da hipnose nesses contextos constrói-se exatamente pela subordinação declarada e pelos efeitos documentados. Para o aluno, a pergunta de articulação é sempre a institucional: que plano da equipe este componente serve, com que comunicação e com que prestação de contas? Por fim.
 
-a preparação integrada ensina que a hipnose médica é um componente de equipe: a sua força está na inserção declarada — nunca na prática paralela clandestina dentro do hospital. Dessa forma, Preparação médica integrada — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+a preparação integrada ensina que a hipnose médica é um componente de equipe: a sua força está na inserção declarada — nunca na prática paralela clandestina dentro do hospital. Dessa forma, Preparação médica integrada — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Preparação médica integrada no contexto de integração com outras abordagens, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Preparação médica integrada, no estudo de integração com outras abordagens.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Preparação médica integrada no contexto de integração com outras abordagens, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Preparação médica integrada, no estudo de integração com outras abordagens.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Preparação médica integrada, como se faz em integração com outras abordagens, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Preparação médica integrada, como se faz em integração com outras abordagens, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. PRINCÍPIOS DE ARTICULAÇÃO INTERPROFISSIONAL
 
@@ -319,9 +319,9 @@ honesta: os resultados são lidos como produtos do plano conjunto, com os compon
 
 entregue a um vazio entre duas agendas. Note que os cinco princípios são exatamente os da rede de cuidados dos módulos anteriores, agora generalizados como a gramática de qualquer integração: a hipnose integrada é a rede aplicada a uma técnica. Para o aluno, o plano de articulação declara os cinco princípios por escrito antes da primeira sessão conjunta — a formulação comum.
 
-as fronteiras, os canais, a atribuição e a continuidade. Por fim, os princípios de articulação ensinam que integrar bem é um ofício comunicacional: a técnica se soma — a relação entre profissionais multiplica, ou destrói, o cuidado. Dessa forma, Princípios de articulação interprofissional — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteudo
+as fronteiras, os canais, a atribuição e a continuidade. Por fim, os princípios de articulação ensinam que integrar bem é um ofício comunicacional: a técnica se soma — a relação entre profissionais multiplica, ou destrói, o cuidado. Dessa forma, Princípios de articulação interprofissional — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteúdo
 
-da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Princípios de articulação interprofissional no contexto de integração com outras abordagens, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Princípios de articulação interprofissional no contexto de integração com outras abordagens, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 5. MULTIPLICAR CUIDADOS
 
@@ -331,11 +331,11 @@ o corpo regulado pelo transe, o comportamento instalado pela repetição, o sint
 
 rede: a hipnose integrada é a hipnose que aceitou o seu lugar — componente específico, articulado, monitorado — e é exatamente essa aceitação que a torna mais forte, e não menos. Para o aluno, a verificação final de cada plano integrado é a da multiplicação demonstrável: os componentes cobrem frentes distintas e se comunicam — ou disputam o mesmo território sem conversar?
 
-Por fim, multiplicar cuidados fecha a aula ligando técnica a relação: a hipnose integrada é a que trabalha em equipe — e a equipe bem articulada é o maior instrumento terapêutico disponível. Dessa forma, Multiplicar cuidados — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+Por fim, multiplicar cuidados fecha a aula ligando técnica a relação: a hipnose integrada é a que trabalha em equipe — e a equipe bem articulada é o maior instrumento terapêutico disponível. Dessa forma, Multiplicar cuidados — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Multiplicar cuidados no contexto de integração com outras abordagens, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Multiplicar cuidados, no estudo de integração com outras abordagens.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Multiplicar cuidados no contexto de integração com outras abordagens, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Multiplicar cuidados, no estudo de integração com outras abordagens.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Multiplicar cuidados, como se faz em integração com outras abordagens, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Multiplicar cuidados, como se faz em integração com outras abordagens, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,20 +343,20 @@ Desenhe um plano integrado cognitivo-comportamental hipotético nas duas colunas
 
 O mapa deve incluir a prestação de contas dos efeitos à equipe. Em seguida, tome um plano compartilhado hipotético que está falhando e diagnostique-o pelos cinco princípios: onde a articulação quebrou, que efeito produziu no cuidado, e que reparação estrutural a restaura. O diagnóstico deve terminar como redesenho. Por último, redija um parágrafo sobre a diferença entre somar técnicas e multiplicar cuidados, declarando os
 
-cinco princípios que você adotará. O parágrafo deve concluir com a pergunta de lugar que você fará antes de propor qualquer integração. Dessa forma, Atividade e leitura — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+cinco princípios que você adotará. O parágrafo deve concluir com a pergunta de lugar que você fará antes de propor qualquer integração. Dessa forma, Atividade e leitura — trabalhado aqui a partir de integração com outras abordagens — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de integração com outras abordagens, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de integração com outras abordagens, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de integração com outras abordagens, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de integração com outras abordagens, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em integração com outras abordagens, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de integração com
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em integração com outras abordagens, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de integração com
 
-outras abordagens tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em integração com outras abordagens que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`BOAS PRÁTICAS BASEADAS EM EVIDÊNCIAS
+outras abordagens também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em integração com outras abordagens que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `BOAS PRÁTICAS BASEADAS EM EVIDÊNCIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A TRÍPLICE DA PRÁTICA BASEADA EM EVIDÊNCIAS
 
-Boas práticas unem evidência, experiência e preferência da pessoa — a tríplice da prática baseada em evidências. A aula sintetiza condutas recomendadas: avaliação, consentimento, técnicas com suporte, medição de resultados, encaminhamento. Praticar com boas práticas é o padrão que a sociedade espera — e que profissionais sérios mantêm. Boas práticas unem evidência, experiência e preferência da pessoa — a tríplice da prática baseada em evidências.
+Boas práticas unem evidência, experiência e preferência da pessoa — a tríplice da prática baseada em evidências. A aula sintetiza condutas recomendadas: avaliação, consentimento, técnicas com suporte, medição de resultados, encaminhamento. Praticar com boas práticas é o padrão que a sociedade espera — e que profissionais sérios mantêm. Estudar casos com método transforma experiências individuais em repertório técnico reutilizável com segurança ao longo do tempo.
 
 Essa é a formulação do texto-base, e sua estrutura de três elementos é a definição operacional que fecha o módulo: nenhum dos três, isolado, sustenta a prática; os três juntos a legitimam. A evidência é o conhecimento público acumulado: os estudos, as sínteses, o estado da arte dos territórios de aplicação. A experiência é o conhecimento situado do profissional: o
 
@@ -366,7 +366,7 @@ a pessoa — e o impressionismo — a experiência sem a evidência. E resolve, 
 
 e o que a pessoa prefere — declarados separadamente, antes de se comporem. Por fim, a tríplice ensina que praticar com evidências é uma composição de três saberes: o público, o profissional e o pessoal — nenhum dispensável, nenhum soberano. Dessa forma, A tríplice da prática — trabalhado aqui a partir de boas práticas baseadas em — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A tríplice da prática no contexto de boas práticas baseadas em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A tríplice da prática baseada em evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. AVALIAÇÃO COMO PRIMEIRO COMPONENTE
 
@@ -376,11 +376,11 @@ com os instrumentos proporcionais —; as expectativas, crenças e mitos da pess
 
 o escopo se declara e a fronteira se desenha. A sessão que começa pela indução sem avaliação começou pelo meio — e o meio é onde os erros moram. Para o aluno, a sequência é obrigatória e inviolável: avaliar, formular, consentir, planejar, intervir, avaliar de novo — a boa prática inteira em uma linha. Por fim, a avaliação primeiro ensina que a
 
-técnica é o último gesto do desenho: antes dela, o mapa completo do caso — a intervenção certa é a consequência, e não o ponto de partida. Dessa forma, Avaliação como primeiro componente — trabalhado aqui a partir de boas práticas baseadas em — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+técnica é o último gesto do desenho: antes dela, o mapa completo do caso — a intervenção certa é a consequência, e não o ponto de partida. Dessa forma, Avaliação como primeiro componente — trabalhado aqui a partir de boas práticas baseadas em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Avaliação como primeiro componente no contexto de boas práticas baseadas em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Avaliação como primeiro componente, no estudo de boas práticas baseadas em.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliação como primeiro componente no contexto de boas práticas baseadas em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Avaliação como primeiro componente, no estudo de boas práticas baseadas em.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Avaliação como primeiro componente, como se faz em boas práticas baseadas em, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Avaliação como primeiro componente, como se faz em boas práticas baseadas em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. CONSENTIMENTO E TÉCNICAS COM SUPORTE
 
@@ -390,11 +390,11 @@ benefícios proporcionais e o seu direito absoluto de interromper. As técnicas 
 
 sem suporte técnico vira autorização para o improviso; o suporte sem consentimento vira técnica aplicada sobre uma pessoa que não a escolheu. A boa prática exige os dois, sempre juntos. Para o aluno, a verificação de cada gesto é dupla: está consentido com informação completa — e tem o suporte proporcional para este caso, neste território? Por fim, consentimento com
 
-suporte ensina que a técnica legítima é a autorizada e a fundamentada: as duas condições juntas formam o coração da síntese de boas práticas. Dessa forma, Consentimento e técnicas com — trabalhado aqui a partir de boas práticas baseadas em — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+suporte ensina que a técnica legítima é a autorizada e a fundamentada: as duas condições juntas formam o coração da síntese de boas práticas. Dessa forma, Consentimento e técnicas com suporte deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Consentimento e técnicas com no contexto de boas práticas baseadas em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Consentimento e técnicas com, no estudo de boas práticas baseadas em.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Consentimento e técnicas com suporte, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Consentimento e técnicas com suporte com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Consentimento e técnicas com, como se faz em boas práticas baseadas em, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Consentimento e técnicas com suporte sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. MEDIÇÃO DE RESULTADOS E ENCAMINHAMENTO
 
@@ -404,25 +404,25 @@ os marcos de revisão declarados. O encaminhamento recomendado é o dos sinais n
 
 — e o encaminhamento bem feito devolve ao profissional a informação de que o seu mapa de fronteiras está funcionando. A prática que nunca encaminha não está protegendo ninguém: está acumulando casos além do escopo. Para o aluno, a regra é a da decisão sobre dados: cada marco de revisão produz uma decisão registrada — manter, ajustar ou encaminhar — com a evidência que a
 
-sustenta. Por fim, medição e encaminhamento ensinam que a boa prática é um ciclo de verificação: intervir, medir, decidir — e a fronteira do escopo é uma das decisões que os dados autorizam. Dessa forma, Medição de resultados e — trabalhado aqui a partir de boas práticas baseadas em — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+sustenta. Por fim, medição e encaminhamento ensinam que a boa prática é um ciclo de verificação: intervir, medir, decidir — e a fronteira do escopo é uma das decisões que os dados autorizam. Dessa forma, Medição de resultados e — trabalhado aqui a partir de boas práticas baseadas em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Medição de resultados e no contexto de boas práticas baseadas em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Medição de resultados e, no estudo de boas práticas baseadas
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Medição de resultados e encaminhamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Medição de resultados e, no estudo de boas práticas baseadas
 
-em, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Medição de resultados e, como se faz em boas práticas baseadas em, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Medição de resultados e encaminhamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. O PADRÃO QUE PROFISSIONAIS SÉRIOS MANTÊM
 
-Praticar com boas práticas é o padrão que a sociedade espera — e que profissionais sérios mantêm. Essa é a tese de fechamento do texto-base, e este tópico a formula como o balanço do módulo de evidências inteiro: as boas práticas são o desenho público da responsabilidade profissional. O padrão tem um destinatário triplo: a pessoa atendida, que recebe um cuidado examinável; a profissão, cuja
+Prática reflexiva melhora resultados ao longo do tempo com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como o balanço do módulo de evidências inteiro: as boas práticas são o desenho público da responsabilidade profissional. O padrão tem um destinatário triplo: a pessoa atendida, que recebe um cuidado examinável; a profissão, cuja
 
 confiança pública depende de que cada praticante sustente o padrão; e o próprio profissional, cuja prática só se sustenta no longo prazo dentro dele. Cada componente da síntese — avaliação, consentimento, suporte, medição, encaminhamento — protege os três destinatários simultaneamente. Note que o padrão não é uma lista de burocracias: é a arquitetura mínima da confiança. O profissional que a mantém pode responder, a qualquer
 
 tempo, às três perguntas que sustentam a prática com influência: o que você fez, com que fundamento, e como sabe que funcionou? Por fim, o padrão mantido fecha o módulo ligando evidência a caráter: as boas práticas são a forma operacional da responsabilidade — e a sociedade que confia o seu sofrimento a profissionais da influência espera exatamente isso deles. Dessa forma, O padrão que
 
-profissionais — trabalhado aqui a partir de boas práticas baseadas em — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O padrão que profissionais no contexto de boas práticas baseadas em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a
+profissionais — trabalhado aqui a partir de boas práticas baseadas em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O padrão que profissionais no contexto de boas práticas baseadas em, o aluno amplia seu repertório de leitura da realidade clínica e passa a
 
-reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em O padrão que profissionais dentro de boas práticas baseadas em tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com O padrão que profissionais, no estudo de boas práticas
+reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O padrão que profissionais sérios mantêm também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo. Esse cuidado com O padrão que profissionais, no estudo de boas práticas
 
-baseadas em, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a O padrão que profissionais em boas práticas baseadas em que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+baseadas em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a O padrão que profissionais em boas práticas baseadas em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 6. ATIVIDADE E LEITURA
 
@@ -432,9 +432,9 @@ o que a pessoa prefere — declarados em três colunas antes da composição. O 
 
 A leitura deve terminar como decisão documentada. Por último, redija um parágrafo sobre o padrão público da boa prática, declarando as três perguntas que você saberá responder a qualquer tempo. O parágrafo deve concluir com a frase de compromisso que você inscreveria no seu plano de prática. Dessa forma, Atividade e leitura — trabalhado aqui a partir de boas práticas
 
-baseadas em — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de boas práticas baseadas em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+baseadas em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de boas práticas baseadas em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de boas práticas baseadas em, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em boas práticas baseadas em.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de boas práticas baseadas em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em boas práticas baseadas em.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de boas práticas baseadas em tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de boas práticas baseadas em também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`
 ];

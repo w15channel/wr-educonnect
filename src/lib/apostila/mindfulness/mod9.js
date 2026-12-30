@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ESTADO DA ARTE DA PESQUISA
+  `ESTADO DA ARTE DA PESQUISA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. UMA PESQUISA VASTA E CRESCENTE
 
-A pesquisa em mindfulness é vasta e crescente: ensaios clínicos, neurociência, saúde pública. A aula apresenta o estado da arte — o que se sabe, limites atuais, agendas futuras — com honestidade sobre controvérsias. Estado da arte conhecido orienta prática contemporânea responsável. A pesquisa em mindfulness é vasta e crescente: ensaios clínicos, neurociência, saúde pública. Essa é a enumeração inaugural do texto-base.
+A pesquisa em mindfulness é vasta e crescente: ensaios clínicos, neurociência, saúde pública. A aula apresenta o estado da arte — o que se sabe, limites atuais, agendas futuras — com honestidade sobre controvérsias. Estado da arte conhecido orienta prática contemporânea responsável. Escuta atenta evita equívocos frequentes com método com critério ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus três territórios formam o mapa do campo científico contemporâneo. Os ensaios clínicos são o primeiro território: os desenhos controlados medindo os efeitos dos programas nos desfechos de saúde — a evidência de eficácia construída estudo a estudo. A neurociência é o segundo território: os correlatos cerebrais e fisiológicos da prática — os mecanismos corporais que os ensaios apenas sugerem.
 
@@ -18,7 +18,7 @@ a pergunta inaugural diante do campo é a do mapa: os três territórios estão 
 
 pesquisa vasta e — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Uma pesquisa vasta e no contexto de estado da arte da, o aluno amplia seu repertório de
 
-leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Uma pesquisa vasta e, no estudo de estado da arte da, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Uma pesquisa vasta e crescente sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. O QUE SE SABE
 
@@ -64,11 +64,11 @@ aluno de generalizações apressadas, pois cada observação passa a nascer de c
 
 5. PRÁTICA CONTEMPORÂNEA RESPONSÁVEL
 
-Estado da arte conhecido orienta prática contemporânea responsável. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é a bússola da conduta. A orientação se verifica nos sinais: o facilitador sabendo o que a evidência sustenta antes de prometer o que ela não sustenta —; os limites declarados governando as ofertas
+Limites claros protegem o atendimento realizado com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é a bússola da conduta. A orientação se verifica nos sinais: o facilitador sabendo o que a evidência sustenta antes de prometer o que ela não sustenta —; os limites declarados governando as ofertas
 
 feitas às pessoas e às instituições —; e as controvérsias atravessadas com a honestidade que protege o campo. Cada sinal corresponde a um gesto funcionando: saber, limitar, disputar com prudência. Note que a tese fecha o arco com a enumeração inaugural: ensaios clínicos, neurociência e saúde pública conhecidos são exatamente a orientação que o fecho promete — o mapa e a bússola são o
 
-mesmo campo visto da pesquisa e da prática. Para o aluno, a verificação final é a da orientação: o estado da arte conhecido está orientando a sua prática — com a responsabilidade conferida verificavelmente nas ofertas? Por fim, a prática responsável fecha a aula ligando saber a conduta: conhecer o campo orienta o gesto — a prudência é o mapa tornado bússola profissional. Dessa forma.
+mesmo campo visto da pesquisa e da prática. Para o aluno, a verificação final é a da orientação: o estado da arte conhecido está orientando a sua prática — com a responsabilidade conferida verificavelmente nas ofertas? Perguntar com intenção clínica costuma abrir informações que a pressa em concluir tende a fechar. Escuta atenta evita conclusões apressadas e injustas com método.
 
 Prática contemporânea responsável — trabalhado aqui a partir de estado da arte da — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prática contemporânea responsável no contexto de estado da arte da, o aluno amplia seu repertório de leitura da realidade clínica e
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de estado da arte da, o aluno ampl
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de estado da arte da também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de estado da arte da.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em estado da arte da que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`INSTRUMENTOS DE AVALIAÇÃO
+  `INSTRUMENTOS DE AVALIAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ESCALAS DE ATENÇÃO PLENA, ESTRESSE E BEM-ESTAR
 
-Instrumentos validados — escalas de atenção plena, estresse, bem-estar — mensuram processos e resultados. A aula apresenta os principais instrumentos, aplicações e interpretações. Medir bem é avaliar bem — e avaliações bem-feitas orientam programas e práticas. Instrumentos adequados tornam avaliações confiáveis e úteis. Instrumentos validados — escalas de atenção plena, estresse, bem-estar — mensuram processos e resultados. Essa é a definição inaugural do texto-base.
+Instrumentos validados — escalas de atenção plena, estresse, bem-estar — mensuram processos e resultados. A aula apresenta os principais instrumentos, aplicações e interpretações. Medir bem é avaliar bem — e avaliações bem-feitas orientam programas e práticas. Instrumentos adequados tornam avaliações confiáveis e úteis. Critério claro orienta intervenções seguras com método de forma consistente ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e a sua tríade de escalas forma o inventário da mensuração atencional. As escalas de atenção plena são o primeiro instrumento: a capacidade presente medida nos seus itens — a atenção, a consciência e a aceitação relatadas pelo próprio praticante. As escalas de estresse são o segundo instrumento: a ativação e o sofrimento avaliativo medidos nos instrumentos construídos para o território
 
@@ -103,9 +103,9 @@ e a sua tríade de escalas forma o inventário da mensuração atencional. As es
 
 A aula inteira é o desenho do medir bem para avaliar bem. Para o aluno, a pergunta inaugural diante da avaliação é a do inventário: atenção plena, estresse e bem-estar estão medidos — com os instrumentos nomeados por processo e por resultado? Por fim, os instrumentos ensinam que processo e resultado se medem: atenção, estresse e bem-estar em escala — a mensuração
 
-validada é a avaliação tornado número confiável. Dessa forma, Escalas de atenção plena, — trabalhado aqui a partir de instrumentos de avaliação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escalas de atenção plena, no contexto de instrumentos de avaliação.
+validada é a avaliação tornado número confiável. Esse cuidado com Escalas de atenção plena, estresse e bem-estar sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Escalas de atenção plena, estresse e bem-estar com método.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Escalas de atenção plena,, como se faz em instrumentos de avaliação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Escalas de atenção plena, estresse e bem-estar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 2. PRINCIPAIS INSTRUMENTOS
 
@@ -151,7 +151,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. AVALIAÇÕES CONFIÁVEIS E ÚTEIS
 
-Instrumentos adequados tornam avaliações confiáveis e úteis. Medir bem é avaliar bem — e avaliações bem-feitas orientam programas e práticas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a adequação do instrumento é a condição da utilidade. A utilidade se verifica nos sinais: os programas orientados pelas avaliações bem-feitas a cada ciclo —; as práticas
+Método sustenta boas práticas de forma consistente. Observação cuidadosa reduz incertezas com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a adequação do instrumento é a condição da utilidade. A utilidade se verifica nos sinais: os programas orientados pelas avaliações bem-feitas a cada ciclo —; as práticas
 
 ajustadas pelos números confiáveis dos processos medidos —; e as instituições recebendo os resultados na linguagem que decide. Cada sinal corresponde a um gesto funcionando: aplicar, interpretar, comunicar. Note que a tese fecha o arco com a definição inaugural: as escalas de atenção plena, estresse e bem-estar mensurando processos e resultados são exatamente as avaliações confiáveis e úteis que o fecho promete — o inventário
 
@@ -173,16 +173,16 @@ como orientação de programas, declarando o instrumento que você aplicará pri
 
 do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de instrumentos de avaliação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em instrumentos de avaliação, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de instrumentos de avaliação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de instrumentos de avaliação.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de instrumentos de avaliação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com fundamentação adequada. Esse cuidado com Atividade e leitura, no estudo de instrumentos de avaliação.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em instrumentos de avaliação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`LEITURA CRÍTICA DE ESTUDOS
+  `LEITURA CRÍTICA DE ESTUDOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DESENHOS, AMOSTRAS, MEDIDAS E VIESES
 
-Ler estudos criticamente — desenhos, amostras, medidas, vieses — é competência de profissionais científicos. A aula treina leitura crítica e comunicação honesta de resultados. Leitura crítica protege o campo de exageros — e proteger o campo é proteger quem pratica. Ler estudos criticamente — desenhos, amostras, medidas, vieses — é competência de profissionais científicos. Essa é a definição inaugural do texto-base.
+Ler estudos criticamente — desenhos, amostras, medidas, vieses — é competência de profissionais científicos. A aula treina leitura crítica e comunicação honesta de resultados. Leitura crítica protege o campo de exageros — e proteger o campo é proteger quem pratica. A supervisão protege a prática realizada com método com critério ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e a sua enumeração quádrupla forma o roteiro da leitura que protege. Os desenhos são o primeiro objeto da leitura: a arquitetura do estudo nomeada — quem foi comparado com quem, por quanto tempo, com que controles desenhados. As amostras são o segundo objeto: quem entrou no estudo e quem ficou fora dele — a população nomeada atrás de cada afirmação.
 
@@ -190,9 +190,9 @@ As medidas são o terceiro objeto: como os desfechos foram registrados — os in
 
 são os dois gestos desdobrados. A aula inteira é o desenho do ler que protege o campo. Para o aluno, a pergunta inaugural diante do estudo é a do roteiro: desenhos, amostras, medidas e vieses foram lidos — com os quatro objetos nomeados antes da conclusão? Por fim, a leitura crítica ensina que estudo se lê em quatro frentes: desenho, amostra, medida — os vieses
 
-nomeados são a confiança tornado julgamento fundamentado. Dessa forma, Desenhos, amostras, medidas e — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desenhos, amostras, medidas e no contexto de leitura crítica de estudos, o
+nomeados são a confiança tornado julgamento fundamentado. Dessa forma, Desenhos, amostras, medidas e vieses deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Desenhos, amostras, medidas e no contexto de leitura crítica de estudos, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Desenhos, amostras, medidas e, no estudo de leitura crítica de estudos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Desenhos, amostras, medidas e vieses sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. TREINO DE LEITURA CRÍTICA
 
@@ -224,17 +224,17 @@ tempo em Comunicação honesta de resultados, como se faz em leitura crítica de
 
 4. PROTEÇÃO DO CAMPO CONTRA EXAGEROS
 
-Leitura crítica protege o campo de exageros — e proteger o campo é proteger quem pratica. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da primeira metade da aula: a proteção é a leitura tornado conduta coletiva. A proteção se verifica nos sinais: os estudos populares lidos com os quatro objetos antes
+Revisar condutas com honestidade fortalece a competência técnica com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da primeira metade da aula: a proteção é a leitura tornado conduta coletiva. A proteção se verifica nos sinais: os estudos populares lidos com os quatro objetos antes
 
 de virarem promessa em sala —; as afirmações exageradas desmontadas nas discussões de grupo com as fichas comparáveis —; e os praticantes recebendo as ofertas na medida exata do que a evidência sustenta. Cada sinal corresponde a um objeto do roteiro funcionando: o desenho lido, a amostra nomeada, o viés declarado. Note que a proteção é a ponte entre a
 
 leitura e a ética: o exagero não é apenas um erro científico — é uma promessa quebrada ao praticante. Quem lê criticamente protege a confiança sobre a qual o campo inteiro se apoia. Para o aluno, a verificação final é a da proteção: a sua leitura dispõe do roteiro dos quatro objetos — protegendo o campo verificavelmente das promessas exageradas?
 
-Por fim, a leitura crítica fecha a proteção ligando método a confiança: proteger o campo é proteger quem pratica — o roteiro de leitura é o escudo tornado hábito. Dessa forma, Proteção do campo contra — trabalhado aqui a partir de leitura crítica de estudos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a leitura crítica fecha a proteção ligando método a confiança: proteger o campo é proteger quem pratica — o roteiro de leitura é o escudo tornado hábito. Dessa forma, Proteção do campo contra exageros deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Proteção do campo contra no contexto de leitura crítica de estudos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Proteção do campo contra, no estudo de leitura crítica de estudos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Proteção do campo contra exageros, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Proteção do campo contra exageros com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Proteção do campo contra, como se faz em leitura crítica de estudos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Proteção do campo contra exageros sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. PROFISSIONAIS CIENTÍFICOS
 
@@ -263,13 +263,13 @@ condução do trabalho profissional. Ao aprofundar Atividade e leitura no contex
 Com o roteiro da leitura crítica instalado, o aluno passa a examinar cada estudo novo com as mesmas quatro perguntas, sem depender da memória ou do entusiasmo do momento. Esse hábito protege as promessas feitas em sala e sustenta a confiança de quem recebe as práticas, pois cada afirmação sobre a evidência nasce do desenho lido, da amostra nomeada e dos vieses declarados.
 
 É esse cuidado com o desenho, a amostra, a medida e o viés que diferencia o profissional que repete manchetes do profissional que julga evidências com critério próprio. A leitura crítica, assim treinada a cada estudo, transforma-se no escudo permanente do campo: protege os praticantes das promessas exageradas e guarda para a prática aquilo que a ciência sustenta, sem menos e sem mais.`,
-`ATUALIZAÇÃO CONTINUADA
+  `ATUALIZAÇÃO CONTINUADA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. UM CAMPO QUE SE ATUALIZA
 
-O campo se atualiza: novas pesquisas, programas, adaptações. A aula apresenta rotinas de formação continuada, fontes confiáveis e comunidades de prática. Profissionais atualizados praticam com segurança — e segurança é o padrão que o campo merece. Estudo continuado é marca de excelência profissional. O campo se atualiza: novas pesquisas, programas, adaptações. Essa é a tríade inaugural do texto-base, e os seus
+O campo se atualiza: novas pesquisas, programas, adaptações. A aula apresenta rotinas de formação continuada, fontes confiáveis e comunidades de prática. Profissionais atualizados praticam com segurança — e segurança é o padrão que o campo merece. Estudo continuado é marca de excelência profissional. Estudo contínuo qualifica a escuta profissional com método. Essa é a tríade inaugural do texto-base, e os seus
 
 três movimentos formam o desenho do campo vivo que não para. As novas pesquisas são o primeiro movimento: os estudos publicados a cada ano renovando o estado da arte — o mapa do tópico anterior redesenhado pelas mãos dos pesquisadores. Os novos programas são o segundo movimento: os protocolos desenhados para territórios novos — as adaptações institucionais ampliando o alcance do campo.
 
@@ -277,9 +277,9 @@ E as novas adaptações são o terceiro movimento: as formas redesenhadas que a 
 
 A aula inteira é o desenho do profissional que acompanha o movimento. Para o aluno, a pergunta inaugural diante do campo é a do acompanhamento: novas pesquisas, programas e adaptações estão na sua rotina de leitura — com os três movimentos nomeados? Por fim, o campo ensina que atualizar é acompanhar o movimento: pesquisar, programar e adaptar — o profissional parado
 
-é o que o campo vivo deixa para trás. Dessa forma, Um campo que se — trabalhado aqui a partir de atualização continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Um campo que se no contexto de atualização continuada.
+é o que o campo vivo deixa para trás. Dessa forma, Um campo que se atualiza deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Um campo que se atualiza de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Um campo que se dentro de atualização continuada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Um campo que se atualiza também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 2. ROTINAS DE FORMAÇÃO CONTINUADA
 
@@ -293,7 +293,7 @@ Dessa forma, Rotinas de formação continuada — trabalhado aqui a partir de at
 
 clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Rotinas de formação continuada, como se faz em atualização continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Rotinas de formação continuada dentro de
 
-atualização continuada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Rotinas de formação continuada, no estudo de atualização continuada, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+atualização continuada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dia após dia, a prática consistente nasce de observação cuidadosa, supervisão adequada, estudo contínuo dos casos acompanhados e disposição permanente para revisar condutas diante de novos sinais de forma consistente com registro cuidadoso ao longo do tempo.
 
 3. FONTES CONFIÁVEIS
 
@@ -325,17 +325,17 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. SEGURANÇA COMO PADRÃO DO CAMPO
 
-Profissionais atualizados praticam com segurança — e segurança é o padrão que o campo merece. Estudo continuado é marca de excelência profissional. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a atualização é a condição da segurança. A segurança se verifica nos sinais: as condutas renovadas pelas pesquisas novas lidas nas rotinas fixas —.
+Estudar casos com método transforma experiências individuais em repertório técnico reutilizável com segurança com método. Registro cuidadoso sustenta decisões clínicas com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a atualização é a condição da segurança. A segurança se verifica nos sinais: as condutas renovadas pelas pesquisas novas lidas nas rotinas fixas —.
 
 as fontes confiáveis filtrando o que entra na sala antes de virar instrução —; e as comunidades calibrando os facilitadores nos encontros regulares desenhados. Cada sinal corresponde a um gesto funcionando: atualizar, filtrar, calibrar. Note que a tese fecha o arco com a tríade inaugural: novas pesquisas, programas e adaptações acompanhados são exatamente a segurança que o fecho promete — o movimento do campo e
 
 o padrão do profissional são o mesmo desenho visto das instituições e da sala. Para o aluno, a verificação final é a do padrão: a sua atualização dispõe de rotinas, fontes e comunidades — sustentando a segurança verificavelmente na condução? Por fim, a atualização fecha a aula ligando estudo a segurança: o campo merece o padrão da atualização — o estudo continuado é a marca
 
-de excelência tornado rotina. Dessa forma, Segurança como padrão do — trabalhado aqui a partir de atualização continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Segurança como padrão do no contexto de atualização continuada, o aluno amplia seu repertório de leitura da
+de excelência tornado rotina. Dessa forma, Segurança como padrão do campo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Segurança como padrão do no contexto de atualização continuada, o aluno amplia seu repertório de leitura da
 
-realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Segurança como padrão do, no estudo de atualização continuada, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Segurança como padrão do, como se
+realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Segurança como padrão do campo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Investir tempo em Segurança como padrão do, como se
 
-faz em atualização continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Segurança como padrão do dentro de atualização continuada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+faz em atualização continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Segurança como padrão do campo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ Ao aprofundar a leitura e a atividade no contexto da atualização continuada, o
 Cada conceito consolidado nessa rotina será retomado, ampliado e aplicado em situações reais de condução, pois a atualização transforma a leitura em critério permanente de trabalho. Esse aprofundamento protege o facilitador de generalizações apressadas, porque cada novidade do campo passa a nascer de fontes confiáveis, de escuta atenta das comunidades de prática e de registro cuidadoso do próprio percurso profissional.
 
 Esse conjunto de atenção à atualização continuada sustenta uma prática mais consistente, porque organiza a observação das novidades, orienta a escuta das comunidades e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento. É esse estudo permanente que diferencia o facilitador apenas informado do facilitador tecnicamente atualizado, capaz de aprender com cada pesquisa nova e de rever as condutas quando a evidência pede.`,
-`BOAS PRÁTICAS
+  `BOAS PRÁTICAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. FIDELIDADE, AVALIAÇÃO E ÉTICA UNIDAS
 
-Boas práticas unem fidelidade aos mecanismos, avaliação contínua e responsabilidade ética. A aula sintetiza condutas recomendadas — formação, condução, avaliação, encaminhamento. Boas práticas transformam atenção em cuidado — e cuidado em resultados que duram. Padrões claros orientam condutas profissionais seguras. Boas práticas unem fidelidade aos mecanismos, avaliação contínua e responsabilidade ética. Essa é a tríade inaugural do texto-base, e as
+Boas práticas unem fidelidade aos mecanismos, avaliação contínua e responsabilidade ética. A aula sintetiza condutas recomendadas — formação, condução, avaliação, encaminhamento. Boas práticas transformam atenção em cuidado — e cuidado em resultados que duram. Padrões claros orientam condutas profissionais seguras. A supervisão regular protege a qualidade do trabalho realizado com método. Essa é a tríade inaugural do texto-base, e as
 
 suas três pernas formam o tripé sobre o qual a condução segura se sustenta. A fidelidade aos mecanismos é a primeira perna: a forma podendo mudar com o contexto, o mecanismo nomeado permanecendo intocado atrás de cada redesenho. A avaliação contínua é a segunda perna: os processos e os resultados medidos nos marcos desenhados, com as interpretações proporcionais. E a
 
@@ -364,9 +364,9 @@ responsabilidade ética é a terceira perna: o consentimento, os escopos e os li
 
 módulo de facilitação. Para o aluno, a pergunta inaugural diante da própria condução é a do tripé: fidelidade, avaliação e ética estão de pé — com as três pernas verificadas na última sessão? Por fim, as boas práticas ensinam que conduzir bem é tripé: preservar o mecanismo, medir o processo — a ética governando os dois, o cuidado se sustenta
 
-sobre as três pernas. Dessa forma, Fidelidade, avaliação e ética — trabalhado aqui a partir de boas práticas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Fidelidade, avaliação e ética no contexto de boas práticas, o aluno amplia
+sobre as três pernas. Dessa forma, Fidelidade, avaliação e ética unidas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Fidelidade, avaliação e ética no contexto de boas práticas, o aluno amplia
 
-seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Fidelidade, avaliação e ética, no estudo de boas práticas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Fidelidade, avaliação e ética unidas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. CONDUTAS DE FORMAÇÃO E CONDUÇÃO
 
@@ -376,11 +376,11 @@ e nas comunidades de prática. A condução percorre os seus gestos: o roteiro l
 
 o código mínimo da sala. A síntese nomeia o que os módulos treinaram um a um. Para o aluno, o desenho declara as condutas do caso: os gestos nomeados por frente, com os padrões correspondentes registrados no protocolo pessoal de facilitação. Por fim, as condutas ensinam que formar e conduzir são regras: praticar-se, atualizar-se — ensaiar, convidar, o padrão é o treino inteiro tornado conduta.
 
-Dessa forma, Condutas de formação e — trabalhado aqui a partir de boas práticas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Condutas de formação e no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade
+Dessa forma, Condutas de formação e condução deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Condutas de formação e no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade
 
-clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Condutas de formação e, como se faz em boas práticas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Condutas de formação e dentro de
+clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Condutas de formação e condução significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente. Esse aprofundamento em Condutas de formação e dentro de
 
-boas práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Condutas de formação e, no estudo de boas práticas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+boas práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Condutas de formação e condução sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 3. CONDUTAS DE AVALIAÇÃO E ENCAMINHAMENTO
 
@@ -390,39 +390,39 @@ O encaminhamento percorre os seus gestos: os sinais lidos com os critérios decl
 
 executado como padrão cotidiano. A boa prática é o ciclo tornado hábito. Para o aluno, o desenho declara as condutas do caso: os quatro gestos nomeados por programa, com os protocolos correspondentes registrados e conferidos por ciclo. Por fim, as condutas ensinam que avaliar e encaminhar fecham o ciclo: medir, interpretar — sinalizar, mapear, o padrão completo é o cuidado desenhado de ponta a ponta.
 
-Dessa forma, Condutas de avaliação e — trabalhado aqui a partir de boas práticas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Condutas de avaliação e no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa
+Dessa forma, Condutas de avaliação e encaminhamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Condutas de avaliação e no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa
 
-a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Condutas de avaliação e, no estudo de boas práticas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Condutas de avaliação e, como se faz em boas práticas.
+a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Condutas de avaliação e encaminhamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Investir tempo em Condutas de avaliação e encaminhamento com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Condutas de avaliação e dentro de boas práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Condutas de avaliação e encaminhamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. ATENÇÃO QUE SE TRANSFORMA EM CUIDADO
 
-Boas práticas transformam atenção em cuidado — e cuidado em resultados que duram. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a transformação é o produto do tripé em funcionamento. A transformação se verifica nos sinais: a atenção treinada do facilitador virando o cuidado desenhado da sala —; o cuidado virando os resultados medidos
+Decisões fundamentadas protegem a pessoa atendida e o profissional ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a transformação é o produto do tripé em funcionamento. A transformação se verifica nos sinais: a atenção treinada do facilitador virando o cuidado desenhado da sala —; o cuidado virando os resultados medidos
 
 nos instrumentos adequados —; e os resultados durando pela avaliação contínua que os revisa nos marcos. Cada sinal corresponde a uma perna do tripé funcionando: a fidelidade preserva, a avaliação confere, a ética governa. Note que a tese fecha o arco com a tríade inaugural: fidelidade, avaliação contínua e responsabilidade ética unidas são exatamente a transformação que o fecho promete — o tripé e a
 
 duração são o mesmo desenho visto da conduta e do tempo. Para o aluno, a verificação final é a da transformação: a sua atenção como facilitador está virando cuidado desenhado — com os resultados durando verificavelmente? Por fim, as boas práticas fecham a aula ligando atenção a duração: transformar é o verbo do tripé — o cuidado que dura é a atenção tornado padrão profissional.
 
-Dessa forma, Atenção que se transforma — trabalhado aqui a partir de boas práticas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atenção que se transforma no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa
+Esse cuidado com Atenção que se transforma em cuidado sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atenção que se transforma no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa
 
-a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atenção que se transforma, no estudo de boas práticas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atenção que se transforma, como se faz em boas práticas.
+a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atenção que se transforma em cuidado sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Atenção que se transforma em cuidado ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atenção que se transforma dentro de boas práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atenção que se transforma em cuidado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 5. PADRÕES CLAROS PARA CONDUTAS SEGURAS
 
-Padrões claros orientam condutas profissionais seguras. Essa é a frase-síntese final do texto-base, e este tópico a formula como o ethos da aula: a clareza do padrão é o que torna a conduta executável. O padrão se verifica na cadeia: a tríade nomeada funcionando como a lista de verificação de cada sessão —; as quatro condutas registradas como o protocolo pessoal do facilitador —.
+Estudo contínuo qualifica a escuta profissional. Essa é a frase-síntese final do texto-base, e este tópico a formula como o ethos da aula: a clareza do padrão é o que torna a conduta executável. O padrão se verifica na cadeia: a tríade nomeada funcionando como a lista de verificação de cada sessão —; as quatro condutas registradas como o protocolo pessoal do facilitador —.
 
 e a transformação em cuidado conferida nos resultados que duram. Cada elo corresponde a um nível do padrão: verificar, protocolar, transformar. Note que a síntese fecha o arco com a facilitação inteira: os módulos de condução, linguagem, grupos, segurança e encaminhamentos convergem aqui como padrões claros. O módulo final desenha a integração de tudo isso na vida do facilitador formado: o plano pessoal.
 
 os casos, a supervisão e a ética vivida. Para o aluno, a verificação final é a da clareza: consigo verificar a minha condução pelo tripé em qualquer sessão — com o protocolo correspondente registrado? Por fim, os padrões claros fecham a aula ligando clareza a segurança: o padrão conhecido orienta a conduta — a boa prática é o código tornado gesto cotidiano.
 
-Dessa forma, Padrões claros para condutas — trabalhado aqui a partir de boas práticas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Padrões claros para condutas no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e
+Dessa forma, Padrões claros para condutas seguras deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Padrões claros para condutas no contexto de boas práticas, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Padrões claros para condutas dentro de boas práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Padrões claros para condutas, no estudo de boas práticas.
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Padrões claros para condutas seguras também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente. Investir tempo em Padrões claros para condutas seguras ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Padrões claros para condutas, como se faz em boas práticas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Padrões claros para condutas seguras significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade 
 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em boas práticas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura
 
-dentro de boas práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em boas práticas que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+dentro de boas práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em boas práticas que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

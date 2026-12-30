@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`SUPERVISÃO E FEEDBACK
+  `SUPERVISÃO E FEEDBACK
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. SUPERVISÃO MANTÉM A PRÁTICA CALIBRADA
 
-Supervisão mantém a prática calibrada: discutir casos, rever técnicas, receber feedback estruturado. A aula apresenta formatos de supervisão para hipnose, uso produtivo de feedback e desenvolvimento de competências por prática deliberada. Ninguém pratica com influência bem sozinho — supervisão é humildade técnica organizada. Supervisão mantém a prática calibrada: discutir casos, rever técnicas, receber feedback estruturado. Essa é a formulação do texto-base desta aula.
+Supervisão mantém a prática calibrada: discutir casos, rever técnicas, receber feedback estruturado. A aula apresenta formatos de supervisão para hipnose, uso produtivo de feedback e desenvolvimento de competências por prática deliberada. Ninguém pratica com influência bem sozinho — supervisão é humildade técnica organizada. Prática reflexiva melhora resultados ao longo do tempo ao longo do tempo. Essa é a formulação do texto-base desta aula.
 
 e seus três gestos formam o desenho completo: o caso discutido, a técnica revista, o retorno recebido com estrutura. A calibração é o conceito central: como todo instrumento de medida, o profissional se desvia com o uso — as formulações repetidas por hábito, as técnicas favoritas aplicadas por afinidade, as fronteiras deslocadas imperceptivelmente. A supervisão é o processo de recalibração permanente: outro olhar.
 
@@ -16,9 +16,9 @@ com método, comparando o trabalho realizado com o trabalho desenhado. Note que 
 
 ao mesmo tempo, observar a própria condução. Para o aluno, a pergunta inaugural é a da calibração presente: que estruturas mantêm hoje a minha prática examinada — e o que acontece com ela sem nenhuma? Por fim, a supervisão ensina que ninguém pratica com influência bem sozinho: supervisão é humildade técnica organizada — o dispositivo que transforma a experiência solta em ofício examinado.
 
-Dessa forma, Supervisão mantém a prática — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Supervisão mantém a prática no contexto de supervisão e feedback, o aluno amplia seu repertorio
+Investir tempo em Supervisão mantém a prática calibrada significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Supervisão mantém a prática no contexto de supervisão e feedback, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Supervisão mantém a prática, no estudo de supervisão e feedback, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Supervisão mantém a prática calibrada significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. FORMATOS DE SUPERVISÃO PARA HIPNOSE
 
@@ -30,9 +30,9 @@ Note que a hipnose tem as suas especificidades de supervisão: as falas literais
 
 Para o aluno, o formato inicial é o da supervisão individual com exame de falas: induções, sugestões e desligamentos trazidos em material examinável — a base sobre a qual a calibragem se constrói. Por fim, os formatos ensinam que supervisionar hipnose é supervisionar linguagem em ação: o desenho deve incluir o material verbal, e não apenas os relatos sobre ele.
 
-Dessa forma, Formatos de supervisão para — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Formatos de supervisão para no contexto de supervisão e feedback, o aluno amplia seu repertorio
+Investir tempo em Formatos de supervisão para hipnose significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Formatos de supervisão para no contexto de supervisão e feedback, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Formatos de supervisão para, no estudo de supervisão e feedback, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Formatos de supervisão para hipnose significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 3. USO PRODUTIVO DE FEEDBACK
 
@@ -42,11 +42,11 @@ O uso produtivo de feedback é a competência do supervisionado, e este tópico 
 
 que justifica cada devolução transformou a supervisão em tribunal onde ele é o advogado — e o tribunal absolve sempre. A postura produtiva é a do artesão que examina a ferramenta: o feedback é informação sobre o trabalho, e não sobre o valor do profissional. Para o aluno, a regra é a da conversão imediata: cada sessão de supervisão termina com a lista dos ajustes
 
-que entrarão nas próximas sessões — verificáveis na supervisão seguinte. Por fim, o uso produtivo ensina que o feedback é matéria-prima de treino: receber bem é metade da competência — a outra metade é praticar deliberadamente o que foi devolvido. Dessa forma, Uso produtivo de feedback — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteudo da aula e
+que entrarão nas próximas sessões — verificáveis na supervisão seguinte. Por fim, o uso produtivo ensina que o feedback é matéria-prima de treino: receber bem é metade da competência — a outra metade é praticar deliberadamente o que foi devolvido. Dessa forma, Uso produtivo de feedback — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteúdo da aula e
 
-se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Uso produtivo de feedback no contexto de supervisão e feedback, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Uso produtivo de feedback dentro
+se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Uso produtivo de feedback no contexto de supervisão e feedback, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Uso produtivo de feedback dentro
 
-de supervisão e feedback tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Tratar Uso produtivo de feedback em supervisão e feedback com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+de supervisão e feedback também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Tratar Uso produtivo de feedback em supervisão e feedback com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 4. DESENVOLVIMENTO POR PRÁTICA DELIBERADA
 
@@ -56,25 +56,25 @@ a condução do desligamento —; opera com dificuldade calibrada — nem a zona
 
 o ciclo com o feedback: a devolução identifica o componente, o treino deliberado o exercita, a supervisão verifica o ganho — e o ciclo recomeça no próximo ponto fraco. É exatamente esse ciclo, repetido ao longo da carreira, que a aula de atualização continuada desenhou como sistema. Para o aluno, o plano de desenvolvimento declara os componentes em treino: o gesto, o formato de exercício.
 
-o prazo e a verificação — examináveis como qualquer plano. Por fim, a prática deliberada ensina que a competência se constrói em ciclos dirigidos: feedback identifica, treino exercita, supervisão verifica — o motor silencioso da maestria. Dessa forma, Desenvolvimento por prática deliberada — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteudo da aula e se transforma em
+o prazo e a verificação — examináveis como qualquer plano. Por fim, a prática deliberada ensina que a competência se constrói em ciclos dirigidos: feedback identifica, treino exercita, supervisão verifica — o motor silencioso da maestria. Dessa forma, Desenvolvimento por prática deliberada — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Desenvolvimento por prática deliberada no contexto de supervisão e feedback, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Desenvolvimento por prática deliberada, como se faz em
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desenvolvimento por prática deliberada no contexto de supervisão e feedback, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Desenvolvimento por prática deliberada, como se faz em
 
-supervisão e feedback, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Desenvolvimento por prática deliberada dentro de supervisão e feedback tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+supervisão e feedback, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Desenvolvimento por prática deliberada dentro de supervisão e feedback também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 5. HUMILDADE TÉCNICA ORGANIZADA
 
-Ninguém pratica com influência bem sozinho — supervisão é humildade técnica organizada. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese do módulo: a supervisão não é um favor que o profissional recebe, é a estrutura que a sua própria limitação exige. A humildade técnica tem um fundamento cognitivo que o aluno deve reconhecer: quem
+Escuta atenta evita equívocos frequentes de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese do módulo: a supervisão não é um favor que o profissional recebe, é a estrutura que a sua própria limitação exige. A humildade técnica tem um fundamento cognitivo que o aluno deve reconhecer: quem
 
 está dentro da relação hipnótica — absorvido na condução, atento ao paciente — não dispõe dos recursos para observar a própria condução com distanciamento. A cegueira de ponto cego é estrutural, e não moral: todo profissional a tem, e a supervisão é o desenho institucional que a compensa. Recusar a supervisão não é confiança: é a decisão de praticar com os pontos cegos permanentemente ativos.
 
 Note que a organização da humildade tem os seus direitos: o supervisor experiente, a cadência regular, o material examinável, o contrato de supervisão com as suas fronteiras. A humildade desorganizada — a conversa informal com um colega — não calibra nada. Para o aluno, a verificação final é a da estrutura permanente: a minha supervisão está desenhada, agendada e com material —
 
-ou depende da boa vontade do momento? Por fim, a humildade organizada fecha a aula ligando limitação a desenho: o profissional sério constrói os dispositivos que compensam os seus pontos cegos — e a supervisão é o primeiro deles. Dessa forma, Humildade técnica organizada — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteudo da aula e
+ou depende da boa vontade do momento? Por fim, a humildade organizada fecha a aula ligando limitação a desenho: o profissional sério constrói os dispositivos que compensam os seus pontos cegos — e a supervisão é o primeiro deles. Dessa forma, Humildade técnica organizada — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteúdo da aula e
 
-se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Humildade técnica organizada no contexto de supervisão e feedback, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Humildade técnica organizada dentro de supervisão
+se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Humildade técnica organizada no contexto de supervisão e feedback, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Humildade técnica organizada dentro de supervisão
 
-e feedback tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Humildade técnica organizada, no estudo de supervisão e feedback, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+e feedback também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Humildade técnica organizada, no estudo de supervisão e feedback, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,20 +82,20 @@ Desenhe o contrato de supervisão da sua prática hipotética: formato, cadênci
 
 de fala literal a examinar. A apresentação deve caber no tempo de uma sessão de supervisão. Em seguida, tome um feedback hipotético recebido e produza o seu uso produtivo: a separação entre estilo e correção técnica, os ajustes declarados e o plano de prática deliberada correspondente. O uso deve terminar com a verificação agendada. Por último, redija um parágrafo sobre um ponto cego profissional hipotético
 
-seu e o dispositivo de supervisão que o compensaria, declarando a humildade organizada que você adotará. O parágrafo deve concluir com a pergunta de calibração que você fará a cada período da prática. Dessa forma, Atividade e leitura — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para
+seu e o dispositivo de supervisão que o compensaria, declarando a humildade organizada que você adotará. O parágrafo deve concluir com a pergunta de calibração que você fará a cada período da prática. Dessa forma, Atividade e leitura — trabalhado aqui a partir de supervisão e feedback — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de supervisão e feedback, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em supervisão e feedback, significa construir uma base
+a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de supervisão e feedback, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em supervisão e feedback, significa construir uma base
 
-solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de supervisão e feedback tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo
+sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de supervisão e feedback também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo
 
-de supervisão e feedback, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em supervisão e feedback que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`DOCUMENTAÇÃO E REGISTROS
+de supervisão e feedback, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em supervisão e feedback que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `DOCUMENTAÇÃO E REGISTROS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DOCUMENTAR CUIDADO, PROTEGER TODOS
 
-Registros de sessão — objetivos, técnicas, respostas, planos — documentam cuidado e protegem todos. A aula apresenta padrões de documentação, sigilo e guarda de registros e o uso de dados para acompanhamento. Registrar bem é cuidar no tempo — e responder tecnicamente pelo que se faz. Registros de sessão — objetivos, técnicas, respostas, planos — documentam cuidado e protegem todos. Essa é a formulação
+Registros de sessão — objetivos, técnicas, respostas, planos — documentam cuidado e protegem todos. A aula apresenta padrões de documentação, sigilo e guarda de registros e o uso de dados para acompanhamento. Registrar bem é cuidar no tempo — e responder tecnicamente pelo que se faz. Teoria orienta a prática cotidiana realizada com método com critério ao longo do tempo. Essa é a formulação
 
 do texto-base desta aula, e seus três substantivos formam o sistema: o registro documenta o que foi feito — cuidado tornado examinável —; e protege a pessoa, o profissional e a instituição — os três lados do ato clínico. A documentação protege a pessoa porque torna o trabalho reconstruível: o que foi prometido, o que foi feito, o que foi decidido — a sua memória
 
@@ -103,9 +103,9 @@ institucional fora da cabeça do operador. Protege o profissional porque demonst
 
 A sessão sem registro é uma sessão que só existe na lembrança de quem a conduziu — e lembranças, como os módulos de memória ensinaram, são reconstruções permeáveis. Para o aluno, a pergunta inaugural é a da reconstrução: este caso poderia ser examinado, por quem de direito, a partir dos meus registros — ou só existe na minha memória? Por fim.
 
-a documentação ensina que registrar é cuidar no tempo: o documento é o cuidado que continua examinável depois que a sessão termina. Dessa forma, Documentar cuidado, proteger todos — trabalhado aqui a partir de documentação e registros — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+a documentação ensina que registrar é cuidar no tempo: o documento é o cuidado que continua examinável depois que a sessão termina. Dessa forma, Documentar cuidado, proteger todos — trabalhado aqui a partir de documentação e registros — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Documentar cuidado, proteger todos no contexto de documentação e registros, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Documentar cuidado, proteger todos em documentação e registros faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Ao aprofundar Documentar cuidado, proteger todos no contexto de documentação e registros, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Documentar cuidado, proteger todos em documentação e registros faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. PADRÕES DE DOCUMENTAÇÃO
 
@@ -115,11 +115,11 @@ as declarações da pessoa, os direitos afirmados e as revalidações. O plano r
 
 Os registros de resultados incluem: as medidas dos marcos, os registros de comportamento, as decisões de continuidade, ajuste ou encaminhamento — com as justificativas. Note que o padrão é proporcional: suficiente para reconstruir e responsabilizar, sem o excesso que viola a intimidade ou consome o tempo do cuidado. Cada elemento tem a sua razão declarada — e elementos sem razão não entram no padrão.
 
-Para o aluno, a ficha mínima é um documento de trabalho: os elementos acima, adaptados ao seu contexto e ao marco legal aplicável — examináveis pela supervisão. Dessa forma, Padrões de documentação — trabalhado aqui a partir de documentação e registros — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Para o aluno, a ficha mínima é um documento de trabalho: os elementos acima, adaptados ao seu contexto e ao marco legal aplicável — examináveis pela supervisão. Dessa forma, Padrões de documentação — trabalhado aqui a partir de documentação e registros — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Padrões de documentação no contexto de documentação e registros, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Padrões de documentação, no estudo de documentação e registros, sustenta uma
+o planejamento e a condução do trabalho profissional. Ao aprofundar Padrões de documentação no contexto de documentação e registros, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Padrões de documentação, no estudo de documentação e registros, sustenta uma
 
-pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Padrões de documentação, como se faz em documentação e registros, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+pratica mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Padrões de documentação, como se faz em documentação e registros, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. SIGILO E GUARDA DE REGISTROS
 
@@ -131,9 +131,9 @@ o necessário ao cuidado e à responsabilidade — nem o excesso voyeurístico, 
 
 do sigilo. Para o aluno, a verificação é tripla: quem acessa, onde se guarda, por quanto tempo — declarados no desenho do seu sistema antes do primeiro registro. Por fim, o sigilo e a guarda ensinam que o documento é um bem confiado: a pessoa entregou a sua história ao profissional — e o registro é a forma institucional dessa confiança.
 
-Dessa forma, Sigilo e guarda de — trabalhado aqui a partir de documentação e registros — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sigilo e guarda de no contexto de documentação e registros, o aluno amplia seu repertorio
+Investir tempo em Sigilo e guarda de registros significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Sigilo e guarda de no contexto de documentação e registros, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Sigilo e guarda de, como se faz em documentação e registros, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Sigilo e guarda de registros significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. USO DE DADOS PARA ACOMPANHAMENTO
 
@@ -145,13 +145,13 @@ produção de evidência sobre a prática. Note que o uso dos dados tem a sua cl
 
 Para o aluno, o plano de acompanhamento declara: que dados serão colhidos, para que decisões, com que usos declarados à pessoa — antes da primeira sessão. Por fim, o uso de dados ensina que documentar é projetar o cuidado: o registro de hoje é a decisão de amanhã — e a prática que não lê os seus próprios dados repete as suas impressões.
 
-Dessa forma, Uso de dados para — trabalhado aqui a partir de documentação e registros — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Uso de dados para no contexto de documentação e registros, o aluno amplia seu repertorio
+Investir tempo em Uso de dados para acompanhamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Uso de dados para no contexto de documentação e registros, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Uso de dados para, no estudo de documentação e registros, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Uso de dados para acompanhamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. REGISTRAR BEM É CUIDAR NO TEMPO
 
-Registrar bem é cuidar no tempo — e responder tecnicamente pelo que se faz. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a documentação é a forma temporal do cuidado — o gesto que sustenta a responsabilidade depois que a sessão acabou. Cuidar no tempo significa: o caso examinado meses
+Método sustenta boas práticas de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a documentação é a forma temporal do cuidado — o gesto que sustenta a responsabilidade depois que a sessão acabou. Cuidar no tempo significa: o caso examinado meses
 
 depois encontra o seu fio — as decisões justificadas, os ajustes registrados, os resultados medidos — e pode ser retomado, supervisionado ou auditado sem reconstruir o passado pela memória. Responder tecnicamente significa: o profissional pode prestar contas do seu trabalho com documentos — à pessoa, à equipe, à instituição, ao órgão de classe — nas três linguagens que a responsabilidade
 
@@ -159,9 +159,9 @@ exige: clínica, ética e legal. Note que a tese fecha o arco dos módulos de av
 
 o aluno, a verificação final é a da reconstrução integral: os meus casos poderiam ser lidos, por um colega autorizado, como histórias completas e responsáveis — ou são fragmentos que só eu entendo? Por fim, registrar bem fecha a aula ligando memória a responsabilidade: o profissional que documenta cuida duas vezes — na sessão, e no tempo que a sessão atravessa.
 
-Dessa forma, Registrar bem é cuidar — trabalhado aqui a partir de documentação e registros — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Registrar bem é cuidar no contexto de documentação e registros, o aluno amplia seu repertorio
+Dessa forma, Registrar bem é cuidar no tempo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Registrar bem é cuidar no contexto de documentação e registros, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Registrar bem é cuidar dentro de documentação e registros tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Registrar bem é cuidar no tempo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,20 +169,20 @@ Construa o padrão de documentação do seu contexto hipotético: avaliação, c
 
 paciente na abertura do trabalho. Em seguida, tome um conjunto fictício de registros de um processo em andamento e produza sua leitura de acompanhamento: o que os dados sustentam, que decisão os marcos autorizam, e que lacuna documental precisa ser corrigida. A leitura deve terminar como decisão justificada. Por último, redija um parágrafo sobre a documentação como cuidado no tempo, declarando o teste de reconstrução
 
-que você aplicará aos seus registros. O parágrafo deve concluir com a pergunta de responsabilidade que você fará antes de arquivar qualquer processo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de documentação e registros — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+que você aplicará aos seus registros. O parágrafo deve concluir com a pergunta de responsabilidade que você fará antes de arquivar qualquer processo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de documentação e registros — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de documentação e registros, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em documentação e registros, significa construir uma base solida para as proximas etapas da formacao.
+Ao aprofundar Atividade e leitura no contexto de documentação e registros, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em documentação e registros, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de documentação e registros tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de documentação e registros.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de documentação e registros também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de documentação e registros.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em documentação e registros que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`DERIVAÇÃO E TRABALHO EM REDE
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em documentação e registros que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `DERIVAÇÃO E TRABALHO EM REDE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ENCAMINHAR É COMPETÊNCIA CENTRAL
 
-Derivar — encaminhar a profissionais adequados — é competência central. A aula apresenta critérios de derivação, redes de cuidado locais e comunicação entre profissionais. Prática responsável é prática em rede — e redes bem articuladas protegem pessoas em todos os pontos do caminho. Derivar — encaminhar a profissionais adequados — é competência central. Essa é a tese inaugural desta aula, e sua formulação como competência
+Derivar — encaminhar a profissionais adequados — é competência central. A aula apresenta critérios de derivação, redes de cuidado locais e comunicação entre profissionais. Prática responsável é prática em rede — e redes bem articuladas protegem pessoas em todos os pontos do caminho. Observação metódica reduz riscos desnecessários no atendimento de forma consistente. Essa é a tese inaugural desta aula, e sua formulação como competência
 
 — e não como desistência — redefine o gesto: o encaminhamento bem feito é uma habilidade técnica do repertório, com os seus critérios, os seus protocolos e a sua arte comunicacional. A centralidade justifica-se pela estrutura do campo: a hipnose trabalha dentro de redes de cuidado — médicas, psicológicas, educacionais — e a fronteira do escopo é atravessada constantemente pelo material que emerge nas sessões.
 
@@ -190,9 +190,9 @@ O profissional que não sabe derivar fica preso entre duas falhas: reter o caso 
 
 local que cada profissional deve construir e manter. Derivar para um destino inexistente ou inadequado é tão falho quanto não derivar. Para o aluno, a pergunta inaugural é a do mapa: conheço a rede à qual os meus casos derivam — com nomes, escopos e fluxos — ou derivo para abstrações? Por fim, derivar ensina que encaminhar é um ato de cuidado
 
-completo: a competência de saber para onde — e como — é tão central quanto qualquer técnica indutiva. Dessa forma, Encaminhar é competência central — trabalhado aqui a partir de derivação e trabalho em — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar
+completo: a competência de saber para onde — e como — é tão central quanto qualquer técnica indutiva. Dessa forma, Encaminhar é competência central — trabalhado aqui a partir de derivação e trabalho em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
 
-Encaminhar é competência central no contexto de derivação e trabalho em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Encaminhar é competência central em derivação e trabalho em faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Encaminhar é competência central no contexto de derivação e trabalho em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Encaminhar é competência central em derivação e trabalho em faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. CRITÉRIOS DE DERIVAÇÃO
 
@@ -204,9 +204,9 @@ o limite pessoal do profissional declarado na supervisão. Note que cada critér
 
 destinos e fluxos — revistos quando a rede muda ou o escopo se amplia por formação. Por fim, os critérios de derivação ensinam que a fronteira se navega por sinais nomeados: cada sinal tem o seu destino — e o mapa completo é a condição do gesto correto. Dessa forma, Critérios de derivação — trabalhado aqui a partir de derivação e trabalho em — deixa
 
-de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Critérios de derivação no contexto de derivação e trabalho em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Critérios de derivação no contexto de derivação e trabalho em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
-Esse cuidado com Critérios de derivação, no estudo de derivação e trabalho em, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Critérios de derivação em derivação e trabalho em faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com Critérios de derivação, no estudo de derivação e trabalho em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Critérios de derivação em derivação e trabalho em faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. REDES DE CUIDADO LOCAIS
 
@@ -218,9 +218,9 @@ Note que a rede se mantém: profissionais mudam, serviços abrem e fecham, fluxo
 
 com as suas fichas — o documento que transforma a derivação de intenção em procedimento. Por fim, as redes locais ensinam que derivar é conhecer o território: o profissional integrado conhece a sua cidade de cuidado — e a pessoa nunca deriva para o nada. Dessa forma, Redes de cuidado locais — trabalhado aqui a partir de derivação e trabalho em — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Redes de cuidado locais no contexto de derivação e trabalho em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Redes de cuidado locais no contexto de derivação e trabalho em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse
 
-cuidado com Redes de cuidado locais, no estudo de derivação e trabalho em, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Redes de cuidado locais em derivação e trabalho em faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+cuidado com Redes de cuidado locais, no estudo de derivação e trabalho em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Redes de cuidado locais em derivação e trabalho em faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. COMUNICAÇÃO ENTRE PROFISSIONAIS
 
@@ -232,13 +232,13 @@ Note que a comunicação tem os seus deveres de forma: a linguagem comum mínima
 
 de retorno — desenhadas uma vez e usadas sempre, com o consentimento da pessoa cobrindo cada uma. Por fim, a comunicação entre profissionais ensina que a rede só existe onde as palavras circulam: derivar é, em grande parte, escrever e conversar — com a pessoa informada no centro. Dessa forma, Comunicação entre profissionais — trabalhado aqui a partir de derivação e trabalho em — deixa
 
-de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Comunicação entre profissionais no contexto de derivação e trabalho em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comunicação entre profissionais no contexto de derivação e trabalho em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
-Investir tempo em Comunicação entre profissionais, como se faz em derivação e trabalho em, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Comunicação entre profissionais em derivação e trabalho em faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Investir tempo em Comunicação entre profissionais, como se faz em derivação e trabalho em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Comunicação entre profissionais em derivação e trabalho em faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. PRÁTICA EM REDE PROTEGE EM TODOS OS PONTOS
 
-Prática responsável é prática em rede — e redes bem articuladas protegem pessoas em todos os pontos do caminho. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese do módulo: a derivação bem exercida é o sistema de proteção integral do cuidado. Os pontos do caminho protegidos são todos: a entrada — o caso aceito dentro do escopo.
+Constância no método permite comparar evolução, reconhecer impasses e ajustar a condução com fundamento com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese do módulo: a derivação bem exercida é o sistema de proteção integral do cuidado. Os pontos do caminho protegidos são todos: a entrada — o caso aceito dentro do escopo.
 
 ou derivado com articulação —; o percurso — os componentes conduzidos por quem tem o escopo, com a comunicação mantida —; as transições — sem lacunas entre profissionais e serviços —; e a saída — o desfecho documentado e comunicado, o seguimento assegurado. Em nenhum ponto a pessoa está entregue a um único profissional isolado com um problema maior que ele.
 
@@ -246,9 +246,9 @@ Note que a rede protege também o profissional: a prática em rede é a prática
 
 os meus fluxos de derivação, articulação e retorno estão desenhados e atualizados — ou a rede existe apenas como intenções simpáticas? Por fim, a prática em rede fecha a aula ligando fronteira a cuidado: derivar bem é a prova de que o profissional sabe onde termina — e exatamente por saber onde termina, pode cuidar integralmente dentro do seu território.
 
-Dessa forma, Prática em rede protege — trabalhado aqui a partir de derivação e trabalho em — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Prática em rede protege no contexto de derivação e trabalho em, o aluno amplia seu
+Esse cuidado com Prática em rede protege em todos os pontos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Prática em rede protege no contexto de derivação e trabalho em, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Prática em rede protege, como se faz em derivação e trabalho em, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Prática em rede protege em todos os pontos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,14 +256,14 @@ Construa o mapa de rede de um território hipotético de prática: os dez nós m
 
 O protocolo deve poder ser executado sem lacunas. Em seguida, tome uma falha de rede hipotética — o encaminhamento perdido, a articulação rompida — e produza seu diagnóstico: em que ponto do caminho a pessoa ficou desprotegida, e que redesenho estrutural restaura a articulação. O diagnóstico deve terminar como ajuste do mapa. Por último, redija um parágrafo sobre a derivação como competência central.
 
-declarando os três momentos da comunicação entre profissionais que você adotará. O parágrafo deve concluir com a pergunta de rede aplicada ao próximo caso que você aceitar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de derivação e trabalho em — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+declarando os três momentos da comunicação entre profissionais que você adotará. O parágrafo deve concluir com a pergunta de rede aplicada ao próximo caso que você aceitar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de derivação e trabalho em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de derivação e trabalho em, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de derivação e trabalho em, sustenta uma pratica mais consistente, porque organiza a
+a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de derivação e trabalho em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de derivação e trabalho em, sustenta uma prática mais consistente, porque organiza a
 
-observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em derivação e trabalho em, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de derivação e
+observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em derivação e trabalho em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de derivação e
 
-trabalho em tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em derivação e trabalho em que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ESTUDO DE CASO INTEGRADOR
+trabalho em também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em derivação e trabalho em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ESTUDO DE CASO INTEGRADOR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ Note que a integração é o teste final exatamente porque a prática real não 
 
 caso inteiro — da avaliação ao desfecho documentado — com cada competência declarada no seu momento? Por fim, o caso integrador ensina que a formação se prova em conjunto: as seis competências, exercidas em sequência sobre um caso real, são a definição operacional do profissional formado. Dessa forma, Reunir as competências do — trabalhado aqui a partir de estudo de caso integrador — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Reunir as competências do no contexto de estudo de caso integrador, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Reunir as competências do curso, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. FORMATO INTEGRADOR
 
@@ -291,9 +291,9 @@ E fecha o exame dos dilemas: os pontos em que o caso resistiu às competências 
 
 o caso com outros olhos — é exatamente o que a supervisão continuada institucionaliza. Para o aluno, o caso integrador se prepara como um documento: o processo inteiro escrito, com as falas e os dados, pronto para o exame ponto a ponto. Por fim, o formato integrador ensina que integrar é um exame público do ofício: conduzir, documentar e defender cada gesto
 
-diante de pares — a prova final da formação. Dessa forma, Formato integrador — trabalhado aqui a partir de estudo de caso integrador — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Formato integrador no contexto de estudo de caso integrador.
+diante de pares — a prova final da formação. Dessa forma, Formato integrador — trabalhado aqui a partir de estudo de caso integrador — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Formato integrador no contexto de estudo de caso integrador.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Formato integrador, no estudo de estudo de caso integrador, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Formato integrador, no estudo de estudo de caso integrador, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 3. O CASO COMPLETO: DO INGRESSO AO DESFECHO
 
@@ -305,9 +305,9 @@ quando o caso o pediu no caminho, o encaminhamento articulado com a sua conversa
 
 — e o exame final lê a história inteira como um único argumento profissional. Para o aluno, a preparação do caso é a reconstrução fiel dessa travessia — com os documentos, as falas e os dados — posta à disposição do exame. Por fim, o caso completo ensina que conduzir é sustentar uma linha de responsabilidade: do primeiro contato ao desfecho documentado — sem lacunas
 
-onde a memória possa substituir o registro. Dessa forma, O caso completo: do — trabalhado aqui a partir de estudo de caso integrador — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O caso completo: do no contexto de estudo de caso integrador, o
+onde a memória possa substituir o registro. Dessa forma, O caso completo: do ingresso ao desfecho deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar O caso completo: do no contexto de estudo de caso integrador, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em O caso completo: do dentro de estudo de caso integrador tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O caso completo: do ingresso ao desfecho também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. DILEMAS REAIS E SUAS RESPOSTAS EXAMINADAS
 
@@ -319,9 +319,9 @@ O dilema da estagnação: o progresso que para apesar dos ajustes — a resposta
 
 Note que cada dilema examinado fortalece a formação de todos os presentes: os dilemas são o currículo vivo que nenhum manual contém — e o formato integrador os institucionaliza como aprendizagem. Para o aluno, a regra do exame é a da exposição sem defesa teatral: o dilema apresentado com as suas evidências e as suas dúvidas vale mais, formativamente, do que a conduta perfeita reconstruída.
 
-Por fim, os dilemas reais ensinam que integrar é responder sob incerteza com método: o profissional formado não é o que nunca se depara com dilemas — é o que os examina com as competências reunidas. Dessa forma, Dilemas reais e suas — trabalhado aqui a partir de estudo de caso integrador — deixa de ser apenas um conteudo da
+Por fim, os dilemas reais ensinam que integrar é responder sob incerteza com método: o profissional formado não é o que nunca se depara com dilemas — é o que os examina com as competências reunidas. Dessa forma, Dilemas reais e suas — trabalhado aqui a partir de estudo de caso integrador — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Dilemas reais e suas no contexto de estudo de caso integrador, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Dilemas reais e suas respostas examinadas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 5. O TESTE FINAL DA FORMAÇÃO
 
@@ -331,11 +331,11 @@ o plano de desenvolvimento continuado se escreve sobre as lacunas, com a supervi
 
 e cada veredicto alimenta o desenho da prática seguinte — a especialização, a supervisão continuada, o próximo ciclo de treino deliberado. A formação termina; o teste, em certo sentido, continua na prática examinada. Para o aluno, a pergunta final é a do veredicto honesto: o meu caso integrador demonstra a integração — e onde exatamente ela ainda falha? Por fim.
 
-o teste final fecha a aula ligando prova a caminho: integrar é a competência que o curso inteiro construiu — e o exame é apenas a sua primeira demonstração pública. Dessa forma, O teste final da — trabalhado aqui a partir de estudo de caso integrador — deixa de ser apenas um conteudo da aula e se transforma em criterio
+o teste final fecha a aula ligando prova a caminho: integrar é a competência que o curso inteiro construiu — e o exame é apenas a sua primeira demonstração pública. Dessa forma, O teste final da — trabalhado aqui a partir de estudo de caso integrador — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O teste final da no contexto de estudo de caso integrador, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O teste final
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O teste final da formação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com O teste final
 
-da, no estudo de estudo de caso integrador, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com O teste final da em estudo de caso integrador faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+da, no estudo de estudo de caso integrador, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com O teste final da em estudo de caso integrador faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,20 +343,20 @@ Prepare um caso integrador completo para discussão: a apresentação com os dad
 
 O exame deve produzir veredictos por competência, com as evidências correspondentes. Em seguida, tome um dilema fictício qualquer dentro de um caso — formulação disputada, sugestão falhada ou fronteira tocada — e produza sua resposta examinada: a evidência, a decisão e o registro. A resposta deve poder sustentar-se diante de pares. Por último, redija a página de veredicto do seu caso integrador hipotético: as seis
 
-competências avaliadas, as lacunas nomeadas e o plano de desenvolvimento que elas impõem. A página deve terminar com a pergunta que você levará para a supervisão continuada. Dessa forma, Atividade e leitura — trabalhado aqui a partir de estudo de caso integrador — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+competências avaliadas, as lacunas nomeadas e o plano de desenvolvimento que elas impõem. A página deve terminar com a pergunta que você levará para a supervisão continuada. Dessa forma, Atividade e leitura — trabalhado aqui a partir de estudo de caso integrador — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de estudo de caso integrador, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estudo de caso integrador, sustenta uma pratica mais consistente, porque organiza a
+a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de estudo de caso integrador, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estudo de caso integrador, sustenta uma prática mais consistente, porque organiza a
 
-observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estudo de caso integrador, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de estudo de
+observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estudo de caso integrador, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de estudo de
 
-caso integrador tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em estudo de caso integrador que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`COMPROMISSO ÉTICO E PRÓXIMOS PASSOS
+caso integrador também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em estudo de caso integrador que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `COMPROMISSO ÉTICO E PRÓXIMOS PASSOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O COMPROMISSO QUE FECHA O CURSO
 
-O compromisso ético fecha o curso: praticar com evidências, respeitar autonomias, reconhecer limites, desenvolver-se continuamente. A aula desenha próximos passos — especialização, supervisão, prática supervisionada, contribuição profissional — e reafirma o compromisso com práticas seguras. A formação termina; a responsabilidade começa. O compromisso ético fecha o curso: praticar com evidências, respeitar autonomias, reconhecer limites, desenvolver-se continuamente. Essa é a formulação do texto-base.
+O compromisso ético fecha o curso: praticar com evidências, respeitar autonomias, reconhecer limites, desenvolver-se continuamente. A aula desenha próximos passos — especialização, supervisão, prática supervisionada, contribuição profissional — e reafirma o compromisso com práticas seguras. A formação termina; a responsabilidade começa. Sustentar o método nos momentos difíceis diferencia trabalho técnico consistente de improviso reativo e disperso. Essa é a formulação do texto-base.
 
 e seus quatro verbos finais formam o juramento operacional do hipnoterapeuta formado — não uma cerimônia, um desenho de prática. Praticar com evidências é o compromisso epistêmico: afirmar proporcionalmente, atualizar-se continuamente, documentar para verificar. Respeitar autonomias é o compromisso relacional: consentir, revalidar, honrar recusas e interrupções em cada sessão. Reconhecer limites é o compromisso de fronteira: escopo, encaminhamento e recusa fundamentada como gestos permanentes.
 
@@ -364,9 +364,9 @@ Desenvolver-se continuamente é o compromisso temporal: a supervisão, o estudo 
 
 Para o aluno, o exercício final é o da subscrição examinada: poder dizer, diante de cada verbo, que estruturas da sua prática o sustentam — e quais ainda faltam construir. Por fim, o compromisso ético ensina que a formação termina onde a responsabilidade declarada começa: os quatro verbos são o contrato que o profissional assina com quem cuidará. Dessa forma.
 
-O compromisso que fecha — trabalhado aqui a partir de compromisso ético e próximos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O compromisso que fecha no contexto de compromisso ético e próximos, o aluno amplia seu repertorio
+Esse cuidado com O compromisso que fecha o curso sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O compromisso que fecha no contexto de compromisso ético e próximos, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em O compromisso que fecha dentro de compromisso ético e próximos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O compromisso que fecha o curso também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 2. PRATICAR COM EVIDÊNCIAS: O COMPROMISSO EPISTÊMICO
 
@@ -376,11 +376,11 @@ instituições e público carrega o seu tamanho de evidência e as suas cautelas
 
 é proporcional à evidência é a hipnose que sobrevive ao exame público — e a que promete além dela é a que produz os escândalos que depreciam o campo inteiro. Para o aluno, a verificação é a da frase pública: cada afirmação da minha prática sobreviveria à leitura de um revisor severo do campo — com os estratos e as cautelas declarados?
 
-Por fim, o compromisso epistêmico ensina que a evidência é uma disciplina de linguagem e de desenho: quem afirma proporcionalmente pratica proporcionalmente — e o inverso também é verdadeiro. Dessa forma, Praticar com evidências: o — trabalhado aqui a partir de compromisso ético e próximos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, o compromisso epistêmico ensina que a evidência é uma disciplina de linguagem e de desenho: quem afirma proporcionalmente pratica proporcionalmente — e o inverso também é verdadeiro. Esse cuidado com Praticar com evidências: o compromisso epistêmico sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Praticar com evidências: o no contexto de compromisso ético e próximos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Praticar com evidências: o, no estudo de compromisso ético e próximos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Praticar com evidências: o compromisso epistêmico, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Praticar com evidências: o compromisso epistêmico com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Praticar com evidências: o, como se faz em compromisso ético e próximos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Praticar com evidências: o compromisso epistêmico significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. RESPEITAR AUTONOMIAS E RECONHECER LIMITES
 
@@ -392,9 +392,9 @@ protegem mutuamente: a autonomia sem o limite do profissional vira abandono da r
 
 diante da pessoa que pede além do escopo, e diante da própria tentação de decidir por ela — os dois compromissos aparecem juntos, com a conversa e a documentação correspondentes? Por fim, autonomia e limites ensinam que a fronteira é relacional: o sujeito de um lado, o profissional do outro — e o cuidado acontece exatamente na fronteira bem guardada pelos dois.
 
-Dessa forma, Respeitar autonomias e reconhecer — trabalhado aqui a partir de compromisso ético e próximos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Respeitar autonomias e reconhecer no contexto de compromisso ético e próximos, o aluno amplia seu
+Dessa forma, Respeitar autonomias e reconhecer limites deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Respeitar autonomias e reconhecer no contexto de compromisso ético e próximos, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Respeitar autonomias e reconhecer, como se faz em compromisso ético e próximos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Respeitar autonomias e reconhecer limites sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. DESENHAR OS PRÓXIMOS PASSOS
 
@@ -404,11 +404,11 @@ prolongada é o adensamento do ofício: os casos reais sob exame, até que a aut
 
 O formado não é apenas um consumidor da formação: é um produtor das condições que a sustentam para os próximos. Note que os quatro passos se articulam conforme a trajetória: a especialização pode preceder a prática intensa, a contribuição pode começar cedo. O que não se adia é a estrutura: cada passo acompanhado de supervisão e documentação, como o curso inteiro estabeleceu.
 
-Para o aluno, o plano de próximos passos declara: território de especialização, formato de supervisão, regime de prática supervisionada e primeira contribuição — com prazos e revisão. Dessa forma, Desenhar os próximos passos — trabalhado aqui a partir de compromisso ético e próximos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Para o aluno, o plano de próximos passos declara: território de especialização, formato de supervisão, regime de prática supervisionada e primeira contribuição — com prazos e revisão. Dessa forma, Desenhar os próximos passos — trabalhado aqui a partir de compromisso ético e próximos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Desenhar os próximos passos no contexto de compromisso ético e próximos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Desenhar os próximos passos, no estudo de compromisso ético e próximos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Desenhar os próximos passos no contexto de compromisso ético e próximos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Desenhar os próximos passos, no estudo de compromisso ético e próximos.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensao de Desenhar os próximos passos em compromisso ético e próximos nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensão de Desenhar os próximos passos em compromisso ético e próximos não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 5. A FORMAÇÃO TERMINA; A RESPONSABILIDADE COMEÇA
 
@@ -418,11 +418,11 @@ desenvolvimento na rotina. E tem o seu lugar exato: a prática — o consultóri
 
 perguntas que a formação não podia antecipar — e a supervisão, o estudo e a rede são os lugares onde essas perguntas serão trabalhadas pela vida inteira da prática. Para o aluno, a última pergunta do curso é a primeira da prática: diante da próxima pessoa que me procurar, o que a minha escuta fará com a sua busca — e sob quais compromissos declarados?
 
-Por fim, o compromisso ético fecha a formação com a sua transferência completa: a responsabilidade começa — e começa exatamente onde a formação a colocou, nas mãos examinadas do profissional formado. Dessa forma, A formação termina; a — trabalhado aqui a partir de compromisso ético e próximos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+Por fim, o compromisso ético fecha a formação com a sua transferência completa: a responsabilidade começa — e começa exatamente onde a formação a colocou, nas mãos examinadas do profissional formado. Dessa forma, A formação termina; a — trabalhado aqui a partir de compromisso ético e próximos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A formação termina; a no contexto de compromisso ético e próximos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com A formação termina; a, no estudo de compromisso ético e próximos.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A formação termina; a responsabilidade começa, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em A formação termina; a responsabilidade começa com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A formação termina; a, como se faz em compromisso ético e próximos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A formação termina; a responsabilidade começa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -432,9 +432,9 @@ O programa deve caber na sua vida e no seu escopo atuais. Em seguida, tome um ca
 
 Por último, redija a página de transferência do curso: o que a formação lhe entregou, o que a prática lhe exigirá, e a primeira pergunta que você fará à próxima pessoa que procurar o seu cuidado. O texto deve terminar sem cerimônia — com o compromisso declarado. Dessa forma, Atividade e leitura — trabalhado aqui a partir de compromisso ético
 
-e próximos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de compromisso ético e próximos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+e próximos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de compromisso ético e próximos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em compromisso ético e próximos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de compromisso ético e próximos tambem protege
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em compromisso ético e próximos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de compromisso ético e próximos também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de compromisso ético e próximos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de compromisso ético e próximos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`
 ];

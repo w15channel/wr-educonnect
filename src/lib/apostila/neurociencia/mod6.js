@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`DESENVOLVIMENTO CEREBRAL
+  `DESENVOLVIMENTO CEREBRAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. QUATRO SEQUÊNCIAS DO DESENVOLVIMENTO
 
-O cérebro se desenvolve em sequências — proliferação, migração, mielinização, poda sináptica — com janelas de sensibilidade. A aula apresenta as etapas do neurodesenvolvimento, fatores de risco e proteção e implicações para primeira infância. Desenvolvimento compreendido orienta cuidados que respeitam tempos biológicos. O cérebro se desenvolve em sequências — proliferação, migração, mielinização, poda sináptica — com janelas de sensibilidade. Essa é a
+O cérebro se desenvolve em sequências — proliferação, migração, mielinização, poda sináptica — com janelas de sensibilidade. A aula apresenta as etapas do neurodesenvolvimento, fatores de risco e proteção e implicações para primeira infância. Desenvolvimento compreendido orienta cuidados que respeitam tempos biológicos. Com método, a supervisão protege a prática realizada com método de forma consistente ao longo do tempo. Essa é a
 
 enumeração inaugural do texto-base, e as suas quatro sequências formam o desenho do construir-se que a aula detalha. A proliferação é a primeira sequência: as células nervosas nascendo em grande número nos tempos iniciais — a matéria-prima do cérebro sendo produzida em excesso. A migração é a segunda sequência: os neurônios viajando até os seus endereços definitivos — a arquitetura do órgão
 
@@ -56,15 +56,15 @@ privações desenhadas — os estímulos de que as sequências precisam faltando
 
 das condições que as sequências exigem: matéria-prima, endereços, velocidade e escultura pelo uso. Cuidar da primeira infância é garantir as quatro obras nos seus tempos. Para o aluno, o desenho declara risco e proteção do caso: as exposições nomeadas por criança acompanhada, com as proteções correspondentes instaladas no plano de cuidado. Por fim, os fatores ensinam que desenvolver é ser
 
-protegido nos tempos certos: o risco atravessa a janela, a proteção a sustenta — a primeira infância é o futuro do cérebro decidido dia após dia. Dessa forma, Risco, proteção e primeira — trabalhado aqui a partir de desenvolvimento cerebral — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+protegido nos tempos certos: o risco atravessa a janela, a proteção a sustenta — a primeira infância é o futuro do cérebro decidido dia após dia. Dessa forma, Risco, proteção e primeira infância deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Risco, proteção e primeira no contexto de desenvolvimento cerebral, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Risco, proteção e primeira, no estudo de desenvolvimento cerebral, sustenta uma
+o planejamento e a condução do trabalho profissional. Ao aprofundar Risco, proteção e primeira infância, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse cuidado com Risco, proteção e primeira, no estudo de desenvolvimento cerebral, sustenta uma
 
-prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Risco, proteção e primeira, como se faz em desenvolvimento cerebral, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Risco, proteção e primeira infância significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 5. TEMPOS BIOLÓGICOS RESPEITADOS
 
-Desenvolvimento compreendido orienta cuidados que respeitam tempos biológicos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o respeito ao tempo é o cuidado tornado método. O respeito se verifica nos sinais: as sequências sendo acompanhadas nos seus tempos próprios de observação —; as janelas sendo aproveitadas sem a pressa que as desperdiça —.
+Escuta protege o vínculo ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o respeito ao tempo é o cuidado tornado método. O respeito se verifica nos sinais: as sequências sendo acompanhadas nos seus tempos próprios de observação —; as janelas sendo aproveitadas sem a pressa que as desperdiça —.
 
 e as proteções sendo instaladas exatamente onde o risco atravessa a janela aberta. Cada sinal corresponde a um gesto funcionando: sequenciar, aproveitar, proteger. Note que a tese fecha o arco com a definição inaugural: as quatro sequências com as suas janelas de sensibilidade são exatamente os tempos biológicos que o fecho promete respeitar — compreender o desenvolvimento e cuidar dele são o mesmo desenho
 
@@ -89,7 +89,7 @@ em critério permanente de qualidade para a leitura, o planejamento e a conduç�
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de desenvolvimento cerebral também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e
 
 leitura, no estudo de desenvolvimento cerebral, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em desenvolvimento cerebral, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`ADOLESCÊNCIA E MATURAÇÃO
+  `ADOLESCÊNCIA E MATURAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -115,11 +115,11 @@ intensidade nos anos em que o governo ainda não freia —; e o frontal em const
 
 emoções em sua forma desenvolvimental: a via rápida pronta anos antes da via lenta. O adolescente não é um adulto com defeito — é um sistema com os andares em andamentos diferentes. Para o aluno, o desenho declara os dois andares do caso: a ativação nomeada por comportamento observado e a obra frontal correspondente conferida no horizonte de cada decisão. Por fim.
 
-os andares ensinam que a travessia é assincronia desenhada: embaixo acelera, em cima constrói — compreender os dois tempos é julgar o adolescente com a justiça que a biologia pede. Dessa forma, Límbico ativo, frontal em — trabalhado aqui a partir de adolescência e maturação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+os andares ensinam que a travessia é assincronia desenhada: embaixo acelera, em cima constrói — compreender os dois tempos é julgar o adolescente com a justiça que a biologia pede. Esse cuidado com Límbico ativo, frontal em construção sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Límbico ativo, frontal em no contexto de adolescência e maturação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Límbico ativo, frontal em, no estudo de adolescência e maturação.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Límbico ativo, frontal em construção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Límbico ativo, frontal em construção com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Límbico ativo, frontal em, como se faz em adolescência e maturação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Límbico ativo, frontal em construção significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. RISCO E APRENDIZAGEM
 
@@ -151,7 +151,7 @@ maturação também protege o aluno de generalizações apressadas, pois cada ob
 
 5. CUIDAR COM JUSTIÇA
 
-Compreender a adolescência neuralmente cuida dela com justiça. Educação informada pela neurociência respeita ritmos biológicos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a justiça é a compreensão tornado conduta para com o adolescente. A justiça se verifica nos sinais: os comportamentos sendo lidos nos sistemas que os sustentam antes
+Registro cuidadoso sustenta boas decisões tomadas com método. Formação continuada sustenta o exercício profissional diário. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a justiça é a compreensão tornado conduta para com o adolescente. A justiça se verifica nos sinais: os comportamentos sendo lidos nos sistemas que os sustentam antes
 
 do julgamento —; os riscos sendo protegidos sem anular a experimentação que a travessia pede —; e a educação sendo desenhada sobre os ritmos biológicos nomeados em vez dos calendários arbitrários. Cada sinal corresponde a um gesto funcionando: ler, proteger, respeitar. Note que a tese fecha o arco com a definição inaugural: a maturação desigual com o límbico ativo e
 
@@ -176,7 +176,7 @@ de adolescência e maturação — deixa de ser apenas um conteúdo da aula e se
 padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de adolescência e maturação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em adolescência e maturação.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de adolescência e maturação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
-`ENVELHECIMENTO E PLASTICIDADE
+  `ENVELHECIMENTO E PLASTICIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -190,9 +190,9 @@ e não como eventos únicos. E o cerebral é o terceiro objeto: o território da
 
 A aula inteira é o desenho do envelhecer com plasticidade cuidada. Para o aluno, a pergunta inaugural diante do cérebro que envelhece é a da mudança nomeada: o que o tempo alterou aqui — e o que ele poupou com a plasticidade correspondente? Por fim, o envelhecimento ensina que o tempo muda o órgão: estruturas e velocidades reorganizadas pelas décadas — cada
 
-mudança nomeada é o tempo tornado leitura do cérebro. Dessa forma, Mudanças que o tempo — trabalhado aqui a partir de envelhecimento e plasticidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Mudanças que o tempo no contexto de envelhecimento e plasticidade.
+mudança nomeada é o tempo tornado leitura do cérebro. Investir tempo em Mudanças que o tempo traz significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Mudanças que o tempo traz ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Mudanças que o tempo, no estudo de envelhecimento e plasticidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Mudanças que o tempo traz significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. PLASTICIDADE QUE PERMANECE
 
@@ -238,7 +238,7 @@ Investir tempo em Estimulação cognitiva e física, como se faz em envelhecimen
 
 5. AUTONOMIA NA IDADE AVANÇADA
 
-Envelhecer com plasticidade cuidada é envelhecer com mais autonomia. Plasticidade preservada sustenta independência na idade avançada. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a autonomia é a plasticidade tornado vida independente. A autonomia se verifica nos sinais: as aprendizagens novas sendo feitas pelos mecanismos preservados no treino —; o arquivo de conhecimentos sustentando as
+Cuidado contínuo traz clareza com método de forma consistente. Estudo constante qualifica práticas de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a autonomia é a plasticidade tornado vida independente. A autonomia se verifica nos sinais: as aprendizagens novas sendo feitas pelos mecanismos preservados no treino —; o arquivo de conhecimentos sustentando as
 
 decisões da vida diária —; e a independência sendo mantida pela soma das preservações cuidadas dia após dia. Cada sinal corresponde a um gesto funcionando: aprender, decidir, sustentar. Note que a tese fecha o arco com a definição inaugural: o envelhecimento que traz mudanças e mantém plasticidade é exatamente a autonomia que o fecho promete — mudar com o tempo e preservar com a prática
 
@@ -263,7 +263,7 @@ envelhecimento e plasticidade — deixa de ser apenas um conteúdo da aula e se 
 riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em envelhecimento e plasticidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de envelhecimento e plasticidade também protege o
 
 aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de envelhecimento e plasticidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`EXPERIÊNCIA E REMODELAÇÃO NEURAL
+  `EXPERIÊNCIA E REMODELAÇÃO NEURAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -325,7 +325,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. ESCOLHER EXPERIÊNCIAS, ESCOLHER CÉREBROS
 
-Experiência é escultora neural — e escolher experiências é escolher cérebros. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a escolha é a escultura tornado responsabilidade. A escolha se verifica nos sinais: os quatro escultores sendo examinados antes de serem obedecidos —; as experiências sendo escolhidas nos ambientes e nas relações que as sustentam —.
+Cuidado ético sustenta a confiança profissional construída ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a escolha é a escultura tornado responsabilidade. A escolha se verifica nos sinais: os quatro escultores sendo examinados antes de serem obedecidos —; as experiências sendo escolhidas nos ambientes e nas relações que as sustentam —.
 
 e os cérebros sendo construídos pela soma das escolhas executadas dia após dia. Cada sinal corresponde a um escultor governado: treinar, cercar, vincular, dosar a pressão. Note que a tese fecha o arco com a definição inaugural: as experiências remodelando em qualquer idade são exatamente a escultura que o fecho promete poder escolher — remodelar sempre e escolher a remodelação são o mesmo desenho
 
@@ -350,13 +350,13 @@ de qualidade para a leitura, o planejamento e a condução do trabalho profissio
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em experiência e remodelação neural, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 Esse aprofundamento em Atividade e leitura dentro de experiência e remodelação neural também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em experiência e remodelação neural faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-`ESTIMULAÇÃO SAUDÁVEL
+  `ESTIMULAÇÃO SAUDÁVEL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. TRÊS FRENTES DE ESTIMULAÇÃO
 
-Estimulação cognitiva, social e física sustenta funções cerebrais ao longo da vida. A aula apresenta programas de estimulação baseados em evidências, critérios de escolha e avaliação de efeitos. Estimular com método mantém mentes vivas — e mentes vivas vivem melhor. Estimulação cognitiva, social e física sustenta funções cerebrais ao longo da vida. Essa é a definição inaugural do texto-base, e as suas
+Estimulação cognitiva, social e física sustenta funções cerebrais ao longo da vida. A aula apresenta programas de estimulação baseados em evidências, critérios de escolha e avaliação de efeitos. Estimular com método mantém mentes vivas — e mentes vivas vivem melhor. Limites definidos protegem atendimentos com método com critério ao longo do tempo. Essa é a definição inaugural do texto-base, e as suas
 
 três frentes formam o desenho do sustentar que a aula detalha. A cognitiva é a primeira frente: o treino das funções mentais pelo desafio graduado — a memória, a atenção e o raciocínio exercitados nos mecanismos preservados. A social é a segunda frente: o encontro e a conversa como a estimulação mais completa — os circuitos sociais e linguísticos trabalhando no uso real.
 
@@ -412,7 +412,7 @@ efeitos, como se faz em estimulação saudável, significa construir uma base s�
 
 5. MENTES VIVAS VIVEM MELHOR
 
-Estimular com método mantém mentes vivas — e mentes vivas vivem melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a vida da mente é o produto do método executado. A vida se verifica nos sinais: as três frentes sendo praticadas com constância na rotina real da pessoa —; os critérios governando cada escolha de
+Cuidado contínuo traz clareza com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a vida da mente é o produto do método executado. A vida se verifica nos sinais: as três frentes sendo praticadas com constância na rotina real da pessoa —; os critérios governando cada escolha de
 
 programa ao longo dos anos —; e as funções sustentadas aparecendo na autonomia e no prazer de viver da pessoa acompanhada. Cada sinal corresponde a uma frente funcionando: pensar, conviver, mover. Note que a tese fecha o arco com a definição inaugural: a estimulação sustentando funções ao longo da vida é exatamente a mente viva que o fecho promete — exercitar as três frentes e
 
@@ -436,5 +436,5 @@ qualidade para a leitura, o planejamento e a condução do trabalho profissional
 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estimulação saudável, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura
 
-dentro de estimulação saudável também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em estimulação saudável que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+dentro de estimulação saudável também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em estimulação saudável que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

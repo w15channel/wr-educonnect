@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ANÁLISE DO COMPORTAMENTO EM EDUCAÇÃO
+  `ANÁLISE DO COMPORTAMENTO EM EDUCAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -56,15 +56,15 @@ segundo território: os estudos de eficácia dos procedimentos em contextos esco
 
 Note que os três territórios formam a aplicação completa: o repertório construído, a evidência que o sustenta e a trajetória que o projeta — a escola como o sistema onde o método muda destinos. Para o aluno, o desenho declara o repertório do caso: as habilidades nomeadas, os procedimentos correspondentes e a evidência invocada com os limites declarados. Por fim.
 
-os repertórios ensinam que aprender a aprender é o produto: a habilidade construída, a evidência ponderada — ensinar mais transforma trajetórias pela soma dos repertórios. Dessa forma, Ensino de repertórios e — trabalhado aqui a partir de análise do comportamento em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+os repertórios ensinam que aprender a aprender é o produto: a habilidade construída, a evidência ponderada — ensinar mais transforma trajetórias pela soma dos repertórios. Dessa forma, Ensino de repertórios e evidências deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Ensino de repertórios e no contexto de análise do comportamento em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Ensino de repertórios e dentro de análise do comportamento em também
+o planejamento e a condução do trabalho profissional. Ao aprofundar Ensino de repertórios e evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Ensino de repertórios e dentro de análise do comportamento em também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Ensino de repertórios e, no estudo de análise do comportamento em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Ensino de repertórios e evidências sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. ENSINAR MAIS TRANSFORMA TRAJETÓRIAS
 
-Educação com análise do comportamento ensina mais — e ensinar mais transforma trajetórias. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o rendimento do ensino é a transformação da trajetória. A transformação se verifica nos sinais: o aluno avançando por critérios com o repertório medido —; a sala gerenciada selecionando a aprendizagem em vez
+Estudo constante qualifica práticas com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o rendimento do ensino é a transformação da trajetória. A transformação se verifica nos sinais: o aluno avançando por critérios com o repertório medido —; a sala gerenciada selecionando a aprendizagem em vez
 
 da interrupção —; e os repertórios de estudo generalizando para os conteúdos seguintes. Cada sinal corresponde a um verbo da tríade inaugural funcionando: o ensino organizado, a sala gerenciada, as habilidades desenvolvidas. Note que a tese fecha o arco com a personalização: o aluno que parte do seu degrau e avança pela fluência é o aluno cuja trajetória muda — a educação com método é
 
@@ -89,13 +89,13 @@ de análise do comportamento em, o aluno amplia seu repertório de leitura da re
 técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em análise do comportamento em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de análise do comportamento em também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em análise do comportamento em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ANÁLISE DO COMPORTAMENTO EM SAÚDE
+  `ANÁLISE DO COMPORTAMENTO EM SAÚDE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. HÁBITOS EM SAÚDE COMO COMPORTAMENTO
 
-Em saúde, a análise do comportamento muda hábitos — adesão a tratamentos, autocuidado, prevenção. A aula apresenta aplicações em contextos clínicos, articulação com equipes de saúde e evidências em comportamentos de saúde. Saúde se constrói com comportamentos — e comportamentos se organizam com método. Em saúde, a análise do comportamento muda hábitos — adesão a tratamentos, autocuidado, prevenção. Essa é a tríade inaugural do texto-base.
+Em saúde, a análise do comportamento muda hábitos — adesão a tratamentos, autocuidado, prevenção. A aula apresenta aplicações em contextos clínicos, articulação com equipes de saúde e evidências em comportamentos de saúde. Saúde se constrói com comportamentos — e comportamentos se organizam com método. Estudo constante qualifica práticas de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tríade inaugural do texto-base.
 
 e o seu verbo — muda hábitos — posiciona a saúde como o território onde o comportamento é o produto clínico. A adesão é o primeiro hábito: o comportamento de seguir o tratamento — tomar, comparecer, executar — mantido ou abandonado pelas contingências da vida real. O autocuidado é o segundo hábito: os comportamentos de manutenção do corpo e da
 
@@ -105,7 +105,7 @@ posição do campo na saúde: o profissional de saúde trata o corpo e a mente �
 
 a saúde pede — e quais contingências os mantêm ou os sabotam? Por fim, a saúde ensina que tratar é também comportar: adesão, autocuidado e prevenção — o hábito é o produto que o método organiza. Dessa forma, Hábitos em saúde como — trabalhado aqui a partir de análise do comportamento em — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Hábitos em saúde como no contexto de análise do comportamento em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Hábitos em saúde como comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. APLICAÇÕES EM CONTEXTOS CLÍNICOS
 
@@ -129,9 +129,9 @@ o que cabe à medicina, o que cabe à enfermagem e à rede —; e a consulta dos
 
 os olhares somados — a análise do comportamento contribuindo com o seu território próprio, sem invadir os outros, exatamente a moldura do escopo ético. Para o aluno, o desenho declara a articulação do caso: os territórios divididos, a linguagem comum instalada e a consulta de marcos agendada. Por fim, a articulação ensina que cuidar é somar olhares: dividir territórios, compartilhar dados — a ponte é
 
-a forma saudável da equipe completa. Dessa forma, Articulação com equipes de — trabalhado aqui a partir de análise do comportamento em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Articulação com equipes de no contexto de análise do comportamento em, o aluno
+a forma saudável da equipe completa. Dessa forma, Articulação com equipes de saúde deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Articulação com equipes de no contexto de análise do comportamento em, o aluno
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Articulação com equipes de, como se faz em análise do comportamento em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Articulação com equipes de saúde sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Esse
 
 aprofundamento em Articulação com equipes de dentro de análise do comportamento em também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Articulação com equipes de em análise do comportamento em faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -145,13 +145,13 @@ a articulação local e o monitoramento do caso são as cláusulas do transporte
 
 de — trabalhado aqui a partir de análise do comportamento em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências em comportamentos de no contexto de análise do comportamento em, o aluno amplia seu repertório de leitura da realidade clínica e passa a
 
-reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências em comportamentos de, no estudo de análise do comportamento em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências em comportamentos de, como se faz em análise
+reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências em comportamentos de saúde sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Evidências em comportamentos de, como se faz em análise
 
 do comportamento em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Evidências em comportamentos de em análise do comportamento em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
 5. COMPORTAMENTOS SE ORGANIZAM COM MÉTODO
 
-Saúde se constrói com comportamentos — e comportamentos se organizam com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a construção da saúde é a organização dos comportamentos. A construção se verifica nos sinais: os hábitos nomeados com as contingências correspondentes —; os planos desenhados sobre as análises funcionais —; e a articulação com
+Observação metódica reduz riscos desnecessários no atendimento com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a construção da saúde é a organização dos comportamentos. A construção se verifica nos sinais: os hábitos nomeados com as contingências correspondentes —; os planos desenhados sobre as análises funcionais —; e a articulação com
 
 a equipe sustentando a execução. E a organização se verifica no produto: a adesão mantida, o autocuidado executado, a prevenção instalada — a saúde como o repertório em funcionamento. Note que a tese fecha o arco com a tríade inaugural: os três hábitos mudados são a construção cumprida — o método é o mesmo dos módulos anteriores, agora a serviço da saúde. A aula seguinte
 
@@ -159,7 +159,7 @@ transporta o sistema para o território das organizações. Para o aluno, a veri
 
 com — trabalhado aqui a partir de análise do comportamento em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comportamentos se organizam com no contexto de análise do comportamento em, o aluno amplia seu repertório de leitura da realidade clínica e passa a
 
-reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Comportamentos se organizam com, no estudo de análise do comportamento em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Comportamentos se organizam com, como se faz em análise
+reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Comportamentos se organizam com método sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Comportamentos se organizam com, como se faz em análise
 
 do comportamento em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Comportamentos se organizam com em análise do comportamento em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
@@ -176,13 +176,13 @@ Ao aprofundar Atividade e leitura no contexto de análise do comportamento em, o
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em análise do comportamento em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de análise do
 
 comportamento em também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em análise do comportamento em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ANÁLISE DO COMPORTAMENTO EM ORGANIZAÇÕES
+  `ANÁLISE DO COMPORTAMENTO EM ORGANIZAÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DESEMPENHOS E AMBIENTES DE TRABALHO
 
-Em organizações, a análise do comportamento analisa desempenhos, redesenha contingências e melhora ambientes de trabalho. A aula apresenta aplicações em gestão — produtividade, segurança, saúde ocupacional — com base em evidências. Organizações que gerenciam comportamentos bem produzem melhor — e adoecem menos. Em organizações, a análise do comportamento analisa desempenhos, redesenha contingências e melhora ambientes de trabalho. Essa é a tríade inaugural do texto-base.
+Em organizações, a análise do comportamento analisa desempenhos, redesenha contingências e melhora ambientes de trabalho. A aula apresenta aplicações em gestão — produtividade, segurança, saúde ocupacional — com base em evidências. Organizações que gerenciam comportamentos bem produzem melhor — e adoecem menos. Prática reflexiva melhora resultados ao longo do tempo de forma consistente ao longo do tempo. Essa é a tríade inaugural do texto-base.
 
 e os seus três verbos formam o programa da aplicação organizacional. O analisar desempenhos é o primeiro verbo: o comportamento de trabalho descrito operacionalmente — o que se faz, com que frequência, com que qualidade — o desempenho tornado mensurável. O redesenhar contingências é o segundo verbo: as consequências que mantêm os desempenhos nomeadas e trocadas — o reforço do comportamento desenhado instalado
 
@@ -190,9 +190,9 @@ no lugar do comportamento mantido por acaso. E o melhorar ambientes é o terceir
 
 com a base em evidências como a sua sustentação. Para o aluno, a pergunta inaugural diante da organização é a dos três verbos: o desempenho está analisado, as contingências redesenhadas e o ambiente melhorado — com os procedimentos correspondentes nomeados? Por fim, as organizações ensinam que gerir é redesenhar contingências: analisar, redesenhar e melhorar — o desempenho é o comportamento que o ambiente seleciona.
 
-Dessa forma, Desempenhos e ambientes de — trabalhado aqui a partir de análise do comportamento em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desempenhos e ambientes de no contexto de análise do comportamento em, o aluno amplia seu
+Dessa forma, Desempenhos e ambientes de trabalho deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Desempenhos e ambientes de no contexto de análise do comportamento em, o aluno amplia seu
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Desempenhos e ambientes de, no estudo de análise do comportamento em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Desempenhos e ambientes de trabalho sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. APLICAÇÕES EM GESTÃO
 
@@ -218,9 +218,9 @@ a negociação de alvos da aula de seleção aplicada à organização. Para o a
 
 — trabalhado aqui a partir de análise do comportamento em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Redesigno de contingências no no contexto de análise do comportamento em, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
 
-com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Redesigno de contingências no, no estudo de análise do comportamento em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Redesigno de contingências no, como se faz em análise do
+com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Redesigno de contingências no trabalho sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Redesigno de contingências no, como se faz em análise do
 
-comportamento em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Redesigno de contingências no dentro de análise do comportamento em também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+comportamento em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Redesigno de contingências no trabalho também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 4. BASE EM EVIDÊNCIAS
 
@@ -238,15 +238,15 @@ de análise do comportamento em, sustenta uma prática mais consistente, porque 
 
 5. PRODUZIR MELHOR E ADOECER MENOS
 
-Organizações que gerenciam comportamentos bem produzem melhor — e adoecem menos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o duplo produto da gestão comportamental é a produção e a saúde. O duplo produto se verifica nos sinais: os desempenhos medidos subindo com o reforço desenhado —; os incidentes caindo com os comportamentos seguros instalados
+Limites claros protegem o atendimento realizado com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o duplo produto da gestão comportamental é a produção e a saúde. O duplo produto se verifica nos sinais: os desempenhos medidos subindo com o reforço desenhado —; os incidentes caindo com os comportamentos seguros instalados
 
 —; e o adoecimento recuando com os repertórios de cuidado funcionando. Cada sinal corresponde a um território funcionando: a produtividade, a segurança, a saúde ocupacional. Note que a tese fecha o arco com a tríade inaugural: analisar, redesenhar e melhorar produz os dois efeitos — a organização que gerencia comportamentos bem é a que organiza o ambiente para selecionar o desempenho e o cuidado juntos.
 
 A aula seguinte transporta o sistema para o território do desempenho máximo: os esportes. Para o aluno, a verificação final é a do duplo produto: a gestão deste caso produz melhor e adoece menos — com os três territórios medidos? Por fim, a gestão comportamental fecha a aula ligando contingência a duplo produto: produzir melhor adoecendo menos — a organização bem gerida
 
-é o ambiente bem desenhado. Dessa forma, Produzir melhor e adoecer — trabalhado aqui a partir de análise do comportamento em — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Produzir melhor e adoecer no contexto de análise do comportamento em, o aluno
+é o ambiente bem desenhado. Dessa forma, Produzir melhor e adoecer menos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Produzir melhor e adoecer no contexto de análise do comportamento em, o aluno
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Produzir melhor e adoecer, no estudo de análise do comportamento em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Produzir melhor e adoecer menos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir
 
 tempo em Produzir melhor e adoecer, como se faz em análise do comportamento em, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Produzir melhor e adoecer em análise do comportamento em faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -263,13 +263,13 @@ Ao aprofundar a atividade de leitura no contexto das organizações, o profissio
 orienta a escuta do trabalhador e favorece decisões de gestão melhor fundamentadas ao longo de todo o acompanhamento organizacional. Investir tempo na leitura de desempenho, como se faz nas organizações, significa construir uma base sólida para as próximas etapas da intervenção, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais de trabalho. Esse aprofundamento na análise dentro do
 
 trabalho também protege o gestor de generalizações apressadas, pois cada observação do desempenho passa a nascer de critérios claros, de escuta atenta dos trabalhadores e de registro cuidadoso das situações vividas no setor. É esse conjunto de atenção ao desempenho no contexto organizacional que diferencia uma gestão intuitiva de uma gestão tecnicamente sustentada, capaz de aprender com cada indicador e de corrigir rotas quando necessário.`,
-`ANÁLISE DO COMPORTAMENTO EM ESPORTES E DESEMPENHO
+  `ANÁLISE DO COMPORTAMENTO EM ESPORTES E DESEMPENHO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DESEMPENHO É COMPORTAMENTO TREINÁVEL
 
-Em esportes e desempenho, a análise do comportamento treina técnicas, gerencia pressões e sustenta consistências. A aula apresenta aplicações em treino esportivo, artes e alta performance, com medições de progresso. Desempenho é comportamento — e comportamento treinado com método rende. Em esportes e desempenho, a análise do comportamento treina técnicas, gerencia pressões e sustenta consistências. Essa é a tríade inaugural
+Em esportes e desempenho, a análise do comportamento treina técnicas, gerencia pressões e sustenta consistências. A aula apresenta aplicações em treino esportivo, artes e alta performance, com medições de progresso. Desempenho é comportamento — e comportamento treinado com método rende. Observação metódica reduz riscos desnecessários no atendimento com método com critério ao longo do tempo. Essa é a tríade inaugural
 
 do texto-base, e a sua localização — nos esportes e no desempenho — posiciona o sistema no território da performance máxima. O treinar técnicas é o primeiro verbo: o gesto técnico desdobrado em aproximações e em elos — a modelagem da forma, o encadeamento da sequência — o treino como a pedagogia do complexo aplicada ao corpo. O gerenciar pressões
 
@@ -325,7 +325,7 @@ análise do comportamento em também protege o aluno de generalizações apressa
 
 5. COMPORTAMENTO TREINADO RENDE
 
-Desempenho é comportamento — e comportamento treinado com método rende. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o rendimento é o produto do comportamento treinado. O rendimento se verifica nos sinais: a técnica fluente sob a pressão da competição —; a consistência mantida nos momentos decisivos —; e o progresso
+Limites definidos protegem atendimentos com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o rendimento é o produto do comportamento treinado. O rendimento se verifica nos sinais: a técnica fluente sob a pressão da competição —; a consistência mantida nos momentos decisivos —; e o progresso
 
 medido sustentando a trajetória do atleta. Cada sinal corresponde a um verbo da tríade funcionando: treinar, gerenciar, sustentar. Note que a tese fecha o arco com a tríade inaugural: o desempenho de máximo nível é o comportamento comum — desdobrado, treinado, gerenciado e medido com o método de sempre. A aula seguinte transporta o sistema para o território coletivo maior: a comunidade.
 
@@ -350,13 +350,13 @@ leitura no contexto de análise do comportamento em, o aluno amplia seu repertó
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de análise do comportamento em, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em análise do comportamento em.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em análise do comportamento em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ANÁLISE DO COMPORTAMENTO EM CONTEXTOS COMUNITÁRIOS
+  `ANÁLISE DO COMPORTAMENTO EM CONTEXTOS COMUNITÁRIOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PROGRAMAS QUE MUDAM CIDADES
 
-Em comunidades, a análise do comportamento organiza programas — reciclagem, segurança, inclusão, saúde pública. A aula apresenta aplicações comunitárias, desenhos de programas e avaliação de impacto social. Comportamentos comunitários mudam com método — e mudanças comunitárias melhoram cidades. Programas avaliados demonstram impacto real nas comunidades. Em comunidades, a análise do comportamento organiza programas — reciclagem, segurança, inclusão, saúde pública. Essa é a enumeração
+Em comunidades, a análise do comportamento organiza programas — reciclagem, segurança, inclusão, saúde pública. A aula apresenta aplicações comunitárias, desenhos de programas e avaliação de impacto social. Comportamentos comunitários mudam com método — e mudanças comunitárias melhoram cidades. Programas avaliados demonstram impacto real nas comunidades. Cuidado ético sustenta a confiança profissional construída de forma consistente ao longo do tempo. Essa é a enumeração
 
 inaugural do texto-base, e os seus quatro territórios formam o inventário do comportamento coletivo. A reciclagem é o primeiro território: o comportamento de separar, entregar e manter — os hábitos da cidade redesenhados pelas contingências dos cenários. A segurança é o segundo território: os comportamentos de proteção coletiva — o trânsito, o espaço público, a convivência — os repertórios da vida comum governados pelo desenho.
 
@@ -412,7 +412,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. MUDANÇAS COMUNITÁRIAS MELHORAM CIDADES
 
-Comportamentos comunitários mudam com método — e mudanças comunitárias melhoram cidades. Programas avaliados demonstram impacto real nas comunidades. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aplicações inteiro. A melhoria se verifica nos sinais: os comportamentos coletivos mudando nos indicadores —; os programas mantidos pelos reforços naturais da comunidade —.
+Supervisão regular corrige rotas de forma consistente ao longo do tempo. Observação metódica reduz riscos desnecessários no atendimento. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aplicações inteiro. A melhoria se verifica nos sinais: os comportamentos coletivos mudando nos indicadores —; os programas mantidos pelos reforços naturais da comunidade —.
 
 e o impacto demonstrado na avaliação com a régua do antes. Cada sinal corresponde a um território funcionando: a reciclagem, a segurança, a inclusão, a saúde pública. Note que a tese fecha o arco das aplicações: da sala de aula ao consultório, da organização ao estádio, da comunidade à cidade — o mesmo método organizando comportamentos em todas as escalas.
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de análise do comportamento em, o
 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de análise do comportamento em também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de análise do comportamento em.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em análise do comportamento em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em análise do comportamento em que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

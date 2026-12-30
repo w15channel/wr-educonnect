@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`TRABALHO E PRODUTIVIDADE
+  `TRABALHO E PRODUTIVIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ Juntos, os três compõem o profissional que rende com o sistema regulado. Note 
 
 a da tríade: foco, decisões e pressões estão presentes no trabalho — com os três produtos nomeados e conferidos? Por fim, o trabalho ensina que presença rende em três frentes: focar, decidir e gerir pressões — o profissional presente é o que produz sem se destruir no processo. Dessa forma, Foco, decisões e gestão — trabalhado aqui a partir de trabalho e produtividade — deixa
 
-de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Foco, decisões e gestão no contexto de trabalho e produtividade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Foco, decisões e gestão de pressões, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. APLICAÇÕES EM PRODUTIVIDADE
 
@@ -50,31 +50,31 @@ em trabalho e produtividade, significa construir uma base sólida para as próxi
 
 4. TRABALHO COM PRESENÇA RENDE MELHOR
 
-Trabalho com presença rende melhor — e rende menos exaustão. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o rendimento e o desgaste são as duas faces do trabalhar presente. O duplo produto se verifica nos sinais: a produção sustentada pela tarefa única e pelas pausas conscientes —; a exaustão reduzida pelo
+Observar com método amplia a precisão ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o rendimento e o desgaste são as duas faces do trabalhar presente. O duplo produto se verifica nos sinais: a produção sustentada pela tarefa única e pelas pausas conscientes —; a exaustão reduzida pelo
 
 desligamento restaurado entre os blocos de trabalho —; e as decisões e os erros conferidos no foco treinado ao longo da jornada. Cada sinal corresponde a um gesto funcionando: a tarefa única foca, a pausa restaura, a reunião decide. Note que a tese fecha o arco com a tríade inaugural: foco, decisões e gestão de pressões são exatamente o rendimento com menos
 
 exaustão que o fecho promete — o produto e o custo são o mesmo gesto visto de dois lados. Para o aluno, a verificação final é a do duplo produto: o trabalho deste caso rende com presença — com o rendimento e a exaustão conferidos verificavelmente? Por fim, o trabalho presente fecha a aula ligando rendimento a custo: rende melhor e cansa menos — a
 
-presença é o desenho que produz sem cobrar o corpo. Dessa forma, Trabalho com presença rende — trabalhado aqui a partir de trabalho e produtividade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Trabalho com presença rende no contexto de trabalho e produtividade.
+presença é o desenho que produz sem cobrar o corpo. Investir tempo em Trabalho com presença rende melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Trabalho com presença rende melhor ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Trabalho com presença rende, no estudo de trabalho e produtividade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Trabalho com presença rende melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
-Investir tempo em Trabalho com presença rende, como se faz em trabalho e produtividade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Trabalho com presença rende em trabalho e produtividade faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Investir tempo em Trabalho com presença rende melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse cuidado constante com Trabalho com presença rende em trabalho e produtividade faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 5. FOCO QUE REDUZ RETRABALHOS E ERROS
 
-Foco treinado reduz retrabalhos e erros cotidianos. Essa é a frase-síntese final do texto-base, e este tópico a formula como o ethos da aula: o foco é o seguro de qualidade do trabalho. O seguro se verifica na cadeia: a tarefa única reduzindo a dispersão que gera o retrabalho —; as pausas restaurando a atenção que o erro espreita quando falta —.
+Critério claro evita erros de forma consistente. Essa é a frase-síntese final do texto-base, e este tópico a formula como o ethos da aula: o foco é o seguro de qualidade do trabalho. O seguro se verifica na cadeia: a tarefa única reduzindo a dispersão que gera o retrabalho —; as pausas restaurando a atenção que o erro espreita quando falta —.
 
 e as decisões feitas com a informação inteira evitando a correção posterior. Cada elo corresponde a um produto da tríade funcionando no cotidiano profissional. Note que a síntese fecha o arco com o módulo do estresse: o erro cotidiano é o custo silencioso da ativação crônica — e o foco treinado é exatamente a janela de tolerância sustentada no trabalho.
 
 Para o aluno, a verificação final é a do seguro: o foco deste profissional está treinado no trabalho — com os retrabalhos e os erros reduzidos verificavelmente? Por fim, o foco treinado fecha a aula ligando atenção a qualidade: menos retrabalho e menos erro — o seguro do trabalho é a presença sustentada na tarefa. Dessa forma, Foco que reduz retrabalhos — trabalhado
 
-aqui a partir de trabalho e produtividade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Foco que reduz retrabalhos no contexto de trabalho e produtividade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
+aqui a partir de trabalho e produtividade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Foco que reduz retrabalhos e erros, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões ao longo do tempo.
 
-riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Foco que reduz retrabalhos, no estudo de trabalho e produtividade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Foco que reduz retrabalhos, como se faz em trabalho e produtividade.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Foco que reduz retrabalhos e erros sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Investir tempo em Foco que reduz retrabalhos e erros com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Foco que reduz retrabalhos dentro de trabalho e produtividade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Foco que reduz retrabalhos e erros também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de trabalho e produtividade, o alu
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em trabalho e produtividade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de trabalho e produtividade
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em trabalho e produtividade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`EDUCAÇÃO E APRENDIZAGEM
+  `EDUCAÇÃO E APRENDIZAGEM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ATENÇÃO, AUTORREGULAÇÃO E CLIMA DE SALA
 
-Em educação, mindfulness desenvolve atenção, autorregulação e clima de sala. A aula apresenta programas escolares, adaptações por idade e evidências em aprendizagem. Atenção ensinada cedo é investimento educacional — e investimentos atentos formam melhores aprendizes. Alunos atentos aprendem com mais profundidade e prazer. Em educação, mindfulness desenvolve atenção, autorregulação e clima de sala. Essa é a tríade inaugural do texto-base, e os
+Em educação, mindfulness desenvolve atenção, autorregulação e clima de sala. A aula apresenta programas escolares, adaptações por idade e evidências em aprendizagem. Atenção ensinada cedo é investimento educacional — e investimentos atentos formam melhores aprendizes. Alunos atentos aprendem com mais profundidade e prazer. Critério técnico orienta escolhas em situações difíceis de forma consistente. Essa é a tríade inaugural do texto-base, e os
 
 seus três produtos formam o desenho do educar presente na escola inteira. A atenção é o primeiro produto: a capacidade de sustentar a presença na tarefa de aprender — o aluno presente na aula em vez de disperso entre os estímulos do entorno. A autorregulação é o segundo produto: a emoção da frustração e do conflito lidas e manejadas pelo próprio aluno — a janela
 
@@ -103,9 +103,9 @@ de tolerância exercitada na sala. E o clima de sala é o terceiro produto: o am
 
 A aula inteira é o desenho da atenção ensinada e dos seus territórios. Para o aluno, a pergunta inaugural diante da sala é a da tríade: atenção, autorregulação e clima estão desenhados — com os três produtos nomeados por turma? Por fim, a educação ensina que aprender é estar presente: atenção, regulação e clima — ensinar presença é a base sobre
 
-a qual a aprendizagem profunda se constrói. Dessa forma, Atenção, autorregulação e clima — trabalhado aqui a partir de educação e aprendizagem — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atenção, autorregulação e clima no contexto de educação e aprendizagem.
+a qual a aprendizagem profunda se constrói. Dessa forma, Atenção, autorregulação e clima de sala deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Atenção, autorregulação e clima de sala de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atenção, autorregulação e clima, no estudo de educação e aprendizagem, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atenção, autorregulação e clima de sala sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. PROGRAMAS ESCOLARES
 
@@ -151,7 +151,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. INVESTIMENTO ATENTO QUE FORMA APRENDIZES
 
-Atenção ensinada cedo é investimento educacional — e investimentos atentos formam melhores aprendizes. Alunos atentos aprendem com mais profundidade e prazer. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cedo é a alavanca do investimento. O investimento se verifica nos sinais: os alunos sustentando a atenção na tarefa de
+Estudo contínuo qualifica a escuta profissional de forma consistente ao longo do tempo. Escuta protege o vínculo ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cedo é a alavanca do investimento. O investimento se verifica nos sinais: os alunos sustentando a atenção na tarefa de
 
 aprender —; a profundidade alcançada pelo estudo presente em vez do atravessado —; e o prazer devolvido ao aprender pela presença nas atividades. Cada sinal corresponde a um produto da tríade funcionando: a atenção sustenta, a regulação protege, o clima acolhe. Note que a tese fecha o arco com a tríade inaugural: atenção, autorregulação e clima de sala presentes são
 
@@ -159,9 +159,9 @@ exatamente a profundidade e o prazer que o fecho promete — o investimento e o 
 
 aula ligando ensino a aprendizagem: ensinar presença cedo forma aprendizes melhores — a atenção é o capital que a escola mais rende. Dessa forma, Investimento atento que forma — trabalhado aqui a partir de educação e aprendizagem — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a condução do trabalho profissional. Ao aprofundar Investimento atento que forma no contexto de educação e aprendizagem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Investimento atento que forma dentro de educação e aprendizagem também protege o aluno
+a condução do trabalho profissional. Ao aprofundar Investimento atento que forma aprendizes, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Investimento atento que forma dentro de educação e aprendizagem também protege o aluno
 
-de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Investimento atento que forma, no estudo de educação e aprendizagem, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Investimento atento que forma aprendizes significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,7 +176,7 @@ Ao aprofundar Atividade e leitura no contexto de educação e aprendizagem, o al
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de educação e aprendizagem também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de educação e aprendizagem.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em educação e aprendizagem que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`SAÚDE E CUIDADO
+  `SAÚDE E CUIDADO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -238,7 +238,7 @@ cuidado também protege o aluno de generalizações apressadas, pois cada observ
 
 5. CUIDADOS ATENTOS QUE DURAM MAIS
 
-Saúde com atenção cuida melhor — e cuidados atentos duram mais. Cuidado atento sustenta equipes de saúde por mais tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a duração é o produto da presença no cuidar. A duração se verifica nos sinais: os pacientes sustentados no manejo dos sintomas ao longo do tratamento —.
+Método sustenta boas práticas de forma consistente ao longo do tempo. Critério técnico orienta escolhas em situações difíceis com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a duração é o produto da presença no cuidar. A duração se verifica nos sinais: os pacientes sustentados no manejo dos sintomas ao longo do tratamento —.
 
 os profissionais protegidos do burnout pela prevenção desenhada —; e as equipes sustentadas pelo cuidado compassivo mútuo nos anos de serviço. Cada sinal corresponde a um território da tríade funcionando: manejar, prevenir, compassionar. Note que a tese fecha o arco com a tríade inaugural: pacientes e profissionais apoiados são exatamente o cuidar melhor que dura mais que o fecho promete — o apoio e a
 
@@ -246,9 +246,9 @@ durabilidade são o mesmo gesto visto do encontro e do tempo. Para o aluno, a ve
 
 forma, Cuidados atentos que duram — trabalhado aqui a partir de saúde e cuidado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados atentos que duram no contexto de saúde e cuidado, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cuidados atentos que duram, no estudo de saúde e cuidado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados atentos que duram, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Cuidados atentos que duram mais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Cuidados atentos que duram, como se faz em
 
-saúde e cuidado, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Cuidados atentos que duram dentro de saúde e cuidado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+saúde e cuidado, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Cuidados atentos que duram mais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em saúde e cuidado, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
 saúde e cuidado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em saúde e cuidado que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ESPORTES E DESEMPENHO
+  `ESPORTES E DESEMPENHO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. FOCO, GESTÃO DE PRESSÃO E CONSISTÊNCIA
 
-Em esportes e desempenho, presença melhora foco, gestão de pressão e consistência. A aula apresenta treinos de atenção para performance, com evidências em esportes e artes. Desempenho presente é desempenho superior — e treinar presença é treinar o atleta inteiro. Em esportes e desempenho, presença melhora foco, gestão de pressão e consistência. Essa é a tríade inaugural do texto-base, e os seus três
+Em esportes e desempenho, presença melhora foco, gestão de pressão e consistência. A aula apresenta treinos de atenção para performance, com evidências em esportes e artes. Desempenho presente é desempenho superior — e treinar presença é treinar o atleta inteiro. Estudo constante qualifica práticas com método com critério ao longo do tempo. Essa é a tríade inaugural do texto-base, e os seus três
 
 produtos formam o desenho do performar presente no atleta inteiro. O foco é o primeiro produto: a atenção depositada no gesto em execução em vez do resultado futuro — o corpo presente no movimento exatamente como a aula de movimento consciente desenhou. A gestão de pressão é o segundo produto: a ativação da competição lida e modulada dentro da janela — o nervosismo habitado em
 
@@ -277,9 +277,9 @@ vez de obedecido. E a consistência é o terceiro produto: o desempenho sustenta
 
 A aula inteira é o desenho do atleta treinado na presença. Para o aluno, a pergunta inaugural diante da performance é a da tríade: foco, pressão e consistência estão treinados — com os três produtos nomeados por modalidade? Por fim, o esporte ensina que performar é estar inteiro: focar no gesto, gerir a pressão — a consistência é a presença
 
-sustentada sob o olhar da competição. Dessa forma, Foco, gestão de pressão — trabalhado aqui a partir de esportes e desempenho — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Foco, gestão de pressão no contexto de esportes e desempenho.
+sustentada sob o olhar da competição. Dessa forma, Foco, gestão de pressão e consistência deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Foco, gestão de pressão e consistência de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Foco, gestão de pressão, no estudo de esportes e desempenho, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Foco, gestão de pressão e consistência sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. TREINOS DE ATENÇÃO PARA PERFORMANCE
 
@@ -289,11 +289,11 @@ como o ritual de entrada —; e a recuperação com atenção — o corpo perceb
 
 O atleta que treina presença treina o gesto e a testemunha interior juntos. Para o aluno, o desenho declara os treinos do caso: os três nomeados por fase, com as instruções literais e os tempos correspondentes instalados. Por fim, os treinos ensinam que performance se treina com presença: ensaiar atento, entrar ritualizado — o treino presente é o desempenho desenhado antes da prova. Dessa forma.
 
-Treinos de atenção para — trabalhado aqui a partir de esportes e desempenho — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Treinos de atenção para no contexto de esportes e desempenho, o aluno amplia seu repertório de leitura da realidade clínica e
+Esse cuidado com Treinos de atenção para performance sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Treinos de atenção para no contexto de esportes e desempenho, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Treinos de atenção para, no estudo de esportes e desempenho, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Treinos de atenção para, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Treinos de atenção para performance significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Treinos de atenção para, como se faz em
 
-esportes e desempenho, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Treinos de atenção para dentro de esportes e desempenho também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+esportes e desempenho, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Treinos de atenção para performance também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 3. EVIDÊNCIAS EM ESPORTES E ARTES
 
@@ -305,13 +305,13 @@ campo compartilham a mesma estrutura — o desempenho sob o olhar alheio com a c
 
 performar presente se sustenta ponderando: campo e palco lidos com proporcionalidade — o desempenho atencional tem a sua base declarada nos dois territórios. Dessa forma, Evidências em esportes e — trabalhado aqui a partir de esportes e desempenho — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a condução do trabalho profissional. Ao aprofundar Evidências em esportes e no contexto de esportes e desempenho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências em esportes e, no estudo de esportes e desempenho, sustenta uma
+e a condução do trabalho profissional. Ao aprofundar Evidências em esportes e artes, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Evidências em esportes e, no estudo de esportes e desempenho, sustenta uma
 
-prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências em esportes e, como se faz em esportes e desempenho, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências em esportes e artes significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. DESEMPENHO PRESENTE É SUPERIOR
 
-Desempenho presente é desempenho superior — e treinar presença é treinar o atleta inteiro. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a superioridade é o produto do atleta treinado por inteiro. A superioridade se verifica nos sinais: o gesto executado com a atenção habitando o movimento —; a pressão da competição gerida dentro da
+Cuidado contínuo traz clareza de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a superioridade é o produto do atleta treinado por inteiro. A superioridade se verifica nos sinais: o gesto executado com a atenção habitando o movimento —; a pressão da competição gerida dentro da
 
 janela em vez de obedecida —; e a consistência sustentada nos momentos decisivos da prova. Cada sinal corresponde a um produto da tríade funcionando: o foco presente, a pressão gerida, a consistência cumprida. Note que a tese fecha o arco com a tríade inaugural: foco, gestão de pressão e consistência presentes são exatamente o desempenho superior que o fecho promete — o atleta e a
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de esportes e desempenho, o aluno 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de esportes e desempenho também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de esportes e desempenho.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em esportes e desempenho que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ADAPTAÇÃO A DIFERENTES CONTEXTOS
+  `ADAPTAÇÃO A DIFERENTES CONTEXTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. LINGUAGENS E FORMATOS PRÓPRIOS
 
-Mindfulness se adapta a contextos diversos — empresas, hospitais, escolas, comunidades — com linguagens e formatos próprios. A aula apresenta princípios de adaptação, fidelidade aos mecanismos e avaliação de programas. Adaptar bem amplia alcance — e alcance ampliado cuida de mais gente. Mindfulness se adapta a contextos diversos — empresas, hospitais, escolas, comunidades — com linguagens e formatos próprios. Essa
+Mindfulness se adapta a contextos diversos — empresas, hospitais, escolas, comunidades — com linguagens e formatos próprios. A aula apresenta princípios de adaptação, fidelidade aos mecanismos e avaliação de programas. Adaptar bem amplia alcance — e alcance ampliado cuida de mais gente. Decisões bem fundamentadas consideram evidências disponíveis, contexto da pessoa e limites do próprio papel profissional com método. Essa
 
 é a enumeração inaugural do texto-base, e os seus quatro territórios formam o mapa da adaptação institucional. As empresas são o primeiro território: a jornada redesenhada com as pausas e a tarefa única — a linguagem da produtividade governando a forma da oferta. Os hospitais são o segundo território: o serviço redesenhado com o cuidado presente dos dois lados do
 
@@ -412,7 +412,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. ALCANCE AMPLIADO QUE CUIDA DE MAIS GENTE
 
-Adaptar bem amplia alcance — e alcance ampliado cuida de mais gente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo institucional inteiro. O alcance se verifica nos sinais: as linguagens próprias instaladas em cada território novo —; os mecanismos preservados nas formas redesenhadas de cada contexto —; e as pessoas alcançadas pelo
+A supervisão regular protege a qualidade do trabalho realizado de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo institucional inteiro. O alcance se verifica nos sinais: as linguagens próprias instaladas em cada território novo —; os mecanismos preservados nas formas redesenhadas de cada contexto —; e as pessoas alcançadas pelo
 
 cuidado que a adaptação ampliou. Cada sinal corresponde a um gesto funcionando: traduzir, preservar, avaliar. Note que a tese fecha o arco com a enumeração inaugural: empresas, hospitais, escolas e comunidades com as suas linguagens são exatamente o alcance ampliado que o fecho promete — a adaptação e o alcance são o mesmo desenho visto do contexto e das pessoas. O módulo seguinte desenha quem
 
@@ -420,7 +420,7 @@ conduz tudo isso: os facilitadores e os seus grupos. Para o aluno, a verificaç�
 
 cuida — trabalhado aqui a partir de adaptação a diferentes contextos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Alcance ampliado que cuida no contexto de adaptação a diferentes contextos, o aluno amplia seu repertório de leitura da realidade clínica e passa a
 
-reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Alcance ampliado que cuida, no estudo de adaptação a diferentes contextos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Alcance ampliado que cuida, como se faz em adaptação
+reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Alcance ampliado que cuida de mais gente sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Investir tempo em Alcance ampliado que cuida, como se faz em adaptação
 
 a diferentes contextos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Alcance ampliado que cuida em adaptação a diferentes contextos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de adaptação a diferentes contex
 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em adaptação a diferentes contextos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de adaptação a
 
-diferentes contextos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em adaptação a diferentes contextos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+diferentes contextos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em adaptação a diferentes contextos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

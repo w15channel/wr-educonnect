@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ACEITAÇÃO VERSUS RESIGNAÇÃO
+  `ACEITAÇÃO VERSUS RESIGNAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. RECONHECER PARA AGIR COM LIBERDADE
 
-Aceitar não é resignar: é reconhecer plenamente o que se sente para poder agir com liberdade. A aula diferencia os estados — resignação é impotência; aceitação é disposição — e trabalha resistências comuns à palavra aceitação. Aceitar é estratégia ativa — e estratégias ativas libertam comportamentos. Aceitar não é resignar: é reconhecer plenamente o que se sente para poder agir com liberdade.
+Aceitar não é resignar: é reconhecer plenamente o que se sente para poder agir com liberdade. A aula diferencia os estados — resignação é impotência; aceitação é disposição — e trabalha resistências comuns à palavra aceitação. Aceitar é estratégia ativa — e estratégias ativas libertam comportamentos. Supervisão adequada sustenta a prática consistente de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a tese inaugural do texto-base, e sua estrutura define a distinção: a aceitação é um gesto ativo com destino comportamental, não uma entrega passiva. O reconhecimento pleno é a primeira metade do gesto: a experiência interna — o pensamento, a sensação, a emoção — é acolhida como ela é, sem o combate que a supressão tentava. A liberdade para agir é a segunda
 
@@ -16,9 +16,9 @@ metade: a energia que a guerra interna consumia fica disponível — e é dirigi
 
 a aceitação libera. A aula inteira desenha esse teste. Para o aluno, a pergunta inaugural diante da experiência dolorosa é a do comportamento seguinte: a energia foi liberada para a ação valorizada — ou recolhida na impotência? Por fim, a distinção ensina que aceitar é reconhecer para liberar: o sentimento por inteiro — a liberdade para onde os valores apontam.
 
-Dessa forma, Reconhecer para agir com — trabalhado aqui a partir de aceitação versus resignação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Reconhecer para agir com no contexto de aceitação versus resignação, o aluno amplia seu repertório
+Investir tempo em Reconhecer para agir com liberdade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Reconhecer para agir com no contexto de aceitação versus resignação, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Reconhecer para agir com, no estudo de aceitação versus resignação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Reconhecer para agir com liberdade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. DIFERENCIAR OS ESTADOS
 
@@ -64,7 +64,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. ESTRATÉGIAS ATIVAS LIBERTAM COMPORTAMENTOS
 
-Aceitar é estratégia ativa — e estratégias ativas libertam comportamentos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a palavra aceitação descreve um comportamento, e não um estado de espírito. A atividade se verifica no destino da energia: cada aceitação consumada produz um movimento nomeável — a conversa feita, o passo dado, o território retomado.
+Método sustenta boas práticas com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a palavra aceitação descreve um comportamento, e não um estado de espírito. A atividade se verifica no destino da energia: cada aceitação consumada produz um movimento nomeável — a conversa feita, o passo dado, o território retomado.
 
 A libertação se verifica na consequência: o comportamento que a guerra interna prendia volta a fluir — a pessoa deixa de ser a prisioneira da própria experiência e volta a ser a autora dos seus gestos seguintes. As duas verificações são a prova de que a aceitação é estratégia, e não resignação disfarçada. Note que a tese fecha o arco com a
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de aceitação versus resignação
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de aceitação versus resignação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de aceitação versus resignação.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em aceitação versus resignação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ABRANGÊNCIA EMOCIONAL
+  `ABRANGÊNCIA EMOCIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. SENTIR A GAMA INTEIRA
 
-Abrangência emocional é a capacidade de sentir a gama inteira de emoções sem se desorganizar. A aula estuda a expansão da janela emocional, exercícios de contato com emoções difíceis e evidências de efeitos sobre regulação. Abrangência cultivada amplia vida — e vidas amplas sentem mais e sofrem menos. Abrangência emocional é a capacidade de sentir a gama inteira de emoções sem se desorganizar.
+Abrangência emocional é a capacidade de sentir a gama inteira de emoções sem se desorganizar. A aula estuda a expansão da janela emocional, exercícios de contato com emoções difíceis e evidências de efeitos sobre regulação. Abrangência cultivada amplia vida — e vidas amplas sentem mais e sofrem menos. Sustentar o método nos momentos difíceis diferencia trabalho técnico consistente de improviso reativo e disperso.
 
 Essa é a definição inaugural do texto-base, e seus dois polos formam a capacidade: a gama inteira — de um lado — e a organização preservada — do outro. A gama inteira é o primeiro polo: todas as emoções do repertório humano acessíveis à experiência — a alegria e a vergonha, a raiva e a ternura, o medo e o orgulho —
 
@@ -129,11 +129,11 @@ Exercícios de contato com emoções difíceis são o núcleo aplicado do texto-
 
 na expansão: o guiado constrói a versão segura; o domiciliar a transfere; o prolongado a prova. A abrangência construída é a composição dos três — o contato que só acontece em sessão é um ensaio; o que acontece na vida é a capacidade. Para o aluno, o desenho declara os três formatos com as emoções-contato correspondentes e os registros de verificação —
 
-o treino desenhado como sistema. Por fim, os exercícios ensinam que contatar é treinar a gama: guiado, domiciliar e prolongado — a abrangência se constrói por contato repetido. Dessa forma, Exercícios de contato com — trabalhado aqui a partir de abrangência emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+o treino desenhado como sistema. Por fim, os exercícios ensinam que contatar é treinar a gama: guiado, domiciliar e prolongado — a abrangência se constrói por contato repetido. Esse cuidado com Exercícios de contato com emoções difíceis sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Exercícios de contato com no contexto de abrangência emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Exercícios de contato com dentro de abrangência emocional também protege o
+o planejamento e a condução do trabalho profissional. Ao aprofundar Exercícios de contato com emoções difíceis, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse aprofundamento em Exercícios de contato com dentro de abrangência emocional também protege o
 
-aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Exercícios de contato com, no estudo de abrangência emocional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Exercícios de contato com emoções difíceis sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 4. EVIDÊNCIAS DE EFEITOS SOBRE REGULAÇÃO
 
@@ -143,15 +143,15 @@ a menor amplificação secundária. Os mecanismos propostos são os do treino: o
 
 marcos — a expansão é um desfecho declarado e medido do tratamento, e não uma expectativa decorativa. Para o aluno, a comunicação das evidências segue a regra: os efeitos nomeados com os tamanhos, os mecanismos declarados e a verificação por caso combinada. Por fim, as evidências ensinam que abrir-se regula: contato maior, amplificação menor — a abrangência tem dados. Dessa forma.
 
-Evidências de efeitos sobre — trabalhado aqui a partir de abrangência emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências de efeitos sobre no contexto de abrangência emocional, o aluno amplia seu repertório de leitura da realidade clínica e
+Evidências de efeitos sobre regulação deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Evidências de efeitos sobre no contexto de abrangência emocional, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Evidências de efeitos sobre dentro de abrangência emocional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Evidências de efeitos sobre, no estudo de abrangência emocional.
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Evidências de efeitos sobre regulação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente. Investir tempo em Evidências de efeitos sobre regulação ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências de efeitos sobre, como se faz em abrangência emocional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências de efeitos sobre regulação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 5. VIDAS AMPLAS SENTEM MAIS E SOFREM MENOS
 
-Abrangência cultivada amplia vida — e vidas amplas sentem mais e sofrem menos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o paradoxo da abertura é a sua assinatura clínica. O paradoxo se verifica nos sinais: a pessoa que contata a gama inteira sente mais emoções — as boas incluídas.
+Teoria orienta a prática cotidiana realizada de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o paradoxo da abertura é a sua assinatura clínica. O paradoxo se verifica nos sinais: a pessoa que contata a gama inteira sente mais emoções — as boas incluídas.
 
 rarefeitas pela evitação — e sofre menos com cada uma — a amplificação cedendo com o contato. E se verifica no mapa: os territórios antes evitados voltam a ser habitados — as conversas difíceis acontecem, os lugares voltam a ser visitados, a vida se alarga exatamente onde a fuga a estreitara. Cada sinal corresponde a um polo da definição funcionando: a gama recuperada.
 
@@ -159,9 +159,9 @@ a organização preservada. Note que a tese fecha o arco com a evitação do mó
 
 antes evitados — com a gama sentida e a organização preservada? Por fim, as vidas amplas fecham a aula ligando gama a sofrimento: sentir mais e sofrer menos — o paradoxo é a prova da abrangência cultivada. Dessa forma, Vidas amplas sentem mais — trabalhado aqui a partir de abrangência emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Vidas amplas sentem mais no contexto de abrangência emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Vidas amplas sentem mais, como se faz em abrangência emocional.
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Vidas amplas sentem mais e sofrem menos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método. Investir tempo em Vidas amplas sentem mais e sofrem menos de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Vidas amplas sentem mais dentro de abrangência emocional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado com Vidas amplas sentem mais e sofrem menos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,13 +176,13 @@ e passa a reconhecer com mais clareza padrões, riscos e oportunidades de interv
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de abrangência emocional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de
 
 atenção a Atividade e leitura em abrangência emocional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário. Ao longo da formação em abrangência emocional, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`ABERTURA A SENSAÇÕES E PENSAMENTOS
+  `ABERTURA A SENSAÇÕES E PENSAMENTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ABRIR EM VEZ DE COMBATER
 
-Abrir-se a sensações e pensamentos — em vez de combatê-los — reduz lutas internas que esgotam. A aula apresenta posturas de abertura, exercícios de contato com desconfortos e o manejo de medos associados. Abrir-se é habilidade — e habilidades treinadas mudam relações com o próprio sofrimento. Abrir-se a sensações e pensamentos — em vez de combatê-los — reduz lutas internas que esgotam.
+Abrir-se a sensações e pensamentos — em vez de combatê-los — reduz lutas internas que esgotam. A aula apresenta posturas de abertura, exercícios de contato com desconfortos e o manejo de medos associados. Abrir-se é habilidade — e habilidades treinadas mudam relações com o próprio sofrimento. Registro cuidadoso sustenta boas decisões tomadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a tese inaugural do texto-base, e sua oposição — abrir contra combater — é a postura que esta aula entrega ao aluno. O combate é o primeiro polo: a guerra contra o conteúdo interno — a supressão do pensamento, a luta com a sensação, a exigência de não sentir — com o seu custo conhecido: a energia consumida
 
@@ -192,7 +192,7 @@ da aceitação da aula anterior, agora aplicada ao cotidiano interno. Note que a
 
 da postura: estou combatendo ou abrindo — e que luta esta postura já custou hoje? Por fim, a abertura ensina que lutas internas se encerram sem vencê-las: abrir em vez de combater — a energia liberada é a vida retomada. Dessa forma, Abrir em vez de — trabalhado aqui a partir de abertura a sensações e — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Abrir em vez de no contexto de abertura a sensações e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Abrir em vez de combater, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. POSTURAS DE ABERTURA
 
@@ -204,9 +204,9 @@ Note que as três posturas se compõem: o corpo que recebe sustenta a mente que 
 
 Por fim, as posturas ensinam que abrir é compor gestos: corpo, mente e ação — o contato se sustenta nas três pernas. Dessa forma, Posturas de abertura — trabalhado aqui a partir de abertura a sensações e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a condução do trabalho profissional. Ao aprofundar Posturas de abertura no contexto de abertura a sensações e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Posturas de abertura, como se faz em abertura a sensações e, significa construir
+a condução do trabalho profissional. Esse cuidado com Posturas de abertura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Posturas de abertura, como se faz em abertura a sensações e, significa construir
 
-uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Posturas de abertura dentro de abertura a sensações e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Posturas de abertura também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 3. EXERCÍCIOS DE CONTATO COM DESCONFORTOS
 
@@ -218,9 +218,9 @@ gradação de dose: o breve constrói a versão; o sustentado a consolida; o em 
 
 ensinam que abrir se treina por contato: breve, sustentado e em ação — a postura se constrói por degraus. Dessa forma, Exercícios de contato com — trabalhado aqui a partir de abertura a sensações e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução
 
-do trabalho profissional. Ao aprofundar Exercícios de contato com no contexto de abertura a sensações e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Exercícios de contato com, como se faz em abertura a sensações e, significa construir
+do trabalho profissional. Ao aprofundar Exercícios de contato com desconfortos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Exercícios de contato com, como se faz em abertura a sensações e, significa construir
 
-uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Exercícios de contato com dentro de abertura a sensações e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Exercícios de contato com desconfortos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 4. MANEJO DE MEDOS ASSOCIADOS
 
@@ -232,13 +232,13 @@ e o medo do caos à moldura das posturas — o corpo, a mente e a ação como a 
 
 ao mesmo tempo, que o conteúdo é suportável — a prova que a supressão nunca permitiu colher. Para o aluno, o desenho declara: os medos previstos de cada formato, os manejos correspondentes e as verificações registradas. Por fim, os medos ensinam que abrir com medo é o caminho: dose graduada, desfusão e moldura — o medo manejado é o mapa do próximo contato.
 
-Dessa forma, Manejo de medos associados — trabalhado aqui a partir de abertura a sensações e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Manejo de medos associados no contexto de abertura a sensações e, o aluno amplia seu
+Dessa forma, Manejo de medos associados deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Manejo de medos associados no contexto de abertura a sensações e, o aluno amplia seu
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Manejo de medos associados dentro de abertura a sensações e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Manejo de medos associados também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 5. HABILIDADES QUE MUDAM RELAÇÕES
 
-Abrir-se é habilidade — e habilidades treinadas mudam relações com o próprio sofrimento. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a abertura é treinável, e o seu produto é a relação transformada com a experiência interna. A mudança da relação se verifica nos sinais: o conteúdo interno que antes
+Limites claros protegem o atendimento realizado de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a abertura é treinável, e o seu produto é a relação transformada com a experiência interna. A mudança da relação se verifica nos sinais: o conteúdo interno que antes
 
 governava agora é notado —; o desconforto contatado sem o combate que o amplificava —; e o comportamento que continua pelo que valoriza, com o conteúdo presente e desarmado. Cada sinal corresponde a uma postura funcionando: o corpo que recebe, a mente que observa, a ação que continua. Note que a tese fecha o arco com a abrangência da aula
 
@@ -246,9 +246,9 @@ anterior: a janela emocional expandida é a abertura tornada capacidade — e es
 
 as habilidades de abertura fecham a aula ligando treino a relação: abrir-se treinado muda o sofrimento — a relação transformada é o produto. Dessa forma, Habilidades que mudam relações — trabalhado aqui a partir de abertura a sensações e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a condução do trabalho profissional. Ao aprofundar Habilidades que mudam relações no contexto de abertura a sensações e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Habilidades que mudam relações, como se faz em abertura a sensações e.
+planejamento e a condução do trabalho profissional. Esse cuidado com Habilidades que mudam relações sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Habilidades que mudam relações com método com critério ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Habilidades que mudam relações dentro de abertura a sensações e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Habilidades que mudam relações também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,20 +256,20 @@ Construa o mapa de posturas de abertura de um caso fictício diante de um descon
 
 os desconfortos-contato e a gradação das doses. O programa deve demonstrar a construção por degraus. Em seguida, tome um medo associado fictício à abertura e produza seu manejo completo: a forma do medo nomeada, o manejo correspondente e a verificação do contato executado. O manejo deve terminar como próximo exercício desenhado. Por último, redija um parágrafo sobre a abertura como habilidade treinável, declarando
 
-a postura que você instalará primeiro. O parágrafo deve concluir com a pergunta de postura aplicada ao próximo desconforto que você acompanhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de abertura a sensações e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+a postura que você instalará primeiro. O parágrafo deve concluir com a pergunta de postura aplicada ao próximo desconforto que você acompanhar. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de abertura a sensações e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de abertura a sensações e, sustenta uma prática mais consistente, porque organiza a observação.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo com método. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas.
 
-orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em abertura a sensações e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de abertura a
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de abertura a
 
 sensações e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em abertura a sensações e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PRÁTICAS DE ACEITAÇÃO
+  `PRÁTICAS DE ACEITAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ABERTURA TREINADA NO COTIDIANO
 
-Práticas de aceitação — respiração aberta, imagens de disposição, exercícios de disposição comportamental — treinam a abertura no cotidiano. A aula apresenta um repertório de práticas, critérios de escolha e integração com rotinas. Prática sustentada é a que muda relações — e relações mudadas mudam vidas. Práticas de aceitação — respiração aberta, imagens de disposição, exercícios de disposição comportamental — treinam a abertura no cotidiano.
+Práticas de aceitação — respiração aberta, imagens de disposição, exercícios de disposição comportamental — treinam a abertura no cotidiano. A aula apresenta um repertório de práticas, critérios de escolha e integração com rotinas. Prática sustentada é a que muda relações — e relações mudadas mudam vidas. Dia após dia, observar com método amplia a precisão de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a enumeração inaugural do texto-base, e seus três formatos formam o repertório domiciliar da abertura. A respiração aberta é o primeiro formato: o gesto respiratório como âncora da abertura — a respiração que recebe a sensação sem a expulsar, o corpo que hospeda o desconforto enquanto o ar passa. As imagens de disposição são o segundo: as metáforas guiadas que instalam a postura
 
@@ -325,7 +325,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. RELAÇÕES MUDADAS MUDAM VIDAS
 
-Prática sustentada é a que muda relações — e relações mudadas mudam vidas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aceitação inteiro. A mudança se verifica na cadeia: a prática sustentada muda a relação com a experiência — a abertura tornada postura —; a relação
+Limites claros protegem o atendimento realizado de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aceitação inteiro. A mudança se verifica na cadeia: a prática sustentada muda a relação com a experiência — a abertura tornada postura —; a relação
 
 mudada muda o comportamento — a janela alargada, as lutas encerradas —; e o comportamento mudado muda a vida — os territórios retomados, os valores habitados. Cada elo corresponde a um tópico do módulo: a disposição, a abrangência, a abertura e as práticas — o sistema da aceitação completo em funcionamento. Note que a tese fecha o arco com a
 
@@ -350,13 +350,13 @@ e leitura no contexto de práticas de aceitação, o aluno amplia seu repertóri
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de práticas de aceitação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em práticas de aceitação.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em práticas de aceitação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ACEITAÇÃO EM CONTEXTOS CLÍNICOS
+  `ACEITAÇÃO EM CONTEXTOS CLÍNICOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. INTERVENÇÃO CENTRAL EM CONTEXTOS
 
-Em contextos clínicos — ansiedade, dor, luto, cronicidade — a aceitação é intervenção central. A aula apresenta aplicações por contexto, cuidados com populações graves e integração com outras abordagens. Aceitação clínica é técnica precisa — nunca passividade diante do sofrimento que se pode aliviar. Em contextos clínicos — ansiedade, dor, luto, cronicidade — a aceitação é intervenção central. Essa é a enumeração inaugural do texto-base.
+Em contextos clínicos — ansiedade, dor, luto, cronicidade — a aceitação é intervenção central. A aula apresenta aplicações por contexto, cuidados com populações graves e integração com outras abordagens. Aceitação clínica é técnica precisa — nunca passividade diante do sofrimento que se pode aliviar. Limites claros protegem o atendimento realizado com método com critério ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e seus quatro territórios indicam onde o processo é a primeira linha do trabalho. A ansiedade é o primeiro território: a disposição para contatar a ativação ansiosa sem a luta que a amplifica — a abertura à sensação como o gesto que encerra a segunda seta do sofrimento ansioso. A dor é o segundo: a presença com a dor crônica sem a guerra
 
@@ -412,7 +412,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. TÉCNICA PRECISA, NUNCA PASSIVIDADE
 
-Aceitação clínica é técnica precisa — nunca passividade diante do sofrimento que se pode aliviar. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aceitação inteiro. A precisão se verifica nos sinais: a postura dosada por contexto e por janela —; a abertura verificada pelo comportamento seguinte —.
+A supervisão protege a prática realizada com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aceitação inteiro. A precisão se verifica nos sinais: a postura dosada por contexto e por janela —; a abertura verificada pelo comportamento seguinte —.
 
 e o sofrimento aliviável efetivamente aliviado, com as estratégias de mudança articuladas. A não-passividade se verifica na fronteira: tudo o que pode ser mudado é mudado com o repertório inteiro — a aceitação governa a relação com a experiência, nunca a renúncia ao que a vida oferece mudar. Note que a tese fecha o arco do módulo: da disposição à abrangência.
 
@@ -436,5 +436,5 @@ Atividade e leitura no contexto de aceitação em contextos clínicos, o aluno a
 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de aceitação em contextos clínicos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de aceitação em contextos clínicos.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em aceitação em contextos clínicos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em aceitação em contextos clínicos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

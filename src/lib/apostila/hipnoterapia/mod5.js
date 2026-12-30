@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`MENTALISMO: ARTE, CIÊNCIA E ÉTICA
+  `MENTALISMO: ARTE, CIÊNCIA E ÉTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ não trata o mentalismo como terapia disfarçada nem como pseudociência tolerá
 
 performo — arte declarada de ilusão — e o que jamais posso permitir que o público creia que estou fazendo? Por fim, o mentalismo ensina que a ilusão honesta é uma arte: produzir o impossível aparente com mecanismos reais, dentro de um contrato claro de entretenimento. Dessa forma, Arte da performance de — trabalhado aqui a partir de mentalismo: arte, ciência e — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Arte da performance de no contexto de mentalismo: arte, ciência e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Arte da performance de ilusões mentais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. HISTÓRIA DA ARTE
 
@@ -30,9 +30,9 @@ com nomes que construíram repertórios clássicos ainda hoje estudados. Note qu
 
 Para o aluno, o estudo histórico é um exercício de fronteira: em cada marco, perguntar o que foi declarado sobre a natureza do que se fazia — e a quem essa declaração servia. Por fim, a história da arte ensina que o mentalismo sério nasceu de uma recusa: a de vender o impossível como real — a fundação ética que o restante desta aula desenvolve.
 
-Dessa forma, História da arte — trabalhado aqui a partir de mentalismo: arte, ciência e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar História da arte no contexto de mentalismo: arte, ciência e, o aluno amplia seu repertorio
+Dessa forma, História da arte deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar História da arte no contexto de mentalismo: arte, ciência e, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em História da arte, como se faz em mentalismo: arte, ciência e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em História da arte significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 3. MECANISMOS REAIS: PERCEPÇÃO, ATENÇÃO E SUGESTÃO
 
@@ -44,9 +44,9 @@ sob foco absorvido respondem a comunicações orientadoras com uma fidelidade qu
 
 o contrato é o que separa as profissões. Para o aluno, a compreensão dos mecanismos é um dever de fronteira: quem os conhece sabe exatamente onde o efeito de palco termina e a pretensão paranormal começaria. Por fim, os mecanismos reais ensinam que a ilusão mental é psicologia aplicada ao palco: percepção conduzida, atenção dirigida, sugestão recebida — arte construída sobre ciência, nunca sobre poderes.
 
-Dessa forma, Mecanismos reais: percepção, atenção — trabalhado aqui a partir de mentalismo: arte, ciência e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Mecanismos reais: percepção, atenção no contexto de mentalismo: arte, ciência e, o aluno amplia seu
+Investir tempo em Mecanismos reais: percepção, atenção e sugestão significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Mecanismos reais: percepção, atenção no contexto de mentalismo: arte, ciência e, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Mecanismos reais: percepção, atenção, no estudo de mentalismo: arte, ciência e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Mecanismos reais: percepção, atenção e sugestão significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 4. ÉTICA DA PERFORMANCE: ENTRETER SEM ENGANAR
 
@@ -58,9 +58,9 @@ que assiste a uma arte. Note que a fronteira é testada constantemente pela pres
 
 declaração: diante de qualquer efeito, consigo declarar — a quem pergunta, sem destruir o espetáculo — que se trata de uma performance construída sobre mecanismos psicológicos? Se a resposta for não, o efeito cruzou a fronteira. Por fim, a ética da performance ensina que entreter sem enganar é o padrão: a ilusão é legítima exatamente onde a sua natureza de arte está declarada no contrato.
 
-Dessa forma, Ética da performance: entreter — trabalhado aqui a partir de mentalismo: arte, ciência e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Ética da performance: entreter no contexto de mentalismo: arte, ciência e, o aluno amplia seu
+Investir tempo em Ética da performance: entreter sem enganar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Ética da performance: entreter no contexto de mentalismo: arte, ciência e, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Ética da performance: entreter, como se faz em mentalismo: arte, ciência e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Ética da performance: entreter sem enganar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. HONESTIDADE TÉCNICA EM FORMA DE ESPETÁCULO
 
@@ -72,9 +72,9 @@ sem exposição além do combinado — a ética que o próximo módulo desenvolv
 
 Para o aluno, a verificação final é a da declaração: este espetáculo, examinado por um cético honesto, declara-se arte — ou pede, em algum ponto, para ser acreditado como fenômeno? Por fim, a honestidade técnica fecha a aula ligando arte a ética: o mentalismo é psicologia performada com contrato claro — e a sua seriedade está exatamente na clareza desse contrato.
 
-Dessa forma, Honestidade técnica em forma — trabalhado aqui a partir de mentalismo: arte, ciência e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Honestidade técnica em forma no contexto de mentalismo: arte, ciência e, o aluno amplia seu
+Investir tempo em Honestidade técnica em forma de espetáculo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Honestidade técnica em forma no contexto de mentalismo: arte, ciência e, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Honestidade técnica em forma, no estudo de mentalismo: arte, ciência e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Honestidade técnica em forma de espetáculo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,20 +82,20 @@ Percorra a história do mentalismo em três marcos, declarando em cada um o que 
 
 A descrição deve permitir distinguir o efeito da pretensão paranormal. Em seguida, tome uma situação de palco fictícia de pressão — a plateia que pede provas, o participante que quer acreditar — e produza a resposta honesta do performer que protege o contrato sem destruir o espetáculo. A resposta deve preservar a dignidade de todos os presentes. Por último, redija um parágrafo
 
-sobre a diferença entre enganar a percepção e enganar sobre a realidade, declarando a regra de declaração que você adotará. O parágrafo deve concluir com a frase de abertura que enquadra um espetáculo hipotético como arte. Dessa forma, Atividade e leitura — trabalhado aqui a partir de mentalismo: arte, ciência e — deixa de ser apenas um conteudo da aula e se transforma em criterio
+sobre a diferença entre enganar a percepção e enganar sobre a realidade, declarando a regra de declaração que você adotará. O parágrafo deve concluir com a frase de abertura que enquadra um espetáculo hipotético como arte. Dessa forma, Atividade e leitura — trabalhado aqui a partir de mentalismo: arte, ciência e — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de mentalismo: arte, ciência e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em mentalismo: arte.
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Atividade e leitura, como se faz em mentalismo: arte.
 
-ciência e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de mentalismo: arte, ciência e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+ciência e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
-Esse cuidado com Atividade e leitura, no estudo de mentalismo: arte, ciência e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em mentalismo: arte, ciência e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`PERCEPÇÃO, ATENÇÃO E LEITURA DE CONTEXTO
+Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente. Esse cuidado constante com Atividade e leitura em mentalismo: arte, ciência e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `PERCEPÇÃO, ATENÇÃO E LEITURA DE CONTEXTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. LER CONTEXTOS, NÃO MENTES
 
-O mentalismo profissional lê contextos: linguagem corporal, padrões de atenção, expectativas da plateia. A aula estuda percepção social, vieses de leitura e o uso técnico de observação — sempre com humildade sobre os limites da leitura de pessoas. Ler contexto é ciência aplicada — e presunção de leitura infalível é fraude. O mentalismo profissional lê contextos: linguagem corporal, padrões de atenção, expectativas da plateia.
+O mentalismo profissional lê contextos: linguagem corporal, padrões de atenção, expectativas da plateia. A aula estuda percepção social, vieses de leitura e o uso técnico de observação — sempre com humildade sobre os limites da leitura de pessoas. Ler contexto é ciência aplicada — e presunção de leitura infalível é fraude. Limites claros protegem o atendimento realizado de forma consistente ao longo do tempo.
 
 Essa é a formulação do texto-base, e sua primeira palavra é a decisiva: contextos. O mentalista sério lê situações, não mentes — lê os sinais que qualquer observador treinado poderia ler, organizados por método. A linguagem corporal fornece os sinais de hesitação, confiança, desconforto e engajamento que acompanham qualquer interação. Os padrões de atenção revelam onde a plateia está olhando, o que
 
@@ -105,7 +105,7 @@ as inferências erram com uma frequência que o profissional honesto conhece. A 
 
 A primeira é técnica; a segunda é fraude em construção. Por fim, ler contextos ensina que a observação treinada é a base do ofício: sinais, atenção e expectativas — lidos com método e humildade sobre os seus limites. Dessa forma, Ler contextos, não mentes — trabalhado aqui a partir de percepção, atenção e leitura — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Ler contextos, não mentes no contexto de percepção, atenção e leitura, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ler contextos, não mentes no contexto de percepção, atenção e leitura, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. PERCEPÇÃO SOCIAL E VIESES DE LEITURA
 
@@ -117,9 +117,9 @@ outra face: o viés de confirmação, que retém os acertos e esquece os erros; 
 
 da arrogância de se crer infalível, e protege o público da presunção de leitura infalível que o texto-base denuncia como fraude. Para o aluno, a disciplina é dupla: estudar os atalhos sociais como ferramentas de trabalho — e estudá-los como advertências sobre os próprios erros. Dessa forma, Percepção social e vieses — trabalhado aqui a partir de percepção, atenção e leitura — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Percepção social e vieses no contexto de percepção, atenção e leitura, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Percepção social e vieses de leitura, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse
 
-cuidado com Percepção social e vieses, no estudo de percepção, atenção e leitura, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Percepção social e vieses em percepção, atenção e leitura faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+cuidado com Percepção social e vieses, no estudo de percepção, atenção e leitura, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Percepção social e vieses em percepção, atenção e leitura faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. OBSERVAÇÃO TÉCNICA DA LINGUAGEM CORPORAL
 
@@ -131,9 +131,9 @@ que reage em bloco — são o termômetro do efeito em tempo real. Note que nenh
 
 Para o aluno, o treino é o do registro: observar interações reais e anotar sinais, hipóteses e resultados — até que a leitura se torne menos presunçosa à medida que se torna mais treinada. Por fim, a observação técnica ensina que o corpo fala em probabilidades: o performer que lê sinais como hipóteses conduz melhor do que o que os lê como certezas.
 
-Dessa forma, Observação técnica da linguagem — trabalhado aqui a partir de percepção, atenção e leitura — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Observação técnica da linguagem no contexto de percepção, atenção e leitura, o aluno amplia seu
+Dessa forma, Observação técnica da linguagem corporal deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Observação técnica da linguagem no contexto de percepção, atenção e leitura, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Observação técnica da linguagem, no estudo de percepção, atenção e leitura, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Observação técnica da linguagem corporal sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. HUMILDADE SOBRE OS LIMITES DA LEITURA
 
@@ -145,44 +145,44 @@ Note que a humildade também é um gesto de palco: o performer que declara os li
 
 minha leitura falha diante da plateia, consigo reconhecê-lo com graça e ajustar — ou preciso defender a infalibilidade a qualquer custo? A segunda resposta é o caminho da fraude. Por fim, a humildade sobre a leitura ensina que a competência observacional inclui os seus limites declarados: ler contextos é ciência aplicada — exatamente porque admite a sua margem de erro.
 
-Dessa forma, Humildade sobre os limites — trabalhado aqui a partir de percepção, atenção e leitura — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Humildade sobre os limites no contexto de percepção, atenção e leitura, o aluno amplia seu
+Investir tempo em Humildade sobre os limites da leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Humildade sobre os limites no contexto de percepção, atenção e leitura, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Humildade sobre os limites, no estudo de percepção, atenção e leitura, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Humildade sobre os limites da leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. CIÊNCIA APLICADA, NÃO PRESUNÇÃO
 
-Ler contexto é ciência aplicada — e presunção de leitura infalível é fraude. Essa é a tese de fechamento do texto-base, e este tópico a formula como a fronteira definitiva desta aula: de um lado, a observação treinada, probabilística e declarada; do outro, a pretensão de acesso infalível às mentes — vendida como dom, cobrada como serviço, exercida como exploração. A fraude tem um perfil
+Cuidado ético sustenta a confiança profissional construída com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a fronteira definitiva desta aula: de um lado, a observação treinada, probabilística e declarada; do outro, a pretensão de acesso infalível às mentes — vendida como dom, cobrada como serviço, exercida como exploração. A fraude tem um perfil
 
 reconhecível: afirma poderes em vez de métodos; cobra por certezas em vez de performances; evita a declaração do estatuto; e alimenta-se da vulnerabilidade — o luto, a doença, a dúvida — dos que a procuram. O mentalista sério recusa esse perfil em todos os pontos: declara o método, enquadra o espetáculo, recusa os serviços paranormais e protege os vulneráveis. Note que a fronteira protege também
 
 o terapeuta: o hipnoterapeuta que declara ler mentes, ver o inconsciente como arquivo ou garantir diagnósticos por impressão está exercendo a mesma presunção com outro figurino. As duas profissões compartilham a fronteira — e este curso inteiro a sustentou. Para o aluno, a verificação final é a da declaração pública: consigo descrever, a qualquer plateia ou paciente, o que realmente faço quando "leio" alguém —
 
-observação treinada de sinais, com método e margem de erro declarados? Por fim, a ciência aplicada fecha a aula ligando observação a honestidade: ler contextos é uma competência legítima — exatamente porque os seus limites são parte do que se declara. Dessa forma, Ciência aplicada, não presunção — trabalhado aqui a partir de percepção, atenção e leitura — deixa de ser apenas um conteudo da
+observação treinada de sinais, com método e margem de erro declarados? Por fim, a ciência aplicada fecha a aula ligando observação a honestidade: ler contextos é uma competência legítima — exatamente porque os seus limites são parte do que se declara. Dessa forma, Ciência aplicada, não presunção — trabalhado aqui a partir de percepção, atenção e leitura — deixa de ser apenas um conteúdo da
 
-aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Ciência aplicada, não presunção no contexto de percepção, atenção e leitura, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Ciência aplicada.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ciência aplicada, não presunção no contexto de percepção, atenção e leitura, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Ciência aplicada.
 
-não presunção, no estudo de percepção, atenção e leitura, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Ciência aplicada, não presunção em percepção, atenção e leitura faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+não presunção, no estudo de percepção, atenção e leitura, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Ciência aplicada, não presunção em percepção, atenção e leitura faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
-Mapeie a leitura de contexto de uma situação de palco hipotética: sinais corporais disponíveis, padrões de atenção da plateia e expectativas em jogo — com a hipótese de condução que cada leitura sustenta. O mapa deve declarar a margem de erro de cada leitura. Analise depois os vieses de leitura aplicados a uma performance fictícia: onde o efeito Barnum, a
+Mapeie a leitura de contexto de uma situação de palco hipotética: sinais corporais disponíveis, padrões de atenção da plateia e expectativas em jogo — com a hipótese de condução que cada leitura sustenta. O mapa deve declarar a margem de erro de cada leitura. Análise depois os vieses de leitura aplicados a uma performance fictícia: onde o efeito Barnum, a
 
 confirmação seletiva e a ilusão de validade apareceriam, e como o performer sério os moderaria. A análise deve terminar com a declaração de limites correspondente. Em seguida, treine a observação técnica sobre uma interação fictícia descrita: registre sinais por família, formule hipóteses de estado e declare as decisões de condução que elas sustentariam — com as alternativas consideradas para cada sinal.
 
 O treino deve produzir hipóteses, e não sentenças. Por último, redija um parágrafo sobre a diferença entre ler uma pessoa e afirmar conhecê-la, declarando a humildade operacional que você adotará. O parágrafo deve concluir com a frase de declaração de limites que você usaria diante de uma plateia. Dessa forma, Atividade e leitura — trabalhado aqui a partir de percepção.
 
-atenção e leitura — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de percepção, atenção e leitura, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+atenção e leitura — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de percepção, atenção e leitura, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em percepção, atenção e leitura, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de percepção, atenção e leitura tambem protege
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em percepção, atenção e leitura, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de percepção, atenção e leitura também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de percepção, atenção e leitura, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`COMUNICAÇÃO PERSUASIVA RESPONSÁVEL
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de percepção, atenção e leitura, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `COMUNICAÇÃO PERSUASIVA RESPONSÁVEL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. SUGESTÃO, ENQUADRAMENTO, RITMO
 
-A comunicação persuasiva — sugestão, enquadramento, ritmo — é poderosa e exige responsabilidade. A aula trabalha princípios de persuasão com base em pesquisa, aplicações éticas em vendas, educação e liderança, e os limites que separam influência de manipulação. Persuadir com ética é servir a decisões melhores — nunca a interesses escusos. A comunicação persuasiva — sugestão, enquadramento, ritmo — é poderosa e exige responsabilidade.
+A comunicação persuasiva — sugestão, enquadramento, ritmo — é poderosa e exige responsabilidade. A aula trabalha princípios de persuasão com base em pesquisa, aplicações éticas em vendas, educação e liderança, e os limites que separam influência de manipulação. Persuadir com ética é servir a decisões melhores — nunca a interesses escusos. Teoria orienta a prática cotidiana realizada de forma consistente ao longo do tempo.
 
 Essa é a formulação do texto-base, e seus três elementos formam o sistema que esta aula estuda com rigor: a sugestão orienta a resposta; o enquadramento molda a interpretação; o ritmo organiza a recepção. A sugestão é a comunicação que propõe uma direção à experiência ou à decisão — a mesma estrutura da sugestão hipnótica, agora exercida em vigília e
 
@@ -192,7 +192,7 @@ correspondência com o processamento de quem escuta. Note que os três elementos
 
 dos três elementos presentes: o que, nesta comunicação, sugere, enquadra e ritma — e a serviço de quê? Por fim, a comunicação persuasiva ensina que influenciar é estruturar decisões: sugestão, moldura e cadência são as peças — e a ética decide o edifício. Dessa forma, Sugestão, enquadramento, ritmo — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sugestão, enquadramento, ritmo no contexto de comunicação persuasiva responsável, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sugestão, enquadramento, ritmo no contexto de comunicação persuasiva responsável, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. PRINCÍPIOS DE PERSUASÃO COM BASE EM PESQUISA
 
@@ -204,9 +204,9 @@ Note que cada princípio é uma descrição de como pessoas reais decidem sob co
 
 dos princípios é um exercício de dupla leitura: como ferramentas de comunicação legítima — e como sinais de alarme para reconhecer a manipulação dirigida a si e aos outros. Por fim, os princípios com base em pesquisa ensinam que persuadir é aplicar psicologia social conhecida: a responsabilidade está no conhecimento do que se está aplicando — e a serviço de quem.
 
-Dessa forma, Princípios de persuasão com — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Princípios de persuasão com no contexto de comunicação persuasiva responsável, o aluno amplia seu repertorio
+Esse cuidado com Princípios de persuasão com base em pesquisa sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Princípios de persuasão com no contexto de comunicação persuasiva responsável, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Princípios de persuasão com, no estudo de comunicação persuasiva responsável, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Princípios de persuasão com base em pesquisa sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 3. INFLUÊNCIA E MANIPULAÇÃO: OS LIMITES
 
@@ -216,11 +216,11 @@ a vítima recuaria. O segundo critério é o do beneficiário: a influência res
 
 urgência fabricada ou informação retida. Note que os três critérios se aplicam também à hipnose clínica e ao palco: a sugestão terapêutica transparente, a serviço da pessoa e revogável a qualquer momento, é influência; a que falha em qualquer critério começou a ser manipulação, qualquer que seja o figurino. Para o aluno, o teste é triplo e declaratório: esta comunicação pode ser declarada sem se
 
-destruir, serve primariamente a quem escuta, e deixa a decisão livre para ser revista? Por fim, os limites entre influência e manipulação ensinam que a fronteira é estrutural e verificável: transparência, beneficiário e reversibilidade separam o ofício do abuso. Dessa forma, Influência e manipulação: os — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser apenas um conteudo da aula e se
+destruir, serve primariamente a quem escuta, e deixa a decisão livre para ser revista? Por fim, os limites entre influência e manipulação ensinam que a fronteira é estrutural e verificável: transparência, beneficiário e reversibilidade separam o ofício do abuso. Dessa forma, Influência e manipulação: os — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser apenas um conteúdo da aula e se
 
-transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Influência e manipulação: os no contexto de comunicação persuasiva responsável, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Influência e manipulação: os, no estudo
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Influência e manipulação: os limites, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Influência e manipulação: os, no estudo
 
-de comunicação persuasiva responsável, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formacao em comunicação persuasiva responsável, Influência e manipulação: os sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+de comunicação persuasiva responsável, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em comunicação persuasiva responsável, Influência e manipulação: os será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 4. APLICAÇÕES ÉTICAS: VENDAS, EDUCAÇÃO, LIDERANÇA
 
@@ -230,15 +230,15 @@ o ritmo que sustenta a atenção, a sugestão que instala o engajamento — semp
 
 Note que os três territórios compartilham a cláusula: influenciar para decisões melhores de quem decide — nunca para decisões piores em benefício de quem influencia. A frase do texto-base é a regra de bolso dos três campos. Para o aluno, a pergunta de aplicação é sempre a do contrato do campo: em que papel influencio, com que fim declarado, e
 
-que limites esse papel impõe à persuasão? Por fim, as aplicações éticas ensinam que persuadir bem é servir à decisão alheia: vendas honestas, educação engajadora e liderança transparente são o mesmo ofício em três figurinos. Dessa forma, Aplicações éticas: vendas, educação, — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser apenas um conteudo da aula e
+que limites esse papel impõe à persuasão? Por fim, as aplicações éticas ensinam que persuadir bem é servir à decisão alheia: vendas honestas, educação engajadora e liderança transparente são o mesmo ofício em três figurinos. Dessa forma, Aplicações éticas: vendas, educação, — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser apenas um conteúdo da aula e
 
-se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Aplicações éticas: vendas, educação, no contexto de comunicação persuasiva responsável, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com
+se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações éticas: vendas, educação, liderança, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com
 
-Aplicações éticas: vendas, educação,, no estudo de comunicação persuasiva responsável, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Aplicações éticas: vendas, educação, em comunicação persuasiva responsável faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com Aplicações éticas: vendas, educação, liderança sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo. Esse cuidado constante com Aplicações éticas: vendas, educação, em comunicação persuasiva responsável faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. SERVIR A DECISÕES MELHORES
 
-Persuadir com ética é servir a decisões melhores — nunca a interesses escusos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a definição operacional desta aula: a persuasão responsável melhora a qualidade da decisão de quem decide — mais informação relevante, molduras mais claras, ritmo que permite pensar — em vez de capturá-la para fins alheios.
+Supervisão regular corrige rotas com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a definição operacional desta aula: a persuasão responsável melhora a qualidade da decisão de quem decide — mais informação relevante, molduras mais claras, ritmo que permite pensar — em vez de capturá-la para fins alheios.
 
 Servir a decisões melhores tem gestos concretos: apresentar a alternativa real além da opção desejada; declarar o interesse em jogo; permitir o tempo de deliberação que a urgência fabricada negaria; aceitar o "não" como resposta legítima e completa. Cada gesto reduz a eficiência manipulativa da comunicação — e aumenta exatamente a sua legitimidade. Note que a tese protege também o
 
@@ -246,9 +246,9 @@ influenciador honesto da concorrência desleal: no curto prazo, a manipulação 
 
 depois de me ouvir, decide melhor — com mais clareza sobre opções, custos e interesses — ou apenas decide como eu queria? Por fim, servir a decisões melhores fecha a aula ligando poder a finalidade: a comunicação persuasiva é uma das ferramentas mais fortes do profissional — e a sua força se legitima exatamente pelo serviço que presta às decisões de quem escuta.
 
-Dessa forma, Servir a decisões melhores — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Servir a decisões melhores no contexto de comunicação persuasiva responsável, o aluno amplia seu repertorio
+Dessa forma, Servir a decisões melhores — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Servir a decisões melhores no contexto de comunicação persuasiva responsável, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Servir a decisões melhores, no estudo de comunicação persuasiva responsável, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Servir a decisões melhores, no estudo de comunicação persuasiva responsável, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,14 +256,14 @@ Mapeie os três elementos — sugestão, enquadramento, ritmo — numa comunica�
 
 dois usos. O teste deve terminar com a regra de bolso do campo. Em seguida, tome uma aplicação fictícia — venda, aula ou liderança — e redesenhe sua comunicação persuasiva para servir a decisões melhores, declarando os gestos de serviço incluídos. O redesenho deve preservar a eficácia legítima da comunicação. Por último, redija um parágrafo sobre a diferença entre influenciar uma decisão e capturá-la, declarando
 
-os três critérios que você aplicará. O parágrafo deve concluir com a pergunta de beneficiário que você fará antes de qualquer comunicação influente. Dessa forma, Atividade e leitura — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+os três critérios que você aplicará. O parágrafo deve concluir com a pergunta de beneficiário que você fará antes de qualquer comunicação influente. Dessa forma, Atividade e leitura — trabalhado aqui a partir de comunicação persuasiva responsável — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de comunicação persuasiva responsável, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de comunicação persuasiva responsável tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros.
+Ao aprofundar Atividade e leitura no contexto de comunicação persuasiva responsável, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de comunicação persuasiva responsável também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros.
 
-de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de comunicação persuasiva responsável, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação persuasiva responsável.
+de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de comunicação persuasiva responsável, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação persuasiva responsável.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em comunicação persuasiva responsável que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`SHOW, PALCO E LIMITES DO ENTRETENIMENTO
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em comunicação persuasiva responsável que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `SHOW, PALCO E LIMITES DO ENTRETENIMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ demonstração de poderes nem uma sessão terapêutica. Os limites claros são a
 
 Para o aluno, a pergunta inaugural de qualquer performance é a do contrato: este palco declara as suas quatro regras — ou as deixa implícitas para exploração? Por fim, as regras do palco ensinam que entreter é um ofício com contrato: consentimento, segurança, enquadre e limites são as cláusulas — e o público as assina com a presença. Dessa forma, Regras próprias da performance
 
-— trabalhado aqui a partir de show, palco e limites — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Regras próprias da performance em show, palco e limites faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+— trabalhado aqui a partir de show, palco e limites — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Regras próprias da performance em show, palco e limites faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. TÉCNICAS DE SHOW
 
@@ -291,9 +291,9 @@ voluntário sob foco; a leitura de contexto que seleciona o participante e o mom
 
 compartilham a matéria da hipnose — atenção, sugestão, leitura — com a finalidade invertida: produzir experiência memorável dentro do contrato de entretenimento, sem jamais migrar para o terreno clínico ou paranormal. Para o aluno, o estudo das técnicas de show é um exercício de fronteira aplicada: cada técnica deve poder declarar o seu mecanismo real e o seu enquadramento honesto.
 
-Dessa forma, Técnicas de show — trabalhado aqui a partir de show, palco e limites — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Técnicas de show no contexto de show, palco e limites, o aluno amplia seu repertorio
+Dessa forma, Técnicas de show — trabalhado aqui a partir de show, palco e limites — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Técnicas de show no contexto de show, palco e limites, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Técnicas de show, no estudo de show, palco e limites, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Técnicas de show, no estudo de show, palco e limites, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 3. CUIDADOS COM PARTICIPANTES
 
@@ -305,9 +305,9 @@ Note que os cuidados incluem o pós-espetáculo: o voluntário que se sente expo
 
 da memória futura: este participante, daqui a um ano, lembrará esta participação com prazer — ou com arrependimento? O desenho do cuidado responde a essa pergunta antes do ensaio. Por fim, os cuidados com participantes ensinam que o voluntário é o sujeito do espetáculo, e não o seu material: a segurança psicológica dele é o padrão mínimo do profissional sério.
 
-Dessa forma, Cuidados com participantes — trabalhado aqui a partir de show, palco e limites — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Cuidados com participantes no contexto de show, palco e limites, o aluno amplia seu repertorio
+Dessa forma, Cuidados com participantes — trabalhado aqui a partir de show, palco e limites — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com participantes no contexto de show, palco e limites, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Cuidados com participantes, como se faz em show, palco e limites, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Cuidados com participantes, como se faz em show, palco e limites, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. FRONTEIRA ENTRE ESPETÁCULO E PRÁTICA CLÍNICA
 
@@ -319,9 +319,9 @@ sem acompanhamento — e a plateia vira testemunha de um procedimento clínico s
 
 é o do contrato declarado em voz alta: o que está acontecendo aqui é um show ou um cuidado — e todos os presentes sabem disso, sem ambiguidade? Por fim, a fronteira nunca misturável fecha o tópico com a sua regra de ouro: os contratos não se misturam — e a clareza sobre qual deles está em vigor é a primeira ética dos dois ofícios.
 
-Dessa forma, Fronteira entre espetáculo e — trabalhado aqui a partir de show, palco e limites — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Fronteira entre espetáculo e no contexto de show, palco e limites, o aluno amplia seu
+Investir tempo em Fronteira entre espetáculo e prática clínica significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Fronteira entre espetáculo e no contexto de show, palco e limites, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Fronteira entre espetáculo e, no estudo de show, palco e limites, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Fronteira entre espetáculo e prática clínica significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. ENTRETENIMENTO COM SEGURANÇA COMO PADRÃO
 
@@ -331,11 +331,11 @@ sobre mecanismos reais, o voluntário protegido, a fronteira com a clínica vigi
 
 reputação que os truques de palco sujam e as promessas paranormais destroem. A segurança do espetáculo é, ao mesmo tempo, a ética do ofício e a sua estratégia de longevidade. Para o aluno, a verificação final de qualquer roteiro de show é tripla: o contrato está declarado, os voluntários estão protegidos, e nenhuma fronteira — clínica ou paranormal — é cruzada em silêncio? Por fim.
 
-o entretenimento seguro fecha a aula ligando arte a responsabilidade: o palco mentalista é um lugar de encantamento com regras — e as regras são o que torna o encantamento legítimo. Dessa forma, Entretenimento com segurança como — trabalhado aqui a partir de show, palco e limites — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+o entretenimento seguro fecha a aula ligando arte a responsabilidade: o palco mentalista é um lugar de encantamento com regras — e as regras são o que torna o encantamento legítimo. Dessa forma, Entretenimento com segurança como — trabalhado aqui a partir de show, palco e limites — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Entretenimento com segurança como no contexto de show, palco e limites, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Entretenimento com segurança como, no estudo de show, palco e limites.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Entretenimento com segurança como padrão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Entretenimento com segurança como padrão com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Entretenimento com segurança como, como se faz em show, palco e limites, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Entretenimento com segurança como padrão sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -345,12 +345,12 @@ manejo do voluntário — com a declaração de estatuto que o enquadra. A descr
 
 As análises devem terminar com a regra de ouro formulada. Por último, redija um parágrafo sobre o padrão do entretenimento seguro como estratégia e ética, declarando as três verificações do roteiro. O parágrafo deve concluir com a pergunta de contrato que você fará antes de aceitar qualquer palco. Dessa forma, Atividade e leitura — trabalhado aqui a partir de show.
 
-palco e limites — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de show, palco e limites, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+palco e limites — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de show, palco e limites, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em show, palco e limites, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de show, palco e limites tambem protege
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em show, palco e limites, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de show, palco e limites também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de show, palco e limites, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`TRANSPARÊNCIA, CONSENTIMENTO E INTEGRIDADE
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de show, palco e limites, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `TRANSPARÊNCIA, CONSENTIMENTO E INTEGRIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -366,7 +366,7 @@ o palco e para a clínica — a aula os trata juntos exatamente porque a integri
 
 o que eu respeito, o que eu recuso — declarado por escrito? Por fim, a integridade ensina que a transparência é a forma visível do caráter profissional: dizer, obter, respeitar e recusar — quatro gestos que sustentam os dois ofícios. Dessa forma, Integridade como expressão prática — trabalhado aqui a partir de transparência, consentimento e integridade — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Integridade como expressão prática no contexto de transparência, consentimento e integridade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Integridade como expressão prática no contexto de transparência, consentimento e integridade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. CÓDIGOS DE CONDUTA
 
@@ -376,11 +376,11 @@ escopo: praticar apenas dentro da formação, do contexto e das fronteiras decla
 
 da publicidade honesta e da resposta aos dilemas. O profissional que conhece o seu código tem, diante de cada pressão, um texto ao qual recorrer — e recorrer a textos é exatamente o que separa a decisão examinada do impulso. Para o aluno, o exercício é o da apropriação: ler os códigos aplicáveis ao seu contexto e traduzi-los em cinco deveres operacionais da sua prática.
 
-declarados no seu plano de trabalho. Por fim, os códigos de conduta ensinam que a integridade tem arquitetura escrita: deveres nomeados são deveres exercitáveis — e o profissional os consulta antes, e não depois, das crises. Dessa forma, Códigos de conduta — trabalhado aqui a partir de transparência, consentimento e integridade — deixa de ser apenas um conteudo da aula e se transforma em
+declarados no seu plano de trabalho. Por fim, os códigos de conduta ensinam que a integridade tem arquitetura escrita: deveres nomeados são deveres exercitáveis — e o profissional os consulta antes, e não depois, das crises. Dessa forma, Códigos de conduta — trabalhado aqui a partir de transparência, consentimento e integridade — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Códigos de conduta no contexto de transparência, consentimento e integridade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Códigos de conduta, como se faz em transparência.
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Códigos de conduta no contexto de transparência, consentimento e integridade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Códigos de conduta, como se faz em transparência.
 
-consentimento e integridade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Códigos de conduta dentro de transparência, consentimento e integridade tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+consentimento e integridade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Códigos de conduta dentro de transparência, consentimento e integridade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 3. DILEMAS COMUNS: PRESSÕES E PEDIDOS ANTIÉTICOS
 
@@ -392,9 +392,9 @@ resposta do profissional é o exame imediato pelos quatro verbos. Note que recus
 
 Para o aluno, o treino é o da resposta preparada: para os três pedidos-tipo, formular a recusa educada e firme que protege a fronteira sem hostilizar quem pediu — ensaiada antes de ser necessária. Por fim, os dilemas comuns ensinam que a integridade é um músculo de recusa: cada pedido antiético atendido enfraquece a fronteira; cada um recusado com método a fortalece.
 
-Dessa forma, Dilemas comuns: pressões e — trabalhado aqui a partir de transparência, consentimento e integridade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Dilemas comuns: pressões e no contexto de transparência, consentimento e integridade, o aluno amplia seu
+Investir tempo em Dilemas comuns: pressões e pedidos antiéticos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Dilemas comuns: pressões e no contexto de transparência, consentimento e integridade, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Dilemas comuns: pressões e, como se faz em transparência, consentimento e integridade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Dilemas comuns: pressões e pedidos antiéticos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. REPUTAÇÃO CONSTRUÍDA E PROTEGIDA
 
@@ -406,9 +406,9 @@ Note que a reputação é também uma obrigação para com os outros profissiona
 
 Para o aluno, a pergunta de longo prazo é a do patrimônio: que decisões de hoje a minha reputação de daqui a dez anos agradecerá — e quais ela lamentará? Por fim, a reputação ensina que a integridade é um investimento com juros compostos: cada gesto transparente rende confiança futura — e cada atalho cobra o principal com os juros.
 
-Dessa forma, Reputação construída e protegida — trabalhado aqui a partir de transparência, consentimento e integridade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Reputação construída e protegida no contexto de transparência, consentimento e integridade, o aluno amplia seu
+Dessa forma, Reputação construída e protegida — trabalhado aqui a partir de transparência, consentimento e integridade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Reputação construída e protegida no contexto de transparência, consentimento e integridade, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Reputação construída e protegida, no estudo de transparência, consentimento e integridade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Reputação construída e protegida, no estudo de transparência, consentimento e integridade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 5. COERÊNCIA COMO PROTEÇÃO PERMANENTE
 
@@ -420,21 +420,21 @@ publicamente a sua rota protege a reputação melhor do que o que nunca erra aos
 
 o contrato que os torna legítimos nos dois lugares. Por fim, a coerência fecha o módulo ligando técnica a caráter: o mentalista e o hipnoterapeuta são, antes de tudo, profissionais da palavra sobre mentes — e a sua palavra precisa valer exatamente o que declara. Dessa forma, Coerência como proteção permanente — trabalhado aqui a partir de transparência, consentimento e integridade — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Coerência como proteção permanente no contexto de transparência, consentimento e integridade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Coerência como proteção permanente no contexto de transparência, consentimento e integridade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir
 
-tempo em Coerência como proteção permanente, como se faz em transparência, consentimento e integridade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Coerência como proteção permanente em transparência, consentimento e integridade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Coerência como proteção permanente, como se faz em transparência, consentimento e integridade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Coerência como proteção permanente em transparência, consentimento e integridade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
 Traduza os quatro verbos da integridade — dizer, obter, respeitar, recusar — em cinco deveres operacionais da sua prática hipotética, cada um com a sua evidência verificável. A tradução deve poder ser examinada por um supervisor. Prepare depois as respostas para os três pedidos-tipo antiéticos: a pressão da plateia, o pedido de influência escusa e o espetáculo clínico institucional. Cada
 
-resposta deve recusar com educação e firmeza, declarando a fronteira protegida. As respostas devem ser ensaiáveis em voz alta. Em seguida, tome uma decisão fictícia de reputação de longo prazo e analise-a em dois horizontes: o ganho imediato e o custo patrimonial — declarando a decisão coerente e a sua justificativa. A análise deve terminar com a pergunta de dez
+resposta deve recusar com educação e firmeza, declarando a fronteira protegida. As respostas devem ser ensaiáveis em voz alta. Em seguida, tome uma decisão fictícia de reputação de longo prazo e análise-a em dois horizontes: o ganho imediato e o custo patrimonial — declarando a decisão coerente e a sua justificativa. A análise deve terminar com a pergunta de dez
 
 anos formulada ao seu personagem. Por último, redija um parágrafo sobre a coerência como proteção permanente, declarando a verificação do observador honesto que você adotará. O parágrafo deve concluir com a frase que declara o seu estatuto profissional — palco, clínica ou ambos, com fronteiras. Dessa forma, Atividade e leitura — trabalhado aqui a partir de transparência, consentimento e integridade
 
-— deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de transparência, consentimento e integridade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e
+— deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de transparência, consentimento e integridade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e
 
-oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de transparência, consentimento e integridade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em transparência, consentimento e integridade, significa
+oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de transparência, consentimento e integridade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em transparência, consentimento e integridade, significa
 
-construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de transparência, consentimento e integridade tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
+construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de transparência, consentimento e integridade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`
 ];

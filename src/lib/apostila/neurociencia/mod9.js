@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`COMO LER ARTIGOS DE NEUROCIÊNCIA
+  `COMO LER ARTIGOS DE NEUROCIÊNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. MÉTODO ANTES DO ARTIGO
 
-Ler artigos de neurociência exige método: estrutura IMRaD, amostras, medidas, estatísticas, limitações. A aula treina a leitura de artigos do campo, do resumo às discussões, com roteiros de leitura crítica. Ler bem artigos é a competência que atualiza práticas com segurança. Ler artigos de neurociência exige método: estrutura IMRaD, amostras, medidas, estatísticas, limitações. Essa é a enumeração inaugural do texto-base, e os
+Ler artigos de neurociência exige método: estrutura IMRaD, amostras, medidas, estatísticas, limitações. A aula treina a leitura de artigos do campo, do resumo às discussões, com roteiros de leitura crítica. Ler bem artigos é a competência que atualiza práticas com segurança. Limites definidos protegem atendimentos com método com critério ao longo do tempo. Essa é a enumeração inaugural do texto-base, e os
 
 seus cinco objetos formam o roteiro da leitura que a aula treina. O método é a primeira ideia: a leitura governada pelo roteiro, e não pela impressão da primeira página — as perguntas fixas aplicadas a cada artigo sem exceção. A estrutura é o segundo objeto: o formato do artigo científico nomeado como o mapa da leitura — cada seção com a sua pergunta correspondente.
 
@@ -30,9 +30,9 @@ afirmações da aula de métodos em sua forma de texto: cada seção sustenta ex
 
 Por fim, a estrutura ensina que o artigo se lê pelo seu mapa: introdução, métodos, resultados — discussão julgada contra o desenho, a ordem do formato é o roteiro da leitura crítica. Dessa forma, Estrutura imrad passo a — trabalhado aqui a partir de como ler artigos de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estrutura imrad passo a no contexto de como ler artigos de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Estrutura imrad passo a, no estudo de como ler artigos de.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estrutura imrad passo a passo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Estrutura imrad passo a passo com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Estrutura imrad passo a, como se faz em como ler artigos de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Estrutura imrad passo a passo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. AMOSTRAS, MEDIDAS E ESTATÍSTICAS
 
@@ -64,7 +64,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. ATUALIZAR COM SEGURANÇA
 
-Ler bem artigos é a competência que atualiza práticas com segurança. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a segurança é a leitura treinada tornado prática atualizada. A segurança se verifica nos sinais: cada artigo novo sendo lido com o roteiro fixo dos cinco objetos —; as fichas comparáveis acumulando
+Decisões fundamentadas protegem a pessoa atendida e o profissional com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a segurança é a leitura treinada tornado prática atualizada. A segurança se verifica nos sinais: cada artigo novo sendo lido com o roteiro fixo dos cinco objetos —; as fichas comparáveis acumulando
 
 o julgamento ao longo dos anos de leitura —; e as práticas sendo atualizadas apenas pelo que atravessou a estação final do crivo. Cada sinal corresponde a um objeto do roteiro funcionando: a estrutura lida, a evidência conferida, a fronteira julgada. Note que a tese fecha o arco com a enumeração inaugural: estrutura, amostras, medidas, estatísticas e limitações lidos com método são
 
@@ -89,13 +89,13 @@ de — deixa de ser apenas um conteúdo da aula e se transforma em critério per
 e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de como ler artigos de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em como ler artigos de.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de como ler artigos de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
-`NEURO-MITOS E PSEUDOCIÊNCIA
+  `NEURO-MITOS E PSEUDOCIÊNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O MITO DOS DEZ POR CENTO
 
-Neuromitos — "usamos 10% do cérebro", estilos de aprendizagem, brain gym — circulam amplamente sem base. A aula apresenta os principais neuromitos, por que se propagam e como desmontá-los com ciência. Combater neuromitos protege práticas — e práticas protegidas cuidam melhor. Neuromitos — "usamos 10% do cérebro", estilos de aprendizagem, brain gym — circulam amplamente sem base. Essa é a enumeração inaugural do texto-base.
+Neuromitos — "usamos 10% do cérebro", estilos de aprendizagem, brain gym — circulam amplamente sem base. A aula apresenta os principais neuromitos, por que se propagam e como desmontá-los com ciência. Combater neuromitos protege práticas — e práticas protegidas cuidam melhor. Formação sólida combina estudo conceitual, prática supervisionada e reflexão honesta sobre os próprios limites com método. Essa é a enumeração inaugural do texto-base.
 
 e o seu primeiro mito forma o espécime clássico que a aula disseca. O mito é a primeira ideia: a afirmação de que usamos apenas dez por cento do cérebro — a frase de efeito que circula em palestras, livros e conversas sem jamais ter passado por um laboratório. O sem base é a segunda ideia: a ausência de qualquer
 
@@ -105,7 +105,7 @@ Note que a enumeração funda a aula: os principais neuromitos, as razões da pr
 
 métodos aplicado antes da crença depositada? Por fim, os neuromitos ensinam que a frase famosa não é evidência: o mito dos dez por cento é o espécime — cada afirmação viral é o roteiro dos métodos esperando a sua vez. Dessa forma, O mito dos dez — trabalhado aqui a partir de neuro-mitos e pseudociência — deixa de ser apenas
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O mito dos dez no contexto de neuro-mitos e pseudociência, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O mito dos dez por cento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. ESTILOS DE APRENDIZAGEM E GINÁSTICAS MÁGICAS
 
@@ -115,11 +115,11 @@ As ginásticas mágicas são o segundo espécime: os exercícios de movimento ve
 
 sedução: o estilo devolve a identidade ao aluno; a ginástica devolve a simplicidade ao professor. O mito sobrevive porque entrega exatamente o que a sala de aula deseja ouvir — exatamente o diagnóstico do tópico seguinte. Para o aluno, o desenho declara os dois espécimes do caso: as promessas nomeadas por mito circulante, com as evidências correspondentes conferidas contra cada uma antes da adoção.
 
-Por fim, os espécimes ensinam que o mito tem forma: classificar o aluno, destravar com gestos — cada promessa catalogada é o roteiro dos métodos aplicado antes da compra feita. Dessa forma, Estilos de aprendizagem e — trabalhado aqui a partir de neuro-mitos e pseudociência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os espécimes ensinam que o mito tem forma: classificar o aluno, destravar com gestos — cada promessa catalogada é o roteiro dos métodos aplicado antes da compra feita. Dessa forma, Estilos de aprendizagem e ginásticas mágicas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Estilos de aprendizagem e no contexto de neuro-mitos e pseudociência, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Estilos de aprendizagem e, no estudo de neuro-mitos e pseudociência.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Estilos de aprendizagem e ginásticas mágicas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Estilos de aprendizagem e ginásticas mágicas ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Estilos de aprendizagem e, como se faz em neuro-mitos e pseudociência, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Estilos de aprendizagem e ginásticas mágicas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 3. POR QUE OS MITOS SE PROPAGAM
 
@@ -129,11 +129,11 @@ autoridade emprestada desenhada — o jaleco, o diploma e o palco substituindo o
 
 vieses da decisão do módulo da decisão operando em escala social: a ancoragem na primeira frase, a disponibilidade do caso vívido e a confirmação do desejo. O neuromito é o atalho mental tornado epidemia de informação. Para o aluno, o desenho declara os vetores do caso: as três razões nomeadas por mito acompanhado, com os episódios correspondentes registrados na circulação observada.
 
-Por fim, a propagação ensina que o mito viaja pelos atalhos: velocidade, autoridade e desejo — conhecer os vetores é desenhar o antídoto no mesmo canal por onde ele viaja. Dessa forma, Por que os mitos — trabalhado aqui a partir de neuro-mitos e pseudociência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a propagação ensina que o mito viaja pelos atalhos: velocidade, autoridade e desejo — conhecer os vetores é desenhar o antídoto no mesmo canal por onde ele viaja. Dessa forma, Por que os mitos se propagam deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Por que os mitos no contexto de neuro-mitos e pseudociência, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Por que os mitos, como se faz em neuro-mitos e pseudociência.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Por que os mitos se propagam, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Por que os mitos se propagam com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Por que os mitos dentro de neuro-mitos e pseudociência também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Por que os mitos se propagam também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. DESMONTAR COM CIÊNCIA
 
@@ -151,7 +151,7 @@ em neuro-mitos e pseudociência, significa construir uma base sólida para as pr
 
 5. PRÁTICAS PROTEGIDAS CUIDAM MELHOR
 
-Combater neuromitos protege práticas — e práticas protegidas cuidam melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o desmonte tornado conduta profissional permanente. A proteção se verifica nos sinais: as promessas famosas sendo lidas com o roteiro dos métodos antes da adoção —; os vetores da propagação sendo
+A supervisão protege a prática realizada ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o desmonte tornado conduta profissional permanente. A proteção se verifica nos sinais: as promessas famosas sendo lidas com o roteiro dos métodos antes da adoção —; os vetores da propagação sendo
 
 reconhecidos nos canais por onde os mitos viajam —; e as práticas sendo cuidadas com os achados medidos em vez das frases herdadas. Cada sinal corresponde a um gesto funcionando: perguntar, reconhecer, substituir. Note que a tese fecha o arco com a enumeração inaugural: os neuromitos circulantes sem base são exatamente o risco que a proteção do fecho promete domesticar — combater
 
@@ -176,13 +176,13 @@ de neuro-mitos e pseudociência — deixa de ser apenas um conteúdo da aula e s
 padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de neuro-mitos e pseudociência, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em neuro-mitos e pseudociência.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de neuro-mitos e pseudociência também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
-`ESTATÍSTICA BÁSICA PARA LEITURA CRÍTICA
+  `ESTATÍSTICA BÁSICA PARA LEITURA CRÍTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DISTRIBUIÇÕES E SIGNIFICÂNCIA
 
-Estatística básica — distribuições, significância, efeito, intervalos de confiança — sustenta leitura crítica de pesquisas. A aula apresenta conceitos essenciais, interpretação de resultados e armadilhas estatísticas comuns. Estatística compreendida é escudo contra conclusões precipitadas. Leitura estatística precisa é ferramenta de decisão. Estatística básica — distribuições, significância, efeito, intervalos de confiança — sustenta leitura crítica de pesquisas. Essa é a enumeração inaugural do texto-base.
+Estatística básica — distribuições, significância, efeito, intervalos de confiança — sustenta leitura crítica de pesquisas. A aula apresenta conceitos essenciais, interpretação de resultados e armadilhas estatísticas comuns. Estatística compreendida é escudo contra conclusões precipitadas. Leitura estatística precisa é ferramenta de decisão. Decisões fundamentadas protegem o processo terapêutico acompanhado com método com critério ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus quatro conceitos formam o desenho do escudo numérico que a aula constrói. As distribuições são a primeira ideia: os dados espalhados em torno de uma tendência — a nuvem de valores de onde toda média é apenas o resumo. A significância é a segunda ideia: a probabilidade do resultado sob a hipótese nula — a medida do quão
 
@@ -202,11 +202,11 @@ nomeada — a incerteza desenhada ao redor do efeito em vez de escondida atrás 
 
 a magnitude declarada com o intervalo da gramática das afirmações em sua forma numérica exata: o tamanho dito com a sua incerteza correspondente. A estatística básica é a proporcionalidade com os seus instrumentos nomeados. Para o aluno, o desenho declara efeito e intervalo do caso: os dois nomeados por resultado lido, com a leitura conjunta correspondente registrada na ficha antes da conclusão aceita. Por fim.
 
-efeito e intervalo ensinam que o número honesto tem cerca: a magnitude declarada, a incerteza desenhada — a afirmação completa é o efeito lido dentro da sua faixa. Dessa forma, Efeito e intervalos de — trabalhado aqui a partir de estatística básica para leitura — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+efeito e intervalo ensinam que o número honesto tem cerca: a magnitude declarada, a incerteza desenhada — a afirmação completa é o efeito lido dentro da sua faixa. Dessa forma, Efeito e intervalos de confiança deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Efeito e intervalos de no contexto de estatística básica para leitura, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Efeito e intervalos de, como se faz em estatística básica para leitura.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Efeito e intervalos de confiança, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Efeito e intervalos de confiança sustenta a prática realizada de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Efeito e intervalos de dentro de estatística básica para leitura também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Efeito e intervalos de confiança também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 3. CONCEITOS ESSENCIAIS PARA LER
 
@@ -238,7 +238,7 @@ estatística básica para leitura também protege o aluno de generalizações ap
 
 5. ESCUDO CONTRA CONCLUSÕES PRECIPITADAS
 
-Estatística compreendida é escudo contra conclusões precipitadas. Leitura estatística precisa é ferramenta de decisão. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o escudo é o quarteto tornado proteção da decisão. O escudo se verifica nos sinais: os efeitos sendo lidos com os intervalos antes de qualquer conclusão aceita —; as armadilhas
+Critério técnico orienta escolhas em situações difíceis. Método sustenta boas práticas de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o escudo é o quarteto tornado proteção da decisão. O escudo se verifica nos sinais: os efeitos sendo lidos com os intervalos antes de qualquer conclusão aceita —; as armadilhas
 
 sendo reconhecidas nos resultados populares antes da divulgação feita —; e as decisões sendo tomadas sobre a leitura precisa, e não sobre a manchete do susto. Cada sinal corresponde a um conceito funcionando: distribuir, significar, cercar. Note que a tese fecha o arco com a enumeração inaugural: distribuições, significância, efeito e intervalos compreendidos são exatamente o escudo que o fecho promete — dominar os
 
@@ -263,7 +263,7 @@ deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em estatística básica para leitura, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de estatística básica para leitura também protege o aluno
 
 de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de estatística básica para leitura, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`ATUALIZAÇÃO CONTINUADA
+  `ATUALIZAÇÃO CONTINUADA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -277,9 +277,9 @@ o terceiro objeto: o território do avanço — o mesmo campo das aulas anterior
 
 Para o aluno, a pergunta inaugural diante da própria prática é a da velocidade: a minha leitura está acompanhando o ritmo do campo — com as rotinas nomeadas antes do atraso acumulado? Por fim, o campo ensina que avançar depressa torna o atraso uma escolha: atualizar-se é dever de quem pratica com base nela — cada ano sem leitura é
 
-o mapa desatualizado governando a conduta. Dessa forma, Um campo que avança — trabalhado aqui a partir de atualização continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Um campo que avança no contexto de atualização continuada, o aluno
+o mapa desatualizado governando a conduta. Dessa forma, Um campo que avança rápido deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Um campo que avança no contexto de atualização continuada, o aluno
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Um campo que avança dentro de atualização continuada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Um campo que avança rápido também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 2. ROTINAS DE ATUALIZAÇÃO
 
@@ -325,17 +325,17 @@ Comunidades científicas, como se faz em atualização continuada, significa con
 
 5. O MELHOR DISPONÍVEL QUE SE RENOVA
 
-Profissionais atualizados praticam o melhor disponível — e o melhor disponível se renova continuamente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o melhor disponível é a atualização tornado padrão da prática. O padrão se verifica nos sinais: as rotinas de leitura renovando o repertório nos marcos fixos do calendário —; as
+Supervisão adequada sustenta a prática consistente com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o melhor disponível é a atualização tornado padrão da prática. O padrão se verifica nos sinais: as rotinas de leitura renovando o repertório nos marcos fixos do calendário —; as
 
 fontes confiáveis filtrando o que entra na prática antes de virar conduta —; e as comunidades calibrando os profissionais nos encontros regulares desenhados. Cada sinal corresponde a um gesto funcionando: atualizar, filtrar, calibrar. Note que a tese fecha o arco com a definição inaugural: a neurociência avançando rapidamente é exatamente o melhor disponível que se renova do fecho — acompanhar o campo e praticar o
 
 melhor são o mesmo desenho visto do periódico e do consultório. Para o aluno, a verificação final é a do padrão: a sua atualização dispõe de rotinas, fontes e comunidades — sustentando o melhor disponível verificavelmente na prática? Por fim, a atualização fecha a aula ligando velocidade a padrão: o campo se renova continuamente e o profissional também — o estudo continuado é o dever
 
-tornado rotina de excelência. Dessa forma, O melhor disponível que — trabalhado aqui a partir de atualização continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O melhor disponível que no contexto de atualização continuada, o aluno amplia seu repertório de leitura da
+tornado rotina de excelência. Esse cuidado com O melhor disponível que se renova sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O melhor disponível que no contexto de atualização continuada, o aluno amplia seu repertório de leitura da
 
-realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O melhor disponível que, no estudo de atualização continuada, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O melhor disponível que, como se
+realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O melhor disponível que se renova sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em O melhor disponível que, como se
 
-faz em atualização continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O melhor disponível que dentro de atualização continuada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+faz em atualização continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O melhor disponível que se renova também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ critério permanente de qualidade para a leitura, o planejamento e a condução 
 construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de atualização continuada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura.
 
 no estudo de atualização continuada, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em atualização continuada que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`DIVULGAÇÃO CIENTÍFICA
+  `DIVULGAÇÃO CIENTÍFICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. TRÊS PÚBLICOS, UMA RESPONSABILIDADE
 
-Divulgar neurociência responsavelmente — para pares, pacientes e público — é responsabilidade profissional. A aula apresenta princípios de divulgação, linguagens adequadas e cuidados com exageros. Divulgar bem é serviço público — e serviços públicos bem feitos formam cidadãos informados. Boa divulgação aproxima ciência e sociedade. Divulgar neurociência responsavelmente — para pares, pacientes e público — é responsabilidade profissional. Essa é a enumeração inaugural do texto-base.
+Divulgar neurociência responsavelmente — para pares, pacientes e público — é responsabilidade profissional. A aula apresenta princípios de divulgação, linguagens adequadas e cuidados com exageros. Divulgar bem é serviço público — e serviços públicos bem feitos formam cidadãos informados. Boa divulgação aproxima ciência e sociedade. Estudar casos com método transforma experiências individuais em repertório técnico reutilizável com segurança. Essa é a enumeração inaugural do texto-base.
 
 e os seus três públicos formam o desenho da divulgação que a aula detalha. Os pares são o primeiro público: os outros profissionais recebendo a descoberta com os seus métodos declarados — a comunicação técnica na língua exata do campo. Os pacientes são o segundo público: as pessoas em cuidado recebendo o que a ciência diz sobre o seu quadro — a linguagem do alívio
 
@@ -412,7 +412,7 @@ uma prática mais consistente, porque organiza a observação, orienta a escuta 
 
 5. SERVIÇO PÚBLICO
 
-Divulgar bem é serviço público — e serviços públicos bem feitos formam cidadãos informados. Boa divulgação aproxima ciência e sociedade. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o serviço é a divulgação responsável tornado cidadania informada. O serviço se verifica nos sinais: os três públicos recebendo as descobertas com os tamanhos e
+Registro claro sustenta decisões consistentes ao longo do tempo com método de forma consistente. Cuidado contínuo traz clareza com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o serviço é a divulgação responsável tornado cidadania informada. O serviço se verifica nos sinais: os três públicos recebendo as descobertas com os tamanhos e
 
 os limites declarados —; os exageros sendo vigiados e corrigidos nas praças onde circulam —; e a sociedade se aproximando da ciência pela confiança construída frase honesta após frase honesta. Cada sinal corresponde a um público funcionando: pares informados, pacientes acolhidos, público formado. Note que a tese fecha o arco com a enumeração inaugural: pares, pacientes e público divulgados responsavelmente são exatamente o serviço público
 
@@ -436,5 +436,5 @@ conteúdo da aula e se transforma em critério permanente de qualidade para a le
 
 no estudo de divulgação científica, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em divulgação científica, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e
 
-aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de divulgação científica também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em divulgação científica faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
+aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de divulgação científica também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em divulgação científica faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`
 ];

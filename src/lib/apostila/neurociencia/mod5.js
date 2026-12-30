@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`EMPATIA E COGNIÇÃO SOCIAL
+  `EMPATIA E COGNIÇÃO SOCIAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CIRCUITOS SOCIAIS EM AÇÃO
 
-Circuitos sociais — espelhos, ínsula, córtex pré-frontal medial — processam intenções, emoções alheias e estados mentais. A aula apresenta a neurociência da empatia e da cognição social, com evidências de neuroimagem e estudos comportamentais. Cérebro social compreendido melhora relações e cuidados profissionais. Circuitos sociais — espelhos, ínsula, córtex pré-frontal medial — processam intenções, emoções alheias e estados mentais. Essa é a enumeração inaugural do texto-base.
+Circuitos sociais — espelhos, ínsula, córtex pré-frontal medial — processam intenções, emoções alheias e estados mentais. A aula apresenta a neurociência da empatia e da cognição social, com evidências de neuroimagem e estudos comportamentais. Cérebro social compreendido melhora relações e cuidados profissionais. Decisões fundamentadas protegem o processo terapêutico acompanhado com método de forma consistente ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus três territórios formam o desenho do cérebro social que a aula detalha. Os espelhos são o primeiro território: os circuitos que reexecutam internamente o gesto observado no outro — a ressonância motora que sustenta a compreensão do ato alheio. A ínsula é o segundo território: o sentimento do outro sentido no próprio corpo — a emoção alheia convertida em sensação visceral compartilhada.
 
@@ -28,11 +28,11 @@ outro registrado no próprio corpo — a ínsula convertendo a expressão vista 
 
 sua lógica de camadas: o gesto se entende pelo espelho, o sentimento pela ínsula, a mente pelo pré-frontal. A cognição social completa é a conversa das três camadas sobre a mesma pessoa. Para o aluno, o desenho declara os três objetos do caso: as intenções nomeadas por gesto lido, as emoções correspondentes conferidas no corpo e os estados mentais desenhados na atribuição feita. Por fim.
 
-os objetos ensinam que o outro se processa em três registros: o ato, o sentimento e a mente — ler pessoas é executar as três leituras na mesma conversa. Dessa forma, Intenções, emoções alheias e — trabalhado aqui a partir de empatia e cognição social — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+os objetos ensinam que o outro se processa em três registros: o ato, o sentimento e a mente — ler pessoas é executar as três leituras na mesma conversa. Esse cuidado com Intenções, emoções alheias e estados mentais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Intenções, emoções alheias e no contexto de empatia e cognição social, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Intenções, emoções alheias e dentro de empatia e cognição social também
+o planejamento e a condução do trabalho profissional. Ao aprofundar Intenções, emoções alheias e estados mentais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Intenções, emoções alheias e dentro de empatia e cognição social também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Intenções, emoções alheias e, no estudo de empatia e cognição social, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Intenções, emoções alheias e estados mentais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 3. NEUROCIÊNCIA DA EMPATIA
 
@@ -56,15 +56,15 @@ precisão com que as pessoas inferem intenções e estados mentais medida em tar
 
 gramática própria: a imagem mostra a participação do território; o comportamento mostra a leitura acontecendo. Juntas, elas desenham a cognição social com a força que nenhum método sozinho alcança. Para o aluno, o desenho declara as evidências invocadas: os dois métodos nomeados por circuito, com as convergências correspondentes registradas e os limites sinalizados. Por fim, as evidências ensinam que o
 
-cérebro social se prova convergindo: acender e acertar apontando ao mesmo circuito — a empatia neural tem a sua prova desenhada dos dois lados. Dessa forma, Evidências de imagem e — trabalhado aqui a partir de empatia e cognição social — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+cérebro social se prova convergindo: acender e acertar apontando ao mesmo circuito — a empatia neural tem a sua prova desenhada dos dois lados. Dessa forma, Evidências de imagem e comportamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências de imagem e no contexto de empatia e cognição social, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências de imagem e, no estudo de empatia e cognição social.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências de imagem e comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Evidências de imagem e comportamento com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências de imagem e, como se faz em empatia e cognição social, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Evidências de imagem e comportamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. RELAÇÕES E CUIDADOS MELHORES
 
-Cérebro social compreendido melhora relações e cuidados profissionais. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a compreensão é a melhoria tornado prática relacional. A melhoria se verifica nos sinais: as intenções do outro sendo lidas antes do conflito completar-se —; as emoções alheias sendo sentidas com a regulação que
+Supervisão protege a prática clínica realizada com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a compreensão é a melhoria tornado prática relacional. A melhoria se verifica nos sinais: as intenções do outro sendo lidas antes do conflito completar-se —; as emoções alheias sendo sentidas com a regulação que
 
 a escuta precisa —; e os cuidados profissionais ganhando a precisão de quem processa a mente do outro como território conhecido. Cada sinal corresponde a um território funcionando: o espelho antecipa, a ínsula sente, o pré-frontal lê. Note que a tese fecha o arco com a enumeração inaugural: espelhos, ínsula e pré-frontal medial processando intenções, emoções e estados mentais são
 
@@ -89,13 +89,13 @@ e cognição social — deixa de ser apenas um conteúdo da aula e se transforma
 riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de empatia e cognição social, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em empatia e cognição social.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de empatia e cognição social também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
-`APEGO E VÍNCULOS
+  `APEGO E VÍNCULOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. BASES NEURAIS DO APEGO
 
-Vínculos de apego têm bases neurais — ocitocina, sistemas de recompensa social, circuitos de segurança. A aula apresenta a neurobiologia do apego, desenvolvimento de vínculos e implicações para clínica e educação. Vínculos compreendidos em nível neural se cuidam com mais precisão. Vínculos de apego têm bases neurais — ocitocina, sistemas de recompensa social, circuitos de segurança. A ocitocina é o
+Vínculos de apego têm bases neurais — ocitocina, sistemas de recompensa social, circuitos de segurança. A aula apresenta a neurobiologia do apego, desenvolvimento de vínculos e implicações para clínica e educação. Vínculos compreendidos em nível neural se cuidam com mais precisão. Revisar condutas com honestidade fortalece a competência técnica de forma consistente ao longo do tempo. A ocitocina é o
 
 primeiro sistema: o hormônio do vínculo disparado pelo contato e pela presença — a química do apego convertendo o encontro em cola biológica. Os sistemas de recompensa social são o segundo sistema: a presença do outro cotada como o bem mais valioso — a pessoa amada valendo mais que qualquer recompensa material. E os circuitos de segurança são o terceiro
 
@@ -143,15 +143,15 @@ educação é o segundo território: o vínculo pedagógico desenhado sobre a ba
 
 e não substitui a avaliação do caso inteiro. A precisão neural do vínculo é o complemento da prescrição relacional, e não a sua substituição. Para o aluno, o desenho declara as implicações do caso: os dois territórios nomeados por vínculo acompanhado, com os desenhos correspondentes instalados nos planos clínico e educacional. Por fim, as implicações ensinam que o vínculo já trabalha
 
-na clínica e na escola: a base segura sustentando o tratamento e a aprendizagem — o apego compreendido é o cuidado desenhado sobre a biologia da relação. Dessa forma, Implicações para clínica e — trabalhado aqui a partir de apego e vínculos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+na clínica e na escola: a base segura sustentando o tratamento e a aprendizagem — o apego compreendido é o cuidado desenhado sobre a biologia da relação. Esse cuidado com Implicações para clínica e educação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Implicações para clínica e no contexto de apego e vínculos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Implicações para clínica e dentro de apego e vínculos também protege
+o planejamento e a condução do trabalho profissional. Ao aprofundar Implicações para clínica e educação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Implicações para clínica e dentro de apego e vínculos também protege
 
-o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Implicações para clínica e, no estudo de apego e vínculos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Implicações para clínica e educação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. CUIDAR COM MAIS PRECISÃO
 
-Vínculos compreendidos em nível neural se cuidam com mais precisão. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o mapa dos sistemas tornado desenho de cuidado. A precisão se verifica nos sinais: os sistemas do vínculo sendo nomeados antes de qualquer intervenção relacional —; os padrões de
+Estudo contínuo qualifica a escuta profissional ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o mapa dos sistemas tornado desenho de cuidado. A precisão se verifica nos sinais: os sistemas do vínculo sendo nomeados antes de qualquer intervenção relacional —; os padrões de
 
 apego sendo lidos como as expectativas neurais que são —; e os cuidados sendo desenhados sobre a base de segurança que cada relação precisa. Cada sinal corresponde a um sistema funcionando: o hormônio ligando, a recompensa cotando, o porto protegendo. Note que a tese fecha o arco com a enumeração inaugural: ocitocina, recompensa social e circuitos de segurança compreendidos são
 
@@ -176,13 +176,13 @@ e leitura no contexto de apego e vínculos, o aluno amplia seu repertório de le
 cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de apego e vínculos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de apego e vínculos.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em apego e vínculos, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`COMUNICAÇÃO E LINGUAGEM
+  `COMUNICAÇÃO E LINGUAGEM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. REDES ESPECIALIZADAS DA LINGUAGEM
 
-Linguagem processa-se em redes especializadas — Broca, Wernicke, vias de associação — integradas a sistemas sociais e emocionais. A aula apresenta a neurociência da linguagem, distúrbios de comunicação e aplicações em reabilitação e educação. Comunicação é função neural — e funções neurais se treinam. Linguagem processa-se em redes especializadas — Broca, Wernicke, vias de associação — integradas a sistemas sociais e emocionais.
+Linguagem processa-se em redes especializadas — Broca, Wernicke, vias de associação — integradas a sistemas sociais e emocionais. A aula apresenta a neurociência da linguagem, distúrbios de comunicação e aplicações em reabilitação e educação. Comunicação é função neural — e funções neurais se treinam. Perguntar com intenção clínica costuma abrir informações que a pressa em concluir tende a fechar de forma consistente.
 
 Essa é a enumeração inaugural do texto-base, e os seus três territórios formam o desenho da rede linguística que a aula detalha. Broca é o primeiro território: a produção da fala organizada — a sintaxe e a articulação executadas na formulação da frase. Wernicke é o segundo território: a compreensão da linguagem recebida — o significado das palavras decodificado na escuta e na leitura.
 
@@ -238,17 +238,17 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. FUNÇÕES NEURAIS QUE SE TREINAM
 
-Comunicação é função neural — e funções neurais se treinam. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o treino é a plasticidade executada sobre a rede especializada. O treino se verifica nos sinais: a produção sendo reconstruída pela repetição desenhada sobre os circuitos poupados —; a compreensão sendo ampliada pelas vias associativas
+Estudo constante qualifica práticas com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o treino é a plasticidade executada sobre a rede especializada. O treino se verifica nos sinais: a produção sendo reconstruída pela repetição desenhada sobre os circuitos poupados —; a compreensão sendo ampliada pelas vias associativas
 
 treinadas na escuta —; e a educação desenhando a aquisição sobre as janelas de sensibilidade conhecidas. Cada sinal corresponde a um território funcionando: produzir, compreender, ligar. Note que a tese fecha o arco com a enumeração inaugural: Broca, Wernicke e as vias de associação integradas são exatamente a função treinável que o fecho promete — a rede compreendida e a função treinada são o mesmo
 
 desenho visto da anatomia e do exercício. Para o aluno, a verificação final é a do treino: a comunicação deste caso está sendo treinada sobre a rede nomeada — com a plasticidade conferida verificavelmente? Por fim, a linguagem fecha a aula ligando rede a treino: a função neural se desenvolve praticando — cada sessão de treino é a rede especializada redesenhada pelo exercício. Dessa forma.
 
-Funções neurais que se — trabalhado aqui a partir de comunicação e linguagem — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Funções neurais que se no contexto de comunicação e linguagem, o aluno amplia seu repertório de leitura da realidade clínica e
+Esse cuidado com Funções neurais que se treinam sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Funções neurais que se no contexto de comunicação e linguagem, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Funções neurais que se dentro de comunicação e linguagem também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Funções neurais que se, no estudo de comunicação
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Funções neurais que se treinam também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo. Esse cuidado com Funções neurais que se, no estudo de comunicação
 
-e linguagem, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Funções neurais que se, como se faz em comunicação e linguagem, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+e linguagem, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Funções neurais que se treinam significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação e linguagem, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
 comunicação e linguagem também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em comunicação e linguagem que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`O CÉREBRO EM GRUPO
+  `O CÉREBRO EM GRUPO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CÉREBROS QUE SINCRONIZAM
 
-Em grupos, cérebros sincronizam — atenção compartilhada, coordenação emocional, respostas coletivas. A aula apresenta pesquisas de neurociência social em grupos, dinâmicas coletivas e implicações para liderança e trabalho em equipe. Grupos sincronizados funcionam melhor — e sincronizações se cultivam. Sincronia grupal se cultiva com práticas conscientes. Em grupos, cérebros sincronizam — atenção compartilhada, coordenação emocional, respostas coletivas. Essa é a definição inaugural do texto-base.
+Em grupos, cérebros sincronizam — atenção compartilhada, coordenação emocional, respostas coletivas. A aula apresenta pesquisas de neurociência social em grupos, dinâmicas coletivas e implicações para liderança e trabalho em equipe. Grupos sincronizados funcionam melhor — e sincronizações se cultivam. Sincronia grupal se cultiva com práticas conscientes. Escuta protege o vínculo de forma consistente ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e a sua enumeração tríplice forma o desenho da sincronia que a aula detalha. A sincronização é a primeira ideia: os cérebros do grupo entrando no mesmo ritmo — a atividade neural dos participantes convergindo nos marcos da interação. A atenção compartilhada é o segundo produto: o mesmo objeto sustentando as mentes do grupo ao mesmo tempo — o foco coletivo como a primeira sincronia.
 
@@ -291,9 +291,9 @@ Note que os dois produtos são os mesmos circuitos do módulo em escala coletiva
 
 Por fim, os produtos ensinam que sincronizar é compartilhar atenção e emoção: o objeto comum e o sentimento comum — o grupo sincronizado é a atenção e a emoção tornado sistema único. Dessa forma, Atenção compartilhada e coordenação — trabalhado aqui a partir de o cérebro em grupo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atenção compartilhada e coordenação no contexto de o cérebro em grupo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atenção compartilhada e coordenação, no estudo de o cérebro em grupo.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atenção compartilhada e coordenação emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Atenção compartilhada e coordenação emocional com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atenção compartilhada e coordenação, como se faz em o cérebro em grupo, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Atenção compartilhada e coordenação emocional sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. PESQUISAS EM GRUPOS E DINÂMICAS COLETIVAS
 
@@ -303,9 +303,9 @@ interação e não do organograma —; e as respostas coletivas instaladas — o
 
 A emergência coletiva é a assinatura de que algo maior que a soma está operando. Para o aluno, o desenho declara as pesquisas do caso: os três elementos nomeados por grupo acompanhado, com as dinâmicas correspondentes conferidas na interação observada. Por fim, as pesquisas ensinam que o grupo se mede e se lê: sincronia registrada, dinâmica emergida — o coletivo é o
 
-sistema nervoso tornado fenômeno mensurável. Dessa forma, Pesquisas em grupos e — trabalhado aqui a partir de o cérebro em grupo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Pesquisas em grupos e no contexto de o cérebro em grupo, o aluno
+sistema nervoso tornado fenômeno mensurável. Investir tempo em Pesquisas em grupos e dinâmicas coletivas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Pesquisas em grupos e no contexto de o cérebro em grupo, o aluno
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Pesquisas em grupos e, no estudo de o cérebro em grupo, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Pesquisas em grupos e dinâmicas coletivas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir
 
 tempo em Pesquisas em grupos e, como se faz em o cérebro em grupo, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Pesquisas em grupos e em o cérebro em grupo faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -317,15 +317,15 @@ que sincroniza nomeada — a fala do líder devolvendo ao grupo a atenção comp
 
 são os grupos e rituais do curso de mindfulness com os seus circuitos nomeados: os encontros regulares sustentando a sincronia exatamente como os rituais sustentavam a persistência. A equipe sincronizada é o grupo de prática com tarefa. Para o aluno, o desenho declara os territórios do caso: a liderança nomeada pelo sincronizador exercido e a equipe correspondente desenhada nos procedimentos de convergência.
 
-Por fim, os territórios ensinam que liderar é sincronizar consciientemente: ritmar a atenção, distribuir a emoção — o grupo bem liderado é a sincronia tornado método de trabalho. Dessa forma, Liderança e trabalho em — trabalhado aqui a partir de o cérebro em grupo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os territórios ensinam que liderar é sincronizar consciientemente: ritmar a atenção, distribuir a emoção — o grupo bem liderado é a sincronia tornado método de trabalho. Dessa forma, Liderança e trabalho em equipe deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Liderança e trabalho em no contexto de o cérebro em grupo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Liderança e trabalho em dentro de o cérebro em grupo também
+o planejamento e a condução do trabalho profissional. Ao aprofundar Liderança e trabalho em equipe, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Liderança e trabalho em dentro de o cérebro em grupo também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Liderança e trabalho em, no estudo de o cérebro em grupo, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Liderança e trabalho em equipe sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. SINCRONIA QUE SE CULTIVA
 
-Grupos sincronizados funcionam melhor — e sincronizações se cultivam. Sincronia grupal se cultiva com práticas conscientes. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cultivo é a sincronia tornado prática desenhada. O cultivo se verifica nos sinais: os ritmos do grupo sendo mantidos pelos marcos e pelas pausas desenhadas —.
+Método sustenta boas práticas com método de forma consistente. Observação metódica reduz riscos desnecessários no atendimento. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cultivo é a sincronia tornado prática desenhada. O cultivo se verifica nos sinais: os ritmos do grupo sendo mantidos pelos marcos e pelas pausas desenhadas —.
 
 a atenção compartilhada sendo reinstalada a cada encontro pelos rituais de abertura —; e o funcionamento melhorando na medida exata em que a sincronia se sustenta. Cada sinal corresponde a um produto conservado: a atenção, a emoção, a resposta. Note que a tese fecha o arco com a definição inaugural: atenção compartilhada, coordenação emocional e respostas coletivas sincronizadas são exatamente
 
@@ -350,13 +350,13 @@ de qualidade para a leitura, o planejamento e a condução do trabalho profissio
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o cérebro em grupo, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 Esse aprofundamento em Atividade e leitura dentro de o cérebro em grupo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em o cérebro em grupo faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-`IMPLICAÇÕES PRÁTICAS
+  `IMPLICAÇÕES PRÁTICAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. QUATRO PRÁTICAS ORIENTADAS
 
-A neurociência social orienta práticas — comunicação eficaz, liderança sensível, cuidado relacional, mediação de conflitos. A aula apresenta traduções práticas dos achados, com cuidados para simplificações excessivas. Ciência social aplicada melhora vidas coletivas — e vidas coletivas melhoradas cuidam de todos. A neurociência social orienta práticas — comunicação eficaz, liderança sensível, cuidado relacional, mediação de conflitos. Essa é a enumeração
+A neurociência social orienta práticas — comunicação eficaz, liderança sensível, cuidado relacional, mediação de conflitos. A aula apresenta traduções práticas dos achados, com cuidados para simplificações excessivas. Ciência social aplicada melhora vidas coletivas — e vidas coletivas melhoradas cuidam de todos. Com método, método sustenta boas práticas com método de forma consistente ao longo do tempo. Essa é a enumeração
 
 inaugural do texto-base, e as suas quatro práticas formam o desenho aplicado que a aula detalha. A comunicação eficaz é a primeira prática: a fala desenhada sobre a rede linguística integrada — o tom, a intenção e a escuta sincronizados com o outro. A liderança sensível é a segunda prática: o ritmo do grupo governado pela percepção dos estados mentais
 
@@ -412,7 +412,7 @@ aluno de generalizações apressadas, pois cada observação passa a nascer de c
 
 5. VIDAS COLETIVAS MELHORADAS
 
-Ciência social aplicada melhora vidas coletivas — e vidas coletivas melhoradas cuidam de todos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo social inteiro: a melhoria é o produto das quatro práticas traduzidas. A melhoria se verifica nos sinais: a comunicação eficaz sustentando os encontros com escuta e presença —; a liderança
+Critério técnico orienta escolhas em situações difíceis de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo social inteiro: a melhoria é o produto das quatro práticas traduzidas. A melhoria se verifica nos sinais: a comunicação eficaz sustentando os encontros com escuta e presença —; a liderança
 
 sensível sincronizando os grupos com percepção dos estados mentais alheios —; e as vidas coletivas melhoradas cuidando de cada pessoa nelas contida. Cada sinal corresponde a uma prática funcionando: comunicar, liderar, cuidar, mediar. Note que a tese fecha o arco com a enumeração inaugural: comunicação, liderança, cuidado e mediação orientados pela neurociência social são exatamente as vidas coletivas melhoradas que o fecho promete — as
 
@@ -436,5 +436,5 @@ transforma em critério permanente de qualidade para a leitura, o planejamento e
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em implicações práticas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade
 
-e leitura dentro de implicações práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. A compreensão de Atividade e leitura em implicações práticas não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+e leitura dentro de implicações práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. A compreensão de Atividade e leitura em implicações práticas não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`
 ];

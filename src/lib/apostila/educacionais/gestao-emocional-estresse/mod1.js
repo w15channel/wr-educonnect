@@ -87,7 +87,6 @@ próximas semanas de interação registradas com a atenção honesta merecida po
 Releia integralmente os documentos construídos neste exercício semanal procurando as mudanças observáveis produzidas nas dinâmicas relacionais específicas examinadas com a atenção honesta merecida por cada um. Daqueles três vínculos importantes da sua vida afetiva atual inteira. Verifique honestamente, nas suas páginas de releitura semanal registradas com justiça proporcional. Guarde as três fichas relacionais completas, com as seções de sustentação, de desgaste.
 
 de transformação pessoal e de resultados observados. No mesmo lugar onde você mantém os demais documentos pessoais deste curso inteiro de desenvolvimento relacional aplicado à sua vida afetiva adulta contemporânea avaliada com justiça crescente ao longo dos meses sucessivos. Releia essas fichas completas construídas por você neste exercício inicial sempre que um novo episódio de questionamento sobre qualquer um daqueles três vínculos importantes surgir nas.`,
-
   `COMO OS DESGASTES COMEÇAM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ exercício semanal registrado no seu caderno pessoal dedicado a esta observaçã
 Releia integralmente o arquivo construído por você neste exercício semanal procurando as evidências concretas dos efeitos reais produzidos por aquela intervenção deliberada sobre aquela dinâmica relacional específica avaliada hoje com justiça proporcional. Verifique honestamente nas suas páginas de releitura quinzenal registrada se aquele padrão específico de desgaste nomeado por você diminuiu de frequência ou de intensidade nas suas. Guarde o arquivo completo
 
 construído por você neste exercício semanal de identificação e de interrupção do ciclo de desgaste. Incluindo a narrativa factual dos gestos menores observados, o padrão completo nomeado, o gesto de interrupção executado e a avaliação quinzenal dos resultados registrados. No mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro dedicado à compreensão dos vínculos saudáveis e dos seus desgastes.`,
-
   `SUA PARTE SEM CULPA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ nas suas próximas semanas de convivência continuada. Com aquela pessoa signifi
 Releia integralmente o arquivo construído por você neste exercício semanal procurando as evidências concretas dos efeitos reais produzidos pela sua parte transformada sobre aquela dinâmica relacional. Específica avaliada hoje com justiça proporcional aos fatos registrados. Verifique honestamente nas suas páginas de releitura quinzenal registrada se o problema específico registrado anteriormente nas suas interações concretas com aquela pessoa significativa apresentou sinais
 
 observáveis de diminuição. Guarde o arquivo completo construído por você neste exercício semanal de exame proporcional da sua própria parte. Incluindo a narrativa factual do problema registrado, o inventário honesto das suas contribuições, as mudanças comportamentais executadas e a avaliação quinzenal dos resultados observados. No mesmo lugar onde você mantém os demais documentos pessoais deste módulo dedicado à compreensão dos vínculos saudáveis.`,
-
   `PALAVRAS QUE MACHUCAM, PALAVRAS QUE CURAM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ entre vocês. Escreva essa palavra de reconhecimento escolhida por você nas sua
 reais produzidos por aquelas mudanças linguísticas sobre o clima emocional daquela convivência continuada. Compare por escrito nas suas páginas de releitura quinzenal registrada as suas frases mais repetidas no início daquele exercício semanal com as formulações efetivamente pronunciadas por. Guarde o arquivo completo construído por você neste exercício semanal de observação e de transformação da sua linguagem cotidiana. Incluindo a lista das suas frases habituais.
 
 as formulações alternativas em primeira pessoa preparadas. As palavras de reconhecimento pronunciadas e a avaliação quinzenal dos resultados registrados, no mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro. Releia esse arquivo completo sempre que uma conversa difícil importante se aproximar nas suas semanas futuras de convivência continuada com qualquer pessoa importante do seu círculo afetivo atual.`,
-
   `O QUE DÁ PARA MUDAR AGORA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ nas suas páginas subsequentes com as circunstâncias específicas de cada ocasi
 
 você neste exercício semanal procurando as evidências concretas dos efeitos reais produzidos por aquelas ações executáveis sobre o clima emocional daquela convivência continuada examinada hoje. Compare por escrito nas suas páginas de releitura quinzenal registrada os efeitos relacionais esperados por você na lista inicial daquele exercício com os resultados comportamentais realmente. Guarde o arquivo completo construído por você neste exercício semanal de gestos pequenos executáveis.
 
-incluindo a lista datada dos gestos escolhidos. Os registros factuais de cada execução deliberada, as reações observadas daquela pessoa significativa e a avaliação quinzenal comparativa dos resultados registrados nas suas páginas pessoais dedicadas a este módulo inteiro. Releia esse arquivo completo sempre que uma nova oportunidade de gesto pequeno transformador surgir nas suas semanas futuras de convivência continuada com qualquer pessoa importante do.`,
+incluindo a lista datada dos gestos escolhidos. Os registros factuais de cada execução deliberada, as reações observadas daquela pessoa significativa e a avaliação quinzenal comparativa dos resultados registrados nas suas páginas pessoais dedicadas a este módulo inteiro. Releia esse arquivo completo sempre que uma nova oportunidade de gesto pequeno transformador surgir nas suas semanas futuras de convivência continuada com qualquer pessoa importante do.`
 ];

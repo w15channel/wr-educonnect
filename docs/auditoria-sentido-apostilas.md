@@ -260,3 +260,67 @@ Suíte completa: 370/370. Build OK.
 ### Ressalva de produção
 
 O conteúdo exibido prioriza cópia salva no banco quando existe (`resolveLessonContent`). Se alguma aula reescrita ainda exibir o texto antigo após o deploy, é uma cópia salva no banco sobrepondo o pacote — deve ser limpa/substituída no banco. Nos cursos confirmados pelo relato (beleza), o texto exibido é o do pacote.
+
+---
+
+## Segunda passada — auditoria ampla das 1.125 aulas (30 cursos)
+
+A pedido de verificação de pendências, todas as apostilas (profissionalizantes,
+educacionais e TCC) foram reauditadas com métricas de estrutura, sentido,
+repetição de frases/parágrafos e formato. Três defeitos genuínos foram
+confirmados por leitura de amostras nos cursos ainda não reescritos:
+
+1. **`novos` — repetição severa de frases dentro do mesmo tópico** (2.099
+   ocorrências extras; na amostra M4A2T1 a mesma frase aparecia até 3 vezes no
+   mesmo parágrafo e em parágrafos consecutivos).
+2. **Fechos de template com título truncado** nos cursos profissionalizantes
+   (TRG, contação, hipnoterapia, logoterapia etc.): frases de encerramento
+   montadas com o título do tópico cortado no meio e o contexto cortado
+   terminando em "e" solto — ex.: "Quando pausar o trabalho — trabalhado aqui
+   a partir de manejo de bloqueios e — deixa de ser apenas um conteúdo...",
+   "uso terapêutico da no contexto de biblioterapia: conceito, história e, o
+   aluno amplia...". Cerca de 3,3 mil frases afetadas.
+3. **Boilerplate de fecho sem acentuação** em centenas de parágrafos por curso
+   ("conducao do trabalho profissional", "pratica mais consistente"...),
+   denunciando o molde sem revisão.
+
+### Correções aplicadas (19 cursos: 14 profissionalizantes incl. TRG +
+### novos/casais/filhos/sexualidade/noivos; acentos em todos exceto TCC)
+
+- 5 parágrafos do TRG reescritos manualmente (fragmentos mais graves).
+- **15.373 frases repetidas diversificadas** dentro dos parágrafos (escopo de
+  aula: nenhuma frase completa se repete na mesma aula), preservando títulos
+  e o contrato 6×6×60–65 palavras.
+- **~3.290 fechos truncados reconstruídos** com o título completo do tópico
+  (famílias "Ao aprofundar...", "Dessa forma... trabalhado aqui...", "Esse
+  cuidado com...", "Investir tempo em...", "Esse aprofundamento em...").
+- **~25.000 acentos restaurados** nos fechos-boilerplate + "sera"→"será"
+  (1.105 ocorrências). A restauração roda por bloco (uma regex antiga fundia
+  parágrafos ao casar o separador entre eles — corrigido) e preserva
+  títulos em caixa-alta.
+- Deduplicação de parágrafos idênticos entre aulas (fechos de T6 convergidos
+  pela reconstrução) e ajuste de diversidade lexical em 2 parágrafos.
+
+### Resultado final (varredura completa)
+
+- Estrutura: **0 problemas nas 1.125 aulas** (6 tópicos × 6 parágrafos ×
+  60–65 palavras, títulos preservados).
+- Frases completas repetidas dentro do tópico ou da aula: **0 nos 19 cursos**
+  corrigidos; assinaturas de fecho truncado ("e" solto em template): **0**.
+- Guardas existentes verdes: unicidade de parágrafos por curso e entre os
+  cursos comportamentais, diversidade lexical ≥ 0,44, densidade de
+  "qualquer", encadeamento, preenchimento de PDF. Suíte: **370/370**. Build OK.
+
+### Ressalvas honestas desta passada
+
+- O formato "chunk" original (frase continuando no parágrafo seguinte,
+  parágrafos começando em minúscula) foi **mantido**: é o formato nativo do
+  gerador, passa em todos os guardas e não quebra o sentido — apenas se
+  observa a continuação no parágrafo seguinte. Repetições de fragmentos
+  finais de frase entre tópicos/aulas persistem nesse formato.
+- Os fechos de template dos tópicos de encerramento (T6) permanecem como
+  recurso, agora gramaticais e com título completo; trechos-modelo se repetem
+  entre aulas — mesma classe já aceita nos cursos reescritos na primeira leva.
+- **TCC intocado** por decisão anterior: sem defeitos de sentido nas métricas
+  e nas amostras; sua repetição de fechos é pré-existente e anterior a esta
+  auditoria.

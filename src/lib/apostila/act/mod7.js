@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ACT EM ANSIEDADE E ESTRESSE
+  `ACT EM ANSIEDADE E ESTRESSE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -16,7 +16,7 @@ sua literalidade catastrófica. E a ação em valores apesar do medo é o tercei
 
 a desarma e a atravessa agindo. O protocolo formaliza a tríade em sequência clínica. Para o aluno, a pergunta inaugural diante do caso ansioso é a da tríade: a abertura, a desfusão e a ação estão desenhadas — com os três gestos nomeados? Por fim, a aplicação ensina que a ansiedade se trata contatando: aberto à sensação, desfundido da preocupação.
 
-agindo pelo valor — a liberdade apesar do medo. Dessa forma, Liberdade apesar do medo — trabalhado aqui a partir de act em ansiedade e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Liberdade apesar do medo no
+agindo pelo valor — a liberdade apesar do medo. Dessa forma, Liberdade apesar do medo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Liberdade apesar do medo no
 
 contexto de act em ansiedade e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Liberdade apesar do medo em act em ansiedade e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -28,11 +28,11 @@ as preocupações do repertório do paciente trabalhadas uma a uma — a palavra
 
 Note que os três protocolos se articulam em sequência: contatar, desarmar e agir — a ordem é a da tese de fechamento. Cada protocolo tem a sua verificação: a sensação hospedada, a preocupação notada, o passo dado. Para o aluno, o desenho declara os três protocolos por caso: a sessão de abertura, o trabalho de desfusão e os passos de ação
 
-— com os registros correspondentes. Por fim, os protocolos ensinam que a aplicação tem arquitetura: contatar, desarmar e agir — o protocolo é a tríade tornada sequência. Dessa forma, Protocolos para ansiedade — trabalhado aqui a partir de act em ansiedade e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+— com os registros correspondentes. Por fim, os protocolos ensinam que a aplicação tem arquitetura: contatar, desarmar e agir — o protocolo é a tríade tornada sequência. Esse cuidado com Protocolos para ansiedade sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Protocolos para ansiedade no contexto de act em ansiedade e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Protocolos para ansiedade dentro de act em ansiedade e também protege
+o planejamento e a condução do trabalho profissional. Esse cuidado com Protocolos para ansiedade sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse aprofundamento em Protocolos para ansiedade dentro de act em ansiedade e também protege
 
-o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Protocolos para ansiedade, no estudo de act em ansiedade e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Protocolos para ansiedade deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 3. EVIDÊNCIAS DE EFICÁCIA
 
@@ -42,11 +42,11 @@ Os mecanismos propostos são os do processo: a redução da evitação experienc
 
 protocolo aplicado com a sua régua declarada, exatamente como o módulo de medição seguinte detalhará. Para o aluno, a comunicação das evidências segue a regra: os efeitos nomeados com os tamanhos, os mecanismos declarados e o monitoramento por caso combinado. Por fim, as evidências ensinam que a aplicação tem dados: sintomas menores onde a flexibilidade cresce — o protocolo é evidência operando. Dessa forma.
 
-Evidências de eficácia — trabalhado aqui a partir de act em ansiedade e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências de eficácia no contexto de act em ansiedade e, o aluno amplia seu repertório de leitura da realidade clínica e
+Investir tempo em Evidências de eficácia significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Evidências de eficácia no contexto de act em ansiedade e, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Evidências de eficácia dentro de act em ansiedade e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Evidências de eficácia, no estudo de act em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Evidências de eficácia também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo. Esse cuidado com Evidências de eficácia, no estudo de act em
 
-ansiedade e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências de eficácia, como se faz em act em ansiedade e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+ansiedade e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências de eficácia significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 4. INTEGRAÇÃO COM OUTRAS INTERVENÇÕES DE ANSIEDADE
 
@@ -56,25 +56,25 @@ A integração com a regulação é a segunda: as estratégias de mudança de re
 
 Note que a integração tem a sua regra de proporcionalidade: cada abordagem no seu território, com a comunicação desenhada entre elas. A ACT não substitui a exposição, a regulação ou a medicação: é o processo relacional que os atravessa no território ansioso. Para o aluno, o desenho declara as interfaces por caso: a exposição articulada, a regulação integrada e a rede comunicada —
 
-a aplicação tornada mapa. Por fim, a integração ensina que a ACT trabalha em rede no território ansioso: exposição, regulação e clínica — o processo não é uma ilha. Dessa forma, Integração com outras intervenções — trabalhado aqui a partir de act em ansiedade e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a aplicação tornada mapa. Por fim, a integração ensina que a ACT trabalha em rede no território ansioso: exposição, regulação e clínica — o processo não é uma ilha. Esse cuidado com Integração com outras intervenções de ansiedade sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Integração com outras intervenções no contexto de act em ansiedade e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Integração com outras intervenções dentro de act em ansiedade e também
+o planejamento e a condução do trabalho profissional. Ao aprofundar Integração com outras intervenções de ansiedade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Integração com outras intervenções dentro de act em ansiedade e também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Integração com outras intervenções, no estudo de act em ansiedade e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em Integração com outras intervenções de ansiedade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. LIBERDADE PRÁTICA REDUZ MEDOS
 
-ACT para ansiedade é liberdade apesar do medo — e liberdade prática reduz medos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o produto do protocolo é a liberdade comportamental. A liberdade se verifica nos sinais: a pessoa que age pelos valores com a ansiedade presente —; o medo que.
+Critério claro orienta intervenções seguras com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o produto do protocolo é a liberdade comportamental. A liberdade se verifica nos sinais: a pessoa que age pelos valores com a ansiedade presente —; o medo que.
 
 contatado repetidamente sem a fuga, perde a sua carga de governo —; e a vida retomada nos territórios que a apreensão havia fechado. Cada sinal corresponde a um gesto da tríade funcionando: a sensação hospedada, a preocupação desarmada, o passo dado. Note que a tese fecha o arco com o paradoxo da abertura: a liberdade prática reduz os medos exatamente
 
 porque os contata — a supressão mantinha o governo; o contato o encerra. As aplicações seguintes levam a mesma tríade aos territórios da dor, da saúde, do trabalho e da educação. Para o aluno, a verificação final é a da liberdade: diante da situação temida, a ação valorizada aconteceu com o medo presente — com os registros correspondentes? Por fim.
 
-a liberdade prática fecha a aula ligando protocolo a vida: agir apesar do medo reduz o medo — a liberdade é o produto e o método. Dessa forma, Liberdade prática reduz medos — trabalhado aqui a partir de act em ansiedade e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a liberdade prática fecha a aula ligando protocolo a vida: agir apesar do medo reduz o medo — a liberdade é o produto e o método. Esse cuidado com Liberdade prática reduz medos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Liberdade prática reduz medos no contexto de act em ansiedade e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Liberdade prática reduz medos, como se faz em act em ansiedade e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Liberdade prática reduz medos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Liberdade prática reduz medos com método com critério ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Liberdade prática reduz medos dentro de act em ansiedade e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Liberdade prática reduz medos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,14 +82,14 @@ Construa o protocolo completo de um caso fictício de ansiedade nos três gestos
 
 de cada abordagem nomeados. O mapa deve demonstrar o processo em rede. Em seguida, tome uma semana fictícia de tratamento ansioso e produza sua leitura: os contatos completados, as preocupações desarmadas e os passos dados — com o ajuste de desenho que os dados sustentam. A leitura deve terminar como decisão registrada. Por último, redija um parágrafo sobre a liberdade prática como produto do protocolo.
 
-declarando o gesto que você instalará primeiro. O parágrafo deve concluir com a pergunta de tríade aplicada ao seu próximo caso ansioso. Dessa forma, Atividade e leitura — trabalhado aqui a partir de act em ansiedade e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+declarando o gesto que você instalará primeiro. O parágrafo deve concluir com a pergunta de tríade aplicada ao seu próximo caso ansioso. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de act em ansiedade e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de act em ansiedade e, sustenta uma prática mais consistente, porque organiza a observação.
+Dia após dia, registrar decisões, fundamentos e efeitos observados protege o trabalho realizado e sustenta a confiança de quem recebe o atendimento ao longo de todo o acompanhamento de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas.
 
-orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em act em ansiedade e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de act em
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de act em
 
 ansiedade e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em act em ansiedade e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ACT EM DOR CRÔNICA E CONDIÇÕES DE SAÚDE
+  `ACT EM DOR CRÔNICA E CONDIÇÕES DE SAÚDE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ e essa honestidade é exatamente o que torna a aplicação responsável. Note qu
 
 tratamento promete função e vida — ou cura, disfarçado? Por fim, a aplicação ensina que viver bem com dor é o produto: função e qualidade de vida — a promessa honesta é a condição do trabalho. Dessa forma, Viver bem com dor — trabalhado aqui a partir de act em dor crônica — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Viver bem com dor no contexto de act em dor crônica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Viver bem com dor é possível, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. EVIDÊNCIAS EM DOR E DOENÇAS CRÔNICAS
 
@@ -117,7 +117,7 @@ e da fusão aparece como mediadora dos desfechos nos estudos de processo. Note q
 
 a qualidade de vida avaliada e a intensidade registrada sem a promessa de mudança — a evidência tornada contrato. Por fim, as evidências ensinam que a dor se trata pela função: vida melhor com a dor presente — os dados confirmam a cláusula. Dessa forma, Evidências em dor e — trabalhado aqui a partir de act em dor crônica — deixa de ser
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências em dor e no contexto de act em dor crônica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências em dor e doenças crônicas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir
 
 tempo em Evidências em dor e, como se faz em act em dor crônica, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Evidências em dor e em act em dor crônica faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -131,9 +131,9 @@ ativos do hexágono no território da saúde: aceitar a condição que permanece
 
 Por fim, o foco ensina que a vida com a condição se constrói por dois gestos: contatar o que é e valorizar o que se quer — a abrangência e o norte. Dessa forma, Abrangência e valorização da — trabalhado aqui a partir de act em dor crônica — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Abrangência e valorização da no contexto de act em dor crônica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Abrangência e valorização da, no estudo de act em dor crônica.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Abrangência e valorização da vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Abrangência e valorização da vida com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Abrangência e valorização da, como se faz em act em dor crônica, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Abrangência e valorização da vida sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. CUIDADOS DE SAÚDE E FRONTEIRAS
 
@@ -145,13 +145,13 @@ A articulação é o segundo gesto: o médico e a equipe de saúde como parceiro
 
 limites declarados — a aplicação tornada moldura. Por fim, os cuidados ensinam que a ACT na saúde articula sem substituir: função promovida, medicina parceira — a fronteira é a proteção dos dois lados. Dessa forma, Cuidados de saúde e — trabalhado aqui a partir de act em dor crônica — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados de saúde e no contexto de act em dor crônica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cuidados de saúde e, no estudo de act em dor
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados de saúde e fronteiras, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Cuidados de saúde e, no estudo de act em dor
 
-crônica, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados de saúde e, como se faz em act em dor crônica, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+crônica, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Cuidados de saúde e fronteiras sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. A ACT MOSTRA COMO
 
-Viver bem com dor é possível — e a ACT mostra como. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a aplicação é um método demonstrável, e não uma consolação. O como se verifica nos sinais: a pessoa que retoma as funções apesar da dor —; a qualidade de vida medida melhorando nos instrumentos —.
+Formação continuada sustenta o exercício profissional diário com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a aplicação é um método demonstrável, e não uma consolação. O como se verifica nos sinais: a pessoa que retoma as funções apesar da dor —; a qualidade de vida medida melhorando nos instrumentos —.
 
 e a vida redesenhada sobre as direções valorizadas, com a condição presente e hospedada. Cada sinal corresponde a um foco funcionando: a abrangência contatando, a valorização orientando, os cuidados articulando. Note que a tese fecha o arco com a aceitação em contextos clínicos: a dor era um dos quatro territórios daquela aula — e aqui recebe o programa completo. As aplicações seguintes levam a mesma
 
@@ -176,13 +176,13 @@ Ao aprofundar Atividade e leitura no contexto de act em dor crônica, o aluno am
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de act em dor crônica também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de act em dor crônica.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em act em dor crônica que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ACT EM SAÚDE E HÁBITOS
+  `ACT EM SAÚDE E HÁBITOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. HÁBITOS CONSTROEM-SE COM ESCOLHAS
 
-Hábitos de saúde — alimentação, exercício, sono, substâncias — mudam com valores claros e ação comprometida. A aula apresenta aplicações em mudança de comportamento de saúde, evidências e estratégias de manutenção. Saúde constrói-se com escolhas — e escolhas orientadas por valores se sustentam. Hábitos de saúde — alimentação, exercício, sono, substâncias — mudam com valores claros e ação comprometida. Essa é a
+Hábitos de saúde — alimentação, exercício, sono, substâncias — mudam com valores claros e ação comprometida. A aula apresenta aplicações em mudança de comportamento de saúde, evidências e estratégias de manutenção. Saúde constrói-se com escolhas — e escolhas orientadas por valores se sustentam. O cuidado com a própria conduta é parte inseparável do cuidado oferecido a quem procura atendimento. Essa é a
 
 enumeração inaugural do texto-base, e seus quatro territórios formam o mapa de aplicação à vida saudável. A alimentação é o primeiro território: os comportamentos de comer orientados pelo norte — a saúde valorizada declarada e os passos de função desenhados. O exercício é o segundo: o movimento como ação comprometida — a caminhada ancorada na rotina, a dose proporcional que se sustenta.
 
@@ -190,9 +190,9 @@ O sono é o terceiro: a higiene do descanso como comportamento valorizado — os
 
 construído pelos valores e pela ação. A mudança de comportamento de saúde é o hexágono aplicado ao corpo cotidiano. Para o aluno, a pergunta inaugural diante do hábito-alvo é a do norte: que valor esta mudança serve — e o passo está desenhado para servi-lo? Por fim, os hábitos ensinam que a saúde se constrói por escolhas orientadas: alimentação, movimento, sono e substâncias — o
 
-norte é o que sustenta o passo. Dessa forma, Hábitos constroem-se com escolhas — trabalhado aqui a partir de act em saúde e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Hábitos constroem-se com escolhas no contexto de act em saúde e, o
+norte é o que sustenta o passo. Dessa forma, Hábitos constroem-se com escolhas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Hábitos constroem-se com escolhas no contexto de act em saúde e, o
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Hábitos constroem-se com escolhas dentro de act em saúde e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Hábitos constroem-se com escolhas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 2. APLICAÇÕES EM MUDANÇA DE COMPORTAMENTO DE SAÚDE
 
@@ -202,11 +202,11 @@ os passos comprometidos desenhados — pequenos, proporcionais, ancorados —; e
 
 A substância que regulava a emoção encontra a abertura como substituta; a comida que anestesiava encontra a presença como alternativa. A mudança é a troca da função, e não a guerra contra o gesto. Para o aluno, o desenho declara a aplicação por hábito: o valor, a função antiga, o passo novo e a manutenção desenhados — o comportamento de saúde tornado plano.
 
-Por fim, as aplicações ensinam que hábitos mudam por função: o norte claro, o passo pequeno, a manutenção ciclada — a saúde se constrói por substituição. Dessa forma, Aplicações em mudança de — trabalhado aqui a partir de act em saúde e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, as aplicações ensinam que hábitos mudam por função: o norte claro, o passo pequeno, a manutenção ciclada — a saúde se constrói por substituição. Dessa forma, Aplicações em mudança de comportamento de saúde deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações em mudança de no contexto de act em saúde e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aplicações em mudança de, no estudo de act em saúde e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações em mudança de comportamento de saúde, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Aplicações em mudança de comportamento de saúde ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aplicações em mudança de, como se faz em act em saúde e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aplicações em mudança de comportamento de saúde significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 3. EVIDÊNCIAS EM SAÚDE
 
@@ -216,11 +216,11 @@ Os mecanismos propostos são os do processo: a flexibilidade medida como mediado
 
 nos marcos — a manutenção é um desfecho declarado e monitorado, exatamente como o fechamento anunciará. Para o aluno, a comunicação das evidências segue a regra: os efeitos nomeados com os tamanhos, os mecanismos declarados e o monitoramento por caso combinado. Por fim, as evidências ensinam que a saúde responde à flexibilidade: hábitos melhores onde os valores orientam — a aplicação tem dados. Dessa forma.
 
-Evidências em saúde — trabalhado aqui a partir de act em saúde e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências em saúde no contexto de act em saúde e, o aluno amplia seu repertório de leitura da realidade clínica e
+Investir tempo em Evidências em saúde significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Evidências em saúde no contexto de act em saúde e, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Evidências em saúde, como se faz em act em saúde e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Evidências em saúde dentro de act em saúde
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Evidências em saúde significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Evidências em saúde dentro de act em saúde
 
-e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Evidências em saúde, no estudo de act em saúde e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Evidências em saúde deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 4. ESTRATÉGIAS DE MANUTENÇÃO
 
@@ -230,23 +230,23 @@ sem a hostilidade que abandona —; e o reengajamento com o passo redesenhado �
 
 das recaídas. O hábito sustentado é o que sobreviveu às suas próprias quedas desenhadas. Para o aluno, o plano declara: as estratégias de manutenção por hábito, os protocolos de recaída e os registros de retorno — a duração tornada desenho. Por fim, as estratégias ensinam que manter é reengajar: ler a queda, cuidar de si e redesenhar o passo — a saúde se sustenta pelo
 
-retorno. Dessa forma, Estratégias de manutenção — trabalhado aqui a partir de act em saúde e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estratégias de manutenção no contexto de act em saúde e, o aluno amplia seu repertório de leitura da realidade
+retorno. Dessa forma, Estratégias de manutenção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Estratégias de manutenção no contexto de act em saúde e, o aluno amplia seu repertório de leitura da realidade
 
-clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Estratégias de manutenção, no estudo de act em saúde e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Estratégias de manutenção, como se faz
+clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Dessa forma, Estratégias de manutenção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente. Investir tempo em Estratégias de manutenção, como se faz
 
 em act em saúde e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em act em saúde e, Estratégias de manutenção será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
 
 5. ESCOLHAS ORIENTADAS POR VALORES SE SUSTENTAM
 
-Saúde constrói-se com escolhas — e escolhas orientadas por valores se sustentam. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sustentação é o produto da orientação, e não da intensidade inicial. A sustentação se verifica nos sinais: o hábito que continua nas semanas difíceis porque o norte o sustenta —; a recaída atravessada pelo
+Decisões fundamentadas protegem a pessoa atendida e o profissional de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sustentação é o produto da orientação, e não da intensidade inicial. A sustentação se verifica nos sinais: o hábito que continua nas semanas difíceis porque o norte o sustenta —; a recaída atravessada pelo
 
 retorno, sem o abandono do projeto —; e a saúde percebida como a vida escolhida, e não como a obrigação cumprida. Cada sinal corresponde a uma estratégia funcionando: a manutenção ciclada, a recaída lida, o passo redesenhado. Note que a tese fecha o arco com os valores: o norte claro da clarificação é o que faz a escolha se sustentar — a motivação cede, a
 
 direção permanece. As aplicações seguintes levam a mesma estrutura ao trabalho e à educação. Para o aluno, a verificação final é a da sustentação: os hábitos deste caso estão orientados por valores declarados — com os retornos registrados? Por fim, as escolhas sustentadas fecham a aula ligando orientação a duração: saúde constrói-se com escolhas — e a orientação pelo valor é o que as sustenta.
 
-Dessa forma, Escolhas orientadas por valores — trabalhado aqui a partir de act em saúde e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escolhas orientadas por valores no contexto de act em saúde e, o aluno amplia seu repertório
+Investir tempo em Escolhas orientadas por valores se sustentam significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Escolhas orientadas por valores no contexto de act em saúde e, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Escolhas orientadas por valores, no estudo de act em saúde e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Escolhas orientadas por valores se sustentam significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir
 
 tempo em Escolhas orientadas por valores, como se faz em act em saúde e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Escolhas orientadas por valores em act em saúde e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -256,20 +256,20 @@ Construa o plano completo de mudança de um hábito fictício nos quatro tempos:
 
 O protocolo deve demonstrar a duração como desenho. Em seguida, tome uma recaída fictícia de hábito e produza sua análise completa: as barreiras apresentadas, a leitura funcional e o passo redesenhado com o retorno verificável. A análise deve terminar como plano ajustado. Por último, redija um parágrafo sobre as escolhas orientadas como sustentação da saúde, declarando o hábito que você trabalhará primeiro.
 
-O parágrafo deve concluir com a pergunta de norte aplicada ao seu próximo plano de saúde. Dessa forma, Atividade e leitura — trabalhado aqui a partir de act em saúde e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
+O parágrafo deve concluir com a pergunta de norte aplicada ao seu próximo plano de saúde. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-Atividade e leitura no contexto de act em saúde e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em act em saúde e, significa construir uma base sólida para as próximas etapas da formação.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação com método com critério ao longo do tempo.
 
-pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de act em saúde e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de act em saúde e.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo. Esse cuidado com Atividade e leitura sustenta a prática realizada de forma consistente.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em act em saúde e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ACT EM TRABALHO E ORGANIZAÇÕES
+  `ACT EM TRABALHO E ORGANIZAÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. TRABALHO COM SIGNIFICADO SUSTENTA PESSOAS
 
-Em trabalho e organizações, a ACT desenvolve flexibilidade psicológica, engajamento e saúde mental ocupacional. A aula apresenta programas organizacionais, evidências de desempenho e bem-estar e cuidados com contextos de pressão. Trabalho com significado sustenta pessoas — e pessoas sustentadas produzem melhor. Em trabalho e organizações, a ACT desenvolve flexibilidade psicológica, engajamento e saúde mental ocupacional. Essa é a tríade inaugural do texto-base.
+Em trabalho e organizações, a ACT desenvolve flexibilidade psicológica, engajamento e saúde mental ocupacional. A aula apresenta programas organizacionais, evidências de desempenho e bem-estar e cuidados com contextos de pressão. Trabalho com significado sustenta pessoas — e pessoas sustentadas produzem melhor. Supervisão regular corrige rotas de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tríade inaugural do texto-base.
 
 e seus três produtos formam a promessa da aplicação organizacional. A flexibilidade psicológica é o primeiro produto: a capacidade dos profissionais de estar presentes, abrir-se às experiências do ofício e agir pelos valores apesar da pressão. O engajamento é o segundo: a participação orientada pelo sentido — o trabalho percebido como conectado ao que importa, e não apenas como obrigação.
 
@@ -277,7 +277,7 @@ E a saúde mental ocupacional é o terceiro: o bem-estar do trabalhador protegid
 
 Para o aluno, a pergunta inaugural diante da organização é a da tríade: flexibilidade, engajamento e saúde estão desenhados — com os indicadores correspondentes? Por fim, a aplicação ensina que organizações se desenvolvem pela flexibilidade: presente, aberto e orientado — a tríade é a promessa. Dessa forma, Trabalho com significado sustenta — trabalhado aqui a partir de act em trabalho e — deixa de ser
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Trabalho com significado sustenta no contexto de act em trabalho e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Trabalho com significado sustenta pessoas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir
 
 tempo em Trabalho com significado sustenta, como se faz em act em trabalho e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Trabalho com significado sustenta em act em trabalho e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -289,9 +289,9 @@ e na presença relacional — a escuta sem literalizar, a avaliação sem absolu
 
 casos graves à clínica — a organização como território de desenvolvimento, e não de tratamento disfarçado, exatamente como a DBT desenhou os seus programas laborais. Para o aluno, o desenho declara os formatos do serviço: as unidades, as populações e as fronteiras — o programa organizacional tornado projeto nomeado. Por fim, os programas ensinam que o hexágono se ensina nas organizações: habilidades, liderança e prevenção
 
-— a flexibilidade entra pela formação. Dessa forma, Programas organizacionais — trabalhado aqui a partir de act em trabalho e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Programas organizacionais no contexto de act em trabalho e, o aluno amplia seu repertório de
+— a flexibilidade entra pela formação. Dessa forma, Programas organizacionais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Programas organizacionais no contexto de act em trabalho e, o aluno amplia seu repertório de
 
-leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Programas organizacionais, no estudo de act em trabalho e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Programas organizacionais, como se
+leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Dessa forma, Programas organizacionais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente. Investir tempo em Programas organizacionais, como se
 
 faz em act em trabalho e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em act em trabalho e, Programas organizacionais será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
 
@@ -305,9 +305,9 @@ como desfechos monitorados do programa, e não como promessas decorativas do pro
 
 de desempenho e — trabalhado aqui a partir de act em trabalho e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências de desempenho e no contexto de act em trabalho e, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências de desempenho e, no estudo de act em trabalho e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências de desempenho e, como se faz
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Evidências de desempenho e bem-estar sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Evidências de desempenho e, como se faz
 
-em act em trabalho e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. A compreensão de Evidências de desempenho e em act em trabalho e não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
+em act em trabalho e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. A compreensão de Evidências de desempenho e bem-estar não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo.
 
 4. CUIDADOS COM CONTEXTOS DE PRESSÃO
 
@@ -317,25 +317,25 @@ excedem o escopo do programa. Os cuidados correspondentes são os do desenho: a 
 
 Note que o cuidado é a fronteira entre o desenvolvimento e o cosmético: a organização que treina a flexibilidade sem tocar nas condições estruturais produz cinismo, e não saúde. A aplicação honesta nomeia o que o programa faz e o que ele não faz. Para o aluno, o desenho declara: as pressões do contexto, as fronteiras do programa declaradas e os encaminhamentos correspondentes —
 
-a prudência tornada projeto. Por fim, os cuidados ensinam que pressão estrutural não se treina: a honestidade do escopo — o programa protege sem prometer o que não entrega. Dessa forma, Cuidados com contextos de — trabalhado aqui a partir de act em trabalho e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a prudência tornada projeto. Por fim, os cuidados ensinam que pressão estrutural não se treina: a honestidade do escopo — o programa protege sem prometer o que não entrega. Dessa forma, Cuidados com contextos de pressão deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com contextos de no contexto de act em trabalho e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Cuidados com contextos de, como se faz em act em trabalho e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com contextos de pressão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Cuidados com contextos de pressão sustenta a prática realizada de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Cuidados com contextos de dentro de act em trabalho e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Cuidados com contextos de pressão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. PESSOAS SUSTENTADAS PRODUZEM MELHOR
 
-Trabalho com significado sustenta pessoas — e pessoas sustentadas produzem melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sustentação é a condição da produção. A sustentação se verifica nos sinais: o profissional presente e engajado pelo sentido do ofício —; a saúde mental ocupacional protegida pela flexibilidade instalada —; e o
+Limites definidos protegem atendimentos de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sustentação é a condição da produção. A sustentação se verifica nos sinais: o profissional presente e engajado pelo sentido do ofício —; a saúde mental ocupacional protegida pela flexibilidade instalada —; e o
 
 desempenho que melhora como consequência, e não como exigência apreensiva. Cada sinal corresponde a um produto da tríade inaugural funcionando: a flexibilidade, o engajamento, a saúde. Note que a tese fecha o arco com a identidade profissional do módulo do self: o trabalho com significado é a vida valorizada no território do ofício — o hexágono inteiro presente na organização. A aula seguinte leva a
 
 mesma estrutura à educação. Para o aluno, a verificação final é a da sustentação: o programa deste contexto produz flexibilidade, engajamento e saúde — com os indicadores correspondentes? Por fim, as pessoas sustentadas fecham a aula ligando significado a produção: sustentar é produzir melhor — o trabalho com sentido é a engenharia da organização saudável. Dessa forma, Pessoas sustentadas produzem melhor — trabalhado aqui a
 
-partir de act em trabalho e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Pessoas sustentadas produzem melhor no contexto de act em trabalho e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
+partir de act em trabalho e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Pessoas sustentadas produzem melhor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método ao longo do tempo.
 
-riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Pessoas sustentadas produzem melhor, como se faz em act em trabalho e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Pessoas sustentadas produzem melhor dentro de act em trabalho e também
+riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Pessoas sustentadas produzem melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Pessoas sustentadas produzem melhor dentro de act em trabalho e também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Pessoas sustentadas produzem melhor, no estudo de act em trabalho e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Pessoas sustentadas produzem melhor deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,14 +343,14 @@ Construa o desenho completo de um programa organizacional fictício nos três fo
 
 Em seguida, tome um contexto fictício de pressão estrutural e produza sua cláusula de cuidados completa: as fronteiras declaradas, a honestidade do escopo e os encaminhamentos desenhados. A cláusula deve terminar como projeto protegido. Por último, redija um parágrafo sobre o trabalho com significado como sustentação, declarando o formato que você instalará primeiro. O parágrafo deve concluir com a pergunta
 
-de tríade aplicada ao próximo programa organizacional que você desenhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de act em trabalho e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto
+de tríade aplicada ao próximo programa organizacional que você desenhar. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atividade e leitura no contexto
 
 de act em trabalho e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de act em trabalho e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões
 
-técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em act em trabalho e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de act em trabalho e também
+técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de act em trabalho e também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em act em trabalho e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ACT EM EDUCAÇÃO
+  `ACT EM EDUCAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -404,25 +404,25 @@ Sobre o clima, as associações com a percepção de segurança, de pertenciment
 
 a comunicação às escolas segue a regra: os indicadores nomeados, os tamanhos declarados e o monitoramento combinado — a evidência como contrato de desenho. Por fim, as evidências ensinam que educar para a flexibilidade se mede: aprendizagem e clima como desfechos — a prevenção declara as suas réguas. Dessa forma, Evidências em aprendizagem e — trabalhado aqui a partir de
 
-act em educação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências em aprendizagem e no contexto de act em educação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
+act em educação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Evidências em aprendizagem e clima escolar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões ao longo do tempo.
 
-riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Evidências em aprendizagem e dentro de act em educação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Evidências em aprendizagem e, no estudo de act em educação.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Evidências em aprendizagem e clima escolar também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente. Investir tempo em Evidências em aprendizagem e clima escolar ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências em aprendizagem e, como se faz em act em educação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Evidências em aprendizagem e clima escolar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 5. ADULTOS MAIS LIVRES E MAIS PREPARADOS
 
-Flexibilidade ensinada cedo forma adultos mais livres e mais preparados. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aplicações inteiro. A formação se verifica na temporalidade: o repertório instalado cedo interage com cada fase seguinte — a frustração tolerada na escola prepara a tolerância no trabalho.
+Escuta atenta evita conclusões apressadas e injustas de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de aplicações inteiro. A formação se verifica na temporalidade: o repertório instalado cedo interage com cada fase seguinte — a frustração tolerada na escola prepara a tolerância no trabalho.
 
 o estudo com propósito prepara a ação comprometida adulta. A liberdade se verifica no mapa alargado: o adulto que dispõe da gama inteira, sem os territórios que a evitação lhe tomou na infância. E a preparação se verifica na crise: o recurso treinado cedo responde quando a tempestade chega — exatamente a lei da generalização do curso inteiro. Note que a tese fecha o arco
 
 do módulo: da ansiedade à dor, da saúde ao trabalho e à educação — o sistema completo é a flexibilidade desdobrada em todos os seus territórios de vida. O módulo seguinte volta-se à medição que governa todas as aplicações. Para o aluno, a verificação final é a da temporalidade: o programa desta escola instala a flexibilidade no seu momento correto — com os indicadores declarados?
 
-Por fim, os adultos livres fecham a aula e o módulo ligando ensino a vida: flexibilidade ensinada cedo é liberdade duradoura — a escola planta o adulto. Dessa forma, Adultos mais livres e — trabalhado aqui a partir de act em educação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os adultos livres fecham a aula e o módulo ligando ensino a vida: flexibilidade ensinada cedo é liberdade duradoura — a escola planta o adulto. Dessa forma, Adultos mais livres e mais preparados deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Adultos mais livres e no contexto de act em educação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Adultos mais livres e, no estudo de act em educação.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Adultos mais livres e mais preparados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Adultos mais livres e mais preparados ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Adultos mais livres e, como se faz em act em educação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Adultos mais livres e mais preparados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de act em educação, o aluno ampl
 
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de act em educação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em act em educação.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em act em educação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em act em educação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

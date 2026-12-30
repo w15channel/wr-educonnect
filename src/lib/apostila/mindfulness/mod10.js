@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`PLANO PESSOAL DE PRÁTICA
+  `PLANO PESSOAL DE PRÁTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A PONTE ENTRE O CURSO E A VIDA
 
-Planos pessoais de prática sustentam o que se aprendeu: horários, práticas escolhidas, ritmos, revisões. A aula apresenta formatos de plano pessoal, ajustes de vida real e superação de irregularidades. Plano pessoal é a ponte entre o curso e a vida — e pontes bem-feitas transportam mudanças. Planos pessoais de prática sustentam o que se aprendeu: horários, práticas escolhidas, ritmos, revisões.
+Planos pessoais de prática sustentam o que se aprendeu: horários, práticas escolhidas, ritmos, revisões. A aula apresenta formatos de plano pessoal, ajustes de vida real e superação de irregularidades. Plano pessoal é a ponte entre o curso e a vida — e pontes bem-feitas transportam mudanças. Escuta protege o vínculo de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a enumeração inaugural do texto-base, e os seus quatro elementos formam o desenho da ponte entre a formação e a vida. Os horários são o primeiro elemento: os blocos fixos da prática instalados no calendário real — os marcos que a constância depende exatamente como nos outros desenhos. As práticas escolhidas são o segundo elemento: o repertório pessoal nomeado
 
@@ -18,7 +18,7 @@ Os quatro elementos juntos são a ponte completa. Note que a enumeração funda 
 
 práticas, ritmos e revisões estão desenhados — com os quatro elementos nomeados no plano? Por fim, o plano ensina que o curso termina e a prática continua pelo desenho: horários, escolhas e ritmos — a ponte bem-feita transporta a mudança da sala para a vida. Dessa forma, A ponte entre o — trabalhado aqui a partir de plano pessoal de prática — deixa de
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A ponte entre o no contexto de plano pessoal de prática, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A ponte entre o curso e a vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente.
 
 2. FORMATOS DE PLANO PESSOAL
 
@@ -64,7 +64,7 @@ pessoal de prática, significa construir uma base sólida para as próximas etap
 
 5. PONTES BEM-FEITAS TRANSPORTAM MUDANÇAS
 
-Plano pessoal é a ponte entre o curso e a vida — e pontes bem-feitas transportam mudanças. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a travessia é o produto do desenho completo. A travessia se verifica nos sinais: o que se aprendeu sendo sustentado nos horários e nas escolhas
+Com método, teoria orienta a prática cotidiana realizada com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a travessia é o produto do desenho completo. A travessia se verifica nos sinais: o que se aprendeu sendo sustentado nos horários e nas escolhas
 
 da vida real —; os ajustes mantendo a ponte transitável nas temporadas difíceis —; e as irregularidades superadas pelos retornos desenhados sem culpa. Cada sinal corresponde a um elemento da enumeração funcionando: os horários, os ritmos, as revisões. Note que a tese fecha o arco com a enumeração inaugural: horários, práticas escolhidas, ritmos e revisões são exatamente a ponte bem-feita
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de plano pessoal de prática, o al
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em plano pessoal de prática, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de plano pessoal
 
 de prática também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em plano pessoal de prática que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ESTUDOS DE CASO
+  `ESTUDOS DE CASO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. AVALIAR, PLANEJAR, CONDUZIR E AVALIAR EFEITOS
 
-Estudos de caso integram a formação: avaliar necessidades, planejar programas, conduzir práticas e avaliar efeitos. A aula apresenta casos-tipo e discussões com método e supervisão. Casos estudados com rigor formam facilitadores que conduzem com segurança. Casos discutidos ampliam repertórios de condução. Estudos de caso integram a formação: avaliar necessidades, planejar programas, conduzir práticas e avaliar efeitos. O avaliar necessidades é
+Estudos de caso integram a formação: avaliar necessidades, planejar programas, conduzir práticas e avaliar efeitos. A aula apresenta casos-tipo e discussões com método e supervisão. Casos estudados com rigor formam facilitadores que conduzem com segurança. Casos discutidos ampliam repertórios de condução. Registro cuidadoso sustenta boas decisões tomadas com método de forma consistente ao longo do tempo. O avaliar necessidades é
 
 o primeiro tempo: a leitura do caso concreto — quem é a pessoa, o que ela traz, o que ela precisa que a prática atencional pode sustentar. O planejar programas é o segundo tempo: o desenho da intervenção nomeado a partir da leitura — as práticas, as doses e os marcos correspondentes. O conduzir práticas é o terceiro tempo: a execução
 
@@ -103,7 +103,7 @@ desenhada com a linguagem convidativa e as adaptações do grupo concreto. E o a
 
 A aula inteira é o desenho do método aplicado a histórias concretas. Para o aluno, a pergunta inaugural diante do caso é a dos quatro tempos: avaliar, planejar, conduzir e avaliar efeitos estão desenhados — com o método completo nomeado antes da primeira sessão? Por fim, o caso ensina que integrar é método: ler, desenhar e executar — conferir é a sequência
 
-completa que a formação inteira treinou em separado. Dessa forma, Avaliar, planejar, conduzir e — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliar, planejar, conduzir e no contexto de estudos de caso.
+completa que a formação inteira treinou em separado. Dessa forma, Avaliar, planejar, conduzir e avaliar efeitos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Avaliar, planejar, conduzir e avaliar efeitos de forma consistente.
 
 o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Ao longo da formação em estudos de caso, Avaliar, planejar, conduzir e será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
 
@@ -151,17 +151,17 @@ Esse aprofundamento em Supervisão dos casos dentro de estudos de caso também p
 
 5. FACILITADORES QUE CONDUZEM COM SEGURANÇA
 
-Casos estudados com rigor formam facilitadores que conduzem com segurança. Casos discutidos ampliam repertórios de condução. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o rigor do estudo é a segurança da condução. A segurança se verifica nos sinais: as decisões de cada tempo sendo tomadas com o método completo
+Critério técnico orienta escolhas em situações difíceis de forma consistente. Limites claros protegem o atendimento realizado. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o rigor do estudo é a segurança da condução. A segurança se verifica nos sinais: as decisões de cada tempo sendo tomadas com o método completo
 
 em vez do improviso —; os repertórios ampliados pelas discussões com método e supervisão a cada caso —; e os limites revelados sendo encaminhados com a rede desenhada, e não improvisados. Cada sinal corresponde a um tempo do método funcionando: avaliar, planejar, conduzir, conferir. Note que a tese fecha o arco com a enumeração inaugural: avaliar necessidades, planejar programas, conduzir
 
 práticas e avaliar efeitos são exatamente a segurança que o fecho promete — o método e a condução segura são o mesmo desenho visto do estudo e da sala. Para o aluno, a verificação final é a da segurança: os seus casos estão sendo estudados com o método completo — formando a condução segura verificavelmente? Por fim, o caso estudado
 
-fecha a aula ligando rigor a segurança: o método aplicado forma o facilitador — a história concreta é o treino onde o curso inteiro se integra. Dessa forma, Facilitadores que conduzem com — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+fecha a aula ligando rigor a segurança: o método aplicado forma o facilitador — a história concreta é o treino onde o curso inteiro se integra. Esse cuidado com Facilitadores que conduzem com segurança sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Facilitadores que conduzem com no contexto de estudos de caso, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Facilitadores que conduzem com, como se faz em estudos de caso.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Facilitadores que conduzem com segurança, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Facilitadores que conduzem com segurança com método ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Facilitadores que conduzem com dentro de estudos de caso também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Facilitadores que conduzem com segurança também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,13 +176,13 @@ o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estudos de caso, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
 estudos de caso também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em estudos de caso que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`SUPERVISÃO
+  `SUPERVISÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A PRÁTICA CALIBRADA
 
-Supervisão mantém a prática de facilitação calibrada — condução, linguagem, manejo de grupos. A aula apresenta formatos de supervisão, feedback estruturado e desenvolvimento continuado. Supervisão é a prática de se manter afiado — e profissionais afiados conduzem melhor. Feedback contínuo aprimora a condução de práticas guiadas. Supervisão mantém a prática de facilitação calibrada — condução, linguagem, manejo de grupos. Essa
+Supervisão mantém a prática de facilitação calibrada — condução, linguagem, manejo de grupos. A aula apresenta formatos de supervisão, feedback estruturado e desenvolvimento continuado. Supervisão é a prática de se manter afiado — e profissionais afiados conduzem melhor. Feedback contínuo aprimora a condução de práticas guiadas. Formação continuada sustenta o exercício profissional diário com método ao longo do tempo. Essa
 
 é a definição inaugural do texto-base, e a sua tríade de objetos forma o inventário do que se calibra na supervisão. A condução é o primeiro objeto: a arte técnica da sessão revisada com o olhar do supervisor — os ritmos, as instruções e os silêncios conferidos na gravação e no roteiro. A linguagem é o segundo objeto: a gramática
 
@@ -238,7 +238,7 @@ como se faz em supervisão, significa construir uma base sólida para as próxim
 
 5. PROFISSIONAIS AFIADOS CONDUZEM MELHOR
 
-Supervisão é a prática de se manter afiado — e profissionais afiados conduzem melhor. Feedback contínuo aprimora a condução de práticas guiadas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o afiar é a manutenção que a condução exige. O afiar se verifica nos sinais: a condução sendo aprimorada pelo feedback contínuo
+Intervenções eficazes nascem da articulação entre fundamentação teórica, leitura do contexto e sensibilidade clínica. Observação cuidadosa reduz incertezas ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o afiar é a manutenção que a condução exige. O afiar se verifica nos sinais: a condução sendo aprimorada pelo feedback contínuo
 
 sessão após sessão —; a linguagem convidativa sendo redesenhada nas prescrições escapadas nomeadas —; e o manejo dos grupos sendo calibrado nas observações dos pares e dos supervisores. Cada sinal corresponde a um objeto da definição funcionando: a condução, a linguagem, o grupo. Note que a tese fecha o arco com a definição inaugural: condução, linguagem e manejo de grupos calibrados são
 
@@ -263,13 +263,13 @@ planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e 
 cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de supervisão, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como
 
 se faz em supervisão, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em supervisão que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ÉTICA E RESPONSABILIDADE
+  `ÉTICA E RESPONSABILIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CONSENTIMENTO, ESCOPOS, LIMITES E RESPONSABILIDADE
 
-A prática ética trata de consentimento, escopos, limites e responsabilidade com grupos. A aula revisa códigos de conduta, dilemas comuns e deveres profissionais. Ética praticada protege todos — e proteção é o compromisso primário de quem facilita. Responsabilidade é a base da confiança profissional. A prática ética trata de consentimento, escopos, limites e responsabilidade com grupos. Essa é a definição inaugural do texto-base.
+A prática ética trata de consentimento, escopos, limites e responsabilidade com grupos. A aula revisa códigos de conduta, dilemas comuns e deveres profissionais. Ética praticada protege todos — e proteção é o compromisso primário de quem facilita. Responsabilidade é a base da confiança profissional. Supervisão regular corrige rotas com método com critério ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e a sua enumeração quádrupla forma o inventário completo do agir ético na sala. O consentimento é o primeiro objeto: a pessoa informada e escolhendo a prática — os termos, as possibilidades e os limites nomeados antes da primeira sessão. Os escopos são o segundo objeto: o território da oferta delimitado — o que a prática atencional alcança e o que ela não trata.
 
@@ -279,7 +279,7 @@ declarado à sala. Os limites são o terceiro objeto: as fronteiras dos papéis 
 
 quatro objetos nomeados antes da sessão? Por fim, a ética ensina que proteger se desenha em quatro frentes: consentir, delimitar e responsabilizar — a prática segura é a que declara as suas fronteiras antes de tocar qualquer conteúdo. Dessa forma, Consentimento, escopos, limites e — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteúdo
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Consentimento, escopos, limites e no contexto de ética e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Consentimento, escopos, limites e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. CÓDIGOS DE CONDUTA
 
@@ -325,17 +325,17 @@ de leitura da realidade clínica e passa a reconhecer com mais clareza padrões,
 
 5. A BASE DA CONFIANÇA PROFISSIONAL
 
-Ética praticada protege todos — e proteção é o compromisso primário de quem facilita. Responsabilidade é a base da confiança profissional. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o fundamento sobre o qual a confiança se constrói. A proteção se verifica nos sinais: as pessoas consentindo
+Decisões fundamentadas protegem o processo terapêutico acompanhado de forma consistente ao longo do tempo. Registro cuidadoso sustenta decisões clínicas com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o fundamento sobre o qual a confiança se constrói. A proteção se verifica nos sinais: as pessoas consentindo
 
 e escolhendo nas molduras declaradas da prática —; os escopos e os limites sustentados protegendo a sala dos dois lados do encontro —; e a confiança profissional crescendo sobre a responsabilidade verificável sessão após sessão. Cada sinal corresponde a um objeto da definição funcionando: o consentimento, o escopo, o limite, a responsabilidade. Note que a tese fecha o arco com
 
 a definição inaugural: consentimento, escopos, limites e responsabilidade com grupos são exatamente a base da confiança que o fecho promete — o inventário e o fundamento são o mesmo desenho visto da regra e da relação. Para o aluno, a verificação final é a da base: a sua prática dispõe dos quatro objetos verificados — sustentando a confiança verificavelmente? Por fim.
 
-a ética fecha a aula ligando proteção a confiança: praticar a ética protege todos — a responsabilidade é o chão sobre o qual a profissão inteira pisa. Dessa forma, A base da confiança — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a ética fecha a aula ligando proteção a confiança: praticar a ética protege todos — a responsabilidade é o chão sobre o qual a profissão inteira pisa. Esse cuidado com A base da confiança profissional sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar A base da confiança no contexto de ética e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A base da confiança, no estudo de ética e responsabilidade.
+o planejamento e a condução do trabalho profissional. Ao aprofundar A base da confiança profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em A base da confiança profissional com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A base da confiança, como se faz em ética e responsabilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A base da confiança profissional significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -345,18 +345,18 @@ desenhadas para a supervisão. O repertório deve demonstrar o código tornado j
 
 declarando o objeto que você verificará primeiro. O parágrafo deve concluir com a pergunta de inventário aplicada à sua próxima sala conduzida. Dessa forma, Atividade e leitura — trabalhado aqui a partir de ética e responsabilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de ética e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em ética e responsabilidade, significa construir uma base sólida para as próximas etapas da formação.
+Ao aprofundar Atividade e leitura no contexto de ética e responsabilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com fundamentação adequada. Investir tempo em Atividade e leitura, como se faz em ética e responsabilidade, significa construir uma base sólida para as próximas etapas da formação.
 
-pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ética e responsabilidade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de ética e responsabilidade.
+pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ética e responsabilidade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com fundamentação adequada. Esse cuidado com Atividade e leitura, no estudo de ética e responsabilidade.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em ética e responsabilidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PRÓXIMOS PASSOS
+  `PRÓXIMOS PASSOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CARREIRAS DESENHADAS
 
-Os próximos passos desenham carreiras: especializações, grupos mantidos, comunidades de prática, contribuições ao campo. A aula sintetiza o curso e abre caminhos de desenvolvimento. A formação termina; a prática consciente continua — e continuar é o convite final. Caminhos escolhidos com consciência sustentam carreiras inteiras. Os próximos passos desenham carreiras: especializações, grupos mantidos, comunidades de prática, contribuições ao campo. Essa é a enumeração inaugural do
+Os próximos passos desenham carreiras: especializações, grupos mantidos, comunidades de prática, contribuições ao campo. A aula sintetiza o curso e abre caminhos de desenvolvimento. A formação termina; a prática consciente continua — e continuar é o convite final. Caminhos escolhidos com consciência sustentam carreiras inteiras. Limites claros protegem o atendimento realizado com método com critério ao longo do tempo. Essa é a enumeração inaugural do
 
 texto-base, e os seus quatro caminhos formam o mapa do depois do curso. As especializações são o primeiro caminho: os territórios de aprofundamento escolhidos — a clínica, a educação, o trabalho ou a pesquisa como a direção do desenvolvimento seguinte. Os grupos mantidos são o segundo caminho: os coletivos sustentados ao longo dos anos — a prática continuada em comunidade como a base da carreira.
 
@@ -412,17 +412,17 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. O CONVITE FINAL DE CONTINUAR
 
-A formação termina; a prática consciente continua — e continuar é o convite final. Caminhos escolhidos com consciência sustentam carreiras inteiras. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do curso inteiro: o continuar é o produto de todos os desenhos anteriores. O continuar se verifica nos sinais: o
+Limites definidos protegem atendimentos de forma consistente com registro cuidadoso ao longo do tempo. Escuta atenta evita equívocos frequentes com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do curso inteiro: o continuar é o produto de todos os desenhos anteriores. O continuar se verifica nos sinais: o
 
 plano pessoal sustentando a prática atravessada nas temporadas da vida —; a supervisão mantendo a condução afiada nas sessões ao longo dos anos —; e os caminhos escolhidos com consciência sustentando a carreira inteira do facilitador formado. Cada sinal corresponde a um caminho da enumeração funcionando: especializar, manter, pertencer, contribuir. Note que a tese fecha o arco com a enumeração inaugural: especializações.
 
 grupos mantidos, comunidades de prática e contribuições ao campo são exatamente os caminhos que sustentam carreiras inteiras — o mapa e a travessia são o mesmo desenho visto do plano e dos anos. Para o aluno, a verificação final é a do continuar: os seus próximos passos estão desenhados com consciência — com a prática continuando verificavelmente depois do curso?
 
-Por fim, os próximos passos fecham o curso ligando formação a carreira: a formação termina e a prática continua — o convite final é continuar conscientemente pelo resto da vida profissional. Dessa forma, O convite final de — trabalhado aqui a partir de próximos passos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os próximos passos fecham o curso ligando formação a carreira: a formação termina e a prática continua — o convite final é continuar conscientemente pelo resto da vida profissional. Dessa forma, O convite final de continuar deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O convite final de no contexto de próximos passos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O convite final de dentro de próximos passos também protege o
+o planejamento e a condução do trabalho profissional. Ao aprofundar O convite final de continuar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse aprofundamento em O convite final de dentro de próximos passos também protege o
 
-aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O convite final de, no estudo de próximos passos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O convite final de continuar sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de próximos passos, o aluno ampli
 
 e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em próximos passos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de próximos passos também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em próximos passos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em próximos passos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

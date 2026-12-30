@@ -1,6 +1,6 @@
 // Apostila de Psicanálise — Módulo 2: Bases da teoria freudiana.
 export default [
-`UM MODELO DE FUNCIONAMENTO
+  `UM MODELO DE FUNCIONAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -84,11 +84,10 @@ melhor que qualquer hipótese interna: uma reação desproporcional a um ambient
 
 Guarde a regra e releia-a sempre que notar que o modelo passou a confirmar, em vez de interrogar, suas primeiras impressões sobre um caso. Construa um exemplo para cada sistema e explique por que uma informação esquecida não é necessariamente inconsciente no sentido freudiano. Compare suas respostas com o texto O inconsciente, de Freud, de 1915. Anote uma pergunta que permaneceria
 
-aberta mesmo depois de aplicar o modelo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de um modelo de funcionamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de um modelo de funcionamento.
+aberta mesmo depois de aplicar o modelo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de um modelo de funcionamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de um modelo de funcionamento.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de um modelo de funcionamento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
-`POR QUE UM SEGUNDO MODELO
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de um modelo de funcionamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `POR QUE UM SEGUNDO MODELO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -160,7 +159,7 @@ Por fim, o modelo estrutural deve conviver, na formação do aluno, com outras l
 
 Diferentes autores compreenderam essas funções de maneiras distintas. O profissional acompanha a experiência relatada e considera outros saberes, sem usar o vocabulário teórico para impor culpa ou desconsiderar fatores sociais e de saúde. Uma formulação é útil quando ajuda a produzir perguntas e a acompanhar mudanças, não quando encerra a conversa. Diferentes escolas preferem outras descrições para fenômenos semelhantes. Ao estudar
 
-ou supervisionar um caso, indique o autor e o sentido dos termos usados e verifique se eles esclarecem ou obscurecem a experiência. Ao aprofundar Uso crítico do modelo no contexto de por que um segundo, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ou supervisionar um caso, indique o autor e o sentido dos termos usados e verifique se eles esclarecem ou obscurecem a experiência. Ao aprofundar Uso crítico do modelo no contexto de por que um segundo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 6. ATIVIDADE E LEITURA
 
@@ -172,11 +171,10 @@ e submeta-a ao teste pragmático: que perguntas novas ela produz? Que mudanças 
 
 Essa contabilidade honesta é o antídoto mais simples contra o fanatismo teórico de escola. Descreva uma situação cotidiana envolvendo desejo, limites concretos e um ideal pessoal. Quais perguntas o modelo permite formular e o que ele não permite concluir? Leia O eu e o id, de Freud, publicado em 1923; observe que traduções podem empregar eu, isso e supereu no lugar de ego.
 
-id e superego. Dessa forma, Atividade e leitura — trabalhado aqui a partir de por que um segundo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de por que um segundo, o aluno amplia
+id e superego. Dessa forma, Atividade e leitura — trabalhado aqui a partir de por que um segundo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de por que um segundo, o aluno amplia
 
-seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em por que um segundo, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-
-`PULSÃO NÃO É SINÔNIMO DE INSTINTO
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em por que um segundo, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `PULSÃO NÃO É SINÔNIMO DE INSTINTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -234,7 +232,7 @@ a aparência social da conduta. Julgar destinos pela respeitabilidade externa é
 
 Freud discutiu destinos possíveis para as pulsões, como recalque e sublimação, e modificou sua teoria pulsional ao longo da obra. A formulação posterior sobre pulsões de vida e de morte é especialmente debatida. Ela não deve ser usada para explicar toda agressividade ou apresentar comportamentos complexos como inevitáveis. Sublimação é frequentemente apresentada como um destino no qual a energia pulsional participa de atividades socialmente valorizadas.
 
-como criação ou investigação. Essa descrição não permite medir pulsões nem afirmar a origem de uma obra de arte. Trata-se de uma hipótese teórica com interpretações variadas, não de uma classificação moral de pessoas. Esse cuidado constante com Destinos e reformulações em pulsão não é sinônimo faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+como criação ou investigação. Essa descrição não permite medir pulsões nem afirmar a origem de uma obra de arte. Trata-se de uma hipótese teórica com interpretações variadas, não de uma classificação moral de pessoas. Esse cuidado constante com Destinos e reformulações em pulsão não é sinônimo faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. EXEMPLO E CUIDADOS
 
@@ -260,11 +258,10 @@ caso de recalque e um de sublimação, inventados por você. Compare os custos e
 
 Esse cuidado com a ordem das perguntas é o treino mais direto contra a interpretação prematura. Explique os quatro elementos da pulsão usando suas próprias palavras e diferencie um pedido explícito de uma pergunta possível sobre desejo. Que outras explicações seriam importantes no exemplo? Leia Pulsões e destinos da pulsão, de Freud, texto de 1915, e registre os pontos que permanecem difíceis.
 
-Dessa forma, Atividade e leitura — trabalhado aqui a partir de pulsão não é sinônimo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de pulsão não é sinônimo, o aluno amplia seu repertorio
+Dessa forma, Atividade e leitura — trabalhado aqui a partir de pulsão não é sinônimo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de pulsão não é sinônimo, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em pulsão não é sinônimo, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-
-`CONFLITO PSÍQUICO
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em pulsão não é sinônimo, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `CONFLITO PSÍQUICO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -348,11 +345,10 @@ uma recordação de infância e um relato de violência. Mostre como a mesma adv
 
 Ao lado de cada pergunta proibida, escreva a forma aberta equivalente. Compare recalque e supressão consciente em dois exemplos hipotéticos. Formule uma intervenção que respeite o silêncio no caso apresentado e outra que seria invasiva. Para aprofundar, leia O recalque, de Freud, de 1915, e observe como o conceito depende de sua teoria do conflito. Dessa forma, Atividade e leitura — trabalhado aqui
 
-a partir de conflito psíquico — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de conflito psíquico, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de
+a partir de conflito psíquico — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de conflito psíquico, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de
 
-intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de conflito psíquico, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em conflito psíquico faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-
-`DEFESAS COMO TENTATIVAS DE PROTEÇÃO
+intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de conflito psíquico, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em conflito psíquico faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `DEFESAS COMO TENTATIVAS DE PROTEÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -436,7 +432,7 @@ descreva sua função de proteção: do que ela o poupa, a que custo, em que con
 
 debate defensivo, silêncio prolongado — e escreva, para cada sinal, uma reparação possível na sessão seguinte. Saber reparar faz parte do manejo responsável. Escolha dois mecanismos e apresente um exemplo possível para cada um, sem diagnosticar a pessoa fictícia. No caso do humor, como acolher sua função antes de sugerir outra forma de falar? Leia O ego e os mecanismos de defesa, de Anna Freud.
 
-de 1936, distinguindo suas contribuições das formulações anteriores de Freud. Dessa forma, Atividade e leitura — trabalhado aqui a partir de defesas como tentativas de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de defesas como tentativas de.
+de 1936, distinguindo suas contribuições das formulações anteriores de Freud. Dessa forma, Atividade e leitura — trabalhado aqui a partir de defesas como tentativas de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de defesas como tentativas de.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de defesas como tentativas de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de defesas como tentativas de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`
 ];

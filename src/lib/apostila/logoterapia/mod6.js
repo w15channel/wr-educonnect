@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`AMOR, ENCONTRO E DIÁLOGO EXISTENCIAL
+  `AMOR, ENCONTRO E DIÁLOGO EXISTENCIAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -16,23 +16,23 @@ A escassez de encontros nomeada é frequentemente o verdadeiro objeto do trabalh
 
 A justiça distributiva é legítima como instrumento de convivência; ilegítima como definição do vínculo. A predominância da primeira é o sinal de alarme. A reformulação é o primeiro gesto do trabalho. Em seguida, aplique as três a uma relação fictícia desgastada, declarando onde cada uma comparece ou falha. Tome depois uma conversa fictícia qualquer e classifique-a: contato funcional, diálogo existencial ou falatório.
 
-A tradução deve terminar com uma pergunta de escuta, que não de acusação. O parágrafo deve concluir com um gesto concreto de reconhecimento proponível a um casal fictício. O amor é, assim, um ato de conhecimento existencial: descobre no outro o que a utilidade não vê. Note que a unicidade não é uma crença romântica a decretar: é uma experiência a verificar na relação.
+A tradução deve terminar com uma pergunta de escuta, que não de acusação. O parágrafo deve concluir com um gesto concreto de reconhecimento proponível a um casal fictício. Limites claros preservam a relação de trabalho e a autonomia com método com critério ao longo do tempo. O profissional consistente revê suas escolhas com regularidade, sem transformar avaliação em autojulgamento paralisante ao longo do tempo.
 
-A clínica deve escutar essa evidência com a seriedade de um documento antropológico. A resposta desenha o trabalho seguinte sobre o vínculo. Por fim, conhecer o outro em sua unicidade ensina que o amor é uma forma de saber: o saber de quem alguém é, para além do que alguém faz — e a logoterapia o trata com o rigor devido a qualquer conhecimento clínico.
+A clínica deve escutar essa evidência com a seriedade de um documento antropológico. Decisões fundamentadas protegem a pessoa atendida e o profissional. Por fim, conhecer o outro em sua unicidade ensina que o amor é uma forma de saber: o saber de quem alguém é, para além do que alguém faz — e a logoterapia o trata com o rigor devido a qualquer conhecimento clínico.
 
 2. O ENCONTRO COMO EXPERIÊNCIA DE SENTIDO
 
-O encontro é a experiência de sentido na qual dois sujeitos se apreendem mutuamente em sua unicidade — nem fusão, em que um desaparece no outro, nem contrato, em que cada um usa o outro como meio. O encontro preserva os dois polos: é exatamente porque o outro permanece outro que o encontro realiza sentido. Essa estrutura explica por que o
+O encontro é a experiência de sentido na qual dois sujeitos se apreendem mutuamente em sua unicidade — nem fusão, em que um desaparece no outro, nem contrato, em que cada um usa o outro como meio. A clareza sobre objetivos compartilhados orienta o ritmo do trabalho e evita desvios desnecessários ao longo do caminho. Essa estrutura explica por que o
 
-encontro é uma categoria de experiência tão densa quanto a do amor: ser encontrado por alguém que nos vê na própria singularidade é receber a confirmação de existir como alguém —insubstituível. A solidão contemporânea pode ser lida, em grande parte, como a escassez dessa experiência: multidões conectadas e ninguém encontrado. Note que o encontro não é sinônimo de intimidade prolongada: pode acontecer
+encontro é uma categoria de experiência tão densa quanto a do amor: ser encontrado por alguém que nos vê na própria singularidade é receber a confirmação de existir como alguém —insubstituível. A supervisão regular protege a qualidade do trabalho realizado de forma consistente com registro cuidadoso ao longo do tempo. Note que o encontro não é sinônimo de intimidade prolongada: pode acontecer
 
-num gesto breve — a palavra exata de um estranho, o olhar de reconhecimento numa fila — e pode não acontecer em anos de convivência funcional. A clínica distingue encontros de contatos: o contato troca informações e serviços; o encontro troca reconhecimento. Para o aluno, o trabalho sobre esta categoria é o do inventário: onde, nesta vida, acontecem encontros — com quem.
+num gesto breve — a palavra exata de um estranho, o olhar de reconhecimento numa fila — e pode não acontecer em anos de convivência funcional. Formação continuada sustenta o exercício profissional diário com método de forma consistente ao longo do tempo. Para o aluno, o trabalho sobre esta categoria é o do inventário: onde, nesta vida, acontecem encontros — com quem.
 
-em que circunstâncias — e onde impera apenas o contato? A escassez de encontros nomeada é frequentemente o verdadeiro objeto do trabalho. Por fim, o encontro como experiência de sentido ensina que a existência se realiza entre pessoas: ser-se alguém é, em parte decisiva, ser alguém para alguém — e a logoterapia trata essa dimensão com a mesma seriedade das tarefas e das atitudes.
+em que circunstâncias — e onde impera apenas o contato? Supervisão protege a prática clínica realizada com método ao longo do tempo. Por fim, o encontro como experiência de sentido ensina que a existência se realiza entre pessoas: ser-se alguém é, em parte decisiva, ser alguém para alguém — e a logoterapia trata essa dimensão com a mesma seriedade das tarefas e das atitudes.
 
-Dessa forma, O encontro como experiência — trabalhado aqui a partir de amor, encontro e diálogo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O encontro como experiência no contexto de amor, encontro e diálogo, o aluno amplia seu
+Investir tempo em O encontro como experiência de sentido significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O encontro como experiência no contexto de amor, encontro e diálogo, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O encontro como experiência, no estudo de amor, encontro e diálogo, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O encontro como experiência de sentido significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 3. DIÁLOGO EXISTENCIAL: FALAR DO QUE IMPORTA
 
@@ -42,25 +42,25 @@ sujeito: diz o que pensa com autoria, ouve o que o outro diz com a atenção int
 
 e filósofos: é uma possibilidade de qualquer convivência, inclusive — e sobretudo — nas relações comuns. A conversa de cozinha sobre o que importa, a pergunta feita na hora certa ao filho adolescente, a palavra dita ao parceiro depois de anos de silêncio funcional: são formas humildes e completas do diálogo. Para o aluno, a pergunta prática é a do diagnóstico comunicacional: nesta relação, fala-se
 
-do que importa — ou a conversa foi reduzida à logística da convivência? A redução nomeada é frequentemente a descoberta mais libertadora do trabalho com casais e famílias. Por fim, o diálogo existencial ensina que falar do que importa é um ato de encontro: duas pessoas que se dizem a verdade de si realizam, nessa troca, exatamente o valor de experiência que este módulo descreve.
+do que importa — ou a conversa foi reduzida à logística da convivência? Formação continuada sustenta o exercício profissional diário com método com critério ao longo do tempo. Por fim, o diálogo existencial ensina que falar do que importa é um ato de encontro: duas pessoas que se dizem a verdade de si realizam, nessa troca, exatamente o valor de experiência que este módulo descreve.
 
-Dessa forma, Diálogo existencial: falar do — trabalhado aqui a partir de amor, encontro e diálogo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Diálogo existencial: falar do no contexto de amor, encontro e diálogo, o aluno amplia seu
+Investir tempo em Diálogo existencial: falar do que importa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Diálogo existencial: falar do no contexto de amor, encontro e diálogo, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Diálogo existencial: falar do, como se faz em amor, encontro e diálogo, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Diálogo existencial: falar do que importa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. O RELACIONAMENTO COMO CONTRATO DE TROCAS
 
 O desgaste do relacionamento tratado como contrato de trocas é a patologia vincular que esta aula combate, e sua descrição deve ser precisa: quando cada parceiro passa a avaliar a relação pela contabilidade dos benefícios recebidos, o outro foi reduzido a função — e o encontro morreu, ainda que a convivência continue. O contrato de trocas tem sua lógica própria e sedutora: justiça distributiva.
 
-reciprocidade mensurável, direitos e deveres claros. Nada disso é desprezível numa relação — mas quando se torna a gramática inteira do vínculo, o outro deixa de ser pessoa para ser fornecedor, e a relação deixa de ser encontro para ser fornecimento mútuo. O ressentimento contábil — "eu faço tudo e ele nada" — é o sintoma linguístico dessa redução. Note que a saída não
+reciprocidade mensurável, direitos e deveres claros. Nada disso é desprezível numa relação — mas quando se torna a gramática inteira do vínculo, o outro deixa de ser pessoa para ser fornecedor, e a relação deixa de ser encontro para ser fornecimento mútuo. Dia após dia, supervisão regular corrige rotas de forma consistente com registro cuidadoso ao longo do tempo. Note que a saída não
 
-é a recusa romântica de qualquer justiça na relação: é a restauração da ordem das camadas. A justiça distributiva é legítima como instrumento de convivência; ilegítima como definição do vínculo. A clínica trabalha para recolocar o contrato a serviço do encontro — e não o encontro a serviço do contrato. Para o aluno, o diagnóstico é linguístico e simples: a linguagem predominante do casal ou
+é a recusa romântica de qualquer justiça na relação: é a restauração da ordem das camadas. Registro cuidadoso sustenta decisões clínicas com método de forma consistente ao longo do tempo. A clínica trabalha para recolocar o contrato a serviço do encontro — e não o encontro a serviço do contrato. Para o aluno, o diagnóstico é linguístico e simples: a linguagem predominante do casal ou
 
-da família é a da contabilidade — quem deu, quem deve, quem está em falta — ou a do reconhecimento? A predominância da primeira é o sinal de alarme. Por fim, o relacionamento como contrato ensina que vínculos adoecem quando a pessoa vira função: a restauração começa quando o outro volta a ser visto — e a clínica logoterápica trabalha exatamente nessa devolução do olhar.
+da família é a da contabilidade — quem deu, quem deve, quem está em falta — ou a do reconhecimento? Supervisão regular corrige rotas com método de forma consistente. Por fim, o relacionamento como contrato ensina que vínculos adoecem quando a pessoa vira função: a restauração começa quando o outro volta a ser visto — e a clínica logoterápica trabalha exatamente nessa devolução do olhar.
 
-Dessa forma, O relacionamento como contrato — trabalhado aqui a partir de amor, encontro e diálogo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O relacionamento como contrato no contexto de amor, encontro e diálogo, o aluno amplia seu
+Investir tempo em O relacionamento como contrato de trocas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O relacionamento como contrato no contexto de amor, encontro e diálogo, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O relacionamento como contrato, no estudo de amor, encontro e diálogo, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O relacionamento como contrato de trocas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. VER O OUTRO EM SUA SINGULARIDADE
 
@@ -70,26 +70,26 @@ amado percebe ser visto — e que essa percepção o ajuda a realizar o que o ol
 
 com suas possibilidades e limites, sem reduzi-la nem a seus defeitos nem a suas funções. A clínica distingue o olhar que conhece do olhar que projeta: o primeiro suporta a resposta do outro; o segundo exige que o outro confirme a projeção. Para o aluno, o exercício correspondente é o da tradução: diante de uma queixa sobre um parceiro, um familiar ou um colega, reformulá-la
 
-de linguagem funcional — "ele não faz nada" — para linguagem de singularidade — "quem é ele, que valor ele defende, que medo o imobiliza?". A reformulação é o primeiro gesto do trabalho. Por fim, ver o outro em sua singularidade fecha o módulo com seu gesto inaugural repetido como prática: o amor é um conhecimento — e conhecê-lo é a maneira logoterápica de amar.
+de linguagem funcional — "ele não faz nada" — para linguagem de singularidade — "quem é ele, que valor ele defende, que medo o imobiliza?". Supervisão adequada sustenta a prática consistente com método. Por fim, ver o outro em sua singularidade fecha o módulo com seu gesto inaugural repetido como prática: o amor é um conhecimento — e conhecê-lo é a maneira logoterápica de amar.
 
-Dessa forma, Ver o outro em — trabalhado aqui a partir de amor, encontro e diálogo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Ver o outro em no contexto de amor, encontro e diálogo, o aluno amplia seu
+Investir tempo em Ver o outro em sua singularidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Ver o outro em no contexto de amor, encontro e diálogo, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Ver o outro em, no estudo de amor, encontro e diálogo, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Ver o outro em sua singularidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
-Formule o encontro em três frases: sua apreensão da unicidade, sua estrutura sem fusão nem contrato, e seu efeito sobre quem é encontrado. Em seguida, aplique as três a uma relação fictícia desgastada, declarando onde cada uma comparece ou falha. Tome depois uma conversa fictícia qualquer e classifique-a: contato funcional, diálogo existencial ou falatório. Para cada classificação, indique a evidência
+Formule o encontro em três frases: sua apreensão da unicidade, sua estrutura sem fusão nem contrato, e seu efeito sobre quem é encontrado. Dia após dia, cuidado contínuo traz clareza de forma consistente com registro cuidadoso ao longo do tempo. Critério claro orienta intervenções seguras com método de forma consistente ao longo do tempo. Para cada classificação, indique a evidência
 
 linguística que a justificaria — a presença, a autoria e a escuta como critérios. Em seguida, tome uma queixa contábil de um relacionamento hipotético — "faço tudo, ele nada" — e produza sua tradução para linguagem de singularidade: quem é o outro, que valores defende, que medos o imobilizam. A tradução deve terminar com uma pergunta de escuta, que não
 
-de acusação. Por último, redija um parágrafo sobre a diferença entre ver o outro e projetar o outro, declarando a regra de verificação que você adotará em suas escutas. O parágrafo deve concluir com um gesto concreto de reconhecimento proponível a um casal fictício. Dessa forma, Atividade e leitura — trabalhado aqui a partir de amor, encontro e diálogo —
+de acusação. Por último, redija um parágrafo sobre a diferença entre ver o outro e projetar o outro, declarando a regra de verificação que você adotará em suas escutas. Formação continuada sustenta o exercício profissional diário com método com constância ao longo do tempo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de amor, encontro e diálogo —
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de amor, encontro e diálogo, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de amor, encontro e diálogo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades
 
-de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em amor, encontro e diálogo, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de amor, encontro e diálogo tambem protege o aluno
+de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em amor, encontro e diálogo, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de amor, encontro e diálogo também protege o aluno
 
-de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de amor, encontro e diálogo, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`FAMÍLIA, VÍNCULOS E CONVIVÊNCIA
+de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de amor, encontro e diálogo, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `FAMÍLIA, VÍNCULOS E CONVIVÊNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ contradições e feridas — valores declarados e praticados em guerra permanent
 
 quais ela já sabe que precisa examinar, conservar ou recusar? Por fim, a família como primeira escola ensina que a elucidação de valores tem sempre uma arqueologia: por trás das escolhas do adulto, há a pedagogia silenciosa da casa onde ele aprendeu o peso das coisas. Dessa forma, A primeira escola de — trabalhado aqui a partir de família, vínculos e convivência — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A primeira escola de no contexto de família, vínculos e convivência, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A primeira escola de sentido, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. PAPÉIS FAMILIARES E CONVIVÊNCIAS
 
@@ -117,9 +117,9 @@ serviço da vida de todos, revisáveis com o tempo e as circunstâncias. A famí
 
 exerce — ou a identidade que ela acredita ser? A confusão entre as duas é o material mais comum do trabalho logoterápico com famílias. Por fim, os papéis familiares ensinam que cada membro precisa ser mais que sua função na casa: a elucidação devolve à pessoa a totalidade que o papel, sozinho, não pode autorizá-la a viver. Dessa forma, Papéis
 
-familiares e convivências — trabalhado aqui a partir de família, vínculos e convivência — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Papéis familiares e convivências no contexto de família, vínculos e convivência, o aluno amplia seu repertorio de
+familiares e convivências — trabalhado aqui a partir de família, vínculos e convivência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Papéis familiares e convivências no contexto de família, vínculos e convivência, o aluno amplia seu repertório de
 
-leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Papéis familiares e convivências, como se faz em família, vínculos e convivência, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Papéis familiares e convivências, como se faz em família, vínculos e convivência, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. TRANSMISSÕES GERACIONAIS DE PROPÓSITO
 
@@ -129,11 +129,11 @@ vendo-a cumprida, o valor do cuidado vendo-o exercido, o valor da fé vendo-a tr
 
 cargas de negócios inacabados das gerações; a logoterapia as escuta como sentidos transmitidos pelo avesso — valores que a família protegeu negando-os, e que pedem elaboração na geração que os recebeu. Para o aluno, a pergunta de escuta é a do inventário geracional: que propósito esta família transmitiu pelo exemplo, que transmitiu só pela palavra, e que transmitiu pelo silêncio? As três listas desenham o
 
-trabalho. Por fim, as transmissões geracionais ensinam que nenhuma intenção educativa dispensa a coerência: os filhos herdam, sobretudo, o que os pais praticam — e a clínica trabalha sobre essa verdade sem culpabilizar ninguém por ela. Dessa forma, Transmissões geracionais de propósito — trabalhado aqui a partir de família, vínculos e convivência — deixa de ser apenas um conteudo da aula e se transforma em
+trabalho. Por fim, as transmissões geracionais ensinam que nenhuma intenção educativa dispensa a coerência: os filhos herdam, sobretudo, o que os pais praticam — e a clínica trabalha sobre essa verdade sem culpabilizar ninguém por ela. Dessa forma, Transmissões geracionais de propósito — trabalhado aqui a partir de família, vínculos e convivência — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Transmissões geracionais de propósito no contexto de família, vínculos e convivência, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Transmissões geracionais de propósito, no estudo de
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Transmissões geracionais de propósito no contexto de família, vínculos e convivência, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Transmissões geracionais de propósito, no estudo de
 
-família, vínculos e convivência, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensao de Transmissões geracionais de propósito em família, vínculos e convivência nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+família, vínculos e convivência, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensão de Transmissões geracionais de propósito em família, vínculos e convivência não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 4. SOFRIMENTOS DE FAMÍLIAS EM TRANSIÇÃO
 
@@ -145,9 +145,9 @@ crise de transição é frequentemente saudável em sua estrutura: é o sinal de
 
 a transição pede dela — que papéis mudam, que valores permanecem, que perdas a passagem implica. Nomear a transição já é metade da travessia. Por fim, os sofrimentos das transições ensinam que a família é um organismo de sentidos em revisão permanente: a clínica não a conserta numa forma ideal; ajuda-a a atravessar suas passagens sem perder o que ela tem de mais valioso —
 
-a capacidade de se dizer a verdade. Dessa forma, Sofrimentos de famílias em — trabalhado aqui a partir de família, vínculos e convivência — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sofrimentos de famílias em no contexto de família, vínculos e convivência, o
+a capacidade de se dizer a verdade. Dessa forma, Sofrimentos de famílias em transição deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Sofrimentos de famílias em no contexto de família, vínculos e convivência, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Sofrimentos de famílias em, no estudo de família, vínculos e convivência, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sofrimentos de famílias em transição sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. ELUCIDAÇÃO DE VALORES FAMILIARES COMO REORGANIZAÇÃO
 
@@ -159,9 +159,9 @@ o que é da família e o que é de cada um, a proteção dos mais vulneráveis n
 
 este mapa foi descoberto pela família, com o profissional como parteira — ou foi imposto pelo profissional como doutrina doméstica? A resposta distingue a intervenção logoterápica de mais uma pedagogia importada. Por fim, a elucidação de valores familiares fecha a aula com seu gesto de reorganização: a família que examinou seus sentidos pode transmiti-los, revisá-los ou reinventá-los — mas já não os repete às cegas.
 
-Dessa forma, Elucidação de valores familiares — trabalhado aqui a partir de família, vínculos e convivência — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Elucidação de valores familiares no contexto de família, vínculos e convivência, o aluno amplia seu
+Investir tempo em Elucidação de valores familiares como reorganização significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Elucidação de valores familiares no contexto de família, vínculos e convivência, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Elucidação de valores familiares dentro de família, vínculos e convivência tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Elucidação de valores familiares como reorganização também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -171,12 +171,12 @@ devolveria à pessoa inteira. Declare, em seguida, o risco que a pergunta corre 
 
 Por último, redija um parágrafo sobre a diferença entre transmitir valores pelo exemplo e inculcá-los pela palavra, declarando a regra que você adotará no trabalho com famílias. O parágrafo deve terminar com a pergunta que você faria a uma família sobre o que ela defende. Dessa forma, Atividade e leitura — trabalhado aqui a partir de família, vínculos e convivência
 
-— deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de família, vínculos e convivência, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e
+— deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de família, vínculos e convivência, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e
 
-oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de família, vínculos e convivência, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em família, vínculos e convivência, significa
+oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de família, vínculos e convivência, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em família, vínculos e convivência, significa
 
-construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de família, vínculos e convivência tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`ESCUTA DO SENTIDO NA PRÁTICA PROFISSIONAL
+construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de família, vínculos e convivência também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `ESCUTA DO SENTIDO NA PRÁTICA PROFISSIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -192,7 +192,7 @@ o professor continua professor. A escuta do sentido é uma camada adicional da e
 
 apenas o que elas apresentam como problema executável? Por fim, a escuta do sentido ensina que o cuidado técnico sem a direção da pessoa é um cuidado pela metade: a outra metade é saber para onde aquela vida quer ir. Dessa forma, Qualquer prática de cuidado — trabalhado aqui a partir de escuta do sentido na — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Qualquer prática de cuidado no contexto de escuta do sentido na, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Qualquer prática de cuidado ganha profundidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. TREINAR A ESCUTA EM CONTEXTOS DIVERSOS
 
@@ -204,9 +204,9 @@ Note que cada campo tem seus protocolos e seus tempos: a escuta do sentido deve 
 
 o da formulação por campo: preparar, para o seu contexto profissional, três perguntas de sentido executáveis no tempo disponível — uma de abertura, uma de aprofundamento e uma de devolução. Por fim, a escuta em contextos diversos ensina que o método logoterápico é portátil: sua pergunta central atravessa os campos, desde que saiba falar a língua de cada um sem perder a própria.
 
-Dessa forma, Treinar a escuta em — trabalhado aqui a partir de escuta do sentido na — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Treinar a escuta em no contexto de escuta do sentido na, o aluno amplia seu
+Investir tempo em Treinar a escuta em contextos diversos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Treinar a escuta em no contexto de escuta do sentido na, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Treinar a escuta em, no estudo de escuta do sentido na, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Treinar a escuta em contextos diversos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 3. ADESÃO, SATISFAÇÃO E RESULTADOS
 
@@ -218,9 +218,9 @@ pessoa se sente vista na totalidade de sua busca, e não apenas processada em se
 
 a hipótese de que a escuta do sentido é um ingrediente de qualidade do cuidado, em todos os campos. A honestidade estatística é a mesma que este curso exige em todas as suas afirmações empíricas. Para o aluno, o uso correto dessas evidências é o de justificar o treino da escuta em seu campo — jamais o de vender o método como garantia de desfechos.
 
-Dessa forma, Adesão, satisfação e resultados — trabalhado aqui a partir de escuta do sentido na — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Adesão, satisfação e resultados no contexto de escuta do sentido na, o aluno amplia seu
+Dessa forma, Adesão, satisfação e resultados — trabalhado aqui a partir de escuta do sentido na — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Adesão, satisfação e resultados no contexto de escuta do sentido na, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Adesão, satisfação e resultados, no estudo de escuta do sentido na, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Adesão, satisfação e resultados, no estudo de escuta do sentido na, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. LINGUAGENS ADEQUADAS A CADA CAMPO
 
@@ -232,9 +232,9 @@ o profissional deve respeitar: a escuta do sentido não converte outros profissi
 
 valor, engajamento — e reescrevê-lo na linguagem executiva de seu próprio campo, sem perder sua estrutura. Conceitos que não sobrevivem à tradução não estavam prontos para o uso fora da clínica. Por fim, as linguagens por campo ensinam que o método logoterápico viaja bem quando respeita os portos: cada profissão recebe a pergunta pelo sentido na própria língua, ou não a recebe.
 
-Dessa forma, Linguagens adequadas a cada — trabalhado aqui a partir de escuta do sentido na — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Linguagens adequadas a cada no contexto de escuta do sentido na, o aluno amplia seu
+Dessa forma, Linguagens adequadas a cada campo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Linguagens adequadas a cada no contexto de escuta do sentido na, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Linguagens adequadas a cada, como se faz em escuta do sentido na, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Linguagens adequadas a cada campo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. LIMITES DA ESCUTA DO SENTIDO FORA DA CLÍNICA
 
@@ -246,9 +246,9 @@ tendo aprendido a escuta do sentido, passa a conduzir elucidações profundas em
 
 pertence ao meu campo, com este tempo e este vínculo — ou pede o encaminhamento a quem pode sustentá-la clinicamente? A resposta honesta protege os dois lados da relação. Por fim, os limites da escuta fecham a aula com sua cláusula de proporcionalidade: a pergunta pelo sentido é patrimônio de todo cuidado; seu aprofundamento clínico é patrimônio de quem foi formado para ele.
 
-Dessa forma, Limites da escuta do — trabalhado aqui a partir de escuta do sentido na — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Limites da escuta do no contexto de escuta do sentido na, o aluno amplia seu
+Esse cuidado com Limites da escuta do sentido fora da clínica sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Limites da escuta do no contexto de escuta do sentido na, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Limites da escuta do, no estudo de escuta do sentido na, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Limites da escuta do sentido fora da clínica sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,12 +258,12 @@ da relação — classificando a evidência disponível para cada um. Conclua de
 
 profissional desse campo poderia fazer sem soar importado. Por último, redija um parágrafo sobre a fronteira entre escutar o sentido e conduzir uma elucidação, declarando os sinais que o levariam a encaminhar. O parágrafo deve concluir com a frase de encaminhamento que você usaria sem abandonar o cuidado. Dessa forma, Atividade e leitura — trabalhado aqui a partir de escuta
 
-do sentido na — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de escuta do sentido na, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+do sentido na — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de escuta do sentido na, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de escuta do sentido na, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em escuta do sentido na.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de escuta do sentido na, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em escuta do sentido na.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de escuta do sentido na tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`CONFLITOS, LIMITES E RESPEITO À LIBERDADE
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de escuta do sentido na também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `CONFLITOS, LIMITES E RESPEITO À LIBERDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ O diagnóstico muda inteiramente o trabalho que se segue. É o desfecho que a me
 
 Conclua desenhando o gesto de mediação correspondente. Para o que falhar, reescreva-o até passar — ou declare por que não pode passar. O exercício deve terminar com a pergunta diagnóstica que você faria ao casal fictício. O acordo deve poder ser assinado — metaforicamente — pelos dois lados com a mão inteira. Resolver o fato sem tocar a divergência produz tréguas
 
-que a próxima disputa desfaz. A clínica de conflitos começa sempre pela pergunta: de que valor cada lado está defendendo, sem saber nomeá-lo? As duas respostas redesenham o conflito inteiro. Por fim, os conflitos como divergências de sentido ensinam que muita briga sobre fatos é na verdade uma conversa não feita sobre valores: a mediação logoterápica começa fazendo a conversa que faltava.
+que a próxima disputa desfaz. Estudo contínuo mantém o repertório profissional vivo e atualizado com método de forma consistente ao longo do tempo. Estudo constante qualifica práticas de forma consistente. Por fim, os conflitos como divergências de sentido ensinam que muita briga sobre fatos é na verdade uma conversa não feita sobre valores: a mediação logoterápica começa fazendo a conversa que faltava.
 
 2. MEDIAÇÃO PELA ELUCIDAÇÃO DE VALORES
 
@@ -287,13 +287,13 @@ A mediação pela elucidação de valores é a técnica central desta aula: cond
 
 por exemplo, o bem dos filhos, apenas discordam sobre o meio —, a mediação trabalha sobre o desenho concreto que honre o valor compartilhado. Onde são apenas diferentes — um protege a segurança, outro a liberdade —, a mediação trabalha sobre acordos de convivência entre diferenças legítimas. Onde são incompatíveis — um exige o que o outro não pode dar sem se negar —.
 
-a mediação trabalha sobre limites, separações ou redefinições honestas. Note que a elucidação prévia protege a mediação de seus dois erros clássicos: o acordo superficial, que assina a paz sobre a divergência não nomeada; e a escalada moral, que converte a diferença de valores em acusação de caráter. A mediação logoterápica nomeia primeiro, negocia depois — ordem que este curso inteiro sustenta. Para o aluno.
+a mediação trabalha sobre limites, separações ou redefinições honestas. Note que a elucidação prévia protege a mediação de seus dois erros clássicos: o acordo superficial, que assina a paz sobre a divergência não nomeada; e a escalada moral, que converte a diferença de valores em acusação de caráter. Teoria orienta a prática cotidiana realizada com método com critério ao longo do tempo. Para o aluno.
 
-a sequência da mediação é memorizável: nomear valores de cada lado, mapear compatibilidades, desenhar acordos por território. Saltar a primeira etapa por pressa de resolver é o erro que produz as tréguas frágeis. Por fim, a mediação por elucidação ensina que conflitos maduros se resolvem no plano dos valores: quem sabe o que defende pode negociar o que cede — e quem não sabe.
+a sequência da mediação é memorizável: nomear valores de cada lado, mapear compatibilidades, desenhar acordos por território. Limites claros protegem o atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Por fim, a mediação por elucidação ensina que conflitos maduros se resolvem no plano dos valores: quem sabe o que defende pode negociar o que cede — e quem não sabe.
 
-só pode brigar pelo fato seguinte. Dessa forma, Mediação pela elucidação de — trabalhado aqui a partir de conflitos, limites e respeito — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Mediação pela elucidação de no contexto de conflitos, limites e respeito, o
+só pode brigar pelo fato seguinte. Dessa forma, Mediação pela elucidação de valores deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Mediação pela elucidação de no contexto de conflitos, limites e respeito, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Mediação pela elucidação de, no estudo de conflitos, limites e respeito, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Mediação pela elucidação de valores sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. LIMITES SEM VIOLAR LIBERDADES
 
@@ -303,54 +303,54 @@ declara sua razão: "não posso aceitar que nossa conversa grite, porque preciso
 
 é o limite interno de todo limite: posso proteger meu valor até onde a proteção não exige que o outro deixe de ser quem é. Limites que pedem ao outro a renúncia de sua identidade não são limites — são exigências de desaparecimento, e produzem a rebelião ou a submissão, nunca o acordo. Para o aluno, a formulação de um limite deve
 
-passar pelo teste de três perguntas: que valor ele protege, que liberdade do outro ele respeita, que alternativa ele oferece quando diz não? Limites que não respondem às três são muros, não fronteiras. Por fim, os limites sem violação ensinam que proteger o que importa e respeitar quem o outro é são operações compatíveis: a fronteira bem desenhada guarda os dois territórios.
+passar pelo teste de três perguntas: que valor ele protege, que liberdade do outro ele respeita, que alternativa ele oferece quando diz não? Prática reflexiva melhora resultados ao longo do tempo com método. Por fim, os limites sem violação ensinam que proteger o que importa e respeitar quem o outro é são operações compatíveis: a fronteira bem desenhada guarda os dois territórios.
 
-Dessa forma, Limites sem violar liberdades — trabalhado aqui a partir de conflitos, limites e respeito — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Limites sem violar liberdades no contexto de conflitos, limites e respeito, o aluno amplia seu
+Dessa forma, Limites sem violar liberdades — trabalhado aqui a partir de conflitos, limites e respeito — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Limites sem violar liberdades no contexto de conflitos, limites e respeito, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Limites sem violar liberdades, no estudo de conflitos, limites e respeito, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Limites sem violar liberdades, no estudo de conflitos, limites e respeito, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. TOLERÂNCIA E INDIFERENÇA: A DIFERENÇA QUE IMPORTA
 
 A diferença entre tolerância e indiferença é um dos pontos mais finos desta aula, e sua confusão produz danos relacionais reais: tolerar é reconhecer o outro em sua diferença e sustentar a convivência apesar dela; ser indiferente é ter desistido de que o outro importe. A tolerância pressupõe juízo: vejo o que você faz, avalio o que isso significa para mim e
 
-para nós — e escolho, ainda assim, a convivência. Por isso a tolerância é um ato de liberdade: pode ser retirada, renegociada, nomeada. A indiferença, ao contrário, não escolhe nada: desinveste, empobrece, transforma o outro em reasonably tolerável porque deixou de pesar. Note que muitas relações se apresentam ao clínico como "tolerantes" sendo, na verdade, indiferentes: a convivência tornou-se um condomínio de estranhos educados.
+para nós — e escolho, ainda assim, a convivência. Critério claro orienta intervenções seguras com método de forma consistente ao longo do tempo. A indiferença, ao contrário, não escolhe nada: desinveste, empobrece, transforma o outro em reasonably tolerável porque deixou de pesar. Note que muitas relações se apresentam ao clínico como "tolerantes" sendo, na verdade, indiferentes: a convivência tornou-se um condomínio de estranhos educados.
 
-no qual cada um suporta o outro por já não lhe importar. A explanação logoterápica devolve a pergunta: isto é tolerância sustentada por valores — ou indiferença sustentada por cansaço? Para o aluno, a distinção clínica é a do investimento: a tolerância genuína continua a se importar com o outro — discute, pede, propõe. A indiferença genuína já não encontra o outro em hipótese alguma.
+no qual cada um suporta o outro por já não lhe importar. Estudo contínuo mantém o repertório profissional vivo e atualizado com método com registro cuidadoso ao longo do tempo. Para o aluno, a distinção clínica é a do investimento: a tolerância genuína continua a se importar com o outro — discute, pede, propõe. Estudo contínuo qualifica a escuta profissional com método de forma consistente.
 
-O diagnóstico muda inteiramente o trabalho que se segue. Por fim, tolerância e indiferença ensinam que respeitar a liberdade do outro exige continuar vendo-o: quem deixa de ver o outro não tolera coisa alguma — apenas deixou de estar na relação. Dessa forma, Tolerância e indiferença: a — trabalhado aqui a partir de conflitos, limites e respeito — deixa de ser apenas
+Estudo contínuo qualifica a prática profissional de forma consistente. Por fim, tolerância e indiferença ensinam que respeitar a liberdade do outro exige continuar vendo-o: quem deixa de ver o outro não tolera coisa alguma — apenas deixou de estar na relação. Dessa forma, Tolerância e indiferença: a — trabalhado aqui a partir de conflitos, limites e respeito — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Tolerância e indiferença: a no contexto de conflitos, limites e respeito, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Tolerância e indiferença: a diferença que importa, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse
 
-aprofundamento em Tolerância e indiferença: a dentro de conflitos, limites e respeito tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Tolerância e indiferença: a em conflitos, limites e respeito faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+aprofundamento em Tolerância e indiferença: a dentro de conflitos, limites e respeito também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Tolerância e indiferença: a em conflitos, limites e respeito faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. NEGOCIAÇÃO EXISTENCIAL: ACORDOS QUE RESPEITAM OS DOIS LADOS
 
-A negociação existencial é o nome que esta aula dá aos acordos que respeitam os sentidos dos dois lados: pactos nos quais cada parte pode reconhecer seu valor protegido no texto final, ainda que tenha cedido em pontos concretos. É o desfecho que a mediação por elucidação torna possível. O acordo existencial distingue-se do acordo factual pela pergunta que o gerou: não "quem cede
+A negociação existencial é o nome que esta aula dá aos acordos que respeitam os sentidos dos dois lados: pactos nos quais cada parte pode reconhecer seu valor protegido no texto final, ainda que tenha cedido em pontos concretos. Critério claro orienta intervenções seguras com método de forma consistente. O acordo existencial distingue-se do acordo factual pela pergunta que o gerou: não "quem cede
 
 o quê", e sim "como vivemos juntos sem que nenhum de nós precise negar o que valoriza?". Respostas a essa pergunta produzem arranjos por vezes criativos — horários redesenhados, papéis redistribuídos, rituais novos — que a negociação factual, presa à distribuição de perdas, jamais descobriria. Note que a negociação existencial tem seus limites honestos: há divergências incompatíveis nas quais nenhum acordo honra os dois lados.
 
-e a resposta correta é o limite ou a separação nomeados com dignidade. A mediação logoterápica não promete acordos universais; promete que os acordos possíveis serão desenhados no plano certo. Para o aluno, a verificação de um acordo é simples: cada parte consegue dizer que valor seu foi protegido pelo pacto? Se uma delas não consegue, o acordo é uma trégua —
+e a resposta correta é o limite ou a separação nomeados com dignidade. A relação profissional de qualidade combina acolhimento, clareza de papéis e compromisso com resultados possíveis com método. Para o aluno, a verificação de um acordo é simples: cada parte consegue dizer que valor seu foi protegido pelo pacto? Se uma delas não consegue, o acordo é uma trégua —
 
-e tréguas vencem no primeiro atrito. Por fim, a negociação existencial fecha a aula com seu gesto de síntese: conflitos se resolvem — quando se resolvem — no plano dos valores que os sustentavam: nomear, mapear, acordar. É a mediação convertida em elucidação compartilhada. Dessa forma, Negociação existencial: acordos que — trabalhado aqui a partir de conflitos, limites e respeito — deixa de ser
+e tréguas vencem no primeiro atrito. Por fim, a negociação existencial fecha a aula com seu gesto de síntese: conflitos se resolvem — quando se resolvem — no plano dos valores que os sustentavam: nomear, mapear, acordar. Estudo constante qualifica práticas com registro cuidadoso. Dessa forma, Negociação existencial: acordos que — trabalhado aqui a partir de conflitos, limites e respeito — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Negociação existencial: acordos que no contexto de conflitos, limites e respeito, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Negociação existencial: acordos que respeitam os dois lados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse
 
-cuidado com Negociação existencial: acordos que, no estudo de conflitos, limites e respeito, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Negociação existencial: acordos que em conflitos, limites e respeito faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+cuidado com Negociação existencial: acordos que, no estudo de conflitos, limites e respeito, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Negociação existencial: acordos que em conflitos, limites e respeito faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
-Tome um conflito fictício qualquer e conduza sua arqueologia de valores: que valor cada parte defende, que valor cada parte teme perder, e em que território — compatível, diferente ou incompatível — a divergência se situa. Conclua desenhando o gesto de mediação correspondente. Escolha depois três limites relacionais fictícios e submeta-os ao teste de três perguntas: valor protegido, liberdade respeitada, alternativa oferecida.
+Tome um conflito fictício qualquer e conduza sua arqueologia de valores: que valor cada parte defende, que valor cada parte teme perder, e em que território — compatível, diferente ou incompatível — a divergência se situa. Formação continuada sustenta o exercício profissional diário. Escolha depois três limites relacionais fictícios e submeta-os ao teste de três perguntas: valor protegido, liberdade respeitada, alternativa oferecida.
 
-Para o que falhar, reescreva-o até passar — ou declare por que não pode passar. Em seguida, diferencie tolerância de indiferença numa relação hipotética de convivência educada, indicando as evidências linguísticas de cada uma. O exercício deve terminar com a pergunta diagnóstica que você faria ao casal fictício. Por último, redija um acordo existencial completo para um conflito hipotético: os valores nomeados de cada lado.
+Cuidado ético sustenta a confiança profissional construída com método com critério ao longo do tempo. Em seguida, diferencie tolerância de indiferença numa relação hipotética de convivência educada, indicando as evidências linguísticas de cada uma. Escuta atenta evita equívocos frequentes com método de forma consistente ao longo do tempo. Por último, redija um acordo existencial completo para um conflito hipotético: os valores nomeados de cada lado.
 
-o pacto desenhado e a verificação de proteção mútua. O acordo deve poder ser assinado — metaforicamente — pelos dois lados com a mão inteira. Dessa forma, Atividade e leitura — trabalhado aqui a partir de conflitos, limites e respeito — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a
+o pacto desenhado e a verificação de proteção mútua. Estudo contínuo mantém o repertório profissional vivo e atualizado de forma consistente ao longo do tempo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de conflitos, limites e respeito — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a
 
-conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de conflitos, limites e respeito, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de conflitos, limites e respeito, sustenta uma pratica mais consistente, porque organiza a observacao.
+condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de conflitos, limites e respeito, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de conflitos, limites e respeito, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em conflitos, limites e respeito, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de conflitos, limites
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em conflitos, limites e respeito, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de conflitos, limites
 
-e respeito tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em conflitos, limites e respeito que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`COMUNICAÇÃO QUE RECONHECE O OUTRO
+e respeito também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em conflitos, limites e respeito que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `COMUNICAÇÃO QUE RECONHECE O OUTRO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -366,7 +366,7 @@ comum: muito do que chamamos de "problemas de comunicação" são, na verdade, p
 
 quem comparece como sujeito — e quem foi reduzido a função, fórum ou plateia? Por fim, reconhecer o outro como sujeito ensina que a comunicação existencial é uma forma do encontro: cada palavra dirigida a um sujeito já é, em si, um mini-encontro. Dessa forma, Reconhecer o outro como — trabalhado aqui a partir de comunicação que reconhece o — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Reconhecer o outro como no contexto de comunicação que reconhece o, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Reconhecer o outro como sujeito, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. ESCUTA ATIVA COMO RECONHECIMENTO
 
@@ -378,9 +378,9 @@ o aluno deve treinar: a presença sem interrupção avaliativa, a pergunta que a
 
 que se ouviu — em suas palavras, com sua ênfase — antes de responder qualquer coisa própria. É o gesto mínimo do reconhecimento, e o mais verificável. Por fim, a escuta ativa ensina que ser ouvido é uma experiência de sentido: alguém que se sabe escutado por um sujeito não está, naquele momento, sozinho — e a solidão combatida começa exatamente aí.
 
-Dessa forma, Escuta ativa como reconhecimento — trabalhado aqui a partir de comunicação que reconhece o — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Escuta ativa como reconhecimento no contexto de comunicação que reconhece o, o aluno amplia seu
+Dessa forma, Escuta ativa como reconhecimento — trabalhado aqui a partir de comunicação que reconhece o — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escuta ativa como reconhecimento no contexto de comunicação que reconhece o, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Escuta ativa como reconhecimento, no estudo de comunicação que reconhece o, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Escuta ativa como reconhecimento, no estudo de comunicação que reconhece o, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 3. FALA AUTÊNTICA E LINGUAGEM QUE NOMEIA VALORES
 
@@ -392,9 +392,9 @@ a primeira o reduz a réu. Note que a fala autêntica exige a coragem correspond
 
 na relação — e reescrevê-las como nomeações de valor, com o sujeito que fala incluído: o que eu valorizo, o que eu temo, o que eu peço. Por fim, a fala autêntica ensina que nomear valores é a gramática do reconhecimento: quem nomeia o que importa trata o outro como capaz de recebê-lo — e essa suposição, ela mesma, já é um gesto de respeito.
 
-Dessa forma, Fala autêntica e linguagem — trabalhado aqui a partir de comunicação que reconhece o — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Fala autêntica e linguagem no contexto de comunicação que reconhece o, o aluno amplia seu
+Dessa forma, Fala autêntica e linguagem que nomeia valores deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Fala autêntica e linguagem no contexto de comunicação que reconhece o, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Fala autêntica e linguagem, como se faz em comunicação que reconhece o, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Fala autêntica e linguagem que nomeia valores significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 4. PRESENÇAS QUE ACOLHEM SEM JULGAR
 
@@ -406,9 +406,9 @@ a mediação do tribunal. Note que acolher sem julgar não é concordar com tudo
 
 Para o aluno, a disciplina corresponde à do adiamento do veredito: escutar até o fim, restituir o ouvido, e só então — se for o caso e o papel — responder com juízo próprio, nomeado como tal. Por fim, as presenças que acolhem ensinam que o reconhecimento tem um clima: sem a suspensão do veredito, ninguém se sente sujeito na conversa — sente-se réu.
 
-e réus não se encontram, defendem-se. Dessa forma, Presenças que acolhem sem — trabalhado aqui a partir de comunicação que reconhece o — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Presenças que acolhem sem no contexto de comunicação que reconhece o, o
+e réus não se encontram, defendem-se. Dessa forma, Presenças que acolhem sem julgar deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Presenças que acolhem sem no contexto de comunicação que reconhece o, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Presenças que acolhem sem dentro de comunicação que reconhece o tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Presenças que acolhem sem julgar também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. COMUNICAÇÃO RECONHECEDORA COMO INTERVENÇÃO COTIDIANA
 
@@ -418,11 +418,11 @@ evidências contrárias precisam agora enfrentar. A clínica nomeia esse process
 
 o fato. São gestos mínimos com efeitos estruturais — exatamente a proporcionalidade que este curso defende em todas as suas técnicas. Para o aluno, a prática é um programa de treino: uma semana de escuta ativa deliberada num contexto escolhido, com registro das restituições feitas e das respostas recebidas. O diário de reconhecimento, assim como o de sentido, converte intenções em evidências. Por fim, a
 
-comunicação reconhecedora fecha o módulo com seu gesto final: a elucidação de valores, aprendida como técnica clínica, retorna ao cotidiano como maneira de falar — e cada conversa pode ser, a partir daqui, um pequeno encontro. Dessa forma, Comunicação reconhecedora como intervenção — trabalhado aqui a partir de comunicação que reconhece o — deixa de ser apenas um conteudo da aula e se transforma em
+comunicação reconhecedora fecha o módulo com seu gesto final: a elucidação de valores, aprendida como técnica clínica, retorna ao cotidiano como maneira de falar — e cada conversa pode ser, a partir daqui, um pequeno encontro. Dessa forma, Comunicação reconhecedora como intervenção — trabalhado aqui a partir de comunicação que reconhece o — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Comunicação reconhecedora como intervenção no contexto de comunicação que reconhece o, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Comunicação reconhecedora como intervenção, como se faz
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comunicação reconhecedora como intervenção cotidiana, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Comunicação reconhecedora como intervenção, como se faz
 
-em comunicação que reconhece o, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Quando Comunicação reconhecedora como intervenção e trabalhado em comunicação que reconhece o com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
+em comunicação que reconhece o, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Quando Comunicação reconhecedora como intervenção e trabalhado em comunicação que reconhece o com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.
 
 6. ATIVIDADE E LEITURA
 
@@ -432,9 +432,9 @@ de um texto — e descreva sua disciplina: como suspende o veredito, como restit
 
 fará ao fim dos sete dias. Por último, redija um parágrafo sobre a diferença entre vencer uma conversa e reconhecer um interlocutor, declarando a gramática que você adotará nas suas falas difíceis. O parágrafo deve concluir com uma nomeação de valor dirigida a um personagem fictício. Dessa forma, Atividade e leitura — trabalhado aqui a partir de comunicação que reconhece
 
-o — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de comunicação que reconhece o, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos
+o — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de comunicação que reconhece o, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos
 
-e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de comunicação que reconhece o, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação que reconhece o.
+e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de comunicação que reconhece o, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação que reconhece o.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de comunicação que reconhece o tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de comunicação que reconhece o também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`
 ];

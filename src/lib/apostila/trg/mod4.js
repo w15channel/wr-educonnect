@@ -1,7 +1,7 @@
 // Apostila de Terapia TRG — Módulo 4: Técnicas de reprocessamento.
 // A ordem acompanha behavioralCurricula.js ('terapia-trg').
 export default [
-`FOCALIZAÇÃO E ATENÇÃO DIRIGIDA
+  `FOCALIZAÇÃO E ATENÇÃO DIRIGIDA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -15,9 +15,9 @@ Essa calibragem contínua é o coração da condução técnica. A atenção tem
 
 perceber a técnica por trás do cuidado. A atenção dirigida também é aprendizagem duradoura. Pessoas que praticam, no reprocessamento, a capacidade de dirigir a própria atenção levam essa habilidade para a vida: focar no que importa, desengatar de ruminações, voltar ao presente quando dispersas. A técnica de sessão vira competência de vida — e isso é parte da promessa do trabalho bem-feito.
 
-Dessa forma, Atenção como instrumento de — trabalhado aqui a partir de focalização e atenção dirigida — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atenção como instrumento de no contexto de focalização e atenção dirigida, o aluno amplia seu
+Dessa forma, Atenção como instrumento de trabalho deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Atenção como instrumento de no contexto de focalização e atenção dirigida, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atenção como instrumento de, no estudo de focalização e atenção dirigida, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atenção como instrumento de trabalho sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. PREPARAR O CAMPO ATENCIONAL
 
@@ -27,11 +27,11 @@ a respiração, sentir o contato com a cadeira, notar o ambiente e voltar para s
 
 o que fazer se a ativação subir, qual o sinal combinado para pausar. Essa checagem leva poucos segundos e sustenta minutos de trabalho profundo. Preparar o campo atencional é como preparar o terreno antes de plantar — o que vem depois depende disso. Para pessoas com atenção mais dispersa — por ansiedade, cansaço ou perfil pessoal —, a preparação pode incluir focos externos breves antes
 
-do foco interno: descrever o ambiente, contar objetos, sentir texturas. Essas pontes sensoriais treinam a estabilidade atencional sem exigir que ela já exista. A técnica se adapta à pessoa, nunca o contrário. Dessa forma, Preparar o campo atencional — trabalhado aqui a partir de focalização e atenção dirigida — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+do foco interno: descrever o ambiente, contar objetos, sentir texturas. Essas pontes sensoriais treinam a estabilidade atencional sem exigir que ela já exista. A técnica se adapta à pessoa, nunca o contrário. Dessa forma, Preparar o campo atencional — trabalhado aqui a partir de focalização e atenção dirigida — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Preparar o campo atencional no contexto de focalização e atenção dirigida, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Preparar o campo atencional, no estudo de focalização e atenção dirigida.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Preparar o campo atencional no contexto de focalização e atenção dirigida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Preparar o campo atencional, no estudo de focalização e atenção dirigida.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Preparar o campo atencional, como se faz em focalização e atenção dirigida, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Preparar o campo atencional, como se faz em focalização e atenção dirigida, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. DIRIGIR SEM FORÇAR
 
@@ -41,11 +41,11 @@ aparece — dispersão persistente, tédio, sonolência —, o profissional não
 
 Essa diversidade de canais atinge os registros implícitos da memória — onde o trabalho mais precisa chegar. Perguntas fechadas demais empobrecem a experiência; abertas demais dispersam. O meio-termo se aprende praticando, sob supervisão. O ritmo da direção acompanha a respiração e o processamento da pessoa. Perguntas rápidas em sequência sobrecarregam; pausas longas demais perdem o fio. O profissional desenvolve, com a experiência.
 
-um senso de tempo terapêutico — aquele intervalo em que a experiência tem espaço de acontecer e a atenção permanece sustentada. É intuição treinada, não improviso. Dessa forma, Dirigir sem forçar — trabalhado aqui a partir de focalização e atenção dirigida — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+um senso de tempo terapêutico — aquele intervalo em que a experiência tem espaço de acontecer e a atenção permanece sustentada. É intuição treinada, não improviso. Dessa forma, Dirigir sem forçar — trabalhado aqui a partir de focalização e atenção dirigida — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Dirigir sem forçar no contexto de focalização e atenção dirigida, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Dirigir sem forçar, como se faz em focalização e atenção dirigida.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Dirigir sem forçar no contexto de focalização e atenção dirigida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Dirigir sem forçar, como se faz em focalização e atenção dirigida.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Dirigir sem forçar dentro de focalização e atenção dirigida tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Dirigir sem forçar dentro de focalização e atenção dirigida também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 4. SUSTENTAR O FOCO DURANTE A EXPERIÊNCIA
 
@@ -55,11 +55,11 @@ A sustentação se apoia em marcadores. Nomear o que está acontecendo — "esta
 
 Queda de energia, dispersão crescente, respostas vagas indicam que a sustentação está chegando ao limite — e o limite é informação técnica, não falha. Interromper no limite certo, ancorar e retomar depois é mais eficaz que insistir além dele. Atenção tem autonomia limitada, como qualquer recurso. A sustentação também se treina entre sessões. Micro-práticas — minutos de foco em sensações, respiração, experiências
 
-cotidianas — ampliam a capacidade atencional de forma incremental. Pessoas que treinam a atenção fora da sessão processam mais dentro dela. O trabalho de atenção é continuado, não episódico. Dessa forma, Sustentar o foco durante — trabalhado aqui a partir de focalização e atenção dirigida — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+cotidianas — ampliam a capacidade atencional de forma incremental. Pessoas que treinam a atenção fora da sessão processam mais dentro dela. O trabalho de atenção é continuado, não episódico. Esse cuidado com Sustentar o foco durante a experiência sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Sustentar o foco durante no contexto de focalização e atenção dirigida, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Sustentar o foco durante, no estudo de focalização e atenção dirigida.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Sustentar o foco durante a experiência, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Sustentar o foco durante a experiência com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sustentar o foco durante, como se faz em focalização e atenção dirigida, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sustentar o foco durante a experiência significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. ATENÇÃO, EMOÇÃO E CORPO
 
@@ -69,11 +69,11 @@ tensão, peso, vibração — alcança os registros implícitos da memória com 
 
 nomeação e permissão. Sentir sem julgar, nomear sem dramatizar, permitir sem forçar — essas três atitudes transformam a relação com as emoções difíceis. Pessoas que aprendem a sentir em segurança recuperam a amplitude emocional que o trauma reduziu: a capacidade de sentir tudo — incluindo o que é bom. A integração dos três canais acontece naturalmente quando a atenção é bem conduzida.
 
-Essa tríade integrada é a experiência que reorganiza memórias — e é a razão pela qual o reprocessamento trabalha os canais juntos, nunca separados. Dessa forma, Atenção, emoção e corpo — trabalhado aqui a partir de focalização e atenção dirigida — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Essa tríade integrada é a experiência que reorganiza memórias — e é a razão pela qual o reprocessamento trabalha os canais juntos, nunca separados. Dessa forma, Atenção, emoção e corpo — trabalhado aqui a partir de focalização e atenção dirigida — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atenção, emoção e corpo no contexto de focalização e atenção dirigida, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atenção, emoção e corpo, no estudo de focalização e atenção dirigida.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atenção, emoção e corpo no contexto de focalização e atenção dirigida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atenção, emoção e corpo, no estudo de focalização e atenção dirigida.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensao de Atenção, emoção e corpo em focalização e atenção dirigida nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensão de Atenção, emoção e corpo em focalização e atenção dirigida não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 6. TREINAR A ATENÇÃO COMO RECURSO PERMANENTE
 
@@ -83,12 +83,12 @@ de atenção plena, exercícios de foco sensorial, momentos diários de centrar.
 
 Percepção atencional é sistema de alarme interno calibrado: dispara quando precisa e permanece calmo quando não precisa. Recalibrar esse alarme é um dos efeitos mais valiosos do trabalho com trauma. Esta aula abriu as técnicas de reprocessamento pelo seu instrumento primeiro: a atenção. A próxima aula trabalha os conteúdos dessa atenção — imagens, sensações e narrativas — e como conduzi-los
 
-dentro da experiência. Atenção é a mão que segura a memória; o que essa mão faz com ela, é o que veremos a seguir. Dessa forma, Treinar a atenção como — trabalhado aqui a partir de focalização e atenção dirigida — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+dentro da experiência. Atenção é a mão que segura a memória; o que essa mão faz com ela, é o que veremos a seguir. Esse cuidado com Treinar a atenção como recurso permanente sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Treinar a atenção como no contexto de focalização e atenção dirigida, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Treinar a atenção como, no estudo de focalização e atenção dirigida.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Treinar a atenção como recurso permanente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Treinar a atenção como recurso permanente com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Treinar a atenção como, como se faz em focalização e atenção dirigida, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-`TRABALHO COM IMAGENS, SENSAÇÕES E NARRATIVAS
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Treinar a atenção como recurso permanente significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.`,
+  `TRABALHO COM IMAGENS, SENSAÇÕES E NARRATIVAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -100,11 +100,11 @@ Os canais não têm o mesmo acesso. Algumas pessoas se expressam melhor por imag
 
 sensações vêm sem contexto, narrativas vêm incompletas — e essa é a forma natural como memórias sob estresse extremo foram codificadas. Respeitar a fragmentação enquanto se trabalha é técnica: forçar coerência prematura reorganiza a superfície sem tocar a profundidade. O trabalho acontece nos fragmentos como eles chegam. Os três canais são também os três caminhos da nova experiência. Durante o reprocessamento.
 
-imagens de segurança, sensações de calma e narrativas de compaixão são vividas enquanto a memória antiga está acessível — e é essa sobreposição que gera a aprendizagem nova. Os canais da dor se tornam canais da transformação. Dessa forma, Os três canais da — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteudo da aula
+imagens de segurança, sensações de calma e narrativas de compaixão são vividas enquanto a memória antiga está acessível — e é essa sobreposição que gera a aprendizagem nova. Os canais da dor se tornam canais da transformação. Dessa forma, Os três canais da — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteúdo da aula
 
-e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Os três canais da no contexto de trabalho com imagens, sensações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com
+e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Os três canais da memória, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com
 
-Os três canais da, no estudo de trabalho com imagens, sensações, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Os três canais da em trabalho com imagens, sensações faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Esse cuidado com Os três canais da memória sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método de forma consistente. Esse cuidado constante com Os três canais da em trabalho com imagens, sensações faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. IMAGENS: ACESSAR E CONDUZIR
 
@@ -114,11 +114,11 @@ Perguntar o que se vê, onde está, o que acontece ao redor — em doses que a p
 
 de perspectiva, ganhar luz, receber elementos novos — a pessoa adulta que hoje acompanha a criança que foi, por exemplo. Essas transformações de imagem frequentemente acompanham mudanças de significado — e são tanto efeito quanto instrumento do reprocessamento generativo. Quando imagens são muito intensas ou persistentes, técnicas de distanciamento ajudam: observar a imagem como se estivesse em uma tela, mudar o ângulo, ajustar a distância.
 
-O distanciamento não é evitação; é regulação da proximidade. Aprender a regular a distância da própria memória é uma das habilidades mais libertadoras que o trabalho desenvolve. Dessa forma, Imagens: acessar e conduzir — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+O distanciamento não é evitação; é regulação da proximidade. Aprender a regular a distância da própria memória é uma das habilidades mais libertadoras que o trabalho desenvolve. Dessa forma, Imagens: acessar e conduzir — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Imagens: acessar e conduzir no contexto de trabalho com imagens, sensações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Imagens: acessar e conduzir dentro de trabalho com imagens, sensações tambem
+o planejamento e a condução do trabalho profissional. Ao aprofundar Imagens: acessar e conduzir no contexto de trabalho com imagens, sensações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Imagens: acessar e conduzir dentro de trabalho com imagens, sensações também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Imagens: acessar e conduzir, no estudo de trabalho com imagens, sensações, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Imagens: acessar e conduzir, no estudo de trabalho com imagens, sensações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 3. SENSAÇÕES: O CORPO FALA
 
@@ -130,9 +130,9 @@ a respiração que se aprofunda — cada mudança indica processamento acontecen
 
 Sentir um pouco, ancorar, sentir de novo — em ciclos que ampliam a tolerância gradualmente. Esses ciclos são a janela de tolerância em operação prática: expandir pela experiência repetida de atravessar com suporte. O corpo aprende que sensações difíceis passam. Dessa forma, Sensações: o corpo fala — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Sensações: o corpo fala no contexto de trabalho com imagens, sensações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sensações: o corpo fala no contexto de trabalho com imagens, sensações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse
 
-cuidado com Sensações: o corpo fala, no estudo de trabalho com imagens, sensações, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Sensações: o corpo fala em trabalho com imagens, sensações faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+cuidado com Sensações: o corpo fala, no estudo de trabalho com imagens, sensações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Sensações: o corpo fala em trabalho com imagens, sensações faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. NARRATIVAS: PALAVRAS QUE ORGANIZAM
 
@@ -142,11 +142,11 @@ trabalho com imagens e sensações, a pessoa frequentemente conta a mesma histó
 
 não corrigir interpretações durante o trabalho — a integração tem seu tempo. A narrativa que sai da sessão é matéria-prima viva, e tratá-la com respeito preserva a autoria da pessoa sobre a própria história. História que é da pessoa; cuidado que é compartilhado. A narrativa também tem limites úteis. Em alguns momentos, falar demais vira evitação da experiência — intelectualizar em vez de sentir.
 
-O profissional percebe quando a palavra protege do trabalho e convida de volta aos canais sensoriais. O equilíbrio entre narrar e sentir é uma das decisões mais frequentes e mais delicadas da condução. Dessa forma, Narrativas: palavras que organizam — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+O profissional percebe quando a palavra protege do trabalho e convida de volta aos canais sensoriais. O equilíbrio entre narrar e sentir é uma das decisões mais frequentes e mais delicadas da condução. Dessa forma, Narrativas: palavras que organizam — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Narrativas: palavras que organizam no contexto de trabalho com imagens, sensações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Narrativas: palavras que organizam, no estudo de trabalho com imagens.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Narrativas: palavras que organizam no contexto de trabalho com imagens, sensações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Narrativas: palavras que organizam, no estudo de trabalho com imagens.
 
-sensações, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Narrativas: palavras que organizam, como se faz em trabalho com imagens, sensações, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sensações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Narrativas: palavras que organizam, como se faz em trabalho com imagens, sensações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. INTEGRAR OS CANAIS NA SESSÃO
 
@@ -156,11 +156,11 @@ não fabricada. Quando os canais começam a convergir — a imagem amacia, o cor
 
 se sente e se conta; redução da carga emocional; surgimento de perspectiva — "hoje eu vejo diferente". Nomear esses marcadores para a pessoa — "você notou como mudou?" — transforma percepção em aprendizagem consciente. Integração percebida se consolida; integração não percebida se dilui. Quando a integração não acontece em uma sessão, isso é normal — e o trabalho continua no próximo ciclo.
 
-Nem toda sessão produz viradas; algumas produzem aproximações. Respeitar o tempo da integração é o mesmo princípio que governa todo o reprocessamento: segurança, ritmo e paciência técnica sustentam resultados duradouros. Dessa forma, Integrar os canais na — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+Nem toda sessão produz viradas; algumas produzem aproximações. Respeitar o tempo da integração é o mesmo princípio que governa todo o reprocessamento: segurança, ritmo e paciência técnica sustentam resultados duradouros. Dessa forma, Integrar os canais na — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Integrar os canais na no contexto de trabalho com imagens, sensações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Integrar os canais na, como se faz em trabalho com imagens.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Integrar os canais na sessão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Integrar os canais na sessão com método ao longo do tempo.
 
-sensações, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Integrar os canais na dentro de trabalho com imagens, sensações tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+sensações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Integrar os canais na sessão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. CANAIS, COTIDIANO E GENERALIZAÇÃO
 
@@ -170,12 +170,12 @@ Revisitar, sozinha, momentos de segurança vividos na sessão — com imagens, s
 
 a pessoa que conhece os próprios canais intervém cedo: ancora o corpo, desfoca a imagem, revisa a narrativa. Intervenções precoces nos canais previnem reações completas. Autocuidado técnico, em linguagem simples. Esta aula descreveu os conteúdos do trabalho — imagens, sensações, narrativas — e sua integração. A próxima aula entra no coração do método: o reprocessamento generativo propriamente dito, como as
 
-novas experiências são geradas durante a recordação e como a memória se reorganiza. Os instrumentos estão na mão; agora o uso deles, com propósito e método. Dessa forma, Canais, cotidiano e generalização — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+novas experiências são geradas durante a recordação e como a memória se reorganiza. Os instrumentos estão na mão; agora o uso deles, com propósito e método. Dessa forma, Canais, cotidiano e generalização — trabalhado aqui a partir de trabalho com imagens, sensações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Canais, cotidiano e generalização no contexto de trabalho com imagens, sensações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Canais, cotidiano e generalização, no estudo de trabalho com imagens, sensações.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Canais, cotidiano e generalização no contexto de trabalho com imagens, sensações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Canais, cotidiano e generalização, no estudo de trabalho com imagens, sensações.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Canais, cotidiano e generalização, como se faz em trabalho com imagens, sensações, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-`REPROCESSAMENTO GENERATIVO DE MEMÓRIAS
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Canais, cotidiano e generalização, como se faz em trabalho com imagens, sensações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `REPROCESSAMENTO GENERATIVO DE MEMÓRIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -187,11 +187,11 @@ Essa operação se apoia na reconsolidação, vista nos fundamentos: memórias r
 
 Não se trata de inventar experiências falsas — trata-se de acessar experiências reais que a pessoa viveu ou pode viver: momentos de apoio recebido, forças demonstradas, valores praticados. Gerar é resgatar e amplificar o que é real. O momento gerativo é reconhecível. A pessoa sente algo diferente enquanto recorda — o corpo relaxa dentro da cena, uma frase de compaixão surge espontaneamente.
 
-a perspectiva muda. Esses momentos são ouro do processo: o profissional os sustenta, os amplia e os consolida. Reconhecer e valorizar o momento gerativo é a habilidade central do método. Dessa forma, Gerar o novo durante — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteudo da aula e se transforma em criterio
+a perspectiva muda. Esses momentos são ouro do processo: o profissional os sustenta, os amplia e os consolida. Reconhecer e valorizar o momento gerativo é a habilidade central do método. Dessa forma, Gerar o novo durante — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Gerar o novo durante no contexto de reprocessamento generativo de memórias, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Gerar o novo
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Gerar o novo durante o antigo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Gerar o novo
 
-durante, como se faz em reprocessamento generativo de memórias, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Gerar o novo durante em reprocessamento generativo de memórias faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+durante, como se faz em reprocessamento generativo de memórias, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Gerar o novo durante em reprocessamento generativo de memórias faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. A SEQUÊNCIA DE UM CICLO
 
@@ -201,11 +201,11 @@ Alguns ciclos são curtos — minutos; outros, mais longos. A variação não in
 
 Quando nada parece ter mudado, isso também é informação — o ciclo pode ter preparado terreno para o próximo, ou o acesso pode ter ficado muito superficial. Toda informação orienta o próximo passo. A repetição de ciclos aprofunda resultados. O que foi processado em uma camada pode ser retomado em camadas mais profundas — não porque o trabalho falhou, mas porque a memória tem estratos.
 
-A progressão em ciclos é a arquitetura natural do reprocessamento: cada ciclo constrói sobre o anterior, e os resultados se acumulam. Dessa forma, A sequência de um — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+A progressão em ciclos é a arquitetura natural do reprocessamento: cada ciclo constrói sobre o anterior, e os resultados se acumulam. Dessa forma, A sequência de um — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar A sequência de um no contexto de reprocessamento generativo de memórias, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em A sequência de um, como se faz em reprocessamento generativo de memórias.
+a condução do trabalho profissional. Ao aprofundar A sequência de um ciclo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com A sequência de um ciclo sustenta a prática realizada de forma consistente.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em A sequência de um dentro de reprocessamento generativo de memórias tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em A sequência de um ciclo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 3. RECURSOS DURANTE A RECORDAÇÃO
 
@@ -215,11 +215,11 @@ Pessoas diferentes se apoiam em recursos diferentes: uma imagem de proteção, a
 
 deixa a pessoa sem suporte no pico. O timing se lê nos sinais — quando a ativação estabiliza dentro da janela, o recurso entra como complemento, não como fuga. Essa leitura de timing é uma das competências mais refinadas do método. Os recursos também se transformam durante o processo. O que começa como apoio externo — a voz do profissional, uma âncora física —
 
-gradualmente se torna recurso interno: a pessoa descobre que pode gerar em si mesma os estados que recebia. Essa internalização é o sinal de que a mudança está se consolidando de forma autônoma. Dessa forma, Recursos durante a recordação — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+gradualmente se torna recurso interno: a pessoa descobre que pode gerar em si mesma os estados que recebia. Essa internalização é o sinal de que a mudança está se consolidando de forma autônoma. Dessa forma, Recursos durante a recordação — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Recursos durante a recordação no contexto de reprocessamento generativo de memórias, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Recursos durante a recordação dentro de reprocessamento generativo de memórias
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Recursos durante a recordação no contexto de reprocessamento generativo de memórias, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Recursos durante a recordação dentro de reprocessamento generativo de memórias
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Recursos durante a recordação, no estudo de reprocessamento generativo de memórias, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Recursos durante a recordação, no estudo de reprocessamento generativo de memórias, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. SINAIS DE QUE A MEMÓRIA ESTÁ MUDANDO
 
@@ -229,11 +229,11 @@ Algumas mudanças são silenciosas — percebidas apenas dias depois, quando a p
 
 sessões de aproximação, sessões que organizam terreno para viradas posteriores. A paciência com processos lentos é competência técnica — e comunicar essa paciência à pessoa protege a motivação nos trechos sem brilho visível. Quando os sinais de mudança se acumulam — carga menor, gatilhos fracos, narrativa nova, corpo mais calmo —, o profissional propõe consolidação: revisitar o ganho, nomeá-lo, planejar
 
-sua generalização. Mudanças confirmadas e consolidadas se sustentam; mudanças percebidas e ignoradas se diluem. Confirmar é fechar com segurança. Dessa forma, Sinais de que a — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao
+sua generalização. Mudanças confirmadas e consolidadas se sustentam; mudanças percebidas e ignoradas se diluem. Confirmar é fechar com segurança. Dessa forma, Sinais de que a — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução
 
-do trabalho profissional. Ao aprofundar Sinais de que a no contexto de reprocessamento generativo de memórias, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Sinais de que a, como se faz em reprocessamento generativo de memórias, significa construir
+do trabalho profissional. Ao aprofundar Sinais de que a memória está mudando, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Sinais de que a, como se faz em reprocessamento generativo de memórias, significa construir
 
-uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Sinais de que a dentro de reprocessamento generativo de memórias tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Sinais de que a memória está mudando também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 5. QUANDO O REPROCESSAMENTO FLUI E QUANDO NÃO FLUI
 
@@ -243,11 +243,11 @@ A memória escolhida pode não ser a central; a preparação pode ser insuficien
 
 Reconhecer essas situações é responsabilidade, e agir sobre elas é cuidado. Nem todo trabalho de memória prossegue; alguns se suspendem para que a pessoa seja cuidada de outra forma primeiro. A recuperação tem mais de um caminho. E há momentos em que o fluxo excede o planejado — mudanças rápidas, processamento intenso. Mesmo aí, a técnica segura regula: dosar, sustentar, consolidar sem pressa.
 
-Entusiasmo com resultados é humano; excesso de velocidade é risco. O equilíbrio do método — nem forçar nem frear — acompanha todas as fases. Dessa forma, Quando o reprocessamento flui — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Entusiasmo com resultados é humano; excesso de velocidade é risco. O equilíbrio do método — nem forçar nem frear — acompanha todas as fases. Esse cuidado com Quando o reprocessamento flui e quando não flui sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Quando o reprocessamento flui no contexto de reprocessamento generativo de memórias, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Quando o reprocessamento flui, no estudo de reprocessamento generativo de memórias.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Quando o reprocessamento flui e quando não flui, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Investir tempo em Quando o reprocessamento flui e quando não flui de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Quando o reprocessamento flui, como se faz em reprocessamento generativo de memórias, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Quando o reprocessamento flui e quando não flui significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 6. O MÉTODO EM SÍNTESE
 
@@ -257,12 +257,12 @@ Os próximos módulos aprofundam contextos — traumas complexos, desenvolviment
 
 revisitar os fundamentos quando a prática trouxer dúvidas. Método se aprende fazendo com acompanhamento — e o acompanhamento é o que transforma prática em competência. A formação segue para o manejo das oscilações — bloqueios, resistências e momentos difíceis das sessões. Porque conhecer o método inclui conhecer o que interrompe o método — e saber o que fazer quando o fluxo trava.
 
-É o tema da próxima aula. Dessa forma, O método em síntese — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O método em síntese no contexto de reprocessamento generativo de memórias, o aluno
+É o tema da próxima aula. Dessa forma, O método em síntese — trabalhado aqui a partir de reprocessamento generativo de memórias — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O método em síntese no contexto de reprocessamento generativo de memórias, o aluno
 
-amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O método em síntese, no estudo de reprocessamento generativo de memórias, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O método em síntese, no estudo de reprocessamento generativo de memórias, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
 
-tempo em O método em síntese, como se faz em reprocessamento generativo de memórias, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com O método em síntese em reprocessamento generativo de memórias faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`MANEJO DE BLOQUEIOS E OSCILAÇÕES DURANTE AS SESSÕES
+tempo em O método em síntese, como se faz em reprocessamento generativo de memórias, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com O método em síntese em reprocessamento generativo de memórias faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `MANEJO DE BLOQUEIOS E OSCILAÇÕES DURANTE AS SESSÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -274,11 +274,11 @@ Bloqueios — mente em branco, ausência de sensações, impossibilidade de reco
 
 — que evita conteúdo acima da janela; há o bloqueio de resistência — que questiona o próprio trabalho; há o bloqueio fisiológico — cansaço, fome, desconforto corporal. Cada tipo pede resposta própria: regular, conversar ou atender necessidades básicas. Diagnóstico do bloqueio precede a intervenção. Nem todo bloqueio se resolve na sessão. Alguns persistem por ciclos inteiros e são trabalhados como
 
-conteúdo — porque o que bloqueia frequentemente é uma memória ou crença em si mesma. O bloqueio que não cede vira alvo legítimo do reprocessamento. Dessa forma, Bloqueios são comunicação — trabalhado aqui a partir de manejo de bloqueios e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+conteúdo — porque o que bloqueia frequentemente é uma memória ou crença em si mesma. O bloqueio que não cede vira alvo legítimo do reprocessamento. Esse cuidado com Bloqueios são comunicação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Bloqueios são comunicação no contexto de manejo de bloqueios e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Bloqueios são comunicação, como se faz em manejo de bloqueios e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Bloqueios são comunicação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Bloqueios são comunicação com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Bloqueios são comunicação dentro de manejo de bloqueios e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Bloqueios são comunicação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 2. RESISTÊNCIAS E SUAS FUNÇÕES
 
@@ -288,11 +288,11 @@ Resistência é oposição ativa ao trabalho — questionar o método, esquivar-
 
 confiar em ninguém — crenças dessa magnitude sustentam resistências que técnicas superficiais não deslocam. Quando a resistência persiste, o profissional investiga as crenças por trás — e o trabalho de crenças vira parte do reprocessamento. Forçar contra a resistência tem custos conhecidos: ruptura de aliança, desistência, retraumatização. O profissional trabalha com, não contra — oferecendo segurança para que a resistência se flexibilize no seu tempo.
 
-A resistência que se sente respeitada se torna colaboradora; a que se sente atacada se fortalece. Essa é uma das lições mais práticas desta formação. Dessa forma, Resistências e suas funções — trabalhado aqui a partir de manejo de bloqueios e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+A resistência que se sente respeitada se torna colaboradora; a que se sente atacada se fortalece. Essa é uma das lições mais práticas desta formação. Esse cuidado com Resistências e suas funções sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Resistências e suas funções no contexto de manejo de bloqueios e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Resistências e suas funções, como se faz em manejo de bloqueios e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Resistências e suas funções sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Resistências e suas funções com método com critério ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Resistências e suas funções dentro de manejo de bloqueios e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Resistências e suas funções também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 3. OSCILAÇÕES DE ESTADO E DE RITMO
 
@@ -302,11 +302,11 @@ gerenciam com alternância — acessar e regular, sentir e ancorar, ir fundo e v
 
 oscilação como fracasso. Psicoeducar sobre o padrão ondulatório da recuperação — "isso é normal, faz parte, não significa que nada mudou" — é intervenção de alto impacto e baixo custo. A narrativa sobre a oscilação muda a experiência de oscilar. Os ciclos longos também oscilam. Há semanas de processamento intenso e semanas de consolidação silenciosa; há meses de progresso visível e meses de trabalho subterrâneo.
 
-O acompanhamento de longo prazo enxerga essas ondas com serenidade — e sustenta a pessoa em todas as fases, não apenas nas brilhantes. Constância no cuidado ensina constância em si. Dessa forma, Oscilações de estado e — trabalhado aqui a partir de manejo de bloqueios e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para
+O acompanhamento de longo prazo enxerga essas ondas com serenidade — e sustenta a pessoa em todas as fases, não apenas nas brilhantes. Constância no cuidado ensina constância em si. Dessa forma, Oscilações de estado e — trabalhado aqui a partir de manejo de bloqueios e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Oscilações de estado e no contexto de manejo de bloqueios e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Oscilações de estado e, como se faz em manejo de bloqueios e.
+a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Oscilações de estado e de ritmo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Oscilações de estado e de ritmo com método ao longo do tempo.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Oscilações de estado e dentro de manejo de bloqueios e tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Oscilações de estado e de ritmo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 4. MOMENTOS DIFÍCEIS: O QUE FAZER
 
@@ -316,11 +316,11 @@ Para ativação aguda: aterramento sensorial, respiração guiada, redução de 
 
 plano se necessário e combinar o cuidado até o próximo encontro. Momentos difíceis bem conduzidos frequentemente fortalecem a aliança e a confiança — a pessoa viveu algo duro e descobriu que sobreviveu com suporte. Essa descoberta é terapêutica em profundidade. Quando momentos difíceis se repetem com intensidade crescente, o profissional reavalia o plano — ritmo, adequação, necessidade de estabilização adicional ou encaminhamento.
 
-Repetição de crises é sinal técnico, não destino. Agir sobre o sinal é responsabilidade; esperar que passe é omissão. O cuidado responde aos sinais. Dessa forma, Momentos difíceis: o que — trabalhado aqui a partir de manejo de bloqueios e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Momentos difíceis durante o processo pedem leitura técnica, não reação imediata: observar o sinal, nomear o que acontece e decidir o próximo passo com critério protege a pessoa e preserva o trabalho. Crises repetidas indicam que algo no ritmo, no foco ou na condução precisa ser revisto com honestidade e cuidado. Intervir cedo, com plano claro, evita que dificuldades passageiras virem rupturas no percurso terapêutico.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Momentos difíceis: o que no contexto de manejo de bloqueios e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Momentos difíceis: o que, no estudo de manejo de bloqueios e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Momentos difíceis: o que fazer, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Momentos difíceis: o que fazer com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Momentos difíceis: o que, como se faz em manejo de bloqueios e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Momentos difíceis: o que fazer sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. QUANDO PAUSAR O TRABALHO DE MEMÓRIA
 
@@ -330,11 +330,11 @@ que pausar protege o que foi ganho, que a estabilização consolida resultados, 
 
 ritmo reduzido — a pausa do trabalho de memória não é pausa do cuidado. Essa continuidade distingue a pausa técnica do abandono disfarçado — diferença que a pessoa sente com clareza absoluta. Os critérios de retomada se combinam antecipadamente: o que precisa estar estável, quais sinais indicam prontidão, como será a primeira sessão de volta. Pessoas que sabem quando e
 
-como voltar atravessam a pausa com mais segurança. Planejar a retomada durante a pausa é parte do que torna a pausa técnica. Dessa forma, Quando pausar o trabalho — trabalhado aqui a partir de manejo de bloqueios e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento
+Pausar o trabalho de memória é uma decisão técnica que protege o que já foi conquistado e mantém a pessoa dentro de sua janela de tolerância. A pausa planejada, com critérios claros de retomada e acompanhamento contínuo, diferencia cuidado de abandono e preserva a confiança construída ao longo das sessões anteriores. Retomar no momento certo, com ritmo ajustado, devolve segurança e continuidade ao processo terapêutico.
 
-e a conducao do trabalho profissional. Ao aprofundar Quando pausar o trabalho no contexto de manejo de bloqueios e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Quando pausar o trabalho, no estudo de manejo de bloqueios e.
+e a condução do trabalho profissional. Ao aprofundar Quando pausar o trabalho de memória, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Quando pausar o trabalho de memória com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Quando pausar o trabalho, como se faz em manejo de bloqueios e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Quando pausar o trabalho de memória significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. BLOQUEIOS COMO PARTE DO CAMINHO
 
@@ -344,12 +344,12 @@ inimigos do trabalho e passam a ser parte do seu conteúdo. O que trava, protege
 
 e que seus momentos difíceis têm saída restaura dignidade ao processo de recuperação. A pessoa deixa de ser obstáculo de si mesma e passa a ser parceira de um trabalho que respeita sua humanidade inteira. A próxima aula encerra este módulo tratando do encerramento das sessões e da continuidade do cuidado — como fechar cada encontro com segurança, como sustentar os ganhos
 
-entre sessões e como planejar o percurso à frente. O trabalho com memórias se faz de sessões bem conduzidas — e toda sessão bem conduzida termina bem. Dessa forma, Bloqueios como parte do — trabalhado aqui a partir de manejo de bloqueios e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Bloqueios fazem parte de qualquer percurso terapêutico sério e não indicam fracasso, mas pontos em que ritmo, foco ou abordagem precisam de revisão. Nomear o bloqueio com a pessoa, buscar sua função e ajustar a condução transforma obstáculo em material de trabalho e mantém o processo em movimento com segurança. Avançar sem negar o bloqueio costuma produzir mudanças mais estáveis e duradouras para a pessoa.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Bloqueios como parte do no contexto de manejo de bloqueios e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Bloqueios como parte do, no estudo de manejo de bloqueios e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Bloqueios como parte do caminho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Bloqueios como parte do caminho com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Bloqueios como parte do, como se faz em manejo de bloqueios e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-`ENCERRAMENTO DE SESSÕES E CONTINUIDADE DO CUIDADO
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Bloqueios como parte do caminho sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.`,
+  `ENCERRAMENTO DE SESSÕES E CONTINUIDADE DO CUIDADO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -361,11 +361,11 @@ Primeiro, reduzir gradualmente o acesso à memória — sair da cena com calma, 
 
 Quando a pessoa sabe que toda sessão terminará com cuidado, sua confiança durante o trabalho aumenta — e o sistema nervoso aceita ir mais fundo, sabendo que há retorno combinado. Fechamentos mal-feitos deixam marcas: pesadelos na noite seguinte, reativações sem contexto, sensação de abandono. Reconhecer esses sinais em sessões seguintes — "como ficou depois da última vez?" — corrige erros
 
-e ensina o profissional. O acompanhamento do que acontece entre sessões é o termômetro da qualidade dos fechamentos. Dessa forma, Começar bem, terminar melhor — trabalhado aqui a partir de encerramento de sessões e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do
+e ensina o profissional. O acompanhamento do que acontece entre sessões é o termômetro da qualidade dos fechamentos. Dessa forma, Começar bem, terminar melhor — trabalhado aqui a partir de encerramento de sessões e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do
 
-trabalho profissional. Ao aprofundar Começar bem, terminar melhor no contexto de encerramento de sessões e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Começar bem, terminar melhor, no estudo de encerramento de sessões e, sustenta uma pratica mais
+trabalho profissional. Esse cuidado com Começar bem, terminar melhor sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Começar bem, terminar melhor, no estudo de encerramento de sessões e, sustenta uma prática mais
 
-consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Começar bem, terminar melhor, como se faz em encerramento de sessões e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Começar bem, terminar melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 2. ANCORAGEM E RETORNO AO PRESENTE
 
@@ -375,11 +375,11 @@ Sentir os pés no chão, as mãos, a cadeira; perceber a respiração; nomear o 
 
 o movimento leve e alguns minutos de silêncio complementam a ancoragem fisiológica. São detalhes práticos com efeito real: o corpo que bebe água, se move e respira sai do estado de trabalho interno e reencontra o estado cotidiano. Pequenos gestos, grande função — a recuperação fisiológica do trabalho emocional. O profissional verifica a ancoragem antes de encerrar: a pessoa está presente? Orientada? Regulada o suficiente?
 
-Essa verificação final é o critério de qualidade do fechamento — e sua ausência é a origem mais comum de sofrimento pós-sessão. Verificar leva segundos; não verificar custa dias. Dessa forma, Ancoragem e retorno ao — trabalhado aqui a partir de encerramento de sessões e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Essa verificação final é o critério de qualidade do fechamento — e sua ausência é a origem mais comum de sofrimento pós-sessão. Verificar leva segundos; não verificar custa dias. Dessa forma, Ancoragem e retorno ao presente deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Ancoragem e retorno ao no contexto de encerramento de sessões e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Ancoragem e retorno ao, no estudo de encerramento de sessões e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Ancoragem e retorno ao presente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Ancoragem e retorno ao presente com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Ancoragem e retorno ao, como se faz em encerramento de sessões e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Ancoragem e retorno ao presente sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. O INTERVALO ENTRE SESSÕES
 
@@ -389,11 +389,11 @@ pequenos experimentos — e cuidados básicos — sono, alimentação, contato s
 
 que pede contato — desregulação persistente, ideação de dano, impossibilidade de funcionar. Pessoas que sabem distinguir o normal do alerta cuidam de si com mais precisão e pedem ajuda no momento certo. Informação é autonomia. A comunicação no intervalo tem regras combinadas — o que pode ser transmitido, por quais canais, em que situações. Limites claros de contato preservam o enquadre
 
-e a disponibilidade do profissional, e dão à pessoa segurança sobre quando e como buscar apoio. Combinar antes de precisar evita improvisações nos momentos mais difíceis. Dessa forma, O intervalo entre sessões — trabalhado aqui a partir de encerramento de sessões e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+e a disponibilidade do profissional, e dão à pessoa segurança sobre quando e como buscar apoio. Combinar antes de precisar evita improvisações nos momentos mais difíceis. Esse cuidado com O intervalo entre sessões sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar O intervalo entre sessões no contexto de encerramento de sessões e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com O intervalo entre sessões, no estudo de encerramento de sessões e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com O intervalo entre sessões sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com O intervalo entre sessões sustenta a prática realizada de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O intervalo entre sessões, como se faz em encerramento de sessões e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O intervalo entre sessões significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 4. SUSTENTAR OS GANHOS ENTRE SESSÕES
 
@@ -403,11 +403,11 @@ praticar nova resposta, usar recurso em momento real — testam e ampliam os gan
 
 mostra onde os recursos precisam crescer. Esse reenquadre — "não falhaste, estás aprendendo onde aplicar" — mantém a motivação e transforma contratempos em material útil. A linguagem sobre o processo faz parte do processo. O registro breve do intervalo — o que mudou, o que foi difícil, o que funcionou — traz material rico para as sessões e documenta a evolução real.
 
-Pessoas que registram percebem melhor o próprio progresso — e a percepção de progresso é um dos combustíveis mais eficazes da recuperação. Registrar é ver se mover. Dessa forma, Sustentar os ganhos entre — trabalhado aqui a partir de encerramento de sessões e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Pessoas que registram percebem melhor o próprio progresso — e a percepção de progresso é um dos combustíveis mais eficazes da recuperação. Registrar é ver se mover. Dessa forma, Sustentar os ganhos entre sessões deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Sustentar os ganhos entre no contexto de encerramento de sessões e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Sustentar os ganhos entre, no estudo de encerramento de sessões e.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Sustentar os ganhos entre sessões, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Sustentar os ganhos entre sessões com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sustentar os ganhos entre, como se faz em encerramento de sessões e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Sustentar os ganhos entre sessões sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. PLANEJAR O PERCURSO À FRENTE
 
@@ -417,11 +417,11 @@ Os marcos de percurso são negociados e revistos. Marcos como "dormir sem medo",
 
 acontece em intervalos regulares e sempre que necessário. O que está funcionando, o que ajustar, quando encerrar: decisões tomadas em conjunto, com dados e sensibilidade. Planejamento vivo acompanha pessoas vivas — e o plano que não se revisa vira roteiro que não serve. A antecipação dos desafios futuros — datas difíceis, situações temidas, mudanças de vida — prepara a pessoa com recursos e expectativas realistas.
 
-Antecipar não é ansiedade; é preparação. Pessoas preparadas para desafios atravessam-nos com mais suporte e menos recaídas. O futuro previsto é melhor enfrentado. Dessa forma, Planejar o percurso à — trabalhado aqui a partir de encerramento de sessões e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o
+Antecipar não é ansiedade; é preparação. Pessoas preparadas para desafios atravessam-nos com mais suporte e menos recaídas. O futuro previsto é melhor enfrentado. Dessa forma, Planejar o percurso à — trabalhado aqui a partir de encerramento de sessões e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-planejamento e a conducao do trabalho profissional. Ao aprofundar Planejar o percurso à no contexto de encerramento de sessões e, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Planejar o percurso à, no estudo de encerramento de sessões e.
+planejamento e a condução do trabalho profissional. Ao aprofundar Planejar o percurso à frente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Planejar o percurso à frente com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Planejar o percurso à, como se faz em encerramento de sessões e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Planejar o percurso à frente sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. CONTINUIDADE COMO COMPROMISSO
 
@@ -431,9 +431,9 @@ trabalho com os canais da memória, o método generativo, o manejo de bloqueios 
 
 sustentar cada ganho com prática e planejar cada percurso com responsabilidade. São compromissos simples de enunciar e profundos de cumprir — e é cumprindo-os que a formação se realiza. A formação segue para o módulo sobre traumas complexos e desenvolvimento — onde as técnicas encontram as histórias mais longas, mais antigas e mais enraizadas. Com os fundamentos e as técnicas na mão, o trabalho se
 
-prepara para ir mais fundo. É para lá que vamos. Dessa forma, Continuidade como compromisso — trabalhado aqui a partir de encerramento de sessões e — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Continuidade como compromisso no contexto de encerramento de sessões e.
+prepara para ir mais fundo. É para lá que vamos. Dessa forma, Continuidade como compromisso deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Continuidade como compromisso com método ao longo do tempo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Continuidade como compromisso, no estudo de encerramento de sessões e, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Dessa forma, Continuidade como compromisso deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
-Investir tempo em Continuidade como compromisso, como se faz em encerramento de sessões e, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Continuidade como compromisso em encerramento de sessões e faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
+Investir tempo em Continuidade como compromisso significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse cuidado constante com Continuidade como compromisso em encerramento de sessões e faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`
 ];

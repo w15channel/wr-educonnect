@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ORIENTAÇÃO DE PAIS E CUIDADORES
+  `ORIENTAÇÃO DE PAIS E CUIDADORES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ENSINAR PROCEDIMENTOS PARA A ROTINA FAMILIAR
 
-Orientar pais e cuidadores é ensinar procedimentos para a rotina familiar — reforçamento, rotinas, limites consistentes. A aula apresenta formatos de orientação parental, treino prático e acompanhamento de resultados. Famílias treinadas cuidam melhor — e cuidado familiar é o contexto mais poderoso de mudança. Orientar pais e cuidadores é ensinar procedimentos para a rotina familiar — reforçamento, rotinas, limites consistentes.
+Orientar pais e cuidadores é ensinar procedimentos para a rotina familiar — reforçamento, rotinas, limites consistentes. A aula apresenta formatos de orientação parental, treino prático e acompanhamento de resultados. Famílias treinadas cuidam melhor — e cuidado familiar é o contexto mais poderoso de mudança. Experiência acompanhada de supervisão tende a produzir profissionais mais seguros, precisos e conscientes dos próprios limites.
 
 O reforçamento é o primeiro procedimento ensinado: a família aprende a reforçar os comportamentos desenhados — o elogio contingente, a atenção ao comportamento aprovado — a contingência doméstica reposicionada deliberadamente. As rotinas são o segundo procedimento: os horários e os cenários da casa organizados — os antecedentes previsíveis que selecionam o repertório desejado. E os limites consistentes são o terceiro procedimento: as
 
@@ -16,7 +16,7 @@ regras nomeadas com as consequências proporcionais aplicadas com regularidade �
 
 Para o aluno, a pergunta inaugural diante da família é a da tríade: o reforçamento, as rotinas e os limites estão ensinados — com os procedimentos correspondentes instalados na casa? Por fim, a orientação ensina que cuidar em casa é aplicar o método: reforçar, rotinar e limitar — a família treinada é a extensão do plano no território mais poderoso.
 
-Dessa forma, Ensinar procedimentos para a — trabalhado aqui a partir de orientação de pais e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ensinar procedimentos para a no contexto de orientação de pais e, o aluno amplia
+Investir tempo em Ensinar procedimentos para a rotina familiar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Ensinar procedimentos para a no contexto de orientação de pais e, o aluno amplia
 
 seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. É esse conjunto de atenção a Ensinar procedimentos para a em orientação de pais e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
@@ -28,11 +28,11 @@ mútuo —; e a orientação no domicílio — o profissional no cenário real, 
 
 a família isolada pede o grupo; a família onde o procedimento não instala pede a visita. O formato certo é o da ecologia da família — exatamente a adaptação de procedimentos que a aula de cultura desenhará. Para o aluno, o desenho declara o formato do caso: o tipo nomeado, a justificativa pela ecologia e o plano de encontros correspondente.
 
-Por fim, os formatos ensinam que orientar se desenha por formato: individual, grupo e domicílio — a escolha segue a ecologia da família atendida. Dessa forma, Formatos de orientação parental — trabalhado aqui a partir de orientação de pais e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os formatos ensinam que orientar se desenha por formato: individual, grupo e domicílio — a escolha segue a ecologia da família atendida. Esse cuidado com Formatos de orientação parental sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Formatos de orientação parental no contexto de orientação de pais e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Formatos de orientação parental, como se faz em orientação de pais e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Formatos de orientação parental sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Formatos de orientação parental com método com critério ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formatos de orientação parental dentro de orientação de pais e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Formatos de orientação parental também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 3. TREINO PRÁTICO COM AS FAMÍLIAS
 
@@ -44,9 +44,9 @@ a rotinar rotinando — a pedagogia do complexo com os adultos como aprendizes. 
 
 que ensinar cuidadores é treinar executando: instruir, guiar e revisar — a família aprende o procedimento no gesto que o executa. Dessa forma, Treino prático com as — trabalhado aqui a partir de orientação de pais e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a condução do trabalho profissional. Ao aprofundar Treino prático com as no contexto de orientação de pais e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Treino prático com as, no estudo de orientação de pais e, sustenta uma
+a condução do trabalho profissional. Ao aprofundar Treino prático com as famílias, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Treino prático com as, no estudo de orientação de pais e, sustenta uma
 
-prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Treino prático com as, como se faz em orientação de pais e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Treino prático com as famílias sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. ACOMPANHAMENTO DE RESULTADOS
 
@@ -56,25 +56,25 @@ e a transferência conferida — os procedimentos funcionando sem a presença do
 
 O plano familiar é governado pelos mesmos dados que governam o plano clínico. Para o aluno, o desenho declara o acompanhamento do caso: os registros instalados, a leitura agendada e os ajustes previstos com os critérios correspondentes. Por fim, o acompanhamento ensina que orientar é verificar: registrar, ler e ajustar — a casa treinada produz os dados que sustentam o plano. Dessa forma.
 
-Acompanhamento de resultados — trabalhado aqui a partir de orientação de pais e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Acompanhamento de resultados no contexto de orientação de pais e, o aluno amplia seu repertório de leitura da realidade clínica e
+Investir tempo em Acompanhamento de resultados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Acompanhamento de resultados no contexto de orientação de pais e, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Acompanhamento de resultados, no estudo de orientação de pais e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Acompanhamento de resultados, como se faz em orientação
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Dessa forma, Acompanhamento de resultados deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente. Investir tempo em Acompanhamento de resultados, como se faz em orientação
 
-de pais e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Acompanhamento de resultados dentro de orientação de pais e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+de pais e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Acompanhamento de resultados também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
 5. O CONTEXTO MAIS PODEROSO DE MUDANÇA
 
-Famílias treinadas cuidam melhor — e cuidado familiar é o contexto mais poderoso de mudança. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o poder do contexto familiar é a razão da orientação. O poder se verifica nos sinais: as contingências da casa selecionando o repertório desenhado em todas as
+Prática reflexiva melhora resultados ao longo do tempo de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o poder do contexto familiar é a razão da orientação. O poder se verifica nos sinais: as contingências da casa selecionando o repertório desenhado em todas as
 
 horas —; os procedimentos instalados nos cenários onde a vida acontece —; e a manutenção sustentada pelos reforçadores naturais da família. Cada sinal corresponde a um procedimento ensinado funcionando: o reforço, a rotina, o limite consistente. Note que a tese fecha o arco com a definição: a família que aprende a aplicar o método multiplica o plano por todas as
 
 horas do dia — o profissional desenha uma vez, a casa executa sempre. A aula seguinte desenha o repertório que a família treinada sustenta nos contextos reais: as habilidades sociais. Para o aluno, a verificação final é a do poder: a família deste caso está treinada para executar o plano — com os procedimentos instalados e os resultados acompanhados? Por fim.
 
-a família treinada fecha a aula ligando ensino a contexto: cuidar melhor é o poder da casa — o contexto familiar é onde a mudança mora. Dessa forma, O contexto mais poderoso — trabalhado aqui a partir de orientação de pais e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a família treinada fecha a aula ligando ensino a contexto: cuidar melhor é o poder da casa — o contexto familiar é onde a mudança mora. Esse cuidado com O contexto mais poderoso de mudança sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O contexto mais poderoso no contexto de orientação de pais e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O contexto mais poderoso dentro de orientação de pais e também
+o planejamento e a condução do trabalho profissional. Ao aprofundar O contexto mais poderoso de mudança, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em O contexto mais poderoso dentro de orientação de pais e também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O contexto mais poderoso, no estudo de orientação de pais e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Investir tempo em O contexto mais poderoso de mudança significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,20 +82,20 @@ Construa o plano de orientação completo de uma família fictícia nos três pr
 
 deve demonstrar a família aprendendo no gesto. Em seguida, tome os registros fictícios de uma família ao longo de quatro semanas e produza seu acompanhamento completo: a leitura das trajetórias e os ajustes decididos declarados. O acompanhamento deve terminar como decisão de plano registrada. Por último, redija um parágrafo sobre a família treinada como contexto mais poderoso, declarando o formato
 
-que você instalará primeiro. O parágrafo deve concluir com a pergunta de tríade aplicada à sua próxima família orientada. Dessa forma, Atividade e leitura — trabalhado aqui a partir de orientação de pais e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+que você instalará primeiro. O parágrafo deve concluir com a pergunta de tríade aplicada à sua próxima família orientada. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de orientação de pais e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de orientação de pais e, sustenta uma prática mais consistente, porque organiza a observação.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo com critério. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas.
 
-orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em orientação de pais e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de orientação de
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de orientação de
 
 pais e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em orientação de pais e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`TREINO DE HABILIDADES SOCIAIS
+  `TREINO DE HABILIDADES SOCIAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. HABILIDADES SOCIAIS SE TREINAM
 
-Habilidades sociais — conversar, pedir, recusar, colaborar — se treinam com análise, modelagem e prática. A aula apresenta programas de treino de habilidades sociais, avaliação de repertórios e generalização para contextos reais. Habilidades sociais abrem portas — e portas abertas mudam vidas. Habilidades sociais — conversar, pedir, recusar, colaborar — se treinam com análise, modelagem e prática. Essa é a
+Habilidades sociais — conversar, pedir, recusar, colaborar — se treinam com análise, modelagem e prática. A aula apresenta programas de treino de habilidades sociais, avaliação de repertórios e generalização para contextos reais. Habilidades sociais abrem portas — e portas abertas mudam vidas. Limites claros preservam a relação de trabalho e a autonomia com método de forma consistente. Essa é a
 
 definição inaugural do texto-base, e a sua enumeração de comportamentos — conversar, pedir, recusar, colaborar — forma o inventário do treino. O conversar é o primeiro comportamento: iniciar, manter e encerrar a interação — os passos da conversa encadeados e modelados até a fluência. O pedir é o segundo comportamento: formular o pedido com a clareza e o tom adequados
 
@@ -151,7 +151,7 @@ cuidado com Generalização para contextos reais, no estudo de treino de habilid
 
 5. PORTAS ABERTAS MUDAM VIDAS
 
-Habilidades sociais abrem portas — e portas abertas mudam vidas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a abertura é o produto do repertório treinado. A abertura se verifica nos sinais: a interação iniciada com a fluência treinada —; o pedido formulado com a clareza aprendida obtendo o resultado desenhado —.
+Critério claro orienta intervenções seguras com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a abertura é o produto do repertório treinado. A abertura se verifica nos sinais: a interação iniciada com a fluência treinada —; o pedido formulado com a clareza aprendida obtendo o resultado desenhado —.
 
 e a participação social ampliada nos contextos reais pela soma das habilidades. Cada sinal corresponde a um comportamento do inventário funcionando: conversar, pedir, recusar, colaborar. Note que a tese fecha o arco com a definição: o que se treina com análise, modelagem e prática é exatamente o repertório que abre as portas — a convivência como o território onde o treino se prova.
 
@@ -176,13 +176,13 @@ Atividade e leitura no contexto de treino de habilidades sociais, o aluno amplia
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de treino de habilidades sociais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de treino de habilidades sociais.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em treino de habilidades sociais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`INTERVENÇÕES BASEADAS EM EVIDÊNCIAS
+  `INTERVENÇÕES BASEADAS EM EVIDÊNCIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PRATICAR COM O QUE A PESQUISA SUSTENTA
 
-Intervenções com evidências — treino de habilidades, análise funcional, manejo de contingências — orientam a prática com famílias e comunidades. A aula apresenta o que a pesquisa sustenta, como escolher procedimentos e comunicar evidências. Praticar com evidências é praticar com responsabilidade. Intervenções com evidências — treino de habilidades, análise funcional, manejo de contingências — orientam a prática com famílias e comunidades.
+Intervenções com evidências — treino de habilidades, análise funcional, manejo de contingências — orientam a prática com famílias e comunidades. A aula apresenta o que a pesquisa sustenta, como escolher procedimentos e comunicar evidências. Praticar com evidências é praticar com responsabilidade. A observação sistemática dos efeitos do trabalho orienta ajustes finos que melhoram resultados ao longo do tempo de forma consistente.
 
 Essa é a enumeração inaugural do texto-base, e os seus três procedimentos exemplares formam o núcleo da prática baseada em evidências. O treino de habilidades é o primeiro exemplar: o repertório construído pelos procedimentos de ensino medidos nos desfechos — a evidência do ensino aplicado. A análise funcional é o segundo exemplar: a hipótese sobre a função testada com o desenho —
 
@@ -190,9 +190,9 @@ a evidência do diagnóstico experimental. E o manejo de contingências é o ter
 
 desdobrados — a aula inteira é a cultura evidencial do profissional. Para o aluno, a pergunta inaugural diante do procedimento é a da evidência: o que a pesquisa sustenta sobre ele — com o tamanho e os limites declarados? Por fim, as evidências ensinam que praticar é sustentar-se: treinar, analisar e manejar com a base declarada — a prática responsável é a prática evidenciada.
 
-Dessa forma, Praticar com o que — trabalhado aqui a partir de intervenções baseadas em evidências — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Praticar com o que no contexto de intervenções baseadas em evidências, o aluno amplia seu
+Dessa forma, Praticar com o que a pesquisa sustenta deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Praticar com o que no contexto de intervenções baseadas em evidências, o aluno amplia seu
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Praticar com o que, no estudo de intervenções baseadas em evidências, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Praticar com o que a pesquisa sustenta sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. O QUE A PESQUISA SUSTENTA
 
@@ -202,9 +202,9 @@ e os estudos de mecanismo — as investigações sobre como os procedimentos fun
 
 o tamanho conhecido pelo ensaio, o mecanismo compreendido para o transporte honesto ao caso novo. A evidência completa é a leitura proporcional dos três. Para o aluno, o desenho declara a sustentação por procedimento: os territórios invocados, os tamanhos nomeados e os limites declarados correspondentes. Por fim, a sustentação ensina que evidência tem três territórios: tamanho, confiança e mecanismo — o profissional
 
-lê os três antes de adotar. Dessa forma, O que a pesquisa — trabalhado aqui a partir de intervenções baseadas em evidências — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O que a pesquisa no contexto de intervenções baseadas em evidências, o aluno
+lê os três antes de adotar. Dessa forma, O que a pesquisa sustenta deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O que a pesquisa no contexto de intervenções baseadas em evidências, o aluno
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O que a pesquisa, como se faz em intervenções baseadas em evidências, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O que a pesquisa sustenta sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Esse
 
 aprofundamento em O que a pesquisa dentro de intervenções baseadas em evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com O que a pesquisa em intervenções baseadas em evidências faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -238,17 +238,17 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. RESPONSABILIDADE DE PRATICAR COM EVIDÊNCIAS
 
-Praticar com evidências é praticar com responsabilidade. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a responsabilidade é o nome ético da prática evidenciada. A responsabilidade se verifica nos sinais: o procedimento escolhido pelos filtros completos —; a evidência comunicada com os tamanhos honestos —; e o efeito do procedimento medido no caso.
+Escuta atenta evita conclusões apressadas e injustas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a responsabilidade é o nome ético da prática evidenciada. A responsabilidade se verifica nos sinais: o procedimento escolhido pelos filtros completos —; a evidência comunicada com os tamanhos honestos —; e o efeito do procedimento medido no caso.
 
 com o ajuste decidido pelos dados. Cada sinal corresponde a um gesto da aula funcionando: sustentar, escolher, comunicar. Note que a tese fecha o arco com a enumeração inaugural: o treino, a análise e o manejo orientam a prática com famílias e comunidades exatamente porque a evidência os sustenta — a responsabilidade é a cultura evidencial tornada dever. Para o aluno.
 
 a verificação final é a da responsabilidade: as práticas deste caso nasceram da evidência ponderada — com a escolha e a comunicação declaradas? Por fim, a responsabilidade fecha a aula ligando evidência a dever: praticar com evidências é o dever do profissional — a sustentação é a forma da responsabilidade. Dessa forma, Responsabilidade de praticar com — trabalhado aqui a partir de
 
-intervenções baseadas em evidências — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Responsabilidade de praticar com no contexto de intervenções baseadas em evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
+intervenções baseadas em evidências — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Responsabilidade de praticar com evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método ao longo do tempo.
 
-riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Responsabilidade de praticar com dentro de intervenções baseadas em evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Responsabilidade de praticar com, no estudo de intervenções baseadas em evidências.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Responsabilidade de praticar com evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente. Investir tempo em Responsabilidade de praticar com evidências com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Responsabilidade de praticar com, como se faz em intervenções baseadas em evidências, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Responsabilidade de praticar com evidências sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ Ao aprofundar Atividade e leitura no contexto de intervenções baseadas em evid
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em intervenções baseadas em evidências, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de intervenções baseadas
 
 em evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em intervenções baseadas em evidências que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`TRABALHO EM REDE
+  `TRABALHO EM REDE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CUIDADOS COORDENADOS, EFEITOS MULTIPLICADOS
 
-Famílias, escolas, serviços, comunidades — trabalhar em rede coordena cuidados e multiplica efeitos. A aula apresenta formas de articulação intersetorial, comunicação entre profissionais e acompanhamento compartilhado. Redes bem articuladas protegem pessoas em todos os pontos do caminho. Coordenação entre serviços evita lacunas de cuidado. Famílias, escolas, serviços, comunidades — trabalhar em rede coordena cuidados e multiplica efeitos. Essa é a enumeração inaugural do texto-base, e
+Famílias, escolas, serviços, comunidades — trabalhar em rede coordena cuidados e multiplica efeitos. A aula apresenta formas de articulação intersetorial, comunicação entre profissionais e acompanhamento compartilhado. Redes bem articuladas protegem pessoas em todos os pontos do caminho. Coordenação entre serviços evita lacunas de cuidado. Observar com método amplia a precisão de forma consistente ao longo do tempo. Essa é a enumeração inaugural do texto-base, e
 
 os seus quatro territórios — a família, a escola, o serviço, a comunidade — formam o inventário da rede. A família é o primeiro território: o cenário onde a vida acontece na maior parte das horas — os procedimentos instalados na rotina doméstica com o treino dos cuidadores. A escola é o segundo território: o cenário de aprendizagem e de convivência — os repertórios treinados
 
@@ -325,17 +325,17 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. PROTEÇÃO EM TODOS OS PONTOS DO CAMINHO
 
-Redes bem articuladas protegem pessoas em todos os pontos do caminho. Coordenação entre serviços evita lacunas de cuidado. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o produto da articulação. A proteção se verifica nos sinais: a família treinada executando o plano em casa —; a escola
+Decisões fundamentadas protegem a pessoa atendida e o profissional com método. Cuidado ético sustenta a confiança profissional construída. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o produto da articulação. A proteção se verifica nos sinais: a família treinada executando o plano em casa —; a escola
 
 alinhada nos mesmos alvos e marcos —; o serviço monitorando com os dados dos quatro territórios —; e a comunidade sustentando os comportamentos generalizados. Cada sinal corresponde a um território protegido pelo gesto correspondente: a articulação, a comunicação, o acompanhamento. Note que a tese fecha o arco com a enumeração inaugural: os cuidados coordenados multiplicam os efeitos exatamente porque nenhuma
 
 passagem fica sem dono — a rede é o plano que não se perde entre os setores. A aula final do módulo desenha a adaptação que a rede exige em cada território: a cultura. Para o aluno, a verificação final é a da proteção: este caso está protegido em todos os pontos do caminho — com os quatro territórios articulados e acompanhados?
 
-Por fim, a rede articulada fecha a aula ligando coordenação a proteção: a rede protege nos pontos de passagem — a articulação é a forma coletiva do cuidado. Dessa forma, Proteção em todos os — trabalhado aqui a partir de trabalho em rede — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a rede articulada fecha a aula ligando coordenação a proteção: a rede protege nos pontos de passagem — a articulação é a forma coletiva do cuidado. Esse cuidado com Proteção em todos os pontos do caminho sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Proteção em todos os no contexto de trabalho em rede, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Proteção em todos os dentro de trabalho em rede também protege
+o planejamento e a condução do trabalho profissional. Ao aprofundar Proteção em todos os pontos do caminho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse aprofundamento em Proteção em todos os dentro de trabalho em rede também protege
 
-o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Proteção em todos os, no estudo de trabalho em rede, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Proteção em todos os pontos do caminho sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ e leitura no contexto de trabalho em rede, o aluno amplia seu repertório de lei
 favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em trabalho em rede, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de trabalho em rede
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em trabalho em rede que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`CULTURA E ADAPTAÇÃO DE PROCEDIMENTOS
+  `CULTURA E ADAPTAÇÃO DE PROCEDIMENTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PROCEDIMENTOS EM CONTEXTOS CULTURAIS
 
-Procedimentos se adaptam a contextos culturais — valores, linguagens, práticas familiares diversas. A aula apresenta princípios de adaptação cultural, validação de práticas locais e cuidados com imposições. Adaptar culturalmente é praticar justiça — e prática justa atinge mais gente. Procedimentos adaptados funcionam melhor em cada contexto cultural. Procedimentos se adaptam a contextos culturais — valores, linguagens, práticas familiares diversas. Os
+Procedimentos se adaptam a contextos culturais — valores, linguagens, práticas familiares diversas. A aula apresenta princípios de adaptação cultural, validação de práticas locais e cuidados com imposições. Adaptar culturalmente é praticar justiça — e prática justa atinge mais gente. Procedimentos adaptados funcionam melhor em cada contexto cultural. Teoria orienta a prática cotidiana realizada com método ao longo do tempo. Os
 
 valores são o primeiro elemento: o que a cultura da família e da comunidade considera importante, respeitável e desejável — as direções que os objetivos do plano devem respeitar. As linguagens são o segundo elemento: as palavras, as metáforas e os modos de dizer de cada contexto — a comunicação dos procedimentos na língua viva das pessoas. E as práticas familiares
 
@@ -402,7 +402,7 @@ Cuidados com imposições completam a apresentação do texto-base, e este tópi
 
 de desenhar —; e o limite da adaptação — o que não se adapta porque fere direitos: a dignidade da pessoa nunca é a moeda da adaptação. Cada cuidado protege um destinatário: o primeiro protege a família do desprezo; o segundo protege o plano do viés; o terceiro protege a pessoa do dano. Note que os cuidados formam a cláusula
 
-ética da adaptação: adaptar é praticar justiça, como o fecho formula — e a justiça tem o seu limite exatamente na dignidade. O procedimento adaptado que fere não é adaptação: é imposição com verniz. Para o aluno, o desenho declara os cuidados do caso: a superioridade recusada, o viés examinado e o limite da dignidade nomeado por procedimento. Por fim.
+ética da adaptação: adaptar é praticar justiça, como o fecho formula — e a justiça tem o seu limite exatamente na dignidade. O procedimento adaptado que fere não é adaptação: é imposição com verniz. Para o aluno, o desenho declara os cuidados do caso: a superioridade recusada, o viés examinado e o limite da dignidade nomeado por procedimento. Método sustenta boas práticas.
 
 os cuidados ensinam que adaptar tem fronteira: recusar o desprezo, vigiar o viés — a adaptação para na dignidade, e a imposição começa onde a escuta acabou. Dessa forma, Cuidados com imposições — trabalhado aqui a partir de cultura e adaptação de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
@@ -412,17 +412,17 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. PRÁTICA JUSTA ATINGE MAIS GENTE
 
-Adaptar culturalmente é praticar justiça — e prática justa atinge mais gente. Procedimentos adaptados funcionam melhor em cada contexto cultural. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de famílias e redes inteiro. A justiça se verifica nos sinais: os procedimentos morando nos contextos sem violência —; as práticas
+Registro cuidadoso sustenta decisões clínicas de forma consistente ao longo do tempo. Estudo contínuo qualifica a escuta profissional com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de famílias e redes inteiro. A justiça se verifica nos sinais: os procedimentos morando nos contextos sem violência —; as práticas
 
 locais validadas sustentando a manutenção —; e o alcance ampliado às populações que o método rígido não atingia. E a eficácia se verifica no produto: o procedimento adaptado funcionando melhor em cada contexto — a forma respeitosa produzindo a função intacta. Note que a tese fecha o arco com a definição inaugural: valores, linguagens e práticas diversas são o território onde o método prova
 
 a sua universalidade pela adaptação — o princípio é o mesmo em toda parte; a forma é de cada lugar. O módulo seguinte desenha a identidade que sustenta tudo isso: a ciência do comportamento. Para o aluno, a verificação final é a da justiça: os procedimentos deste caso foram adaptados com os princípios e os cuidados declarados — atingindo mais gente com a função intacta?
 
-Por fim, a prática justa fecha a aula ligando adaptação a alcance: adaptar é praticar justiça — o procedimento adaptado funciona melhor porque respeita mais. Dessa forma, Prática justa atinge mais — trabalhado aqui a partir de cultura e adaptação de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a prática justa fecha a aula ligando adaptação a alcance: adaptar é praticar justiça — o procedimento adaptado funciona melhor porque respeita mais. Dessa forma, Prática justa atinge mais gente deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Prática justa atinge mais no contexto de cultura e adaptação de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Prática justa atinge mais, como se faz em cultura e adaptação de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Prática justa atinge mais gente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Prática justa atinge mais gente sustenta a prática realizada de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Prática justa atinge mais dentro de cultura e adaptação de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Prática justa atinge mais gente também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de cultura e adaptação de, o alu
 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em cultura e adaptação de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de cultura e
 
-adaptação de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em cultura e adaptação de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+adaptação de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em cultura e adaptação de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

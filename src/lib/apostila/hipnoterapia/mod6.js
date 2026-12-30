@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`CONSENTIMENTO INFORMADO E AUTONOMIA
+  `CONSENTIMENTO INFORMADO E AUTONOMIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,7 +18,7 @@ Note que a base vale para a clínica e para o palco: o voluntário do show e o p
 
 o que acontecerá, e que pode interromper — com as próprias palavras, e não apenas por assentimento? Por fim, o consentimento informado ensina que a autonomia é a fundação da influência legítima: sem ela, toda técnica é usurpação com boas maneiras. Dessa forma, A base ética da — trabalhado aqui a partir de consentimento informado e autonomia — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A base ética da no contexto de consentimento informado e autonomia, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A base ética da prática, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. EXPLICAR O QUE É A HIPNOSE
 
@@ -30,9 +30,9 @@ mito é trabalhado na explicação, e não contornado por ela. Note que a explic
 
 a pessoa consegue dizer, com suas palavras, o que é a hipnose e o que acontecerá — e o que ela está autorizando? Por fim, explicar o fenômeno ensina que o consentimento começa pela linguagem comum: a pessoa decide sobre o método na medida em que o compreende — e compreendê-lo é trabalho do operador, não dom do paciente. Dessa forma.
 
-Explicar o que é — trabalhado aqui a partir de consentimento informado e autonomia — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Explicar o que é no contexto de consentimento informado e autonomia, o aluno amplia seu repertorio
+Esse cuidado com Explicar o que é a hipnose sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Explicar o que é no contexto de consentimento informado e autonomia, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Explicar o que é, no estudo de consentimento informado e autonomia, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Explicar o que é a hipnose significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 3. RISCOS, BENEFÍCIOS E DIREITO DE INTERROMPER
 
@@ -42,11 +42,11 @@ os reais: o desconforto emocional quando material emerge; a sonolência ou estra
 
 a qualquer momento, sem custo, sem justificativa, sem persuasão contrária do operador. Note que declarar riscos com precisão é também um gesto de construção de expectativa realista: a pessoa informada dos limites confia mais no que lhe é proposto dentro deles — o paradoxo ético da comunicação honesta, já estabelecido no módulo de expectativa. Para o aluno, a declaração tripla precede cada processo: benefícios proporcionais.
 
-riscos reais, interrupção livre — formulados, conversados e verificados pela restituição. Por fim, riscos, benefícios e interrupção ensinam que o consentimento é um contrato de verdade: a pessoa adere ao que foi declarado — e o operador responde exatamente por isso. Dessa forma, Riscos, benefícios e direito — trabalhado aqui a partir de consentimento informado e autonomia — deixa de ser apenas um conteudo
+riscos reais, interrupção livre — formulados, conversados e verificados pela restituição. Por fim, riscos, benefícios e interrupção ensinam que o consentimento é um contrato de verdade: a pessoa adere ao que foi declarado — e o operador responde exatamente por isso. Dessa forma, Riscos, benefícios e direito — trabalhado aqui a partir de consentimento informado e autonomia — deixa de ser apenas um conteúdo
 
-da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Riscos, benefícios e direito no contexto de consentimento informado e autonomia, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Riscos.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Riscos, benefícios e direito de interromper, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Riscos.
 
-benefícios e direito, como se faz em consentimento informado e autonomia, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Riscos, benefícios e direito em consentimento informado e autonomia faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+benefícios e direito, como se faz em consentimento informado e autonomia, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Riscos, benefícios e direito em consentimento informado e autonomia faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. AUTONOMIA DURANTE A EXPERIÊNCIA
 
@@ -58,9 +58,9 @@ transe é dela — o operador escuta na integração, e não reescreve o vivido 
 
 Para o aluno, a regra é a da honra imediata: todo sinal de pausa, recusa ou desconforto é obedecido no ato — e examinado na integração, nunca vencido na sessão. Por fim, a autonomia durante o transe ensina que a entrega hipnótica é uma entrega com direitos: a pessoa mergulha como autora, e emerge como autora — o operador é o facilitador das duas margens.
 
-Dessa forma, Autonomia durante a experiência — trabalhado aqui a partir de consentimento informado e autonomia — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Autonomia durante a experiência no contexto de consentimento informado e autonomia, o aluno amplia seu
+Dessa forma, Autonomia durante a experiência — trabalhado aqui a partir de consentimento informado e autonomia — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Autonomia durante a experiência no contexto de consentimento informado e autonomia, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Autonomia durante a experiência, no estudo de consentimento informado e autonomia, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Autonomia durante a experiência, no estudo de consentimento informado e autonomia, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 5. REVALIDAR O CONSENTIMENTO A CADA SESSÃO
 
@@ -72,9 +72,9 @@ e os marcos do processo, quando os objetivos se redefinem e o contrato terapêut
 
 disciplina é a da presença do consentimento em cada sessão: declarado na abertura, honrado durante o trabalho, revisto nos marcos — a base ética se mantém exatamente por ser reposta. Por fim, revalidar o consentimento fecha a aula com a tese da autonomia respeitada: prática segura é a que trata a autorização da pessoa como um ato contínuo — e não como uma assinatura arquivada.
 
-Dessa forma, Revalidar o consentimento a — trabalhado aqui a partir de consentimento informado e autonomia — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Revalidar o consentimento a no contexto de consentimento informado e autonomia, o aluno amplia seu
+Investir tempo em Revalidar o consentimento a cada sessão significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Revalidar o consentimento a no contexto de consentimento informado e autonomia, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Revalidar o consentimento a, como se faz em consentimento informado e autonomia, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Revalidar o consentimento a cada sessão significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -84,12 +84,12 @@ uma sugestão, o sinal de pausa combinado e a autoria da narrativa na integraç�
 
 preservar a autonomia sem abandonar o cuidado. Por último, redija um parágrafo sobre a diferença entre consentimento como assinatura e consentimento como processo contínuo, declarando os três momentos de revalidação que você adotará. O parágrafo deve concluir com a pergunta de abertura que você fará em cada sessão. Dessa forma, Atividade e leitura — trabalhado aqui a partir de consentimento
 
-informado e autonomia — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de consentimento informado e autonomia, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes.
+informado e autonomia — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de consentimento informado e autonomia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
 
-riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de consentimento informado e autonomia, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em consentimento informado e autonomia.
+riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de consentimento informado e autonomia, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em consentimento informado e autonomia.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de consentimento informado e autonomia tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`FALSAS MEMÓRIAS E RISCOS DA SUGESTÃO
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de consentimento informado e autonomia também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `FALSAS MEMÓRIAS E RISCOS DA SUGESTÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -105,7 +105,7 @@ Note que o risco não invalida a hipnose — invalida usos específicos dela: aq
 
 neste trabalho, diz respeito ao que a pessoa vive agora — e o que diz respeito a supostas lembranças que o transe evocaria? Por fim, as memórias distorcíveis ensinam que a mente sob sugestão reconstrói o passado com materiais do presente: o operador que ignora essa arquitetura produz lembranças em vez de trabalhar experiências. Dessa forma, Sugestões podem distorcer memórias — trabalhado
 
-aqui a partir de falsas memórias e riscos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Sugestões podem distorcer memórias em falsas memórias e riscos faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+aqui a partir de falsas memórias e riscos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Sugestões podem distorcer memórias em falsas memórias e riscos faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. A PESQUISA SOBRE FALSAS MEMÓRIAS
 
@@ -117,9 +117,9 @@ Note que o consenso tem uma formulação clínica direta: a confiança sentida n
 
 material evocativo na sessão: toda imagem ou cena que emerge sob hipnose é, por definição, material subjetivo a elaborar — e jamais um documento histórico a afirmar. Por fim, a pesquisa sobre falsas memórias ensina que a memória é reconstrução permeável: a hipnose não a lê — participa da sua reconstrução, e essa participação exige o cuidado dos tópicos seguintes.
 
-Dessa forma, A pesquisa sobre falsas — trabalhado aqui a partir de falsas memórias e riscos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar A pesquisa sobre falsas no contexto de falsas memórias e riscos, o aluno amplia seu
+Dessa forma, A pesquisa sobre falsas memórias deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar A pesquisa sobre falsas no contexto de falsas memórias e riscos, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em A pesquisa sobre falsas, como se faz em falsas memórias e riscos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A pesquisa sobre falsas memórias sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. TÉCNICAS QUE INDUZEM — E DEVEM SER EVITADAS
 
@@ -131,9 +131,9 @@ improvisada — usar o transe para "recuperar" o que a justiça ou a família de
 
 afirmar o que o transe não pode afirmar. Para o aluno, a lista proibida é um documento de trabalho: afixada mentalmente antes de cada sessão, ela define o que as suas perguntas jamais farão. Por fim, as técnicas que induzem ensinam que o risco não está na hipnose em si: está em procedimentos sugestivos específicos — evitáveis por desenho, e exigindo exatamente essa evitação declarada.
 
-Dessa forma, Técnicas que induzem — — trabalhado aqui a partir de falsas memórias e riscos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Técnicas que induzem — no contexto de falsas memórias e riscos, o aluno amplia seu
+Esse cuidado com Técnicas que induzem — e devem ser evitadas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Técnicas que induzem — no contexto de falsas memórias e riscos, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Técnicas que induzem —, como se faz em falsas memórias e riscos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Técnicas que induzem — e devem ser evitadas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 4. PROTOCOLOS DE TRABALHO COM MEMÓRIA SEM SUGESTÃO DIRIGIDA
 
@@ -145,9 +145,9 @@ que veio", "o que você sentiu" — e jamais "o que aconteceu". Note que os prot
 
 o protocolo mental é o de três perguntas antes de qualquer gesto próximo ao passado: estou escutando ou induzindo? Estou elaborando o presente ou escavando o passado? Minha linguagem afirma história ou respeita subjetividade? Por fim, os protocolos sem sugestão dirigida ensinam que a memória pode ser trabalhada com segurança: escutar o presente, elaborar o significado atual e jamais afirmar a história evocada.
 
-Dessa forma, Protocolos de trabalho com — trabalhado aqui a partir de falsas memórias e riscos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Protocolos de trabalho com no contexto de falsas memórias e riscos, o aluno amplia seu
+Esse cuidado com Protocolos de trabalho com memória sem sugestão dirigida sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Protocolos de trabalho com no contexto de falsas memórias e riscos, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Protocolos de trabalho com dentro de falsas memórias e riscos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Protocolos de trabalho com memória sem sugestão dirigida também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 5. NUNCA AFIRMAR, SUGERIR O MÍNIMO
 
@@ -159,9 +159,9 @@ A regra tem três aplicações que o aluno deve interiorizar. Na linguagem: o op
 
 Para o aluno, a verificação final é linguística: as minhas falas, as minhas anotações e os meus relatórios afirmam memórias — ou respeitam o estatuto subjetivo do material que a pessoa traz? Por fim, nunca afirmar memórias fecha a aula com a sua fronteira ética definitiva: a hipnose elabora subjetividades — e é exatamente por isso que jamais pode fabricar histórias.
 
-Dessa forma, Nunca afirmar, sugerir o — trabalhado aqui a partir de falsas memórias e riscos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Nunca afirmar, sugerir o no contexto de falsas memórias e riscos, o aluno amplia seu
+Dessa forma, Nunca afirmar, sugerir o mínimo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Nunca afirmar, sugerir o no contexto de falsas memórias e riscos, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Nunca afirmar, sugerir o, no estudo de falsas memórias e riscos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Nunca afirmar, sugerir o mínimo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,14 +169,14 @@ Formule o risco das falsas memórias em três frases: a arquitetura da memória,
 
 A lista deve poder orientar a revisão de qualquer sessão. Em seguida, desenhe o protocolo de trabalho com memória de um personagem fictício que traz material do passado: escuta aberta, elaboração do presente e contenção da afirmação — com as falas literais do operador em cada gesto. O protocolo deve declarar a fronteira jurídica quando aplicável. Por último, redija um parágrafo sobre a diferença
 
-entre investigar uma experiência e afirmar uma história, declarando a regra linguística que você adotará. O parágrafo deve concluir com a frase de contenção que você usaria diante de uma cena evocada em sessão. Dessa forma, Atividade e leitura — trabalhado aqui a partir de falsas memórias e riscos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+entre investigar uma experiência e afirmar uma história, declarando a regra linguística que você adotará. O parágrafo deve concluir com a frase de contenção que você usaria diante de uma cena evocada em sessão. Dessa forma, Atividade e leitura — trabalhado aqui a partir de falsas memórias e riscos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de falsas memórias e riscos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em falsas memórias e riscos.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de falsas memórias e riscos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em falsas memórias e riscos.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de falsas memórias e riscos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de falsas memórias e riscos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
-Esse cuidado com Atividade e leitura, no estudo de falsas memórias e riscos, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em falsas memórias e riscos faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`POPULAÇÕES VULNERÁVEIS E CUIDADOS ESPECIAIS
+Esse cuidado com Atividade e leitura, no estudo de falsas memórias e riscos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em falsas memórias e riscos faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `POPULAÇÕES VULNERÁVEIS E CUIDADOS ESPECIAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -192,7 +192,7 @@ populações: é a exigência de protocolos específicos, formação corresponde
 
 resistir ou sustentar — e que proteção esse grau exige? Por fim, as populações vulneráveis ensinam que a influência hipnótica tem deveres proporcionais à fragilidade de quem a recebe: onde a autonomia é menor, o cuidado do operador deve ser maior. Dessa forma, Quatro populações, um dever — trabalhado aqui a partir de populações vulneráveis e cuidados — deixa de ser apenas
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Quatro populações, um dever no contexto de populações vulneráveis e cuidados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Quatro populações, um dever no contexto de populações vulneráveis e cuidados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. CRIANÇAS: PROTOCOLOS ESPECÍFICOS
 
@@ -204,9 +204,9 @@ A articulação com pediatria e psicologia infantil é constitutiva, e não opci
 
 crianças — a declaração desse limite é parte da aula seguinte. Para o aluno, a pergunta de indicação infantil é sempre a da formação correspondente: tenho, além da hipnose, a competência desenvolvimental e a rede de articulação que este caso pede? Por fim, as crianças ensinam que a influência exige proporcionalidade desenvolvimental: onde a imaginação é mais fluida e o discernimento menor, os protocolos
 
-devem ser mais estritos — e a escavação, absolutamente proibida. Dessa forma, Crianças: protocolos específicos — trabalhado aqui a partir de populações vulneráveis e cuidados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Crianças: protocolos específicos no contexto de populações vulneráveis e cuidados.
+devem ser mais estritos — e a escavação, absolutamente proibida. Dessa forma, Crianças: protocolos específicos — trabalhado aqui a partir de populações vulneráveis e cuidados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Crianças: protocolos específicos no contexto de populações vulneráveis e cuidados.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Crianças: protocolos específicos dentro de populações vulneráveis e cuidados tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Crianças: protocolos específicos dentro de populações vulneráveis e cuidados também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 3. IDOSOS, CRISE E DISSOCIAÇÃO
 
@@ -218,9 +218,9 @@ a hipnose toca exatamente a estrutura do quadro: a absorção e as fronteiras de
 
 que no adulto autônomo é um instrumento de trabalho, nelas torna-se um instrumento que exige contrapesos — articulação, formação acrescida, protocolos de proteção. A proporcionalidade é a regra geral; as especificações são o conteúdo. Para o aluno, a declaração de fronteira é parte da competência: sei trabalhar com esta população com os protocolos e a rede que ela pede — ou o
 
-meu dever aqui é encaminhar? Dessa forma, Idosos, crise e dissociação — trabalhado aqui a partir de populações vulneráveis e cuidados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Idosos, crise e dissociação no contexto de populações vulneráveis e cuidados, o
+meu dever aqui é encaminhar? Dessa forma, Idosos, crise e dissociação — trabalhado aqui a partir de populações vulneráveis e cuidados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Idosos, crise e dissociação no contexto de populações vulneráveis e cuidados, o
 
-aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Idosos, crise e dissociação, no estudo de populações vulneráveis e cuidados, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Idosos, crise e dissociação, no estudo de populações vulneráveis e cuidados, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. CRITÉRIOS DE ACEITE E ENCAMINHAMENTO
 
@@ -230,11 +230,11 @@ consentimento adaptado à capacidade da pessoa, com os representantes legítimos
 
 Note que o encaminhamento, aqui como sempre, é um gesto de cuidado completo: nomear o destino, sustentar a transição e manter a disponibilidade onde o papel cabe. A pessoa vulnerável encaminhada com articulação foi melhor cuidada do que a aceita sem condições. Para o aluno, a lista de quatro condições é o checklist de aceite: formação, rede, consentimento adaptado, protocolo — todas verificadas
 
-antes da primeira sessão. Por fim, os critérios de aceite ensinam que proteger vulneráveis é um procedimento, e não um sentimento: condições verificáveis decidem — e a sua ausência decide pelo encaminhamento. Dessa forma, Critérios de aceite e — trabalhado aqui a partir de populações vulneráveis e cuidados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+antes da primeira sessão. Por fim, os critérios de aceite ensinam que proteger vulneráveis é um procedimento, e não um sentimento: condições verificáveis decidem — e a sua ausência decide pelo encaminhamento. Dessa forma, Critérios de aceite e — trabalhado aqui a partir de populações vulneráveis e cuidados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Critérios de aceite e no contexto de populações vulneráveis e cuidados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Critérios de aceite e, no estudo de populações vulneráveis e cuidados.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Critérios de aceite e encaminhamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Critérios de aceite e encaminhamento com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Critérios de aceite e, como se faz em populações vulneráveis e cuidados, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Critérios de aceite e encaminhamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. PROTEÇÃO COMO PRIMEIRO DEVER
 
@@ -244,11 +244,11 @@ uma assimetria de poder que a autonomia da pessoa não contrabalança sozinha. O
 
 e o profissional que os oferece espontaneamente demonstra exatamente a competência que o dever exige. Para o aluno, a verificação final é a da ordem: neste caso, a proteção foi desenhada antes da técnica — ou a técnica foi proposta e a proteção improvisada depois? Por fim, a proteção como primeiro dever fecha a aula ligando vulnerabilidade a responsabilidade: quem
 
-pratica com influência exerce poder sobre consciências — e o poder sobre os mais fragilizados é a medida do profissional. Dessa forma, Proteção como primeiro dever — trabalhado aqui a partir de populações vulneráveis e cuidados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a
+pratica com influência exerce poder sobre consciências — e o poder sobre os mais fragilizados é a medida do profissional. Dessa forma, Proteção como primeiro dever — trabalhado aqui a partir de populações vulneráveis e cuidados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a
 
-conducao do trabalho profissional. Ao aprofundar Proteção como primeiro dever no contexto de populações vulneráveis e cuidados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Proteção como primeiro dever dentro de populações vulneráveis e cuidados tambem protege o
+condução do trabalho profissional. Ao aprofundar Proteção como primeiro dever no contexto de populações vulneráveis e cuidados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Proteção como primeiro dever dentro de populações vulneráveis e cuidados também protege o
 
-aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Proteção como primeiro dever em populações vulneráveis e cuidados que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Proteção como primeiro dever em populações vulneráveis e cuidados que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,12 +258,12 @@ articulação, consentimento adaptado e limites absolutos declarados. O protocol
 
 Por último, redija um parágrafo sobre a assimetria de poder no trabalho com vulneráveis e os contrapesos estruturais que você adotará, sem reduzi-los à boa intenção. O parágrafo deve concluir com a pergunta de ordem — proteção antes da técnica — aplicada ao seu próximo caso. Dessa forma, Atividade e leitura — trabalhado aqui a partir de populações vulneráveis e
 
-cuidados — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de populações vulneráveis e cuidados, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos
+cuidados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de populações vulneráveis e cuidados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos
 
-e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de populações vulneráveis e cuidados, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em populações vulneráveis e cuidados.
+e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de populações vulneráveis e cuidados, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em populações vulneráveis e cuidados.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de populações vulneráveis e cuidados tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`PUBLICIDADE ÉTICA E COMUNICAÇÃO HONESTA
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de populações vulneráveis e cuidados também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `PUBLICIDADE ÉTICA E COMUNICAÇÃO HONESTA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -279,7 +279,7 @@ das credenciais verificáveis e das fronteiras de escopo — o paciente escolhe 
 
 por isso, um dever de proteção, e não apenas de estética profissional. Para o aluno, a pergunta inaugural diante de qualquer peça de comunicação é a da correspondência: o que esta peça afirma pode ser sustentado, palavra por palavra, diante de um paciente, de um colega e de um órgão de classe? Por fim, a honestidade na comunicação ensina que anunciar é já praticar:
 
-a primeira intervenção do profissional sobre o público acontece antes da primeira sessão — e deve ser tão examinável quanto ela. Dessa forma, A comunicação de serviços — trabalhado aqui a partir de publicidade ética e comunicação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+a primeira intervenção do profissional sobre o público acontece antes da primeira sessão — e deve ser tão examinável quanto ela. Dessa forma, A comunicação de serviços segue a honestidade deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 2. CÓDIGOS DE PUBLICIDADE
 
@@ -291,9 +291,9 @@ alternativas e a necessidade de avaliação prévia. Note que os códigos variam
 
 cada peça de comunicação deve poder ser submetida, item a item, às proibições e exigências do código aplicável ao seu contexto — antes de ser publicada, e não depois da reclamação. Por fim, os códigos de publicidade ensinam que anunciar serviços de influência é um ato regulado: a honestidade que este curso construiu como postura torna-se, na comunicação pública, uma obrigação formal.
 
-Dessa forma, Códigos de publicidade — trabalhado aqui a partir de publicidade ética e comunicação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Códigos de publicidade no contexto de publicidade ética e comunicação, o aluno amplia seu repertorio
+Dessa forma, Códigos de publicidade — trabalhado aqui a partir de publicidade ética e comunicação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Códigos de publicidade no contexto de publicidade ética e comunicação, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Códigos de publicidade, como se faz em publicidade ética e comunicação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Códigos de publicidade, como se faz em publicidade ética e comunicação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. ARMADILHAS COMUNS: DEPOIMENTOS E GARANTIAS
 
@@ -305,9 +305,9 @@ o antes-e-depois fotográfico de condições que não se fotografam. Note que ca
 
 Para o aluno, a regra é a da reversão: cada afirmação publicitária deve poder ser sustentada com a evidência proporcional do caso típico — e não com o melhor caso já atendido. Por fim, as armadilhas ensinam que a publicidade desonesta é persuasão sem a ética dos módulos anteriores: os mesmos princípios, servindo ao interesse do anunciante contra a decisão do público.
 
-Dessa forma, Armadilhas comuns: depoimentos e — trabalhado aqui a partir de publicidade ética e comunicação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Armadilhas comuns: depoimentos e no contexto de publicidade ética e comunicação, o aluno amplia seu
+Dessa forma, Armadilhas comuns: depoimentos e garantias deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Armadilhas comuns: depoimentos e no contexto de publicidade ética e comunicação, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Armadilhas comuns: depoimentos e, no estudo de publicidade ética e comunicação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Armadilhas comuns: depoimentos e garantias sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. TORNAR SERVIÇOS CONHECIDOS COM ÉTICA
 
@@ -319,9 +319,9 @@ formação — são marketing exatamente na medida em que são educação. Note 
 
 o ativo que os compensa. Para o aluno, o plano de divulgação declara: o público correto, a mensagem proporcional, as credenciais verificáveis e os limites declarados — submetidos ao código antes de qualquer publicação. Por fim, tornar-se conhecido com ética ensina que a honestidade publicitária não é um freio ao crescimento: é o desenho de um crescimento que o trabalho pode sustentar.
 
-Dessa forma, Tornar serviços conhecidos com — trabalhado aqui a partir de publicidade ética e comunicação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Tornar serviços conhecidos com no contexto de publicidade ética e comunicação, o aluno amplia seu
+Dessa forma, Tornar serviços conhecidos com ética deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Tornar serviços conhecidos com no contexto de publicidade ética e comunicação, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Tornar serviços conhecidos com dentro de publicidade ética e comunicação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Tornar serviços conhecidos com ética também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. REPUTAÇÃO COMO PATRIMÔNIO
 
@@ -333,9 +333,9 @@ credencial desmentida — cada um converte anos de construção em sinônimo de 
 
 de horizonte é a do patrimônio: que comunicação, publicada hoje, a minha reputação de daqui a dez anos agradecerá — e qual ela terá de explicar? Por fim, a reputação como patrimônio fecha a aula ligando honestidade a longevidade: a comunicação ética não é apenas um dever com o público — é a estratégia de mais longo prazo da prática séria.
 
-Dessa forma, Reputação como patrimônio — trabalhado aqui a partir de publicidade ética e comunicação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Reputação como patrimônio no contexto de publicidade ética e comunicação, o aluno amplia seu repertorio
+Dessa forma, Reputação como patrimônio — trabalhado aqui a partir de publicidade ética e comunicação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Reputação como patrimônio no contexto de publicidade ética e comunicação, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Reputação como patrimônio dentro de publicidade ética e comunicação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Reputação como patrimônio dentro de publicidade ética e comunicação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,14 +343,14 @@ Submeta uma peça de comunicação hipotética qualquer aos três elementos da h
 
 de cada item indicada. O código deve poder ser consultado antes de qualquer publicação. Em seguida, tome três armadilhas fictícias — depoimento, garantia, credencial — e produza para cada uma a versão ética correspondente: a comunicação verdadeira que preserva a intenção legítima. As versões devem ser publicáveis como estão. Por último, redija um plano de divulgação ética para um serviço hipotético de hipnoterapia: público, mensagem.
 
-educação pública e limites declarados. O plano deve concluir com a pergunta de correspondência que você fará antes de publicar qualquer peça. Dessa forma, Atividade e leitura — trabalhado aqui a partir de publicidade ética e comunicação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+educação pública e limites declarados. O plano deve concluir com a pergunta de correspondência que você fará antes de publicar qualquer peça. Dessa forma, Atividade e leitura — trabalhado aqui a partir de publicidade ética e comunicação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de publicidade ética e comunicação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de publicidade ética e comunicação, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de publicidade ética e comunicação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de publicidade ética e comunicação, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em publicidade ética e comunicação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de publicidade ética
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em publicidade ética e comunicação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de publicidade ética
 
-e comunicação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em publicidade ética e comunicação que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`QUANDO NÃO USAR: CONTRAINDICAÇÕES E LIMITES LEGAIS
+e comunicação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em publicidade ética e comunicação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `QUANDO NÃO USAR: CONTRAINDICAÇÕES E LIMITES LEGAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -366,7 +366,7 @@ de questão até que o quadro seja outro. As contraindicações médicas são a 
 
 — e a competência do profissional se mede exatamente pela recusa fundamentada de aplicá-la. Para o aluno, a pergunta inaugural é a da exclusão: diante de quem me procura, o que devo avaliar antes de considerar a indicação — e que sinais encerram a consideração imediatamente? Por fim, as situações de não-aplicação ensinam que a primeira decisão técnica é a negativa: saber
 
-quando não usar é a fronteira que protege todos — o paciente, o profissional e a própria técnica. Dessa forma, Situações em que a — trabalhado aqui a partir de quando não usar: contraindicações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+quando não usar é a fronteira que protege todos — o paciente, o profissional e a própria técnica. Esse cuidado com Situações em que a hipnose não se aplica sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
 2. CONTRAINDICAÇÕES RELATIVAS E AVALIAÇÃO DE RISCO
 
@@ -376,11 +376,11 @@ os transtornos de personalidade graves com fragilidade de vínculo, o trauma com
 
 as adaptações desenhadas, as articulações acionadas e os critérios de parada declarados antes da primeira sessão. O risco gerido por escrito é um risco examinável; o risco gerido por impressão é um risco esperando o incidente. Para o aluno, a ficha de risco de cada caso declara: condições identificadas, adaptações correspondentes, articulações necessárias e sinais de interrupção — assinada pela avaliação, e não pela esperança.
 
-Por fim, as contraindicações relativas ensinam que a fronteira prática é graduada: entre o sim e o não há o "com condições" — e formular as condições é trabalho técnico, examinável e supervisionado. Dessa forma, Contraindicações relativas e avaliação — trabalhado aqui a partir de quando não usar: contraindicações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+Por fim, as contraindicações relativas ensinam que a fronteira prática é graduada: entre o sim e o não há o "com condições" — e formular as condições é trabalho técnico, examinável e supervisionado. Dessa forma, Contraindicações relativas e avaliação — trabalhado aqui a partir de quando não usar: contraindicações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Contraindicações relativas e avaliação no contexto de quando não usar: contraindicações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Contraindicações relativas e avaliação, no estudo de quando não usar:
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Contraindicações relativas e avaliação de risco, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Contraindicações relativas e avaliação, no estudo de quando não usar:
 
-contraindicações, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Contraindicações relativas e avaliação, como se faz em quando não usar: contraindicações, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+contraindicações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Contraindicações relativas e avaliação de risco significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. MARCO LEGAL DA PRÁTICA
 
@@ -392,9 +392,9 @@ do consumidor aplica-se à comunicação dos serviços, como a aula anterior est
 
 Para o aluno, o dever inaugural é o da consulta ao próprio marco: jurisdição, escopo permitido, registros exigidos e responsabilidades — declarados no seu plano de prática antes do primeiro cliente. Por fim, o marco legal ensina que a prática com influência é um ato jurídico: exercê-la é responder por ela perante a lei — e conhecer a lei é parte da competência.
 
-Dessa forma, Marco legal da prática — trabalhado aqui a partir de quando não usar: contraindicações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Marco legal da prática no contexto de quando não usar: contraindicações, o aluno amplia seu
+Dessa forma, Marco legal da prática — trabalhado aqui a partir de quando não usar: contraindicações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Marco legal da prática no contexto de quando não usar: contraindicações, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Marco legal da prática, no estudo de quando não usar: contraindicações, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Marco legal da prática, no estudo de quando não usar: contraindicações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. REGISTROS E RESPONSABILIDADE
 
@@ -408,7 +408,7 @@ responsabilidade protegem nos dois sentidos: a pessoa atendida tem, no documento
 
 a partir dos meus registros — avaliação, consentimento, plano, sessões, decisões? Por fim, registro e responsabilidade ensinam que a prática com influência é uma prática documentada: quem não pode mostrar o próprio trabalho não deve exercê-lo sobre consciências alheias. Dessa forma, Registros e responsabilidade — trabalhado aqui a partir de quando não usar: contraindicações — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Registros e responsabilidade no contexto de quando não usar: contraindicações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Registros e responsabilidade no contexto de quando não usar: contraindicações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 5. SABER QUANDO NÃO USAR
 
@@ -420,9 +420,9 @@ cuidado completo da decisão — avaliar, recusar com explicação, encaminhar c
 
 existem como documentos da prática, ou como intenções? Por fim, saber quando não usar fecha o módulo de ética ligando técnica a responsabilidade: a hipnose é um instrumento poderoso exatamente onde as suas fronteiras são respeitadas — e respeitá-las é a primeira demonstração de maestria. Dessa forma, Saber quando não usar — trabalhado aqui a partir de quando não usar: contraindicações — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Saber quando não usar no contexto de quando não usar: contraindicações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Saber quando não usar no contexto de quando não usar: contraindicações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir
 
-tempo em Saber quando não usar, como se faz em quando não usar: contraindicações, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Saber quando não usar em quando não usar: contraindicações faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tempo em Saber quando não usar, como se faz em quando não usar: contraindicações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Saber quando não usar em quando não usar: contraindicações faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Mapeie as contraindicações absolutas e relativas da sua prática hipotética, 
 
 Em seguida, desenhe o mapa legal da sua jurisdição hipotética: quem pode praticar o quê, registros exigidos, publicidade regulada e responsabilidades — com as fontes de cada item. O mapa deve distinguir o piso legal do desenho ético que você adotará. Por último, redija um parágrafo sobre uma recusa hipotética bem feita: a situação, a explicação à pessoa, o encaminhamento articulado e
 
-o registro da decisão. O parágrafo deve concluir com a frase de proteção que você diria — e que documentaria. Dessa forma, Atividade e leitura — trabalhado aqui a partir de quando não usar: contraindicações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+o registro da decisão. O parágrafo deve concluir com a frase de proteção que você diria — e que documentaria. Dessa forma, Atividade e leitura — trabalhado aqui a partir de quando não usar: contraindicações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de quando não usar: contraindicações, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de quando não usar: contraindicações, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de quando não usar: contraindicações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de quando não usar: contraindicações, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em quando não usar: contraindicações, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em quando não usar: contraindicações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
-quando não usar: contraindicações tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. A compreensao de Atividade e leitura em quando não usar: contraindicações nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
+quando não usar: contraindicações também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. A compreensão de Atividade e leitura em quando não usar: contraindicações não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`
 ];

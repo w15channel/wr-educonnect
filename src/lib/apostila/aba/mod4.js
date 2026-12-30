@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`PROCEDIMENTOS DE REFORÇAMENTO
+  `PROCEDIMENTOS DE REFORÇAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CONSTRUIR E MANTER COMPORTAMENTOS DESEJADOS
 
-Procedimentos de reforçamento — contínuo, intermitente, diferenciais — constroem e mantêm comportamentos desejados. A aula apresenta cada procedimento, escolhas conforme objetivos e cuidados com satiação e generalização. Reforçar bem é a habilidade central de quem ensina comportamentos novos. Escolher o reforço adequado a cada caso é precisão técnica. Procedimentos de reforçamento — contínuo, intermitente, diferenciais — constroem e mantêm comportamentos desejados.
+Procedimentos de reforçamento — contínuo, intermitente, diferenciais — constroem e mantêm comportamentos desejados. A aula apresenta cada procedimento, escolhas conforme objetivos e cuidados com satiação e generalização. Reforçar bem é a habilidade central de quem ensina comportamentos novos. Escolher o reforço adequado a cada caso é precisão técnica. Escuta atenta evita equívocos frequentes com método com critério ao longo do tempo.
 
 Essa é a definição inaugural do texto-base, e a sua tríade — o contínuo, o intermitente, os diferenciais — forma a taxonomia que a aula desenha. O contínuo é o primeiro procedimento: cada ocorrência do comportamento reforçada — a construção acelerada da aprendizagem nova, a frequência subindo sob o reforço sem falhas. O intermitente é o segundo procedimento: o reforço parcial.
 
@@ -16,9 +16,9 @@ em parte das ocorrências — a manutenção resistente à extinção, o comport
 
 o diferencial precisa. A escolha entre os procedimentos é a primeira decisão do ensino — e a aula a desenha como a correspondência entre o objetivo e o procedimento. Para o aluno, a pergunta inaugural diante do ensino é a do procedimento: construir, manter ou precisar — com o procedimento correspondente nomeado? Por fim, os procedimentos ensinam que reforçar tem três tempos: construir, sustentar
 
-e precisar — a taxonomia é a régua do ensino. Dessa forma, Construir e manter comportamentos — trabalhado aqui a partir de procedimentos de reforçamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Construir e manter comportamentos no contexto de procedimentos de reforçamento.
+e precisar — a taxonomia é a régua do ensino. Investir tempo em Construir e manter comportamentos desejados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Construir e manter comportamentos desejados ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Construir e manter comportamentos, no estudo de procedimentos de reforçamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Construir e manter comportamentos desejados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. ESCOLHAS CONFORME OBJETIVOS
 
@@ -42,15 +42,15 @@ generalização é o segundo risco: o comportamento que só acontece sob o proce
 
 duas formas de o procedimento vencer a batalha e perder a guerra: o comportamento construído que satura ou que não transfere é o desempenho da sessão — a mudança sem o destino que a generalização desenhou. Para o aluno, o mapa declara os cuidados por procedimento: os sinais de satiação nomeados, a rotação desenhada e a transferência programada correspondentes. Por fim.
 
-os cuidados ensinam que reforçar bem inclui des-reforçar: rotacionar contra a satiação, transferir contra a dependência — o procedimento maduro desenha a sua própria retirada. Dessa forma, Cuidados com satiação e — trabalhado aqui a partir de procedimentos de reforçamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+os cuidados ensinam que reforçar bem inclui des-reforçar: rotacionar contra a satiação, transferir contra a dependência — o procedimento maduro desenha a sua própria retirada. Esse cuidado com Cuidados com satiação e generalização sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com satiação e no contexto de procedimentos de reforçamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cuidados com satiação e, no estudo de procedimentos de reforçamento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com satiação e generalização, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Cuidados com satiação e generalização com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados com satiação e, como se faz em procedimentos de reforçamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados com satiação e generalização significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. A HABILIDADE CENTRAL DE ENSINAR
 
-Reforçar bem é a habilidade central de quem ensina comportamentos novos. Essa é a primeira metade da tese de fechamento do texto-base, e este tópico a formula como a posição do procedimento no ofício. A centralidade se verifica na cadeia: a análise funcional nomeia a consequência mantenedora —; o plano redesenha a contingência —; o ensino instala o comportamento novo pelo reforço desenhado —.
+Limites definidos protegem atendimentos de forma consistente ao longo do tempo. Essa é a primeira metade da tese de fechamento do texto-base, e este tópico a formula como a posição do procedimento no ofício. A centralidade se verifica na cadeia: a análise funcional nomeia a consequência mantenedora —; o plano redesenha a contingência —; o ensino instala o comportamento novo pelo reforço desenhado —.
 
 e a manutenção transfere o reforço ao ambiente. Cada elo é o procedimento funcionando: a nomeação, o redesenho, a construção, a transferência. Note que a centralidade não é o tecnicismo: reforçar bem inclui a escolha do reforçador pela função e pelo valor para a pessoa — o prêmio que o terapeuta gosta e a pessoa ignora não é reforço, é decoração. A habilidade central é.
 
@@ -58,13 +58,13 @@ ao mesmo tempo, a mais técnica e a mais humana do repertório. Para o aluno, a 
 
 forma, A habilidade central de — trabalhado aqui a partir de procedimentos de reforçamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A habilidade central de no contexto de procedimentos de reforçamento, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A habilidade central de, no estudo de procedimentos de reforçamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A habilidade central de, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em A habilidade central de ensinar significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em A habilidade central de, como se faz em
 
-procedimentos de reforçamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em A habilidade central de dentro de procedimentos de reforçamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+procedimentos de reforçamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em A habilidade central de ensinar também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 5. PRECISÃO TÉCNICA NA ESCOLHA
 
-Escolher o reforço adequado a cada caso é precisão técnica. Essa é a segunda metade da tese, e este tópico a formula como a síntese da aula: a adequação é o produto da correspondência objetivo–procedimento–reforçador. A precisão se verifica nos sinais: o reforçador identificado pela avaliação da preferência — o que a pessoa de fato valoriza, e não o cardápio do terapeuta —.
+Limites claros protegem o atendimento realizado ao longo do tempo. Essa é a segunda metade da tese, e este tópico a formula como a síntese da aula: a adequação é o produto da correspondência objetivo–procedimento–reforçador. A precisão se verifica nos sinais: o reforçador identificado pela avaliação da preferência — o que a pessoa de fato valoriza, e não o cardápio do terapeuta —.
 
 o procedimento escolhido pelo objetivo da fase — construir, precisar ou manter —; e os cuidados declarados — a rotação contra a satiação e a transferência contra a dependência. Cada sinal corresponde a um tópico funcionando: a escolha, o procedimento, o cuidado. Note que a tese fecha o arco com a generalização: o reforço preciso produz a mudança —; a programação da transferência
 
@@ -89,13 +89,13 @@ no contexto de procedimentos de reforçamento, o aluno amplia seu repertório de
 aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de procedimentos de reforçamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de procedimentos de reforçamento, sustenta
 
 uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em procedimentos de reforçamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`MODELAGEM E ENCADEAMENTO
+  `MODELAGEM E ENCADEAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. APROXIMAÇÕES SUCESSIVAS E PASSOS EM SEQUÊNCIA
 
-Modelagem — reforçar aproximações sucessivas — ensina comportamentos complexos; encadeamento — ensinar passos em sequência — organiza a aprendizagem. A aula apresenta técnicas de modelagem e encadeamento, com aplicações em habilidades de vida. Ensinar complexidades passo a passo é o método que dá certo. Modelagem — reforçar aproximações sucessivas — ensina comportamentos complexos; encadeamento — ensinar passos em sequência — organiza a aprendizagem. Essa é
+Modelagem — reforçar aproximações sucessivas — ensina comportamentos complexos; encadeamento — ensinar passos em sequência — organiza a aprendizagem. A aula apresenta técnicas de modelagem e encadeamento, com aplicações em habilidades de vida. Ensinar complexidades passo a passo é o método que dá certo. Dia após dia, limites claros protegem o atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Essa é
 
 a definição inaugural do texto-base, e as suas duas técnicas formam a pedagogia do complexo: o que se aprende por aproximação e o que se aprende por encadeamento. A modelagem é a primeira técnica: o comportamento-alvo distante do repertório atual — cada aproximação dele reforçada, a forma final construída degrau a degrau pelo reforçamento diferencial. O encadeamento é a segunda técnica: o comportamento complexo desdobrado
 
@@ -103,9 +103,9 @@ em passos — a sequência completa nomeada, cada elo ensinado e concatenado ao 
 
 em habilidades de vida são os dois procedimentos desdobrados — a aproximação e a sequência como as duas gramáticas do ensino do complexo. Para o aluno, a pergunta inaugural diante do comportamento complexo é a da gramática: aproximar a forma ou encadear os passos — com a técnica correspondente nomeada? Por fim, as técnicas ensinam que o complexo se ensina em duas gramáticas: aproximações e
 
-sequência — a forma se constrói, a cadeia se organiza. Dessa forma, Aproximações sucessivas e passos — trabalhado aqui a partir de modelagem e encadeamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aproximações sucessivas e passos no contexto de modelagem e encadeamento.
+sequência — a forma se constrói, a cadeia se organiza. Dessa forma, Aproximações sucessivas e passos em sequência deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Aproximações sucessivas e passos em sequência de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aproximações sucessivas e passos, no estudo de modelagem e encadeamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aproximações sucessivas e passos em sequência sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. TÉCNICAS DE MODELAGEM
 
@@ -143,25 +143,25 @@ o segundo território: pedir, responder, conversar — as aproximações moldada
 
 complexo desdobrado em aproximações e em passos — a pedagogia do complexo é uma só, e as habilidades de vida são a sua aplicação mais consequente, porque cada habilidade conquistada amplia a autonomia, como a aula de treino desenhará. Para o aluno, o desenho declara as aplicações do caso: as habilidades nomeadas, a análise da tarefa correspondente e as técnicas instaladas.
 
-Por fim, as aplicações ensinam que o complexo mora na vida diária: autocuidado, comunicação e trabalho — as duas gramáticas constroem a autonomia passo a passo. Dessa forma, Aplicações em habilidades de — trabalhado aqui a partir de modelagem e encadeamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, as aplicações ensinam que o complexo mora na vida diária: autocuidado, comunicação e trabalho — as duas gramáticas constroem a autonomia passo a passo. Esse cuidado com Aplicações em habilidades de vida sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações em habilidades de no contexto de modelagem e encadeamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aplicações em habilidades de, no estudo de modelagem e encadeamento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações em habilidades de vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Aplicações em habilidades de vida com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aplicações em habilidades de, como se faz em modelagem e encadeamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aplicações em habilidades de vida significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. O MÉTODO QUE DÁ CERTO
 
-Ensinar complexidades passo a passo é o método que dá certo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o passo a passo é a forma do ensino que respeita a aprendizagem. O método se verifica nos sinais: o complexo desdobrado em degraus e em elos nomeados —; o reforço contingente
+Critério claro orienta intervenções seguras com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o passo a passo é a forma do ensino que respeita a aprendizagem. O método se verifica nos sinais: o complexo desdobrado em degraus e em elos nomeados —; o reforço contingente
 
 a cada aproximação e a cada elo —; e a fluência conferida nos marcos, com a generalização programada. E o método se verifica no produto: o comportamento que antes era muralha tornando-se rotina executada — a complexidade vencida pela sequência, e não pela força. Note que a tese fecha o arco com o reforçamento: o procedimento central ganha aqui a sua forma
 
 pedagógica — construir por aproximações e organizar por elos é reforçar bem com o mapa da tarefa na mão. A aula seguinte desenha o controle que faz o comportamento acontecer no lugar certo: os estímulos. Para o aluno, a verificação final é a do método: o ensino deste caso desdobrou o complexo em passos — com os degraus e os elos declarados?
 
-Por fim, o passo a passo fecha a aula ligando método a aprendizagem: ensinar o complexo é sequenciá-lo — a muralha vira escada quando o método a desdobra. Dessa forma, O método que dá — trabalhado aqui a partir de modelagem e encadeamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, o passo a passo fecha a aula ligando método a aprendizagem: ensinar o complexo é sequenciá-lo — a muralha vira escada quando o método a desdobra. Esse cuidado com O método que dá certo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O método que dá no contexto de modelagem e encadeamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O método que dá, como se faz em modelagem e encadeamento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar O método que dá certo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em O método que dá certo com método ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O método que dá dentro de modelagem e encadeamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O método que dá certo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,13 +176,13 @@ Ao aprofundar Atividade e leitura no contexto de modelagem e encadeamento, o alu
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de modelagem e encadeamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de modelagem e encadeamento.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em modelagem e encadeamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`CONTROLE DE ESTÍMULOS E TRANSFERÊNCIA DE CONTROLE
+  `CONTROLE DE ESTÍMULOS E TRANSFERÊNCIA DE CONTROLE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O COMPORTAMENTO NO LUGAR CERTO
 
-Comportamentos respondem a estímulos — e transferir controle de estímulos é fazer o comportamento certo acontecer no lugar certo. A aula apresenta procedimentos de controle de estímulos, discriminativos e transferências. Controle bem transferido é independência — e independência é o objetivo de muitos treinos. Comportamentos respondem a estímulos — e transferir controle de estímulos é fazer o comportamento certo acontecer no lugar certo.
+Comportamentos respondem a estímulos — e transferir controle de estímulos é fazer o comportamento certo acontecer no lugar certo. A aula apresenta procedimentos de controle de estímulos, discriminativos e transferências. Controle bem transferido é independência — e independência é o objetivo de muitos treinos. Com método, observação metódica reduz riscos desnecessários no atendimento de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a definição inaugural do texto-base, e a sua imagem final — o lugar certo — é o produto inteiro da aula em uma frase. A resposta ao estímulo é a primeira ideia: o comportamento é eliciado, facilitado ou inibido pelos eventos presentes — o cenário como o maestro silencioso da ação. A transferência é a segunda ideia: o controle de um estímulo sobre
 
@@ -190,9 +190,9 @@ o comportamento é movido deliberadamente — o comportamento passa a acontecer 
 
 do lugar certo operacionalizados — a aula inteira é o desenho da precisão situacional. Para o aluno, a pergunta inaugural diante do comportamento fora de lugar é a do estímulo: sob quais eventos ele acontece — e sob quais deveria acontecer? Por fim, o controle ensina que comportamento tem endereço: o estímulo certo no lugar certo — a transferência é a mudança de endereço desenhada.
 
-Dessa forma, O comportamento no lugar — trabalhado aqui a partir de controle de estímulos e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O comportamento no lugar no contexto de controle de estímulos e, o aluno amplia seu
+Dessa forma, O comportamento no lugar certo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O comportamento no lugar no contexto de controle de estímulos e, o aluno amplia seu
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O comportamento no lugar, no estudo de controle de estímulos e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O comportamento no lugar certo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. PROCEDIMENTOS DE CONTROLE DE ESTÍMULOS
 
@@ -204,9 +204,9 @@ ocasião sinalizada com clareza. A consequência diferencial é o segundo gesto:
 
 a consequência diferencial instalada e o esvanecimento desenhado. Por fim, os procedimentos ensinam que controlar é sinalizar e retirar: occasionar, diferenciar e esvanecer — o controle construído se transfere ao cenário natural. Dessa forma, Procedimentos de controle de — trabalhado aqui a partir de controle de estímulos e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Procedimentos de controle de no contexto de controle de estímulos e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Procedimentos de controle de dentro de controle de estímulos e
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Procedimentos de controle de estímulos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Procedimentos de controle de dentro de controle de estímulos e
 
-também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Procedimentos de controle de, no estudo de controle de estímulos e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Procedimentos de controle de estímulos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. ESTÍMULOS DISCRIMINATIVOS
 
@@ -218,9 +218,9 @@ discriminação completa pede os dois lados: onde pode e onde não pode. Note qu
 
 os artificiais instalados com o esvanecimento previsto e os inibitórios nomeados. Por fim, os discriminativos ensinam que ocasião se desenha: natural, artificial e inibitório — o comportamento certo pede o sinal certo no lugar certo. Dessa forma, Estímulos discriminativos — trabalhado aqui a partir de controle de estímulos e — deixa de ser apenas um conteúdo da aula e se transforma em
 
-critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estímulos discriminativos no contexto de controle de estímulos e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Estímulos discriminativos, no estudo de controle de estímulos e.
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Estímulos discriminativos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Estímulos discriminativos sustenta a prática realizada de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Estímulos discriminativos, como se faz em controle de estímulos e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Estímulos discriminativos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 4. TRANSFERÊNCIAS DE CONTROLE
 
@@ -230,25 +230,25 @@ e o novo assumindo sozinho a ocasião — o comportamento acontecendo sob o est�
 
 forma de troca de endereço: o comportamento construído no treino migra para o controle da vida — a aula inteira converge para este gesto, que é o momento em que o plano se retira do cenário e o ambiente assume. Para o aluno, o desenho declara a transferência do caso: os estímulos nomeados por fase, o esvanecimento desenhado e a fluência conferida prevista.
 
-Por fim, as transferências ensinam que mudar de endereço é um processo: apresentar, esvanecer e conferir — o comportamento migra sem se perder no caminho. Dessa forma, Transferências de controle — trabalhado aqui a partir de controle de estímulos e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, as transferências ensinam que mudar de endereço é um processo: apresentar, esvanecer e conferir — o comportamento migra sem se perder no caminho. Esse cuidado com Transferências de controle sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Transferências de controle no contexto de controle de estímulos e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Transferências de controle dentro de controle de estímulos e também protege
+o planejamento e a condução do trabalho profissional. Esse cuidado com Transferências de controle sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse aprofundamento em Transferências de controle dentro de controle de estímulos e também protege
 
-o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Transferências de controle, no estudo de controle de estímulos e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Dessa forma, Transferências de controle deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente.
 
 5. INDEPENDÊNCIA COMO OBJETIVO
 
-Controle bem transferido é independência — e independência é o objetivo de muitos treinos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o produto da transferência é a pessoa dispensando o plano. A independência se verifica nos sinais: o comportamento acontecendo sob os estímulos naturais sem a dica do terapeuta —; a discriminação mantida
+Critério claro orienta intervenções seguras com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o produto da transferência é a pessoa dispensando o plano. A independência se verifica nos sinais: o comportamento acontecendo sob os estímulos naturais sem a dica do terapeuta —; a discriminação mantida
 
 nos cenários novos —; e o treino desenhado para a sua própria retirada, com o esvanecimento cumprido. Cada sinal corresponde a um gesto da aula funcionando: o discriminativo natural, a transferência conferida, o andaime retirado. Note que a tese fecha o arco com a generalização: a independência é a mudança que se mantém e se generaliza tornada pessoa — o comportamento certo no lugar certo.
 
 sem ninguém comandando. A aula seguinte desenha o repertório completo que a independência sustenta: o treino de habilidades. Para o aluno, a verificação final é a da independência: este treino desenha a sua retirada — com o controle transferido aos estímulos naturais e conferido nos marcos? Por fim, a independência fecha a aula ligando transferência a autonomia: o controle bem transferido dispensa
 
-o controlador — a independência é o objetivo cumprido. Dessa forma, Independência como objetivo — trabalhado aqui a partir de controle de estímulos e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Independência como objetivo no contexto de controle de estímulos e.
+o controlador — a independência é o objetivo cumprido. Dessa forma, Independência como objetivo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Independência como objetivo com método ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Independência como objetivo dentro de controle de estímulos e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Independência como objetivo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo.
 
-Esse cuidado com Independência como objetivo, no estudo de controle de estímulos e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Independência como objetivo em controle de estímulos e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Dessa forma, Independência como objetivo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado com método de forma consistente. Esse cuidado constante com Independência como objetivo em controle de estímulos e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,14 +256,14 @@ Construa o sistema de controle de estímulos completo de um comportamento fictí
 
 O desenho deve demonstrar a troca de endereço sem perda. Em seguida, tome um comportamento fictício sob andaime artificial e produza sua retirada completa: os degraus do esvanecimento nomeados com os marcos de conferência correspondentes. A retirada deve terminar como independência verificada. Por último, redija um parágrafo sobre a independência como objetivo do treino, declarando a transferência que você desenhará
 
-primeiro. O parágrafo deve concluir com a pergunta de endereço aplicada ao próximo comportamento que você instalar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de controle de estímulos e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+primeiro. O parágrafo deve concluir com a pergunta de endereço aplicada ao próximo comportamento que você instalar. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Atividade e leitura no contexto de controle de estímulos e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de controle de estímulos e, sustenta uma prática mais consistente, porque organiza a observação.
+Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo com constância. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas.
 
-orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em controle de estímulos e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de controle de
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura dentro de controle de
 
 estímulos e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em controle de estímulos e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`TREINO DE HABILIDADES
+  `TREINO DE HABILIDADES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -325,7 +325,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. CADA HABILIDADE AMPLIA O REPERTÓRIO DE VIDA
 
-Habilidades treinadas ampliam autonomia — e autonomia ampliada melhora vidas. Cada habilidade conquistada amplia o repertório de vida. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a soma das habilidades é a vida ampliada. A ampliação se verifica na cadeia: a habilidade inaugural conquistada destravando a participação nos cenários —.
+Supervisão adequada sustenta a prática consistente ao longo do tempo. Limites claros protegem o atendimento realizado com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a soma das habilidades é a vida ampliada. A ampliação se verifica na cadeia: a habilidade inaugural conquistada destravando a participação nos cenários —.
 
 a segunda habilidade construindo sobre a fluência da primeira —; e o repertório completo sustentando a vida que a pessoa escolheu viver. Cada elo é um treino funcionando: a análise, a modelagem, a prática, o reforçamento, a generalização. Note que a tese fecha o arco com o controle de estímulos: a independência desenhada na aula anterior é a forma situacional
 
@@ -333,9 +333,9 @@ da autonomia que o treino produz em repertório — o comportamento certo no lug
 
 Por fim, o treino fecha a aula ligando repertório a vida: cada habilidade conquistada amplia — a soma é a autonomia tornada cotidiano. Dessa forma, Cada habilidade amplia o — trabalhado aqui a partir de treino de habilidades — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a condução do trabalho profissional. Ao aprofundar Cada habilidade amplia o no contexto de treino de habilidades, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cada habilidade amplia o, no estudo de treino de habilidades, sustenta uma
+e a condução do trabalho profissional. Ao aprofundar Cada habilidade amplia o repertório de vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Esse cuidado com Cada habilidade amplia o, no estudo de treino de habilidades, sustenta uma
 
-prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cada habilidade amplia o, como se faz em treino de habilidades, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cada habilidade amplia o repertório de vida significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de treino de habilidades, o aluno 
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em treino de habilidades, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de treino de habilidades
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em treino de habilidades que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`MANEJO DE COMPORTAMENTOS DESAFIANTES
+  `MANEJO DE COMPORTAMENTOS DESAFIANTES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ANÁLISE, PREVENÇÃO, ENSINO E SEGURANÇA
 
-Comportamentos desafiantes se manejam com análise funcional, prevenção, ensino de alternativas e segurança. A aula apresenta procedimentos de manejo, hierarquias de resposta e cuidados com dignidade. Manejar bem protege todos — e proteção é prioridade absoluta. Segurança e respeito orientam qualquer resposta profissional. Comportamentos desafiantes se manejam com análise funcional, prevenção, ensino de alternativas e segurança. Essa é a enumeração
+Comportamentos desafiantes se manejam com análise funcional, prevenção, ensino de alternativas e segurança. A aula apresenta procedimentos de manejo, hierarquias de resposta e cuidados com dignidade. Manejar bem protege todos — e proteção é prioridade absoluta. Segurança e respeito orientam qualquer resposta profissional. Revisar condutas com honestidade fortalece a competência técnica com método de forma consistente. Essa é a enumeração
 
 inaugural do texto-base, e os seus quatro gestos formam o protocolo completo do manejo. A análise funcional é o primeiro gesto: a função do comportamento desafiante nomeada e testada — o que ele obtém, evita ou comunica — a hipótese que desenha todo o resto do protocolo. A prevenção é o segundo gesto: os antecedentes redesenhados para que o comportamento
 
@@ -366,7 +366,7 @@ a moldura que governa os três gestos anteriores. Note que a enumeração funda 
 
 protocolo: os quatro gestos estão desenhados — com a análise funcional nomeada primeiro? Por fim, o manejo ensina que proteger é um protocolo: analisar, prevenir, ensinar e assegurar — os quatro gestos formam a resposta completa. Dessa forma, Análise, prevenção, ensino e — trabalhado aqui a partir de manejo de comportamentos desafiantes — deixa de ser apenas um conteúdo da
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Análise, prevenção, ensino e no contexto de manejo de comportamentos desafiantes, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Análise, prevenção, ensino e segurança, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. PROCEDIMENTOS DE MANEJO
 
@@ -412,7 +412,7 @@ aprofundamento em Cuidados com a dignidade dentro de manejo de comportamentos de
 
 5. PROTEÇÃO COMO PRIORIDADE ABSOLUTA
 
-Manejar bem protege todos — e proteção é prioridade absoluta. Segurança e respeito orientam qualquer resposta profissional. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de ensino inteiro. A proteção se verifica na cadeia: a análise funcional nomeando a função —; a prevenção redesenhando os antecedentes —.
+Escuta atenta evita equívocos frequentes com método de forma consistente. Formação continuada sustenta o exercício profissional diário. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de ensino inteiro. A proteção se verifica na cadeia: a análise funcional nomeando a função —; a prevenção redesenhando os antecedentes —.
 
 o ensino instalando a alternativa —; a escada governando as respostas —; e a dignidade moldurando o conjunto. Cada elo protege um destinatário: a pessoa protegida pela análise e pela dignidade; os outros protegidos pela prevenção; a equipe protegida pelo protocolo. Note que a tese fecha o arco com as ferramentas: os procedimentos de ensino produzem repertórios —; o manejo
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de manejo de comportamentos desafi
 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em manejo de comportamentos desafiantes, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de manejo de
 
-comportamentos desafiantes também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em manejo de comportamentos desafiantes que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+comportamentos desafiantes também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em manejo de comportamentos desafiantes que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

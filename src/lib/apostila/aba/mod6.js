@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`AUTORREGULAÇÃO E AUTOMONITORAMENTO
+  `AUTORREGULAÇÃO E AUTOMONITORAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. OBSERVAR OS PRÓPRIOS COMPORTAMENTOS
 
-Autogestão começa com observação: registrar próprios comportamentos, gatilhos e consequências. A aula apresenta técnicas de automonitoramento, definição de metas pessoais e avaliação de progresso autogerido. Quem se observa com método se gerencia melhor — e autogestão é liberdade prática. Dados pessoais bem registrados orientam ajustes constantes. Autogestão começa com observação: registrar próprios comportamentos, gatilhos e consequências. Essa é a definição inaugural do texto-base, e a
+Autogestão começa com observação: registrar próprios comportamentos, gatilhos e consequências. A aula apresenta técnicas de automonitoramento, definição de metas pessoais e avaliação de progresso autogerido. Quem se observa com método se gerencia melhor — e autogestão é liberdade prática. Dados pessoais bem registrados orientam ajustes constantes. Registro cuidadoso sustenta boas decisões tomadas ao longo do tempo. Essa é a definição inaugural do texto-base, e a
 
 sua tríade — comportamentos, gatilhos, consequências — forma o diário da autogestão. O registrar comportamentos é o primeiro gesto: a própria ação anotada no momento ou logo após — a frequência, a duração, a forma — o registro da aula de métodos aplicado à própria vida. Os gatilhos são o segundo elemento: os antecedentes que anunciam a ocasião — o lugar, a hora, a emoção.
 
@@ -54,7 +54,7 @@ Avaliação de progresso autogerido completa a apresentação do texto-base, e e
 
 e o ajuste decidido — a meta mantida, a dose intensificada ou o desenho revisto, com o registro da decisão. Cada gesto é o sistema de avaliação continuada em primeira pessoa: coletar, ler e decidir sobre a própria vida. Note que a avaliação autogerida fecha o ciclo da observação: o diário que instruiu a meta agora a verifica — a pessoa dispõe do antes e
 
-do depois com a mesma régua, exatamente a linha de base aplicada a si mesma. Para o aluno, o desenho declara a avaliação do caso: o gráfico instalado, a leitura agendada e o ajuste decidido com a justificativa registrada. Por fim, a avaliação ensina que progredir se verifica: graficar, ler e ajustar — o progresso autogerido é o progresso medido pela própria pessoa. Dessa forma.
+do depois com a mesma régua, exatamente a linha de base aplicada a si mesma. Para o aluno, o desenho declara a avaliação do caso: o gráfico instalado, a leitura agendada e o ajuste decidido com a justificativa registrada. Observação metódica reduz riscos desnecessários no atendimento. Escuta atenta evita equívocos frequentes com método de forma consistente ao longo do tempo.
 
 Avaliação de progresso autogerido — trabalhado aqui a partir de autorregulação e automonitoramento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliação de progresso autogerido no contexto de autorregulação e automonitoramento, o aluno amplia seu repertório de leitura da realidade clínica e
 
@@ -64,7 +64,7 @@ e automonitoramento, sustenta uma prática mais consistente, porque organiza a o
 
 5. AUTOGESTÃO É LIBERDADE PRÁTICA
 
-Quem se observa com método se gerencia melhor — e autogestão é liberdade prática. Dados pessoais bem registrados orientam ajustes constantes. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a observação metódica é a forma prática da liberdade. A liberdade se verifica nos sinais: o comportamento governado pelas contingências desenhadas.
+Decisões fundamentadas protegem a pessoa atendida e o profissional com método de forma consistente. Escuta protege o vínculo de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a observação metódica é a forma prática da liberdade. A liberdade se verifica nos sinais: o comportamento governado pelas contingências desenhadas.
 
 e não pelos impulsos do momento —; os ajustes decididos pelos dados do diário, e não pelo humor do dia —; e a direção sustentada pelas metas definidas operacionalmente. Cada sinal corresponde a um gesto da aula funcionando: observar, definir, avaliar. Note que a tese fecha o arco com o sistema inteiro: a pessoa que se observa com método dispõe, sobre si mesma.
 
@@ -89,13 +89,13 @@ e leitura no contexto de autorregulação e automonitoramento, o aluno amplia se
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de autorregulação e automonitoramento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em autorregulação e automonitoramento.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em autorregulação e automonitoramento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`CONTROLE DE ESTÍMULOS NO COTIDIANO
+  `CONTROLE DE ESTÍMULOS NO COTIDIANO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O COTIDIANO REDESENHADO
 
-O cotidiano se redesenha para apoiar mudanças: organizar ambientes, reduzir gatilhos, criar pistas de comportamentos desejados. A aula apresenta técnicas de controle de estímulos aplicadas à rotina — trabalho, casa, saúde. Ambientes redesenhados trabalham a favor — e a favor é mais fácil que contra. O cotidiano se redesenha para apoiar mudanças: organizar ambientes, reduzir gatilhos, criar pistas de comportamentos desejados.
+O cotidiano se redesenha para apoiar mudanças: organizar ambientes, reduzir gatilhos, criar pistas de comportamentos desejados. A aula apresenta técnicas de controle de estímulos aplicadas à rotina — trabalho, casa, saúde. Ambientes redesenhados trabalham a favor — e a favor é mais fácil que contra. Teoria orienta a prática cotidiana realizada de forma consistente com registro cuidadoso ao longo do tempo.
 
 O organizar ambientes é o primeiro verbo: os cenários da rotina rearranjados — os materiais à mão, os lugares preparados, os obstáculos removidos — o ambiente físico desenhado para a ocasião do comportamento novo. O reduzir gatilhos é o segundo verbo: os estímulos que disparam o comportamento antigo identificados e diminuídos — a pessoa, o lugar, o horário retirados da exposição ou esvaziados da força.
 
@@ -129,15 +129,15 @@ pistas do comportamento desejado multiplicadas — os lembretes visíveis, os ma
 
 Note que os dois movimentos são a versão cotidiana da prevenção do manejo: o ambiente redesenhado antes do episódio — a pessoa se tornando a arquiteta dos próprios antecedentes, exatamente a autogestão em forma de cenografia. Para o aluno, o desenho declara os dois movimentos do caso: os gatilhos reduzidos nomeados com as exposições correspondentes e as pistas criadas instaladas.
 
-Por fim, os movimentos ensinam que redesenhar é esvaziar e assinalar: retirar o antigo, instalar o novo — o cenário trabalha a favor pela soma dos dois gestos. Dessa forma, Reduzir gatilhos e criar — trabalhado aqui a partir de controle de estímulos no — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os movimentos ensinam que redesenhar é esvaziar e assinalar: retirar o antigo, instalar o novo — o cenário trabalha a favor pela soma dos dois gestos. Dessa forma, Reduzir gatilhos e criar pistas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Reduzir gatilhos e criar no contexto de controle de estímulos no, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Reduzir gatilhos e criar, no estudo de controle de estímulos no.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Reduzir gatilhos e criar pistas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Reduzir gatilhos e criar pistas com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Reduzir gatilhos e criar, como se faz em controle de estímulos no, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Reduzir gatilhos e criar pistas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. AMBIENTES A FAVOR
 
-Ambientes redesenhados trabalham a favor — e a favor é mais fácil que contra. Essa é a tese de fechamento do texto-base, e este tópico a formula na sua consequência: a facilidade é o produto do redesenho bem feito. A facilidade se verifica nos sinais: o comportamento desejado acontecendo com o menor esforço de vontade — o cenário empurrando na direção certa —.
+Estudo contínuo qualifica a prática profissional com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula na sua consequência: a facilidade é o produto do redesenho bem feito. A facilidade se verifica nos sinais: o comportamento desejado acontecendo com o menor esforço de vontade — o cenário empurrando na direção certa —.
 
 o comportamento antigo rareando pela ausência dos seus gatilhos —; e a manutenção sustentada sem a luta diária contra o ambiente. Cada sinal corresponde a um verbo da tríade funcionando: a organização, a redução, a criação de pistas. Note que a tese inverte a moral ingênua do esforço: a mudança que depende só da força de vontade luta contra o
 
@@ -176,13 +176,13 @@ Ao aprofundar Atividade e leitura no contexto de controle de estímulos no, o al
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em controle de estímulos no, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de controle de
 
 estímulos no também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em controle de estímulos no que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`CONTRATOS COMPORTAMENTAIS
+  `CONTRATOS COMPORTAMENTAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ACORDOS ESCRITOS DE MUDANÇA
 
-Contratos comportamentais — acordos escritos com metas, reforços e consequências — formalizam compromissos de mudança. A aula apresenta formatos de contrato, negociação de termos e manutenção de acordos. Contratos claros sustentam compromissos — e compromissos sustentados mudam hábitos. Acordos escritos facilitam o acompanhamento mútuo dos compromissos. Contratos comportamentais — acordos escritos com metas, reforços e consequências — formalizam compromissos de mudança.
+Contratos comportamentais — acordos escritos com metas, reforços e consequências — formalizam compromissos de mudança. A aula apresenta formatos de contrato, negociação de termos e manutenção de acordos. Contratos claros sustentam compromissos — e compromissos sustentados mudam hábitos. Acordos escritos facilitam o acompanhamento mútuo dos compromissos. Registro cuidadoso sustenta boas decisões tomadas com método de forma consistente ao longo do tempo.
 
 Essa é a definição inaugural do texto-base, e a sua enumeração — metas, reforços, consequências — forma o esqueleto do acordo completo. As metas são o primeiro elemento: os comportamentos-alvo nomeados com a definição operacional — o que cada parte espera que aconteça, com a régua correspondente. Os reforços são o segundo elemento: as consequências positivas contingentes ao cumprimento — o
 
@@ -238,7 +238,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. COMPROMISSOS SUSTENTADOS MUDAM HÁBITOS
 
-Contratos claros sustentam compromissos — e compromissos sustentados mudam hábitos. Acordos escritos facilitam o acompanhamento mútuo dos compromissos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a clareza escrita é a sustentação do hábito. A sustentação se verifica nos sinais: as metas claras com os reforços contingentes executados —; as revisões
+A supervisão protege a prática realizada ao longo do tempo. Critério claro evita erros ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a clareza escrita é a sustentação do hábito. A sustentação se verifica nos sinais: as metas claras com os reforços contingentes executados —; as revisões
 
 acontecendo com os ajustes registrados —; e o acompanhamento mútuo facilitado pelo documento partilhado. Cada sinal corresponde a um elemento do esqueleto funcionando: a meta, o reforço, a consequência proporcional. Note que a tese fecha o arco com a formalização: o acordo escrito não é burocracia — é o dispositivo que sustenta o compromisso quando a motivação oscila. A aula seguinte desenha
 
@@ -263,13 +263,13 @@ Ao aprofundar Atividade e leitura no contexto de contratos comportamentais, o al
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de contratos comportamentais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de contratos comportamentais.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em contratos comportamentais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PREVENÇÃO DE RECAÍDAS
+  `PREVENÇÃO DE RECAÍDAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. RECAÍDAS SE PREVINEM COM PLANEJAMENTO
 
-Recaídas fazem parte de mudanças — e se previnem com planejamento. A aula apresenta análise de situações de risco, planos de enfrentamento e retomada pós-recaída. Prevenir recaídas é preservar investimentos — e preservar investimentos motiva continuar. Recaídas bem analisadas ensinam para as próximas tentativas. Recaídas fazem parte de mudanças — e se previnem com planejamento. Essa é a tese de abertura do texto-base.
+Recaídas fazem parte de mudanças — e se previnem com planejamento. A aula apresenta análise de situações de risco, planos de enfrentamento e retomada pós-recaída. Prevenir recaídas é preservar investimentos — e preservar investimentos motiva continuar. Recaídas bem analisadas ensinam para as próximas tentativas. Limites claros protegem o atendimento realizado com método de forma consistente. Essa é a tese de abertura do texto-base.
 
 e a sua primeira metade — fazem parte — instala a normalidade do fenômeno sobre a qual o planejamento opera. A normalidade é a primeira ideia: a recaída não é o fracasso da mudança — é um evento esperado do percurso, previsto no desenho exatamente como as recaídas desenhadas no módulo de persistência. A prevenção é a segunda ideia: o
 
@@ -277,9 +277,9 @@ evento esperado se desenha contra ele — as situações de risco nomeadas, os p
 
 os planos de enfrentamento e a retomada pós-recaída são os três gestos do planejamento preventivo operacionalizados. Para o aluno, a pergunta inaugural diante da mudança em curso é a da prevenção: as situações de risco estão nomeadas — com os planos correspondentes escritos? Por fim, a prevenção ensina que recaída se desenha contra: esperada, nomeada e planejada — o evento previsto é o evento governado.
 
-Dessa forma, Recaídas se previnem com — trabalhado aqui a partir de prevenção de recaídas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Recaídas se previnem com no contexto de prevenção de recaídas, o aluno amplia seu repertório
+Investir tempo em Recaídas se previnem com planejamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Recaídas se previnem com no contexto de prevenção de recaídas, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Recaídas se previnem com dentro de prevenção de recaídas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Recaídas se previnem com planejamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 2. ANÁLISE DE SITUAÇÕES DE RISCO
 
@@ -289,11 +289,11 @@ história marca como perigosos —; e a hierarquização dos riscos — os cená
 
 revelou os gatilhos agora desenha os cenários — a observação pessoal alimenta a prevenção com a mesma evidência. Para o aluno, o desenho declara a análise do caso: as recaídas reconstruídas, os cenários mapeados e a hierarquia ordenada com as justificativas correspondentes. Por fim, a análise ensina que risco se mapeia: passado reconstruído, futuro projetado — o cenário nomeado é o cenário governável. Dessa forma.
 
-Análise de situações de — trabalhado aqui a partir de prevenção de recaídas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Análise de situações de no contexto de prevenção de recaídas, o aluno amplia seu repertório de leitura da realidade clínica e
+Esse cuidado com Análise de situações de risco sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Análise de situações de no contexto de prevenção de recaídas, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Análise de situações de, no estudo de prevenção de recaídas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Análise de situações de, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Análise de situações de risco significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Análise de situações de, como se faz em
 
-prevenção de recaídas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Análise de situações de dentro de prevenção de recaídas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+prevenção de recaídas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Análise de situações de risco também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 3. PLANOS DE ENFRENTAMENTO
 
@@ -325,7 +325,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. PRESERVAR INVESTIMENTOS MOTIVA CONTINUAR
 
-Prevenir recaídas é preservar investimentos — e preservar investimentos motiva continuar. Recaídas bem analisadas ensinam para as próximas tentativas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a prevenção é a contabilidade moral do esforço. A preservação se verifica nos sinais: a recaída contida pelo plano de enfrentamento executado —; o episódio
+Decisões fundamentadas protegem a pessoa atendida e o profissional com método. Escuta atenta evita equívocos frequentes de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a prevenção é a contabilidade moral do esforço. A preservação se verifica nos sinais: a recaída contida pelo plano de enfrentamento executado —; o episódio
 
 retomado sem a perda do percurso acumulado —; e a motivação sustentada pelo investimento visível no gráfico pessoal. E o ensino se verifica no produto: a cadeia reconstruída redesenhando a prevenção seguinte — cada tentativa mais desenhada que a anterior. Note que a tese fecha o arco com a normalidade inaugural: a recaída esperada, mapeada, enfrentada e processada é o investimento preservado — a
 
@@ -350,13 +350,13 @@ e leitura no contexto de prevenção de recaídas, o aluno amplia seu repertóri
 favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em prevenção de recaídas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de prevenção de recaídas
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em prevenção de recaídas que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`GENERALIZAÇÃO PARA A VIDA DIÁRIA
+  `GENERALIZAÇÃO PARA A VIDA DIÁRIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. MUDANÇAS QUE HABITAM A VIDA INTEIRA
 
-Hábitos mudam de verdade quando se generalizam para a vida diária inteira — todos os contextos e horários. A aula apresenta estratégias de generalização, manutenção de longo prazo e celebração de progressos. Generalizar é o destino de toda mudança — e destino alcançado é vida diferente. Hábitos mudam de verdade quando se generalizam para a vida diária inteira — todos os contextos e horários.
+Hábitos mudam de verdade quando se generalizam para a vida diária inteira — todos os contextos e horários. A aula apresenta estratégias de generalização, manutenção de longo prazo e celebração de progressos. Generalizar é o destino de toda mudança — e destino alcançado é vida diferente. A responsabilidade ética orienta cada decisão, do planejamento inicial ao encerramento cuidadoso do acompanhamento ao longo do tempo.
 
 Essa é a definição inaugural do texto-base, e a sua cláusula — de verdade quando — instala o critério final da mudança: a generalização como a prova. O generalizar é a primeira ideia: o hábito novo aparece além do cenário de construção — os contextos variados, os horários diversos, as companhias diferentes — a transferência como a assinatura da mudança real.
 
@@ -366,7 +366,7 @@ A vida inteira é a segunda ideia: não um cenário a mais, e sim o cotidiano co
 
 em todos os contextos e horários — com os dados da transferência correspondentes? Por fim, a generalização ensina que mudar de verdade é habitar: o hábito em todos os cenários da vida — a transferência é a prova da mudança. Dessa forma, Mudanças que habitam a — trabalhado aqui a partir de generalização para a vida — deixa de ser apenas um
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Mudanças que habitam a no contexto de generalização para a vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Mudanças que habitam a vida inteira, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. ESTRATÉGIAS DE GENERALIZAÇÃO
 
@@ -412,7 +412,7 @@ para a vida, significa construir uma base sólida para as próximas etapas da fo
 
 5. VIDA DIFERENTE COMO DESTINO
 
-Generalizar é o destino de toda mudança — e destino alcançado é vida diferente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo de autogestão e do arco das aplicações. O destino se verifica nos sinais: os hábitos habitando todos os contextos e horários —; a manutenção de longo
+Escuta atenta evita conclusões apressadas e injustas de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo de autogestão e do arco das aplicações. O destino se verifica nos sinais: os hábitos habitando todos os contextos e horários —; a manutenção de longo
 
 prazo sustentada pelos reforços naturais —; e a vida diferente como o produto acumulado das mudanças generalizadas. Cada sinal corresponde a um gesto funcionando: a estratégia, a manutenção, a celebração. Note que a tese fecha o arco inteiro do curso de aplicações: da mecânica do comportamento ao hábito que habita a vida — o sistema completo, dos princípios à autogestão.
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de generalização para a vida, o 
 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de generalização para a vida também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de generalização para a vida.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em generalização para a vida que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em generalização para a vida que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

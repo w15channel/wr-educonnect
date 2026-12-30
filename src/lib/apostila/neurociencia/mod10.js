@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ESTUDOS DE CASO
+  `ESTUDOS DE CASO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ANALISAR COM DUPLA LEITURA
 
-Estudos de caso integram a formação: analisar problemas com leitura neural e comportamental, planejar intervenções baseadas em evidências e avaliar resultados. A aula apresenta casos-tipo multidisciplinares e discussões com método. Casos estudados com rigor formam profissionais que decidem com segurança científica. Estudos de caso integram a formação: analisar problemas com leitura neural e comportamental, planejar intervenções baseadas em evidências e avaliar resultados.
+Estudos de caso integram a formação: analisar problemas com leitura neural e comportamental, planejar intervenções baseadas em evidências e avaliar resultados. A aula apresenta casos-tipo multidisciplinares e discussões com método. Casos estudados com rigor formam profissionais que decidem com segurança científica. Limites bem definidos protegem a relação de trabalho e preservam a autonomia de todas as pessoas envolvidas ao longo do tempo.
 
 Essa é a enumeração inaugural do texto-base, e o seu primeiro verbo abre o método que a aula detalha. A análise é a primeira ideia: o problema do caso lido antes de qualquer intervenção desenhada — a história completa nomeada nos seus elementos. A dupla leitura é a segunda ideia: o neural e o comportamental sobrepostos no mesmo caso — o circuito e
 
@@ -58,13 +58,13 @@ método conferindo as decisões contra os princípios do curso. Cada elemento é
 
 juntas pela primeira vez. Para o aluno, o desenho declara o treino do caso: os tipos nomeados por território e as discussões correspondentes agendadas com os papéis distribuídos e registrados. Por fim, os casos ensinam que integrar se treina por paradigmas discutidos: apresentar no método, cruzar decisões — a síntese calibrada é o olhar do grupo tornado critério do profissional.
 
-Dessa forma, Casos-tipo e discussões com — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Casos-tipo e discussões com no contexto de estudos de caso, o aluno amplia seu repertório
+Investir tempo em Casos-tipo e discussões com método significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Casos-tipo e discussões com no contexto de estudos de caso, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Casos-tipo e discussões com, no estudo de estudos de caso, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Casos-tipo e discussões com método significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. DECIDIR COM SEGURANÇA CIENTÍFICA
 
-Casos estudados com rigor formam profissionais que decidem com segurança científica. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a segurança é o método aplicado tornado decisão confiável. A segurança se verifica nos sinais: cada caso sendo analisado nas duas leituras antes do plano desenhado —; as intervenções sendo planejadas sobre as
+Cuidado contínuo traz clareza de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a segurança é o método aplicado tornado decisão confiável. A segurança se verifica nos sinais: cada caso sendo analisado nas duas leituras antes do plano desenhado —; as intervenções sendo planejadas sobre as
 
 evidências nomeadas com os marcos instalados —; e os resultados sendo avaliados na proporcionalidade que a medida permite afirmar. Cada sinal corresponde a um tempo do método funcionando: analisar, planejar, avaliar. Note que a tese fecha o arco com a enumeração inaugural: analisar, planejar e avaliar nos três tempos são exatamente a segurança científica que o fecho promete — o método e a decisão
 
@@ -89,13 +89,13 @@ de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma 
 padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estudos de caso, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estudos de caso.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de estudos de caso também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
-`ÉTICA E RESPONSABILIDADE
+  `ÉTICA E RESPONSABILIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. QUATRO RESPONSABILIDADES
 
-A prática em neurociência comporta responsabilidades: consentimento, privacidade neural, escopos de atuação, comunicação honesta. A aula revisa códigos éticos, dilemas contemporâneos — neuroenhancement, dados cerebrais — e deveres profissionais. Ética praticada protege pessoas — e a confiança pública na ciência. A prática em neurociência comporta responsabilidades: consentimento, privacidade neural, escopos de atuação, comunicação honesta. Essa é a enumeração inaugural do texto-base.
+A prática em neurociência comporta responsabilidades: consentimento, privacidade neural, escopos de atuação, comunicação honesta. A aula revisa códigos éticos, dilemas contemporâneos — neuroenhancement, dados cerebrais — e deveres profissionais. Ética praticada protege pessoas — e a confiança pública na ciência. Limites claros protegem o atendimento realizado com método com critério ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e as suas quatro responsabilidades formam o desenho ético que a aula revisa. O consentimento é a primeira responsabilidade: a pessoa informada e escolhendo cada procedimento — os termos, os riscos e os usos dos dados nomeados antes de qualquer registro. A privacidade neural é a segunda responsabilidade: o dado cerebral tratado como o mais íntimo que existe — a informação da mente protegida
 
@@ -151,7 +151,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. CONFIANÇA PÚBLICA PROTEGIDA
 
-Ética praticada protege pessoas — e a confiança pública na ciência. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a dupla proteção é a moldura ética vista dos dois lados do encontro. A proteção se verifica nos sinais: as pessoas consentindo, privadas e seguras nos procedimentos desenhados —; os dilemas sendo julgados com os princípios
+Critério claro orienta intervenções seguras com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a dupla proteção é a moldura ética vista dos dois lados do encontro. A proteção se verifica nos sinais: as pessoas consentindo, privadas e seguras nos procedimentos desenhados —; os dilemas sendo julgados com os princípios
 
 nomeados antes da decisão tomada —; e a confiança pública na ciência sendo sustentada exatamente pela moldura que protege os participantes. Cada sinal corresponde a uma responsabilidade funcionando: consentir, guardar, delimitar, comunicar. Note que a tese fecha o arco com a enumeração inaugural: consentimento, privacidade neural, escopos e comunicação honesta são exatamente a dupla proteção que o fecho promete — a ética e a confiança
 
@@ -176,13 +176,13 @@ de ética e responsabilidade — deixa de ser apenas um conteúdo da aula e se t
 riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em ética e responsabilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ética e responsabilidade também protege o
 
 aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de ética e responsabilidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`NEUROCIÊNCIA E PRÁTICA BASEADA EM EVIDÊNCIAS
+  `NEUROCIÊNCIA E PRÁTICA BASEADA EM EVIDÊNCIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. UMA FONTE, NUNCA A ÚNICA
 
-Neurociência integra-se à prática baseada em evidências — como uma das fontes, nunca a única. A aula trabalha a integração entre dados neurais, evidências clínicas, experiência e preferências das pessoas. Integrar bem é a maturidade profissional — e maturidade cuida melhor. Neurociência integra-se à prática baseada em evidências — como uma das fontes, nunca a única. Essa é a definição inaugural do texto-base.
+Neurociência integra-se à prática baseada em evidências — como uma das fontes, nunca a única. A aula trabalha a integração entre dados neurais, evidências clínicas, experiência e preferências das pessoas. Integrar bem é a maturidade profissional — e maturidade cuida melhor. Registro cuidadoso sustenta decisões clínicas de forma consistente com registro cuidadoso ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e a sua cláusula final forma a regra de integração que a aula detalha. O integra-se é a primeira ideia: a neurociência entrando no plano de cuidado como uma das vozes — os dados neurais somando-se às outras fontes na mesma mesa de decisão. O uma das fontes é a segunda ideia: a proporcionalidade nomeada da contribuição — o circuito informando o desenho.
 
@@ -190,7 +190,7 @@ e não ditando a conduta inteira. E o nunca a única é a terceira ideia, nomead
 
 pessoas é o gesto desdobrado. A aula inteira é o desenho da maturidade profissional tornado método de integração. Para o aluno, a pergunta inaugural diante do plano é a da fonte única: a neurociência está informando sem ditar — com as outras fontes nomeadas na mesma mesa antes da decisão tomada? Por fim, a integração ensina que a fonte neural é uma voz entre vozes:
 
-somar sem ditar — a prática baseada em evidências é a mesa onde nenhuma fonte decide sozinha. Dessa forma, Uma fonte, nunca a — trabalhado aqui a partir de neurociência e prática baseada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Uma fonte.
+somar sem ditar — a prática baseada em evidências é a mesa onde nenhuma fonte decide sozinha. Dessa forma, Uma fonte, nunca a única deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Uma fonte.
 
 nunca a no contexto de neurociência e prática baseada, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Uma fonte, nunca a em neurociência e prática baseada faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
@@ -216,11 +216,11 @@ a evidência clínica desenhada ao lado — o desfecho comprovado pesando na mes
 
 o ensaio prova, a convergência sustenta — e a decisão segue a força da prova, não o brilho da imagem. A neurociência integrada é a que conhece o seu peso exato na balança. Para o aluno, o desenho declara a convivência do caso: os dados nomeados com as suas medidas e as evidências correspondentes pesando na mesma decisão registrada. Por fim.
 
-a convivência ensina que o neural informa e o clínico decide: a imagem sugere o caminho, o desfecho o confirma — a fonte integrada é a proporcionalidade tornado prescrição. Dessa forma, Dados neurais ao lado — trabalhado aqui a partir de neurociência e prática baseada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a convivência ensina que o neural informa e o clínico decide: a imagem sugere o caminho, o desfecho o confirma — a fonte integrada é a proporcionalidade tornado prescrição. Esse cuidado com Dados neurais ao lado das evidências sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Dados neurais ao lado no contexto de neurociência e prática baseada, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Dados neurais ao lado, como se faz em neurociência e prática baseada.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Dados neurais ao lado das evidências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Dados neurais ao lado das evidências com método ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Dados neurais ao lado dentro de neurociência e prática baseada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Dados neurais ao lado das evidências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 4. EXPERIÊNCIA E PREFERÊNCIAS
 
@@ -228,7 +228,7 @@ Experiência e preferências das pessoas completam a enumeração do texto-base,
 
 pessoa declarados — o que conta como vida boa governando os fins aos quais os meios se subordinam. Cada fonte é a integração em sua forma humana: a experiência calibra o desenho, a preferência decide o sentido — e nenhuma das duas é decorativa na mesa. Note que as duas fontes são as salvaguardas contra os dois reducionismos opostos: sem a experiência.
 
-o plano é o artigo aplicado cruamente; sem as preferências, o plano é a máquina aplicada à pessoa errada. A maturidade é o equilíbrio das quatro vozes com as duas humanas nomeadas primeiro. Para o aluno, o desenho declara as duas fontes do caso: a experiência nomeada no repertório do profissional e as preferências correspondentes declaradas pela pessoa no centro do plano. Por fim.
+o plano é o artigo aplicado cruamente; sem as preferências, o plano é a máquina aplicada à pessoa errada. A maturidade é o equilíbrio das quatro vozes com as duas humanas nomeadas primeiro. Limites bem definidos protegem a relação de trabalho e preservam a autonomia de todas as pessoas envolvidas. A prática consistente resulta de supervisão, estudo e reflexão com método.
 
 as fontes humanas ensinam que integrar é respeitar quem decide: o julgamento formado e, acima dele, os valores de quem vive o plano — a prescrição madura é a mesa onde a pessoa senta à cabeceira. Dessa forma, Experiência e preferências — trabalhado aqui a partir de neurociência e prática baseada — deixa de ser apenas um conteúdo da aula e se transforma em
 
@@ -238,7 +238,7 @@ prática baseada, sustenta uma prática mais consistente, porque organiza a obse
 
 5. MATURIDADE QUE CUIDA MELHOR
 
-Integrar bem é a maturidade profissional — e maturidade cuida melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a maturidade é a integração das quatro fontes tornado cuidado. O cuidar se verifica nos sinais: os dados neurais sendo pesados ao lado das evidências clínicas na mesma prescrição —; a
+Limites definidos protegem atendimentos de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a maturidade é a integração das quatro fontes tornado cuidado. O cuidar se verifica nos sinais: os dados neurais sendo pesados ao lado das evidências clínicas na mesma prescrição —; a
 
 experiência do profissional sendo conferida contra as sínteses recentes nos marcos do plano —; e as preferências da pessoa governando os fins de cada cuidado desenhado. Cada sinal corresponde a uma fonte funcionando na mesa: informar, provar, calibrar, preferir. Note que a tese fecha o arco com a definição inaugural: a neurociência como uma das fontes, nunca a única, é
 
@@ -263,13 +263,13 @@ prática baseada — deixa de ser apenas um conteúdo da aula e se transforma em
 riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de neurociência e prática baseada, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em neurociência e prática baseada.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de neurociência e prática baseada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
-`PROJETO APLICADO
+  `PROJETO APLICADO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. QUATRO TEMPOS DO PROJETO
 
-O projeto aplicado conduz à prática: problema escolhido, base científica consultada, intervenção planejada, avaliação definida. A aula apresenta critérios de projeto, implementação e documentação. Projeto aplicado é a formação em ação — e ações científicas transformam contextos. Projetos avaliados geram conhecimento útil a todos. O projeto aplicado conduz à prática: problema escolhido, base científica consultada, intervenção planejada, avaliação definida. Essa é a
+O projeto aplicado conduz à prática: problema escolhido, base científica consultada, intervenção planejada, avaliação definida. A aula apresenta critérios de projeto, implementação e documentação. Projeto aplicado é a formação em ação — e ações científicas transformam contextos. Projetos avaliados geram conhecimento útil a todos. Observação metódica reduz riscos desnecessários no atendimento com método com critério ao longo do tempo. Essa é a
 
 enumeração inaugural do texto-base, e os seus quatro tempos formam o desenho do conduzir que a aula detalha. O problema escolhido é o primeiro tempo: a situação real nomeada como o ponto de partida — o contexto concreto que o projeto vai atravessar com a sua pergunta desenhada. A base científica consultada é o segundo tempo: o estado da arte lido antes do desenho —
 
@@ -305,9 +305,9 @@ o que contará como efeito declarado antes do resultado conhecido. Cada gesto é
 
 A ordem dos tempos é a honestidade do desenho. Para o aluno, o desenho declara intervenção e avaliação do caso: o plano nomeado com a fidelidade desenhada e a conferência correspondente instalada declarada antes da execução. Por fim, os tempos finais ensinam que planejar é declarar a conferência: o gesto desenhado, a medida definida — o projeto honesto assina o
 
-seu critério antes de conhecer o seu resultado. Dessa forma, Intervenção planejada e avaliação — trabalhado aqui a partir de projeto aplicado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Intervenção planejada e avaliação no contexto de projeto aplicado.
+seu critério antes de conhecer o seu resultado. Dessa forma, Intervenção planejada e avaliação definida deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Intervenção planejada e avaliação definida de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Intervenção planejada e avaliação, no estudo de projeto aplicado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Intervenção planejada e avaliação definida sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 4. IMPLEMENTAÇÃO E DOCUMENTAÇÃO
 
@@ -325,7 +325,7 @@ se faz em projeto aplicado, significa construir uma base sólida para as próxim
 
 5. FORMAÇÃO EM AÇÃO
 
-Projeto aplicado é a formação em ação — e ações científicas transformam contextos. Projetos avaliados geram conhecimento útil a todos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a ação é a formação tornado transformação documentada do contexto. A transformação se verifica nos sinais: o problema escolhido sendo atravessado pelos quatro tempos desenhados —.
+Escuta atenta evita equívocos frequentes com método com critério ao longo do tempo. Critério claro orienta intervenções seguras com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a ação é a formação tornado transformação documentada do contexto. A transformação se verifica nos sinais: o problema escolhido sendo atravessado pelos quatro tempos desenhados —.
 
 a base consultada sustentando cada gesto da intervenção planejada —; e o conhecimento útil sendo gerado na avaliação documentada para todos os que virão depois. Cada sinal corresponde a um tempo funcionando: escolher, consultar, planejar, avaliar. Note que a tese fecha o arco com a enumeração inaugural: problema, base, intervenção e avaliação em quatro tempos são exatamente a formação em ação que o fecho promete
 
@@ -350,13 +350,13 @@ da aula e se transforma em critério permanente de qualidade para a leitura, o p
 estudo de projeto aplicado, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em projeto aplicado, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 Esse aprofundamento em Atividade e leitura dentro de projeto aplicado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em projeto aplicado faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-`PRÓXIMOS PASSOS
+  `PRÓXIMOS PASSOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CARREIRAS DESENHADAS
 
-Os próximos passos desenham carreiras científicas e aplicadas: especialização, pesquisa, prática supervisionada, divulgação. A aula sintetiza o curso e abre caminhos de desenvolvimento continuado. A formação termina; a busca científica continua — e buscar continuamente é o compromisso final. Carreiras científicas crescem com curiosidade constante. Os próximos passos desenham carreiras científicas e aplicadas: especialização, pesquisa, prática supervisionada, divulgação. Essa é
+Os próximos passos desenham carreiras científicas e aplicadas: especialização, pesquisa, prática supervisionada, divulgação. A aula sintetiza o curso e abre caminhos de desenvolvimento continuado. A formação termina; a busca científica continua — e buscar continuamente é o compromisso final. Carreiras científicas crescem com curiosidade constante. Limites claros protegem o atendimento realizado de forma consistente ao longo do tempo. Essa é
 
 a enumeração inaugural do texto-base, e os seus quatro caminhos formam o desenho do depois do curso que a aula detalha. A especialização é o primeiro caminho: o território de aprofundamento escolhido — a neurociência clínica, educacional, da decisão ou básica como a direção do desenvolvimento seguinte. A prática supervisionada é o terceiro caminho: a condução calibrada por outros olhares
 
@@ -412,7 +412,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. O COMPROMISSO DE BUSCAR
 
-A formação termina; a busca científica continua — e buscar continuamente é o compromisso final. Carreiras científicas crescem com curiosidade constante. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do curso inteiro: o buscar é o produto de todos os desenhos anteriores. O buscar se verifica nos sinais: a
+Registro claro sustenta decisões consistentes ao longo do tempo com método ao longo do tempo. Supervisão adequada sustenta a prática consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do curso inteiro: o buscar é o produto de todos os desenhos anteriores. O buscar se verifica nos sinais: a
 
 especialização sendo aprofundada nas rotinas de leitura e de formação desenhadas —; a pesquisa sendo produzida nos projetos aplicados dos contextos reais —; e a curiosidade constante sustentando a carreira inteira do profissional formado. Cada sinal corresponde a um caminho funcionando: especializar, pesquisar, supervisionar, divulgar. Note que a tese fecha o arco com a enumeração inaugural: especialização, pesquisa, prática supervisionada
 
@@ -436,5 +436,5 @@ critério permanente de qualidade para a leitura, o planejamento e a condução 
 
 prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em próximos passos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura
 
-dentro de próximos passos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em próximos passos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+dentro de próximos passos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em próximos passos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];
