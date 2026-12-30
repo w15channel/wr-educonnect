@@ -397,3 +397,54 @@ tópico), fechos-fragmento partidos entre parágrafos e parágrafos duplicados.
   após o deploy, é preciso **uma** rodada de sincronização ("Criar tarefas
   ausentes" / `syncCourseTasks`) para as apostilas corrigidas substituírem
   as versões antigas salvas.
+
+---
+
+## Auditoria das tarefas (1.125) — sentido e emendas
+
+Pergunta: as tarefas montadas têm sentido ou são palavras aleatórias?
+
+### Estrutura encontrada
+
+Cada tarefa = título + descrição (cabeçalho do módulo, lista das 5 aulas de
+referência, **"Atividade: {brief}"** e instrução de envio). Por módulo há
+5 tarefas: a primeira é o trabalho autoral original do módulo (brief em
+minúsculas, específico); as outras quatro ligam-se às aulas 1–4. A aula 5
+aparece na lista de conteúdos de referência de todas as cinco tarefas.
+
+### Veredito
+
+- **Não são palavras aleatórias.** Nos 19 cursos novos (arquivos
+  `*.tasks.ts`), os briefs são autorais e específicos (ex.: analisar três
+  conversas reais e classificá-las; montar exercício prático de modulação
+  da atenção) — leitura limpa, sem defeitos.
+- Nos 11 cursos antigos (TCC + 5 profissionalizantes + 5 educacionais), os
+  briefs são montados por gabarito (abertura + bloco central rotativo +
+  fechos de um banco de frases), com a aula, o módulo e o tema do curso
+  inseridos corretamente: **0 descasamentos** entre a aula citada no brief
+  e a aula da tarefa (415 tarefas verificadas), frases sempre completas,
+  nenhum fragmento pendurado. A repetição é de frases-modelo de instrução
+  entre tarefas — mesma classe de reuso já aceita nas apostilas.
+- **Defeito real encontrado: emenda gramatical.** A frase-tema do curso
+  (ex.: "a terapia comportamental") era inserida após preposições sem a
+  contração obrigatória: "domínio **de a** terapia", "compreensão **de o**
+  aconselhamento", "trabalhe **o tema a** terapia comportamental",
+  "conecte o tema **a a** psicanálise…" — 245 ocorrências em 193 briefs.
+
+### Correção aplicada
+
+245 substituições literais nos blueprints de `courseTasks.ts` (única fonte):
+"de {tema}" → "da/do {tema}", "o tema {tema}" → "o tema sobre {tema}",
+"o tema a {tema}" → "o tema à/ao {tema}". Pós-correção, o censo de padrões
+defeituosos zera (restam apenas 2 falsos positivos legítimos nos cursos
+novos: "de a partir da autocrítica", "de o diálogo virar interrogatório").
+Suíte **370/370**; build OK.
+
+### Ressalva de produção (importante)
+
+`syncCourseTasks` deduplica **por título** e só cria o que falta — ele
+**nunca atualiza** o texto de tarefas já cadastradas. Portanto, as
+correções gramaticais valem para os blueprints (criações futuras), mas as
+tarefas já existentes no banco mantêm o texto antigo até serem editadas ou
+recriadas manualmente. O mesmo vale, em espírito, para o conteúdo salvo
+das apostilas (ver seção anterior).
