@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`BASES NEURAIS DOS TRANSTORNOS MENTAIS
+  `BASES NEURAIS DOS TRANSTORNOS MENTAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CIRCUITOS E SISTEMAS ENVOLVIDOS
 
-Transtornos mentais envolvem circuitos e sistemas — humor, ansiedade, compulsão, percepção — com bases neurais em estudo. A aula apresenta modelos neurobiológicos dos principais transtornos, cuidados com simplificações e integração com leituras psicológicas. Bases neurais compreendidas tratam com mais precisão — e precisão ajuda pessoas. Transtornos mentais envolvem circuitos e sistemas — humor, ansiedade, compulsão, percepção — com bases neurais em estudo.
+Transtornos mentais envolvem circuitos e sistemas — humor, ansiedade, compulsão, percepção — com bases neurais em estudo. A aula apresenta modelos neurobiológicos dos principais transtornos, cuidados com simplificações e integração com leituras psicológicas. Bases neurais compreendidas tratam com mais precisão — e precisão ajuda pessoas. Dia após dia, critério claro evita erros de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a enumeração inaugural do texto-base, e os seus quatro sistemas formam o mapa dos territórios que a aula percorre. Os circuitos são a primeira ideia: as redes neurais sustentando cada transtorno — nenhum quadro clínico morando em um único ponto do cérebro. Os sistemas são a segunda ideia: humor, ansiedade, compulsão e percepção como as quatro economias afetadas — cada
 
@@ -22,17 +22,17 @@ aluno amplia seu repertório de leitura da realidade clínica e passa a reconhec
 
 2. HUMOR, ANSIEDADE, COMPULSÃO E PERCEPÇÃO
 
-Humor, ansiedade, compulsão e percepção são os quatro sistemas da enumeração, e este tópico os desenha nas suas assinaturas neurais próprias. O humor é o primeiro sistema: a regulação afetiva dos estados duradouros — os circuitos do ânimo e da recompensa desenhando a depressão e a euforia patológicas. A ansiedade é o segundo sistema: o alarme estendido no tempo — a amígdala e os
+Humor, ansiedade, compulsão e percepção são os quatro sistemas da enumeração, e este tópico os desenha nas suas assinaturas neurais próprias. O humor é o primeiro sistema: a regulação afetiva dos estados duradouros — os circuitos do ânimo e da recompensa desenhando a depressão e a euforia patológicas. A ansiedade é o segundo sistema: o alarme estendido no tempo — a amígdala e
 
-seus circuitos mantendo a ameaça presente sem o perigo presente. A compulsão é o terceiro sistema: o circuito do hábito capturando a ação — o estriado executando o gesto que a vontade não escolheu. E a percepção é o quarto sistema: a construção da realidade pelos sentidos — os territórios perceptivos desenhando os quadros em que o mundo se apresenta deformado. Os quatro sistemas juntos
+os seus circuitos mantendo a ameaça presente sem o perigo presente. A compulsão é o terceiro sistema: o circuito do hábito capturando a ação — o estriado executando o gesto que a vontade não escolheu. E a percepção é o quarto sistema: a construção da realidade pelos sentidos — os territórios perceptivos desenhando os quadros em que o mundo se apresenta deformado. Os
 
-são o mapa completo. Note que os sistemas são as aulas anteriores em sua forma clínica: o circuito das emoções, o medo, a recompensa e a percepção trabalhando agora sobre os quadros que os profissionais tratam. A neurociência dos transtornos é o módulo emocional com os seus pacientes nomeados. Para o aluno, o desenho declara os sistemas do caso: os quatro nomeados por transtorno acompanhado.
+quatro sistemas juntos são o mapa completo. Note que os sistemas são as aulas anteriores em sua forma clínica: o circuito das emoções, o medo, a recompensa e a percepção trabalhando agora sobre os quadros que os profissionais tratam. A neurociência dos transtornos é o módulo emocional com os seus pacientes nomeados. Para o aluno, o desenho declara os sistemas do caso: os
 
-com os circuitos correspondentes conferidos em cada quadro estudado. Por fim, os sistemas ensinam que cada transtorno mora em uma economia: o ânimo, o alarme, o hábito — a percepção é a quarta, e os quatro mapas orientam os quatro cuidados. Dessa forma, Humor, ansiedade, compulsão e — trabalhado aqui a partir de bases neurais dos transtornos — deixa de ser apenas um conteúdo
+quatro nomeados por transtorno acompanhado. com os circuitos correspondentes conferidos em cada quadro estudado. Por fim, os sistemas ensinam que cada transtorno mora em uma economia: o ânimo, o alarme, o hábito — a percepção é a quarta, e os quatro mapas orientam os quatro cuidados. Dessa forma, Humor, ansiedade, compulsão e percepção deixa de ser apenas um conteúdo da aula e
 
-da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Humor, ansiedade, compulsão e no contexto de bases neurais dos transtornos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Humor.
+se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Humor, ansiedade, compulsão e percepção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Humor.
 
-ansiedade, compulsão e, no estudo de bases neurais dos transtornos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Humor, ansiedade, compulsão e em bases neurais dos transtornos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+ansiedade, compulsão e percepção, no estudo de bases neurais dos transtornos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Humor, ansiedade, compulsão e percepção, estudados com método, faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 3. MODELOS NEUROBIOLÓGICOS PRINCIPAIS
 
@@ -56,15 +56,15 @@ a proporcionalidade declarada nos modelos — cada afirmação sobre o circuito 
 
 a condição da precisão: o circuito sem a história é o mapa sem o terreno; a história sem o circuito é o terreno sem o mapa. O profissional completo lê os dois no mesmo plano de cuidado. Para o aluno, o desenho declara cuidados e integração do caso: as simplificações nomeadas vigiadas e as leituras correspondentes conferidas nos dois vocabulários do plano.
 
-Por fim, os cuidados ensinam que precisão tem fronteira: vigiar a simplificação, integrar a psicologia — a base neural cuidada é a que conhece onde a sua afirmação termina. Dessa forma, Cuidados com simplificações e — trabalhado aqui a partir de bases neurais dos transtornos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os cuidados ensinam que precisão tem fronteira: vigiar a simplificação, integrar a psicologia — a base neural cuidada é a que conhece onde a sua afirmação termina. Dessa forma, Cuidados com simplificações e integração deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com simplificações e no contexto de bases neurais dos transtornos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cuidados com simplificações e, no estudo de bases neurais dos transtornos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados com simplificações e integração, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Cuidados com simplificações e integração com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados com simplificações e, como se faz em bases neurais dos transtornos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Cuidados com simplificações e integração sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. PRECISÃO QUE AJUDA PESSOAS
 
-Bases neurais compreendidas tratam com mais precisão — e precisão ajuda pessoas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a ajuda é a precisão tornado cuidado sobre o quadro certo. A ajuda se verifica nos sinais: os circuitos sendo nomeados antes de qualquer conduta sobre o transtorno —; os
+Supervisão adequada sustenta a prática consistente com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a ajuda é a precisão tornado cuidado sobre o quadro certo. A ajuda se verifica nos sinais: os circuitos sendo nomeados antes de qualquer conduta sobre o transtorno —; os
 
 modelos sendo lidos com os seus cuidados declarados em cada afirmação —; e as pessoas sendo tratadas no mapa exato do seu quadro, e não no mapa genérico da categoria. Cada sinal corresponde a um gesto funcionando: nomear, delimitar, integrar. Note que a tese fecha o arco com a definição inaugural: os circuitos e sistemas em estudo são exatamente a
 
@@ -89,7 +89,7 @@ transtornos — deixa de ser apenas um conteúdo da aula e se transforma em crit
 e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de bases neurais dos transtornos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em bases neurais dos transtornos.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de bases neurais dos transtornos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
-`ESTRESSE E CÉREBRO
+  `ESTRESSE E CÉREBRO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -127,13 +127,13 @@ Com efeitos sobre memória, humor e regulação completa a definição do texto-
 
 alarme constante — a amígdala hipersensível tingindo o dia inteiro com a sua cor. E a regulação é a terceira consequência: o governo frontal custando mais a cada exercício — a janela de tolerância estreitando-se sob a pressão sem pausa. Cada consequência é a modificação em função: registrar falha, sentir pesa, modular custa. Note que as consequências são os três
 
-verbos dos territórios em sua forma vivida: o hipocampo que registra mal, a amígdala que alarma sempre, o frontal que governa cansado. O mapa anatômico e o mapa funcional são o mesmo desenho em duas escalas. Para o aluno, o desenho declara as consequências do caso: as três nomeadas por pessoa acompanhada, com os sinais correspondentes conferidos no funcionamento observado. Por fim.
+verbos dos territórios em sua forma vivida: o hipocampo que registra mal, a amígdala que alarma sempre, o frontal que governa cansado. O mapa anatômico e o mapa funcional são o mesmo desenho em duas escalas. Para o aluno, o desenho declara as consequências do caso: as três nomeadas por pessoa acompanhada, com os sinais correspondentes conferidos no funcionamento observado. Método sustenta boas práticas.
 
-as consequências ensinam que o crônico se lê nas três funções: lembrar, sentir e governar degradando juntas — cada efeito nomeado é a modificação tornado sintoma do dia a dia. Dessa forma, Efeitos sobre memória, humor — trabalhado aqui a partir de estresse e cérebro — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+as consequências ensinam que o crônico se lê nas três funções: lembrar, sentir e governar degradando juntas — cada efeito nomeado é a modificação tornado sintoma do dia a dia. Dessa forma, Efeitos sobre memória, humor e regulação deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Efeitos sobre memória, humor no contexto de estresse e cérebro, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Efeitos sobre memória, humor, como se faz em estresse e cérebro.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Efeitos sobre memória, humor e regulação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Efeitos sobre memória, humor e regulação com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Efeitos sobre memória, humor dentro de estresse e cérebro também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Efeitos sobre memória, humor e regulação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. REVERSIBILIDADE E INTERVENÇÕES
 
@@ -151,7 +151,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. MANEJAR COM MÉTODO
 
-Estresse compreendido em nível neural se maneja com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método é a compreensão do circuito tornado plano de manejo. O manejo se verifica nos sinais: os três territórios sendo acompanhados nas suas modificações nomeadas —; as consequências sendo lidas nas três funções antes do prejuízo completo
+Observar com método amplia a precisão de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método é a compreensão do circuito tornado plano de manejo. O manejo se verifica nos sinais: os três territórios sendo acompanhados nas suas modificações nomeadas —; as consequências sendo lidas nas três funções antes do prejuízo completo
 
 —; e as intervenções sendo executadas sobre a reversibilidade conhecida do órgão. Cada sinal corresponde a um gesto funcionando: modificar nomeado, consequenciar lido, intervir desenhado. Note que a tese fecha o arco com a definição inaugural: o estresse crônico modificando o cérebro nos três territórios é exatamente o manejo que o fecho promete quando o método governa — compreender a modificação e manejar a pressão
 
@@ -176,7 +176,7 @@ partir de estresse e cérebro — deixa de ser apenas um conteúdo da aula e se 
 clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de estresse e cérebro, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estresse e cérebro.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de estresse e cérebro também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
-`SONO E FUNÇÃO CEREBRAL
+  `SONO E FUNÇÃO CEREBRAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -224,31 +224,31 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 4. PRIVAÇÃO E HIGIENE BASEADA EM EVIDÊNCIAS
 
-Consequências da privação e higiene do sono baseada em evidências completam a apresentação do texto-base, e este tópico desenha o custo e a resposta: o que a noite perdida cobra e como o desenho a protege. A privação percorre os seus gestos: a consolidação falhada nomeada — os registros do dia sem a transferência noturna se perdendo na curva do esquecimento —.
+Consequências da privação e higiene do sono baseada em evidências completam a apresentação do texto-base, e este tópico desenha o custo e a resposta: o que a noite perdida cobra e como o desenho a protege. A privação percorre os seus gestos: a consolidação falhada nomeada — os registros do dia sem a transferência noturna se perdendo na curva do esquecimento —. a limpeza
 
-a limpeza interrompida desenhada — os metabólitos acumulando-se nas noites curtas repetidas —; e a regulação quebrada instalada — a amígdala reativa e o pré-frontal cansado governando o dia seguinte. A higiene responde com os seus gestos: os horários fixos desenhados — a rampa de desligamento da aula do sono protegiendo os ciclos —; o ambiente nomeado — a luz, o ruído e a temperatura
+interrompida desenhada — os metabólitos acumulando-se nas noites curtas repetidas —; e a regulação quebrada instalada — a amígdala reativa e o pré-frontal cansado governando o dia seguinte. A higiene responde com os seus gestos: os horários fixos desenhados — a rampa de desligamento da aula do sono protegiendo os ciclos —; o ambiente nomeado — a luz, o ruído e a temperatura governados
 
-governados como o cenário da noite —; e a rotina instalada — a sequência de encerramento anunciando ao corpo a aproximação do sono. Cada gesto é a noite protegida: fixar horários, desenhar o cenário, ritualizar o encerramento. Note que a higiene é a aula do sono e do descanso do curso de mindfulness com os seus circuitos nomeados: a pedra basal da saúde ganha aqui
+como o cenário da noite —; e a rotina instalada — a sequência de encerramento anunciando ao corpo a aproximação do sono. Cada gesto é a noite protegida: fixar horários, desenhar o cenário, ritualizar o encerramento. Note que a higiene é a aula do sono e do descanso do curso de mindfulness com os seus circuitos nomeados: a pedra basal da saúde ganha aqui
 
-os seus mecanismos neurais exatos. Dormir bem é a mesma noite desenhada dos dois lados do conhecimento. Para o aluno, o desenho declara privação e higiene do caso: as consequências nomeadas por noite perdida e a higiene correspondente instalada na rotina de sono desenhada. Por fim, a higiene ensina que a noite se protege desenhando: horários, cenário e ritual — cada obra noturna restaurada é
+os seus mecanismos neurais exatos. Dormir bem é a mesma noite desenhada dos dois lados do conhecimento. Para o aluno, o desenho declara privação e higiene do caso: as consequências nomeadas por noite perdida e a higiene correspondente instalada na rotina de sono desenhada. Por fim, a higiene ensina que a noite se protege desenhando: horários, cenário e ritual — cada obra noturna restaurada
 
-uma função cerebral devolvida ao seu horário. Dessa forma, Privação e higiene baseada — trabalhado aqui a partir de sono e função cerebral — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Privação e higiene baseada no contexto de sono e função cerebral, o
+é uma função cerebral devolvida ao seu horário. Investir tempo em Privação e higiene baseada em evidências significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Privação e higiene baseada em evidências, o aluno amplia
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Privação e higiene baseada, como se faz em sono e função cerebral, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Privação e higiene baseada em evidências significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. VIDA BEM DORMIDA FUNCIONA MELHOR
 
-Dormir bem é neurociência aplicada à vida — e vida bem dormida funciona melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o funcionamento é a manutenção executada todas as noites. O funcionamento se verifica nos sinais: as memórias consolidadas sendo encontradas guardadas no dia seguinte —; a limpeza noturna mantendo o
+Prática reflexiva melhora resultados ao longo do tempo com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o funcionamento é a manutenção executada todas as noites. O funcionamento se verifica nos sinais: as memórias consolidadas sendo encontradas guardadas no dia seguinte —; a limpeza noturna mantendo o sistema
 
-sistema drenado para o trabalho do dia —; e as emoções reguladas governando as decisões com a recalibragem restaurada. Cada sinal corresponde a uma função funcionando: guardar, limpar, regular. Note que a tese fecha o arco com a enumeração inaugural: consolidar memórias, limpar metabólitos e regular emoções são exatamente o funcionar melhor que o fecho promete — as três obras da noite e o
+drenado para o trabalho do dia —; e as emoções reguladas governando as decisões com a recalibragem restaurada. Cada sinal corresponde a uma função funcionando: guardar, limpar, regular. Note que a tese fecha o arco com a enumeração inaugural: consolidar memórias, limpar metabólitos e regular emoções são exatamente o funcionar melhor que o fecho promete — as três obras da noite e
 
-dia inteiro são o mesmo desenho visto do escuro e da luz. Para o aluno, a verificação final é a do funcionamento: a vida deste caso está bem dormida com as três funções conferidas — com o dia seguinte funcionando verificavelmente melhor? Por fim, o sono fecha a aula ligando noite a funcionamento: dormir bem é neurociência aplicada — cada noite mantida é um dia
+o dia inteiro são o mesmo desenho visto do escuro e da luz. Para o aluno, a verificação final é a do funcionamento: a vida deste caso está bem dormida com as três funções conferidas — com o dia seguinte funcionando verificavelmente melhor? Por fim, o sono fecha a aula ligando noite a funcionamento: dormir bem é neurociência aplicada — cada noite
 
-inteiro funcionando sobre o órgão cuidado. Dessa forma, Vida bem dormida funciona — trabalhado aqui a partir de sono e função cerebral — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Vida bem dormida funciona no contexto de sono e função cerebral, o aluno
+mantida é um dia inteiro funcionando sobre o órgão cuidado. Dessa forma, Vida bem dormida funciona melhor deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Vida bem dormida funciona melhor, o
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Vida bem dormida funciona, no estudo de sono e função cerebral, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Vida bem dormida funciona melhor sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao
 
-tempo em Vida bem dormida funciona, como se faz em sono e função cerebral, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Vida bem dormida funciona em sono e função cerebral faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+longo do tempo. Investir tempo em Vida bem dormida funciona melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Vida bem dormida funciona em sono e função cerebral faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,7 +263,7 @@ A leitura deve terminar como vida bem dormida documentada. Por último, redija u
 oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em sono e função cerebral, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de sono e função cerebral também protege o
 
 aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de sono e função cerebral, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`EXERCÍCIO E SAÚDE CEREBRAL
+  `EXERCÍCIO E SAÚDE CEREBRAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -325,7 +325,7 @@ repertório de leitura da realidade clínica e passa a reconhecer com mais clare
 
 5. CÉREBROS CUIDADOS MOVEM VIDAS
 
-Mover-se é cuidar do cérebro — e cérebros cuidados movem vidas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o movimento e a vida são o mesmo gesto visto de dois lados. O mover se verifica nos sinais: os fatores neurotróficos sendo aumentados a cada sessão dosada pela evidência —.
+Limites definidos protegem atendimentos de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o movimento e a vida são o mesmo gesto visto de dois lados. O mover se verifica nos sinais: os fatores neurotróficos sendo aumentados a cada sessão dosada pela evidência —.
 
 a plasticidade, o humor e a cognição melhorando juntos na medida do movimento —; e as vidas sendo movidas pelo cérebro cuidado que a prática sustentou. Cada sinal corresponde a um produto funcionando: fertilizar, melhorar, viver. Note que a tese fecha o arco com a enumeração inaugural: os fatores aumentados e os três desfechos melhorados são exatamente o cuidar que
 
@@ -350,13 +350,13 @@ no plano. A leitura deve terminar como cérebro cuidado em uso preventivo. Por �
 oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de exercício e saúde cerebral, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em exercício e saúde cerebral, significa
 
 construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de exercício e saúde cerebral também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
-`INTERVENÇÕES E NEUROPLASTICIDADE
+  `INTERVENÇÕES E NEUROPLASTICIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. QUATRO INTERVENÇÕES, UM EFEITO
 
-Intervenções — psicoterapia, farmacoterapia, estimulação, treino — produzem mudanças neurais mensuráveis. A aula apresenta evidências de neuroplasticidade induzida por intervenções e o conceito de tratamento como remodelação neural. Intervir é remodelar — e remodelações baseadas em evidências cuidam melhor. Mudanças neurais mensuráveis documentam recuperações reais. Intervenções — psicoterapia, farmacoterapia, estimulação, treino — produzem mudanças neurais mensuráveis. Essa é a enumeração inaugural do texto-base.
+Intervenções — psicoterapia, farmacoterapia, estimulação, treino — produzem mudanças neurais mensuráveis. A aula apresenta evidências de neuroplasticidade induzida por intervenções e o conceito de tratamento como remodelação neural. Intervir é remodelar — e remodelações baseadas em evidências cuidam melhor. Mudanças neurais mensuráveis documentam recuperações reais. Formação continuada sustenta o exercício profissional diário ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e as suas quatro vias formam o desenho do intervir que a aula detalha. A psicoterapia é a primeira via: a palavra e a relação remodelando circuitos pela aprendizagem repetida — a conversa como a experiência que esculpe. A farmacoterapia é a segunda via: a química modulando os mensageiros para destravar a plasticidade — a substância preparando o terreno sináptico.
 
@@ -412,7 +412,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. CUIDAR COM EVIDÊNCIAS
 
-Intervir é remodelar — e remodelações baseadas em evidências cuidam melhor. Mudanças neurais mensuráveis documentam recuperações reais. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cuidar é a remodelação provada tornado recuperação documentada. O cuidar se verifica nos sinais: as quatro vias sendo escolhidas pelos mecanismos que produzem —; as mudanças sendo medidas nos
+Estudo contínuo qualifica a prática profissional com método de forma consistente. Supervisão regular corrige rotas com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cuidar é a remodelação provada tornado recuperação documentada. O cuidar se verifica nos sinais: as quatro vias sendo escolhidas pelos mecanismos que produzem —; as mudanças sendo medidas nos
 
 registros convergentes dos marcos —; e as recuperações reais sendo documentadas na arquitetura remodelada e na função restaurada. Cada sinal corresponde a um gesto funcionando: escolher a via, medir a mudança, documentar a volta. Note que a tese fecha o arco com a enumeração inaugural: psicoterapia, farmacoterapia, estimulação e treino produzindo mudanças mensuráveis são exatamente o cuidar com evidências que o fecho promete — remodelar
 
@@ -436,5 +436,5 @@ a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
 
 sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de intervenções e neuroplasticidade também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo
 
-de intervenções e neuroplasticidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em intervenções e neuroplasticidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+de intervenções e neuroplasticidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em intervenções e neuroplasticidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

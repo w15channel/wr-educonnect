@@ -1,7 +1,7 @@
 // Apostila de Psicanálise — Módulo 1: Origens e fundamentos.
 // A ordem acompanha as aulas de psychoanalysisCurriculum.js.
 export default [
-`O SURGIMENTO DA PSICANÁLISE
+  `O SURGIMENTO DA PSICANÁLISE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -87,9 +87,8 @@ Por último, liste três situações em que a escuta do sentido do sintoma, sozi
 
 a diferença entre investigar um possível sentido e afirmar uma causa. No exemplo fictício, escreva duas perguntas abertas que poderiam ampliar a compreensão da angústia. Para aprofundar, leia trechos de Estudos sobre a histeria, de Breuer e Freud, observando o que mudou entre aquele contexto e a clínica atual. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o surgimento da psicanálise —.
 
-deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Atividade e leitura dentro de o surgimento da psicanálise tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-
-`FREUD E O CONTEXTO HISTÓRICO
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse aprofundamento em Atividade e leitura dentro de o surgimento da psicanálise também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `FREUD E O CONTEXTO HISTÓRICO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -133,7 +132,7 @@ estudar diálogos e divergências vacina contra o fundamentalismo teórico. O pr
 
 pacientes e interlocutores, não apenas um indivíduo. Breuer contribuiu para os estudos iniciais; autores como Jung, Adler, Ferenczi e muitos outros seguiram caminhos próprios. Essas divergências ajudam a perceber como as ideias se desenvolvem em debate e por que não é correto apresentar todas as escolas como idênticas. As contribuições de pacientes e de mulheres da história da psicanálise merecem atenção.
 
-assim como os limites de sua representação nas fontes. Ao estudar um caso publicado, pergunte quem escreveu, em que condições obteve informações e como protegeu a identidade da pessoa. Os padrões atuais de privacidade exigem avaliação própria. Esse cuidado constante com Diálogos e divergências em freud e o contexto faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+assim como os limites de sua representação nas fontes. Ao estudar um caso publicado, pergunte quem escreveu, em que condições obteve informações e como protegeu a identidade da pessoa. Os padrões atuais de privacidade exigem avaliação própria. Esse cuidado constante com Diálogos e divergências em freud e o contexto faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. TEORIA SITUADA HISTORICAMENTE
 
@@ -161,7 +160,7 @@ na primeira conversa séria fora do círculo habitual. Por fim, rigor não é fr
 
 Ao ler um conceito, pergunte em que texto foi proposto, a que problema respondia e como foi revisto depois. Uma descrição histórica não é prova de que determinada hipótese explique todas as pessoas. A prática responsável também requer diálogo com pesquisas, avaliação das necessidades de cuidado e reconhecimento dos limites profissionais. Ao citar Freud, procure identificar obra, data e contexto, pois traduções e.
 
-edições usam termos diferentes. Na prática, mantenha distintas a fidelidade histórica ao que o autor escreveu e a decisão ética sobre o que é adequado hoje. A segunda exige diálogo com direitos, conhecimento atualizado e condições concretas de atendimento. Esse cuidado constante com Estudar com rigor em freud e o contexto faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+edições usam termos diferentes. Na prática, mantenha distintas a fidelidade histórica ao que o autor escreveu e a decisão ética sobre o que é adequado hoje. A segunda exige diálogo com direitos, conhecimento atualizado e condições concretas de atendimento. Esse cuidado constante com Estudar com rigor em freud e o contexto faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -175,9 +174,8 @@ O objetivo não é condenar nem absolver o autor, mas treinar o gesto de ler teo
 
 exercício separa o que pode ser sabido por leitura do que exige arquivo — e ensina a humildade metodológica que a história da ciência exige. Monte uma linha do tempo com a publicação de Estudos sobre a histeria, A interpretação dos sonhos e O eu e o id. Escolha uma ideia da época e reflita sobre como ela pode ser questionada hoje.
 
-Para começar, consulte uma edição comentada de A interpretação dos sonhos, de Freud, publicada originalmente em 1900. Dessa forma, Atividade e leitura — trabalhado aqui a partir de freud e o contexto — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.`,
-
-`O QUE SIGNIFICA INCONSCIENTE
+Para começar, consulte uma edição comentada de A interpretação dos sonhos, de Freud, publicada originalmente em 1900. Dessa forma, Atividade e leitura — trabalhado aqui a partir de freud e o contexto — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`,
+  `O QUE SIGNIFICA INCONSCIENTE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -193,7 +191,7 @@ Para o estudante, o erro mais pedagógico é o romantismo: imaginar o inconscien
 
 inconsciente não é simplesmente aquilo de que esquecemos. O termo também designa processos e conteúdos que não se tornam conscientes por uma decisão imediata e que podem estar ligados a conflitos. Trata-se de uma hipótese teórica para orientar a investigação, não de um lugar visível no cérebro nem de uma explicação automática de qualquer comportamento. A hipótese de processos não conscientes existe em várias.
 
-áreas da psicologia, mas isso não torna equivalentes suas teorias. Processamento automático estudado experimentalmente e inconsciente dinâmico freudiano respondem a perguntas diferentes. Uma semelhança de palavras não demonstra que todos os mecanismos propostos pela psicanálise estejam empiricamente estabelecidos. Esse cuidado constante com O que significa inconsciente em o que significa inconsciente faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+áreas da psicologia, mas isso não torna equivalentes suas teorias. Processamento automático estudado experimentalmente e inconsciente dinâmico freudiano respondem a perguntas diferentes. Uma semelhança de palavras não demonstra que todos os mecanismos propostos pela psicanálise estejam empiricamente estabelecidos. Esse cuidado constante com O que significa inconsciente em o que significa inconsciente faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. CONSCIENTE, PRÉ-CONSCIENTE E INCONSCIENTE
 
@@ -263,9 +261,8 @@ parágrafo examinando um momento em que você interpretou o comportamento de alg
 
 lembrado com facilidade de um possível conflito ainda não compreendido. Por que um mesmo sonho não autoriza a mesma interpretação para todos? Leia O inconsciente, de Freud, texto de 1915, atentando para a linguagem e as premissas de seu tempo. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o que significa inconsciente — deixa de ser apenas.
 
-um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que significa inconsciente, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.`,
-
-`O SINTOMA ALÉM DO RÓTULO
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que significa inconsciente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
+  `O SINTOMA ALÉM DO RÓTULO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -295,7 +292,7 @@ clínica do que qualquer repertório de rótulos. Note que compromisso não é s
 
 sintoma é pensado como uma solução de compromisso entre forças psíquicas em conflito. A expressão descreve uma hipótese sobre o modo como algo retorna de forma indireta, não uma escolha consciente de sofrer. Outras escolas desenvolvem leituras diferentes, e nenhuma delas deve ser aplicada mecanicamente a uma queixa. A expressão formação de compromisso indica que o sintoma poderia responder a exigências conflitivas de modo indireto.
 
-Não quer dizer que alguém deseje conscientemente o problema ou receba uma vantagem simples dele. Falar de uma possível função exige cuidado para não culpar a pessoa por uma condição que ela não escolheu. Esse cuidado constante com Conflito e formação de em o sintoma além do faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Não quer dizer que alguém deseje conscientemente o problema ou receba uma vantagem simples dele. Falar de uma possível função exige cuidado para não culpar a pessoa por uma condição que ela não escolheu. Esse cuidado constante com Conflito e formação de em o sintoma além do faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. DA QUEIXA À PERGUNTA
 
@@ -349,11 +346,10 @@ Escolha depois um sintoma qualquer do seu convívio — insônia, dor recorrente
 
 médica urgente, como conversar com o paciente sobre a necessidade de exame, e como articular esse encaminhamento sem abandonar a escuta. Revise o texto procurando qualquer promessa terapêutica que você possa ter feito por descuido — e remova-a. Liste três dimensões que precisariam ser investigadas no exemplo da dor e formule duas perguntas sem pressupor a resposta. Como distinguir a descrição de uma queixa de.
 
-uma hipótese sobre ela? Leia Inibição, sintoma e angústia, de Freud, de 1926, observando que se trata de uma formulação teórica situada. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o sintoma além do — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+uma hipótese sobre ela? Leia Inibição, sintoma e angústia, de Freud, de 1926, observando que se trata de uma formulação teórica situada. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o sintoma além do — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de o sintoma além do, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado constante com Atividade e leitura em o sintoma além do faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-
-`A ÉTICA COMEÇA PELO ENCONTRO
+Ao aprofundar Atividade e leitura no contexto de o sintoma além do, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Atividade e leitura em o sintoma além do faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `A ÉTICA COMEÇA PELO ENCONTRO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -437,7 +433,7 @@ indicando para onde cada uma seria dirigida. Para cada situação, escreva a fra
 
 rede de colegas. Esse parágrafo, relido periodicamente, funciona como bússola contra a expansão silenciosa dos próprios limites. Escreva, em linguagem acessível, como explicaria sigilo e seus limites a uma pessoa que inicia atendimento. Em seguida, identifique dois exemplos de situação que exigiriam supervisão ou encaminhamento. Consulte a legislação e os códigos aplicáveis à sua profissão e ao serviço em que atua, verificando sua versão atual.
 
-Dessa forma, Atividade e leitura — trabalhado aqui a partir de a ética começa pelo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de a ética começa pelo, o aluno amplia seu repertorio
+Dessa forma, Atividade e leitura — trabalhado aqui a partir de a ética começa pelo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de a ética começa pelo, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em a ética começa pelo, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em a ética começa pelo, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`
 ];

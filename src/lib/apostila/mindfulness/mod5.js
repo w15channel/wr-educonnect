@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ESCANEAMENTO CORPORAL
+  `ESCANEAMENTO CORPORAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PERCORRER O CORPO COM ATENÇÃO
 
-O escaneamento corporal — percorrer o corpo com atenção — desenvolve consciência corporal, relaxamento e presença. A aula apresenta a prática passo a passo, adaptações para diferentes necessidades e efeitos documentados sobre sono e estresse. Corpo percebido com atenção regula-se melhor. O escaneamento corporal — percorrer o corpo com atenção — desenvolve consciência corporal, relaxamento e presença. Essa é a definição inaugural do texto-base.
+O escaneamento corporal — percorrer o corpo com atenção — desenvolve consciência corporal, relaxamento e presença. A aula apresenta a prática passo a passo, adaptações para diferentes necessidades e efeitos documentados sobre sono e estresse. Corpo percebido com atenção regula-se melhor. A responsabilidade ética orienta cada decisão, do planejamento inicial ao encerramento cuidadoso do acompanhamento com método. Essa é a definição inaugural do texto-base.
 
 e a sua tríade de produtos — consciência, relaxamento, presença — organiza a prática inteira. A consciência corporal é o primeiro produto: a atenção percorrendo o corpo parte a parte — as sensações de cada região notadas com o perceber amplo da aula dimensional. O relaxamento é o segundo produto: a tensão instalada percebida e liberada pelo contato — o corpo regulando-se pelo ser notado.
 
@@ -16,23 +16,23 @@ exatamente a tese de fechamento antecipada. E a presença é o terceiro produto:
 
 e estresse são os três gestos desdobrados — a aula inteira é o desenho da varredura atencional do corpo. Para o aluno, a pergunta inaugural diante da prática é a do percurso: a atenção está percorrendo o corpo com consciência, relaxamento e presença — com os três nomeados? Por fim, o escaneamento ensina que percorrer o corpo é habitá-lo: consciência, relaxamento e presença em
 
-uma só varredura — o corpo percebido com atenção se regula melhor. Dessa forma, Percorrer o corpo com — trabalhado aqui a partir de escaneamento corporal — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Percorrer o corpo com no contexto de escaneamento corporal.
+uma só varredura — o corpo percebido com atenção se regula melhor. Dessa forma, Percorrer o corpo com atenção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Percorrer o corpo com atenção de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Percorrer o corpo com dentro de escaneamento corporal também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Percorrer o corpo com atenção também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 2. A PRÁTICA PASSO A PASSO
 
-A aula apresenta a prática passo a passo, e este tópico desenha a sequência literal que a sessão executa. A prática tem os seus tempos: a instalação — o corpo deitado ou sentado com firmeza e conforto, os olhos desenhados para o repouso ou o fechamento —; a varredura dirigida — a atenção percorrendo as regiões na ordem desenhada, dos pés à cabeça.
+A aula apresenta a prática passo a passo, e este tópico desenha a sequência literal que a sessão executa. A prática tem os seus tempos: a instalação — o corpo deitado ou sentado com firmeza e conforto, os olhos desenhados para o repouso ou o fechamento —; a varredura dirigida — a atenção percorrendo as regiões na ordem desenhada, dos pés à
 
-com o tempo de permanência em cada parte —; e o retorno ao todo — a varredura concluída com a atenção abrangendo o corpo inteiro de uma vez, respirando. Cada tempo tem o seu cuidado: a instalação protege contra o corpo que interrompe; a varredura protege contra a atenção que corre; o retorno protege contra a prática que termina em fragmentos.
+cabeça. com o tempo de permanência em cada parte —; e o retorno ao todo — a varredura concluída com a atenção abrangendo o corpo inteiro de uma vez, respirando. Cada tempo tem o seu cuidado: a instalação protege contra o corpo que interrompe; a varredura protege contra a atenção que corre; o retorno protege contra a prática que termina em
 
-Note que o passo a passo é a abertura atencional tornado percurso: a prática guiada do repertório executada com a sua sequência completa — o instrumento de ensino ministrado na sua forma integral. A ordem do corpo é a ordem do desenho. Para o aluno, o desenho declara a sequência do caso: os três tempos nomeados com as instruções literais e a duração correspondente instalada.
+fragmentos. Note que o passo a passo é a abertura atencional tornado percurso: a prática guiada do repertório executada com a sua sequência completa — o instrumento de ensino ministrado na sua forma integral. A ordem do corpo é a ordem do desenho. Para o aluno, o desenho declara a sequência do caso: os três tempos nomeados com as instruções literais
 
-Por fim, o passo a passo ensina que varrer é percorrer com ordem: instalar, percorrer e abranger — a sequência completa é a prática inteira no gesto. Dessa forma, A prática passo a — trabalhado aqui a partir de escaneamento corporal — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+e a duração correspondente instalada. Por fim, o passo a passo ensina que varrer é percorrer com ordem: instalar, percorrer e abranger — a sequência completa é a prática inteira no gesto. Dessa forma, A prática passo a passo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar A prática passo a no contexto de escaneamento corporal, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em A prática passo a dentro de escaneamento corporal também protege o
+critério ao longo do tempo. o planejamento e a condução do trabalho profissional. Ao aprofundar A prática passo a passo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse aprofundamento em A prática passo a passo também protege
 
-aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com A prática passo a, no estudo de escaneamento corporal, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com A prática passo a passo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 3. ADAPTAÇÕES PARA DIFERENTES NECESSIDADES
 
@@ -56,25 +56,25 @@ e os mecanismos propostos — o relaxamento pela percepção corporal e o deslig
 
 para o uso autônomo com a dose desenhada — a cláusula de transferência é a versão breve noturna da própria prática, exatamente o desenho que a aula do sono detalhará. Para o aluno, o desenho declara os efeitos invocados: os territórios nomeados, os tamanhos declarados e o monitoramento local correspondente desenhado. Por fim, os efeitos ensinam que varrer se sustenta ponderando: sono, estresse e mecanismo
 
-lidos com proporcionalidade — a prática central tem a sua base declarada. Dessa forma, Efeitos sobre sono e — trabalhado aqui a partir de escaneamento corporal — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Efeitos sobre sono e no contexto de escaneamento corporal.
+lidos com proporcionalidade — a prática central tem a sua base declarada. Dessa forma, Efeitos sobre sono e estresse deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Efeitos sobre sono e estresse de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Efeitos sobre sono e, no estudo de escaneamento corporal, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Efeitos sobre sono e estresse sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-Investir tempo em Efeitos sobre sono e, como se faz em escaneamento corporal, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Efeitos sobre sono e em escaneamento corporal faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Investir tempo em Efeitos sobre sono e estresse significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente. Esse cuidado constante com Efeitos sobre sono e em escaneamento corporal faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 5. CORPO PERCEBIDO SE REGULA MELHOR
 
-Corpo percebido com atenção regula-se melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a percepção é a condição da regulação corporal. A regulação se verifica nos sinais: a tensão notada e liberada no percurso —; o sono servido pela varredura noturna com o desligamento restaurado —; e a presença devolvida ao
+Teoria orienta a prática cotidiana realizada. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a percepção é a condição da regulação corporal. A regulação se verifica nos sinais: a tensão notada e liberada no percurso —; o sono servido pela varredura noturna com o desligamento restaurado —; e a presença devolvida ao corpo
 
-corpo nos dias de piloto automático. Cada sinal corresponde a um produto da definição funcionando: a consciência percebendo, o relaxamento liberando, a presença habitando. Note que a tese fecha o arco com a definição inaugural: percorrer o corpo com atenção é exatamente o gesto que produz a regulação melhor — o percurso e o produto são a mesma prática vista do início e do fim.
+nos dias de piloto automático. Cada sinal corresponde a um produto da definição funcionando: a consciência percebendo, o relaxamento liberando, a presença habitando. Note que a tese fecha o arco com a definição inaugural: percorrer o corpo com atenção é exatamente o gesto que produz a regulação melhor — o percurso e o produto são a mesma prática vista do início e do
 
-A aula seguinte desenha o corpo em movimento: a atenção que não fica sentada. Para o aluno, a verificação final é a da regulação percebida: o corpo deste praticante está sendo percorrido com atenção — com a regulação conferida nos sinais? Por fim, o corpo percebido fecha a aula ligando atenção a regulação: perceber regula — a varredura atencional é o autogoverno corporal tornado prática.
+fim. A aula seguinte desenha o corpo em movimento: a atenção que não fica sentada. Para o aluno, a verificação final é a da regulação percebida: o corpo deste praticante está sendo percorrido com atenção — com a regulação conferida nos sinais? Por fim, o corpo percebido fecha a aula ligando atenção a regulação: perceber regula — a varredura atencional é o autogoverno
 
-Dessa forma, Corpo percebido se regula — trabalhado aqui a partir de escaneamento corporal — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Corpo percebido se regula no contexto de escaneamento corporal, o aluno amplia seu repertório de leitura da realidade
+corporal tornado prática. Dessa forma, Corpo percebido se regula melhor deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Corpo percebido se regula melhor, o aluno amplia seu repertório de leitura da realidade clínica e
 
-clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Corpo percebido se regula, como se faz em escaneamento corporal, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Corpo percebido se regula dentro de
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Corpo percebido se regula melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente. Esse aprofundamento em Corpo percebido se regula melhor também
 
-escaneamento corporal também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Corpo percebido se regula, no estudo de escaneamento corporal, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Corpo percebido se regula melhor sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de escaneamento corporal, o aluno 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de escaneamento corporal também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de escaneamento corporal.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em escaneamento corporal que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`MOVIMENTO CONSCIENTE
+  `MOVIMENTO CONSCIENTE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CORPO E MENTE NO ATO DE MOVER
 
-Movimento consciente — caminhar, alongar, praticar exercícios com atenção — integra corpo e mente no ato de mover. A aula apresenta práticas de movimento atento, aplicações em desempenho e bem-estar cotidiano. Mover-se com presença é prática dupla — corpo e atenção se treinam juntos. Movimento consciente — caminhar, alongar, praticar exercícios com atenção — integra corpo e mente no ato de mover.
+Movimento consciente — caminhar, alongar, praticar exercícios com atenção — integra corpo e mente no ato de mover. A aula apresenta práticas de movimento atento, aplicações em desempenho e bem-estar cotidiano. Mover-se com presença é prática dupla — corpo e atenção se treinam juntos. Com método, estudo contínuo qualifica a prática profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a definição inaugural do texto-base, e a sua enumeração de gestos — caminhar, alongar, exercitar — forma o inventário do movimento atento. O caminhar é o primeiro gesto: os passos dados com a atenção depositada nas sensações cinéticas — o peso, o ritmo e o equilíbrio notados a cada movimento. O alongar é o segundo gesto: os estiramentos executados com
 
@@ -103,9 +103,9 @@ a sensação habitada — o limite do corpo percebido sem a força contra ele. E
 
 e o bem-estar cotidiano são os três gestos desdobrados — a aula inteira é o desenho da atenção que se move com o corpo. Para o aluno, a pergunta inaugural diante do exercício é a da integração: corpo e mente estão juntos no ato — com a atenção depositada no mover? Por fim, o movimento ensina que mover-se é meditar em ação: caminhar, alongar e
 
-exercitar com presença — o ato de mover integra o sistema inteiro. Dessa forma, Corpo e mente no — trabalhado aqui a partir de movimento consciente — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Corpo e mente no no contexto de movimento consciente.
+exercitar com presença — o ato de mover integra o sistema inteiro. Dessa forma, Corpo e mente no ato de mover deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método ao longo do tempo. Investir tempo em Corpo e mente no ato de mover.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Corpo e mente no dentro de movimento consciente também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Corpo e mente no ato de mover sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
 2. PRÁTICAS DE MOVIMENTO ATENTO
 
@@ -151,17 +151,17 @@ como se faz em movimento consciente, significa construir uma base sólida para a
 
 5. PRÁTICA DUPLA DE CORPO E ATENÇÃO
 
-Mover-se com presença é prática dupla — corpo e atenção se treinam juntos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a duplicidade é o produto do movimento atendido. A duplicidade se verifica nos sinais: o corpo exercitado com a percepção acompanhando cada gesto —; a atenção treinada no objeto cinético em vez de fugir
+Registro cuidadoso sustenta boas decisões tomadas de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a duplicidade é o produto do movimento atendido. A duplicidade se verifica nos sinais: o corpo exercitado com a percepção acompanhando cada gesto —; a atenção treinada no objeto cinético em vez de fugir
 
 dele —; e o desempenho e o bem-estar somando-se no mesmo exercício. Cada sinal corresponde a um dos dois treinados: o movimento executado, a presença sustentada. Note que a tese fecha o arco com a definição inaugural: integrar corpo e mente no ato de mover é exatamente a prática dupla que o fecho promete — os dois treinamentos são um só gesto visto de dois
 
-lados. As aulas seguintes detalham os territórios onde a prática dupla mais rende: o sono e a alimentação. Para o aluno, a verificação final é a da duplicidade: o movimento deste caso treina os dois juntos — com o corpo e a atenção conferidos? Por fim, a prática dupla fecha a aula ligando mover a treinar: mover-se com presença treina os dois — o ato
+lados. As aulas seguintes detalham os territórios onde a prática dupla mais rende: o sono e a alimentação. Para o aluno, a verificação final é a da duplicidade: o movimento deste caso treina os dois juntos — com o corpo e a atenção conferidos? Por fim, a prática dupla fecha a aula ligando mover a treinar: mover-se com presença treina os dois — o
 
-é o exercício completo do sistema. Dessa forma, Prática dupla de corpo — trabalhado aqui a partir de movimento consciente — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prática dupla de corpo no contexto de movimento consciente, o aluno amplia seu repertório de
+ato é o exercício completo do sistema. Esse cuidado com Prática dupla de corpo e atenção sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Prática dupla de corpo e atenção, o aluno amplia seu repertório de leitura
 
-leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Prática dupla de corpo dentro de movimento consciente também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Prática dupla de corpo.
+da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Prática dupla de corpo e atenção também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método. Esse cuidado sustenta a prática diária. no
 
-no estudo de movimento consciente, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em movimento consciente, Prática dupla de corpo será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
+estudo de movimento consciente, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em movimento consciente, Prática dupla de corpo será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,13 +176,13 @@ permanente de qualidade para a leitura, o planejamento e a condução do trabalh
 construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de movimento consciente também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura.
 
 no estudo de movimento consciente, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em movimento consciente que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`SONO E DESCANSO
+  `SONO E DESCANSO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A PEDRA BASAL DA SAÚDE
 
-Sono e descanso se aprimoram com práticas de atenção: rotinas noturnas, relaxamento pré-sono, acordar com presença. A aula apresenta intervenções baseadas em mindfulness para sono, com evidências de melhora. Dormir bem regula tudo — e regulação de sono é pedra basal de saúde. Sono e descanso se aprimoram com práticas de atenção: rotinas noturnas, relaxamento pré-sono, acordar com presença. Essa é a tríade inaugural do
+Sono e descanso se aprimoram com práticas de atenção: rotinas noturnas, relaxamento pré-sono, acordar com presença. A aula apresenta intervenções baseadas em mindfulness para sono, com evidências de melhora. Dormir bem regula tudo — e regulação de sono é pedra basal de saúde. A avaliação contínua do progresso permite celebrar conquistas parciais e redirecionar esforços com realismo com método. Essa é a tríade inaugural do
 
 texto-base, e os seus três gestos formam o desenho atencional da noite inteira. As rotinas noturnas são o primeiro gesto: a sequência de encerramento do dia desenhada com os marcos fixos — os horários, os lugares e os rituais que anunciam ao corpo a aproximação do sono. O relaxamento pré-sono é o segundo gesto: a varredura corporal e a respiração lenta conduzindo o desligamento —
 
@@ -190,9 +190,9 @@ o escaneamento da aula anterior empregado como o cerimonial da noite. E o acorda
 
 com as evidências de melhora, são os dois gestos desdobrados — a aula inteira é o desenho do sono como prática. Para o aluno, a pergunta inaugural diante da noite é a do desenho: rotinas, relaxamento e despertar estão instalados — com os três gestos nomeados? Por fim, o sono ensina que dormir é prática: a noite desenhada do encerramento ao despertar — o
 
-descanso aprimorado pela atenção é a pedra basal da saúde. Dessa forma, A pedra basal da — trabalhado aqui a partir de sono e descanso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A pedra basal da no contexto de sono e descanso.
+descanso aprimorado pela atenção é a pedra basal da saúde. Investir tempo em A pedra basal da saúde significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em A pedra basal da saúde ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A pedra basal da, no estudo de sono e descanso, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em A pedra basal da saúde significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. INTERVENÇÕES PARA O SONO
 
@@ -224,7 +224,7 @@ prática mais consistente, porque organiza a observação, orienta a escuta e fa
 
 4. DORMIR BEM REGULA TUDO
 
-Dormir bem regula tudo — e regulação de sono é pedra basal de saúde. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a regulação do sono é o fundamento sobre o qual as outras regulações se apoiam. O fundamento se verifica nos sinais: a noite desenhada produzindo o desligamento completo —.
+Supervisão protege a prática clínica realizada com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a regulação do sono é o fundamento sobre o qual as outras regulações se apoiam. O fundamento se verifica nos sinais: a noite desenhada produzindo o desligamento completo —.
 
 o dia seguinte regulado pela qualidade do sono — o humor, a atenção e a tolerância sustentados pela noite bem dormida —; e a saúde protegida nos quatro territórios do estresse crônico pela pedra basal intacta. Cada sinal corresponde a um gesto funcionando: a rotina que anuncia, o relaxamento que desliga, o despertar que habita. Note que a tese fecha o arco com
 
@@ -263,13 +263,13 @@ o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em sono e descanso, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
 sono e descanso também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em sono e descanso que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ALIMENTAÇÃO CONSCIENTE
+  `ALIMENTAÇÃO CONSCIENTE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. COMER COM ATENÇÃO A SABORES, FOME E SACIEDADE
 
-Alimentação consciente — comer com atenção a sabores, fome e saciedade — transforma relação com comida. A aula apresenta práticas de alimentação atenta, aplicações em hábitos alimentares e cuidados com transtornos. Comer com presença cuida do corpo — e do prazer de comer. Alimentação consciente — comer com atenção a sabores, fome e saciedade — transforma relação com comida. Essa é a
+Alimentação consciente — comer com atenção a sabores, fome e saciedade — transforma relação com comida. A aula apresenta práticas de alimentação atenta, aplicações em hábitos alimentares e cuidados com transtornos. Comer com presença cuida do corpo — e do prazer de comer. Com método, critério claro orienta intervenções seguras com método de forma consistente ao longo do tempo. Essa é a
 
 definição inaugural do texto-base, e a sua tríade de atenções — sabores, fome, saciedade — forma o desenho do comer presente. Os sabores são a primeira atenção: o gosto notado com a presença — a textura, a temperatura e o aroma habitados em cada mordida em vez de engolidos no automático. A fome é a segunda atenção: o sinal corporal lido antes de comer —
 
@@ -277,9 +277,9 @@ a fome física distinguida da fome emocional e da fome do hábito. E a saciedade
 
 com transtornos são os três gestos desdobrados — a aula inteira é o desenho do comer com presença e do seu limite ético. Para o aluno, a pergunta inaugural diante da refeição é a da tríade: sabores, fome e saciedade estão notados — com as três atenções nomeadas? Por fim, a alimentação ensina que comer é ato de atenção: saborear, ler a fome e ouvir
 
-a saciedade — a relação com a comida se transforma pela presença. Dessa forma, Comer com atenção a — trabalhado aqui a partir de alimentação consciente — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comer com atenção a no contexto de alimentação consciente.
+a saciedade — a relação com a comida se transforma pela presença. Dessa forma, Comer com atenção a sabores, fome e saciedade deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método de forma consistente. Investir tempo em Comer com atenção a sabores, fome e saciedade.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Comer com atenção a, no estudo de alimentação consciente, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Comer com atenção a sabores, fome e saciedade sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas com método com critério ao longo do tempo.
 
 2. PRÁTICAS DE ALIMENTAÇÃO ATENTA
 
@@ -325,17 +325,17 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. CUIDAR DO CORPO E DO PRAZER DE COMER
 
-Comer com presença cuida do corpo — e do prazer de comer. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cuidado e o prazer são os dois produtos da refeição presente. O duplo produto se verifica nos sinais: o corpo cuidado pela leitura da fome e da saciedade —.
+Método sustenta boas práticas com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o cuidado e o prazer são os dois produtos da refeição presente. O duplo produto se verifica nos sinais: o corpo cuidado pela leitura da fome e da saciedade —. o prazer
 
-o prazer recuperado nos sabores notados em vez de engolidos —; e a relação com a comida transformada pela presença, sem a culpa nem a compulsão. Cada sinal corresponde a uma atenção da tríade funcionando: a fome lida, a saciedade ouvida, os sabores habitados. Note que a tese fecha o arco com a definição inaugural: comer com atenção a sabores, fome e saciedade é exatamente
+recuperado nos sabores notados em vez de engolidos —; e a relação com a comida transformada pela presença, sem a culpa nem a compulsão. Cada sinal corresponde a uma atenção da tríade funcionando: a fome lida, a saciedade ouvida, os sabores habitados. Note que a tese fecha o arco com a definição inaugural: comer com atenção a sabores, fome e saciedade é
 
-o gesto que produz o duplo produto — o cuidado e o prazer são a mesma refeição presente vista de dois lados. A aula final do módulo desenha a integração de todos os territórios corporais cuidados. Para o aluno, a verificação final é a do duplo produto: a alimentação deste caso cuida do corpo e do prazer — com a tríade e os cuidados declarados?
+exatamente o gesto que produz o duplo produto — o cuidado e o prazer são a mesma refeição presente vista de dois lados. A aula final do módulo desenha a integração de todos os territórios corporais cuidados. Para o aluno, a verificação final é a do duplo produto: a alimentação deste caso cuida do corpo e do prazer — com a tríade
 
-Por fim, o comer presente fecha a aula ligando atenção a cuidado e prazer: a refeição habitada cuida dos dois — a presença é o tempero que a automação tirou da comida. Dessa forma, Cuidar do corpo e — trabalhado aqui a partir de alimentação consciente — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
+e os cuidados declarados? Por fim, o comer presente fecha a aula ligando atenção a cuidado e prazer: a refeição habitada cuida dos dois — a presença é o tempero que a automação tirou da comida. Dessa forma, Cuidar do corpo e do prazer de comer deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidar do corpo e no contexto de alimentação consciente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cuidar do corpo e, no estudo de alimentação consciente.
+para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado com Cuidar do corpo e do prazer de comer sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo. Investir tempo em Cuidar do corpo e do prazer de comer. sustenta
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidar do corpo e, como se faz em alimentação consciente, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidar do corpo e do prazer de comer significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,23 +350,23 @@ Ao aprofundar Atividade e leitura no contexto de alimentação consciente, o alu
 e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em alimentação consciente, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de alimentação consciente também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em alimentação consciente que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`INTEGRAÇÃO CORPO-MENTE
+  `INTEGRAÇÃO CORPO-MENTE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. SENSAÇÕES, EMOÇÕES E PENSAMENTOS COMO UM TODO
 
-A integração corpo-mente — atenção que percorre sensações, emoções e pensamentos como um todo — é a maturidade da prática. A aula apresenta práticas integrativas e a compreensão de corpo e mente como sistema único. Integrar é viver inteiro — e viver inteiro é o destino da prática. A integração corpo-mente — atenção que percorre sensações, emoções e pensamentos como um todo
+A integração corpo-mente — atenção que percorre sensações, emoções e pensamentos como um todo — é a maturidade da prática. A aula apresenta práticas integrativas e a compreensão de corpo e mente como sistema único. Integrar é viver inteiro — e viver inteiro é o destino da prática. Ruminação — repetição de pensamentos sobre o passado; preocupação — ansiedade sobre o futuro — consomem
 
-— é a maturidade da prática. Essa é a definição inaugural do texto-base, e a sua enumeração — sensações, emoções, pensamentos — forma o inventário do sistema único. As sensações são o primeiro território: o corpo percorrido pelo escaneamento — a matéria da experiência notada diretamente, sem a mediação da história. As emoções são o segundo território: os afetos habitados na sua
+energia e amplificam sofrimentos. Essa é a definição inaugural do texto-base, e a sua enumeração — sensações, emoções, pensamentos — forma o inventário do sistema único. As sensações são o primeiro território: o corpo percorrido pelo escaneamento — a matéria da experiência notada diretamente, sem a mediação da história. As emoções são o segundo território: os afetos habitados na sua onda corporal — a
 
-onda corporal — a abrangência emocional exercitada no sistema inteiro. E os pensamentos são o terceiro território: os eventos mentais notados como verbalizações — a desfusão instalada na mente que pensa sem ser governada. Os três territórios juntos são o todo que a atenção percorre. Note que a definição funda a aula: as práticas integrativas e a compreensão de corpo e mente como
+abrangência emocional exercitada no sistema inteiro. E os pensamentos são o terceiro território: os eventos mentais notados como verbalizações — a desfusão instalada na mente que pensa sem ser governada. Os três territórios juntos são o todo que a atenção percorre. Note que a definição funda a aula: as práticas integrativas e a compreensão de corpo e mente como sistema único são os
 
-sistema único são os dois gestos desdobrados — a aula inteira é o desenho da maturidade atencional. Para o aluno, a pergunta inaugural diante da experiência é a do todo: a atenção está percorrendo sensações, emoções e pensamentos como um só sistema — com os três territórios nomeados? Por fim, a integração ensina que corpo e mente são um sistema: sensações, emoções e pensamentos percorridos
+dois gestos desdobrados — a aula inteira é o desenho da maturidade atencional. Para o aluno, a pergunta inaugural diante da experiência é a do todo: a atenção está percorrendo sensações, emoções e pensamentos como um só sistema — com os três territórios nomeados? Por fim, a integração ensina que corpo e mente são um sistema: sensações, emoções e pensamentos percorridos como um
 
-como um todo — a maturidade é a atenção sem fronteiras internas. Dessa forma, Sensações, emoções e pensamentos — trabalhado aqui a partir de integração corpo-mente — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sensações, emoções e pensamentos no contexto de integração corpo-mente.
+todo — a maturidade é a atenção sem fronteiras internas. Dessa forma, Sensações, emoções e pensamentos como um todo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método ao longo do tempo. Investir tempo em Sensações, emoções e pensamentos como um todo. o
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sensações, emoções e pensamentos, no estudo de integração corpo-mente, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sensações, emoções e pensamentos como um todo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
 2. PRÁTICAS INTEGRATIVAS
 
@@ -386,19 +386,19 @@ integração corpo-mente, significa construir uma base sólida para as próximas
 
 A compreensão de corpo e mente como sistema único é o segundo núcleo do texto-base, e este tópico formula a tese de fundo: como a integração se entende. A compreensão tem os seus gestos: a leitura das influências mútuas — a emoção alterando a sensação, o pensamento disparando a ativação, o corpo regulando a mente e vice-versa —; o mapa do
 
-sistema no caso concreto — os elos nomeados na biografia da pessoa, os pontos onde a integração falha e onde ela sustenta —; e o desenho da intervenção sistêmica — o gesto escolhido pelo elo que o sistema pede, e não pelo território isolado. Cada gesto é o olhar inteiro aplicado ao caso: o sistema lido como um todo governado por elos.
+sistema no caso concreto — os elos nomeados na biografia da pessoa, os pontos onde a integração falha e onde ela sustenta —; e o desenho da intervenção sistêmica — o gesto escolhido pelo elo que o sistema pede, e não pelo território isolado. Cada gesto é o olhar inteiro aplicado ao caso: o sistema lido como um todo governado
 
-Note que a compreensão sistêmica é a maturidade da definição: a atenção que percorre o todo entende também por que o todo se organiza — as fronteiras entre corpo e mente eram o hábito do piloto automático, não a arquitetura da experiência. Para o aluno, o desenho declara a compreensão do caso: os elos nomeados, o mapa correspondente desenhado e
+por elos. Note que a compreensão sistêmica é a maturidade da definição: a atenção que percorre o todo entende também por que o todo se organiza — as fronteiras entre corpo e mente eram o hábito do piloto automático, não a arquitetura da experiência. Para o aluno, o desenho declara a compreensão do caso: os elos nomeados, o mapa correspondente
 
-o gesto sistêmico identificado. Por fim, a compreensão ensina que integrar é ler o sistema: influências, mapa e gesto — corpo e mente como um só território governado. Dessa forma, Corpo e mente como — trabalhado aqui a partir de integração corpo-mente — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
+desenhado e o gesto sistêmico identificado. Por fim, a compreensão ensina que integrar é ler o sistema: influências, mapa e gesto — corpo e mente como um só território governado. Dessa forma, Corpo e mente como sistema único deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Corpo e mente como no contexto de integração corpo-mente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Corpo e mente como, no estudo de integração corpo-mente.
+a condução do trabalho profissional dia após dia. Ao aprofundar Corpo e mente como sistema único, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Investir tempo em Corpo e mente como sistema único de forma consistente. sustenta uma
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Corpo e mente como, como se faz em integração corpo-mente, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Corpo e mente como sistema único significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 4. VIVER INTEIRO COMO DESTINO
 
-Integrar é viver inteiro — e viver inteiro é o destino da prática. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo corporal inteiro. O viver inteiro se verifica nos sinais: a atenção percorrendo os três territórios sem saltos —; o corpo, a emoção e o pensamento habitados
+Registro cuidadoso sustenta boas decisões tomadas de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo corporal inteiro. O viver inteiro se verifica nos sinais: a atenção percorrendo os três territórios sem saltos —; o corpo, a emoção e o pensamento habitados
 
 como um só sistema —; e a vida diária vivida sem as zonas de ausência que os módulos anteriores mapearam. Cada sinal corresponde a um território integrado funcionando: as sensações percebidas, as emoções abrangidas, os pensamentos desfusados. Note que a tese fecha o arco com a definição inaugural: a atenção que percorre o todo é exatamente a vida inteira que
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de integração corpo-mente, o alu
 
 e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em integração corpo-mente, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de integração corpo-mente também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em integração corpo-mente que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em integração corpo-mente que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

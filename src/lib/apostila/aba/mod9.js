@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`SUPERVISÃO EM ANÁLISE DO COMPORTAMENTO
+  `SUPERVISÃO EM ANÁLISE DO COMPORTAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PRÁTICA ESTRUTURADA COM FEEDBACK SISTEMÁTICO
 
-Supervisão em análise do comportamento é prática estruturada: desenvolver competências técnicas, éticas e relacionais com feedback sistemático. A aula apresenta formatos de supervisão, requisitos de formação e uso produtivo da supervisão. Supervisão bem-feita forma profissionais seguros — e profissionais seguros cuidam melhor. Supervisão em análise do comportamento é prática estruturada: desenvolver competências técnicas, éticas e relacionais com feedback sistemático. Essa é a
+Supervisão em análise do comportamento é prática estruturada: desenvolver competências técnicas, éticas e relacionais com feedback sistemático. A aula apresenta formatos de supervisão, requisitos de formação e uso produtivo da supervisão. Supervisão bem-feita forma profissionais seguros — e profissionais seguros cuidam melhor. A continuidade do cuidado depende de registros claros, combinados explícitos e revisão periódica do plano de trabalho. Essa é a
 
 definição inaugural do texto-base, e a sua tríade — técnicas, éticas, relacionais — forma o inventário das competências que a supervisão desenvolve. As competências técnicas são o primeiro território: observar, medir, analisar e intervir com o rigor do método — o repertório operacional do campo construído sob o olhar externo. As competências éticas são o segundo território: o uso do poder comportamental sob a
 
@@ -16,9 +16,9 @@ moldura dos códigos — o consentimento, a dignidade, o escopo exercidos com a 
 
 os requisitos de formação e o uso produtivo da supervisão são os três gestos desdobrados — a aula inteira é o desenho da prática estruturada de formação. Para o aluno, a pergunta inaugural diante da própria prática é a do inventário: as três competências estão em desenvolvimento supervisionado — com o feedback sistemático correspondente instalado? Por fim, a supervisão ensina que formar-se é desenvolver
 
-os três territórios: técnica, ética e relação — a prática estruturada é o feedback sistemático sobre o profissional inteiro. Dessa forma, Prática estruturada com feedback — trabalhado aqui a partir de supervisão em análise do — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
+os três territórios: técnica, ética e relação — a prática estruturada é o feedback sistemático sobre o profissional inteiro. Dessa forma, Prática estruturada com feedback sistemático deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-Prática estruturada com feedback no contexto de supervisão em análise do, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Prática estruturada com feedback em supervisão em análise do faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Investir tempo em Prática estruturada com feedback sistemático significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse cuidado constante com Prática estruturada com feedback em supervisão em análise do faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. FORMATOS DE SUPERVISÃO
 
@@ -64,7 +64,7 @@ tempo em Uso produtivo da supervisão, como se faz em supervisão em análise do
 
 5. PROFISSIONAIS SEGUROS CUIDAM MELHOR
 
-Supervisão bem-feita forma profissionais seguros — e profissionais seguros cuidam melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a segurança é o produto da supervisão bem executada. A segurança se verifica nos sinais: o repertório técnico calibrado pelo olhar externo permanente —; a conduta ética moldurada pela supervisão como testemunha —; e a relação
+Limites claros protegem o atendimento realizado com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a segurança é o produto da supervisão bem executada. A segurança se verifica nos sinais: o repertório técnico calibrado pelo olhar externo permanente —; a conduta ética moldurada pela supervisão como testemunha —; e a relação
 
 clínica sustentada pela devolutiva estruturada. Cada sinal corresponde a um território da tríade inaugural funcionando: a técnica, a ética, a relação. Note que a tese fecha o arco com a definição: desenvolver as três competências com feedback sistemático produz exatamente o profissional seguro que o fecho promete — a definição e a tese são o mesmo desenho visto do início e do fim. A aula
 
@@ -89,13 +89,13 @@ Atividade e leitura no contexto de supervisão em análise do, o aluno amplia se
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de supervisão em análise do também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de supervisão em análise do.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em supervisão em análise do que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`DESENVOLVIMENTO DE COMPETÊNCIAS
+  `DESENVOLVIMENTO DE COMPETÊNCIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. TREINO DELIBERADO DO REPERTÓRIO
 
-Competências se desenvolvem com treino deliberado: observar, medir, analisar, intervir, documentar. A aula apresenta o mapa de competências da área, formas de desenvolvimento e autoavaliação de repertórios. Desenvolver competências é investir na própria prática — e investimentos rendem qualidade. Competências avaliadas orientam planos de crescimento profissional. Competências se desenvolvem com treino deliberado: observar, medir, analisar, intervir, documentar. Essa é a enumeração inaugural do texto-base.
+Competências se desenvolvem com treino deliberado: observar, medir, analisar, intervir, documentar. A aula apresenta o mapa de competências da área, formas de desenvolvimento e autoavaliação de repertórios. Desenvolver competências é investir na própria prática — e investimentos rendem qualidade. Competências avaliadas orientam planos de crescimento profissional. Escuta atenta evita equívocos frequentes com método ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus cinco verbos formam o mapa operacional do repertório profissional. O observar é o primeiro verbo: ver o comportamento e o ambiente com a definição operacional — o olhar treinado que registra antes de interpretar. O medir é o segundo verbo: produzir os dados com a fidedignidade conferida — o número digno de sustentar a decisão. O analisar é o
 
@@ -115,11 +115,11 @@ as competências de contexto — orientar famílias, trabalhar em rede, adaptar 
 
 viu —; o caso antes do sistema — o repertório individual antes da rede —; e a técnica antes da adaptação — a forma fiel antes da forma culturalmente ajustada. A ordem do mapa é a ordem do desenvolvimento competente. Para o aluno, o desenho declara o mapa do caso: os territórios nomeados, as competências pontuadas e a progressão correspondente desenhada.
 
-Por fim, o mapa ensina que competência se organiza por territórios: avaliar, intervir e contextualizar — a arquitetura do desenvolvimento é o mapa da área. Dessa forma, O mapa de competências — trabalhado aqui a partir de desenvolvimento de competências — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, o mapa ensina que competência se organiza por territórios: avaliar, intervir e contextualizar — a arquitetura do desenvolvimento é o mapa da área. Dessa forma, O mapa de competências da área deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O mapa de competências no contexto de desenvolvimento de competências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O mapa de competências, como se faz em desenvolvimento de competências.
+o planejamento e a condução do trabalho profissional. Ao aprofundar O mapa de competências da área, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em O mapa de competências da área com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O mapa de competências dentro de desenvolvimento de competências também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O mapa de competências da área também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 3. FORMAS DE DESENVOLVIMENTO
 
@@ -151,7 +151,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. INVESTIMENTOS QUE RENDEN QUALIDADE
 
-Desenvolver competências é investir na própria prática — e investimentos rendem qualidade. Competências avaliadas orientam planos de crescimento profissional. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o desenvolvimento é o investimento que a prática cobra de volta. O rendimento se verifica nos sinais: as facetas fracas cedendo ao treino deliberado —; os casos difíceis
+Estudo contínuo qualifica a escuta profissional com método ao longo do tempo. Critério claro orienta intervenções seguras com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o desenvolvimento é o investimento que a prática cobra de volta. O rendimento se verifica nos sinais: as facetas fracas cedendo ao treino deliberado —; os casos difíceis
 
 enfrentados com o repertório ampliado —; e a qualidade do cuidado subindo com o mapa dominado. Cada sinal corresponde a um verbo da enumeração inaugurado funcionando melhor: observar, medir, analisar, intervir, documentar. Note que a tese fecha o arco com a enumeração: os cinco verbos treinados deliberadamente são o investimento — e a autoavaliação é a contabilidade que prova o rendimento. A aula seguinte desenha
 
@@ -176,13 +176,13 @@ Ao aprofundar Atividade e leitura no contexto de desenvolvimento de competência
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em desenvolvimento de competências, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de desenvolvimento de competências
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em desenvolvimento de competências que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`FEEDBACK E AVALIAÇÃO DE DESEMPENHO
+  `FEEDBACK E AVALIAÇÃO DE DESEMPENHO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O ATALHO DO DESENVOLVIMENTO
 
-Feedback estruturado acelera aprendizagem — e avaliação de desempenho documenta progressos. A aula apresenta técnicas de feedback, critérios de avaliação e uso de dados de desempenho. Feedback bem dado é o atalho do desenvolvimento — e desenvolvimento documentado é carreira construída. Feedback estruturado acelera aprendizagem — e avaliação de desempenho documenta progressos. O acelerar é a primeira ideia: a devolutiva
+Feedback estruturado acelera aprendizagem — e avaliação de desempenho documenta progressos. A aula apresenta técnicas de feedback, critérios de avaliação e uso de dados de desempenho. Feedback bem dado é o atalho do desenvolvimento — e desenvolvimento documentado é carreira construída. Escuta protege o vínculo de forma consistente ao longo do tempo. O acelerar é a primeira ideia: a devolutiva
 
 estruturada encurta o caminho entre o gesto e a correção — o erro nomeado enquanto ainda é treinável, o acerto consolidado pelo reconhecimento. O documentar é a segunda ideia: os progressos registrados ao longo do tempo — a trajetória do desempenho desenhada com a mesma lógica dos gráficos de progresso dos casos. E a estrutura é o terceiro elemento: nem
 
@@ -230,15 +230,15 @@ o treino mantido, intensificado ou trocado conforme a trajetória —; e o arqui
 
 sistema: o feedback sem o dado é a opinião do supervisor; a avaliação sem a trajetória é a foto sem o filme. A documentação é o que transforma o desenvolvimento em carreira construída, como o fecho formula. Para o aluno, o desenho declara o uso do caso: a trajetória instalada, as decisões tomadas nos marcos e o arquivo correspondente mantido.
 
-Por fim, o uso ensina que dado de desempenho se lê como caso: tendência, decisão e arquivo — a carreira documentada é a soma das leituras. Dessa forma, Uso de dados de — trabalhado aqui a partir de feedback e avaliação de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, o uso ensina que dado de desempenho se lê como caso: tendência, decisão e arquivo — a carreira documentada é a soma das leituras. Dessa forma, Uso de dados de desempenho deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Uso de dados de no contexto de feedback e avaliação de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Uso de dados de, no estudo de feedback e avaliação de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Uso de dados de desempenho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Uso de dados de desempenho com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Uso de dados de, como se faz em feedback e avaliação de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Uso de dados de desempenho sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. CARREIRA CONSTRUÍDA
 
-Feedback bem dado é o atalho do desenvolvimento — e desenvolvimento documentado é carreira construída. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o atalho com o arquivo constrói a carreira. A construção se verifica nos sinais: o feedback estruturado encurtando cada aprendizagem —; a avaliação documentando cada progresso nos marcos —.
+Com método, cuidado contínuo traz clareza com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o atalho com o arquivo constrói a carreira. A construção se verifica nos sinais: o feedback estruturado encurtando cada aprendizagem —; a avaliação documentando cada progresso nos marcos —.
 
 e a trajetória do desempenho sustentando as decisões de formação seguintes. Cada sinal corresponde a um gesto funcionando: a devolutiva, a régua, a leitura. Note que a tese fecha o arco com a definição: acelerar e documentar são as duas metades do mesmo sistema — o atalho sem o arquivo é a sensação de progresso; o arquivo sem o atalho é a burocracia do progresso.
 
@@ -263,13 +263,13 @@ Ao aprofundar Atividade e leitura no contexto de feedback e avaliação de, o al
 de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de feedback e avaliação de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em feedback e avaliação de.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em feedback e avaliação de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ATUALIZAÇÃO CONTINUADA
+  `ATUALIZAÇÃO CONTINUADA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O CAMPO EM RENOVAÇÃO PERMANENTE
 
-A análise do comportamento se atualiza: novas pesquisas, procedimentos, regulamentações. A aula apresenta rotinas de formação continuada, fontes confiáveis e comunidades profissionais. Profissionais atualizados praticam o que há de melhor — e o melhor se renova com o tempo. Formação continuada é investimento que se renova a cada ano. A análise do comportamento se atualiza: novas pesquisas, procedimentos, regulamentações. Essa é a
+A análise do comportamento se atualiza: novas pesquisas, procedimentos, regulamentações. A aula apresenta rotinas de formação continuada, fontes confiáveis e comunidades profissionais. Profissionais atualizados praticam o que há de melhor — e o melhor se renova com o tempo. Formação continuada é investimento que se renova a cada ano. Critério técnico orienta escolhas em situações difíceis de forma consistente. Essa é a
 
 tríade inaugural do texto-base, e os seus três movimentos formam o território da atualização permanente do campo. As novas pesquisas são o primeiro movimento: os estudos que refinam os tamanhos, os mecanismos e os limites dos procedimentos — a base que cresce e se corrige. Os novos procedimentos são o segundo movimento: as adaptações desenhadas para as populações e os contextos que o
 
@@ -277,9 +277,9 @@ método original não cobria — o campo expandindo o seu mapa. E as novas regul
 
 as comunidades profissionais são os três gestos que acompanham os três movimentos — a aula inteira é o desenho da permanência atualizada. Para o aluno, a pergunta inaugural é a do território: o que mudou no campo desde a sua formação — nas pesquisas, nos procedimentos e nas regulamentações? Por fim, a atualização ensina que o campo se move em três frentes: evidência, procedimento e
 
-norma — a prática que não as acompanha envelhece com o método. Dessa forma, O campo em renovação — trabalhado aqui a partir de atualização continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O campo em renovação no contexto de atualização continuada.
+norma — a prática que não as acompanha envelhece com o método. Dessa forma, O campo em renovação permanente deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em O campo em renovação permanente de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O campo em renovação, como se faz em atualização continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O campo em renovação permanente significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 2. ROTINAS DE FORMAÇÃO CONTINUADA
 
@@ -325,17 +325,17 @@ como se faz em atualização continuada, significa construir uma base sólida pa
 
 5. O MELHOR SE RENOVA COM O TEMPO
 
-Profissionais atualizados praticam o que há de melhor — e o melhor se renova com o tempo. Formação continuada é investimento que se renova a cada ano. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a renovação é a cláusula temporal da prática. A renovação se verifica nos sinais: a evidência nova
+Limites bem definidos protegem a relação de trabalho e preservam a autonomia de todas as pessoas envolvidas. Cuidado ético sustenta a confiança profissional construída de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a renovação é a cláusula temporal da prática. A renovação se verifica nos sinais: a evidência nova incorporada
 
-incorporada quando a sustentação a autoriza —; o procedimento antigo aposentado quando a evidência o refuta —; e a regulamentação nova cumprida com a moldura redesenhada. Cada sinal corresponde a um movimento da tríade funcionando: a pesquisa acompanhada, o procedimento atualizado, a norma respeitada. Note que a tese fecha o arco com a tríade inaugural: pesquisas, procedimentos e regulamentações são os três relógios do campo
+quando a sustentação a autoriza —; o procedimento antigo aposentado quando a evidência o refuta —; e a regulamentação nova cumprida com a moldura redesenhada. Cada sinal corresponde a um movimento da tríade funcionando: a pesquisa acompanhada, o procedimento atualizado, a norma respeitada. Note que a tese fecha o arco com a tríade inaugural: pesquisas, procedimentos e regulamentações são os três relógios do
 
-— o profissional atualizado é o que lê os três sem se atrasar em nenhum deles. A aula final do módulo desenha o território onde a renovação se sustenta coletivamente: as comunidades de prática. Para o aluno, a verificação final é a da cláusula temporal: a sua prática incorporou o que a evidência nova autorizou — e abandonou o que ela refutou, a cada ano?
+campo — o profissional atualizado é o que lê os três sem se atrasar em nenhum deles. A aula final do módulo desenha o território onde a renovação se sustenta coletivamente: as comunidades de prática. Para o aluno, a verificação final é a da cláusula temporal: a sua prática incorporou o que a evidência nova autorizou — e abandonou o que ela refutou,
 
-Por fim, a atualização fecha a aula ligando tempo a qualidade: o melhor se renova — e praticar o melhor é acompanhar a renovação com os três relógios na mão. Dessa forma, O melhor se renova — trabalhado aqui a partir de atualização continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a cada ano? Por fim, a atualização fecha a aula ligando tempo a qualidade: o melhor se renova — e praticar o melhor é acompanhar a renovação com os três relógios na mão. Dessa forma, O melhor se renova com o tempo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O melhor se renova no contexto de atualização continuada, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O melhor se renova dentro de atualização continuada também protege o
+método ao longo do tempo. o planejamento e a condução do trabalho profissional. Ao aprofundar O melhor se renova com o tempo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método. Esse aprofundamento em O melhor se renova com o tempo também
 
-aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O melhor se renova, no estudo de atualização continuada, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O melhor se renova com o tempo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de atualização continuada, o alu
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de atualização continuada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de atualização continuada.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em atualização continuada que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`COMUNIDADES DE PRÁTICA
+  `COMUNIDADES DE PRÁTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DESENVOLVIMENTO COLETIVO SUSTENTADO
 
-Comunidades de prática — grupos que estudam, discutem casos e compartilham repertórios — sustentam desenvolvimento coletivo. A aula apresenta formatos de comunidades, participação produtiva e construção de redes profissionais. Comunidades fortes formam profissionais fortes — e profissionais fortes cuidam de mais gente. Comunidades de prática — grupos que estudam, discutem casos e compartilham repertórios — sustentam desenvolvimento coletivo. Essa é a
+Comunidades de prática — grupos que estudam, discutem casos e compartilham repertórios — sustentam desenvolvimento coletivo. A aula apresenta formatos de comunidades, participação produtiva e construção de redes profissionais. Comunidades fortes formam profissionais fortes — e profissionais fortes cuidam de mais gente. Constância no método permite comparar evolução, reconhecer impasses e ajustar a condução com fundamento com método. Essa é a
 
 definição inaugural do texto-base, e a sua tríade de gestos — estudar, discutir, compartilhar — forma a vida da comunidade. O estudar é o primeiro gesto: o grupo dedicado ao método — os conceitos, os procedimentos e as evidências lidos em conjunto, com a pauta desenhada. O discutir casos é o segundo gesto: os casos concretos trazidos ao grupo — as cadeias.
 
@@ -412,17 +412,17 @@ comunidades de prática, significa construir uma base sólida para as próximas 
 
 5. PROFISSIONAIS FORTES CUIDAM DE MAIS GENTE
 
-Comunidades fortes formam profissionais fortes — e profissionais fortes cuidam de mais gente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de desenvolvimento inteiro. A força se verifica nos sinais: os repertórios circulando e crescendo nos grupos —; os casos difíceis sustentados pela consulta coletiva —; e o cuidado ampliado alcançando mais
+Observação cuidadosa reduz incertezas com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de desenvolvimento inteiro. A força se verifica nos sinais: os repertórios circulando e crescendo nos grupos —; os casos difíceis sustentados pela consulta coletiva —; e o cuidado ampliado
 
-gente pela rede. Cada sinal corresponde a um gesto da comunidade funcionando: o estudo, a discussão, a partilha. Note que a tese fecha o arco com a definição: o desenvolvimento coletivo sustentado pelos três gestos produz exatamente o profissional forte que o fecho promete — a comunidade é a forma social do desenvolvimento deliberado. O módulo final desenha a moldura sobre a qual tudo isso
+alcançando mais gente pela rede. Cada sinal corresponde a um gesto da comunidade funcionando: o estudo, a discussão, a partilha. Note que a tese fecha o arco com a definição: o desenvolvimento coletivo sustentado pelos três gestos produz exatamente o profissional forte que o fecho promete — a comunidade é a forma social do desenvolvimento deliberado. O módulo final desenha a moldura sobre
 
-se sustenta: a ética profissional. Para o aluno, a verificação final é a da força coletiva: a sua prática dispõe da comunidade que o forma — com a participação produtiva e a rede declaradas? Por fim, as comunidades fortes fecham a aula ligando grupo a cuidado: profissionais fortes cuidam de mais gente — a comunidade é a multiplicação do cuidado pelo repertório partilhado. Dessa forma.
+a qual tudo isso se sustenta: a ética profissional. Para o aluno, a verificação final é a da força coletiva: a sua prática dispõe da comunidade que o forma — com a participação produtiva e a rede declaradas? O registro cuidadoso das sessões sustenta a memória do processo e qualifica as decisões seguintes. Escuta atenta evita equívocos frequentes com método ao longo do
 
-Profissionais fortes cuidam de — trabalhado aqui a partir de comunidades de prática — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Profissionais fortes cuidam de no contexto de comunidades de prática, o aluno amplia seu repertório de leitura da realidade clínica e
+tempo. Profissionais fortes cuidam de mais gente deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Profissionais fortes cuidam de mais gente, o aluno amplia seu repertório de leitura da realidade clínica e passa a
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Profissionais fortes cuidam de, como se faz em comunidades de prática, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Profissionais fortes cuidam de dentro de comunidades de
+reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Profissionais fortes cuidam de mais gente significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente. Esse aprofundamento em Profissionais fortes cuidam de mais gente também protege
 
-prática também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Profissionais fortes cuidam de, no estudo de comunidades de prática, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Profissionais fortes cuidam de mais gente sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ leitura no contexto de comunidades de prática, o aluno amplia seu repertório d
 
 decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunidades de prática, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de comunidades de prática também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em comunidades de prática que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em comunidades de prática que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`CIÊNCIA CONTEXTUAL DO COMPORTAMENTO
+  `CIÊNCIA CONTEXTUAL DO COMPORTAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -10,7 +10,7 @@ Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 
 A ACT se funda na ciência contextual do comportamento — o estudo de ações em contextos, com foco em funções e história, não em formas isoladas. A aula apresenta a filosofia da ciência por trás da abordagem — funcionalismo, contextualismo — e por que ela orienta intervenções que mudam relações com experiências. Compreender a base contextual é compreender o método inteiro.
 
-A ACT se funda na ciência contextual do comportamento — o estudo de ações em contextos, com foco em funções e história, não em formas isoladas. Essa é a definição do texto-base, e sua oposição — funções e história contra formas isoladas — é a tese que organiza o método inteiro. O estudo de ações em contextos é o primeiro gesto: o comportamento não é
+Compreender o contexto de vida da pessoa atendida amplia a precisão das interpretações e das escolhas técnicas com método de forma consistente ao longo do tempo. Essa é a definição do texto-base, e sua oposição — funções e história contra formas isoladas — é a tese que organiza o método inteiro. O estudo de ações em contextos é o primeiro gesto: o comportamento não é
 
 lido como um evento isolado dentro da pele, e sim como uma ação situada — com o seu ambiente, a sua história e as suas consequências. O foco em funções é o segundo: o que importa não é a forma do ato — a palavra dita, o gesto executado — e sim a função que ele cumpre na vida da pessoa: evitar, aproximar, controlar, proteger.
 
@@ -64,17 +64,17 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. O MÉTODO INTEIRO NA BASE
 
-Compreender a base contextual é compreender o método inteiro — a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a filosofia não antecede a técnica como prefácio; ela a contém como programa. A contenção se verifica processo a processo: a aceitação é a mudança da relação com a experiência — o gesto contextual por excelência.
+Compreender a base contextual é compreender o método inteiro — a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a filosofia não antecede a técnica como prefácio; ela a contém como programa. A contenção se verifica processo a processo: a aceitação é a mudança da relação com a experiência — o gesto contextual por excelência. a
 
-a desfusão redesenha o contexto verbal dos pensamentos; o contato com o presente instala o contexto da atenção; o self como contexto desloca o lugar de onde a pessoa se observa; os valores orientam a função das ações; e a ação comprometida constrói os contextos novos da vida. Cada processo do módulo seguinte é a ciência contextual tornada técnica. Note que a
+desfusão redesenha o contexto verbal dos pensamentos; o contato com o presente instala o contexto da atenção; o self como contexto desloca o lugar de onde a pessoa se observa; os valores orientam a função das ações; e a ação comprometida constrói os contextos novos da vida. Cada processo do módulo seguinte é a ciência contextual tornada técnica. Note que a tese
 
-tese fecha o arco com a promessa do curso: quem compreende a base dispõe do critério para julgar qualquer técnica nova — ela muda a relação com a experiência ou apenas o seu conteúdo? A pergunta decide a filiação do gesto. Para o aluno, a verificação final é a do critério: diante da técnica nova, consigo classificá-la pela base contextual — ou apenas coleciono exercícios?
+fecha o arco com a promessa do curso: quem compreende a base dispõe do critério para julgar qualquer técnica nova — ela muda a relação com a experiência ou apenas o seu conteúdo? A pergunta decide a filiação do gesto. Para o aluno, a verificação final é a do critério: diante da técnica nova, consigo classificá-la pela base contextual — ou apenas
 
-Por fim, a base fecha a aula ligando filosofia a método: compreender o contexto é compreender a ACT — o método inteiro estava contido na sua fundação. Dessa forma, O método inteiro na — trabalhado aqui a partir de ciência contextual do comportamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+coleciono exercícios? Por fim, a base fecha a aula ligando filosofia a método: compreender o contexto é compreender a ACT — o método inteiro estava contido na sua fundação. Dessa forma, O método inteiro na base deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O método inteiro na no contexto de ciência contextual do comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O método inteiro na dentro de ciência contextual do comportamento também
+longo do tempo. o planejamento e a condução do trabalho profissional. Ao aprofundar O método inteiro na base, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em O método inteiro na base também protege o
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O método inteiro na, no estudo de ciência contextual do comportamento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O método inteiro na base sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,7 +89,7 @@ Ao aprofundar Atividade e leitura no contexto de ciência contextual do comporta
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em ciência contextual do comportamento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ciência contextual
 
 do comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em ciência contextual do comportamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`O MODELO DE FLEXIBILIDADE PSICOLÓGICA
+  `O MODELO DE FLEXIBILIDADE PSICOLÓGICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -137,31 +137,31 @@ prática mais consistente, porque organiza a observação, orienta a escuta e fa
 
 4. DESEMPENHO E QUALIDADE DE VIDA
 
-Desempenho e qualidade de vida completam a tríade evidencial do texto-base, e este tópico desenha os dois territórios fora da clínica. O desempenho é o primeiro território: os estudos em contextos de trabalho, esporte e aprendizagem associam a flexibilidade ao desempenho sob pressão — a pessoa que mantém a atenção na tarefa apesar da ativação, e age a despeito do pensamento autocrítico, executa melhor.
+Desempenho e qualidade de vida completam a tríade evidencial do texto-base, e este tópico desenha os dois territórios fora da clínica. O desempenho é o primeiro território: os estudos em contextos de trabalho, esporte e aprendizagem associam a flexibilidade ao desempenho sob pressão — a pessoa que mantém a atenção na tarefa apesar da ativação, e age a despeito do pensamento autocrítico, executa
 
-A qualidade de vida é o segundo: a medida do produto último — o bem-estar, o funcionamento social, a sensação de vida orientada — associada aos ganhos de flexibilidade nos seguimentos dos tratamentos. Os dois territórios confirmam que o modelo não é apenas uma teoria do sofrimento: é uma teoria do funcionamento. Note que a amplitude evidencial tem a sua função no desenho
+melhor. A qualidade de vida é o segundo: a medida do produto último — o bem-estar, o funcionamento social, a sensação de vida orientada — associada aos ganhos de flexibilidade nos seguimentos dos tratamentos. Os dois territórios confirmam que o modelo não é apenas uma teoria do sofrimento: é uma teoria do funcionamento. Note que a amplitude evidencial tem a sua função
 
-do curso: a ACT é apresentada como o tratamento da inflexibilidade onde ela aparece — na clínica, no desempenho e na vida. A flexibilidade é a meta de toda intervenção da abordagem, nos três territórios. Para o aluno, o desenho declara os indicadores por território: o sintoma na clínica, a execução no desempenho e o bem-estar na vida — a meta medida nos três endereços.
+no desenho do curso: a ACT é apresentada como o tratamento da inflexibilidade onde ela aparece — na clínica, no desempenho e na vida. A flexibilidade é a meta de toda intervenção da abordagem, nos três territórios. Para o aluno, o desenho declara os indicadores por território: o sintoma na clínica, a execução no desempenho e o bem-estar na vida — a
 
-Por fim, o desempenho ensina que flexibilidade é funcionamento: executar apesar da ativação — a capacidade vale na sessão, na tarefa e na vida. Dessa forma, Desempenho e qualidade de — trabalhado aqui a partir de o modelo de flexibilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+meta medida nos três endereços. Por fim, o desempenho ensina que flexibilidade é funcionamento: executar apesar da ativação — a capacidade vale na sessão, na tarefa e na vida. Dessa forma, Desempenho e qualidade de vida deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Desempenho e qualidade de no contexto de o modelo de flexibilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Desempenho e qualidade de dentro de o modelo de flexibilidade também
+longo do tempo. o planejamento e a condução do trabalho profissional. Ao aprofundar Desempenho e qualidade de vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Desempenho e qualidade de vida também protege o
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Desempenho e qualidade de, no estudo de o modelo de flexibilidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Desempenho e qualidade de vida sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. A META DE TODA INTERVENÇÃO
 
-Flexibilidade é a meta de toda intervenção da abordagem — a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: todo gesto técnico das aulas seguintes se julga pela sua contribuição à flexibilidade. A meta única se verifica na economia clínica: em vez de um protocolo por sintoma, um processo por caso — o
+Flexibilidade é a meta de toda intervenção da abordagem — a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: todo gesto técnico das aulas seguintes se julga pela sua contribuição à flexibilidade ao longo do tempo. A meta única se verifica na economia clínica: em vez de um protocolo por sintoma, um processo por
 
-diagnóstico da faceta colapsada decide a intervenção, e a inflexibilidade medida nos marcos verifica o progresso. E se verifica na generalidade: a flexibilidade construída num território — a presença no trabalho, a abertura no luto — transfere-se aos outros, porque é uma capacidade, e não um conteúdo. Note que a tese fecha o arco com a aula inaugural: a ciência
+caso — o diagnóstico da faceta colapsada decide a intervenção, e a inflexibilidade medida nos marcos verifica o progresso. E se verifica na generalidade: a flexibilidade construída num território — a presença no trabalho, a abertura no luto — transfere-se aos outros, porque é uma capacidade, e não um conteúdo. Note que a tese fecha o arco com a aula inaugural:
 
-contextual dizia que a intervenção muda a relação com a experiência — a flexibilidade é o nome dessa mudança consumada. Os seis processos são os meios; a flexibilidade é o fim. Para o aluno, a verificação final é a da meta: diante do plano deste caso, cada intervenção declara a faceta que fortalece — ou o plano é uma coleção de sintomas?
+a ciência contextual dizia que a intervenção muda a relação com a experiência — a flexibilidade é o nome dessa mudança consumada. Os seis processos são os meios; a flexibilidade é o fim. Para o aluno, a verificação final é a da meta: diante do plano deste caso, cada intervenção declara a faceta que fortalece — ou o plano é uma
 
-Por fim, a meta fecha a aula ligando modelo a clínica: flexibilidade é o eixo — toda intervenção se mede por ela. Dessa forma, A meta de toda — trabalhado aqui a partir de o modelo de flexibilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
+coleção de sintomas? Por fim, a meta fecha a aula ligando modelo a clínica: flexibilidade é o eixo — toda intervenção se mede por ela. Dessa forma, A meta de toda intervenção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia
 
-e a condução do trabalho profissional. Ao aprofundar A meta de toda no contexto de o modelo de flexibilidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A meta de toda, no estudo de o modelo de flexibilidade.
+após dia. Ao aprofundar A meta de toda intervenção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em A meta de toda intervenção com método ao longo do tempo. sustenta uma prática mais
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A meta de toda, como se faz em o modelo de flexibilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com A meta de toda intervenção sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,23 +176,23 @@ leitura no contexto de o modelo de flexibilidade, o aluno amplia seu repertório
 decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o modelo de flexibilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de o modelo de flexibilidade também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em o modelo de flexibilidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`EVITAÇÃO EXPERIENCIAL: O SOFRIMENTO QUE AUMENTA
+  `EVITAÇÃO EXPERIENCIAL: O SOFRIMENTO QUE AUMENTA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. FUGIR DO QUE SE SENTE
 
-Evitação experiencial — fugir de pensamentos e sentimentos desagradáveis — frequentemente amplifica sofrimentos. A aula estuda mecanismos de evitação, seus custos comportamentais e formas de identificá-los em casos. Compreender evitação é ver o motor de muitos problemas — e desligá-lo é parte central do trabalho. Evitação experiencial — fugir de pensamentos e sentimentos desagradáveis — frequentemente amplifica sofrimentos. Essa é
+Evitação experiencial — fugir de pensamentos e sentimentos desagradáveis — frequentemente amplifica sofrimentos. A aula estuda mecanismos de evitação, seus custos comportamentais e formas de identificá-los em casos. Compreender evitação é ver o motor de muitos problemas — e desligá-lo é parte central do trabalho. Limites claros protegem o atendimento realizado de forma consistente ao longo do tempo. Essa é
 
-a definição do texto-base, e sua consequência declarada — a amplificação — é o paradoxo que a aula inteira desenha: a fuga aumenta o que foge. A fuga é o gesto inaugural: o comportamento organizado para não contatar a experiência interna — o pensamento afastado, a sensação evitada, a conversa desconfortável adiada para sempre. A amplificação é o seu produto: a
+a definição do texto-base, e sua consequência declarada — a amplificação — é o paradoxo que a aula inteira desenha: a fuga aumenta o que foge. A fuga é o gesto inaugural: o comportamento organizado para não contatar a experiência interna — o pensamento afastado, a sensação evitada, a conversa desconfortável adiada para sempre. A amplificação é o seu produto:
 
-experiência evitada retorna com mais força — o pensamento suprimido que volta multiplicado, a emoção não sentida que cobra juros no corpo, a situação evitada que se torna o mapa inteiro da vida possível. O paradoxo tem a sua lógica comportamental: a evitação alivia no curto prazo — e é reforçada exatamente por isso — enquanto estreita a vida no longo prazo.
+a experiência evitada retorna com mais força — o pensamento suprimido que volta multiplicado, a emoção não sentida que cobra juros no corpo, a situação evitada que se torna o mapa inteiro da vida possível. O paradoxo tem a sua lógica comportamental: a evitação alivia no curto prazo — e é reforçada exatamente por isso — enquanto estreita a vida
 
-Note que a definição nomeia pensamentos e sentimentos como o território evitado: não se trata de evitar situações perigosas — evitar o precipício é prudência — e sim de evitar a própria experiência interna. A fronteira entre a prudência e a evitação experiencial é o primeiro diagnóstico da aula. Para o aluno, a pergunta inaugural diante do caso é a da fuga:
+no longo prazo. Note que a definição nomeia pensamentos e sentimentos como o território evitado: não se trata de evitar situações perigosas — evitar o precipício é prudência — e sim de evitar a própria experiência interna. A fronteira entre a prudência e a evitação experiencial é o primeiro diagnóstico da aula. Para o aluno, a pergunta inaugural diante do
 
-o que esta pessoa evita sentir — e como a fuga está organizada no seu cotidiano? Por fim, a evitação ensina que fugir de dentro amplifica: o alívio curto cobra a vida longa — o paradoxo é o motor do sofrimento. Dessa forma, Fugir do que se — trabalhado aqui a partir de evitação experiencial: o sofrimento — deixa de ser apenas
+caso é a da fuga: o que esta pessoa evita sentir — e como a fuga está organizada no seu cotidiano? Por fim, a evitação ensina que fugir de dentro amplifica: o alívio curto cobra a vida longa — o paradoxo é o motor do sofrimento. Dessa forma, Fugir do que se sente deixa de ser apenas um conteúdo da
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Fugir do que se no contexto de evitação experiencial: o sofrimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Fugir do que se sente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. MECANISMOS DE EVITAÇÃO
 
@@ -238,7 +238,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. DESLIGAR O MOTOR
 
-Compreender evitação é ver o motor de muitos problemas — e desligá-lo é parte central do trabalho. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a evitação é o mecanismo transdiagnóstico que o tratamento se propõe a desligar. O desligamento se verifica por processo: a aceitação instala o contato que
+Decisões bem fundamentadas consideram evidências disponíveis, contexto da pessoa e limites do próprio papel profissional com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a evitação é o mecanismo transdiagnóstico que o tratamento se propõe a desligar. O desligamento se verifica por processo: a aceitação instala o contato que
 
 a fuga impedia; a desfusão desarma os pensamentos que a supressão alimentava; o presente devolve a atenção ocupada pela distração compulsiva. E se verifica nos custos: o mapa da vida se alargando novamente, as amplificações cedendo, a coerência com os valores se restabelecendo. Cada sinal corresponde a um mecanismo desligado. Note que a tese fecha o arco com a flexibilidade
 
@@ -263,7 +263,7 @@ leitura no contexto de evitação experiencial: o sofrimento, o aluno amplia seu
 decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em evitação experiencial: o sofrimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de evitação experiencial: o sofrimento também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em evitação experiencial: o sofrimento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`OS SEIS PROCESSOS CENTRAIS DA ACT
+  `OS SEIS PROCESSOS CENTRAIS DA ACT
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -303,11 +303,11 @@ O self como contexto é a perspectiva de observação: o lugar do qual a pessoa 
 
 e identitária da inflexibilidade: a mente que vive no passado e no futuro perde o presente; o eu que se confunde com o conteúdo perde a perspectiva. A presença devolve o tempo; o contexto devolve o lugar. Para o aluno, o diagnóstico declara: a captura temporal presente, a confusão identitária ativa — e o processo inaugural, com os exercícios de atenção e de perspectiva correspondentes.
 
-Por fim, presente e self ensinam que habitar o agora exige um lugar: a atenção instalada e o observador distinguidos — o par ancora a pessoa no momento. Dessa forma, Presente e self como — trabalhado aqui a partir de os seis processos centrais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, presente e self ensinam que habitar o agora exige um lugar: a atenção instalada e o observador distinguidos — o par ancora a pessoa no momento. Dessa forma, Presente e self como contexto deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Presente e self como no contexto de os seis processos centrais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Presente e self como, no estudo de os seis processos centrais.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Presente e self como contexto, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Presente e self como contexto com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Presente e self como, como se faz em os seis processos centrais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Presente e self como contexto sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. VALORES E AÇÃO COMPROMETIDA
 
@@ -350,23 +350,23 @@ seis processos centrais, o aluno amplia seu repertório de leitura da realidade 
 será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de os seis processos centrais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de os seis processos centrais, sustenta
 
 uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em os seis processos centrais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ÉTICA E ALCANCE DA PRÁTICA
+  `ÉTICA E ALCANCE DA PRÁTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ESCOPO E LIMITES DECLARADOS
 
-A prática da ACT tem escopo e limites: trabalha comportamento e experiência, não trata transtornos sem formação adequada, não substitui cuidados médicos. A aula trata de consentimento, limites de atuação e encaminhamentos. Praticar com consciência de alcance é praticar com responsabilidade — e responsabilidade protege todos. A prática da ACT tem escopo e limites: trabalha comportamento e experiência, não trata
+A prática da ACT tem escopo e limites: trabalha comportamento e experiência, não trata transtornos sem formação adequada, não substitui cuidados médicos. A aula trata de consentimento, limites de atuação e encaminhamentos. Praticar com consciência de alcance é praticar com responsabilidade — e responsabilidade protege todos. Por fim, a flexibilidade ensina que a identidade se descreve em movimento: evento, pluralidade e
 
-transtornos sem formação adequada, não substitui cuidados médicos. Essa é a tríade inaugural do texto-base, e seus três gestos formam a moldura ética do módulo de fundamentos. Trabalhar comportamento e experiência é o primeiro gesto: o escopo positivo do método — a relação da pessoa com a sua experiência interna e o comportamento que dela decorre. Não tratar transtornos sem
+revisão — o autoconceito vivo não prende. Essa é a tríade inaugural do texto-base, e seus três gestos formam a moldura ética do módulo de fundamentos. Trabalhar comportamento e experiência é o primeiro gesto: o escopo positivo do método — a relação da pessoa com a sua experiência interna e o comportamento que dela decorre. Não tratar transtornos sem formação adequada
 
-formação adequada é o segundo: a fronteira negativa — os quadros que exigem a formação especializada correspondente não são endereçados pela ACT isolada. Não substituir cuidados médicos é o terceiro: a articulação obrigatória — a medicação, o acompanhamento de saúde e os serviços médicos permanecem parceiros do caso, e não concorrentes substituídos. Note que os três gestos formam a moldura
+é o segundo: a fronteira negativa — os quadros que exigem a formação especializada correspondente não são endereçados pela ACT isolada. Não substituir cuidados médicos é o terceiro: a articulação obrigatória — a medicação, o acompanhamento de saúde e os serviços médicos permanecem parceiros do caso, e não concorrentes substituídos. Note que os três gestos formam a moldura completa: o que
 
-completa: o que o método faz, o que ele não faz sem formação e o que ele nunca substitui. O escopo declarado desde a admissão é a condição da prática responsável — a frase de fechamento do texto-base, aqui antecipada como tese. Para o aluno, a pergunta inaugural diante do caso é a do escopo: o que este tratamento faz.
+o método faz, o que ele não faz sem formação e o que ele nunca substitui. O escopo declarado desde a admissão é a condição da prática responsável — a frase de fechamento do texto-base, aqui antecipada como tese. Para o aluno, a pergunta inaugural diante do caso é a do escopo: o que este tratamento faz. o que não faz
 
-o que não faz sem formação e o que articula — declarado antes do plano? Por fim, o escopo ensina que praticar é delimitar: o positivo, o negativo e o articulado — a moldura guarda o paciente e o profissional. Dessa forma, Escopo e limites declarados — trabalhado aqui a partir de ética e alcance da — deixa de ser apenas um
+sem formação e o que articula — declarado antes do plano? Por fim, o escopo ensina que praticar é delimitar: o positivo, o negativo e o articulado — a moldura guarda o paciente e o profissional. Dessa forma, Escopo e limites declarados — trabalhado aqui a partir de ética e alcance da — deixa de ser apenas um conteúdo da
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escopo e limites declarados no contexto de ética e alcance da, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Escopo e limites declarados no contexto de ética e alcance da, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. COMPORTAMENTO E EXPERIÊNCIA
 
@@ -412,7 +412,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. RESPONSABILIDADE QUE PROTEGE TODOS
 
-Praticar com consciência de alcance é praticar com responsabilidade — e responsabilidade protege todos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de fundamentos inteiro. A proteção se verifica nos destinatários: a pessoa — o escopo honesto, o consentimento informado, o encaminhamento desenhado —; a equipe — os limites partilhados, a supervisão
+Constância no método permite comparar evolução, reconhecer impasses e ajustar a condução com fundamento. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de fundamentos inteiro. A proteção se verifica nos destinatários: a pessoa — o escopo honesto, o consentimento informado, o encaminhamento desenhado —; a equipe — os limites partilhados, a supervisão
 
 ativa, a documentação completa —; e o profissional — a fronteira conhecida, a formação declarada, a prática calibrada. Cada destinatário corresponde a um gesto da moldura funcionando. Note que a tese fecha o arco do módulo: da ciência contextual ao hexágono, da evitação à flexibilidade — o sistema inteiro só é praticável dentro da moldura ética. Os módulos seguintes detalham os processos dentro dela: a
 
@@ -436,5 +436,5 @@ pergunta de escopo aplicada ao seu próximo caso atendido. Dessa forma, Atividad
 
 consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ética e alcance da também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de ética e alcance da.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em ética e alcance da que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em ética e alcance da que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

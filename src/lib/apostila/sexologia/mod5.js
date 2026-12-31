@@ -1,7 +1,7 @@
 // Apostila de Sexologia — Módulo 5: Orientação sexual e diversidade.
 // A ordem acompanha as aulas de sexualityCurriculum.js.
 export default [
-`ORIENTAÇÃO SEXUAL: CONCEITOS CIENTÍFICOS
+  `ORIENTAÇÃO SEXUAL: CONCEITOS CIENTÍFICOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -17,7 +17,7 @@ expressão "orientação sexual" é relativamente recente na história — categ
 
 mulheres, ambos, outros?" comunica repertório técnico e abre escuta; perguntar "você é gay?" pode fechar conversas e presumir identidades. A precisão conceitual — atração, comportamento, identidade, que veremos na próxima aula — é a base do atendimento competente em sexualidade. Esta aula apresenta os conceitos científicos de orientação sexual: o que a ciência afirma, o que ela investiga, o que
 
-ela não sabe — e por que a despatologização é consenso técnico. O objetivo é formar profissionais capazes de falar de orientação sexual com precisão, ciência e respeito — em consultório, em sala de aula e em espaços públicos. Cada passo em orientação sexual: conceitos científicos fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+ela não sabe — e por que a despatologização é consenso técnico. O objetivo é formar profissionais capazes de falar de orientação sexual com precisão, ciência e respeito — em consultório, em sala de aula e em espaços públicos. Cada passo em orientação sexual: conceitos científicos fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 2. DESPATOLOGIZAÇÃO: O CONSENSO CIENTÍFICO
 
@@ -31,7 +31,7 @@ conflitos de relacionamento, IST — que merecem avaliação e tratamento como q
 
 não oferecer tratamentos de reorientação, e trabalhar sofrimentos em seu contexto real — inclusive o sofrimento de pessoas que vivem conflitos entre orientação e valores religiosos ou familiares, com técnicas de mediação já estudadas neste curso. A autoridade profissional vem da ciência — e a ciência é clara neste ponto. Profissionais que patologizam orientação sexual não expressam "outra opinião técnica":
 
-expressam desconhecimento do estado da arte e violam códigos de ética. Esta formação estabelece esse padrão como linha de base inegociável da atuação profissional em sexualidade. A compreensao de Despatologização: o consenso científico em orientação sexual: conceitos científicos nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+expressam desconhecimento do estado da arte e violam códigos de ética. Esta formação estabelece esse padrão como linha de base inegociável da atuação profissional em sexualidade. A compreensão de Despatologização: o consenso científico em orientação sexual: conceitos científicos não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 3. ORIGENS: O QUE A PESQUISA INDICA
 
@@ -73,7 +73,7 @@ reivindicados por comunidades como linguagem interna de afirmação, mas sua rep
 
 Oferecer definições simples, verificar compreensão e ajustar a linguagem ao interlocutor é competência de comunicação em saúde — e vale tanto para sexualidade quanto para qualquer área clínica. Para o profissional, a terminologia é ferramenta, e não destino: dominá-la serve à comunicação eficaz e ao respeito. Esta formação recomenda manter um glossário atualizado — revisado anualmente —, e, sobretudo, cultivar
 
-o hábito de perguntar antes de nomear. Essa prática simples transforma atendimentos — e é o que esta aula propõe incorporar desde já. E esse conjunto de atencao a Terminologia e linguagem técnica em orientação sexual: conceitos científicos que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+o hábito de perguntar antes de nomear. Essa prática simples transforma atendimentos — e é o que esta aula propõe incorporar desde já. E esse conjunto de atencao a Terminologia e linguagem técnica em orientação sexual: conceitos científicos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -81,14 +81,14 @@ Construa seu glossário técnico de orientação sexual: escreva, em linguagem s
 
 são gays?": escreva uma resposta de cinco linhas que inclua ciência (multifatorialidade, evidências de estudos com gêmeos) e ética (nenhuma causa justifica ou condena uma orientação). Ensaiar essa resposta em voz alta, com colegas — recebendo feedback sobre clareza e tom — é parte essencial da atividade. Pesquise as resoluções e posições oficiais de seu conselho profissional e de instituições de referência (OMS, APA, CFM.
 
-CFP) sobre orientação sexual e práticas de conversão. Transcreva os trechos centrais em um documento de referência profissional — seu material de consulta para situações de conflito ético em atendimentos. Analise um caso simulado: uma adolescente de 15 anos relata atração por colegas do mesmo sexo e pede sigilo, mas diz que seus pais "a matariam" se soubessem. Descreva sua conduta: sigilo e seus limites.
+CFP) sobre orientação sexual e práticas de conversão. Transcreva os trechos centrais em um documento de referência profissional — seu material de consulta para situações de conflito ético em atendimentos. Análise um caso simulado: uma adolescente de 15 anos relata atração por colegas do mesmo sexo e pede sigilo, mas diz que seus pais "a matariam" se soubessem. Descreva sua conduta: sigilo e seus limites.
 
 avaliação de risco, suporte, e possibilidades de trabalho familiar. Discuta o caso em grupo — a ética de sigilo com adolescentes é um dos temas mais delicados da prática. Por fim, registre em seu caderno de formação suas reflexões: que concepções sobre orientação sexual você herdou, que conceitos científicos desta aula mudaram sua compreensão, e que pontos você ainda precisa estudar. Esse registro
 
 auto-crítico é o começo da competência profissional em diversidade — e será retomado nas próximas aulas. Para consolidar, compartilhe com colegas os materiais produzidos — glossário, resposta ensaiada, documento de referência — e compare abordagens: cada profissional desenvolve sua voz técnica, e a troca de repertórios enriquece a todos. Profissionais que estudam juntos sustentam padrões mais altos de prática — e oferecem cuidado mais informado
 
-a cada pessoa que buscarem atender. Cada passo em orientação sexual: conceitos científicos fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. A compreensao de Atividade e prática profissional em orientação sexual: conceitos científicos nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`,
-`IDENTIDADE, ATRAÇÃO E COMPORTAMENTO
+a cada pessoa que buscarem atender. A prática consistente nasce de observação cuidadosa, supervisão adequada e estudo contínuo dos casos acompanhados com método com critério ao longo do tempo. A compreensão de Atividade e prática profissional em orientação sexual: conceitos científicos não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
+  `IDENTIDADE, ATRAÇÃO E COMPORTAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -132,7 +132,7 @@ testagem —, e não em orientação declarada. Presumir que mulheres lésbicas 
 
 pessoas você teve relações nos últimos meses? quais práticas? usou preservativo?"), e com explicação da finalidade ("pergunto isso para avaliar sua saúde sexual"). Essa postura reduz vergonha e melhora a qualidade da informação coletada. Esta aula propõe que você treine a separação das três dimensões — atração, identidade, comportamento — em cada atendimento: anamneses que as distinguem são mais precisas.
 
-mais respeitosas e mais úteis clinicamente. Essa separação é o exercício central desta aula — e é a base de todo o trabalho profissional com orientação sexual. Ao longo da formacao em identidade, atração e comportamento, Comportamento: o que se sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+mais respeitosas e mais úteis clinicamente. Essa separação é o exercício central desta aula — e é a base de todo o trabalho profissional com orientação sexual. Ao longo da formação em identidade, atração e comportamento, Comportamento: o que se será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 4. QUANDO AS DIMENSÕES DIVERGEM
 
@@ -146,7 +146,7 @@ demanda clínica comum e delicada: envolve lealdades familiares, filhos, valores
 
 medo, reestruturação de acordos e, quando há, possibilidades de rearranjos (casamentos abertos, separações, redefinições). O profissional trabalha esses processos com técnica de casal e competência em diversidade. Para o profissional, a mensagem central desta aula é de complexidade humana: pessoas reais vivem configurações que não cabem em fórmulas. A competência clínica em orientação sexual mede-se exatamente aqui — na capacidade de acolher divergências sem assustar-se.
 
-sem simplificar e sem julgar. Essa competência se constrói com estudo, supervisão e prática deliberada — que esta aula convoca você a iniciar. Esse aprofundamento em Quando as dimensões divergem dentro de identidade, atração e comportamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+sem simplificar e sem julgar. Essa competência se constrói com estudo, supervisão e prática deliberada — que esta aula convoca você a iniciar. Esse aprofundamento em Quando as dimensões divergem dentro de identidade, atração e comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 5. ORIENTAÇÃO AO LONGO DA VIDA
 
@@ -160,11 +160,11 @@ não preparados — demandas específicas que a sexologia e a gerontologia preci
 
 e que processos de supressão associam-se a sofrimento. O profissional acolhe narrativas sem validá-las como prova de "cura" — posição sustentada pela evidência e pela ética. Para o profissional, a vida longa da sexualidade exige acompanhamento de longo prazo: pessoas mudam, contextos mudam, e a orientação se vivencia de modos diferentes em cada fase. A clínica que acompanha essas mudanças
 
-— sem pressa, sem fórmulas e sem preconceitos — é a clínica integral que esta formação propõe como padrão de excelência. Investir tempo em Orientação ao longo da, como se faz em identidade, atração e comportamento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+— sem pressa, sem fórmulas e sem preconceitos — é a clínica integral que esta formação propõe como padrão de excelência. Esse cuidado com Orientação ao longo da vida sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
-Elabore um roteiro de anamnese em orientação sexual: escreva dez perguntas que distinguam atração, identidade e comportamento — com linguagem natural e explicações de finalidade. Ensaiar o roteiro com colegas, revezando papéis de profissional e paciente, e registrando feedback sobre clareza e constrangimento percebido, é parte essencial da atividade. Em seguida, analise três configurações de divergência — (a) mulher casada com homem.
+Elabore um roteiro de anamnese em orientação sexual: escreva dez perguntas que distinguam atração, identidade e comportamento — com linguagem natural e explicações de finalidade. Ensaiar o roteiro com colegas, revezando papéis de profissional e paciente, e registrando feedback sobre clareza e constrangimento percebido, é parte essencial da atividade. Em seguida, análise três configurações de divergência — (a) mulher casada com homem.
 
 atraída por mulheres; (b) homem gay com identidade assumida, mas comportamento heterossexual por pressão familiar; (c) adolescente que experimenta e não quer rotular-se. Para cada uma, escreva: principais sofrimentos possíveis, avaliação recomendada, e primeira intervenção. Discuta com colegas. Pesquise como a saúde pública brasileira usa os conceitos de MSM e identidade em suas políticas (boletins de DST/AIDS do Ministério da
 
@@ -174,8 +174,8 @@ Compare o efeito provável de cada versão sobre pacientes bissexuais, não bin�
 
 treina sua escuta para a complexidade — e prepara você para atendimentos reais, onde fórmulas raramente funcionam. Por fim, revise suas anotações e identifique os pontos que exigem mais estudo — atração romântica, fluidez, configurações de divergência — e inclua-os em seu plano de formação continuada. A competência em orientação sexual se constrói em camadas, ao longo do tempo, com
 
-prática e supervisão. Esta aula é uma dessas camadas — e as próximas aprofundarão o trabalho com respeito, mitos e acolhimento. Ao aprofundar Atividade e prática profissional no contexto de identidade, atração e comportamento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.`,
-`DIVERSIDADE E RESPEITO
+prática e supervisão. Esta aula é uma dessas camadas — e as próximas aprofundarão o trabalho com respeito, mitos e acolhimento. Ao aprofundar Atividade e prática profissional no contexto de identidade, atração e comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
+  `DIVERSIDADE E RESPEITO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -191,7 +191,7 @@ e não por contagem. Pessoas intersexuais — nascidas com características sexu
 
 posição legítima — e o profissional competente a respeita sem insistir em classificações. Os números servem para políticas públicas; as pessoas servem para o cuidado — e cada pessoa é mais do que qualquer número. Para o profissional, os dados de diversidade orientam prática e formação: conhecer a realidade demográfica de sua região, dimensionar serviços, e defender políticas baseadas em
 
-evidências. Esta aula propõe que você desenvolva familiaridade com esses números — e que nunca os use para reduzir pessoas a estatísticas. Esse cuidado com Diversidade humana em números, no estudo de diversidade e respeito, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+evidências. Esta aula propõe que você desenvolva familiaridade com esses números — e que nunca os use para reduzir pessoas a estatísticas. Esse cuidado com Diversidade humana em números, no estudo de diversidade e respeito, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 2. ESTRESSE DE MINORIAS E SAÚDE
 
@@ -219,7 +219,7 @@ A violência anti-LGBTQIA+ é fato documentado: o Grupo Gay da Bahia e observat�
 
 e são diversos: centros de convivência LGBTQIA+, grupos em serviços de saúde (como os centros de referência em DST/AIDS e centros de saúde trans), comunidades religiosas afirmativas, e redes online de apoio. Mapear esses espaços em sua região — como já proposto neste curso — é trabalho de campo que transforma encaminhamentos em cuidado real. Para o profissional, a mensagem prática é de intervenção contextual:
 
-tratar sofrimento individual sem trabalhar família, escola e trabalho é tratamento incompleto. A prática em sexualidade que esta formação propõe é contextual e intersetorial — clínica no consultório e articulação nos espaços onde a vida das pessoas realmente acontece. Esse cuidado constante com Família, escola e trabalho: em diversidade e respeito faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+tratar sofrimento individual sem trabalhar família, escola e trabalho é tratamento incompleto. A prática em sexualidade que esta formação propõe é contextual e intersetorial — clínica no consultório e articulação nos espaços onde a vida das pessoas realmente acontece. Esse cuidado constante com Família, escola e trabalho: em diversidade e respeito faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. INTERSECCIONALIDADE NA DIVERSIDADE
 
@@ -233,7 +233,7 @@ Pessoas LGBTQIA+ religiosas — já estudadas neste curso — vivem interseção
 
 perguntas: que outros marcadores compõem sua vida? Como eles se cruzam com sua orientação? O que disso produz sofrimento — e o que produz força? Essas perguntas — simples, diretas, respeitosas — elevam a qualidade do atendimento a patamares que fórmulas de grupo jamais alcançam. Investir tempo em Interseccionalidade na diversidade, como se faz em diversidade e respeito, significa construir uma base
 
-solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Dessa forma, Interseccionalidade na diversidade — trabalhado aqui a partir de diversidade e respeito — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Dessa forma, Interseccionalidade na diversidade — trabalhado aqui a partir de diversidade e respeito — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. RESPEITO COMO PRÁTICA TÉCNICA
 
@@ -247,13 +247,13 @@ práticas de equipe. Serviços de sexologia que avaliam e melhoram seu respeito 
 
 — a competência se constrói com prática deliberada, feedback e humildade. Profissionais que investem nessa construção oferecem cuidado melhor — e constróem carreiras mais sólidas e relevantes. Para o profissional, esta aula estabelece o respeito como competência técnica — e não como atitude opcional. Aprender suas práticas, mensurar seus resultados e melhorar continuamente é o padrão profissional que esta formação
 
-propõe — e que transforma o respeito de palavra em experiência real para cada pessoa que busca cuidado. Dessa forma, Respeito como prática técnica — trabalhado aqui a partir de diversidade e respeito — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+propõe — e que transforma o respeito de palavra em experiência real para cada pessoa que busca cuidado. Dessa forma, Respeito como prática técnica — trabalhado aqui a partir de diversidade e respeito — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Realize um levantamento de dados: pesquise números sobre população LGBTQIA+ e violência em sua cidade ou estado (datas: IBGE, secretarias de saúde, observatórios de direitos humanos). Elabore um painel de uma página com cinco dados e suas fontes — esse painel é material de formação e de advocacy profissional em sua região. Em seguida, conduza uma auditoria de respeito em um serviço de saúde de
 
-sua escolha (com autorização): avalie formulários, materiais, linguagem, ambiente e práticas de acolhimento para pacientes LGBTQIA+. Escreva um relatório com: achados, riscos identificados e três recomendações de melhoria. Compartilhe o relatório com a equipe gestora. Analise um caso interseccional: uma mulher negra, lésbica, 55 anos, evangélica, com diabetes, busca atendimento por "frieza sexual". Mapeie como raça, orientação, idade, religião e saúde se cruzam nesse caso.
+sua escolha (com autorização): avalie formulários, materiais, linguagem, ambiente e práticas de acolhimento para pacientes LGBTQIA+. Escreva um relatório com: achados, riscos identificados e três recomendações de melhoria. Compartilhe o relatório com a equipe gestora. Análise um caso interseccional: uma mulher negra, lésbica, 55 anos, evangélica, com diabetes, busca atendimento por "frieza sexual". Mapeie como raça, orientação, idade, religião e saúde se cruzam nesse caso.
 
 escreva suas perguntas de avaliação e sua primeira intervenção. Discuta em grupo — casos interseccionais são o teste real da competência profissional. Para treinar a família como alvo de intervenção, escreva um roteiro de mediação familiar para pais de adolescente que se assumiu gay: informações a oferecer, mitos a desconstruir, sentimentos dos pais a acolher, e limites (proteção do adolescente). Ensaiar o
 
@@ -261,8 +261,8 @@ roteiro com colegas — revezando papéis de pais e profissional — é parte es
 
 Por fim, compartilhe com colegas seus planos e painéis, e construam juntos um acervo de materiais de diversidade para uso profissional compartilhado. A construção coletiva de repertório — protocolos, dados, materiais — multiplica a qualidade do cuidado e reduz o isolamento de profissionais. Esse trabalho em rede é o futuro da prática em sexualidade — e começa agora, em suas mãos.
 
-E esse conjunto de atencao a Atividade e prática profissional em diversidade e respeito que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Atividade e prática profissional em diversidade e respeito faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`EVIDÊNCIAS E MITOS
+E esse conjunto de atencao a Atividade e prática profissional em diversidade e respeito que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Atividade e prática profissional em diversidade e respeito faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `EVIDÊNCIAS E MITOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -278,7 +278,7 @@ clínicas (pessoas em tratamento) não descrevem populações gerais; estudos co
 
 de consensos. O profissional que se formou há dez anos precisa se atualizar; o que se formou ontem precisa de supervisão. A humildade epistêmica — saber o que não sabe — é competência técnica, e não fraqueza. Para a prática profissional, esta aula oferece um kit de leitura crítica aplicado a mitos específicos sobre orientação sexual. O objetivo é duplo:
 
-proteger pacientes de desinformação — inclusive a desinformação trazida por profissionais — e sustentar a autoridade técnica do profissional em discussões públicas e privadas sobre sexualidade. A compreensao de Como avaliar afirmações sobre em evidências e mitos nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+proteger pacientes de desinformação — inclusive a desinformação trazida por profissionais — e sustentar a autoridade técnica do profissional em discussões públicas e privadas sobre sexualidade. A compreensão de Como avaliar afirmações sobre orientação sexual não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método.
 
 2. MITOS SOBRE CAUSA E "CURA"
 
@@ -320,7 +320,7 @@ não têm problemas sexuais" — derivado de estereótipos — invisibiliza dema
 
 "curiosas" — é estigma documentado com efeitos em saúde mental de pessoas bissexuais, que frequentemente apresentam piores indicadores do que gays e lésbicas em pesquisas — provavelmente por dupla invisibilização. Corrigir esse mito é prática de respeito — e proteção clínica. Para o profissional, a refutação de mitos com dados é rotina — e esta formação oferece o repertório científico para fazê-la com autoridade.
 
-Pacientes que recebem informação correta sobre saúde LGBTQIA+ decidem melhor, cuidam-se mais e sofrem menos com estigmas internalizados — resultado prático da psicoeducação de qualidade. Investir tempo em Mitos sobre saúde mental, como se faz em evidências e mitos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+Pacientes que recebem informação correta sobre saúde LGBTQIA+ decidem melhor, cuidam-se mais e sofrem menos com estigmas internalizados — resultado prático da psicoeducação de qualidade. Investir tempo em Mitos sobre saúde mental e estabilidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 5. MITOS SOBRE HIV, IST E COMPORTAMENTO
 
@@ -334,13 +334,13 @@ fazem sexo com mulheres não precisam de cuidado ginecológico" é perigoso: mul
 
 reais: práticas específicas (brinquedos compartilhados, contato de mucosas) transmitem ISTs — e a prevenção adaptada (barreiras, higiene de brinquedos, testagem) é informação técnica que mulheres que fazem sexo com mulheres raramente recebem. Preencher essa lacuna é prática profissional de prevenção. Para o profissional, a mensagem é de avaliação por comportamento — e não por identidade: perguntar sobre práticas concretas, oferecer prevenção adaptada, e testagem universal.
 
-Essa postura técnica — universal, precisa e não estigmatizante — é o padrão de cuidado em saúde sexual que esta aula estabelece como prática profissional obrigatória. E esse conjunto de atencao a Mitos sobre hiv, ist em evidências e mitos que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+Essa postura técnica — universal, precisa e não estigmatizante — é o padrão de cuidado em saúde sexual que esta aula estabelece como prática profissional obrigatória. E esse conjunto de atencao a Mitos sobre hiv, ist em evidências e mitos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
 Escolha três mitos desta aula e escreva, para cada um, uma ficha de refutação profissional: o mito em uma frase, a evidência que o refuta (com fonte), e uma explicação de cinco linhas em linguagem acessível a leigos. Esse conjunto de fichas é material de psicoeducação para sua prática — e deve ser revisado anualmente com dados atualizados. Em seguida.
 
-leia um estudo científico sobre orientação sexual (de periódico com revisão por pares, dos últimos cinco anos) e produza uma ficha crítica: pergunta do estudo, método, amostra, resultados, limites, e uma aplicação prática em atendimento. Discuta a ficha com colegas — a leitura crítica se treina em grupo. Analise um caso simulado de desinformação: uma mãe traz o filho adolescente a
+leia um estudo científico sobre orientação sexual (de periódico com revisão por pares, dos últimos cinco anos) e produza uma ficha crítica: pergunta do estudo, método, amostra, resultados, limites, e uma aplicação prática em atendimento. Discuta a ficha com colegas — a leitura crítica se treina em grupo. Análise um caso simulado de desinformação: uma mãe traz o filho adolescente a
 
 atendimento dizendo "ele ficou gay por causa da internet, quero que você o cure". Descreva sua conduta: acolhimento da mãe, proteção do adolescente, psicoeducação com dados, e limites éticos (não conversão). Ensaiar o atendimento com colegas — revezando papéis — é parte essencial da atividade. Pesquise os dados atuais de HIV/IST do Ministério da Saúde (boletins epidemiológicos) e produza um painel de
 
@@ -348,8 +348,8 @@ uma página para uso em palestras: dados nacionais, grupos mais afetados, estrat
 
 e que estratégias usa para continuar se atualizando. Esse registro de humildade epistêmica é a marca de profissionais que aprendem por toda a carreira — e é o que esta aula propõe cultivar. Para consolidar, compartilhe suas fichas de refutação e leitura crítica com colegas, e montem juntos um dossiê de evidências atualizáveis — revisado anualmente. Profissionais que mantêm dossiês vivos respondem melhor a pacientes.
 
-famílias e discussões públicas. Esse acervo é patrimônio de sua prática — e será retomado em aulas sobre educação e comunicação em sexualidade. Esse aprofundamento em Atividade e prática profissional dentro de evidências e mitos tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-`ACOLHIMENTO E ENCAMINHAMENTO
+famílias e discussões públicas. Esse acervo é patrimônio de sua prática — e será retomado em aulas sobre educação e comunicação em sexualidade. Esse aprofundamento em Atividade e prática profissional dentro de evidências e mitos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `ACOLHIMENTO E ENCAMINHAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -365,7 +365,7 @@ avaliação — e marcam negativamente a experiência do paciente. O sigilo e a 
 
 primeiro contato. O primeiro atendimento também é oportunidade de avaliar contexto: vivências de discriminação, rede de apoio, situação familiar, riscos de violência. Esse levantamento contextual — conduzido com sensibilidade e sem interrogatório — dimensiona necessidades de cuidado e de proteção, e orienta encaminhamentos. A avaliação completa — clínica e contextual — é o padrão desta formação. Para o profissional, o
 
-acolhimento de excelência é aquele em que a pessoa se sente — pela primeira vez em muito tempo — sem necessidade de explicar-se ou defender-se. A compreensao de Primeiro acolhimento: linguagem e em acolhimento e encaminhamento nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+acolhimento de excelência é aquele em que a pessoa se sente — pela primeira vez em muito tempo — sem necessidade de explicar-se ou defender-se. A compreensão de Primeiro acolhimento: linguagem e postura não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente.
 
 2. AVALIAÇÃO CLÍNICA SEM PATOLOGIZAÇÃO
 
@@ -379,7 +379,7 @@ suicídio, automutilação — exige atenção redobada em populações LGBTQIA+
 
 registrar informações relevantes com linguagem não estigmatizante, e proteger pacientes de exposições indevidas. Registros como "paciente gay" como diagnóstico, ou descrições moralizantes de práticas, são falhas documentais que comprometem pacientes — e que profissionais competentes evitam com formação e revisão de práticas. Para o profissional, a avaliação sem patologização é equilíbrio ativo: ser completo sem ser invasivo, técnico sem ser frio, contextual sem ser intrusivo.
 
-Essa prática se refina com supervisão e experiência — e é o que esta aula propõe como padrão de avaliação em orientação sexual e diversidade. Ao longo da formacao em acolhimento e encaminhamento, Avaliação clínica sem patologização sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+Essa prática se refina com supervisão e experiência — e é o que esta aula propõe como padrão de avaliação em orientação sexual e diversidade. Ao longo da formação em acolhimento e encaminhamento, Avaliação clínica sem patologização será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. TRABALHO CLÍNICO COM ESTIGMA INTERNALIZADO
 
@@ -407,7 +407,7 @@ ouvidorias — são proteção que o profissional deve acionar com documentaçã
 
 de qualidade profissional. Encaminhar sem acompanhar é encaminhamento incompleto: o paciente pode se perder em fluxos complexos, especialmente populações com experiências de rejeição em serviços. Fechar o ciclo é cuidado real. Para o profissional, a rede de cuidado é extensão do consultório: nenhuma prática isolada responde a demandas complexas de saúde LGBTQIA+. Articular rede — com contatos atualizados, fluxos claros
 
-e acompanhamento — é trabalho permanente de carreira, e é o que esta aula propõe como padrão de prática em acolhimento e encaminhamento. Esse aprofundamento em Encaminhamentos e rede de dentro de acolhimento e encaminhamento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+e acompanhamento — é trabalho permanente de carreira, e é o que esta aula propõe como padrão de prática em acolhimento e encaminhamento. Esse aprofundamento em Encaminhamentos e rede de cuidado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 5. LIMITES ÉTICOS E SITUAÇÕES COMPLEXAS
 
@@ -421,7 +421,7 @@ O profissional que não pode oferecer cuidado competente a pacientes LGBTQIA+ de
 
 medidas protetivas (a Lei Maria da Penha protege mulheres cis e trans), encaminhamento para rede especializada. A invisibilização dessas violências — por mitos sobre casais do mesmo gênero — é falha profissional que esta aula trabalha corrigir. Para o profissional, os limites éticos são o que tornam a prática segura — para pacientes e para profissionais. Dominá-los — com estudo, supervisão e prática — é
 
-o que permite oferecer cuidado ambicioso sem imprudência, e cuidado respeitoso sem conivência. Essa sustentação de limites é o que esta aula estabelece como competência profissional definitiva. Investir tempo em Limites éticos e situações, como se faz em acolhimento e encaminhamento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+o que permite oferecer cuidado ambicioso sem imprudência, e cuidado respeitoso sem conivência. Essa sustentação de limites é o que esta aula estabelece como competência profissional definitiva. Investir tempo em Limites éticos e situações complexas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -435,5 +435,5 @@ Descreva suas perguntas de avaliação (origem das mensagens internalizadas, con
 
 e buscar supervisão em situações complexas. Datada e assinada, essa declaração conclui este módulo sobre orientação sexual e diversidade — e orienta sua prática profissional com excelência, ciência e respeito. Para consolidar o módulo, releia suas declarações e protocolos produzidos ao longo destas cinco aulas — conceitos científicos, dimensões da sexualidade, respeito como prática, refutação de mitos, acolhimento e encaminhamento. Essa revisão final é
 
-o que transforma aulas em competência profissional: o conhecimento se sustenta quando aplicado — e você está pronto para aplicá-lo com excelência. Dessa forma, Atividade e prática profissional — trabalhado aqui a partir de acolhimento e encaminhamento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.`
+o que transforma aulas em competência profissional: o conhecimento se sustenta quando aplicado — e você está pronto para aplicá-lo com excelência. Dessa forma, Atividade e prática profissional — trabalhado aqui a partir de acolhimento e encaminhamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.`
 ];

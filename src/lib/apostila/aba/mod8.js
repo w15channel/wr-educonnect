@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`O MÉTODO CIENTÍFICO APLICADO AO COMPORTAMENTO
+  `O MÉTODO CIENTÍFICO APLICADO AO COMPORTAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. HIPÓTESES, TESTES, DADOS, REVISÃO
 
-A análise do comportamento é ciência: hipóteses, testes, dados, revisão. A aula apresenta o método científico aplicado ao estudo do comportamento, requisitos de rigor e a postura de ceticismo organizado. Ciência aplicada ao comportamento é a identidade da profissão — e praticá-la com rigor é honrá-la. A análise do comportamento é ciência: hipóteses, testes, dados, revisão. Essa é a enumeração inaugural do texto-base.
+A análise do comportamento é ciência: hipóteses, testes, dados, revisão. A aula apresenta o método científico aplicado ao estudo do comportamento, requisitos de rigor e a postura de ceticismo organizado. Ciência aplicada ao comportamento é a identidade da profissão — e praticá-la com rigor é honrá-la. Limites definidos protegem atendimentos com método ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus quatro termos formam o ciclo completo do método aplicado ao comportamento. As hipóteses são o primeiro termo: as formulações sobre a função dos comportamentos declaradas em forma testável — a frase de trabalho da aula de hipóteses funcionais. Os testes são o segundo termo: os desenhos que submetem as hipóteses ao exame — a intervenção derivada como o experimento do caso.
 
@@ -22,17 +22,17 @@ leitura da realidade clínica e passa a reconhecer com mais clareza padrões, ri
 
 2. O MÉTODO APLICADO AO ESTUDO DO COMPORTAMENTO
 
-A aula apresenta o método científico aplicado ao estudo do comportamento, e este tópico desenha a aplicação: como o ciclo geral ganha a forma do campo. A aplicação tem os seus gestos: a hipótese funcional formulada do caso — a pergunta sobre o porquê e a manutenção do comportamento —; o teste desenhado com a intervenção — a manipulação da
+A aula apresenta o método científico aplicado ao estudo do comportamento, e este tópico desenha a aplicação: como o ciclo geral ganha a forma do campo ao longo do tempo. A aplicação tem os seus gestos: a hipótese funcional formulada do caso — a pergunta sobre o porquê e a manutenção do comportamento —; o teste desenhado com a intervenção —
 
-contingência como o experimento —; e a leitura dos dados — o efeito conferido contra a linha de base. Cada gesto é o termo do ciclo com o sotaque do campo: a hipótese é funcional, o teste é a intervenção, o dado é comportamental. Note que a aplicação não é a metáfora do laboratório: é o método real operando na clínica.
+a manipulação da contingência como o experimento —; e a leitura dos dados — o efeito conferido contra a linha de base. Cada gesto é o termo do ciclo com o sotaque do campo: a hipótese é funcional, o teste é a intervenção, o dado é comportamental. Note que a aplicação não é a metáfora do laboratório: é o método real
 
-O caso é o experimento; a intervenção é a manipulação; o marco é a leitura. A ciência do comportamento acontece na sessão, com gente, exatamente como a aula de análise funcional desenhou. Para o aluno, o desenho declara a aplicação do caso: a hipótese nomeada, o teste desenhado e a leitura prevista com os instrumentos correspondentes. Por fim, a aplicação
+operando na clínica. O caso é o experimento; a intervenção é a manipulação; o marco é a leitura. A ciência do comportamento acontece na sessão, com gente, exatamente como a aula de análise funcional desenhou. Para o aluno, o desenho declara a aplicação do caso: a hipótese nomeada, o teste desenhado e a leitura prevista com os instrumentos correspondentes. Por fim,
 
-ensina que o método mora na clínica: a hipótese funcional, o teste-intervenção — o ciclo científico é o ciclo do caso. Dessa forma, O método aplicado ao — trabalhado aqui a partir de o método científico aplicado — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
+a aplicação ensina que o método mora na clínica: a hipótese funcional, o teste-intervenção — o ciclo científico é o ciclo do caso. Dessa forma, O método aplicado ao estudo do comportamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia
 
-a condução do trabalho profissional. Ao aprofundar O método aplicado ao no contexto de o método científico aplicado, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O método aplicado ao, como se faz em o método científico aplicado.
+após dia. Ao aprofundar O método aplicado ao estudo do comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em O método aplicado ao estudo do comportamento com método de forma consistente. significa construir uma
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O método aplicado ao dentro de o método científico aplicado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O método aplicado ao estudo do comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 3. REQUISITOS DE RIGOR
 
@@ -64,7 +64,7 @@ o método científico aplicado, significa construir uma base sólida para as pr�
 
 5. IDENTIDADE DA PROFISSÃO
 
-Ciência aplicada ao comportamento é a identidade da profissão — e praticá-la com rigor é honrá-la. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a identidade é o método praticado com rigor. A identidade se verifica nos sinais: o caso conduzido pelo ciclo completo — hipótese, teste, dados, revisão —; o rigor conferido
+Critério técnico orienta escolhas em situações difíceis com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a identidade é o método praticado com rigor. A identidade se verifica nos sinais: o caso conduzido pelo ciclo completo — hipótese, teste, dados, revisão —; o rigor conferido
 
 nos quatro requisitos —; e o ceticismo organizado sustentando a revisão permanente. Cada sinal corresponde a um termo da enumeração funcionando: as hipóteses testáveis, os testes desenhados, os dados confiáveis, as revisões registradas. Note que a tese fecha o arco com a abertura: a análise do comportamento é ciência — a frase inaugural é a identidade declarada, e a aula inteira é a sua operacionalização.
 
@@ -89,13 +89,13 @@ Atividade e leitura no contexto de o método científico aplicado, o aluno ampli
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de o método científico aplicado também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de o método científico aplicado.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em o método científico aplicado que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`DESENHO EXPERIMENTAL
+  `DESENHO EXPERIMENTAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. TESTAR EFEITOS COM RIGOR
 
-Desenhos experimentais — linha base múltipla, reversão, critério — testam efeitos de intervenções com rigor. A aula apresenta os principais desenhos, seus requisitos e aplicações em contextos naturais. Desenho experimental é a ferramenta que comprova mudanças — e mudanças comprovadas sustentam práticas. Desenhos experimentais — linha base múltipla, reversão, critério — testam efeitos de intervenções com rigor. Essa é a enumeração inaugural do texto-base.
+Desenhos experimentais — linha base múltipla, reversão, critério — testam efeitos de intervenções com rigor. A aula apresenta os principais desenhos, seus requisitos e aplicações em contextos naturais. Desenho experimental é a ferramenta que comprova mudanças — e mudanças comprovadas sustentam práticas. Cuidado ético sustenta a confiança profissional construída com método com critério ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus três desenhos formam o repertório do teste rigoroso. A linha base múltipla é o primeiro desenho: os comportamentos ou os contextos tratados em sequência — a mudança seguindo a intervenção território a território — a prova de que é o tratamento, e não o tempo, que produz o efeito. A reversão é o segundo desenho: a intervenção aplicada, retirada e reaplicada —
 
@@ -151,7 +151,7 @@ se faz em desenho experimental, significa construir uma base sólida para as pr�
 
 5. MUDANÇAS COMPROVADAS SUSTENTAM PRÁTICAS
 
-Desenho experimental é a ferramenta que comprova mudanças — e mudanças comprovadas sustentam práticas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a comprovação é a sustentação da prática. A sustentação se verifica nos sinais: o efeito demonstrado pela assinatura do desenho —; a prática adotada com a prova correspondente —; e
+Estudo contínuo qualifica a prática profissional com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a comprovação é a sustentação da prática. A sustentação se verifica nos sinais: o efeito demonstrado pela assinatura do desenho —; a prática adotada com a prova correspondente —; e
 
 o procedimento mantido porque a mudança se comprovou, e não porque o hábito a instalou. Cada sinal corresponde a um desenho funcionando: a sequência, o vai-e-vem, a escada. Note que a tese fecha o arco com a enumeração inaugural: os três desenhos testam efeitos com rigor exatamente para que as práticas se sustentem na comprovação — a ferramenta de prova é a fundação da prática.
 
@@ -176,13 +176,13 @@ e passa a reconhecer com mais clareza padrões, riscos e oportunidades de interv
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de desenho experimental também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de
 
 atenção a Atividade e leitura em desenho experimental que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário. Ao longo da formação em desenho experimental, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`ANÁLISE DE DADOS
+  `ANÁLISE DE DADOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. LEITURAS QUE ORIENTAM DECISÕES
 
-Dados se analisam: tendências, níveis, variabilidade, gráficos — leituras que orientam decisões. A aula apresenta técnicas de análise de dados comportamentais, interpretação gráfica e comunicação de resultados. Analisar bem dados é decidir bem — e decisões bem fundamentadas cuidam melhor. Dados se analisam: tendências, níveis, variabilidade, gráficos — leituras que orientam decisões. Essa é a enumeração inaugural do texto-base, e os seus quatro termos formam
+Dados se analisam: tendências, níveis, variabilidade, gráficos — leituras que orientam decisões. A aula apresenta técnicas de análise de dados comportamentais, interpretação gráfica e comunicação de resultados. Analisar bem dados é decidir bem — e decisões bem fundamentadas cuidam melhor. Limites claros protegem o atendimento realizado com método ao longo do tempo. Essa é a enumeração inaugural do texto-base, e os seus quatro termos formam
 
 o inventário da análise comportamental. As tendências são o primeiro termo: a direção dos pontos ao longo do tempo — o comportamento subindo, descendo ou se estabilizando — a pergunta da direção respondida pela série. Os níveis são o segundo termo: a magnitude dos pontos em cada fase — o patamar da linha de base contra o patamar da intervenção — a pergunta do tamanho.
 
@@ -202,11 +202,11 @@ pontos calculados em cada etapa —; e a comparação com a projeção da base �
 
 leitura: primeiro a figura, depois os números, por fim o contrafactual — a análise bem ordenada é a que não pula etapas. O dado lido sem a projeção é a celebração sem o exame. Para o aluno, o desenho declara as técnicas do caso: a análise visual executada, os resumos calculados e a projeção comparada com as leituras correspondentes registradas.
 
-Por fim, as técnicas ensinam que analisar é ordenar a leitura: figura, números e contrafactual — a disciplina da análise é a sequência das três perguntas. Dessa forma, Técnicas de análise de — trabalhado aqui a partir de análise de dados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, as técnicas ensinam que analisar é ordenar a leitura: figura, números e contrafactual — a disciplina da análise é a sequência das três perguntas. Dessa forma, Técnicas de análise de dados comportamentais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Técnicas de análise de no contexto de análise de dados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Técnicas de análise de, no estudo de análise de dados.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Técnicas de análise de dados comportamentais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Técnicas de análise de dados comportamentais ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Técnicas de análise de, como se faz em análise de dados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Técnicas de análise de dados comportamentais significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 3. INTERPRETAÇÃO GRÁFICA
 
@@ -238,17 +238,17 @@ análise de dados, sustenta uma prática mais consistente, porque organiza a obs
 
 5. DECISÕES BEM FUNDAMENTADAS CUIDAM MELHOR
 
-Analisar bem dados é decidir bem — e decisões bem fundamentadas cuidam melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a qualidade da análise é a qualidade da decisão. A fundamentação se verifica nos sinais: a leitura completa executada nas quatro perguntas —; a decisão tomada sobre a trajetória
+Estudo contínuo qualifica a prática profissional de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a qualidade da análise é a qualidade da decisão. A fundamentação se verifica nos sinais: a leitura completa executada nas quatro perguntas —; a decisão tomada sobre a trajetória interpretada
 
-interpretada —; e o ajuste ou a continuidade justificados com os números invocados. E o cuidado melhor se verifica no produto: as intervenções corrigidas a tempo, os planos mantidos com fundamento, os recursos alocados onde os dados apontam. Note que a tese fecha o arco com a enumeração inaugural: os dados analisados nas tendências, nos níveis e na variabilidade orientam
+—; e o ajuste ou a continuidade justificados com os números invocados. E o cuidado melhor se verifica no produto: as intervenções corrigidas a tempo, os planos mantidos com fundamento, os recursos alocados onde os dados apontam. Note que a tese fecha o arco com a enumeração inaugural: os dados analisados nas tendências, nos níveis e na variabilidade orientam as decisões
 
-as decisões exatamente porque a leitura foi completa — o gráfico interpretado é a decisão fundamentada. A aula seguinte desenha a leitura que protege a análise: a crítica dos estudos. Para o aluno, a verificação final é a da fundamentação: as decisões deste caso nasceram da análise completa — com as quatro leituras e a comunicação declaradas? Por fim, a
+exatamente porque a leitura foi completa — o gráfico interpretado é a decisão fundamentada. A aula seguinte desenha a leitura que protege a análise: a crítica dos estudos. Para o aluno, a verificação final é a da fundamentação: as decisões deste caso nasceram da análise completa — com as quatro leituras e a comunicação declaradas? Por fim, a análise fecha
 
-análise fecha a aula ligando leitura a cuidado: analisar bem é decidir bem — a decisão fundamentada é o cuidado melhor em forma de gesto. Dessa forma, Decisões bem fundamentadas cuidam — trabalhado aqui a partir de análise de dados — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a aula ligando leitura a cuidado: analisar bem é decidir bem — a decisão fundamentada é o cuidado melhor em forma de gesto. Esse cuidado com Decisões bem fundamentadas cuidam melhor sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo. o planejamento
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Decisões bem fundamentadas cuidam no contexto de análise de dados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Decisões bem fundamentadas cuidam dentro de análise de dados também protege
+e a condução do trabalho profissional. Ao aprofundar Decisões bem fundamentadas cuidam melhor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse aprofundamento em Decisões bem fundamentadas cuidam melhor também protege o aluno de generalizações apressadas,
 
-o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Decisões bem fundamentadas cuidam, no estudo de análise de dados, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas dia após dia. Investir tempo em Decisões bem fundamentadas cuidam melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ Ao aprofundar Atividade e leitura no contexto de análise de dados, o aluno ampl
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em análise de dados, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de análise de dados
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em análise de dados que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`LEITURA CRÍTICA DE ESTUDOS
+  `LEITURA CRÍTICA DE ESTUDOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DESENHOS, MEDIDAS E GENERALIZAÇÕES
 
-Ler estudos criticamente — desenhos, medidas, generalizações — é competência de profissionais científicos. A aula treina leitura crítica, hierarquias de evidência e detecção de fragilidades metodológicas. Leitura crítica protege práticas de modas infundadas — e proteção é dever. Leitores críticos praticam com mais segurança e consciência. Ler estudos criticamente — desenhos, medidas, generalizações — é competência de profissionais científicos. Os
+Ler estudos criticamente — desenhos, medidas, generalizações — é competência de profissionais científicos. A aula treina leitura crítica, hierarquias de evidência e detecção de fragilidades metodológicas. Leitura crítica protege práticas de modas infundadas — e proteção é dever. Leitores críticos praticam com mais segurança e consciência. Estudo constante qualifica práticas com método de forma consistente ao longo do tempo. Os
 
 desenhos são o primeiro elemento: o tipo de estudo examinado — o ensaio, o estudo de caso único, a síntese — com a hierarquia de força que cada desenho carrega. As medidas são o segundo elemento: os instrumentos utilizados — o comportamento e as variáveis nomeados com as suas definições e a sua fidedignidade — a régua da mensuração interrogada.
 
@@ -325,7 +325,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. PROTEÇÃO CONTRA MODAS INFUNDADAS
 
-Leitura crítica protege práticas de modas infundadas — e proteção é dever. Leitores críticos praticam com mais segurança e consciência. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o produto da leitura. A proteção se verifica nos sinais: o procedimento adotado com o estudo interrogado — a
+A prática consistente resulta de supervisão, estudo e reflexão de forma consistente. Escuta atenta evita equívocos frequentes de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o produto da leitura. A proteção se verifica nos sinais: o procedimento adotado com o estudo interrogado — a
 
 escada pesada, as fragilidades nomeadas —; a moda do campo recebida com a dúvida organizada —; e a prática atualizada pelas sínteses, e não pelos entusiasmos. E a segurança se verifica no produto: as decisões do clínico sustentadas pela evidência ponderada, a consciência dos limites declarada em cada transporte. Note que a tese fecha o arco com a tríade inaugural: desenhos.
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de leitura crítica de estudos, o 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em leitura crítica de estudos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de leitura crítica
 
 de estudos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em leitura crítica de estudos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`DIVULGAÇÃO CIENTÍFICA RESPONSÁVEL
+  `DIVULGAÇÃO CIENTÍFICA RESPONSÁVEL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PRECISÃO, CLAREZA E HONESTIDADE
 
-Divulgar ciência exige precisão, clareza e honestidade sobre limites. A aula apresenta princípios de divulgação responsável, comunicação com público leigo e cuidados com promessas. Divulgar bem forma sociedades mais informadas — e sociedades informadas cuidam melhor de si. Comunicação honesta fortalece a confiança pública na ciência. Divulgar ciência exige precisão, clareza e honestidade sobre limites. Essa é a tríade inaugural do texto-base.
+Divulgar ciência exige precisão, clareza e honestidade sobre limites. A aula apresenta princípios de divulgação responsável, comunicação com público leigo e cuidados com promessas. Divulgar bem forma sociedades mais informadas — e sociedades informadas cuidam melhor de si. Comunicação honesta fortalece a confiança pública na ciência. Decisões fundamentadas protegem a pessoa atendida e o profissional. Essa é a tríade inaugural do texto-base.
 
 e os seus três termos formam a ética da comunicação científica com o público. A precisão é o primeiro termo: o dado dito com o seu tamanho e a sua fonte — o efeito declarado na sua magnitude, sem o arredondamento generoso. A clareza é o segundo termo: a linguagem acessível sem a perda da proporção — o conceito traduzido sem a caricatura.
 
@@ -412,17 +412,17 @@ científica responsável também protege o aluno de generalizações apressadas,
 
 5. SOCIEDADES INFORMADAS CUIDAM MELHOR DE SI
 
-Divulgar bem forma sociedades mais informadas — e sociedades informadas cuidam melhor de si. Comunicação honesta fortalece a confiança pública na ciência. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo científico inteiro. A formação se verifica nos sinais: o público que distingue a evidência da promessa pela régua divulgada —.
+Método sustenta boas práticas de forma consistente com registro cuidadoso ao longo do tempo. Supervisão adequada sustenta a prática consistente com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo científico inteiro. A formação se verifica nos sinais: o público que distingue a evidência da promessa pela régua divulgada —.
 
 as decisões coletivas sustentadas pela ciência comunicada com honestidade —; e a confiança pública alimentada pela precisão repetida. Cada sinal corresponde a um termo da tríade funcionando: a precisão que instrui, a clareza que alcança, a honestidade que sustenta. Note que a tese fecha o arco com o método: a ciência aplicada ao comportamento, praticada com rigor na clínica e nos estudos.
 
-completa-se na divulgação que a devolve à sociedade — o ciclo aberto do conhecimento. Os módulos seguintes desenham os territórios finais do sistema: a ética aplicada e a prática. Para o aluno, a verificação final é a do cuidado de si coletivo: a divulgação deste caso forma a sociedade informada — com a tríade e os cuidados declarados? Por fim.
+completa-se na divulgação que a devolve à sociedade — o ciclo aberto do conhecimento. Os módulos seguintes desenham os territórios finais do sistema: a ética aplicada e a prática. Para o aluno, a verificação final é a do cuidado de si coletivo: a divulgação deste caso forma a sociedade informada — com a tríade e os cuidados declarados? Critério claro evita erros.
 
-a divulgação fecha a aula ligando ciência a sociedade: divulgar bem é formar o público — a confiança honesta é o produto acumulado da precisão. Dessa forma, Sociedades informadas cuidam melhor — trabalhado aqui a partir de divulgação científica responsável — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a divulgação fecha a aula ligando ciência a sociedade: divulgar bem é formar o público — a confiança honesta é o produto acumulado da precisão. Dessa forma, Sociedades informadas cuidam melhor de si deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Sociedades informadas cuidam melhor no contexto de divulgação científica responsável, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sociedades informadas cuidam melhor, no estudo de divulgação científica responsável.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Sociedades informadas cuidam melhor de si, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Sociedades informadas cuidam melhor de si ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sociedades informadas cuidam melhor, como se faz em divulgação científica responsável, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sociedades informadas cuidam melhor de si significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de divulgação científica respon
 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de divulgação científica responsável também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de divulgação científica responsável.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em divulgação científica responsável que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em divulgação científica responsável que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

@@ -87,7 +87,6 @@ Seguido da retomada tranquila do compromisso na manhã seguinte conforme o combi
 Verifique quais hábitos escolhidos se mostraram naturalmente sustentáveis nas condições concretas da sua rotina real. E quais deles continuaram exigindo esforço deliberado desproporcional ao prazer ou à energia produzidos por você naquelas semanas de tentativa registrada honestamente no caderno pessoal. Escolha em seguida um único novo hábito pequeno para incorporar ao seu repertório de cuidados diários nas próximas quatro semanas.
 
 Mantendo os hábitos já consolidados registrados no seu caderno pessoal dedicado a este curso inteiro de desenvolvimento da autoestima adulta contemporânea. Registre esse novo compromisso em uma frase curta e executável. Com o horário aproximado reservado para aquela prática diária incorporada gradualmente à sua existência ao longo dos meses sucessivos de repetição consistente conduzida por você com a atenção honesta merecida por quem você é.`,
-
   `PEQUENAS CONQUISTAS CONTAM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ e de convivência familiar. Verifique se mesmo naquele dia avaliado inicialmente
 confiança do seu círculo afetivo atual. Explicando como o exercício noturno tem modificado o registro interno das suas semanas comuns de vida adulta contemporânea registrada. Ouvir a leitura externa dessa pessoa sobre as suas conquistas nomeadas por escrito oferece um segundo espelho sobre a sua competência real. Guarde o caderno noturno completo desta semana de prática, com as releituras semanais e a conversa externa registrada.
 
 No mesmo lugar onde você mantém os demais documentos pessoais deste curso inteiro de desenvolvimento da autoestima adulta contemporânea avaliada com justiça. Releia esse arquivo mensal sempre que a voz interna severa reassumir temporariamente o comando da sua narrativa pessoal nas suas semanas difíceis futuras. Substituindo generalidades condenatórias pela sequência factual das suas ações bem executadas compiladas por você mesmo nas páginas escritas.`,
-
   `ERROS, APRENDIZADO E RECOMEÇO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ do exame investigativo daquele episódio de erro registrado nas páginas anterio
 observados naquelas primeiras tentativas do seu recomeço contemporâneo. Verifique honestamente se aquela conversão deliberada do erro em dado investigável produziu mudanças comportamentais concretas na sua rotina registrada. Ou se a sua voz interna severa reassumiu temporariamente o comando narrativo sobre aquele episódio específico nas noites difíceis seguintes aos primeiros contratempos do seu recomeço. Guarde o exame completo do episódio de
 
 erro escolhido. A instrução prática extraída dele e os registros do recomeço executado nesta semana no mesmo lugar onde você mantém os demais documentos pessoais deste curso de. Desenvolvimento da autoestima adulta contemporânea avaliada com justiça proporcional aos fatos. Releia esse arquivo completo sempre que um novo episódio de erro retornar com força às suas noites contemporâneas de ruminação solitária.`,
-
   `PROPÓSITO E REALIZAR-SE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -312,17 +309,17 @@ naturalmente à sua rotina semanal comum e quais continuam exigindo proteção d
 
 4. AGIR ALINHADO COM O QUE SE VALORIZA
 
-Quando você age alinhado com o que valoriza nas suas semanas comuns de vida adulta contemporânea registrada com honestidade no seu caderno pessoal. Mesmo os momentos difíceis inevitavelmente registrados no caminho daquela existência inteira fazem mais sentido para a sua mente naquelas noites de reflexão solitária. O sofrimento atravessado em nome de valores genuinamente defendidos por você nas suas páginas escritas possui uma qualidade experiencial
+Quando você age alinhado com o que valoriza nas suas semanas comuns de vida adulta contemporânea registrada com honestidade no seu caderno pessoal. Mesmo os momentos difíceis inevitavelmente registrados no caminho daquela existência inteira fazem mais sentido para a sua mente naquelas noites de reflexão solitária. O sofrimento atravessado em nome de valores genuinamente defendidos por você nas suas páginas escritas possui uma qualidade
 
-completamente distinta do sofrimento produzido por meses. Identifique por escrito, nas páginas do seu caderno pessoal dedicado a este curso. Os três valores que você considera mais importantes para a condução prática da sua existência adulta contemporânea avaliada com justiça proporcional aos fatos completos da sua biografia inteira vivida até aqui. Valores como honestidade nas suas relações profissionais, presença real nas necessidades das pessoas amadas.
+experiencial completamente distinta do sofrimento produzido por meses. A confiança interna nasce dessa contabilidade íntima de intenções honradas no cotidiano comum. Os três valores que você considera mais importantes para a condução prática da sua existência adulta contemporânea avaliada com justiça proporcional aos fatos completos da sua biografia inteira vivida até aqui. Valores como honestidade nas suas relações profissionais, presença real nas necessidades das
 
-coragem proporcional diante de conversas difíceis adiadas há meses. Ou generosidade concreta com os recursos disponíveis para você nas suas semanas comuns de vida registrada com atenção honesta. Examine semanalmente, nas páginas do seu caderno pessoal, a distância honesta entre os valores declarados por você naquelas páginas e as suas ações efetivamente executadas nas. Horas comuns daquelas semanas registradas com a atenção
+pessoas amadas. coragem proporcional diante de conversas difíceis adiadas há meses. Ou generosidade concreta com os recursos disponíveis para você nas suas semanas comuns de vida registrada com atenção honesta. Examine semanalmente, nas páginas do seu caderno pessoal, a distância honesta entre os valores declarados por você naquelas páginas e as suas ações efetivamente executadas nas. Horas comuns daquelas semanas registradas com a atenção
 
-deliberada merecida por esse exame periódico conduzido por você com honestidade crescente. Uma distância temporária entre declaração e prática é humana e inevitável em qualquer biografia adulta real examinada com atenção suficiente sobre as suas circunstâncias concretas de limitação de tempo. Pratique deliberadamente uma ação pequena alinhada com um dos seus valores nomeados por escrito ainda nesta semana registrada no seu caderno pessoal.
+deliberada merecida por esse exame periódico conduzido por você com honestidade crescente. Uma distância temporária entre declaração e prática é humana e inevitável em qualquer biografia adulta real examinada com atenção suficiente sobre as suas circunstâncias concretas de limitação de tempo. Pratique deliberadamente uma ação pequena alinhada com um dos seus valores nomeados por escrito ainda nesta semana registrada no seu caderno pessoal. Escolhendo
 
-Escolhendo um gesto executável nas condições concretas da sua rotina adulta contemporânea exigente em múltiplas frentes simultâneas de demanda acumulada. Pode ser uma conversa honesta finalmente realizada com uma pessoa importante adiada há meses nas suas intenções silenciosas. Uma ajuda concreta oferecida a alguém em uma necessidade específica registrada naquelas circunstâncias da convivência continuada entre vocês na comunidade afetiva atual. Ao final de
+um gesto executável nas condições concretas da sua rotina adulta contemporânea exigente em múltiplas frentes simultâneas de demanda acumulada. Pode ser uma conversa honesta finalmente realizada com uma pessoa importante adiada há meses nas suas intenções silenciosas. Uma ajuda concreta oferecida a alguém em uma necessidade específica registrada naquelas circunstâncias da convivência continuada entre vocês na comunidade afetiva atual. Ao final de cada mês
 
-cada mês de prática deliberada desse alinhamento progressivo entre valores declarados e ações executadas por você nas suas semanas comuns registradas. Releia integralmente as páginas do seu caderno procurando as evidências concretas da distância progressivamente reduzida entre aquelas duas dimensões da sua existência adulta. Você descobrirá provavelmente que mesmo uma única ação semanal pequena e consistente alinhada com um valor central nomeado por você produz.
+de prática deliberada desse alinhamento progressivo entre valores declarados e ações executadas por você nas suas semanas comuns registradas. Releia integralmente as páginas do seu caderno procurando as evidências concretas da distância progressivamente reduzida entre aquelas duas dimensões da sua existência adulta. Você descobrirá provavelmente que mesmo uma única ação semanal pequena e consistente alinhada com um valor central nomeado por você produz.
 
 5. REALIZAÇÃO NASCE DOS PRÓPRIOS VALORES
 
@@ -351,7 +348,6 @@ o seu humor e a sua sensação interna de coerência pessoal nas horas seguintes
 comparando aquelas intenções originais com as evidências comportamentais efetivamente acumuladas nas suas semanas comuns de execução registrada. Verifique honestamente quais atividades sustentaram-se naturalmente na estrutura real da sua agenda contemporânea e quais continuaram exigindo proteção deliberada contra as demandas concorrentes registradas nas suas. Semanas exigentes de trabalho e de responsabilidades familiares acumuladas sobre os seus ombros adultos cansados. Guarde a declaração de propósito revisada.
 
 a lista atualizada das atividades significativas e os registros semanais de execução construídos por você neste exercício de quatro semanas. No mesmo lugar onde você mantém os demais documentos pessoais deste curso inteiro de desenvolvimento da autoestima adulta contemporânea. Releia esses documentos pessoais sempre que as demandas externas tentarem afastar você progressivamente das direções escolhidas por você mesmo nas suas páginas escritas.`,
-
   `SEU PLANO DE AUTOCUIDADO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ Explique brevemente a essa pessoa escolhida por você, em uma conversa honesta r
 
 merecida por aquele documento pessoal inaugural da sua política permanente de autocuidado. Naquela primeira revisão mensal agendada por você nas suas páginas, verifique honestamente quais dos três compromissos escritos na página única foram efetivamente executados nas semanas intermediárias registradas. Guarde o seu caderno pessoal completo deste curso inteiro de desenvolvimento da autoestima adulta contemporânea no lugar permanente onde você mantém
 
-os seus documentos pessoais mais importantes. Preservando integralmente todas as páginas de exercícios, de registros semanais e de revisões mensais construídas por você ao longo dos meses sucessivos desta caminhada formativa registrada com honestidade crescente. Releia esse caderno completo sempre que sentir necessidade de recuperar as evidências comportamentais acumuladas por você ao longo daquelas semanas de prática deliberada registrada nas suas páginas.`,
+os seus documentos pessoais mais importantes. Preservando integralmente todas as páginas de exercícios, de registros semanais e de revisões mensais construídas por você ao longo dos meses sucessivos desta caminhada formativa registrada com honestidade crescente. Releia esse caderno completo sempre que sentir necessidade de recuperar as evidências comportamentais acumuladas por você ao longo daquelas semanas de prática deliberada registrada nas suas páginas.`
 ];

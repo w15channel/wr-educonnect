@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`DECISÃO E RACIOCÍNIO
+  `DECISÃO E RACIOCÍNIO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -28,25 +28,25 @@ escolhido entre os ponderados e executado — a alternativa vencedora convertida
 
 a seleção entrega o comando aos sistemas de ação. A decisão é a conversa dos três tempos sobre os mesmos circuitos. Para o aluno, o desenho declara os verbos do caso: a ponderação nomeada por alternativa comparada e a seleção correspondente conferida na ação executada. Por fim, os verbos ensinam que decidir é sequência: representar, ponderar e selecionar — cada tempo com o seu circuito.
 
-a decisão completa é a cadeia inteira executada. Dessa forma, Ponderar alternativas e selecionar — trabalhado aqui a partir de decisão e raciocínio — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ponderar alternativas e selecionar no contexto de decisão e raciocínio.
+a decisão completa é a cadeia inteira executada. Investir tempo em Ponderar alternativas e selecionar ações significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Ponderar alternativas e selecionar ações ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Ponderar alternativas e selecionar, como se faz em decisão e raciocínio, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Ponderar alternativas e selecionar ações significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
-Esse aprofundamento em Ponderar alternativas e selecionar dentro de decisão e raciocínio também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Ponderar alternativas e selecionar em decisão e raciocínio faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Esse aprofundamento em Ponderar alternativas e selecionar ações também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo. Esse cuidado constante com Ponderar alternativas e selecionar em decisão e raciocínio faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 3. CIRCUITOS FRONTAIS E MEMÓRIA DE TRABALHO
 
-Circuitos pré-frontais e de memória de trabalho em ação completam a definição do texto-base, e este tópico desenha os territórios que executam os três verbos. Os circuitos percorrem a sua tipologia: a bancada da memória de trabalho desenhada — os elementos do problema sustentados ativos enquanto a ponderação corre —; o controle executivo nomeado — a seleção das informações relevantes e a supressão das
+Circuitos pré-frontais e de memória de trabalho em ação completam a definição do texto-base, e este tópico desenha os territórios que executam os três verbos. Os circuitos percorrem a sua tipologia: a bancada da memória de trabalho desenhada — os elementos do problema sustentados ativos enquanto a ponderação corre —; o controle executivo nomeado — a seleção das informações relevantes e a supressão
 
-distrações durante a comparação —; e os laços com os sistemas de valor instalados — as alternativas já ponderadas pela emoção chegando à mesa da decisão. Cada circuito é um operador dos verbos: sustentar representa, selecionar filtra, valorar pondera. Note que os circuitos são os mesmos territórios da regulação emocional em outra função: o pré-frontal que modulava a amígdala agora sustenta a comparação das alternativas.
+das distrações durante a comparação —; e os laços com os sistemas de valor instalados — as alternativas já ponderadas pela emoção chegando à mesa da decisão. Cada circuito é um operador dos verbos: sustentar representa, selecionar filtra, valorar pondera. Note que os circuitos são os mesmos territórios da regulação emocional em outra função: o pré-frontal que modulava a amígdala agora sustenta a
 
-O andar superior é o mesmo operador nos dois governos. Para o aluno, o desenho declara os circuitos do caso: os três operadores nomeados por decisão, com as funções correspondentes conferidas em cada verbo executado. Por fim, os circuitos ensinam que decidir é operar sobre a bancada: sustentar, filtrar e valorar — os três verbos vivem nos territórios frontais nomeados. Dessa forma.
+comparação das alternativas. O andar superior é o mesmo operador nos dois governos. Para o aluno, o desenho declara os circuitos do caso: os três operadores nomeados por decisão, com as funções correspondentes conferidas em cada verbo executado. Por fim, os circuitos ensinam que decidir é operar sobre a bancada: sustentar, filtrar e valorar — os três verbos vivem nos territórios frontais nomeados.
 
-Circuitos frontais e memória — trabalhado aqui a partir de decisão e raciocínio — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Circuitos frontais e memória no contexto de decisão e raciocínio, o aluno amplia seu repertório de leitura da realidade clínica e
+Dessa forma. Circuitos frontais e memória de trabalho deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Circuitos frontais e memória de trabalho, o aluno amplia seu repertório de leitura da realidade clínica e passa
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Circuitos frontais e memória, como se faz em decisão e raciocínio, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Circuitos frontais e memória dentro de decisão e
+a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Circuitos frontais e memória de trabalho significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente. Esse aprofundamento em Circuitos frontais e memória de trabalho também
 
-raciocínio também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Circuitos frontais e memória, no estudo de decisão e raciocínio, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Circuitos frontais e memória de trabalho sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 4. MODELOS COMPUTACIONAIS INTEGRADOS
 
@@ -64,7 +64,7 @@ Investir tempo em Modelos computacionais integrados, como se faz em decisão e r
 
 5. DECISÃO COMPREENDIDA
 
-Decisão estudada em nível neural é decisão compreendida. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a compreensão é o mapa dos verbos sobre os circuitos. A compreensão se verifica nos sinais: cada decisão sendo lida nos três verbos executados em sequência —; os circuitos frontais e da memória de trabalho sendo conferidos em cada
+Supervisão regular corrige rotas ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a compreensão é o mapa dos verbos sobre os circuitos. A compreensão se verifica nos sinais: cada decisão sendo lida nos três verbos executados em sequência —; os circuitos frontais e da memória de trabalho sendo conferidos em cada
 
 tempo —; e os modelos sendo ajustados pelas evidências a cada ciclo de estudo. Cada sinal corresponde a um gesto funcionando: representar, ponderar, selecionar. Note que a tese fecha o arco com a enumeração inaugural: representar problemas, ponderar alternativas e selecionar cursos de ação são exatamente a decisão compreendida que o fecho promete — os três verbos e a compreensão são o mesmo desenho visto
 
@@ -89,13 +89,13 @@ a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em decisão e raciocínio, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
 decisão e raciocínio também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em decisão e raciocínio que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`VIÉSES COGNITIVOS
+  `VIÉSES COGNITIVOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ATALHOS MENTAIS SISTEMÁTICOS
 
-Viéses — atalhos mentais sistemáticos — desviam decisões de ótimos racionais, com bases em circuitos de processamento rápido. A aula apresenta os principais viéses, mecanismos neurais propostos e estratégias de desbiasamento. Conhecer viéses protege decisões — e decisões protegidas cuidam melhor. Viéses — atalhos mentais sistemáticos — desviam decisões de ótimos racionais, com bases em circuitos de processamento rápido. Essa é a definição
+Viéses — atalhos mentais sistemáticos — desviam decisões de ótimos racionais, com bases em circuitos de processamento rápido. A aula apresenta os principais viéses, mecanismos neurais propostos e estratégias de desbiasamento. Conhecer viéses protege decisões — e decisões protegidas cuidam melhor. Competência profissional se constrói na repetição orientada de boas práticas, com estudo, supervisão e honestidade de forma consistente. Essa é a definição
 
 inaugural do texto-base, e a sua caracterização dos atalhos forma o desenho do desvio que a aula detalha. Os atalhos são a primeira ideia: as regras de bolso da mente decidindo com informação parcial — a economia do processamento rápido trocando precisão por velocidade. Os sistemáticos são a segunda ideia: os desvios repetindo-se no mesmo sentido a cada vez — o erro como padrão nomeável.
 
@@ -151,7 +151,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. DECISÕES PROTEGIDAS CUIDAM MELHOR
 
-Conhecer viéses protege decisões — e decisões protegidas cuidam melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o conhecimento tornado procedimento decisório. A proteção se verifica nos sinais: os atalhos sendo nomeados nos marcos das decisões importantes —; os desvios sendo medidos contra os ótimos com as condições registradas —.
+Prática reflexiva melhora resultados ao longo do tempo com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o conhecimento tornado procedimento decisório. A proteção se verifica nos sinais: os atalhos sendo nomeados nos marcos das decisões importantes —; os desvios sendo medidos contra os ótimos com as condições registradas —.
 
 e o cuidado das decisões protegidas aparecendo nos resultados acumulados ao longo do tempo. Cada sinal corresponde a um gesto funcionando: nomear, medir, desenhar. Note que a tese fecha o arco com a definição inaugural: os atalhos mentais sistemáticos desviando do ótimo são exatamente o risco que a proteção do fecho promete domesticar — conhecer o padrão e proteger a decisão são o
 
@@ -176,7 +176,7 @@ o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em viéses cognitivos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura
 
 dentro de viéses cognitivos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em viéses cognitivos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`RISCO E INCERTEZA
+  `RISCO E INCERTEZA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -238,7 +238,7 @@ o aluno de generalizações apressadas, pois cada observação passa a nascer de
 
 5. COMPETÊNCIA TÉCNICA SOB INCERTEZA
 
-Decidir sob incerteza com método é competência técnica. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método é a balança conhecida tornado procedimento. A competência se verifica nos sinais: o valor sendo cotado com a probabilidade declarada em cada escolha —; a aversão sendo conferida na referência antes da decisão tomada —; e as
+Prática reflexiva melhora resultados ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método é a balança conhecida tornado procedimento. A competência se verifica nos sinais: o valor sendo cotado com a probabilidade declarada em cada escolha —; a aversão sendo conferida na referência antes da decisão tomada —; e as
 
 molduras dos contextos profissionais sendo desenhadas com o método prospectivo aplicado. Cada sinal corresponde a um sistema funcionando: valorar, temer conhecido, desenhar. Note que a tese fecha o arco com a definição inaugural: os sistemas de avaliação de valor e de aversão a perdas são exatamente a competência que o fecho promete quando o método os governa — conhecer os dois sistemas e decidir com
 
@@ -263,13 +263,13 @@ permanente de qualidade para a leitura, o planejamento e a condução do trabalh
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de risco e incerteza também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 Esse cuidado com Atividade e leitura, no estudo de risco e incerteza, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em risco e incerteza faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-`NEUROECONOMIA
+  `NEUROECONOMIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ESCOLHAS COM MÉTODOS NEURAIS
 
-A neuroeconomia estuda escolhas econômicas com métodos da neurociência — valor, troca, confiança, cooperação. A aula apresenta achados centrais do campo, modelos de valor subjetivo e implicações para comportamento de consumo e políticas. Neuroeconomia ilumina o que escolhas revelam — e revelações orientam práticas. A neuroeconomia estuda escolhas econômicas com métodos da neurociência — valor, troca, confiança, cooperação. Essa é a definição inaugural do texto-base.
+A neuroeconomia estuda escolhas econômicas com métodos da neurociência — valor, troca, confiança, cooperação. A aula apresenta achados centrais do campo, modelos de valor subjetivo e implicações para comportamento de consumo e políticas. Neuroeconomia ilumina o que escolhas revelam — e revelações orientam práticas. Escuta atenta evita equívocos frequentes com método de forma consistente ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e a sua enumeração quádrupla forma o território da disciplina que a aula apresenta. O estudar é a primeira ideia: as escolhas econômicas examinadas com o arsenal da aula de métodos — a neuroimagem, a eletrofisiologia e a estimulação desenhando o valor no cérebro que escolhe. O valor é o segundo objeto: a cotação subjetiva no centro da disciplina — o preço
 
@@ -313,19 +313,19 @@ Investir tempo em Achados centrais do campo, como se faz em neuroeconomia, signi
 
 Modelos de valor subjetivo e implicações para comportamento de consumo e políticas completam a apresentação do texto-base, e este tópico desenha os modelos e os seus usos. Os modelos percorrem os seus gestos: o valor subjetivo formalizado desenhado — a cotação de cada opção como o produto do valor objetivo pela ponderação subjetiva do decisor —; o comportamento de consumo lido
 
-no modelo nomeado — as compras explicadas pela cotação e não pelo preço de tabela —; e as políticas desenhadas sobre o achado — os incentivos públicos calibrados sobre a balança real das pessoas, e não sobre a balança suposta. Cada gesto é o modelo em uso: formalizar cota, ler o consumo, calibrar a política. Note que os modelos são a teoria
+no modelo nomeado — as compras explicadas pela cotação e não pelo preço de tabela —; e as políticas desenhadas sobre o achado — os incentivos públicos calibrados sobre a balança real das pessoas, e não sobre a balança suposta. Cada gesto é o modelo em uso: formalizar cota, ler o consumo, calibrar a política. Note que os modelos são a
 
-prospectiva da aula anterior em sua forma econômica completa: a curva do valor com o seu sinal neural medido. A política desenhada sobre o circuito é a intervenção de precisão em escala populacional. Para o aluno, o desenho declara os modelos do caso: a cotação nomeada por comportamento de consumo e as implicações correspondentes desenhadas no plano de política ou de oferta.
+teoria prospectiva da aula anterior em sua forma econômica completa: a curva do valor com o seu sinal neural medido. A política desenhada sobre o circuito é a intervenção de precisão em escala populacional. Para o aluno, o desenho declara os modelos do caso: a cotação nomeada por comportamento de consumo e as implicações correspondentes desenhadas no plano de política ou
 
-Por fim, os modelos ensinam que o valor real é o subjetivo medido: a cotação no cérebro governando a compra e a política — a economia desenhada sobre o circuito é a revelação tornado desenho público. Dessa forma, Valor subjetivo, consumo e — trabalhado aqui a partir de neuroeconomia — deixa de ser apenas um conteúdo da aula e se transforma em
+de oferta. Por fim, os modelos ensinam que o valor real é o subjetivo medido: a cotação no cérebro governando a compra e a política — a economia desenhada sobre o circuito é a revelação tornado desenho público. Dessa forma, Valor subjetivo, consumo e políticas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Valor subjetivo, consumo e no contexto de neuroeconomia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Valor subjetivo, consumo e, no estudo de neuroeconomia.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Valor subjetivo, consumo e políticas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Investir tempo em Valor subjetivo, consumo e políticas de forma consistente. sustenta
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Valor subjetivo, consumo e, como se faz em neuroeconomia, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Valor subjetivo, consumo e políticas significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 5. REVELAÇÕES QUE ORIENTAM PRÁTICAS
 
-Neuroeconomia ilumina o que escolhas revelam — e revelações orientam práticas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a iluminação é a revelação tornado orientação. A orientação se verifica nos sinais: o valor subjetivo sendo medido onde as escolhas são desenhadas —; as trocas e as confianças sendo lidas nos circuitos
+Critério claro evita erros de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a iluminação é a revelação tornado orientação. A orientação se verifica nos sinais: o valor subjetivo sendo medido onde as escolhas são desenhadas —; as trocas e as confianças sendo lidas nos circuitos
 
 que as sustentam —; e as práticas de consumo e de política sendo calibradas sobre a balança real das pessoas. Cada sinal corresponde a um objeto funcionando: valorar, confiar, cooperar. Note que a tese fecha o arco com a definição inaugural: valor, troca, confiança e cooperação estudados com métodos neurais são exatamente as revelações que o fecho promete — iluminar a escolha e orientar
 
@@ -350,13 +350,13 @@ o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em neuroeconomia, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de neuroeconomia
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em neuroeconomia que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`DECISÃO EM CONTEXTOS PROFISSIONAIS
+  `DECISÃO EM CONTEXTOS PROFISSIONAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DADOS, PRAZOS E RESPONSABILIDADES
 
-Em contextos profissionais — clínicos, jurídicos, de gestão — decisões combinam dados, prazos e responsabilidades. A aula aplica achados de neurociência da decisão a contextos de trabalho, com foco em qualidade e segurança. Decidir profissionalmente bem é dever — e deveres se cumprem com método. Em contextos profissionais — clínicos, jurídicos, de gestão — decisões combinam dados, prazos e responsabilidades.
+Em contextos profissionais — clínicos, jurídicos, de gestão — decisões combinam dados, prazos e responsabilidades. A aula aplica achados de neurociência da decisão a contextos de trabalho, com foco em qualidade e segurança. Decidir profissionalmente bem é dever — e deveres se cumprem com método. Estudo contínuo mantém o repertório profissional vivo e atualizado com método ao longo do tempo.
 
 Os dados são o primeiro ingrediente: as informações do caso sustentadas na bancada da decisão — o que se sabe nomeado com a sua confiabilidade conferida. Os prazos são o segundo ingrediente: o tempo pressionando a ponderação — a urgência interrompendo o exame antes de ele terminar. E as responsabilidades são o terceiro ingrediente: as consequências atribuídas a quem assina a
 
@@ -370,17 +370,17 @@ leitura da realidade clínica e passa a reconhecer com mais clareza padrões, ri
 
 2. CONTEXTOS CLÍNICOS, JURÍDICOS E DE GESTÃO
 
-Clínicos, jurídicos e de gestão são os contextos da enumeração do texto-base, e este tópico os desenha nas suas pressões decisórias próprias. A clínica é o primeiro contexto: o paciente e o risco na mesma balança — os dados do quadro combinados com a urgência do leito e a responsabilidade sobre o corpo do outro. O jurídico é o segundo contexto: a prova e
+Clínicos, jurídicos e de gestão são os contextos da enumeração do texto-base, e este tópico os desenha nas suas pressões decisórias próprias. A clínica é o primeiro contexto: o paciente e o risco na mesma balança — os dados do quadro combinados com a urgência do leito e a responsabilidade sobre o corpo do outro. O jurídico é o segundo contexto: a prova
 
-o prazo na mesma mesa — os dados do processo combinados com o calendário do tribunal e a responsabilidade sobre direitos. E a gestão é o terceiro contexto: a equipe e o resultado na mesma decisão — os dados do negócio combinados com a pressão do trimestre e a responsabilidade sobre as pessoas. Cada contexto é a mesma tríade com a sua moldura própria: informar.
+e o prazo na mesma mesa — os dados do processo combinados com o calendário do tribunal e a responsabilidade sobre direitos. E a gestão é o terceiro contexto: a equipe e o resultado na mesma decisão — os dados do negócio combinados com a pressão do trimestre e a responsabilidade sobre as pessoas. Cada contexto é a mesma tríade com a sua
 
-pressionar, responsabilizar em três cenários. Note que os contextos são os três verbos da decisão em seus territórios profissionais: representar o caso, ponderar sob prazo e selecionar assumindo. O método é um só; os ingredientes mudam de nome por cenário. Para o aluno, o desenho declara os contextos do caso: os três nomeados por função exercida, com as molduras correspondentes conferidas em cada decisão relevante.
+moldura própria: informar. pressionar, responsabilizar em três cenários. Note que os contextos são os três verbos da decisão em seus territórios profissionais: representar o caso, ponderar sob prazo e selecionar assumindo. O método é um só; os ingredientes mudam de nome por cenário. Para o aluno, o desenho declara os contextos do caso: os três nomeados por função exercida, com as molduras correspondentes
 
-Por fim, os contextos ensinam que o dever muda de cenário e fica: o leito, o tribunal e a empresa — a mesma tríade de ingredientes governando três mesas diferentes. Dessa forma, Contextos clínicos, jurídicos e — trabalhado aqui a partir de decisão em contextos profissionais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
+conferidas em cada decisão relevante. Por fim, os contextos ensinam que o dever muda de cenário e fica: o leito, o tribunal e a empresa — a mesma tríade de ingredientes governando três mesas diferentes. Dessa forma, Contextos clínicos, jurídicos e de gestão deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Contextos clínicos, jurídicos e no contexto de decisão em contextos profissionais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Contextos clínicos, jurídicos e, como se faz em decisão em contextos profissionais.
+planejamento e a condução do trabalho profissional. Ao aprofundar Contextos clínicos, jurídicos e de gestão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Contextos clínicos, jurídicos e de gestão com método ao longo do tempo. significa
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Contextos clínicos, jurídicos e dentro de decisão em contextos profissionais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Contextos clínicos, jurídicos e de gestão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 3. APLICAÇÕES AO TRABALHO
 
@@ -412,17 +412,17 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. O DEVER CUMPRIDO COM MÉTODO
 
-Decidir profissionalmente bem é dever — e deveres se cumprem com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método é o dever tornado procedimento executável. O cumprimento se verifica nos sinais: os dados, os prazos e as responsabilidades nomeados em cada decisão assinada —; os achados do
+Registro claro sustenta decisões consistentes ao longo do tempo de forma consistente com critério. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método é o dever tornado procedimento executável pouco a pouco. O cumprimento se verifica nos sinais: os dados, os prazos e as responsabilidades nomeados em cada decisão assinada
 
-módulo operando como o protocolo dos marcos de trabalho —; e a qualidade e a segurança conferidas nos desfechos acumulados das escolhas. Cada sinal corresponde a um ingrediente funcionando: informar, pressionar com método, responsabilizar conferindo. Note que a tese fecha o arco com a definição inaugural: os contextos que combinam dados, prazos e responsabilidades são exatamente o dever que o
+—; os achados do módulo operando como o protocolo dos marcos de trabalho —; e a qualidade e a segurança conferidas nos desfechos acumulados das escolhas ao longo da trajetória. Cada sinal corresponde a um ingrediente funcionando: informar, pressionar com método, responsabilizar conferindo com calma. Note que a tese fecha o arco com a definição inaugural: os contextos que combinam
 
-fecho promete cumprir — a combinação e o método são o mesmo desenho visto dos ingredientes e da técnica. Para o aluno, a verificação final é a do dever: as suas decisões profissionais seguem o método desenhado sobre os achados — com a qualidade e a segurança conferidas verificavelmente? Por fim, a decisão profissional fecha a aula ligando dever a
+dados, prazos e responsabilidades são exatamente o dever que o fecho promete cumprir — a combinação e o método são o mesmo desenho visto dos ingredientes e da técnica passo a passo. Para o aluno, a verificação final é a do dever: as suas decisões profissionais seguem o método desenhado sobre os achados — com a qualidade e a segurança
 
-método: cumprir bem é desenhar o procedimento — cada escolha assinada com os três tempos conferidos é o dever tornado técnica. Dessa forma, O dever cumprido com — trabalhado aqui a partir de decisão em contextos profissionais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
+conferidas verificavelmente? Por fim, a decisão profissional fecha a aula ligando dever a método: cumprir bem é desenhar o procedimento — cada escolha assinada com os três tempos conferidos é o dever tornado técnica. Dessa forma, O dever cumprido com método deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura,
 
-a condução do trabalho profissional. Ao aprofundar O dever cumprido com no contexto de decisão em contextos profissionais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O dever cumprido com, no estudo de decisão em contextos profissionais, sustenta uma
+o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar O dever cumprido com método, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com O dever cumprido com método sustenta
 
-prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O dever cumprido com, como se faz em decisão em contextos profissionais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do tempo. Esse cuidado com O dever cumprido com método sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ em contextos profissionais — deixa de ser apenas um conteúdo da aula e se tra
 
 riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de decisão em contextos profissionais, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em decisão em contextos profissionais.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de decisão em contextos profissionais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de decisão em contextos profissionais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`
 ];

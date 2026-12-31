@@ -2,23 +2,23 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`PRINCÍPIOS DO COMPORTAMENTO HUMANO
+  `PRINCÍPIOS DO COMPORTAMENTO HUMANO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. COMPORTAMENTO COMO PARTE NATURAL DO MUNDO
 
-A análise do comportamento estuda o comportamento como parte natural do mundo — predizível por variáveis observáveis. A aula apresenta os princípios fundadores — seleção pelas consequências, relação com o ambiente, história individual — e a postura científica da abordagem. Compreender princípios é compreender a mecânica por trás do que as pessoas fazem e deixam de fazer. A análise do
+A análise do comportamento estuda o comportamento como parte natural do mundo — predizível por variáveis observáveis. A aula apresenta os princípios fundadores — seleção pelas consequências, relação com o ambiente, história individual — e a postura científica da abordagem. Compreender princípios é compreender a mecânica por trás do que as pessoas fazem e deixam de fazer. Cada gesto é
 
-comportamento estuda o comportamento como parte natural do mundo — predizível por variáveis observáveis. Essa é a tese de abertura do texto-base, e o seu enquadramento — a natureza, e não o mistério — funda a postura científica da abordagem. A predizibilidade é o primeiro gesto: o comportamento lido pelas variáveis que o antecedem, mantêm e modificam — as relações
+o documento vivo: o contrato que se revisa é o contrato que se cumpre. Essa é a tese de abertura do texto-base, e o seu enquadramento — a natureza, e não o mistério — funda a postura científica da abordagem. A predizibilidade é o primeiro gesto: o comportamento lido pelas variáveis que o antecedem, mantêm e modificam — as relações
 
-funcionais tornado leis de trabalho da clínica. A observabilidade é o segundo: as variáveis são examinadas no território real — os registros, as cadeias, os contextos — e não em especulações sobre causas invisíveis. E a postura científica é o terceiro: a hipótese sobre o caso é testada nos dados do caso — a intervenção desenhada e verificada, exatamente como os marcos
+funcionais tornado leis de trabalho da clínica. A observabilidade é o segundo: as variáveis são examinadas no território real — os registros, as cadeias, os contextos — e não em especulações sobre causas invisíveis. E a postura científica é o terceiro: a hipótese sobre o caso é testada nos dados do caso — a intervenção desenhada e verificada, exatamente como
 
-da avaliação desenharam. Note que a tese funda o curso inteiro: os princípios fundadores que o fecho anuncia — seleção pelas consequências, relação com o ambiente, história individual — são o alfabeto do qual todas as técnicas são escritas. A aula os instala na ordem. Para o aluno, a pergunta inaugural diante do comportamento é a da variável: que relações observáveis antecedem.
+os marcos da avaliação desenharam. Note que a tese funda o curso inteiro: os princípios fundadores que o fecho anuncia — seleção pelas consequências, relação com o ambiente, história individual — são o alfabeto do qual todas as técnicas são escritas. A aula os instala na ordem. Para o aluno, a pergunta inaugural diante do comportamento é a da variável:
 
-mantêm e modificam este comportamento — declaradas antes de qualquer plano? Por fim, os princípios ensinam que comportamento é fenômeno natural: predizível por variáveis observáveis — a postura científica é o ponto de partida do ofício. Dessa forma, Comportamento como parte natural — trabalhado aqui a partir de princípios do comportamento humano — deixa de ser apenas um conteúdo da
+que relações observáveis antecedem. mantêm e modificam este comportamento — declaradas antes de qualquer plano? Por fim, os princípios ensinam que comportamento é fenômeno natural: predizível por variáveis observáveis — a postura científica é o ponto de partida do ofício. Dessa forma, Comportamento como parte natural do mundo deixa de ser apenas um conteúdo da aula e se transforma em
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Comportamento como parte natural no contexto de princípios do comportamento humano, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método dia após dia. Ao aprofundar Comportamento como parte natural do mundo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. SELEÇÃO PELAS CONSEQUÊNCIAS
 
@@ -42,11 +42,11 @@ individual é o segundo: cada pessoa carrega o seu repertório de seleções pas
 
 Note que o acoplamento tem a sua implicação clínica: a intervenção redesenha o ambiente presente sabendo da história que o habita — os mesmos antecedentes não significam o mesmo para biografias diferentes. O olhar funcional é o olhar dos dois princípios juntos. Para o aluno, o desenho declara: os contextos atuais e a história relevante por caso — o comportamento situado na sua dupla determinação.
 
-Por fim, os princípios ensinam que toda ação é situada: ambiente presente e história passada — a mecânica completa é a relação entre os dois. Dessa forma, Relação com o ambiente — trabalhado aqui a partir de princípios do comportamento humano — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os princípios ensinam que toda ação é situada: ambiente presente e história passada — a mecânica completa é a relação entre os dois. Dessa forma, Relação com o ambiente e história individual deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Relação com o ambiente no contexto de princípios do comportamento humano, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Relação com o ambiente, como se faz em princípios do comportamento humano.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Relação com o ambiente e história individual, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Relação com o ambiente e história individual com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Relação com o ambiente dentro de princípios do comportamento humano também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Relação com o ambiente e história individual também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 4. POSTURA CIENTÍFICA DA ABORDAGEM
 
@@ -64,17 +64,17 @@ também protege o aluno de generalizações apressadas, pois cada observação p
 
 5. COMPREENDER A MECÂNICA DO QUE AS PESSOAS FAZEM
 
-Compreender princípios é compreender a mecânica por trás do que as pessoas fazem e deixam de fazer. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a mecânica é o produto da alfabetização nos princípios. A mecânica se verifica nos sinais: o comportamento novo lido pela sua seleção — as consequências que o
+Limites bem definidos protegem a relação de trabalho e preservam a autonomia de todas as pessoas envolvidas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a mecânica é o produto da alfabetização nos princípios. A mecânica se verifica nos sinais: o comportamento novo lido pela sua seleção — as consequências que o
 
 mantêm nomeadas na primeira leitura —; o comportamento desejado desenhado pelo seu ambiente — os antecedentes e as consequências redesenhados —; e a omissão compreendida pela mesma lei — o que deixou de acontecer declara as contingências que o extinguiram. Cada sinal corresponde a um princípio funcionando: a seleção, a relação, a história. Note que a tese fecha o arco com a
 
 abertura: o comportamento como parte natural do mundo — compreendido nos seus princípios — deixa de ser enigma e vira matéria de trabalho. As aulas seguintes detalham as classes e os mecanismos que a mecânica movimenta. Para o aluno, a verificação final é a da compreensão mecânica: diante do próximo comportamento, consigo declarar a seleção, o contexto e a história — antes do palpite?
 
-Por fim, compreender a mecânica fecha a aula ligando princípio a visão: quem conhece as leis vê o comportamento de dentro — a mecânica é o olhar treinado. Dessa forma, Compreender a mecânica do — trabalhado aqui a partir de princípios do comportamento humano — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, compreender a mecânica fecha a aula ligando princípio a visão: quem conhece as leis vê o comportamento de dentro — a mecânica é o olhar treinado. Esse cuidado com Compreender a mecânica do que as pessoas fazem sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Compreender a mecânica do no contexto de princípios do comportamento humano, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Compreender a mecânica do, no estudo de princípios do comportamento humano.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Compreender a mecânica do que as pessoas fazem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente. Investir tempo em Compreender a mecânica do que as pessoas fazem de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Compreender a mecânica do, como se faz em princípios do comportamento humano, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Compreender a mecânica do que as pessoas fazem significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,23 +89,23 @@ Ao aprofundar Atividade e leitura no contexto de princípios do comportamento hu
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de princípios do comportamento humano também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de princípios do comportamento humano.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em princípios do comportamento humano que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`COMPORTAMENTO RESPONDENTE E OPERANTE
+  `COMPORTAMENTO RESPONDENTE E OPERANTE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DUAS CLASSES FUNDAMENTAIS DE COMPORTAMENTO
 
-Respondente — reflexos acionados por estímulos; operante — ações moldadas por consequências: as duas classes fundamentais de comportamento. A aula apresenta os conceitos, exemplos cotidianos e implicações para avaliação e intervenção. Distinguir as duas classes é a primeira competência técnica de quem pratica análise do comportamento. Respondente — reflexos acionados por estímulos; operante — ações moldadas por consequências: as duas classes fundamentais de comportamento.
+Respondente — reflexos acionados por estímulos; operante — ações moldadas por consequências: as duas classes fundamentais de comportamento. A aula apresenta os conceitos, exemplos cotidianos e implicações para avaliação e intervenção. Distinguir as duas classes é a primeira competência técnica de quem pratica análise do comportamento. A relação profissional de qualidade combina acolhimento, clareza de papéis e compromisso com resultados possíveis de forma consistente.
 
 Essa é a definição inaugural do texto-base, e a sua simetria — o estímulo que dispara, a consequência que molda — organiza a aula inteira. O respondente é a primeira classe: a resposta eliciada pelo antecedente — o reflexo, a resposta emocional condicionada, a reação automática — o estímulo presente puxando a resposta como a corda puxa o sino. O operante é a segunda
 
-classe: a ação emitida pelo organismo e selecionada pelo que se segue — o comportamento voluntário, moldado pela história das consequências que o mantiveram. As duas classes juntas são o inventário completo do comportamento humano: o que o corpo responde e o que a pessoa faz. Note que a distinção é a primeira competência técnica, como o fecho declara: o clínico que confunde as classes
+classe: a ação emitida pelo organismo e selecionada pelo que se segue — o comportamento voluntário, moldado pela história das consequências que o mantiveram. As duas classes juntas são o inventário completo do comportamento humano: o que o corpo responde e o que a pessoa faz. Note que a distinção é a primeira competência técnica, como o fecho declara: o clínico que confunde as
 
-intervém no território errado — tentando moldar por consequências o que é eliciado por estímulos, ou tentando extinguir por estímulos o que é mantido por consequências. Para o aluno, a pergunta inaugural diante do comportamento é a da classe: respondente ou operante — declarado antes de qualquer desenho de intervenção? Por fim, as classes ensinam que comportamento tem duas gramáticas: o estímulo dispara, a consequência
+classes intervém no território errado — tentando moldar por consequências o que é eliciado por estímulos, ou tentando extinguir por estímulos o que é mantido por consequências. Para o aluno, a pergunta inaugural diante do comportamento é a da classe: respondente ou operante — declarado antes de qualquer desenho de intervenção? Por fim, as classes ensinam que comportamento tem duas gramáticas: o estímulo dispara,
 
-molda — distinguir é a primeira competência. Dessa forma, Duas classes fundamentais de — trabalhado aqui a partir de comportamento respondente e operante — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Duas classes fundamentais de no contexto de comportamento respondente e operante, o
+a consequência molda — distinguir é a primeira competência. Dessa forma, Duas classes fundamentais de comportamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Duas classes fundamentais de comportamento, o aluno amplia
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Duas classes fundamentais de, no estudo de comportamento respondente e operante, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Duas classes fundamentais de comportamento sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. O COMPORTAMENTO RESPONDENTE
 
@@ -143,15 +143,15 @@ resposta desenha o território da intervenção: o respondente pede o trabalho c
 
 Note que a decisão de classe é a versão ABA do diagnóstico de processo: a mesma pergunta — em que território este comportamento se governa — com as duas gramáticas como as respostas possíveis. O erro de classe é o erro de território. Para o aluno, o desenho declara a classificação por comportamento do caso: a classe nomeada, a prova correspondente e a
 
-intervenção desenhada — a avaliação tornada bifurcação. Por fim, as implicações ensinam que classificar é bifurcar: o antecedente ou a consequência — a intervenção certa nasce da classe certa. Dessa forma, Implicações para avaliação e — trabalhado aqui a partir de comportamento respondente e operante — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+intervenção desenhada — a avaliação tornada bifurcação. Por fim, as implicações ensinam que classificar é bifurcar: o antecedente ou a consequência — a intervenção certa nasce da classe certa. Dessa forma, Implicações para avaliação e intervenção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Implicações para avaliação e no contexto de comportamento respondente e operante, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Implicações para avaliação e, como se faz em comportamento respondente e operante.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Implicações para avaliação e intervenção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Implicações para avaliação e intervenção sustenta a prática realizada de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Implicações para avaliação e dentro de comportamento respondente e operante também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Implicações para avaliação e intervenção também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 5. PRIMEIRA COMPETÊNCIA TÉCNICA
 
-Distinguir as duas classes é a primeira competência técnica de quem pratica análise do comportamento. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a distinção é a alfabetização do ofício. A competência se verifica nos sinais: o comportamento classificado antes da intervenção desenhada —; o estímulo eliciador nomeado quando a classe é respondente —.
+Decisões fundamentadas protegem a pessoa atendida e o profissional com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a distinção é a alfabetização do ofício. A competência se verifica nos sinais: o comportamento classificado antes da intervenção desenhada —; o estímulo eliciador nomeado quando a classe é respondente —.
 
 e a consequência mantenedora nomeada quando a classe é operante. E a competência se mantém no tempo: a classificação revista nos marcos, quando o comportamento muda de classe sob a intervenção — o sintoma condicionado que se mantém também pela esquiva ganha o segundo desenho. Note que a tese fecha o arco com os princípios: a seleção pelas consequências governa
 
@@ -176,13 +176,13 @@ Atividade e leitura no contexto de comportamento respondente e operante, o aluno
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de comportamento respondente e operante também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de comportamento respondente e operante.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em comportamento respondente e operante que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`REFORÇAMENTO E PUNIÇÃO: MECANISMOS E CUIDADOS
+  `REFORÇAMENTO E PUNIÇÃO: MECANISMOS E CUIDADOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. FORTALECER E ENFRAQUECER COM LÓGICA PRECISA
 
-Reforçamento fortalece comportamentos; punição enfraquece — mecanismos com lógica precisa e cuidadosos riscos de uso indevido. A aula apresenta os tipos de reforçamento e punição, efeitos colaterais e critérios de uso ético e eficaz. Dominar esses mecanismos é dominar as ferramentas centrais da mudança comportamental. Reforçamento fortalece comportamentos; punição enfraquece — mecanismos com lógica precisa e cuidadosos riscos de uso indevido.
+Reforçamento fortalece comportamentos; punição enfraquece — mecanismos com lógica precisa e cuidadosos riscos de uso indevido. A aula apresenta os tipos de reforçamento e punição, efeitos colaterais e critérios de uso ético e eficaz. Dominar esses mecanismos é dominar as ferramentas centrais da mudança comportamental. Estudo contínuo qualifica a escuta profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a definição inaugural do texto-base, e a sua dupla cláusula — a precisão da lógica, o risco do uso — organiza a aula inteira. O reforçamento é o primeiro mecanismo: a consequência que aumenta a frequência do comportamento que a produziu — positivo quando algo se soma, negativo quando algo se retira — a seleção pelas consequências da aula inaugural em operação deliberada.
 
@@ -190,9 +190,9 @@ A punição é o segundo mecanismo: a consequência que diminui a frequência �
 
 definição funda a assimetria clínica do campo: o reforçamento ensina o comportamento que entra; a punição apenas suprime o que sai — a preferência técnica e ética recai sobre o primeiro, como o tópico de encerramento desenhará. Para o aluno, a pergunta inaugural é a da lógica: o mecanismo está nomeado com a sua forma — e o efeito colateral correspondente conhecido? Por fim, os
 
-mecanismos ensinam que fortalecer e enfraquecer têm gramática: somar, retirar, suprimir — a lógica precisa antecede o uso cuidadoso. Dessa forma, Fortalecer e enfraquecer com — trabalhado aqui a partir de reforçamento e punição: mecanismos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
+mecanismos ensinam que fortalecer e enfraquecer têm gramática: somar, retirar, suprimir — a lógica precisa antecede o uso cuidadoso. Investir tempo em Fortalecer e enfraquecer com lógica precisa significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar
 
-Fortalecer e enfraquecer com no contexto de reforçamento e punição: mecanismos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Fortalecer e enfraquecer com em reforçamento e punição: mecanismos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Esse cuidado com Fortalecer e enfraquecer com lógica precisa sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Esse cuidado constante com Fortalecer e enfraquecer com em reforçamento e punição: mecanismos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. TIPOS DE REFORÇAMENTO
 
@@ -210,17 +210,17 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 3. EFEITOS COLATERAIS E RISCOS DE USO INDEVIDO
 
-Mecanismos com lógica precisa e cuidadosos riscos de uso indevido — a cláusula de risco da definição inaugural — e este tópico desenha os danos quando a lógica é mal aplicada. Os efeitos colaterais da punição são o primeiro território: a supressão sem ensino — o comportamento diminui sem a alternativa construída, e a função busca outro caminho —; as respostas emocionais
+Mecanismos com lógica precisa e cuidadosos riscos de uso indevido — a cláusula de risco da definição inaugural — e este tópico desenha os danos quando a lógica é mal aplicada. Os efeitos colaterais da punição são o primeiro território: a supressão sem ensino — o comportamento diminui sem a alternativa construída, e a função busca outro caminho —; as respostas
 
-adversas — o medo condicionado ao agente, a esquiva do contexto —; e o modelamento da coerção — a pessoa aprende que punir é o modo de obter comportamento. Os riscos do reforçamento mal desenhado são o segundo território: o reforço do comportamento errado — a atenção contingente ao grito mantendo o grito —; e a saciação e a dependência de reforçadores artificiais
+emocionais adversas — o medo condicionado ao agente, a esquiva do contexto —; e o modelamento da coerção — a pessoa aprende que punir é o modo de obter comportamento. Os riscos do reforçamento mal desenhado são o segundo território: o reforço do comportamento errado — a atenção contingente ao grito mantendo o grito —; e a saciação e a dependência
 
-mal planejados — o prêmio que perde a força ou que nunca se transfere à vida real. Cada risco corresponde a um descuido de desenho. Note que os efeitos colaterais são a versão ABA da iatrogenia: o mecanismo certo com o desenho errado produz o dano que a teoria prevê — a precisão da lógica exige a precisão da aplicação. Para o aluno, o mapa
+de reforçadores artificiais mal planejados — o prêmio que perde a força ou que nunca se transfere à vida real. Cada risco corresponde a um descuido de desenho. Note que os efeitos colaterais são a versão ABA da iatrogenia: o mecanismo certo com o desenho errado produz o dano que a teoria prevê — a precisão da lógica exige a precisão
 
-declara os riscos por mecanismo: os efeitos colaterais nomeados, os sinais de alerta e as prevenções correspondentes. Por fim, os riscos ensinam que toda ferramenta tem bula: supressão sem ensino, reforço do alvo errado — o cuidado é o desenho com os colaterais na mesa. Dessa forma, Efeitos colaterais e riscos — trabalhado aqui a partir de reforçamento e punição: mecanismos — deixa de ser
+da aplicação. Para o aluno, o mapa declara os riscos por mecanismo: os efeitos colaterais nomeados, os sinais de alerta e as prevenções correspondentes. Por fim, os riscos ensinam que toda ferramenta tem bula: supressão sem ensino, reforço do alvo errado — o cuidado é o desenho com os colaterais na mesa. Dessa forma, Efeitos colaterais e riscos de uso indevido
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Efeitos colaterais e riscos no contexto de reforçamento e punição: mecanismos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse
+deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Efeitos colaterais e riscos de uso indevido, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada
 
-cuidado com Efeitos colaterais e riscos, no estudo de reforçamento e punição: mecanismos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Efeitos colaterais e riscos em reforçamento e punição: mecanismos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+encontro realizado ao longo do tempo. Esse cuidado com Efeitos colaterais e riscos de uso indevido sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas. Esse cuidado constante com Efeitos colaterais e riscos em reforçamento e punição: mecanismos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 4. CRITÉRIOS ÉTICOS DE USO
 
@@ -238,17 +238,17 @@ cuidado com Critérios éticos de uso, no estudo de reforçamento e punição: m
 
 5. FERRAMENTAS CENTRAIS DA MUDANÇA COMPORTAMENTAL
 
-Dominar esses mecanismos é dominar as ferramentas centrais da mudança comportamental. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: as ferramentas são centrais porque toda a mudança passa por elas. A centralidade se verifica na cadeia: a análise funcional identifica a consequência mantenedora —; o plano redesenha a contingência do comportamento-alvo —; o
+Escuta protege o vínculo de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: as ferramentas são centrais porque toda a mudança passa por elas. A centralidade se verifica na cadeia: a análise funcional identifica a consequência mantenedora —; o plano redesenha a contingência do comportamento-alvo —; o
 
-ensino instala a alternativa reforçada —; e a manutenção transfere o reforço ao ambiente natural. Cada elo é um mecanismo funcionando: a nomeação, o redesenho, o ensino, a transferência. Note que a tese fecha o arco com a cláusula de risco: dominar as ferramentas é dominar também a bula — os efeitos colaterais e os critérios são parte do domínio, e não notas de rodapé.
+ensino instala a alternativa reforçada —; e a manutenção transfere o reforço ao ambiente natural. Cada elo é um mecanismo funcionando: a nomeação, o redesenho, o ensino, a transferência. Note que a tese fecha o arco com a cláusula de risco: dominar as ferramentas é dominar também a bula — os efeitos colaterais e os critérios são parte do domínio, e não notas
 
-A aula seguinte desenha o destino final das ferramentas: a mudança que se mantém e se generaliza. Para o aluno, a verificação final é a do domínio: consigo desenhar a contingência completa deste caso — com os colaterais e os critérios declarados? Por fim, o domínio fecha a aula ligando mecanismo a mudança: fortalecer e suprimir com precisão e cuidado — as ferramentas
+de rodapé. A aula seguinte desenha o destino final das ferramentas: a mudança que se mantém e se generaliza. Para o aluno, a verificação final é a do domínio: consigo desenhar a contingência completa deste caso — com os colaterais e os critérios declarados? Por fim, o domínio fecha a aula ligando mecanismo a mudança: fortalecer e suprimir com precisão e cuidado —
 
-centrais são o ofício em operação. Dessa forma, Ferramentas centrais da mudança — trabalhado aqui a partir de reforçamento e punição: mecanismos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ferramentas centrais da mudança no contexto de reforçamento e punição: mecanismos, o aluno
+as ferramentas centrais são o ofício em operação. Dessa forma, Ferramentas centrais da mudança comportamental deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Ferramentas centrais da mudança comportamental, o aluno amplia
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Ferramentas centrais da mudança, como se faz em reforçamento e punição: mecanismos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Ferramentas centrais da mudança comportamental sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do
 
-aprofundamento em Ferramentas centrais da mudança dentro de reforçamento e punição: mecanismos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Ferramentas centrais da mudança em reforçamento e punição: mecanismos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+tempo. Esse aprofundamento em Ferramentas centrais da mudança comportamental também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Ferramentas centrais da mudança em reforçamento e punição: mecanismos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,23 +263,23 @@ leitura no contexto de reforçamento e punição: mecanismos, o aluno amplia seu
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de reforçamento e punição: mecanismos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em reforçamento e punição: mecanismos.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em reforçamento e punição: mecanismos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`GENERALIZAÇÃO E MANUTENÇÃO DE MUDANÇAS
+  `GENERALIZAÇÃO E MANUTENÇÃO DE MUDANÇAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. MUDANÇAS QUE SE MANTÊM E SE GENERALIZAM
 
-Mudanças só importam quando se mantêm e se generalizam — para outros contextos, pessoas e momentos. A aula estuda procedimentos de generalização, manutenção de efeitos e planejamento de continuidade. Mudança que não se sustenta é esforço perdido — e sustentar mudanças é parte do planejamento, não acidente. Mudanças só importam quando se mantêm e se generalizam — para outros contextos, pessoas e momentos.
+Mudanças só importam quando se mantêm e se generalizam — para outros contextos, pessoas e momentos. A aula estuda procedimentos de generalização, manutenção de efeitos e planejamento de continuidade. Mudança que não se sustenta é esforço perdido — e sustentar mudanças é parte do planejamento, não acidente. Limites claros protegem o atendimento realizado de forma consistente com registro cuidadoso ao
 
-Essa é a tese de abertura do texto-base, e a sua condicional — só importam quando — instala o critério de validade da mudança comportamental. A manutenção é a primeira dimensão: o comportamento adquirido persiste no tempo com o tratamento encerrado — a frequência sustentada pelos reforçadores naturais do ambiente, e não pelo artifício do plano. A generalização é a
+longo do tempo. Essa é a tese de abertura do texto-base, e a sua condicional — só importam quando — instala o critério de validade da mudança comportamental. A manutenção é a primeira dimensão: o comportamento adquirido persiste no tempo com o tratamento encerrado — a frequência sustentada pelos reforçadores naturais do ambiente, e não pelo artifício do plano. A
 
-segunda dimensão: o comportamento aparece além do cenário de ensino — outros contextos, outras pessoas, outros momentos — a transferência como a prova de que a aprendizagem é da pessoa, e não do cenário. E o critério de importância é a terceira leitura: a mudança que não satisfaz as duas dimensões é o desempenho da sessão — o comportamento sob
+generalização é a segunda dimensão: o comportamento aparece além do cenário de ensino — outros contextos, outras pessoas, outros momentos — a transferência como a prova de que a aprendizagem é da pessoa, e não do cenário. E o critério de importância é a terceira leitura: a mudança que não satisfaz as duas dimensões é o desempenho da sessão —
 
-encomenda que morre na porta do consultório. Note que a tese inverte a leitura ingênua do sucesso: a sessão brilhante que não transfere é o fracasso silencioso do plano. A aula inteira é o desenho de como o plano se faz merecedor da transferência. Para o aluno, a pergunta inaugural diante da mudança adquirida é a da prova: ela se
+o comportamento sob encomenda que morre na porta do consultório. Note que a tese inverte a leitura ingênua do sucesso: a sessão brilhante que não transfere é o fracasso silencioso do plano. A aula inteira é o desenho de como o plano se faz merecedor da transferência. Para o aluno, a pergunta inaugural diante da mudança adquirida é a da
 
-mantém no tempo e se generaliza nos territórios — com os dados correspondentes? Por fim, a generalização ensina que mudar é transferir: manter no tempo, espalhar nos contextos — a mudança válida é a que sobrevive ao plano. Dessa forma, Mudanças que se mantêm — trabalhado aqui a partir de generalização e manutenção de — deixa de ser apenas um
+prova: ela se mantém no tempo e se generaliza nos territórios — com os dados correspondentes? Por fim, a generalização ensina que mudar é transferir: manter no tempo, espalhar nos contextos — a mudança válida é a que sobrevive ao plano. Dessa forma, Mudanças que se mantêm e se generalizam deixa de ser apenas um conteúdo da aula e se
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Mudanças que se mantêm no contexto de generalização e manutenção de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Mudanças que se mantêm e se generalizam, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo.
 
 2. PROCEDIMENTOS DE GENERALIZAÇÃO
 
@@ -325,17 +325,17 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. SUSTENTAR É PARTE DO PLANO
 
-Mudança que não se sustenta é esforço perdido — e sustentar mudanças é parte do planejamento, não acidente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sustentação é obrigação de desenho. A obrigação se verifica nos sinais: o plano com a programação de generalização escrita desde o ensino —.
+Formação sólida combina estudo conceitual, prática supervisionada e reflexão honesta sobre os próprios limites ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sustentação é obrigação de desenho. A obrigação se verifica nos sinais: o plano com a programação de generalização escrita desde o ensino —.
 
 a transferência de reforço desenhada com os marcos correspondentes —; e a alta com a continuidade instalada e os retornos previstos. Cada sinal corresponde a uma dimensão da tese inaugural funcionando: a manutenção no tempo, a generalização nos contextos, a continuidade no plano. Note que a tese fecha o arco com os mecanismos: as ferramentas centrais da aula anterior produzem a mudança —.
 
 esta aula desenha o destino que a mudança cumpre. A ferramenta sem o destino é o desempenho da sessão; com o destino, é a vida nova. A aula seguinte desenha a moldura que governa o uso de tudo isso: a ética. Para o aluno, a verificação final é a da sustentação: este plano desenhou a manutenção e a generalização desde o início — com os
 
-dados de transferência previstos? Por fim, a sustentação fecha a aula ligando mudança a planejamento: sustentar não é acidente — é o plano cumprindo a sua promessa de importância. Dessa forma, Sustentar é parte do — trabalhado aqui a partir de generalização e manutenção de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+dados de transferência previstos? Por fim, a sustentação fecha a aula ligando mudança a planejamento: sustentar não é acidente — é o plano cumprindo a sua promessa de importância. Dessa forma, Sustentar é parte do plano deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Sustentar é parte do no contexto de generalização e manutenção de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Sustentar é parte do, como se faz em generalização e manutenção de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Sustentar é parte do plano, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Sustentar é parte do plano sustenta a prática realizada de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Sustentar é parte do dentro de generalização e manutenção de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Sustentar é parte do plano também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,23 +350,23 @@ de generalização e manutenção de, o aluno amplia seu repertório de leitura 
 aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de generalização e manutenção de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de generalização e manutenção de.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em generalização e manutenção de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ÉTICA DA ANÁLISE DO COMPORTAMENTO
+  `ÉTICA DA ANÁLISE DO COMPORTAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O PODER QUE A ANÁLISE DO COMPORTAMENTO OFERECE
 
-A ética profissional orienta o uso do poder que a análise do comportamento oferece: consentimento, dignidade, escopo, supervisão. A aula apresenta códigos de ética da área, dilemas comuns e responsabilidades legais. Poder técnico sem ética fere — e ética praticada protege pessoas e profissões. A ética profissional orienta o uso do poder que a análise do comportamento oferece: consentimento, dignidade, escopo, supervisão. Essa é a
+A ética profissional orienta o uso do poder que a análise do comportamento oferece: consentimento, dignidade, escopo, supervisão. A aula apresenta códigos de ética da área, dilemas comuns e responsabilidades legais. Poder técnico sem ética fere — e ética praticada protege pessoas e profissões. Constância no método permite comparar evolução, reconhecer impasses e ajustar a condução com fundamento ao longo do tempo. Essa é a
 
 enumeração inaugural do texto-base, e o seu substantivo — o poder — é o que a moldura governa: quem compreende a mecânica do comportamento dispõe de uma alavanca sobre pessoas. O poder é o primeiro elemento: a capacidade de redesenhar contingências, instalar repertórios e suprimir comportamentos — a ferramenta mais direta que a clínica dispõe sobre a conduta alheia. A orientação é o segundo: a
 
 ética como a bússola do uso — os quatro termos da enumeração como os pontos cardeais da decisão. E a profissionalidade é o terceiro: o uso governado pelos códigos da área, com a responsabilidade legal correspondente — o poder sem a moldura é a definição do abuso técnico. Note que a enumeração funda a aula: o fecho sintetizará o sentido — o poder sem ética
 
-fere — e os tópicos desdobrarão cada termo. A ética, aqui, não é o capítulo decorativo: é a condição de uso da ferramenta. Para o aluno, a pergunta inaugural diante da intervenção é a do poder: o desenho dispõe da alavanca — e a moldura ética correspondente está declarada? Por fim, a ética ensina que competência é poder governado: a alavanca técnica sob a bússola
+fere — e os tópicos desdobrarão cada termo. A ética, aqui, não é o capítulo decorativo: é a condição de uso da ferramenta. Para o aluno, a pergunta inaugural diante da intervenção é a do poder: o desenho dispõe da alavanca — e a moldura ética correspondente está declarada? Por fim, a ética ensina que competência é poder governado: a alavanca técnica sob a
 
-profissional — o uso sem moldura é o abuso desenhado. Dessa forma, O poder que a — trabalhado aqui a partir de ética da análise do — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O poder que a no contexto de ética da
+bússola profissional — o uso sem moldura é o abuso desenhado. Esse cuidado com O poder que a análise do comportamento oferece sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O poder que a análise do comportamento
 
-análise do, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de O poder que a em ética da análise do não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
+oferece, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O poder que a análise do comportamento oferece sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
 2. CONSENTIMENTO E DIGNIDADE
 
@@ -398,31 +398,31 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 4. CÓDIGOS, DILEMAS E RESPONSABILIDADES LEGAIS
 
-A aula apresenta códigos de ética da área, dilemas comuns e responsabilidades legais, e este tópico desenha os três territórios da moldura aplicada. Os códigos são o primeiro território: os documentos profissionais que ordenam o uso do poder — os princípios, as proibições e os procedimentos dos conselhos e das associações — a referência consultada quando o dilema aperta. Os dilemas são o segundo território:
+A aula apresenta códigos de ética da área, dilemas comuns e responsabilidades legais, e este tópico desenha os três territórios da moldura aplicada. Os códigos são o primeiro território: os documentos profissionais que ordenam o uso do poder — os princípios, as proibições e os procedimentos dos conselhos e das associações — a referência consultada quando o dilema aperta. Os dilemas são
 
-as colisões do cotidiano — o reforçador que a família usa de modo incompatível, a supressão pedida sem a alternativa ensinável, o objetivo da instituição contra o valor da pessoa — resolvidos com a consulta, o código e o registro. E as responsabilidades legais são o terceiro território: a obrigação de responder judicialmente pelo dano — o registro completo como a prova do processo, exatamente
+o segundo território: as colisões do cotidiano — o reforçador que a família usa de modo incompatível, a supressão pedida sem a alternativa ensinável, o objetivo da instituição contra o valor da pessoa — resolvidos com a consulta, o código e o registro. E as responsabilidades legais são o terceiro território: a obrigação de responder judicialmente pelo dano — o registro
 
-como a documentação da DBT desenhou. Note que os três territórios formam o procedimento ético: consultar o código, deliberar o dilema com a equipe e documentar a decisão. O profissional ético não é o que nunca enfrenta o dilema: é o que o enfrenta com o procedimento inteiro disponível. Para o aluno, o protocolo declara: os códigos consultados por dilema, a deliberação registrada e a
+completo como a prova do processo, exatamente como a documentação da DBT desenhou. Note que os três territórios formam o procedimento ético: consultar o código, deliberar o dilema com a equipe e documentar a decisão. O profissional ético não é o que nunca enfrenta o dilema: é o que o enfrenta com o procedimento inteiro disponível. Para o aluno, o protocolo
 
-documentação correspondente — a ética tornada método. Por fim, os territórios ensinam que a moldura se aplica por procedimento: código, deliberação e registro — o dilema grave se resolve com a norma e com a prova. Dessa forma, Códigos, dilemas e responsabilidades — trabalhado aqui a partir de ética da análise do — deixa de ser apenas um conteúdo da aula e se transforma em
+declara: os códigos consultados por dilema, a deliberação registrada e a documentação correspondente — a ética tornada método. Por fim, os territórios ensinam que a moldura se aplica por procedimento: código, deliberação e registro — o dilema grave se resolve com a norma e com a prova. Dessa forma, Códigos, dilemas e responsabilidades legais deixa de ser apenas um conteúdo da
 
-critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Códigos, dilemas e responsabilidades no contexto de ética da análise do, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Códigos, dilemas e responsabilidades, no estudo de
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Códigos, dilemas e responsabilidades legais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse
 
-ética da análise do, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensão de Códigos, dilemas e responsabilidades em ética da análise do não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
+cuidado com Códigos, dilemas e responsabilidades legais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas. A compreensão de Códigos, dilemas e responsabilidades legais não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas ao longo do tempo.
 
 5. ÉTICA PRATICADA PROTEGE PESSOAS E PROFISSÕES
 
-Poder técnico sem ética fere — e ética praticada protege pessoas e profissões. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o produto da ética praticada, nos dois destinatários nomeados. A proteção das pessoas se verifica nos sinais: o consentimento informado, a dignidade negociada, o escopo declarado.
+A prática consistente resulta de supervisão, estudo e reflexão ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a proteção é o produto da ética praticada, nos dois destinatários nomeados. A proteção das pessoas se verifica nos sinais: o consentimento informado, a dignidade negociada, o escopo declarado.
 
 os dilemas procedimentados — cada gesto da moldura funcionando sobre o caso concreto. A proteção das profissões se verifica no produto: o campo que sustenta os seus padrões perante a sociedade — a credibilidade acumulada pelos profissionais que usam o poder sob a moldura. Cada proteção corresponde a um termo da enumeração: consentimento, dignidade, escopo, supervisão. Note que a tese fecha o arco do
 
 módulo de princípios: da mecânica do comportamento às classes, dos mecanismos à sustentação, do poder à moldura — o profissional formado dispõe do mapa completo do ofício. O módulo seguinte desenha a avaliação que alimenta o sistema: variáveis, registro e análise funcional. Para o aluno, a verificação final é a da proteção: este caso dispõe dos quatro gestos da enumeração — com os destinatários protegidos?
 
-Por fim, a ética praticada fecha a aula ligando moldura a proteção: o poder governado protege — pessoas e profissões são os dois nomes do produto. Dessa forma, Ética praticada protege pessoas — trabalhado aqui a partir de ética da análise do — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a ética praticada fecha a aula ligando moldura a proteção: o poder governado protege — pessoas e profissões são os dois nomes do produto. Esse cuidado com Ética praticada protege pessoas e profissões sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Ética praticada protege pessoas no contexto de ética da análise do, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Ética praticada protege pessoas, no estudo de ética da análise do.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Ética praticada protege pessoas e profissões, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Ética praticada protege pessoas e profissões com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Ética praticada protege pessoas, como se faz em ética da análise do, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Ética praticada protege pessoas e profissões significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ Atividade e leitura no contexto de ética da análise do, o aluno amplia seu rep
 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ética da análise do também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de ética da análise do.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em ética da análise do que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em ética da análise do que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

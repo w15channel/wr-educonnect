@@ -40,7 +40,7 @@ específica da convivência entre vocês é recebida com respeito proporcional. 
 
 outra parte naquelas dinâmicas relacionais examinadas hoje com honestidade. Suficiente sobre os padrões reais de interação repetidos entre vocês. Crescer juntos significa que os projetos pessoais, os aprendizados novos e as transformações constituintes da identidade de cada pessoa envolvida naquela dinâmica são recebidos pela outra. Parte com curiosidade genuína, em vez de serem percebidos como ameaças à estabilidade precária daquela convivência continuada entre vocês dois.
 
-Pratique observar, nas suas próximas semanas de convivência com cada pessoa importante do seu círculo afetivo atual. Se os seus limites pessoais declarados com gentileza são efetivamente honrados pela outra parte naquelas circunstâncias concretas da rotina compartilhada entre vocês dois ao longo dos. Meses recentes da história comum avaliada hoje com justiça. Verifique honestamente se o seu crescimento pessoal recente, registrado nas
+Reconheça por escrito nas suas páginas pessoais, antes de pronunciar aquela palavra de reconhecimento àquela pessoa significativa. Se os seus limites pessoais declarados com gentileza são efetivamente honrados pela outra parte naquelas circunstâncias concretas da rotina compartilhada entre vocês dois ao longo dos. Meses recentes da história comum avaliada hoje com justiça. Verifique honestamente se o seu crescimento pessoal recente, registrado nas
 
 suas páginas de observação deliberada sobre si mesmo ao longo das semanas passadas. Foi recebido por aquela pessoa significativa com celebração genuína, com curiosidade respeitosa, ou com resistência silenciosa cuidadosamente disfarçada de preocupação com o seu bem-estar naquela convivência. Desenvolver a capacidade de honrar os limites da outra pessoa e de sustentar os seus próprios limites com firmeza tranquila fortalece exatamente a base estrutural de.
 
@@ -87,7 +87,6 @@ próximas semanas de interação registradas com a atenção honesta merecida po
 Releia integralmente os documentos construídos neste exercício semanal procurando as mudanças observáveis produzidas nas dinâmicas relacionais específicas examinadas com a atenção honesta merecida por cada um. Daqueles três vínculos importantes da sua vida afetiva atual inteira. Verifique honestamente, nas suas páginas de releitura semanal registradas com justiça proporcional. Guarde as três fichas relacionais completas, com as seções de sustentação, de desgaste.
 
 de transformação pessoal e de resultados observados. No mesmo lugar onde você mantém os demais documentos pessoais deste curso inteiro de desenvolvimento relacional aplicado à sua vida afetiva adulta contemporânea avaliada com justiça crescente ao longo dos meses sucessivos. Releia essas fichas completas construídas por você neste exercício inicial sempre que um novo episódio de questionamento sobre qualquer um daqueles três vínculos importantes surgir nas.`,
-
   `COMO OS DESGASTES COMEÇAM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ exercício semanal registrado no seu caderno pessoal dedicado a esta observaçã
 Releia integralmente o arquivo construído por você neste exercício semanal procurando as evidências concretas dos efeitos reais produzidos por aquela intervenção deliberada sobre aquela dinâmica relacional específica avaliada hoje com justiça proporcional. Verifique honestamente nas suas páginas de releitura quinzenal registrada se aquele padrão específico de desgaste nomeado por você diminuiu de frequência ou de intensidade nas suas. Guarde o arquivo completo
 
 construído por você neste exercício semanal de identificação e de interrupção do ciclo de desgaste. Incluindo a narrativa factual dos gestos menores observados, o padrão completo nomeado, o gesto de interrupção executado e a avaliação quinzenal dos resultados registrados. No mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro dedicado à compreensão dos vínculos saudáveis e dos seus desgastes.`,
-
   `SUA PARTE SEM CULPA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -212,7 +210,7 @@ pessoa importante do seu círculo afetivo atual avaliada individualmente neste e
 
 Reconhecer com honestidade as suas falhas concretas executadas nas suas interações cotidianas com uma pessoa importante específica significa. Na prática verificável das suas semanas seguintes de convivência continuada registradas nas suas páginas pessoais, ter o poder real de mudar exatamente aquilo que depende exclusivamente de você naquelas circunstâncias daquela dinâmica relacional específica. Esse poder prático de transformação pessoal permanece completamente indisponível para você enquanto
 
-as suas energias emocionais estiverem ocupadas defensivamente acusando exclusivamente a outra pessoa envolvida naquela. Convivência continuada pelos problemas registrados na história comum entre vocês ao longo dos meses recentes daquela relação importante avaliada hoje com justiça proporcional nas suas páginas. Pratique essa conversão deliberada da nomeação honesta das suas falhas concretas em poder prático de transformação escrevendo. Nas suas páginas pessoais dedicadas a este exercício.
+as suas energias emocionais estiverem ocupadas defensivamente acusando exclusivamente a outra pessoa envolvida naquela. Convivência continuada pelos problemas registrados na história comum entre vocês ao longo dos meses recentes daquela relação importante avaliada hoje com justiça proporcional nas suas páginas. Pratique essa conversão deliberada da nomeação honesta das suas falhas concretas em poder prático de transformação escrevendo. Por fim formule o pedido concreto: por favor.
 
 uma única mudança comportamental específica que você executará nas suas próximas semanas de convivência continuada com aquela pessoa significativa escolhida por você para aquela análise detalhada. A mudança comportamental nomeada por você nas suas páginas pessoais pode ser escutar sem interromper nas suas próximas conversas difíceis registradas com aquela pessoa. Cumprir pontualmente uma promessa menor combinada entre vocês nas suas semanas seguintes de interação cotidiana.
 
@@ -263,7 +261,6 @@ nas suas próximas semanas de convivência continuada. Com aquela pessoa signifi
 Releia integralmente o arquivo construído por você neste exercício semanal procurando as evidências concretas dos efeitos reais produzidos pela sua parte transformada sobre aquela dinâmica relacional. Específica avaliada hoje com justiça proporcional aos fatos registrados. Verifique honestamente nas suas páginas de releitura quinzenal registrada se o problema específico registrado anteriormente nas suas interações concretas com aquela pessoa significativa apresentou sinais
 
 observáveis de diminuição. Guarde o arquivo completo construído por você neste exercício semanal de exame proporcional da sua própria parte. Incluindo a narrativa factual do problema registrado, o inventário honesto das suas contribuições, as mudanças comportamentais executadas e a avaliação quinzenal dos resultados observados. No mesmo lugar onde você mantém os demais documentos pessoais deste módulo dedicado à compreensão dos vínculos saudáveis.`,
-
   `PALAVRAS QUE MACHUCAM, PALAVRAS QUE CURAM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ entre vocês. Escreva essa palavra de reconhecimento escolhida por você nas sua
 reais produzidos por aquelas mudanças linguísticas sobre o clima emocional daquela convivência continuada. Compare por escrito nas suas páginas de releitura quinzenal registrada as suas frases mais repetidas no início daquele exercício semanal com as formulações efetivamente pronunciadas por. Guarde o arquivo completo construído por você neste exercício semanal de observação e de transformação da sua linguagem cotidiana. Incluindo a lista das suas frases habituais.
 
 as formulações alternativas em primeira pessoa preparadas. As palavras de reconhecimento pronunciadas e a avaliação quinzenal dos resultados registrados, no mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro. Releia esse arquivo completo sempre que uma conversa difícil importante se aproximar nas suas semanas futuras de convivência continuada com qualquer pessoa importante do seu círculo afetivo atual.`,
-
   `O QUE DÁ PARA MUDAR AGORA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ nas suas páginas subsequentes com as circunstâncias específicas de cada ocasi
 
 você neste exercício semanal procurando as evidências concretas dos efeitos reais produzidos por aquelas ações executáveis sobre o clima emocional daquela convivência continuada examinada hoje. Compare por escrito nas suas páginas de releitura quinzenal registrada os efeitos relacionais esperados por você na lista inicial daquele exercício com os resultados comportamentais realmente. Guarde o arquivo completo construído por você neste exercício semanal de gestos pequenos executáveis.
 
-incluindo a lista datada dos gestos escolhidos. Os registros factuais de cada execução deliberada, as reações observadas daquela pessoa significativa e a avaliação quinzenal comparativa dos resultados registrados nas suas páginas pessoais dedicadas a este módulo inteiro. Releia esse arquivo completo sempre que uma nova oportunidade de gesto pequeno transformador surgir nas suas semanas futuras de convivência continuada com qualquer pessoa importante do.`,
+incluindo a lista datada dos gestos escolhidos. Os registros factuais de cada execução deliberada, as reações observadas daquela pessoa significativa e a avaliação quinzenal comparativa dos resultados registrados nas suas páginas pessoais dedicadas a este módulo inteiro. Releia esse arquivo completo sempre que uma nova oportunidade de gesto pequeno transformador surgir nas suas semanas futuras de convivência continuada com qualquer pessoa importante do.`
 ];

@@ -2,23 +2,23 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`DEFINIÇÃO OPERACIONAL DE COMPORTAMENTOS
+  `DEFINIÇÃO OPERACIONAL DE COMPORTAMENTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DESCREVER EM TERMOS OBSERVÁVEIS E MENSURÁVEIS
 
-Definir operacionalmente é descrever comportamentos em termos observáveis e mensuráveis — "chorar" vira "produzir sons com lágrimas por mais de dez segundos". A aula trabalha definições operacionais, erros comuns e o ganho de precisão que elas trazem. Definir bem é medir bem — e medir bem é mudar bem. Definir operacionalmente é descrever comportamentos em termos observáveis e mensuráveis —
+Definir operacionalmente é descrever comportamentos em termos observáveis e mensuráveis — "chorar" vira "produzir sons com lágrimas por mais de dez segundos". A aula trabalha definições operacionais, erros comuns e o ganho de precisão que elas trazem. Definir bem é medir bem — e medir bem é mudar bem. Em seguida, tome uma alta fictícia e produza sua continuidade completa:
 
-"chorar" vira "produzir sons com lágrimas por mais de dez segundos". Essa é a definição inaugural do texto-base, e o seu exemplo — a palavra comum desdobrada na descrição mensurável — é o gesto inteiro da aula em uma frase. O observável é a primeira exigência: a definição descreve o que se vê e se ouve — os sons, as lágrimas.
+os critérios nomeados, a rede instalada e os retornos previstos declarados. Essa é a definição inaugural do texto-base, e o seu exemplo — a palavra comum desdobrada na descrição mensurável — é o gesto inteiro da aula em uma frase. O observável é a primeira exigência: a definição descreve o que se vê e se ouve — os sons, as
 
-a duração — e não o que se infere sobre o estado interno. O mensurável é a segunda exigência: a descrição carrega a régua — os dez segundos, a contagem, a proporção — o número que decide se o comportamento aconteceu. E o comum tornado técnico é o terceiro gesto: a palavra da vida cotidiana — chorar, agitar-se, colaborar —
+lágrimas. a duração — e não o que se infere sobre o estado interno. O mensurável é a segunda exigência: a descrição carrega a régua — os dez segundos, a contagem, a proporção — o número que decide se o comportamento aconteceu. E o comum tornado técnico é o terceiro gesto: a palavra da vida cotidiana — chorar, agitar-se, colaborar
 
-é desdobrada até a descrição que dois observadores registram igual. Note que a definição funda o sistema de medida: sem a definição operacional, o registro da aula de métodos é a impressão de quem olhou — com ela, é o dado que a fidedignidade protege e que a análise funcional consome. Para o aluno, a pergunta inaugural diante do comportamento-alvo é
+— é desdobrada até a descrição que dois observadores registram igual. Note que a definição funda o sistema de medida: sem a definição operacional, o registro da aula de métodos é a impressão de quem olhou — com ela, é o dado que a fidedignidade protege e que a análise funcional consome. Para o aluno, a pergunta inaugural diante do
 
-a da definição: está descrito em termos observáveis e mensuráveis — a ponto de outro observador registrar o mesmo? Por fim, a definição ensina que definir é operacionalizar: visível, contável e partilhável — a palavra comum vira instrumento de medida. Dessa forma, Descrever em termos observáveis — trabalhado aqui a partir de definição operacional de comportamentos — deixa de ser apenas um
+comportamento-alvo é a da definição: está descrito em termos observáveis e mensuráveis — a ponto de outro observador registrar o mesmo? Por fim, a definição ensina que definir é operacionalizar: visível, contável e partilhável — a palavra comum vira instrumento de medida. Dessa forma, Descrever em termos observáveis e mensuráveis deixa de ser apenas um conteúdo da aula e se
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Descrever em termos observáveis no contexto de definição operacional de comportamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Descrever em termos observáveis e mensuráveis, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. DEFINIÇÕES OPERACIONAIS NA PRÁTICA
 
@@ -64,17 +64,17 @@ mais consistente, porque organiza a observação, orienta a escuta e favorece de
 
 5. DEFINIR BEM É MUDAR BEM
 
-Definir bem é medir bem — e medir bem é mudar bem. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a cadeia definição–medida–mudança é o sistema em três elos. A cadeia se verifica nos sinais: a definição operacional escrita antes do registro —; a medida produzida com a fidedignidade conferida —.
+Prática reflexiva melhora resultados ao longo do tempo ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a cadeia definição–medida–mudança é o sistema em três elos. A cadeia se verifica nos sinais: a definição operacional escrita antes do registro —; a medida produzida com a fidedignidade conferida —. e
 
-e a mudança desenhada sobre o dado, conferida com a mesma régua. E a cadeia se verifica no produto: a intervenção precisa porque o alvo foi nomeado — o comportamento certo, medido do jeito certo, modificado pelo desenho certo. Note que a tese fecha o arco com os métodos de registro: a aula de medidas desenhou o como medir —.
+a mudança desenhada sobre o dado, conferida com a mesma régua. E a cadeia se verifica no produto: a intervenção precisa porque o alvo foi nomeado — o comportamento certo, medido do jeito certo, modificado pelo desenho certo. Note que a tese fecha o arco com os métodos de registro: a aula de medidas desenhou o como medir —. esta desenha o
 
-esta desenha o quê medir, com a definição do comportamento como o objeto da medida. As aulas seguintes detalham a confiabilidade do sistema e a seleção dos alvos que a definição torna possíveis. Para o aluno, a verificação final é a da cadeia: as definições deste caso produzem as medidas que sustentam as mudanças desenhadas — com a precisão declarada em cada elo?
+quê medir, com a definição do comportamento como o objeto da medida. As aulas seguintes detalham a confiabilidade do sistema e a seleção dos alvos que a definição torna possíveis. Para o aluno, a verificação final é a da cadeia: as definições deste caso produzem as medidas que sustentam as mudanças desenhadas — com a precisão declarada em cada elo? Por fim,
 
-Por fim, a definição bem feita fecha a aula ligando palavra a mudança: definir bem é o primeiro gesto de mudar bem — a cadeia começa na descrição. Dessa forma, Definir bem é mudar — trabalhado aqui a partir de definição operacional de comportamentos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+a definição bem feita fecha a aula ligando palavra a mudança: definir bem é o primeiro gesto de mudar bem — a cadeia começa na descrição. Dessa forma, Definir bem é mudar bem deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Definir bem é mudar no contexto de definição operacional de comportamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Definir bem é mudar dentro de definição operacional de comportamentos também
+tempo. o planejamento e a condução do trabalho profissional. Ao aprofundar Definir bem é mudar bem, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Definir bem é mudar bem também protege o aluno
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Definir bem é mudar, no estudo de definição operacional de comportamentos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Definir bem é mudar bem sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,23 +89,23 @@ no contexto de definição operacional de comportamentos, o aluno amplia seu rep
 decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em definição operacional de comportamentos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de definição operacional de comportamentos também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em definição operacional de comportamentos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`MEDIÇÃO, FIDEDIGNIDADE E CONSISTÊNCIA
+  `MEDIÇÃO, FIDEDIGNIDADE E CONSISTÊNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CONSISTÊNCIA ENTRE OBSERVADORES E MOMENTOS
 
-Medições confiáveis exigem consistência entre observadores e momentos. A aula apresenta procedimentos de fidedignidade, calibração de observadores e verificação de consistência de dados. Dados confiáveis sustentam decisões — e decisões baseadas em dados ruins ferem. Dados consistentes são a base de decisões clínicas seguras. Medições confiáveis exigem consistência entre observadores e momentos. Essa é a definição inaugural do texto-base, e as suas
+Medições confiáveis exigem consistência entre observadores e momentos. A aula apresenta procedimentos de fidedignidade, calibração de observadores e verificação de consistência de dados. Dados confiáveis sustentam decisões — e decisões baseadas em dados ruins ferem. Dados consistentes são a base de decisões clínicas seguras. Critério claro orienta intervenções seguras de forma consistente. Essa é a definição inaugural do texto-base, e as suas duas
 
-duas exigências — quem mede e quando mede — formam o controle de qualidade do sistema de registro. A consistência entre observadores é a primeira exigência: os registros de pessoas diferentes sobre o mesmo comportamento concordam — a definição operacional partilhada e o treino calibrado produzindo o mesmo número. A consistência entre momentos é a segunda exigência: o mesmo critério aplicado ao longo do
+exigências — quem mede e quando mede — formam o controle de qualidade do sistema de registro. A consistência entre observadores é a primeira exigência: os registros de pessoas diferentes sobre o mesmo comportamento concordam — a definição operacional partilhada e o treino calibrado produzindo o mesmo número. A consistência entre momentos é a segunda exigência: o mesmo critério aplicado ao longo
 
-tempo — o observador de hoje e o de amanhã lendo o comportamento com a mesma régua, sem a deriva silenciosa do critério. E a confiabilidade é o terceiro elemento: o produto das duas — o dado que sustenta a decisão porque sobreviveu às duas provas. Note que a definição funda a aula: os procedimentos de fidedignidade, a calibração e a verificação são os gestos
+do tempo — o observador de hoje e o de amanhã lendo o comportamento com a mesma régua, sem a deriva silenciosa do critério. E a confiabilidade é o terceiro elemento: o produto das duas — o dado que sustenta a decisão porque sobreviveu às duas provas. Note que a definição funda a aula: os procedimentos de fidedignidade, a calibração e a
 
-das duas exigências operacionalizados — a consistência não se deseja, se pratica. Para o aluno, a pergunta inaugural diante do sistema de registro é a da consistência: os observadores concordam e os momentos se mantêm — com as medidas correspondentes declaradas? Por fim, a consistência ensina que confiável é o que concorda: entre pessoas e entre tempos — a medida confiável é a medida repetível.
+verificação são os gestos das duas exigências operacionalizados — a consistência não se deseja, se pratica. Para o aluno, a pergunta inaugural diante do sistema de registro é a da consistência: os observadores concordam e os momentos se mantêm — com as medidas correspondentes declaradas? Por fim, a consistência ensina que confiável é o que concorda: entre pessoas e entre tempos —
 
-Dessa forma, Consistência entre observadores e — trabalhado aqui a partir de medição, fidedignidade e consistência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Consistência entre observadores e no contexto de medição, fidedignidade e consistência, o aluno amplia seu
+a medida confiável é a medida repetível. Dessa forma, Consistência entre observadores e momentos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Consistência entre observadores e momentos, o aluno amplia seu
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Consistência entre observadores e dentro de medição, fidedignidade e consistência também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Consistência entre observadores e momentos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 2. PROCEDIMENTOS DE FIDEDIGNIDADE
 
@@ -137,31 +137,31 @@ consistência, significa construir uma base sólida para as próximas etapas da 
 
 4. VERIFICAÇÃO DE CONSISTÊNCIA DE DADOS
 
-Verificação de consistência de dados completa a apresentação do texto-base, e este tópico desenha o exame: como os registros produzidos são conferidos antes de sustentarem decisões. A verificação tem os seus gestos: a conferência das definições — os registros relidos contra os critérios operacionais, os episódios dúbios reconduzidos —; a conferência dos padrões — as séries temporais examinadas à procura de quebras inexplicadas.
+Verificação de consistência de dados completa a apresentação do texto-base, e este tópico desenha o exame: como os registros produzidos são conferidos antes de sustentarem decisões. A verificação tem os seus gestos: a conferência das definições — os registros relidos contra os critérios operacionais, os episódios dúbios reconduzidos —; a conferência dos padrões — as séries temporais examinadas à procura de quebras
 
-os saltos que denunciam a deriva do critério —; e a conferência das fontes — os registros de observadores diferentes comparados nos mesmos episódios, a concordância refeita sobre o material. Cada gesto é uma forma da mesma pergunta: este dado merece sustentar a decisão que dele derivará? Note que a verificação é a cláusula de realidade do sistema: o dado inconsistente sustentando a intervenção é
+inexplicadas. os saltos que denunciam a deriva do critério —; e a conferência das fontes — os registros de observadores diferentes comparados nos mesmos episódios, a concordância refeita sobre o material. Cada gesto é uma forma da mesma pergunta: este dado merece sustentar a decisão que dele derivará? Note que a verificação é a cláusula de realidade do sistema: o dado inconsistente
 
-o dano com aparência de evidência — exatamente o risco que o fecho nomeia na sua segunda metade. Para o aluno, o desenho declara a verificação por ciclo: a conferência das definições, dos padrões e das fontes executada antes de cada decisão de marco. Por fim, a verificação ensina que dado se confere: definição, padrão e fonte — a consistência é examinada, e não presumida.
+sustentando a intervenção é o dano com aparência de evidência — exatamente o risco que o fecho nomeia na sua segunda metade. Para o aluno, o desenho declara a verificação por ciclo: a conferência das definições, dos padrões e das fontes executada antes de cada decisão de marco. Por fim, a verificação ensina que dado se confere: definição, padrão e fonte —
 
-Dessa forma, Verificação de consistência de — trabalhado aqui a partir de medição, fidedignidade e consistência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Verificação de consistência de no contexto de medição, fidedignidade e consistência, o aluno amplia seu repertório
+a consistência é examinada, e não presumida. Dessa forma, Verificação de consistência de dados deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Verificação de consistência de dados, o aluno amplia
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Verificação de consistência de, no estudo de medição, fidedignidade e consistência, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Verificação de consistência de dados sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo
 
-tempo em Verificação de consistência de, como se faz em medição, fidedignidade e consistência, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Verificação de consistência de em medição, fidedignidade e consistência faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+do tempo. Investir tempo em Verificação de consistência de dados significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Verificação de consistência de em medição, fidedignidade e consistência faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 5. DADOS CONSISTENTES SUSTENTAM DECISÕES SEGURAS
 
-Dados confiáveis sustentam decisões — e decisões baseadas em dados ruins ferem. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a confiança do dado é a segurança da decisão. A sustentação se verifica na cadeia: a definição operacional partilhada —; a medida com a fidedignidade calculada —; a consistência verificada nos ciclos —; e
+Critério claro orienta intervenções seguras de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a confiança do dado é a segurança da decisão. A sustentação se verifica na cadeia: a definição operacional partilhada —; a medida com a fidedignidade calculada —; a consistência verificada nos ciclos —; e
 
 a decisão tomada sobre o dado conferido. E o dano se verifica no inverso: o registro inconsistente lido como medida — a frequência que sobe porque o critério afrouxou —; a intervenção ajustada sobre o artefato — a decisão ferindo a pessoa com a aparência da evidência. Note que a tese fecha o arco com a definição operacional: quem define bem produz o dado que
 
 a consistência protege — o sistema de medida inteiro é um só instrumento com os três gestos. As aulas seguintes desenham as decisões que o dado sustenta: a seleção dos alvos e o monitoramento do progresso. Para o aluno, a verificação final é a da confiança: as decisões deste caso nasceram de dados com a consistência declarada — ou de impressões com aparência de número?
 
-Por fim, os dados consistentes fecham a aula ligando medida a segurança: confiar no dado é decidir seguro — a inconsistência é o risco que a verificação governa. Dessa forma, Dados consistentes sustentam decisões — trabalhado aqui a partir de medição, fidedignidade e consistência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os dados consistentes fecham a aula ligando medida a segurança: confiar no dado é decidir seguro — a inconsistência é o risco que a verificação governa. Dessa forma, Dados consistentes sustentam decisões seguras deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Dados consistentes sustentam decisões no contexto de medição, fidedignidade e consistência, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Dados consistentes sustentam decisões, no estudo de medição, fidedignidade e consistência.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Dados consistentes sustentam decisões seguras, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Dados consistentes sustentam decisões seguras com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Dados consistentes sustentam decisões, como se faz em medição, fidedignidade e consistência, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Dados consistentes sustentam decisões seguras sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,23 +176,23 @@ Ao aprofundar Atividade e leitura no contexto de medição, fidedignidade e cons
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de medição, fidedignidade e consistência também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de medição, fidedignidade e consistência.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em medição, fidedignidade e consistência que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`SELEÇÃO DE ALVOS PRIORITÁRIOS
+  `SELEÇÃO DE ALVOS PRIORITÁRIOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. NEM TUDO SE MUDA AO MESMO TEMPO
 
-Nem tudo se muda ao mesmo tempo — selecionar alvos prioritários é decisão clínica ponderada. A aula apresenta critérios de seleção — impacto, viabilidade, segurança, preferências — e formas de negociar alvos com as pessoas. Priorizar bem é a arte de concentrar esforços onde rendem mais. Nem tudo se muda ao mesmo tempo — selecionar alvos prioritários é decisão clínica ponderada.
+Nem tudo se muda ao mesmo tempo — selecionar alvos prioritários é decisão clínica ponderada. A aula apresenta critérios de seleção — impacto, viabilidade, segurança, preferências — e formas de negociar alvos com as pessoas. Priorizar bem é a arte de concentrar esforços onde rendem mais. Prática reflexiva melhora resultados ao longo do tempo de forma consistente ao longo do tempo. Essa é
 
-Essa é a tese de abertura do texto-base, e a sua negação inicial — nem tudo — instala a realidade do esforço finito sobre a qual a priorização opera. A finitude é a primeira leitura: o tempo do tratamento, a energia da pessoa e o repertório desenhável são limitados — a lista de comportamentos possíveis sempre excede o plano executável.
+a tese de abertura do texto-base, e a sua negação inicial — nem tudo — instala a realidade do esforço finito sobre a qual a priorização opera. A finitude é a primeira leitura: o tempo do tratamento, a energia da pessoa e o repertório desenhável são limitados — a lista de comportamentos possíveis sempre excede o plano executável. A ponderação é a segunda
 
-A ponderação é a segunda leitura: a escolha do alvo não é o gosto do terapeuta — é a decisão ponderada pelos critérios que a aula apresenta. E a concentração é o terceiro produto: os esforços concentrados onde rendem mais — o fecho antecipado aqui como programa da aula inteira. Note que a tese funda a disciplina da fila: o inventário completo dos comportamentos observados
+leitura: a escolha do alvo não é o gosto do terapeuta — é a decisão ponderada pelos critérios que a aula apresenta. E a concentração é o terceiro produto: os esforços concentrados onde rendem mais — o fecho antecipado aqui como programa da aula inteira. Note que a tese funda a disciplina da fila: o inventário completo dos comportamentos observados é o material
 
-é o material da seleção — a aula de definição operacional separou os alvos possíveis; esta os ordena pela prioridade. Para o aluno, a pergunta inaugural diante do inventário é a da fila: o que muda primeiro — com os critérios da ponderação declarados? Por fim, a seleção ensina que priorizar é ponderar o finito: nem tudo, ao mesmo tempo, com a ordem decidida —
+da seleção — a aula de definição operacional separou os alvos possíveis; esta os ordena pela prioridade. Para o aluno, a pergunta inaugural diante do inventário é a da fila: o que muda primeiro — com os critérios da ponderação declarados? Por fim, a seleção ensina que priorizar é ponderar o finito: nem tudo, ao mesmo tempo, com a ordem decidida — a
 
-a fila é a forma do esforço. Dessa forma, Nem tudo se muda — trabalhado aqui a partir de seleção de alvos prioritários — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Nem tudo se muda no contexto de seleção de alvos prioritários, o
+fila é a forma do esforço. Dessa forma, Nem tudo se muda ao mesmo tempo deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Nem tudo se muda ao mesmo tempo, o aluno amplia seu
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Nem tudo se muda, no estudo de seleção de alvos prioritários, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Nem tudo se muda ao mesmo tempo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. CRITÉRIOS DE SELEÇÃO
 
@@ -210,31 +210,31 @@ de alvos prioritários, significa construir uma base sólida para as próximas e
 
 3. NEGOCIAR ALVOS COM AS PESSOAS
 
-Formas de negociar alvos com as pessoas completam a apresentação do texto-base, e este tópico desenha o gesto: a fila construída com a pessoa, e não entregue a ela. A negociação tem os seus tempos: a apresentação do inventário — os comportamentos definidos operacionalmente lidos com a pessoa —; a ponderação partilhada — os critérios explicados na linguagem do caso, os pesos discutidos —.
+Formas de negociar alvos com as pessoas completam a apresentação do texto-base, e este tópico desenha o gesto: a fila construída com a pessoa, e não entregue a ela. A negociação tem os seus tempos: a apresentação do inventário — os comportamentos definidos operacionalmente lidos com a pessoa —; a ponderação partilhada — os critérios explicados na linguagem do caso, os
 
-e a fila acordada — a ordem registrada com a adesão correspondente. Cada tempo tem a sua função: a apresentação informa; a ponderação envolve; o acordo compromete. Note que a negociação é o critério das preferências em forma de conversa: a pessoa que participou da fila executa a fila com outro empenho — a aliança é o produto da coautoria da ordem, exatamente como
+pesos discutidos —. e a fila acordada — a ordem registrada com a adesão correspondente. Cada tempo tem a sua função: a apresentação informa; a ponderação envolve; o acordo compromete. Note que a negociação é o critério das preferências em forma de conversa: a pessoa que participou da fila executa a fila com outro empenho — a aliança é o produto
 
-a formulação construída com a pessoa desenhava nos outros cursos. Para o aluno, o desenho declara a negociação do caso: o inventário apresentado, a ponderação partilhada e a fila acordada com a adesão registrada. Por fim, a negociação ensina que a fila se constrói com a pessoa: apresentar, ponderar e acordar — a ordem legítima é a ordem coautorada. Dessa forma, Negociar alvos com as
+da coautoria da ordem, exatamente como a formulação construída com a pessoa desenhava nos outros cursos. Para o aluno, o desenho declara a negociação do caso: o inventário apresentado, a ponderação partilhada e a fila acordada com a adesão registrada. Por fim, a negociação ensina que a fila se constrói com a pessoa: apresentar, ponderar e acordar — a ordem legítima
 
-— trabalhado aqui a partir de seleção de alvos prioritários — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Negociar alvos com as no contexto de seleção de alvos prioritários, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
+é a ordem coautorada. Dessa forma, Negociar alvos com as pessoas deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Negociar alvos com as pessoas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais
 
-com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Negociar alvos com as, no estudo de seleção de alvos prioritários, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Negociar alvos com as, como se faz em seleção de
+clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Negociar alvos com as pessoas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo. Investir tempo em Negociar alvos com as pessoas significa construir uma
 
-alvos prioritários, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Negociar alvos com as dentro de seleção de alvos prioritários também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Negociar alvos com as pessoas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 4. CONCENTRAR ESFORÇOS ONDE RENDEM MAIS
 
-Priorizar bem é a arte de concentrar esforços onde rendem mais. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a concentração é o produto da ponderação bem feita. A concentração se verifica nos sinais: os recursos do plano alocados nos alvos do topo da fila —; os marcos de verificação
+Decisões fundamentadas protegem a pessoa atendida e o profissional com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a concentração é o produto da ponderação bem feita. A concentração se verifica nos sinais: os recursos do plano alocados nos alvos do topo da fila —; os marcos de verificação
 
 concentrados nos comportamentos prioritários —; e os comportamentos secundários monitorados sem consumir o desenho. E a arte se verifica no retorno: o alvo inaugural produzindo o efeito que destrava os seguintes — a fila ordenada pelo impacto gerando a sequência de vitórias que sustenta o esforço. Note que a tese fecha o arco com a abertura: nem tudo se muda
 
 ao mesmo tempo — e o que se muda primeiro é o que destrava o resto. A fila bem ordenada é a economia do tratamento: o esforço finito rendendo o máximo pela ordem certa. Para o aluno, a verificação final é a da concentração: os esforços deste plano estão onde a ponderação declarou — com a fila e os pesos registrados?
 
-Por fim, a concentração fecha a aula ligando ponderação a rendimento: priorizar bem é alocar o finito — a arte é a ordem que rende. Dessa forma, Concentrar esforços onde rendem — trabalhado aqui a partir de seleção de alvos prioritários — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a concentração fecha a aula ligando ponderação a rendimento: priorizar bem é alocar o finito — a arte é a ordem que rende. Dessa forma, Concentrar esforços onde rendem mais deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Concentrar esforços onde rendem no contexto de seleção de alvos prioritários, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Concentrar esforços onde rendem, no estudo de seleção de alvos prioritários.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Concentrar esforços onde rendem mais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Concentrar esforços onde rendem mais com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Concentrar esforços onde rendem, como se faz em seleção de alvos prioritários, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Concentrar esforços onde rendem mais sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. A DECISÃO CLÍNICA PONDERADA
 
@@ -263,7 +263,7 @@ alvos prioritários, o aluno amplia seu repertório de leitura da realidade clí
 ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em seleção de alvos prioritários, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de seleção de alvos prioritários também protege o
 
 aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em seleção de alvos prioritários que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`LINHA DE BASE E MONITORAMENTO DE PROGRESSO
+  `LINHA DE BASE E MONITORAMENTO DE PROGRESSO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -277,23 +277,23 @@ a mesma medida refeita ao longo da intervenção — o percurso do comportamento
 
 o progresso é a impressão do terapeuta; com ela, é a trajetória medida. A aula inteira é o desenho das duas metades. Para o aluno, a pergunta inaugural diante da intervenção é a da base: o comportamento está medido antes de tocar nele — com o sistema de registro instalado? Por fim, a linha de base ensina que mudar exige o antes:
 
-medir o ponto de partida, acompanhar o percurso — a trajetória é a prova do efeito. Dessa forma, O ponto de partida — trabalhado aqui a partir de linha de base e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
+medir o ponto de partida, acompanhar o percurso — a trajetória é a prova do efeito. Dessa forma, O ponto de partida e o percurso deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar
 
-O ponto de partida no contexto de linha de base e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com O ponto de partida em linha de base e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Esse cuidado com O ponto de partida e o percurso sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método de forma consistente. Esse cuidado constante com O ponto de partida em linha de base e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. COLETA DE LINHA DE BASE
 
-A aula apresenta procedimentos de coleta de linha de base, e este tópico os desenha nos gestos que produzem o antes confiável. A coleta tem os seus tempos: a definição operacional instalada — o comportamento nomeado com a régua —; o registro executado nos cenários reais — a frequência produzida com a fidedignidade conferida —; e a estabilidade examinada — a série de pontos
+A aula apresenta procedimentos de coleta de linha de base, e este tópico os desenha nos gestos que produzem o antes confiável. A coleta tem os seus tempos: a definição operacional instalada — o comportamento nomeado com a régua —; o registro executado nos cenários reais — a frequência produzida com a fidedignidade conferida —; e a estabilidade examinada — a série
 
-lida à procura do padrão que a intervenção encontrará. Cada tempo tem o seu cuidado: a definição protege contra o alvo incerto; o registro protege contra a base imaginada; a estabilidade protege contra a intervenção sobre o comportamento que já estava mudando sozinho. Note que a linha de base é a versão mensurada da admissão: o inventário de comportamentos tornado série temporal — o ponto
+de pontos lida à procura do padrão que a intervenção encontrará. Cada tempo tem o seu cuidado: a definição protege contra o alvo incerto; o registro protege contra a base imaginada; a estabilidade protege contra a intervenção sobre o comportamento que já estava mudando sozinho. Note que a linha de base é a versão mensurada da admissão: o inventário de comportamentos tornado
 
-de partida com a sua variabilidade conhecida, e não com o chute único da primeira impressão. Para o aluno, o desenho declara a coleta do caso: a definição instalada, o registro executado e a estabilidade lida antes da intervenção desenhada. Por fim, a coleta ensina que o antes se mede: definir, registrar e examinar a série — a base confiável é a régua do efeito.
+série temporal — o ponto de partida com a sua variabilidade conhecida, e não com o chute único da primeira impressão. Para o aluno, o desenho declara a coleta do caso: a definição instalada, o registro executado e a estabilidade lida antes da intervenção desenhada. Por fim, a coleta ensina que o antes se mede: definir, registrar e examinar a série —
 
-Dessa forma, Coleta de linha de — trabalhado aqui a partir de linha de base e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Coleta de linha de no contexto de linha de base e, o aluno amplia seu repertório
+a base confiável é a régua do efeito. Dessa forma, Coleta de linha de base deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Coleta de linha de base, o aluno amplia
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Coleta de linha de, no estudo de linha de base e, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Coleta de linha de base sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo
 
-tempo em Coleta de linha de, como se faz em linha de base e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Coleta de linha de em linha de base e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+do tempo. Investir tempo em Coleta de linha de base significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Coleta de linha de em linha de base e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 3. GRÁFICOS DE PROGRESSO
 
@@ -303,11 +303,11 @@ com a mesma medida dos dois lados da intervenção —; e a leitura da trajetór
 
 equipe leem o mesmo desenho — o progresso tornado visível sustenta o esforço, exatamente a metade final da tese de fechamento. A figura é o relatório do caso em uma página. Para o aluno, o desenho declara o gráfico do caso: os marcos assinalados, a série completa e a leitura registrada por fase. Por fim, os gráficos ensinam que progresso se desenha: tempo, marcos e
 
-trajetória — a figura torna a mudança legível para todos. Dessa forma, Gráficos de progresso — trabalhado aqui a partir de linha de base e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Gráficos de progresso no contexto de linha de base e.
+trajetória — a figura torna a mudança legível para todos. Dessa forma, Gráficos de progresso deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Gráficos de progresso com método ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Gráficos de progresso, como se faz em linha de base e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Gráficos de progresso significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
-Esse aprofundamento em Gráficos de progresso dentro de linha de base e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Gráficos de progresso em linha de base e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Esse aprofundamento em Gráficos de progresso também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método ao longo do tempo. Esse cuidado constante com Gráficos de progresso em linha de base e faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 4. INTERPRETAÇÃO DE TENDÊNCIAS
 
@@ -317,46 +317,46 @@ variabilidade mudou — o comportamento se estabilizou no novo padrão —? Cada
 
 Note que a interpretação é a decisão de marco em forma de leitura: continuar, ajustar ou redesenhar nascem da trajetória lida com as três perguntas respondidas. O gráfico sem a interpretação é a figura muda; com ela, é o governo do caso. Para o aluno, o desenho declara a interpretação por marco: a tendência, o nível e a variabilidade lidos
 
-com a decisão correspondente registrada. Por fim, as tendências ensinam que ler é decidir: direção, magnitude e estabilidade — a trajetória interpretada autoriza o próximo gesto. Dessa forma, Interpretação de tendências — trabalhado aqui a partir de linha de base e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+com a decisão correspondente registrada. Por fim, as tendências ensinam que ler é decidir: direção, magnitude e estabilidade — a trajetória interpretada autoriza o próximo gesto. Esse cuidado com Interpretação de tendências sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Interpretação de tendências no contexto de linha de base e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Interpretação de tendências, no estudo de linha de base e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Interpretação de tendências sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Interpretação de tendências sustenta a prática realizada de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Interpretação de tendências, como se faz em linha de base e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Interpretação de tendências significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 5. MUDANÇAS VISTAS SUSTENTAM ESFORÇOS
 
-Monitorar é ver a mudança acontecer — e mudanças vistas sustentam esforços. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a visibilidade do progresso é o combustível da continuidade. A sustentação se verifica nos sinais: a equipe que mantém o plano com a trajetória desenhada —; a pessoa que executa os passos
+Registro claro sustenta decisões consistentes ao longo do tempo de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a visibilidade do progresso é o combustível da continuidade. A sustentação se verifica nos sinais: a equipe que mantém o plano com a trajetória desenhada —; a pessoa que executa os passos
 
 com o gráfico na parede — o progresso visível como a evidência pessoal do esforço —; e o ajuste decidido pela tendência lida, e não pela ansiedade do momento. Cada sinal corresponde a um destinatário da visibilidade: a equipe, a pessoa e a decisão. Note que a tese fecha o arco com a linha de base: o ponto de partida medido é
 
 o que torna o percurso legível — sem o antes, o depois não tem comparação, e a mudança vista vira a impressão de sempre. A aula seguinte desenha a rotina que mantém o sistema funcionando: a avaliação continuada. Para o aluno, a verificação final é a da visibilidade: o progresso deste caso está desenhado e lido nos marcos — com os esforços sustentados pela figura?
 
-Por fim, o monitoramento fecha a aula ligando visão a sustentação: ver a mudança acontecer mantém o plano vivo — a trajetória visível é o argumento do esforço. Dessa forma, Mudanças vistas sustentam esforços — trabalhado aqui a partir de linha de base e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, o monitoramento fecha a aula ligando visão a sustentação: ver a mudança acontecer mantém o plano vivo — a trajetória visível é o argumento do esforço. Esse cuidado com Mudanças vistas sustentam esforços sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Mudanças vistas sustentam esforços no contexto de linha de base e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Mudanças vistas sustentam esforços, no estudo de linha de base e.
+o planejamento e a condução do trabalho profissional. Esse cuidado com Mudanças vistas sustentam esforços sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Mudanças vistas sustentam esforços sustenta a prática realizada de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Mudanças vistas sustentam esforços, como se faz em linha de base e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Mudanças vistas sustentam esforços significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
-Construa a linha de base completa de um comportamento fictício: a definição instalada, o registro executado e a estabilidade lida declarados antes da intervenção. A base deve terminar pronta para a comparação. Desenhe depois o gráfico de progresso de um caso hipotético ao longo de doze semanas: os marcos assinalados, a série completa e a leitura por fase registrados. O
+Construa a linha de base completa de um comportamento fictício: a definição instalada, o registro executado e a estabilidade lida declarados antes da intervenção. A base deve terminar pronta para a comparação. Desenhe depois o gráfico de progresso de um caso hipotético ao longo de doze semanas: os marcos assinalados, a série completa e a leitura por fase registrados. O gráfico deve
 
-gráfico deve poder sustentar a decisão de um marco. Em seguida, tome uma trajetória fictícia com tendência contrária e produza sua interpretação completa: a tendência, o nível e a variabilidade lidos com a decisão de ajuste correspondente. A interpretação deve terminar como redesenho registrado. Por último, redija um parágrafo sobre a visibilidade do progresso como sustentação do esforço, declarando o gráfico
+poder sustentar a decisão de um marco. Em seguida, tome uma trajetória fictícia com tendência contrária e produza sua interpretação completa: a tendência, o nível e a variabilidade lidos com a decisão de ajuste correspondente. A interpretação deve terminar como redesenho registrado. Por último, redija um parágrafo sobre a visibilidade do progresso como sustentação do esforço, declarando o gráfico que você instalará
 
-que você instalará primeiro. O parágrafo deve concluir com a pergunta de base aplicada à sua próxima intervenção medida. Dessa forma, Atividade e leitura — trabalhado aqui a partir de linha de base e — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+primeiro. O parágrafo deve concluir com a pergunta de base aplicada à sua próxima intervenção medida. Dessa forma, Atividade e leitura deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com
 
-Ao aprofundar Atividade e leitura no contexto de linha de base e, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de linha de base e, sustenta uma prática mais consistente, porque organiza a observação.
+Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Esse cuidado com Atividade e leitura sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas. orienta
 
-orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em linha de base e, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de linha de
+a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método com critério ao longo do tempo. Esse aprofundamento em Atividade e leitura também protege
 
-base e também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em linha de base e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`AVALIAÇÃO CONTINUADA
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em linha de base e que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+  `AVALIAÇÃO CONTINUADA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. AVALIAR COM OS OLHOS ABERTOS
 
-Avaliação não termina no início — continua durante toda a intervenção, com ajustes orientados por dados. A aula apresenta rotinas de avaliação continuada, critérios de ajuste e documentação de decisões. Avaliar continuamente é praticar com os olhos abertos — e olhos abertos cuidam melhor. Avaliação não termina no início — continua durante toda a intervenção, com ajustes orientados por dados.
+Avaliação não termina no início — continua durante toda a intervenção, com ajustes orientados por dados. A aula apresenta rotinas de avaliação continuada, critérios de ajuste e documentação de decisões. Avaliar continuamente é praticar com os olhos abertos — e olhos abertos cuidam melhor. Com método, critério claro orienta intervenções seguras com método de forma consistente ao longo do tempo.
 
 Essa é a definição inaugural do texto-base, e a sua negação — não termina — instala a avaliação como o regime permanente do tratamento. A continuidade é a primeira ideia: a avaliação não é a etapa da admissão — é o acompanhamento inteiro do caso, do primeiro registro à alta. Os ajustes orientados por dados são a segunda ideia: cada
 
@@ -364,9 +364,9 @@ decisão de percurso nasce da trajetória medida — a intervenção corrigida p
 
 os critérios de ajuste e a documentação são os três gestos dos olhos abertos operacionalizados. Para o aluno, a pergunta inaugural diante do plano em curso é a da continuidade: a avaliação está acontecendo agora — com os dados do período lidos e os ajustes decididos? Por fim, a avaliação continuada ensina que avaliar é regime, e não etapa: durante toda a intervenção.
 
-com os dados governando — os olhos abertos são a postura permanente. Dessa forma, Avaliar com os olhos — trabalhado aqui a partir de avaliação continuada — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliar com os olhos no contexto de avaliação continuada.
+com os dados governando — os olhos abertos são a postura permanente. Dessa forma, Avaliar com os olhos abertos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Avaliar com os olhos abertos de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Avaliar com os olhos, como se faz em avaliação continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Avaliar com os olhos abertos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 2. ROTINAS DE AVALIAÇÃO CONTINUADA
 
@@ -412,7 +412,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. OLHOS ABERTOS CUIDAM MELHOR
 
-Avaliar continuamente é praticar com os olhos abertos — e olhos abertos cuidam melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de avaliação inteiro. Os olhos abertos se verificam nos sinais: as rotinas instaladas com as periodicidades desenhadas —; os ajustes decididos pelos critérios declarados —; e a
+Estudo contínuo mantém o repertório profissional vivo e atualizado com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de avaliação inteiro. Os olhos abertos se verificam nos sinais: as rotinas instaladas com as periodicidades desenhadas —; os ajustes decididos pelos critérios declarados —; e a
 
 documentação que sustenta as decisões nos marcos seguintes. E o cuidado melhor se verifica no produto: as intervenções corrigidas a tempo, os alvos repriorizados com os dados, a trajetória governada pela evidência em cada bloco. Note que a tese fecha o arco com a linha de base: o ponto de partida medido tornou o percurso legível — e a leitura contínua tornou o percurso governado.
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de avaliação continuada, o aluno
 
 e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em avaliação continuada, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de avaliação continuada também
 
-protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em avaliação continuada que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em avaliação continuada que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

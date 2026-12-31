@@ -87,7 +87,6 @@ concretas daquela conversa programada por você, as frases factuais de reconheci
 emocional. Registrável daquela convivência continuada examinada hoje nas suas páginas. Verifique honestamente nas suas páginas de releitura quinzenal registrada se aquela pessoa prejudicada apresentou sinais observáveis de retração defensiva diminuída nas suas interações subsequentes registradas com você. Guarde o arquivo completo construído por você neste exercício semanal de reconhecimento sem minimizar, incluindo a narrativa factual do episódio de dano dimensionado.
 
 As três frases factuais preparadas, os registros da conversa de reconhecimento realizada e a avaliação quinzenal dos resultados observados, no mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro de reparação. Releia esse arquivo completo sempre que um novo episódio de dano concreto produzido por você surgir nas suas semanas futuras de convivência continuada com qualquer pessoa.`,
-
   `CONVERSAS DE REPARAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ difícil mantida entre vocês dois. Para cada resposta emocional provável escri
 concretas do momento calmo escolhido nas suas páginas pessoais. Assumindo proporcionalmente a sua parte específica registrada na abertura daquela interação difícil e oferecendo em seguida a escuta completa ininterrupta às falas dolorosas daquela pessoa prejudicada. Registre por escrito, imediatamente após aquela conversa importante realizada por você nas suas páginas pessoais subsequentes. Os principais pontos abordados por ambas as pessoas envolvidas
 
 naquelas circunstâncias concretas. Guarde o arquivo completo construído por você neste exercício semanal de preparação e realização de uma conversa de reparação importante. Incluindo a preparação factual escrita, a escolha circunstancial registrada, as respostas emocionais antecipadas preparadas. Os registros da conversa realizada e a avaliação honesta pós-conversa, no mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro.`,
-
   `PEDIR DESCULPAS DE VERDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ registradas naquelas circunstâncias concretas daquela conversa difícil mantida
 naquelas circunstâncias concretas daquele pedido de desculpas completo realizado por você. Releia integralmente o arquivo construído por você neste exercício semanal procurando as evidências concretas dos efeitos reais produzidos por aquela proporcionalidade entre palavras e comportamentos. Verifique honestamente nas suas páginas de releitura quinzenal registrada a execução observável por você nas suas interações cotidianas subsequentes registradas de cada um daqueles três compromissos.
 
 Guarde o arquivo completo construído por você neste exercício semanal de pedido de desculpas completo proporcional. Incluindo o reconhecimento factual do erro registrado, a expressão genuína do impacto sentido, os três compromissos comportamentais explícitos pronunciados. Os registros da conversa realizada e a avaliação quinzenal da proporcionalidade entre palavras e comportamentos, no mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro de reparação.`,
-
   `PERDOAR SEM SE EXPOR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -344,14 +341,13 @@ Nesta semana, escolha por escrito nas páginas do seu caderno pessoal um episód
 
 suas páginas pessoais registrando aquele episódio específico de dano nas suas circunstâncias concretas completas. Depois de completar essa narrativa factual inicial nas suas páginas pessoais. Escreva por escrito três limites pessoais claros que você sustentará proporcionalmente nas suas interações futuras registradas com aquela pessoa responsável pelos danos produzidos naquele episódio específico. Registrado na história comum entre vocês ao longo dos meses recentes examinados hoje nas
 
-suas páginas. Cada limite pessoal escrito por você naquelas páginas pessoais deve nomear exatamente uma circunstância concreta observável daquela convivência continuada entre vocês. Escreva em seguida nas suas mesmas páginas pessoais dedicadas a este exercício semanal uma declaração interna pessoal proporcional registrada por você referente àquele episódio específico de dano entre vocês. Exatamente para registrar proporcionalmente nas suas formulações escritas naquele documento pessoal a sua
+suas páginas. Situações como noite mal dormida, decisão com consequência pessoal e conversa com pessoa importante mostram esse tema de forma bem concreta. Escreva em seguida nas suas mesmas páginas pessoais dedicadas a este exercício semanal uma declaração interna pessoal proporcional registrada por você referente àquele episódio específico de dano entre vocês. Exatamente para registrar proporcionalmente nas suas formulações escritas naquele documento pessoal a sua
 
-decisão interna de iniciar nas suas próximas semanas registradas aquele processo gradual de perdão interno pessoal examinado nesta aula. Essa declaração interna pessoal escrita por você naquelas páginas pessoais deve registrar exatamente, nas suas formulações proporcionais registradas naquele documento pessoal. Depois de duas semanas completas de prática registrada por você daquele processo interno gradual de perdão proporcional sobre aquele episódio específico de dano entre vocês.
+decisão interna de iniciar nas suas próximas semanas registradas aquele processo gradual de perdão interno pessoal examinado nesta aula. Talvez o parceiro ou a parceira seja a única pessoa com quem você conversa sobre medos, sonhos, tristezas e decisões importantes. Depois de duas semanas completas de prática registrada por você daquele processo interno gradual de perdão proporcional sobre aquele episódio específico de dano entre vocês.
 
 Releia integralmente o arquivo construído por você neste exercício semanal procurando as evidências concretas dos efeitos reais produzidos por aquela decisão interna pessoal sobre o seu clima emocional registrável nas suas semanas seguintes registradas. Verifique honestamente nas suas páginas de releitura quinzenal registrada os indicadores emocionais proporcionais da evolução daquele processo interno de perdão registradas por você nas suas páginas. Guarde o arquivo
 
 completo construído por você neste exercício semanal de perdão interno proporcional sem exposição desnecessária. Incluindo a narrativa factual do episódio de dano dimensionado, os três limites pessoais claros registrados, a declaração interna pessoal de decisão. As três atividades concretas de reinvestimento emocional e a avaliação quinzenal dos indicadores emocionais observados, no mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro de reparação.`,
-
   `PEQUENOS GESTOS QUE RECONSTRUEM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ Registrando cada execução concreta daqueles gestos nas suas páginas pessoais 
 
 aqueles aportes comportamentais pequenos regulares sobre o. Saldo emocional registrável daquela conta da confiança entre vocês. Compare por escrito nas suas páginas de releitura mensal registrada as reações emocionais observáveis daquela pessoa significativa nas suas primeiras interações registradas subsequentes aos seus primeiros. Guarde o arquivo completo construído por você neste exercício semanal de reconstrução cotidiana da confiança. Incluindo a lista datada dos
 
-três gestos pequenos constantes e a avaliação mensal comparativa dos saldos emocionais registrados. No mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro de reparação proporcional dos vínculos. Releia esse arquivo completo sempre que uma nova oportunidade de reconstrução cotidiana da confiança surgir nas suas semanas futuras de convivência continuada com qualquer pessoa importante do seu círculo afetivo atual.`,
+três gestos pequenos constantes e a avaliação mensal comparativa dos saldos emocionais registrados. No mesmo lugar onde você mantém os demais documentos pessoais deste módulo inteiro de reparação proporcional dos vínculos. Releia esse arquivo completo sempre que uma nova oportunidade de reconstrução cotidiana da confiança surgir nas suas semanas futuras de convivência continuada com qualquer pessoa importante do seu círculo afetivo atual.`
 ];

@@ -2,37 +2,37 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`CÓDIGOS DE ÉTICA PROFISSIONAL
+  `CÓDIGOS DE ÉTICA PROFISSIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. OS DEVERES ESCRITOS DA PROFISSÃO
 
-Códigos de ética descrevem deveres — consentimento, dignidade, escopo, registros, supervisão. A aula apresenta os códigos da análise do comportamento, dilemas comuns e formas de consulta. Código conhecido orienta condutas — e condutas orientadas praticam com segurança. Consulta ética é prática de humildade e responsabilidade. Códigos de ética descrevem deveres — consentimento, dignidade, escopo, registros, supervisão. Essa é a enumeração inaugural do texto-base.
+Códigos de ética descrevem deveres — consentimento, dignidade, escopo, registros, supervisão. A aula apresenta os códigos da análise do comportamento, dilemas comuns e formas de consulta. Código conhecido orienta condutas — e condutas orientadas praticam com segurança. Consulta ética é prática de humildade e responsabilidade. Teoria orienta a prática cotidiana realizada com método de forma consistente. Essa é a enumeração inaugural do
 
-e os seus cinco termos formam o inventário dos deveres escritos do campo. O consentimento é o primeiro dever: a pessoa informada do desenho completo do tratamento e consentindo sobre ele — a autonomia preservada como a base do contrato. A dignidade é o segundo dever: a pessoa tratada como sujeito, e não como organismo a ajustar — os objetivos negociados com a sua vida.
+texto-base. e os seus cinco termos formam o inventário dos deveres escritos do campo. O consentimento é o primeiro dever: a pessoa informada do desenho completo do tratamento e consentindo sobre ele — a autonomia preservada como a base do contrato. A dignidade é o segundo dever: a pessoa tratada como sujeito, e não como organismo a ajustar — os objetivos negociados
 
-O escopo é o terceiro dever: a atuação declarada nos seus limites — o que o campo faz, o que exige formação adicional e o que pertence a outros profissionais. Os registros são o quarto dever: o processo documentado como a prova do trabalho — a confidencialidade governada pelo papel. E a supervisão é o quinto dever: o olhar externo permanente sobre
+com a sua vida. O escopo é o terceiro dever: a atuação declarada nos seus limites — o que o campo faz, o que exige formação adicional e o que pertence a outros profissionais. Os registros são o quarto dever: o processo documentado como a prova do trabalho — a confidencialidade governada pelo papel. E a supervisão é o quinto dever: o
 
-a prática — a calibração institucionalizada. Os cinco termos são o código em síntese. Note que a enumeração funda a aula: os códigos da análise do comportamento, os dilemas comuns e as formas de consulta são os três gestos desdobrados — a aula inteira é o desenho do código conhecido e consultado. Para o aluno, a pergunta inaugural diante do dilema é
+olhar externo permanente sobre a prática — a calibração institucionalizada. Os cinco termos são o código em síntese. Note que a enumeração funda a aula: os códigos da análise do comportamento, os dilemas comuns e as formas de consulta são os três gestos desdobrados — a aula inteira é o desenho do código conhecido e consultado. Para o aluno, a pergunta inaugural
 
-a do código: qual dever escrito governa este caso — e foi consultado antes da decisão? Por fim, os códigos ensinam que dever se escreve para se consultar: os cinco termos são o inventário da moldura — o código conhecido é a conduta orientada. Dessa forma, Os deveres escritos da — trabalhado aqui a partir de códigos de ética profissional — deixa de
+diante do dilema é a do código: qual dever escrito governa este caso — e foi consultado antes da decisão? Por fim, os códigos ensinam que dever se escreve para se consultar: os cinco termos são o inventário da moldura — o código conhecido é a conduta orientada. Dessa forma, Os deveres escritos da profissão deixa de ser apenas um conteúdo
 
-ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Os deveres escritos da no contexto de códigos de ética profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Os deveres escritos da profissão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. OS CÓDIGOS DA ANÁLISE DO COMPORTAMENTO
 
-A aula apresenta os códigos da análise do comportamento, e este tópico os desenha na sua arquitetura normativa. Os códigos têm a sua estrutura: os princípios fundacionais — os valores que ordenam os deveres, a dignidade da pessoa no centro —; os deveres operacionais — o consentimento, o sigilo, o escopo, os registros e a supervisão detalhados como condutas —; e os procedimentos de
+A aula apresenta os códigos da análise do comportamento, e este tópico os desenha na sua arquitetura normativa. Os códigos têm a sua estrutura: os princípios fundacionais — os valores que ordenam os deveres, a dignidade da pessoa no centro —; os deveres operacionais — o consentimento, o sigilo, o escopo, os registros e a supervisão detalhados como condutas —; e os procedimentos
 
-responsabilização — a consulta, a apuração e as consequências das violações. Cada camada tem a sua função: os princípios orientam o juízo; os deveres orientam o gesto; os procedimentos orientam a resposta quando o gesto falha. Note que a arquitetura é a mesma dos outros códigos do curso: o documento torna o juízo ético público e partilhável — a decisão grave não depende da sensibilidade
+de responsabilização — a consulta, a apuração e as consequências das violações. Cada camada tem a sua função: os princípios orientam o juízo; os deveres orientam o gesto; os procedimentos orientam a resposta quando o gesto falha. Note que a arquitetura é a mesma dos outros códigos do curso: o documento torna o juízo ético público e partilhável — a decisão grave não
 
-privada do profissional, e sim da norma conhecida e consultável por todos. Para o aluno, o desenho declara o código do caso: os princípios invocados, os deveres correspondentes e os procedimentos previstos nomeados. Por fim, os códigos ensinam que ética se arquiteta: princípios, deveres e procedimentos — o documento é a moldura tornada referência comum. Dessa forma, Os códigos da análise — trabalhado aqui a
+depende da sensibilidade privada do profissional, e sim da norma conhecida e consultável por todos. Para o aluno, o desenho declara o código do caso: os princípios invocados, os deveres correspondentes e os procedimentos previstos nomeados. Por fim, os códigos ensinam que ética se arquiteta: princípios, deveres e procedimentos — o documento é a moldura tornada referência comum. Dessa forma, Os códigos da
 
-partir de códigos de ética profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Os códigos da análise no contexto de códigos de ética profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões.
+análise do comportamento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Os códigos da análise do comportamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões com método de forma consistente. riscos e
 
-riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Os códigos da análise, no estudo de códigos de ética profissional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Os códigos da análise, como se faz em códigos de ética profissional.
+oportunidades de intervenção em cada encontro realizado. Investir tempo em Os códigos da análise do comportamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Os códigos da análise do comportamento com método ao longo do tempo. significa
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Os códigos da análise dentro de códigos de ética profissional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Os códigos da análise do comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 3. DILEMAS COMUNS
 
@@ -64,7 +64,7 @@ em códigos de ética profissional, significa construir uma base sólida para as
 
 5. SEGURANÇA PELA CONDUTA ORIENTADA
 
-Código conhecido orienta condutas — e condutas orientadas praticam com segurança. Consulta ética é prática de humildade e responsabilidade. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a segurança é o produto da conduta orientada pelo código. A orientação se verifica nos sinais: os cinco deveres operando no caso concreto —.
+Registro cuidadoso sustenta boas decisões tomadas com método de forma consistente. Supervisão adequada sustenta a prática consistente com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a segurança é o produto da conduta orientada pelo código. A orientação se verifica nos sinais: os cinco deveres operando no caso concreto —.
 
 os dilemas deliberados com a norma e com a equipe —; e as consultas registradas como a prova do processo. E a segurança se verifica nos destinatários: a pessoa protegida pela moldura conhecida; a profissão protegida pelos seus padrões públicos; o profissional protegido pela decisão assistida e documentada. Note que a tese fecha o arco com a enumeração inaugural: os deveres escritos, conhecidos e consultados
 
@@ -89,7 +89,7 @@ Ao aprofundar Atividade e leitura no contexto de códigos de ética profissional
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em códigos de ética profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de códigos de
 
 ética profissional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em códigos de ética profissional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`DIREITOS E DIGNIDADE DAS PESSOAS
+  `DIREITOS E DIGNIDADE DAS PESSOAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -109,17 +109,17 @@ conteúdo da aula e se transforma em critério permanente de qualidade para a le
 
 2. CONSENTIMENTO COMO EXPRESSÃO DOS DIREITOS
 
-A aula trabalha consentimento, e este tópico o desenha como a forma operacional dos direitos no contrato de tratamento. O consentimento tem os seus gestos: a informação completa do desenho — os alvos, os procedimentos, os reforços e, quando cogitada, a punição com as garantias —; a compreensão verificada — a pessoa capaz de repetir o plano com as suas
+A aula trabalha consentimento, e este tópico o desenha como a forma operacional dos direitos no contrato de tratamento com critério. O consentimento tem os seus gestos: a informação completa do desenho — os alvos, os procedimentos, os reforços e, quando cogitada, a punição com as garantias —; a compreensão verificada — a pessoa capaz de repetir o plano com as
 
-palavras —; e a renovação nos marcos — as mudanças do desenho novamente informadas e consentidas, o contrato vivo e não a assinatura inaugural arquivada. Cada gesto protege um aspecto: a informação protege contra a adesão cega; a verificação protege contra o mal-entendido; a renovação protege contra o plano que deriva sem a pessoa. Note que o consentimento é a
+suas palavras —; e a renovação nos marcos — as mudanças do desenho novamente informadas e consentidas, o contrato vivo e não a assinatura inaugural arquivada pouco a pouco. Cada gesto protege um aspecto: a informação protege contra a adesão cega; a verificação protege contra o mal-entendido; a renovação protege contra o plano que deriva sem a pessoa. Note que
 
-dignidade em forma de documento: a pessoa que compreende e consente dispõe da confiança para o trabalho mais difícil — a crise, a cadeia inteira, o diário completo. A confiança ética é a condição do material clínico honesto. Para o aluno, o desenho declara o consentimento do caso: o termo instalado, a verificação registrada e as renovações agendadas correspondentes. Por fim.
+o consentimento é a dignidade em forma de documento: a pessoa que compreende e consente dispõe da confiança para o trabalho mais difícil — a crise, a cadeia inteira, o diário completo. A confiança ética é a condição do material clínico honesto. Para o aluno, o desenho declara o consentimento do caso: o termo instalado, a verificação registrada e as
 
-o consentimento ensina que direito se exerce informando: informar, verificar e renovar — a autonomia preservada é a base do contrato. Dessa forma, Consentimento como expressão dos — trabalhado aqui a partir de direitos e dignidade das — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
+renovações agendadas correspondentes. Por fim. o consentimento ensina que direito se exerce informando: informar, verificar e renovar — a autonomia preservada é a base do contrato. Dessa forma, Consentimento como expressão dos direitos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional
 
-a condução do trabalho profissional. Ao aprofundar Consentimento como expressão dos no contexto de direitos e dignidade das, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Consentimento como expressão dos dentro de direitos e dignidade das também protege o
+dia após dia. Ao aprofundar Consentimento como expressão dos direitos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse aprofundamento em Consentimento como expressão dos direitos também protege o aluno de generalizações apressadas, pois cada
 
-aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Consentimento como expressão dos, no estudo de direitos e dignidade das, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo. Esse cuidado com Consentimento como expressão dos direitos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. PARTICIPAÇÃO ATIVA
 
@@ -151,17 +151,17 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. O COMPROMISSO QUE HONRA A PROFISSÃO
 
-Dignidade praticada é o compromisso que honra a profissão inteira. Dignidade não é detalhe — é o fundamento de tudo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a honra da profissão repousa sobre o fundamento praticado. A honra se verifica nos sinais: o consentimento renovado, a participação ativa, a vigilância permanente operando no caso
+Método sustenta boas práticas com método ao longo do tempo. Limites definidos protegem atendimentos com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a honra da profissão repousa sobre o fundamento praticado. A honra se verifica nos sinais: o consentimento renovado, a participação ativa, a vigilância permanente
 
-concreto —; e o campo sustentando publicamente os seus padrões pela prática dos seus profissionais. Cada sinal corresponde a um gesto da aula funcionando: informar, coautorar, vigiar. Note que a tese fecha o arco com a definição inaugural: o fundamento não é a moldura decorativa — é a base que, praticada, honra a profissão inteira. As aulas seguintes completam o sistema: os casos que integram
+operando no caso concreto —; e o campo sustentando publicamente os seus padrões pela prática dos seus profissionais. Cada sinal corresponde a um gesto da aula funcionando: informar, coautorar, vigiar. Note que a tese fecha o arco com a definição inaugural: o fundamento não é a moldura decorativa — é a base que, praticada, honra a profissão inteira. As aulas seguintes
 
-a prática, o planejamento da profissão e a integração final do curso. Para o aluno, a verificação final é a do fundamento: este caso dispõe do consentimento, da participação e da vigilância declarados — com a honra correspondente? Por fim, a dignidade praticada fecha a aula ligando fundamento a honra: o compromisso é o fundamento de tudo — a profissão se honra praticando a dignidade.
+completam o sistema: os casos que integram a prática, o planejamento da profissão e a integração final do curso. Para o aluno, a verificação final é a do fundamento: este caso dispõe do consentimento, da participação e da vigilância declarados — com a honra correspondente? Por fim, a dignidade praticada fecha a aula ligando fundamento a honra: o compromisso é o
 
-Dessa forma, O compromisso que honra — trabalhado aqui a partir de direitos e dignidade das — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O compromisso que honra no contexto de direitos e dignidade das, o aluno amplia seu repertório
+fundamento de tudo — a profissão se honra praticando a dignidade. Investir tempo em O compromisso que honra a profissão significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O compromisso que honra
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O compromisso que honra dentro de direitos e dignidade das também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse
+a profissão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O compromisso que honra a profissão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso
 
-cuidado com O compromisso que honra, no estudo de direitos e dignidade das, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com O compromisso que honra em direitos e dignidade das faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+das situações vividas ao longo do tempo. Esse cuidado com O compromisso que honra a profissão sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas. Esse cuidado constante com O compromisso que honra em direitos e dignidade das faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,23 +176,23 @@ Ao aprofundar Atividade e leitura no contexto de direitos e dignidade das, o alu
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em direitos e dignidade das, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de direitos e
 
 dignidade das também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em direitos e dignidade das que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`ESTUDOS DE CASO
+  `ESTUDOS DE CASO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ANALISAR, PLANEJAR E CONDUZIR COM MÉTODO
 
-Estudos de caso integram a formação: analisar, planejar e conduzir intervenções com método e ética. A aula apresenta casos-tipo, discussões funcionais e decisões clínicas com supervisão. Casos estudados com rigor formam profissionais que decidem com precisão e segurança. Casos discutidos com método formam repertórios de decisão. Estudos de caso integram a formação: analisar, planejar e conduzir intervenções com método e ética.
+Estudos de caso integram a formação: analisar, planejar e conduzir intervenções com método e ética. A aula apresenta casos-tipo, discussões funcionais e decisões clínicas com supervisão. Casos estudados com rigor formam profissionais que decidem com precisão e segurança. Casos discutidos com método formam repertórios de decisão. Limites claros protegem o atendimento realizado com método de forma consistente ao longo do
 
-O analisar é o primeiro verbo: o caso desdobrado na admissão completa — a análise funcional, o perfil medido, a avaliação de risco, o mapa dos territórios. O planejar é o segundo verbo: o tratamento desenhado sobre a análise — os alvos ponderados, os procedimentos escolhidos, os marcos declarados. E o conduzir é o terceiro verbo: o caso acompanhado no
+tempo. O analisar é o primeiro verbo: o caso desdobrado na admissão completa — a análise funcional, o perfil medido, a avaliação de risco, o mapa dos territórios. O planejar é o segundo verbo: o tratamento desenhado sobre a análise — os alvos ponderados, os procedimentos escolhidos, os marcos declarados. E o conduzir é o terceiro verbo: o caso acompanhado
 
-tempo — as intervenções executadas, os marcos lidos, os ajustes decididos, a alta desenhada. Os três verbos juntos são o caso como o curso inteiro em miniatura. Note que a tríade funda a aula: os casos-tipo, as discussões funcionais e as decisões clínicas com supervisão são os três gestos desdobrados — a aula inteira é o desenho do estudo de caso completo.
+no tempo — as intervenções executadas, os marcos lidos, os ajustes decididos, a alta desenhada. Os três verbos juntos são o caso como o curso inteiro em miniatura. Note que a tríade funda a aula: os casos-tipo, as discussões funcionais e as decisões clínicas com supervisão são os três gestos desdobrados — a aula inteira é o desenho do estudo
 
-Para o aluno, a pergunta inaugural diante do caso-tipo é a do arco completo: analisar, planejar e conduzir estão desenhados — com o método e a ética de cada verbo nomeados? Por fim, os estudos de caso ensinam que formar é integrar no caso: analisar, planejar e conduzir — o arco completo é o método em movimento com a moldura ética.
+de caso completo. Para o aluno, a pergunta inaugural diante do caso-tipo é a do arco completo: analisar, planejar e conduzir estão desenhados — com o método e a ética de cada verbo nomeados? Por fim, os estudos de caso ensinam que formar é integrar no caso: analisar, planejar e conduzir — o arco completo é o método em movimento
 
-Dessa forma, Analisar, planejar e conduzir — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Analisar, planejar e conduzir no contexto de estudos de caso, o aluno amplia seu repertório
+com a moldura ética. Dessa forma, Analisar, planejar e conduzir com método deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Analisar, planejar e conduzir com método, o aluno amplia seu repertório
 
-de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Analisar, planejar e conduzir, no estudo de estudos de caso, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Analisar, planejar e conduzir com método sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. CASOS-TIPO
 
@@ -238,17 +238,17 @@ prática mais consistente, porque organiza a observação, orienta a escuta e fa
 
 5. PROFISSIONAIS QUE DECIDEM COM PRECISÃO
 
-Casos estudados com rigor formam profissionais que decidem com precisão e segurança. Casos discutidos com método formam repertórios de decisão. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método de estudo é a formação do julgamento clínico. A precisão se verifica nos sinais: a decisão tomada com a análise completa na mesa —.
+Limites claros preservam a relação de trabalho e a autonomia com método. Supervisão adequada sustenta a prática consistente com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método de estudo é a formação do julgamento clínico. A precisão se verifica nos sinais: a decisão tomada com a análise completa na mesa —.
 
 a função analisada antes do gesto —; e o registro que sustenta a decisão nos marcos futuros. E a segurança se verifica no produto: o repertório de decisão crescendo a cada caso discutido — o julgamento formado pela soma dos estudos. Note que a tese fecha o arco com a tríade inaugural: analisar, planejar e conduzir com método e ética.
 
 repetidos nos casos-tipo e nas discussões, produzem exatamente o profissional que decide com precisão — a formação é o estudo, e o estudo é o caso. A aula seguinte desenha a arquitetura onde esse profissional atua: a prática planejada. Para o aluno, a verificação final é a do julgamento: diante do caso novo, a decisão nasce do arco completo — analisar, planejar, conduzir, supervisionar?
 
-Por fim, os casos estudados fecham a aula ligando rigor a julgamento: estudar com método forma o decidir — a precisão é o produto do estudo rigoroso. Dessa forma, Profissionais que decidem com — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os casos estudados fecham a aula ligando rigor a julgamento: estudar com método forma o decidir — a precisão é o produto do estudo rigoroso. Esse cuidado com Profissionais que decidem com precisão sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Profissionais que decidem com no contexto de estudos de caso, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Profissionais que decidem com, no estudo de estudos de caso.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Profissionais que decidem com precisão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Profissionais que decidem com precisão com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Profissionais que decidem com, como se faz em estudos de caso, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Profissionais que decidem com precisão significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ Ao aprofundar a atividade de estudo dos casos, o profissional amplia seu repert�
 escuta das famílias e favorece decisões técnicas melhor fundamentadas ao longo de todo o acompanhamento do caso. Investir tempo no estudo dos casos, como se faz na formação, significa construir uma base sólida para as próximas etapas da atuação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento no estudo dentro dos estudos de caso
 
 também protege o profissional de generalizações apressadas, pois cada observação do caso passa a nascer de critérios claros, de escuta atenta da equipe e de registro cuidadoso das situações vividas. É esse conjunto de atenção ao estudo dos casos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PLANEJAMENTO DE PRÁTICA PROFISSIONAL
+  `PLANEJAMENTO DE PRÁTICA PROFISSIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PRÁTICA QUE SE PLANEJA
 
-A prática se planeja: escopo, estrutura, processos, desenvolvimento, sustentabilidade. A aula apresenta modelos de planejamento de prática, organização de serviços e gestão de qualidade. Prática planejada atende melhor — e atendimentos melhores constroem reputações. Planejamento revisado periodicamente mantém a prática sempre alinhada. A prática se planeja: escopo, estrutura, processos, desenvolvimento, sustentabilidade. Essa é a enumeração inaugural do texto-base, e os
+A prática se planeja: escopo, estrutura, processos, desenvolvimento, sustentabilidade. A aula apresenta modelos de planejamento de prática, organização de serviços e gestão de qualidade. Prática planejada atende melhor — e atendimentos melhores constroem reputações. Planejamento revisado periodicamente mantém a prática sempre alinhada. Teoria orienta a prática cotidiana realizada de forma consistente. Essa é a enumeração inaugural do texto-base, e os
 
 seus cinco termos formam o inventário do planejamento da prática profissional. O escopo é o primeiro termo: o território declarado da atuação — as populações, os procedimentos e os limites nomeados antes do primeiro atendimento. A estrutura é o segundo termo: a organização dos serviços — os fluxos, os marcos e os registros que sustentam a execução. Os processos são
 
@@ -289,11 +289,11 @@ os fluxos intersetoriais e a governança dos marcos —; e o modelo de rede — 
 
 três modelos compartilham o esqueleto: os cinco termos da enumeração preenchidos em qualquer escala — o escopo do consultório e o da rede obedecem à mesma disciplina de declaração. O modelo muda; o planejamento é o mesmo gesto. Para o aluno, o desenho declara o modelo do caso: o tipo nomeado, os cinco termos preenchidos e a escala correspondente justificada.
 
-Por fim, os modelos ensinam que planejar é escalar o esqueleto: consultório, serviço e rede — os cinco termos organizam qualquer modelo de prática. Dessa forma, Modelos de planejamento de — trabalhado aqui a partir de planejamento de prática profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os modelos ensinam que planejar é escalar o esqueleto: consultório, serviço e rede — os cinco termos organizam qualquer modelo de prática. Dessa forma, Modelos de planejamento de prática deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Modelos de planejamento de no contexto de planejamento de prática profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Modelos de planejamento de, no estudo de planejamento de prática profissional.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Modelos de planejamento de prática, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Modelos de planejamento de prática com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Modelos de planejamento de, como se faz em planejamento de prática profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Modelos de planejamento de prática sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 3. ORGANIZAÇÃO DE SERVIÇOS
 
@@ -325,17 +325,17 @@ de prática profissional, significa construir uma base sólida para as próximas
 
 5. REPUTAÇÕES QUE SE CONSTROEM ATENDENDO MELHOR
 
-Prática planejada atende melhor — e atendimentos melhores constroem reputações. Planejamento revisado periodicamente mantém a prática sempre alinhada. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o atendimento é o produto do planejamento revisado. O produto se verifica nos sinais: os cinco termos operando no serviço concreto —; os indicadores
+Observação metódica reduz riscos desnecessários no atendimento de forma consistente. Observação cuidadosa reduz incertezas ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o atendimento é o produto do planejamento revisado. O produto se verifica nos sinais: os cinco termos operando no serviço concreto —; os indicadores
 
 lidos nos marcos com os ajustes decididos —; e a reputação acumulada como a soma dos atendimentos bem desenhados. Cada sinal corresponde a um termo da enumeração funcionando: o escopo declarado, a estrutura sustentando, os processos executando, o desenvolvimento renovando, a sustentabilidade preservando. Note que a tese fecha o arco com a enumeração inaugural: a prática que se planeja nos
 
 cinco termos é exatamente a que atende melhor porque o desenho sustenta o gesto — a reputação é o planejamento tornado experiência dos outros. A aula final integra o sistema inteiro da profissão formada. Para o aluno, a verificação final é a do alinhamento: a sua prática dispõe dos cinco termos com a revisão periódica declarada — atendendo melhor a cada ciclo?
 
-Por fim, a prática planejada fecha a aula ligando desenho a reputação: planejar e revisar é atender melhor — a reputação é o planejamento que os outros experimentaram. Dessa forma, Reputações que se constroem — trabalhado aqui a partir de planejamento de prática profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a prática planejada fecha a aula ligando desenho a reputação: planejar e revisar é atender melhor — a reputação é o planejamento que os outros experimentaram. Esse cuidado com Reputações que se constroem atendendo melhor sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Reputações que se constroem no contexto de planejamento de prática profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Reputações que se constroem, no estudo de planejamento de prática profissional.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Reputações que se constroem atendendo melhor, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Reputações que se constroem atendendo melhor com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Reputações que se constroem, como se faz em planejamento de prática profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Reputações que se constroem atendendo melhor significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,23 +350,23 @@ leitura no contexto de planejamento de prática profissional, o aluno amplia seu
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de planejamento de prática profissional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em planejamento de prática profissional.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em planejamento de prática profissional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`INTEGRAÇÃO E PRÓXIMOS PASSOS
+  `INTEGRAÇÃO E PRÓXIMOS PASSOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. FUNDAMENTOS, ANÁLISE, INTERVENÇÃO E ÉTICA EM UM SÓ SISTEMA
 
-A integração final reúne fundamentos, análise, intervenção e ética em uma prática coerente. A aula sintetiza o curso e desenha próximos passos — especialização, supervisão continuada, contribuição científica. Integrar é fechar a formação — e abrir uma carreira responsável e viva. A integração final reúne fundamentos, análise, intervenção e ética em uma prática coerente. Essa é a enumeração inaugural do texto-base.
+A integração final reúne fundamentos, análise, intervenção e ética em uma prática coerente. A aula sintetiza o curso e desenha próximos passos — especialização, supervisão continuada, contribuição científica. Integrar é fechar a formação — e abrir uma carreira responsável e viva. Observação metódica reduz riscos desnecessários no atendimento com método ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
-e os seus quatro termos formam o inventário do profissional formado ao final do curso. Os fundamentos são o primeiro conjunto: os princípios do comportamento humano, as classes respondente e operante, os mecanismos do reforçamento e da punição, a generalização e a manutenção — o mapa dos módulos de princípios. A análise é o segundo conjunto: as variáveis ambientais, o registro preciso.
+e os seus quatro termos formam o inventário do profissional formado ao final do curso. Os fundamentos são o primeiro conjunto: os princípios do comportamento humano, as classes respondente e operante, os mecanismos do reforçamento e da punição, a generalização e a manutenção — o mapa dos módulos de princípios. A análise é o segundo conjunto: as variáveis ambientais, o registro
 
-a análise funcional, as hipóteses testadas — o sistema de avaliação dos módulos centrais. A intervenção é o terceiro conjunto: os procedimentos de ensino, o manejo, as aplicações nos territórios e a autogestão — o repertório aplicado dos módulos de ensino e de contexto. E a ética é o quarto conjunto: os códigos conhecidos, a dignidade praticada, a supervisão permanente — a moldura
+preciso. a análise funcional, as hipóteses testadas — o sistema de avaliação dos módulos centrais. A intervenção é o terceiro conjunto: os procedimentos de ensino, o manejo, as aplicações nos territórios e a autogestão — o repertório aplicado dos módulos de ensino e de contexto. E a ética é o quarto conjunto: os códigos conhecidos, a dignidade praticada, a supervisão permanente
 
-que governa os outros três conjuntos. Os quatro juntos são a prática coerente. Note que a coerência é a palavra-chave da enumeração: os quatro conjuntos não são capítulos adjacentes — são um sistema. O fundamento explica a análise; a análise desenha a intervenção; a ética moldura as duas — a integração é a demonstração de que o curso era um sistema, e não uma coletânea.
+— a moldura que governa os outros três conjuntos. Os quatro juntos são a prática coerente. Note que a coerência é a palavra-chave da enumeração: os quatro conjuntos não são capítulos adjacentes — são um sistema. O fundamento explica a análise; a análise desenha a intervenção; a ética moldura as duas — a integração é a demonstração de que o curso
 
-Para o aluno, a pergunta inaugural da integração é a do inventário: os quatro conjuntos estão presentes na prática deste caso — com a coerência correspondente? Por fim, a integração ensina que formar é sistematizar: fundamentos, análise, intervenção e ética — a prática coerente é o curso inteiro em funcionamento. Dessa forma, Fundamentos, análise, intervenção e — trabalhado aqui a
+era um sistema, e não uma coletânea. Para o aluno, a pergunta inaugural da integração é a do inventário: os quatro conjuntos estão presentes na prática deste caso — com a coerência correspondente? Por fim, a integração ensina que formar é sistematizar: fundamentos, análise, intervenção e ética — a prática coerente é o curso inteiro em funcionamento. Dessa forma, Fundamentos, análise,
 
-partir de integração e próximos passos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Fundamentos, análise, intervenção e em integração e próximos passos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+intervenção e ética em um só sistema deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Fundamentos, análise, intervenção e em integração e próximos passos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. SÍNTESE DO CURSO
 
@@ -398,31 +398,31 @@ em integração e próximos passos, significa construir uma base sólida para as
 
 4. SUPERVISÃO CONTINUADA E CONTRIBUIÇÃO CIENTÍFICA
 
-Supervisão continuada e contribuição científica completam a enumeração dos próximos passos, e este tópico desenha a travessia da formação para a profissão. A supervisão continuada é o primeiro gesto: os casos reais conduzidos com o olhar externo permanente — a calibração dos formatos de supervisão aplicada aos casos da prática — até a autonomia verificada pelos marcos. A contribuição científica é o segundo gesto:
+Supervisão continuada e contribuição científica completam a enumeração dos próximos passos, e este tópico desenha a travessia da formação para a profissão. A supervisão continuada é o primeiro gesto: os casos reais conduzidos com o olhar externo permanente — a calibração dos formatos de supervisão aplicada aos casos da prática — até a autonomia verificada pelos marcos. A contribuição científica é o segundo
 
-o formado que devolve ao campo — a supervisão dos novos, o ensino dos procedimentos, a pesquisa dos casos e a divulgação honesta — o ciclo da formação se completando na transmissão. Cada gesto tem a sua escala desenhada: a supervisão continuada cresce do caso acompanhado à prática autônoma auditável; a contribuição cresce do grupo ensinado à produção científica do campo. Note que os dois
+gesto: o formado que devolve ao campo — a supervisão dos novos, o ensino dos procedimentos, a pesquisa dos casos e a divulgação honesta — o ciclo da formação se completando na transmissão. Cada gesto tem a sua escala desenhada: a supervisão continuada cresce do caso acompanhado à prática autônoma auditável; a contribuição cresce do grupo ensinado à produção científica do campo. Note
 
-gestos formam a ponte entre o curso e a carreira: a formação que termina no diploma sem a supervisão continuada é um mapa sem o território — e a contribuição é o território devolvido ao mapa comum. O profissional integrado é o que atravessou a ponte nos dois sentidos. Para o aluno, o desenho declara: a supervisão continuada planejada e a primeira contribuição desenhada —
+que os dois gestos formam a ponte entre o curso e a carreira: a formação que termina no diploma sem a supervisão continuada é um mapa sem o território — e a contribuição é o território devolvido ao mapa comum. O profissional integrado é o que atravessou a ponte nos dois sentidos. Para o aluno, o desenho declara: a supervisão continuada planejada e
 
-a travessia tornada projeto. Por fim, os próximos passos ensinam que o curso abre a profissão: supervisionar-se e contribuir — a formação se completa fora da sala de aula, na prática auditada. Dessa forma, Supervisão continuada e contribuição — trabalhado aqui a partir de integração e próximos passos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
+a primeira contribuição desenhada — a travessia tornada projeto. Por fim, os próximos passos ensinam que o curso abre a profissão: supervisionar-se e contribuir — a formação se completa fora da sala de aula, na prática auditada. Dessa forma, Supervisão continuada e contribuição científica deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura,
 
-para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Supervisão continuada e contribuição no contexto de integração e próximos passos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Supervisão continuada e contribuição, no estudo de integração e próximos passos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Supervisão continuada e contribuição científica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Supervisão continuada e contribuição científica com método ao longo do tempo. sustenta
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Supervisão continuada e contribuição, como se faz em integração e próximos passos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Supervisão continuada e contribuição científica sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. ABRIR UMA CARREIRA RESPONSÁVEL E VIVA
 
-Integrar é fechar a formação — e abrir uma carreira responsável e viva. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo final e do curso inteiro. O fechamento se verifica no inventário: os quatro conjuntos presentes e coerentes — fundamentos, análise, intervenção e ética — funcionando como sistema na prática do formado.
+Limites definidos protegem atendimentos com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo final e do curso inteiro. O fechamento se verifica no inventário: os quatro conjuntos presentes e coerentes — fundamentos, análise, intervenção e ética — funcionando como sistema na prática do formado.
 
 A abertura se verifica na trajetória: a especialização desenhada, a supervisão continuada em curso, a contribuição começando — o profissional que sai do curso com o mapa e com o próximo passo nomeado. Cada verificação corresponde a um conjunto do tópico inaugural em funcionamento. Note que a tese fecha o arco inteiro do curso: dos princípios do comportamento humano do
 
 módulo primeiro à integração do último — o sistema completo, da mecânica à ética, do conceito ao caso, da formação à profissão. A carreira responsável e viva é o produto — e o produto está desenhado. Para o aluno, a verificação final é a da coerência: a prática deste formado dispõe dos quatro conjuntos como sistema — com os próximos passos nomeados?
 
-Por fim, a integração fecha o curso ligando formação a profissão: integrar é fechar e abrir — a carreira responsável e viva é a abertura que o fechamento autoriza. Dessa forma, Abrir uma carreira responsável — trabalhado aqui a partir de integração e próximos passos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a integração fecha o curso ligando formação a profissão: integrar é fechar e abrir — a carreira responsável e viva é a abertura que o fechamento autoriza. Esse cuidado com Abrir uma carreira responsável e viva sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Abrir uma carreira responsável no contexto de integração e próximos passos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Abrir uma carreira responsável, no estudo de integração e próximos passos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Abrir uma carreira responsável e viva, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Abrir uma carreira responsável e viva com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Abrir uma carreira responsável, como se faz em integração e próximos passos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Abrir uma carreira responsável e viva significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ Ao aprofundar a atividade final no contexto da integração do curso, o profissi
 
 orienta a escuta da própria trajetória e favorece decisões de carreira melhor fundamentadas ao longo de todo o caminho profissional. Investir tempo na síntese final, como se faz na integração, significa construir uma base sólida para as próximas etapas da atuação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento na síntese dentro da integração e
 
-próximos passos também protege o formado de generalizações apressadas, pois cada observação da própria formação passa a nascer de critérios claros, de escuta atenta dos pares e de registro cuidadoso das situações vividas. É esse conjunto de atenção à síntese no fechamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+próximos passos também protege o formado de generalizações apressadas, pois cada observação da própria formação passa a nascer de critérios claros, de escuta atenta dos pares e de registro cuidadoso das situações vividas. É esse conjunto de atenção à síntese no fechamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

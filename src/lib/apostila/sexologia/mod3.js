@@ -1,7 +1,7 @@
 // Apostila de Sexologia — Módulo 3: Religião e sexualidade.
 // A ordem acompanha as aulas de sexualityCurriculum.js.
 export default [
-`TRADIÇÕES RELIGIOSAS CLÁSSICAS
+  `TRADIÇÕES RELIGIOSAS CLÁSSICAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -17,7 +17,7 @@ o IBGE registra queda contínua do catolicismo, crescimento de igrejas evangéli
 
 — abraâmicas, dhármicas e de matriz africana —, sem hierarquias de valor e sem caricaturas. O objetivo é formar um profissional culturalmente competente: capaz de reconhecer repertórios religiosos, respeitá-los em sua coerência interna e, ao mesmo tempo, proteger direitos e saúde sexual. O ponto de partida metodológico é a escuta: antes de aplicar qualquer teoria, o profissional pergunta qual papel
 
-a religião desempenha na vida daquela pessoa — recurso de sentido, fonte de conflito, comunidade de apoio, ou tudo isso ao mesmo tempo. Investir tempo em Religião e sexualidade: um, como se faz em tradições religiosas clássicas, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+a religião desempenha na vida daquela pessoa — recurso de sentido, fonte de conflito, comunidade de apoio, ou tudo isso ao mesmo tempo. Investir tempo em Religião e sexualidade: um campo de estudo significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 2. TRADIÇÕES ABRAÂMICAS: JUDAÍSMO, CRISTIANISMO E ISLAMISMO
 
@@ -31,7 +31,7 @@ a sexualidade pelo direito matrimonial: casamento como contrato, direitos sexuai
 
 dessas tradições carreguem conflitos específicos: culpa por desejo pré-conjugal, conflito entre orientação sexual e fé, pressão familiar por casamento e reprodução, dificuldade de aceitar métodos contraceptivos. O profissional culturalmente competente conhece esses pontos de tensão — e trabalha a mediação entre fé e bem-estar sem impor soluções prontas de nenhum lado. A abordagem recomendada é de respeito informado: perguntar como
 
-a pessoa vive sua fé, o que ela entende como pecado ou mandamento, o que deseja preservar de sua tradição e o que deseja repensar. A compreensao de Tradições abraâmicas: judaísmo, cristianismo em tradições religiosas clássicas nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+a pessoa vive sua fé, o que ela entende como pecado ou mandamento, o que deseja preservar de sua tradição e o que deseja repensar. A compreensão de Tradições abraâmicas: judaísmo, cristianismo e islamismo não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método.
 
 3. TRADIÇÕES DHÂRMICAS E OUTROS REPERTÓRIOS
 
@@ -45,7 +45,7 @@ espiritualidades ecológicas e neopagãs, religiões de origem chinesa e japones
 
 quase todas têm correntes que discutem e atualizam suas posições sobre sexualidade em diálogo com a modernidade. Buscar convergências — sem apagar diferenças — é técnica de mediação cultural que esta aula propõe treinar. Para o profissional, o domínio básico desses repertórios tem função prática imediata: reconhecer vocabulários, evitar gafes, formular perguntas pertinentes e encaminhar para lideranças religiosas quando a pessoa desejar
 
-essa dimensão de cuidado. Conhecimento cultural não é erudição: é instrumento técnico de acolhimento eficaz e respeitoso com cada pessoa. Dessa forma, Tradições dhârmicas e outros — trabalhado aqui a partir de tradições religiosas clássicas — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+essa dimensão de cuidado. Conhecimento cultural não é erudição: é instrumento técnico de acolhimento eficaz e respeitoso com cada pessoa. Investir tempo em Tradições dhârmicas e outros repertórios significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 4. RELIGIÕES DE MATRIZ AFRICANA E O BRASIL
 
@@ -59,7 +59,7 @@ O profissional em sexologia pode encontrar pacientes dessas tradições com dema
 
 e religiosidade afro-brasileira merece estudo sério, livre de folclorização: obras de antropólogos como Roger Bastide e Lísia Nascimento, entre outros estudos contemporâneos, oferecem leituras respeitosas e fundamentadas — fontes que esta formação recomenda para quem atuará em contextos brasileiros plurais e desiguais. A competência cultural, aqui, tem dimensão de direitos: profissionais que conhecem e respeitam tradições de matriz africana contribuem para reduzir
 
-a discriminação institucional que pacientes dessas tradições sofrem em serviços de saúde — problema documentado por pesquisas de saúde coletiva e que exige atenção permanente da formação profissional. A compreensao de Religiões de matriz africana em tradições religiosas clássicas nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+a discriminação institucional que pacientes dessas tradições sofrem em serviços de saúde — problema documentado por pesquisas de saúde coletiva e que exige atenção permanente da formação profissional. Esse cuidado com Religiões de matriz africana e o brasil sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método.
 
 5. RELIGIÃO, SEXUALIDADE E SAÚDE PÚBLICA
 
@@ -79,7 +79,7 @@ diálogo — qualidades que esta aula convoca você a exercitar. Para a prática
 
 Construa seu mapa religioso local: liste as tradições religiosas presentes em sua cidade ou região, com um representante de cada (nome do líder, contato, abertura a diálogo) e uma nota sobre a postura pública de cada comunidade em relação a sexualidade. Esse mapa será ferramenta permanente de encaminhamento e articulação de rede. Em seguida, estude uma tradição religiosa diferente da sua (ou.
 
-se você não tem religião, diferente da maioria de sua região) em profundidade: leia um texto de autor respeitado dessa tradição sobre sexualidade, e escreva um resumo de uma página com: visão do casamento, visão do prazer, visão da contracepção, e um ponto de conflito potencial com a saúde sexual. Cite suas fontes. Analise um caso simulado: um casal evangélico busca atendimento porque a
+se você não tem religião, diferente da maioria de sua região) em profundidade: leia um texto de autor respeitado dessa tradição sobre sexualidade, e escreva um resumo de uma página com: visão do casamento, visão do prazer, visão da contracepção, e um ponto de conflito potencial com a saúde sexual. Cite suas fontes. Análise um caso simulado: um casal evangélico busca atendimento porque a
 
 esposa sente culpa por desejar prazer sexual — segundo sua igreja, "o sexo é só para os filhos". Descreva como você acolheria sem desqualificar a fé do casal e sem abrir mão do direito da esposa ao prazer: que perguntas faria, que linguagem usaria, que encaminhamentos consideraria (inclusive pastorais de casais, se disponíveis). Para treinar a linguagem culturalmente competente, escreva três versões de uma mesma
 
@@ -87,8 +87,8 @@ psicoeducação sobre uso de preservativo: uma para paciente de tradição cató
 
 etc.) e localize dispositivos sobre não imposição de valores, respeito à diversidade e limites da atuação religiosa no consultório. Transcreva os artigos relevantes e escreva um comentário profissional de cada um. Por fim, registre em seu caderno de formação sua própria posição: como você articula (ou articula) sua vida de sentido — religiosa ou laica — com sua atuação profissional em sexualidade? Escreva com honestidade.
 
-identificando seus pontos de atenção (tentações de normatizar, de desqualificar, de evitar o tema) e suas fontes de suporte ético. Esse registro é autoconhecimento profissional em construção. Esse cuidado com Atividade e prática profissional, no estudo de tradições religiosas clássicas, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`CASAMENTO E VÍNCULOS NAS TRADIÇÕES
+identificando seus pontos de atenção (tentações de normatizar, de desqualificar, de evitar o tema) e suas fontes de suporte ético. Esse registro é autoconhecimento profissional em construção. Esse cuidado com Atividade e prática profissional, no estudo de tradições religiosas clássicas, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `CASAMENTO E VÍNCULOS NAS TRADIÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -160,7 +160,7 @@ o que é negociação com famílias, o que é limite inegociável — e oferece 
 
 de cada um e o projeto comum do casal são delicadas — e exigem do profissional paciência, técnica e supervisão de casos complexos. Os filhos de casais mistos carregam experiências de dupla pertença ou de conflito de lealdades — e pesquisas indicam que crianças bem acompanhadas desenvolvem identidades religiosas ricas e flexíveis, quando há respeito e diálogo no lar. O profissional orienta pais a oferecer
 
-informação sobre as tradições da família, sem pressionar por escolhas precoces e sem transformar os filhos em campo de batalha simbólico. Essa postura de curiosidade respeitosa é o que transforma a diferença religiosa de risco em recurso de crescimento para o casal. Cada passo em casamento e vínculos nas fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+informação sobre as tradições da família, sem pressionar por escolhas precoces e sem transformar os filhos em campo de batalha simbólico. Essa postura de curiosidade respeitosa é o que transforma a diferença religiosa de risco em recurso de crescimento para o casal. Cada passo em casamento e vínculos nas fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -168,14 +168,14 @@ Pesquise as regras de casamento e divórcio em três tradições religiosas pres
 
 inter-religioso: um casal (católica e evangélico) discute o batismo dos filhos e a frequência às igrejas. Escreva sua condução em uma página: perguntas de avaliação, mediação de valores, propostas de acordo e limites éticos. Ensaiar o atendimento com colegas — revezando papéis — é parte essencial da atividade. Elabore um guia profissional de consentimento conjugal para uso em atendimentos: em linguagem acessível.
 
-escreva como você explica que "casamento não é consentimento permanente", que o desejo varia, e que coerção sexual dentro do casamento é violência — articulando essa informação com o repertório religioso de quem valoriza o dever conjugal. Esse guia é material de psicoeducação para sua prática. Analise um caso de conflito entre valores religiosos e direitos: uma mulher evangélica relata violência sexual
+escreva como você explica que "casamento não é consentimento permanente", que o desejo varia, e que coerção sexual dentro do casamento é violência — articulando essa informação com o repertório religioso de quem valoriza o dever conjugal. Esse guia é material de psicoeducação para sua prática. Análise um caso de conflito entre valores religiosos e direitos: uma mulher evangélica relata violência sexual
 
 conjugal e pede ajuda, mas diz que "não pode deixar o casamento porque Deus odeia o divórcio". Descreva como você trabalharia: acolhimento, avaliação de risco, proteção, encaminhamento para rede (delegacia, serviço de assistência), e mediação respeitosa com sua fé. Discuta o caso em supervisão. Por fim, registre em seu caderno de formação suas reflexões sobre casamento e religião: que visão de casamento você herdou.
 
 que visão profissional você constrói agora, e onde você identifica seus pontos de atenção (simplificações, vieses, desconhecimento). Esse registro orienta sua formação continuada — e será retomado em aulas seguintes sobre diversidade e acolhimento. Por fim, revise suas anotações desta aula e identifique seus pontos fracos — tradições que você ainda não domina, termos que precisam de estudo, técnicas de mediação que exigem prática.
 
-Construir, desde já, um plano de estudo para esses pontos é ato de responsabilidade profissional: o casamento religioso merece profissionais preparados, e não improvisados por boa vontade. Ao longo da formacao em casamento e vínculos nas, Atividade e prática profissional sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
-`VALORES, CONSCIÊNCIA E AUTONOMIA
+Construir, desde já, um plano de estudo para esses pontos é ato de responsabilidade profissional: o casamento religioso merece profissionais preparados, e não improvisados por boa vontade. Ao longo da formação em casamento e vínculos nas, Atividade e prática profissional será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
+  `VALORES, CONSCIÊNCIA E AUTONOMIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -191,7 +191,7 @@ seculares, conscientes ou não — e a tentação de normatizar é permanente em
 
 religiosos geram conflitos típicos: como criar os filhos? Como lidar com sexualidade dos adolescentes? Como equilibrar tradição e liberdade? O profissional media essas conversas oferecendo linguagem comum — a do cuidado, do respeito, da informação — que permite negociação sem que nenhuma parte precise trair seu núcleo de sentido. Esta aula trabalha a articulação entre valores, consciência e autonomia na
 
-prática profissional: como acolher valores sem validá-los acriticamente, como trabalhar culpa sem desespero, e como sustentar a autonomia da pessoa — inclusive autonomia para viver sua fé com mais liberdade e menos sofrimento. Esse cuidado constante com Valores como recurso e em valores, consciência e autonomia faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+prática profissional: como acolher valores sem validá-los acriticamente, como trabalhar culpa sem desespero, e como sustentar a autonomia da pessoa — inclusive autonomia para viver sua fé com mais liberdade e menos sofrimento. Esse cuidado constante com Valores como recurso e em valores, consciência e autonomia faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. CONSCIÊNCIA RELIGIOSA E DECISÃO INFORMADA
 
@@ -205,7 +205,7 @@ Pacientes religiosos que recebem informação em linguagem de sentido — e não
 
 o projeto de vida da pessoa, e livre de coerção — inclusive coerção de profissionais religiosos ou familiares que falam mais alto do que a própria pessoa. Essa postura de neutralidade ativa é o que esta formação propõe treinar. A qualidade da decisão informada se mede por três critérios: compreensão (a pessoa entendeu?), voluntariedade (a decisão é livre de pressão?) e coerência (a decisão
 
-dialoga com o projeto de vida da pessoa?). Em contextos religiosos, o terceiro critério ganha peso central — decidir contra a própria fé pode ser mais sofrido do que qualquer procedimento, e o profissional sensível percebe essa dimensão. Esse cuidado constante com Consciência religiosa e decisão em valores, consciência e autonomia faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+dialoga com o projeto de vida da pessoa?). Em contextos religiosos, o terceiro critério ganha peso central — decidir contra a própria fé pode ser mais sofrido do que qualquer procedimento, e o profissional sensível percebe essa dimensão. Esse cuidado constante com Consciência religiosa e decisão em valores, consciência e autonomia faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. AUTONOMIA, CULPA E PERDÃO
 
@@ -262,7 +262,7 @@ existe pastoral da saúde em igrejas católicas, comissões de saúde em igrejas
 As informações técnicas devem ser idênticas; o vocabulário de sentido muda. Compare as versões e discuta com colegas: que ajustes linguísticos fazem diferença na recepção da mensagem? Por fim, registre em seu caderno de formação sua declaração de prática com valores: que compromissos você assume — não converter, não desqualificar, proteger vulneráveis, estudar tradições que não conhece, buscar supervisão em casos
 
 de conflito de valores. Datada e assinada, essa declaração é seu norte ético para atendimentos com pessoas de fé — e matéria-prima de sua identidade profissional. Quando Atividade e prática profissional e trabalhado em valores, consciência e autonomia com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo.`,
-`DIVERSIDADE RELIGIOSA E DIÁLOGO
+  `DIVERSIDADE RELIGIOSA E DIÁLOGO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -278,7 +278,7 @@ crescimento de pessoas sem religião ("sem religião" é hoje uma das categorias
 
 migrações e urbanização reconfiguram constantemente o mapa religioso: comunidades rurais com religiosidade popular, centros com diversidade globalizada. Conhecer o mapa religioso de sua região de atuação — como proposto em atividades anteriores — é trabalho de campo permanente, que se atualiza com a prática e a escuta comunitária. Para o profissional, o pluralismo é oportunidade: diversidade religiosa bem navegada amplia
 
-redes de apoio, repertórios de sentido e possibilidades de cuidado. A tarefa desta aula é oferecer ferramentas de diálogo — linguagens comuns, ética de encontro, competência cultural — que transformam o pluralismo de risco em recurso profissional. Cada passo em diversidade religiosa e diálogo fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+redes de apoio, repertórios de sentido e possibilidades de cuidado. A tarefa desta aula é oferecer ferramentas de diálogo — linguagens comuns, ética de encontro, competência cultural — que transformam o pluralismo de risco em recurso profissional. Cada passo em diversidade religiosa e diálogo fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 2. DIÁLOGO POSSÍVEL: LINGUAGENS COMUNS
 
@@ -292,7 +292,7 @@ formações sobre saúde sexual para pastores e padres, materiais compartilhados
 
 Saber quando falar, quando escutar e quando articular silêncios é parte da maturidade profissional — especialmente em sexualidade, onde a pressa por "resolver" frequentemente viola tempos que não são nossos. Para o profissional, a mensagem prática desta aula é de esperança técnica: o diálogo é possível — não como utopia, e sim como prática cotidiana de linguagem, escuta e articulação.
 
-Pessoas de diferentes fés e repertórios podem cuidar melhor de sua sexualidade quando existe quem saiba mediar com competência — e esse alguém pode ser você. A compreensao de Diálogo possível: linguagens comuns em diversidade religiosa e diálogo nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+Pessoas de diferentes fés e repertórios podem cuidar melhor de sua sexualidade quando existe quem saiba mediar com competência — e esse alguém pode ser você. A compreensão de Diálogo possível: linguagens comuns em diversidade religiosa e diálogo não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 3. TENSÕES PÚBLICAS: ESCOLA, LEI E CULTURA
 
@@ -320,7 +320,7 @@ diferentes — demandam mediações específicas: que rituais seguem? Como criar
 
 O profissional que domina esses argumentos — e que os articula sem hostilidade à religião — contribui para uma cultura pública mais madura, onde diferentes repertórios convivem sem imposição mútua. Para o profissional, a prática com pessoas laicas exige o mesmo respeito cultural dedicado a pessoas de fé: perguntar sobre valores, escutar sem preconceito, oferecer repertório de sentido quando solicitado — e
 
-nunca presumir que ausência de religião significa ausência de questões existenciais. Essa universalidade de respeito é o padrão ético desta formação. Dessa forma, Espiritualidade laica e pessoas — trabalhado aqui a partir de diversidade religiosa e diálogo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+nunca presumir que ausência de religião significa ausência de questões existenciais. Essa universalidade de respeito é o padrão ético desta formação. Investir tempo em Espiritualidade laica e pessoas sem religião significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
 5. COMPETÊNCIA CULTURAL NA PRÁTICA CLÍNICA
 
@@ -334,22 +334,22 @@ desqualificar crenças como "superstição"; impor valores seculares como neutro
 
 quando há violação de direitos. Esse tripé — clínica, cultura e rede — é o modelo de atuação integral que esta aula propõe como padrão de excelência profissional. Por fim, a competência cultural é processo, e não destino: culturas mudam, religiões se renovam, repertórios pessoais evoluem. O profissional competente atualiza-se continuamente — com leitura, supervisão, troca com colegas e escuta de pacientes.
 
-Essa atualização permanente é o que mantém sua prática viva, relevante e verdadeiramente humanizada ao longo de toda a carreira. Dessa forma, Competência cultural na prática — trabalhado aqui a partir de diversidade religiosa e diálogo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+Essa atualização permanente é o que mantém sua prática viva, relevante e verdadeiramente humanizada ao longo de toda a carreira. Dessa forma, Competência cultural na prática clínica deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
-Realize uma escuta cultural em três etapas: escolha três pessoas de repertórios religiosos diferentes (incluindo, se possível, uma pessoa sem religião) e conduza uma conversa — com consentimento — sobre sexualidade e valores. Registre: como cada pessoa descreve seu repertório, um conflito que enfrenta, e uma forma de cuidado que valoriza. Analise convergências e diferenças. Em seguida, prepare uma intervenção
+Realize uma escuta cultural em três etapas: escolha três pessoas de repertórios religiosos diferentes (incluindo, se possível, uma pessoa sem religião) e conduza uma conversa — com consentimento — sobre sexualidade e valores. Registre: como cada pessoa descreve seu repertório, um conflito que enfrenta, e uma forma de cuidado que valoriza. Análise convergências e diferenças. Em seguida, prepare uma intervenção
 
 pública de 10 minutos sobre um tema de tensão (educação sexual em escolas, por exemplo), para um público misto — religiosos e laicos. O discurso deve sustentar dados e direitos em linguagem acessível a ambos, sem hostilidade e sem relativismo. Ensaiar com colegas e registrar feedback é parte da atividade. Mapeie as instâncias de proteção contra intolerância religiosa em sua região: delegacias.
 
-Defensoria, organizações da sociedade civil, ouvidorias. Escreva um fluxo profissional de encaminhamento para casos de discriminação religiosa em contextos de saúde — e compartilhe esse fluxo com colegas de sua rede. Analise um caso simulado de objeção de consciência: um colega seu, profissional de saúde, recusa atender pacientes trans por valores religiosos. Descreva como você — na posição de gestor
+Defensoria, organizações da sociedade civil, ouvidorias. Escreva um fluxo profissional de encaminhamento para casos de discriminação religiosa em contextos de saúde — e compartilhe esse fluxo com colegas de sua rede. Análise um caso simulado de objeção de consciência: um colega seu, profissional de saúde, recusa atender pacientes trans por valores religiosos. Descreva como você — na posição de gestor
 
 ou de colega — conduziria a situação: diálogo, mediação, proteção do paciente, e respeito à consciência do colega dentro dos limites éticos e legais. Discuta o caso em grupo. Por fim, escreva seu plano de competência cultural: que tradições você ainda não conhece bem, que estudos fará nos próximos seis meses, que simulações e supervisões buscará, e que experiências de
 
 campo (visitas a comunidades, formações) fará. Datado e assinado, esse plano é compromisso de formação continuada — e será revisado ao final do curso. Por fim, compartilhe com colegas suas experiências de diálogo — o que funcionou, o que fracassou, o que surpreendeu. A prática de diálogo se afia em comunidade, e a troca profissional amplia repertórios e reduz o
 
-isolamento de quem atua em contextos tensos. Profissionais que dialogam crescem juntos — e oferecem cuidado mais amplo às comunidades que servem. Ao aprofundar Atividade e prática profissional no contexto de diversidade religiosa e diálogo, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.`,
-`ACOLHIMENTO SEM DISCRIMINAÇÃO
+isolamento de quem atua em contextos tensos. Profissionais que dialogam crescem juntos — e oferecem cuidado mais amplo às comunidades que servem. Ao aprofundar Atividade e prática profissional no contexto de diversidade religiosa e diálogo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
+  `ACOLHIMENTO SEM DISCRIMINAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -365,7 +365,7 @@ discriminação vale para todos os repertórios: pessoas religiosas e laicas, mo
 
 O acolhimento começa na porta: formulários com nome social, linguagem inclusiva em materiais, ambiente físico que não estigmatiza, horários acessíveis, atendimento sem pressa. Essas escolhas organizacionais comunicam respeito antes de qualquer palavra ser dita — e são intervenções de saúde pública que serviços de sexologia devem implementar deliberadamente. Esta aula trata do acolhimento sem discriminação como prática técnica e ética:
 
-identificar formas de discriminação, proteger vulneráveis, trabalhar com pessoas LGBTQIA+ de origem religiosa, articular rede e sustentar limites. O objetivo é formar profissionais cuja prática seja refúgio seguro — para todos os repertórios, sem exceções. Esse cuidado constante com Não patologizar, não moralizar em acolhimento sem discriminação faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+identificar formas de discriminação, proteger vulneráveis, trabalhar com pessoas LGBTQIA+ de origem religiosa, articular rede e sustentar limites. O objetivo é formar profissionais cuja prática seja refúgio seguro — para todos os repertórios, sem exceções. Esse cuidado constante com Não patologizar, não moralizar em acolhimento sem discriminação faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. PRÁTICAS DE CONVERSÃO: IDENTIFICAÇÃO E PROTEÇÃO
 
@@ -407,7 +407,7 @@ Nem toda família se reconcilia — e o profissional precisa saber trabalhar tam
 
 conhecer essas alternativas em sua região é trabalho de campo que esta aula recomenda. Para o profissional, o mandamento prático é claro: pessoas LGBTQIA+ religiosas merecem cuidado que integre — e não divida — suas identidades. Oferecer esse cuidado, com técnica e respeito, é uma das contribuições mais valiosas da sexologia contemporânea — e é o que esta aula convida você a praticar com excelência.
 
-Tratar Acolhendo pessoas lgbtqia+ de em acolhimento sem discriminação com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. Esse cuidado constante com Acolhendo pessoas lgbtqia+ de em acolhimento sem discriminação faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Tratar Acolhendo pessoas lgbtqia+ de em acolhimento sem discriminação com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. Esse cuidado constante com Acolhendo pessoas lgbtqia+ de em acolhimento sem discriminação faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. REDE INTER-PROFISSIONAL: PASTORAL, SAÚDE E DIREITOS
 
@@ -421,7 +421,7 @@ SUS — atenção básica, CAPS, centros de referência em DST/AIDS, centros de 
 
 discussão de caso, formações cruzadas (profissionais de saúde em comunidades religiosas, líderes religiosos em serviços de saúde), e construção conjunta de protocolos de acolhimento. Por fim, a rede é também suporte do profissional: atender sem discriminação, em contextos de tensão e vulnerabilidade, exige sustentação — supervisão, colegas, rituais de cuidado próprio. Profissionais isolados esgotam-se; profissionais em rede sustentam-se. Esta aula propõe.
 
-portanto, que você construa sua rede — de cuidado para pacientes e de sustentação para si — como prática permanente de carreira. Investir tempo em Rede inter-profissional: pastoral, saúde, como se faz em acolhimento sem discriminação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+portanto, que você construa sua rede — de cuidado para pacientes e de sustentação para si — como prática permanente de carreira. Investir tempo em Rede inter-profissional: pastoral, saúde e direitos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -435,5 +435,5 @@ acho que Deus me odeia": uma centrada em acolhimento emocional, uma em psicoeduc
 
 proteger vulneráveis, construir rede, cuidar de si. Datada e assinada, essa declaração encerra este módulo e orienta sua prática profissional — como refúgio seguro para todas as pessoas. Para consolidar o módulo, releia suas declarações e planos das aulas anteriores e observe como sua prática já mudou — ou como se propõe a mudar. Registrar essa evolução, com dados e exemplos de sua própria atuação.
 
-é material valioso de portfólio profissional e de supervisão. A formação em sexualidade se sustenta em continuidade — e esta aula é um marco em seu percurso. A compreensao de Atividade e prática profissional em acolhimento sem discriminação nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.`
+é material valioso de portfólio profissional e de supervisão. A formação em sexualidade se sustenta em continuidade — e esta aula é um marco em seu percurso. A compreensão de Atividade e prática profissional em acolhimento sem discriminação não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`
 ];

@@ -1,7 +1,7 @@
 // Apostila de Sexologia — Módulo 4: Anatomia e fisiologia sexual.
 // A ordem acompanha as aulas de sexualityCurriculum.js.
 export default [
-`ANATOMIA REPRODUTIVA FEMININA
+  `ANATOMIA REPRODUTIVA FEMININA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -17,7 +17,7 @@ tamanho e simetria são normais. A comparação com padrões estéticos de mídi
 
 as duas qualidades que a formação em sexologia exige de quem atua na área com responsabilidade e competência técnica. Ao final desta aula, você terá um mapa anatômico confiável para orientar mulheres e pessoas com vulva com segurança linguística e técnica. Esse mapa sustenta as aulas seguintes — anatomia masculina, resposta sexual, hormônios e prevenção. Sem base anatômica sólida, nenhuma
 
-explicação posterior se sustenta; com ela, tudo o que vier se torna compreensível e comunicável com clareza. Dessa forma, Nomenclatura correta é o — trabalhado aqui a partir de anatomia reprodutiva feminina — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+explicação posterior se sustenta; com ela, tudo o que vier se torna compreensível e comunicável com clareza. Dessa forma, Nomenclatura correta é o primeiro cuidado deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
 2. VULVA, VAGINA E O QUE AINDA SE CONFUNDE
 
@@ -88,7 +88,7 @@ Liste os sinais de alerta desta aula que pedem encaminhamento médico e organize
 Registre no caderno de formação que estruturas e termos eram desconhecidos para você antes desta aula, que mitos carregava e como a vergonha própria apareceu durante o estudo. Essa autoobservação é material de formação humana: profissionais que observam a própria vergonha a deixam menos vazar no atendimento de quem confia a você sua intimidade e sua saúde em busca de
 
 cuidado verdadeiro e qualificado. Por fim, discuta com colegas de turma os mapas e glossários que cada um produziu: as diferenças de repertório revelam lacunas de formação que valem ser preenchidas em conjunto. A troca profissional responsável é uma das ferramentas mais eficazes de amadurecimento técnico e humano nesta área tão sensível da atuação em sexologia, educação e saúde das pessoas.`,
-`ANATOMIA REPRODUTIVA MASCULINA
+  `ANATOMIA REPRODUTIVA MASCULINA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -132,7 +132,7 @@ Os mitos de tamanho também afetam parceiros: a ideia de que penetração profun
 
 a comunicação sexual compartilhada com mais realismo e afeto entre os envolvidos. Trabalhar o tema do tamanho é, no fundo, trabalhar autoimagem, masculinidade e expectativas culturais — camadas que vão muito além da régua. Tamanho sem mito, corpo sem cobrança: essa é a síntese desta seção e um dos serviços mais valorizados que você prestará. Quando homens e casais saem dessa conversa
 
-com informação correta e expectativas realistas, a sexualidade ganha espaço que a ansiedade ocupava. É esse espaço que esta formação quer que você aprenda a devolver, com técnica, respeito e humanidade em cada atendimento profissional realizado. Esse cuidado constante com O tema do tamanho em anatomia reprodutiva masculina faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+com informação correta e expectativas realistas, a sexualidade ganha espaço que a ansiedade ocupava. É esse espaço que esta formação quer que você aprenda a devolver, com técnica, respeito e humanidade em cada atendimento profissional realizado. Esse cuidado constante com O tema do tamanho em anatomia reprodutiva masculina faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. PRÓSTATA E SAÚDE MASCULINA AO LONGO DA VIDA
 
@@ -174,8 +174,8 @@ responsável para todos os homens. Liste os sinais de alerta desta aula e organi
 
 Compartilhe com colegas as diferenças de olhar sobre os mesmos temas. Essa reflexão consolida a anatomia comparada deste módulo e prepara a próxima aula, dedicada à resposta sexual humana em toda a sua fisiologia real e diversa entre as pessoas. Por fim, discuta com colegas os roteiros e respostas que você ensaiou: a troca de linguagens e enfoques entre pares afia
 
-a prática e revela vieses próprios a trabalhar. A formação profissional em sexologia é, também, formação de olhar — e olhares se afiam quando compartilhados com colegas comprometidos com o mesmo rigor técnico, ético e humano. Esse cuidado constante com Atividade e prática profissional em anatomia reprodutiva masculina faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`RESPOSTA SEXUAL E FISIOLOGIA
+a prática e revela vieses próprios a trabalhar. A formação profissional em sexologia é, também, formação de olhar — e olhares se afiam quando compartilhados com colegas comprometidos com o mesmo rigor técnico, ético e humano. Esse cuidado constante com Atividade e prática profissional em anatomia reprodutiva masculina faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `RESPOSTA SEXUAL E FISIOLOGIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -205,7 +205,7 @@ quando o desejo some e dói, quando o padrão mudou de repente e assusta de verd
 
 tipo de informação que esta formação se compromete a oferecer com precisão, clareza e respeito humano integral a todas as pessoas atendidas por você em sua prática. Desejo, excitação e ordem variável: esse é o mapa atualizado da resposta sexual humana. Quando você o domina, escuta relatos de variação sem alarme e orienta sem pressa. A sexualidade humana é mais criativa e mais
 
-variável do que qualquer modelo único — e o bom profissional usa os modelos para compreender, nunca para rotular ou cobrar desempenho de quem busca cuidado e orientação qualificada em sua vida sexual e afetiva real e cotidiana. Esse cuidado constante com Desejo, excitação e a em resposta sexual e fisiologia faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+variável do que qualquer modelo único — e o bom profissional usa os modelos para compreender, nunca para rotular ou cobrar desempenho de quem busca cuidado e orientação qualificada em sua vida sexual e afetiva real e cotidiana. Esse cuidado constante com Desejo, excitação e a em resposta sexual e fisiologia faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. VASOCONGESTÃO, MIOTONIA E O QUE O CORPO FAZ
 
@@ -219,7 +219,7 @@ picos intensos no orgasmo — detalhes que ajudam pessoas a reconhecerem seu pr�
 
 O profissional que domina essa fisiologia conversa com segurança sobre o que é esperado em cada fase da vida e em cada contexto de saúde e relação vivida por pessoas reais. Vasocongestão, miotonia e resposta integrada: esse é o vocabulário fisiológico desta seção. Dominá-lo permite explicar o corpo sexual com a mesma naturalidade com que se explica a digestão ou a respiração
 
-— e é essa naturalidade, fundada em ciência, que diferencia o profissional em sexologia do palpiteiro que fala de sexo sem base técnica nenhuma e sem responsabilidade com quem busca orientação confiável e segura para suas dúvidas e sofrimentos reais. Cada passo em resposta sexual e fisiologia fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade.
+— e é essa naturalidade, fundada em ciência, que diferencia o profissional em sexologia do palpiteiro que fala de sexo sem base técnica nenhuma e sem responsabilidade com quem busca orientação confiável e segura para suas dúvidas e sofrimentos reais. Cada passo em resposta sexual e fisiologia fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade.
 
 4. ORGASMO SEM MISTÉRIO E SEM COBRANÇA
 
@@ -247,7 +247,7 @@ e ao afeto em outro. Modelos servem para organizar essa complexidade — não pa
 
 o que prepara seu corpo? o que o bloqueia? Os modelos também protegem contra a patologização: quando a variação cabe em um modelo descritivo, ela deixa de ser sintoma e volta a ser experiência humana. A humildade científica acompanha esse repertório: novos estudos e modelos seguem sendo produzidos, e o profissional sério atualiza-se continuamente. Ler fontes confiáveis, participar de formações e revisar condutas é hábito
 
-que esta formação estabelece desde agora — e que protege quem atende de informações ultrapassadas e de condutas obsoletas diante do conhecimento contemporâneo em constante evolução e revisão. Ao longo da formacao em resposta sexual e fisiologia, Modelos complementares e a sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+que esta formação estabelece desde agora — e que protege quem atende de informações ultrapassadas e de condutas obsoletas diante do conhecimento contemporâneo em constante evolução e revisão. Ao longo da formação em resposta sexual e fisiologia, Modelos complementares e a será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -262,7 +262,7 @@ sem deboche. Essa lista vira seu material de trabalho para atendimentos e palest
 que alteram a resposta sexual: medicações, doenças crônicas, idade, álcool, estresse. Anote os principais e os caminhos de encaminhamento médico. Esse repertório será consultado muitas vezes em sua carreira profissional em sexologia, orientação e cuidado informado e responsável com pessoas reais de necessidades diversas. Compartilhe com colegas os mapas e mitos levantados, discutindo as diferenças de leitura sobre os mesmos
 
 temas e casos. Por fim, compartilhe com colegas seus mapas individuais de resposta sexual — sem exposição invasiva, no que for confortável — e observe como a diversidade de experiências enriquece a leitura de cada modelo estudado. Essa troca, conduzida com respeito e discrição, é escola prática de escuta profissional para a diversidade humana que você atenderá em sua carreira inteira.`,
-`HORMÔNIOS E SAÚDE
+  `HORMÔNIOS E SAÚDE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -349,7 +349,7 @@ crônicas e efeitos sexuais de medicações comuns — bulas comentadas por soci
 que esta aula ampliou na sua visão de corpo sexual e saúde — e discuta com colegas como a abordagem integrada de hormônios muda o atendimento comparado a explicações puramente hormonais e reducionistas. Por fim, compartilhe com colegas seus roteiros e mapas de encaminhamento, comparando as redes locais de cada um e as estratégias de linguagem usadas. Essa troca amplia sua rede prática de atuação
 
 e treina a articulação interprofissional que será parte permanente do seu trabalho. Profissionais que se articulam crescem juntos e oferecem cuidado mais completo, atual e seguro a todas as pessoas. Tratar Atividade e prática profissional em hormônios e saúde com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.`,
-`PREVENÇÃO E CUIDADO EM SAÚDE
+  `PREVENÇÃO E CUIDADO EM SAÚDE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 

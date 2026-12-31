@@ -87,7 +87,6 @@ centrais percebidos por você durante aquela exposição verbal completa realiza
 corresponde satisfatoriamente ao pensamento que ela desejava comunicar naquela conversa. Depois de duas semanas completas de prática registrada, releia todo o material produzido nestes exercícios semanais sobre escuta de verdade e compreensão antes de refutação. Procure nos registros as perguntas que abriram portas, os resumos que corrigiram mal-entendidos precocemente e os momentos em que a escuta integral produziu informações decisivas para acordos melhores entre vocês.
 
 Verifique honestamente se a sua proporção entre escuta e fala mudou nas conversas importantes recentes, e se as pessoas próximas passaram a trazer temas mais delicados para diálogos mantidos com você confiança renovada. Escreva ao lado da lista inicial de perguntas exploratórias a sua avaliação sincera sobre quais formulações produziram respostas mais ricas e quais soaram artificiais ou excessivamente preparadas durante aquelas conversas registradas.`,
-
   `O QUE IMPORTA PARA O OUTRO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ Nomeando benefícios verificáveis nas áreas que ela mesma indicou como mais im
 específico. Depois de duas semanas completas de prática registrada, releia todo o material produzido nestes exercícios semanais sobre motivos alheios. Descoberta de valores e conexão respeitosa de propostas importantes às razões internas de pessoas próximas a você. Procure nos registros as perguntas que revelaram hierarquias surpreendentes. As hipóteses corrigidas pelas próprias pessoas consultadas e as propostas conectadas que produziram adesões
 
 sinceras executadas com energia própria nas semanas seguintes àquela conversa inicial de apresentação realizada por você. Verifique honestamente se a sua taxa de receptividade aumentou nas conversas importantes recentes. E se as suas propostas passaram a soar menos como invasões de prioridades alheias e mais como respostas cuidadosas aos motivos que aquelas pessoas já carregavam antes das suas sugestões apresentadas.`,
-
   `EMPATIA PRÁTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ as suas conclusões sobre aqueles temas específicos tratados com aquelas pessoa
 futuros. Depois de duas semanas completas de prática registrada. Releia todo o material produzido nestes exercícios semanais sobre empatia prática e compreensão demonstrada de pontos de vista alheios em conversas importantes da sua vida relacional adulta contemporânea. Procure nos registros as formulações empáticas mais eficazes. Os resumos validados pelas próprias pessoas escutadas e os momentos em que a separação entre
 
 compreender e concordar permitiu discordâncias respeitosas sem rupturas durante aquelas conversas. Difíceis realizadas com êxito graças à escuta prévia integral. Verifique honestamente se a sua capacidade de demonstrar entendimento com palavras precisas melhorou. E se as pessoas próximas passaram a compartilhar temas mais delicados com você em conversas futuras realizadas com confiança renovada na qualidade da sua escuta compreensiva verificável.`,
-
   `FALAR A LÍNGUA DE CADA PESSOA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ Quais perguntas surgiram a partir daquela formulação adaptada e quais objeçõ
 Depois de duas semanas completas de prática registrada, releia todo o material produzido nestes exercícios semanais sobre estilos de processamento humano. Observação de interlocutores e flexibilidade comunicativa respeitosa entre pessoas cujas formas naturais de conhecer o mundo diferem significativamente entre si. Procure nos registros os formatos que produziram escuta mais atenta em cada pessoa. As traduções que geraram conexão imediata
 
 em conversas difíceis e os momentos em que adaptar a linguagem sem abandonar fatos verdadeiros preservou simultaneamente a sua integridade. E a receptividade genuína daquela interlocutora ou daquele interlocutor específico consultado por você naquele processo importante de influência respeitosa realizada entre adultos responsáveis pela própria autonomia decisória. Verifique honestamente se a sua capacidade de falar a língua de cada pessoa aumentou.`,
-
   `RELACIONAMENTOS QUE SUSTENTAM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ Pergunte quais práticas sustentaram aqueles vínculos longos durante crises, di
 
 próximas semanas de convivência. Adapte a prática aprendida ao contexto contemporâneo daquela relação, respeitando limites tecnológicos e rotinas atuais de ambos. Relacionamentos que sustentam a vida inteira também exigem manutenção depois que a intensidade inicial do vínculo diminui naturalmente. A intensidade diminui com o tempo em quase todas as relações humanas profundas e duradouras entre adultos. Quem confunde diminuição de
 
-intensidade com perda de amor costuma abandonar vínculos valiosos prematuramente na vida. Amor maduro em relações longas aparece como compromisso cotidiano sereno, menos como emoção intensa e constante. Reavalie neste mês as suas relações importantes perguntando quais merecem investimento renovado para as próximas décadas. Decida com honestidade onde continuar investindo presença, tempo e energia emocional de maneira proporcional e sustentável.`,
+intensidade com perda de amor costuma abandonar vínculos valiosos prematuramente na vida. Amor maduro em relações longas aparece como compromisso cotidiano sereno, menos como emoção intensa e constante. Reavalie neste mês as suas relações importantes perguntando quais merecem investimento renovado para as próximas décadas. Decida com honestidade onde continuar investindo presença, tempo e energia emocional de maneira proporcional e sustentável.`
 ];

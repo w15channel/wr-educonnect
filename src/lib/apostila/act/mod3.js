@@ -2,51 +2,51 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`LINGUAGEM, LITERALIDADE E SOFRIMENTO
+  `LINGUAGEM, LITERALIDADE E SOFRIMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PENSAMENTOS TOMADOS COMO FATOS
 
-A linguagem humana cria sofrimento quando se toma pensamentos como fatos literais — "não sou capaz" vira verdade absoluta. A aula estuda a teoria do quadro relacional por trás da desfusão e como a literalidade sustenta evitação e sofrimento. Compreender a linguagem é compreender a raiz cognitiva da dor psíquica. A linguagem humana cria sofrimento quando se toma pensamentos como
+A linguagem humana cria sofrimento quando se toma pensamentos como fatos literais — "não sou capaz" vira verdade absoluta. A aula estuda a teoria do quadro relacional por trás da desfusão e como a literalidade sustenta evitação e sofrimento. Compreender a linguagem é compreender a raiz cognitiva da dor psíquica. Essa é a tríade inaugural do texto-base, e seus três gestos
 
-fatos literais — "não sou capaz" vira verdade absoluta. Essa é a tese inaugural do texto-base, e sua transformação — o pensamento que vira verdade — é o fenômeno que a aula inteira desenha. A literalidade é o gesto inaugural: a palavra interna tratada como o fato que ela nomeia — o pensamento "não sou capaz" deixa de ser um
+formam a moldura ética do módulo de fundamentos. Essa é a tese inaugural do texto-base, e sua transformação — o pensamento que vira verdade — é o fenômeno que a aula inteira desenha. A literalidade é o gesto inaugural: a palavra interna tratada como o fato que ela nomeia — o pensamento "não sou capaz" deixa de ser um evento mental
 
-evento mental e passa a ser um veredicto sobre a realidade. A transformação opera pela história da aprendizagem verbal: a criança aprende que as palavras apontam para as coisas — e a mente adulta estende a regra aos próprios pensamentos, como se cada frase interna fosse um relatório do mundo. O sofrimento nasce exatamente aí: a pessoa luta não contra a incapacidade.
+e passa a ser um veredicto sobre a realidade. A transformação opera pela história da aprendizagem verbal: a criança aprende que as palavras apontam para as coisas — e a mente adulta estende a regra aos próprios pensamentos, como se cada frase interna fosse um relatório do mundo. O sofrimento nasce exatamente aí: a pessoa luta não contra a incapacidade. e
 
-e sim contra a frase — e a frase, hostilizada, governa mais. Note que a literalidade não é um erro de lógica: é o produto normal da linguagem humana. Compreendê-la como mecanismo — e não como defeito — é a condição para desfazê-la sem culpabilizar quem pensa. Para o aluno, a pergunta inaugural diante do pensamento doloroso é a da
+sim contra a frase — e a frase, hostilizada, governa mais. Note que a literalidade não é um erro de lógica: é o produto normal da linguagem humana. Compreendê-la como mecanismo — e não como defeito — é a condição para desfazê-la sem culpabilizar quem pensa. Para o aluno, a pergunta inaugural diante do pensamento doloroso é a da literalidade: isto
 
-literalidade: isto está sendo notado como pensamento — ou obedecido como fato? Por fim, a literalidade ensina que a linguagem governa quando é tomada por verdade: o pensamento absolutizado — é a raiz do sofrimento que a desfusão desenhará. Dessa forma, Pensamentos tomados como fatos — trabalhado aqui a partir de linguagem, literalidade e sofrimento — deixa de ser apenas um
+está sendo notado como pensamento — ou obedecido como fato? Por fim, a literalidade ensina que a linguagem governa quando é tomada por verdade: o pensamento absolutizado — é a raiz do sofrimento que a desfusão desenhará. Dessa forma, Pensamentos tomados como fatos — trabalhado aqui a partir de linguagem, literalidade e sofrimento — deixa de ser apenas um conteúdo da
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Pensamentos tomados como fatos no contexto de linguagem, literalidade e sofrimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Pensamentos tomados como fatos no contexto de linguagem, literalidade e sofrimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. O QUADRO RELACIONAL POR TRÁS DA DESFUSÃO
 
-A aula estuda a teoria do quadro relacional por trás da desfusão, e este tópico desenha a fundamentação: como a linguagem humana aprende a relacionar eventos e a transferir funções entre eles. O quadro relacional é a aprendizagem básica da linguagem: relacionar eventos por semelhança, diferença, oposição e causalidade — "isto é aquilo", "isto é o oposto de aquilo" — com
+A aula estuda a teoria do quadro relacional por trás da desfusão, e este tópico desenha a fundamentação: como a linguagem humana aprende a relacionar eventos e a transferir funções entre eles. O quadro relacional é a aprendizagem básica da linguagem: relacionar eventos por semelhança, diferença, oposição e causalidade — "isto é aquilo", "isto é o oposto de aquilo" — com a
 
-a transferência das funções de um termo ao outro. A palavra "perigoso" adquire as funções do perigo que nomeia: a pessoa reage à palavra como reagiria ao evento — o coração dispara diante da frase, não diante do fato. A linguagem, assim, multiplica a experiência humana — e multiplica também o sofrimento: eventos que nunca aconteceram são sofridos como se tivessem acontecido.
+transferência das funções de um termo ao outro. A palavra "perigoso" adquire as funções do perigo que nomeia: a pessoa reage à palavra como reagiria ao evento — o coração dispara diante da frase, não diante do fato. A linguagem, assim, multiplica a experiência humana — e multiplica também o sofrimento: eventos que nunca aconteceram são sofridos como se tivessem acontecido. Note
 
-Note que a teoria explica por que a literalidade é tão resistente: ela não é uma crença que se argumenta, e sim um repertório verbal aprendido em milhares de relações. A desfusão não corrige o conteúdo das relações — muda a relação com elas, como o processo seguinte detalhará. Para o aluno, o mapa declara: os quadros relacionais do caso — as equivalências que governam
+que a teoria explica por que a literalidade é tão resistente: ela não é uma crença que se argumenta, e sim um repertório verbal aprendido em milhares de relações. A desfusão não corrige o conteúdo das relações — muda a relação com elas, como o processo seguinte detalhará. Para o aluno, o mapa declara: os quadros relacionais do caso — as equivalências
 
-o comportamento — com as transferências de função correspondentes. Por fim, o quadro ensina que a linguagem transfere funções: a palavra adquire o poder da coisa — a raiz relacional explica a literalidade. Dessa forma, O quadro relacional por — trabalhado aqui a partir de linguagem, literalidade e sofrimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
+que governam o comportamento — com as transferências de função correspondentes. Por fim, o quadro ensina que a linguagem transfere funções: a palavra adquire o poder da coisa — a raiz relacional explica a literalidade. Dessa forma, O quadro relacional por trás da desfusão deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O quadro relacional por no contexto de linguagem, literalidade e sofrimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O quadro relacional por dentro de linguagem, literalidade e sofrimento
+leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O quadro relacional por trás da desfusão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse aprofundamento em O quadro relacional por trás da desfusão também protege o
 
-também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O quadro relacional por, no estudo de linguagem, literalidade e sofrimento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com O quadro relacional por trás da desfusão sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 3. LITERALIDADE SUSTENTA EVITAÇÃO E SOFRIMENTO
 
-Como a literalidade sustenta evitação e sofrimento é o segundo núcleo do texto-base, e este tópico desenha a cadeia: do pensamento absolutizado à fuga, e da fuga ao sofrimento ampliado. A cadeia começa na literalidade: o pensamento "algo terrível vai acontecer" é notado como previsão factual — e o corpo responde como se o evento estivesse presente. A evitação segue:
+Como a literalidade sustenta evitação e sofrimento é o segundo núcleo do texto-base, e este tópico desenha a cadeia: do pensamento absolutizado à fuga, e da fuga ao sofrimento ampliado. A cadeia começa na literalidade: o pensamento "algo terrível vai acontecer" é notado como previsão factual — e o corpo responde como se o evento estivesse presente. A evitação segue: a
 
-a situação que o pensamento condena é evitada — a conversa adiada, o lugar abandonado, a decisão postergada — o comportamento governado pela frase. E o sofrimento se sustenta: a vida estreitada confirma a previsão — "viu, eu não consigo" — e o ciclo se fecha reforçado: a literalidade produz a evitação, a evitação produz a evidência da literalidade. Note que a
+situação que o pensamento condena é evitada — a conversa adiada, o lugar abandonado, a decisão postergada — o comportamento governado pela frase. E o sofrimento se sustenta: a vida estreitada confirma a previsão — "viu, eu não consigo" — e o ciclo se fecha reforçado: a literalidade produz a evitação, a evitação produz a evidência da literalidade. Note que a
 
-cadeia é a versão cognitiva do motor de evitação do módulo anterior: o pensamento tomado como fato é o combustível verbal da fuga. Desligar o motor começa por enfraquecer a literalidade que o alimenta. Para o aluno, a análise declara a cadeia do caso: o pensamento absolutizado, a esquiva correspondente e a evidência que o ciclo produziu — a cadeia tornada mapa.
+cadeia é a versão cognitiva do motor de evitação do módulo anterior: o pensamento tomado como fato é o combustível verbal da fuga. Desligar o motor começa por enfraquecer a literalidade que o alimenta. Para o aluno, a análise declara a cadeia do caso: o pensamento absolutizado, a esquiva correspondente e a evidência que o ciclo produziu — a cadeia
 
-Por fim, a literalidade ensina que o sofrimento tem cadeia verbal: frase absolutizada, fuga e confirmação — o ciclo se fecha pela palavra. Dessa forma, Literalidade sustenta evitação e — trabalhado aqui a partir de linguagem, literalidade e sofrimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
+tornada mapa. Por fim, a literalidade ensina que o sofrimento tem cadeia verbal: frase absolutizada, fuga e confirmação — o ciclo se fecha pela palavra. Dessa forma, Literalidade sustenta evitação e sofrimento deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia
 
-planejamento e a condução do trabalho profissional. Ao aprofundar Literalidade sustenta evitação e no contexto de linguagem, literalidade e sofrimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Literalidade sustenta evitação e, como se faz em linguagem, literalidade e sofrimento.
+após dia. Ao aprofundar Literalidade sustenta evitação e sofrimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Esse cuidado com Literalidade sustenta evitação e sofrimento sustenta a prática realizada de forma consistente. significa construir uma
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Literalidade sustenta evitação e dentro de linguagem, literalidade e sofrimento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Literalidade sustenta evitação e sofrimento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente.
 
 4. A RAIZ COGNITIVA DA DOR PSÍQUICA
 
@@ -56,25 +56,25 @@ repete a perda, a antecipação que sofre o futuro, a autocrítica que narra o d
 
 o processo inteiro da desfusão: se a dor é verbalmente mediada, a intervenção sobre a mediação — e não sobre o conteúdo — é o gesto preciso. A aula seguinte entrega o repertório que executa esse gesto. Para o aluno, a verificação é a da raiz: diante da dor psíquica deste caso, onde está a mediação verbal — que frases governam, que relações as sustentam?
 
-Por fim, a raiz ensina que a dor psíquica é mediada por linguagem: as relações verbais são o território — e o território é onde a desfusão trabalha. Dessa forma, A raiz cognitiva da — trabalhado aqui a partir de linguagem, literalidade e sofrimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a raiz ensina que a dor psíquica é mediada por linguagem: as relações verbais são o território — e o território é onde a desfusão trabalha. Esse cuidado com A raiz cognitiva da dor psíquica sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar A raiz cognitiva da no contexto de linguagem, literalidade e sofrimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com A raiz cognitiva da, no estudo de linguagem, literalidade e sofrimento.
+o planejamento e a condução do trabalho profissional. Ao aprofundar A raiz cognitiva da dor psíquica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em A raiz cognitiva da dor psíquica com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A raiz cognitiva da, como se faz em linguagem, literalidade e sofrimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em A raiz cognitiva da dor psíquica significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. COMPREENDER A LINGUAGEM, COMPREENDER A RAIZ
 
-A tese de fechamento completa o arco: compreender a linguagem é compreender a raiz cognitiva da dor psíquica — e este tópico a formula como a síntese da aula: o fundamento teórico é o instrumento clínico. A compreensão se verifica no gesto: o terapeuta que vê a cadeia verbal no caso não debate o conteúdo dos pensamentos — trabalha a literalidade que os governa.
+A tese de fechamento completa o arco: compreender a linguagem é compreender a raiz cognitiva da dor psíquica — e este tópico a formula como a síntese da aula: o fundamento teórico é o instrumento clínico. A compreensão se verifica no gesto: o terapeuta que vê a cadeia verbal no caso não debate o conteúdo dos pensamentos — trabalha a literalidade que os
 
-E se verifica na desculpabilização: a pessoa que compreende que a sua mente verbal é a arquitetura normal da linguagem humana deixa de se acusar de "pensar errado" — a raiz compreendida devolve a dignidade ao sofrimento. Note que a síntese fecha o arco com a ciência contextual do módulo primeiro: o contexto verbal é o território onde a função do pensamento se sustenta —
+governa. E se verifica na desculpabilização: a pessoa que compreende que a sua mente verbal é a arquitetura normal da linguagem humana deixa de se acusar de "pensar errado" — a raiz compreendida devolve a dignidade ao sofrimento. Note que a síntese fecha o arco com a ciência contextual do módulo primeiro: o contexto verbal é o território onde a função do pensamento
 
-e é esse contexto que a desfusão redesenha. A aula seguinte desenha as técnicas. Para o aluno, a verificação final é a da raiz: diante do próximo pensamento absolutizado, consigo ver a cadeia verbal completa — literalidade, evitação e confirmação? Por fim, a compreensão fecha a aula ligando teoria a clínica: a linguagem compreendida é a raiz exposta — e a raiz exposta é o
+se sustenta — e é esse contexto que a desfusão redesenha. A aula seguinte desenha as técnicas. Para o aluno, a verificação final é a da raiz: diante do próximo pensamento absolutizado, consigo ver a cadeia verbal completa — literalidade, evitação e confirmação? Por fim, a compreensão fecha a aula ligando teoria a clínica: a linguagem compreendida é a raiz exposta — e
 
-alvo. Dessa forma, Compreender a linguagem, compreender — trabalhado aqui a partir de linguagem, literalidade e sofrimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Compreender a linguagem, compreender no contexto de linguagem, literalidade e sofrimento, o aluno amplia seu repertório de leitura
+a raiz exposta é o alvo. Investir tempo em Compreender a linguagem, compreender a raiz significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Compreender a linguagem, compreender a raiz, o aluno amplia seu repertório
 
-da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Compreender a linguagem, compreender, no estudo de linguagem, literalidade e sofrimento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Compreender a linguagem.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Compreender a linguagem, compreender a raiz significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Esse estudo
 
-compreender, como se faz em linguagem, literalidade e sofrimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Compreender a linguagem, compreender em linguagem, literalidade e sofrimento faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+merece continuidade. compreender, como se faz em linguagem, literalidade e sofrimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Compreender a linguagem, compreender em linguagem, literalidade e sofrimento faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,23 +89,23 @@ no contexto de linguagem, literalidade e sofrimento, o aluno amplia seu repertó
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de linguagem, literalidade e sofrimento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em linguagem, literalidade e sofrimento.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em linguagem, literalidade e sofrimento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`TÉCNICAS DE DESFUSÃO
+  `TÉCNICAS DE DESFUSÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DESFAZER A LITERALIDADE QUE PRENDE
 
-Técnicas de desfusão — repetição de palavras, imagens de pensamentos, metáforas, humor — desfazem a literalidade que prende. A aula apresenta o repertório de técnicas, critérios de aplicação e cuidados para não banalizar experiências. Desfusão bem aplicada alivia — e alívio liberado abre espaço para viver. Técnicas de desfusão — repetição de palavras, imagens de pensamentos, metáforas, humor — desfazem a literalidade que prende.
+Técnicas de desfusão — repetição de palavras, imagens de pensamentos, metáforas, humor — desfazem a literalidade que prende. A aula apresenta o repertório de técnicas, critérios de aplicação e cuidados para não banalizar experiências. Desfusão bem aplicada alivia — e alívio liberado abre espaço para viver. Com método, observação metódica reduz riscos desnecessários no atendimento com método de forma consistente ao
 
-Essa é a enumeração inaugural do texto-base, e seus quatro formatos formam o repertório que desfaz o governo da frase. A repetição de palavras é o primeiro formato: a palavra do pensamento repetida até a sua função verbal se expor — o som resta, o significado literal enfraquece, a palavra volta a ser palavra. As imagens de pensamentos são o
+longo do tempo. Essa é a enumeração inaugural do texto-base, e seus quatro formatos formam o repertório que desfaz o governo da frase. A repetição de palavras é o primeiro formato: a palavra do pensamento repetida até a sua função verbal se expor — o som resta, o significado literal enfraquece, a palavra volta a ser palavra. As imagens de
 
-segundo: o pensamento visualizado como evento — a frase escrita numa folha, a nuvem que passa — a forma tornada visível em vez de invisivelmente obedecida. As metáforas são o terceiro: a imagem que redesenha a relação — o rio com as folhas, o céu com o clima — a postura instalada pela figura. E o humor é o quarto:
+pensamentos são o segundo: o pensamento visualizado como evento — a frase escrita numa folha, a nuvem que passa — a forma tornada visível em vez de invisivelmente obedecida. As metáforas são o terceiro: a imagem que redesenha a relação — o rio com as folhas, o céu com o clima — a postura instalada pela figura. E o humor
 
-o pensamento tomado com leveza — a voz engraçada do crítico interno — a literalidade quebrada pelo riso. Note que os quatro formatos compartilham o mesmo alvo: a função literal da palavra. Nenhum deles discute o conteúdo do pensamento — todos redesenham a relação com ele. Para o aluno, a pergunta inaugural diante do pensamento governante é a do formato: que técnica
+é o quarto: o pensamento tomado com leveza — a voz engraçada do crítico interno — a literalidade quebrada pelo riso. Note que os quatro formatos compartilham o mesmo alvo: a função literal da palavra. Nenhum deles discute o conteúdo do pensamento — todos redesenham a relação com ele. Para o aluno, a pergunta inaugural diante do pensamento governante é
 
-desfaz a literalidade deste pensamento — a repetição, a imagem, a metáfora ou o humor? Por fim, as técnicas ensinam que a literalidade se desfaz por formatos: repetir, imaginar, figurar e rir — o repertório desenha a palavra de volta a palavra. Dessa forma, Desfazer a literalidade que — trabalhado aqui a partir de técnicas de desfusão — deixa de ser apenas
+a do formato: que técnica desfaz a literalidade deste pensamento — a repetição, a imagem, a metáfora ou o humor? Por fim, as técnicas ensinam que a literalidade se desfaz por formatos: repetir, imaginar, figurar e rir — o repertório desenha a palavra de volta a palavra. Dessa forma, Desfazer a literalidade que prende deixa de ser apenas um conteúdo
 
-um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desfazer a literalidade que no contexto de técnicas de desfusão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Desfazer a literalidade que prende, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. UM REPERTÓRIO DE TÉCNICAS
 
@@ -137,31 +137,31 @@ prática mais consistente, porque organiza a observação, orienta a escuta e fa
 
 4. CUIDADOS PARA NÃO BANALIZAR EXPERIÊNCIAS
 
-Cuidados para não banalizar experiências completam o texto-base, e este tópico formula a cláusula de prudência do repertório: desfusão não é deboche. A banalização tem os seus sinais: a técnica aplicada ao sofrimento grave com leveza indevida — a dor real tratada como piada —; o humor usado para fugir do contato — a desfusão como nova forma de evitação —.
+Cuidados para não banalizar experiências completam o texto-base, e este tópico formula a cláusula de prudência do repertório: desfusão não é deboche. A banalização tem os seus sinais: a técnica aplicada ao sofrimento grave com leveza indevida — a dor real tratada como piada —; o humor usado para fugir do contato — a desfusão como nova forma de evitação —. e
 
-e a pessoa que se sente ridicularizada pelo gesto que devia libertá-la. O cuidado tem os sinais opostos: a técnica introduzida com a validação completa da dor — o pensamento é doloroso de verdade, e a palavra é o que a técnica toca —; o humor dosado pela relação — a leveza que a pessoa pode habitar —; e a desfusão sempre
+a pessoa que se sente ridicularizada pelo gesto que devia libertá-la. O cuidado tem os sinais opostos: a técnica introduzida com a validação completa da dor — o pensamento é doloroso de verdade, e a palavra é o que a técnica toca —; o humor dosado pela relação — a leveza que a pessoa pode habitar —; e a desfusão sempre acompanhada
 
-acompanhada da abertura: desfunde-se da palavra para contatar a experiência, e não para fugir dela. Note que o cuidado é a fronteira entre a desfusão e a evitação disfarçada: a técnica que evita o contato é a fuga com vocabulário novo. A validação é a moldura que distingue o gesto clínico da brincadeira. Para o aluno, a verificação é a do tom: a desfusão deste
+da abertura: desfunde-se da palavra para contatar a experiência, e não para fugir dela. Note que o cuidado é a fronteira entre a desfusão e a evitação disfarçada: a técnica que evita o contato é a fuga com vocabulário novo. A validação é a moldura que distingue o gesto clínico da brincadeira. Para o aluno, a verificação é a do tom: a
 
-caso é gesto terapêutico — ou deboche da própria dor? Por fim, os cuidados ensinam que desfusão sem banalizar é técnica com validação: a palavra tocada, a dor respeitada — a leveza precisa da moldura. Dessa forma, Cuidados para não banalizar — trabalhado aqui a partir de técnicas de desfusão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
+desfusão deste caso é gesto terapêutico — ou deboche da própria dor? Por fim, os cuidados ensinam que desfusão sem banalizar é técnica com validação: a palavra tocada, a dor respeitada — a leveza precisa da moldura. Dessa forma, Cuidados para não banalizar experiências deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a
 
-de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados para não banalizar no contexto de técnicas de desfusão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Cuidados para não banalizar, no estudo de técnicas de desfusão.
+leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Cuidados para não banalizar experiências, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Cuidados para não banalizar experiências com método de forma consistente. sustenta
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados para não banalizar, como se faz em técnicas de desfusão, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Cuidados para não banalizar experiências significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 5. ALÍVIO LIBERADO ABRE ESPAÇO PARA VIVER
 
-Desfusão bem aplicada alivia — e alívio liberado abre espaço para viver. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o produto da técnica não é o pensamento mudado — é a vida reaberta. O alívio se verifica nos sinais: o pensamento governante notado como evento —; o comportamento que continua apesar dele —; e
+Prática reflexiva melhora resultados ao longo do tempo ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o produto da técnica não é o pensamento mudado — é a vida reaberta. O alívio se verifica nos sinais: o pensamento governante notado como evento —; o comportamento que continua apesar dele —;
 
-o espaço interno que a literalidade ocupava inteiro, devolvido ao presente e à ação. Cada sinal corresponde a uma família funcionando: a palavra desarmada, a imagem externa, a metáfora habitada, o humor leve. Note que a tese fecha o arco com a aceitação do módulo anterior: a abertura contata a experiência; a desfusão desarma a linguagem que a governava — os dois processos receptivos se
+e o espaço interno que a literalidade ocupava inteiro, devolvido ao presente e à ação. Cada sinal corresponde a uma família funcionando: a palavra desarmada, a imagem externa, a metáfora habitada, o humor leve. Note que a tese fecha o arco com a aceitação do módulo anterior: a abertura contata a experiência; a desfusão desarma a linguagem que a governava — os dois processos
 
-completam. A aula seguinte desenha a relação que resulta desse trabalho: "tenho pensamentos". Para o aluno, a verificação final é a do espaço: diante do pensamento governante, a vida continuou — com o alívio verificado no comportamento seguinte? Por fim, o alívio libera e o espaço fecha a aula ligando técnica a vida: desfusão alivia o governo da frase — e a vida retorna ao
+receptivos se completam. A aula seguinte desenha a relação que resulta desse trabalho: "tenho pensamentos". Para o aluno, a verificação final é a do espaço: diante do pensamento governante, a vida continuou — com o alívio verificado no comportamento seguinte? Por fim, o alívio libera e o espaço fecha a aula ligando técnica a vida: desfusão alivia o governo da frase — e a
 
-espaço desocupado. Dessa forma, Alívio liberado abre espaço — trabalhado aqui a partir de técnicas de desfusão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Alívio liberado abre espaço no contexto de técnicas de desfusão, o aluno amplia seu repertório de leitura da
+vida retorna ao espaço desocupado. Dessa forma, Alívio liberado abre espaço para viver deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Alívio liberado abre espaço para viver, o aluno amplia seu repertório de leitura
 
-realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Alívio liberado abre espaço, no estudo de técnicas de desfusão, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Alívio liberado abre espaço, como
+da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Alívio liberado abre espaço para viver sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Investir tempo em Alívio liberado
 
-se faz em técnicas de desfusão, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. A compreensão de Alívio liberado abre espaço em técnicas de desfusão não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
+abre espaço para viver significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. A compreensão de Alívio liberado abre espaço para viver não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método.
 
 6. ATIVIDADE E LEITURA
 
@@ -176,37 +176,37 @@ leitura no contexto de técnicas de desfusão, o aluno amplia seu repertório de
 conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de técnicas de desfusão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de técnicas de desfusão.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em técnicas de desfusão que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`A RELAÇÃO COM OS PENSAMENTOS
+  `A RELAÇÃO COM OS PENSAMENTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O ALVO É A RELAÇÃO, NÃO O CONTEÚDO
 
-O alvo da desfusão não é o conteúdo dos pensamentos — é a relação com eles. A aula trabalha a mudança de "sou meus pensamentos" para "tenho pensamentos", com exercícios e aplicações cotidianas. Relação flexível com pensamentos é liberdade — e liberdade pratica escolhas melhores. O alvo da desfusão não é o conteúdo dos pensamentos — é a relação com eles.
+O alvo da desfusão não é o conteúdo dos pensamentos — é a relação com eles. A aula trabalha a mudança de "sou meus pensamentos" para "tenho pensamentos", com exercícios e aplicações cotidianas. Relação flexível com pensamentos é liberdade — e liberdade pratica escolhas melhores. Com método, cuidado contínuo traz clareza de forma consistente com registro cuidadoso ao longo do tempo. Essa é a
 
-Essa é a tese inaugural do texto-base, e sua distinção — conteúdo contra relação — é a definição exata do processo. O conteúdo é o primeiro polo da distinção: o que o pensamento diz — "não sou capaz", "algo terrível vai acontecer" — a frase com o seu tema e o seu veredicto. A relação é o segundo polo: como a pessoa se
+tese inaugural do texto-base, e sua distinção — conteúdo contra relação — é a definição exata do processo. O conteúdo é o primeiro polo da distinção: o que o pensamento diz — "não sou capaz", "algo terrível vai acontecer" — a frase com o seu tema e o seu veredicto. A relação é o segundo polo: como a pessoa se posiciona diante da frase
 
-posiciona diante da frase — obedecendo-a como fato, combatendo-a como inimiga ou notando-a como evento. O alvo é a relação porque o conteúdo é inesgotável: a mente verbal produz frases novas sem cessar — debater cada uma é a guerra infinita. A relação, ao contrário, é uma postura única diante de todas elas. Note que a distinção é a versão aplicada da ciência contextual: o
+— obedecendo-a como fato, combatendo-a como inimiga ou notando-a como evento. O alvo é a relação porque o conteúdo é inesgotável: a mente verbal produz frases novas sem cessar — debater cada uma é a guerra infinita. A relação, ao contrário, é uma postura única diante de todas elas. Note que a distinção é a versão aplicada da ciência contextual: o comportamento verbal é
 
-comportamento verbal é governado pelo contexto relacional — e é o contexto que se redesenha. O pensamento pode permanecer idêntico; o seu governo, não. Para o aluno, a pergunta inaugural diante do pensamento governante é a da relação: o trabalho endereça o que a frase diz — ou como a pessoa se posiciona diante dela? Por fim, o alvo ensina que desfusão mira a relação:
+governado pelo contexto relacional — e é o contexto que se redesenha. O pensamento pode permanecer idêntico; o seu governo, não. Para o aluno, a pergunta inaugural diante do pensamento governante é a da relação: o trabalho endereça o que a frase diz — ou como a pessoa se posiciona diante dela? Por fim, o alvo ensina que desfusão mira a relação: o
 
-o conteúdo fica — o governo muda. Dessa forma, O alvo é a — trabalhado aqui a partir de a relação com os — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O alvo é a no contexto de a relação com os, o
+conteúdo fica — o governo muda. Esse cuidado com O alvo é a relação, não o conteúdo sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar O alvo é a relação, não o conteúdo, o aluno amplia
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O alvo é a dentro de a relação com os também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em O alvo é a relação, não o conteúdo também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 2. DE SOU MEUS PENSAMENTOS PARA TENHO PENSAMENTOS
 
-A aula trabalha a mudança de "sou meus pensamentos" para "tenho pensamentos", e este tópico desenha a travessia: a identidade que se desidentifica da linguagem. O "sou meus pensamentos" é a posição inicial: a fusão completa — a pessoa é o que pensa, o pensamento negativo é um veredicto sobre o eu, a autocrítica é a descrição fiel da identidade. O "tenho pensamentos" é a
+A aula trabalha a mudança de "sou meus pensamentos" para "tenho pensamentos", e este tópico desenha a travessia: a identidade que se desidentifica da linguagem. O "sou meus pensamentos" é a posição inicial: a fusão completa — a pessoa é o que pensa, o pensamento negativo é um veredicto sobre o eu, a autocrítica é a descrição fiel da identidade. O "tenho pensamentos"
 
-posição construída: a pessoa nota a própria mente produzindo eventos — pensamentos que vêm e vão, palavras que soam, imagens que passam — sem que nenhum deles seja o eu. A travessia opera pelos exercícios do repertório anterior: a repetição que expõe a palavra como som, a imagem que externa a frase, a metáfora que instala o observador. Note que a travessia não é um
+é a posição construída: a pessoa nota a própria mente produzindo eventos — pensamentos que vêm e vão, palavras que soam, imagens que passam — sem que nenhum deles seja o eu. A travessia opera pelos exercícios do repertório anterior: a repetição que expõe a palavra como som, a imagem que externa a frase, a metáfora que instala o observador. Note que a
 
-argumento: ninguém é convencido de que tem pensamentos por uma explicação bem feita — a posição se constrói pela experiência repetida de notar a própria mente. A desfusão é um treino de perspectiva, e não uma tese. Para o aluno, o desenho declara a travessia por caso: a posição inicial mapeada, os exercícios de desidentificação e a verificação pela linguagem cotidiana — a pessoa que
+travessia não é um argumento: ninguém é convencido de que tem pensamentos por uma explicação bem feita — a posição se constrói pela experiência repetida de notar a própria mente. A desfusão é um treino de perspectiva, e não uma tese. Para o aluno, o desenho declara a travessia por caso: a posição inicial mapeada, os exercícios de desidentificação e a verificação pela
 
-passa a dizer "estou tendo o pensamento de que...". Por fim, a travessia ensina que a identidade se desidentifica da linguagem: de ser os pensamentos a tê-los — a perspectiva é o produto do treino. Dessa forma, De sou meus pensamentos — trabalhado aqui a partir de a relação com os — deixa de ser apenas um conteúdo da aula e se transforma em critério
+linguagem cotidiana — a pessoa que passa a dizer "estou tendo o pensamento de que...". Por fim, a travessia ensina que a identidade se desidentifica da linguagem: de ser os pensamentos a tê-los — a perspectiva é o produto do treino. Dessa forma, De sou meus pensamentos para tenho pensamentos deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar De sou meus pensamentos no contexto de a relação com os, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em De sou meus pensamentos, como se faz em
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar De sou meus pensamentos para tenho pensamentos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em De sou meus pensamentos para tenho
 
-a relação com os, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em a relação com os, De sou meus pensamentos será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
+pensamentos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Ao longo da formação em a relação com os, De sou meus pensamentos será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.
 
 3. EXERCÍCIOS DA RELAÇÃO FLEXÍVEL
 
@@ -238,7 +238,7 @@ a relação com os, significa construir uma base sólida para as próximas etapa
 
 5. RELAÇÃO FLEXÍVEL É LIBERDADE
 
-Relação flexível com pensamentos é liberdade — e liberdade pratica escolhas melhores. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a flexibilidade relacional é a condição da escolha livre. A liberdade se verifica na escolha: a pessoa que nota os próprios pensamentos sem obedecê-los dispõe do intervalo entre o pensamento
+Critério claro evita erros com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a flexibilidade relacional é a condição da escolha livre. A liberdade se verifica na escolha: a pessoa que nota os próprios pensamentos sem obedecê-los dispõe do intervalo entre o pensamento
 
 e a ação — e é nesse intervalo que as escolhas acontecem. As escolhas melhores se verificam no comportamento: orientado pelos valores, e não pelos veredictos da mente verbal — a decisão tomada pela situação e pelo que importa, com o pensamento presente e desarmado. Note que a tese fecha o arco com a flexibilidade do módulo primeiro: a desfusão
 
@@ -263,13 +263,13 @@ Ao aprofundar Atividade e leitura no contexto de a relação com os, o aluno amp
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de a relação com os também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de a relação com os.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em a relação com os que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`APLICAÇÕES PRÁTICAS
+  `APLICAÇÕES PRÁTICAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DESFUSÃO POR QUEIXA
 
-Desfusão se aplica a ansiedade, autocobrança, ruminação, medos e autocríticas. A aula apresenta aplicações por queixa, exemplos de condução e integração com os demais processos da ACT. Aplicação prática é a prova do método — e métodos provados sustentam práticas. Desfusão se aplica a ansiedade, autocobrança, ruminação, medos e autocríticas. Essa é a enumeração inaugural do texto-base, e seus cinco
+Desfusão se aplica a ansiedade, autocobrança, ruminação, medos e autocríticas. A aula apresenta aplicações por queixa, exemplos de condução e integração com os demais processos da ACT. Aplicação prática é a prova do método — e métodos provados sustentam práticas. Registro cuidadoso sustenta decisões clínicas com método de forma consistente. Essa é a enumeração inaugural do texto-base, e seus cinco
 
 territórios formam o mapa de aplicações que esta aula detalha. A ansiedade é o primeiro território: os pensamentos de antecipação catastrófica desfused como previsões — notados como eventos verbais, e não como relatórios do futuro. A autocobrança é o segundo: as regras absolutas de desempenho desarmadas como comandos — a exigência interna ouvida como voz, e não como lei. A
 
@@ -283,31 +283,31 @@ o aluno amplia seu repertório de leitura da realidade clínica e passa a reconh
 
 2. APLICAÇÕES EM ANSIEDADE E AUTOCRÍTICA
 
-Aplicações por queixa são o núcleo do texto-base, e este tópico detalha os dois primeiros territórios na sua condução. Na ansiedade, a condução desarma a previsão: o pensamento catastrófico é notado como evento verbal — "estou tendo a ideia de que algo terrível vai acontecer" — e a técnica correspondente — a repetição da palavra temida, a imagem da previsão como nuvem — devolve à
+Aplicações por queixa são o núcleo do texto-base, e este tópico detalha os dois primeiros territórios na sua condução. Na ansiedade, a condução desarma a previsão: o pensamento catastrófico é notado como evento verbal — "estou tendo a ideia de que algo terrível vai acontecer" — e a técnica correspondente — a repetição da palavra temida, a imagem da previsão como nuvem
 
-frase a sua condição de frase. A pessoa age pela situação real, com a previsão presente e desarmada. Na autocrítica, a condução desarma o veredicto: a voz acusadora é ouvida como personagem — a repetição engraçada, a imagem externa do crítico — e a identidade se desidentifica da acusação: "tenho o pensamento de que sou incapaz" deixa de ser a sentença e passa a ser
+— devolve à frase a sua condição de frase. A pessoa age pela situação real, com a previsão presente e desarmada. Na autocrítica, a condução desarma o veredicto: a voz acusadora é ouvida como personagem — a repetição engraçada, a imagem externa do crítico — e a identidade se desidentifica da acusação: "tenho o pensamento de que sou incapaz" deixa de ser
 
-o evento notado. Note que as duas conduções têm a sua moldura comum: a validação da dor que os pensamentos carregam — a desfusão toca a palavra, nunca a experiência. O cuidado antitético da aula de técnicas permanece como a fronteira de todas as aplicações. Para o aluno, a condução declara: o pensamento-alvo de cada território, a técnica correspondente e a verificação pelo comportamento seguinte.
+a sentença e passa a ser o evento notado. Note que as duas conduções têm a sua moldura comum: a validação da dor que os pensamentos carregam — a desfusão toca a palavra, nunca a experiência. O cuidado antitético da aula de técnicas permanece como a fronteira de todas as aplicações. Para o aluno, a condução declara: o pensamento-alvo de cada território,
 
-Por fim, as aplicações ensinam que ansiedade e autocrítica se desfazem pelo mesmo gesto: a previsão e o veredicto notados como eventos — a literalidade cai nos dois territórios. Dessa forma, Aplicações em ansiedade e — trabalhado aqui a partir de aplicações práticas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
+a técnica correspondente e a verificação pelo comportamento seguinte. Por fim, as aplicações ensinam que ansiedade e autocrítica se desfazem pelo mesmo gesto: a previsão e o veredicto notados como eventos — a literalidade cai nos dois territórios. Dessa forma, Aplicações em ansiedade e autocrítica deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações em ansiedade e no contexto de aplicações práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Aplicações em ansiedade e, como se faz em aplicações práticas.
+a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações em ansiedade e autocrítica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Aplicações em ansiedade e autocrítica com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Aplicações em ansiedade e dentro de aplicações práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Aplicações em ansiedade e autocrítica também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 3. APLICAÇÕES EM RUMINAÇÃO E MEDOS
 
-Ruminação e medos são os territórios restantes da enumeração, e este tópico desenha as suas conduções. Na ruminação, a condução nota o disco: o pensamento repetitivo é percebido como o loop que gira — a nomeação do processo ("estou ruminando") interrompe o seguimento automático, e a atenção retorna ao presente ou à ação valorizada. O alvo não é o tema ruminado —
+Ruminação e medos são os territórios restantes da enumeração, e este tópico desenha as suas conduções. Na ruminação, a condução nota o disco: o pensamento repetitivo é percebido como o loop que gira — a nomeação do processo ("estou ruminando") interrompe o seguimento automático, e a atenção retorna ao presente ou à ação valorizada. O alvo não é o tema ruminado
 
-é a fusão com o processo. Nos medos, a condução desarma o pensamento temido: a frase que amedronta é contatada como palavra — repetida, imaginada, ouvida com a voz alterada — até a sua função de ameaça literal enfraquecer e o pensamento voltar a ser apenas pensamento. O medo da própria mente cede à medida que a mente é notada como produtora de eventos.
+— é a fusão com o processo. Nos medos, a condução desarma o pensamento temido: a frase que amedronta é contatada como palavra — repetida, imaginada, ouvida com a voz alterada — até a sua função de ameaça literal enfraquecer e o pensamento voltar a ser apenas pensamento. O medo da própria mente cede à medida que a mente é notada
 
-Note que as duas conduções têm a sua articulação com a abertura: desfunde-se do pensamento para poder contatá-lo — a relação flexível é a condição do contato sem inundação. Os processos receptivos trabalham juntos, como a aula dos seis processos ensinou. Para o aluno, o desenho declara: o loop da ruminação nomeado, o pensamento temido contatado e as verificações correspondentes — os
+como produtora de eventos. Note que as duas conduções têm a sua articulação com a abertura: desfunde-se do pensamento para poder contatá-lo — a relação flexível é a condição do contato sem inundação. Os processos receptivos trabalham juntos, como a aula dos seis processos ensinou. Para o aluno, o desenho declara: o loop da ruminação nomeado, o pensamento temido contatado e
 
-dois territórios tornados prática. Por fim, ruminação e medos ensinam que o processo se desfunde junto com o conteúdo: notar o girar e o temer — a mente volta a ser eventos. Dessa forma, Aplicações em ruminação e — trabalhado aqui a partir de aplicações práticas — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
+as verificações correspondentes — os dois territórios tornados prática. Por fim, ruminação e medos ensinam que o processo se desfunde junto com o conteúdo: notar o girar e o temer — a mente volta a ser eventos. Dessa forma, Aplicações em ruminação e medos deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações em ruminação e no contexto de aplicações práticas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aplicações em ruminação e, no estudo de aplicações práticas.
+a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações em ruminação e medos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Aplicações em ruminação e medos ao longo do tempo. sustenta
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aplicações em ruminação e, como se faz em aplicações práticas, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aplicações em ruminação e medos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 4. EXEMPLOS DE CONDUÇÃO
 
@@ -325,7 +325,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. A PROVA DO MÉTODO
 
-Aplicação prática é a prova do método — e métodos provados sustentam práticas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a desfusão se prova aplicando-se, território a território. A prova se verifica nos sinais: as cinco queixas oferecidas ao mesmo repertório com a postura comum —; as conduções registradas nos diários com os
+Cuidado contínuo traz clareza com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a desfusão se prova aplicando-se, território a território. A prova se verifica nos sinais: as cinco queixas oferecidas ao mesmo repertório com a postura comum —; as conduções registradas nos diários com os
 
 efeitos verificados —; e a relação flexível transferida para os contextos que o terapeuta nunca viu. Cada sinal corresponde a um território aplicado: a ansiedade desarmado, a ruminação notado, o medo contatado, a autocrítica leve. Note que a tese fecha o arco com o repertório de técnicas: o método provado é o repertório aplicado com critérios e cuidados — a técnica sem a aplicação é
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de aplicações práticas, o aluno
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de aplicações práticas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de aplicações práticas.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em aplicações práticas que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`DESFUSÃO E COMUNICAÇÃO
+  `DESFUSÃO E COMUNICAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DIZER SEM ABSOLUTIZAR
 
-Desfusão melhora comunicação: dizer "estou tendo a ideia de que..." em vez de afirmar verdades absolutas, escutar sem literalizar. A aula trabalha o uso comunicacional da desfusão em relações e contextos profissionais. Comunicar com desfusão é comunicar com precisão — e precisão reduz conflitos. Desfusão melhora comunicação: dizer "estou tendo a ideia de que..." em vez de afirmar verdades absolutas, escutar sem literalizar.
+Desfusão melhora comunicação: dizer "estou tendo a ideia de que..." em vez de afirmar verdades absolutas, escutar sem literalizar. A aula trabalha o uso comunicacional da desfusão em relações e contextos profissionais. Comunicar com desfusão é comunicar com precisão — e precisão reduz conflitos. O registro cuidadoso das sessões sustenta a memória do processo e qualifica as decisões seguintes ao longo do tempo.
 
 Essa é a enumeração inaugural do texto-base, e seus dois gestos — falar sem absolutizar e escutar sem literalizar — formam o uso comunicacional do processo. O falar sem absolutizar é o primeiro gesto: a frase interna partilhada com a sua moldura de evento — "estou tendo a ideia de que você está irritado" em vez de "você está irritado" — a hipótese
 
@@ -412,7 +412,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. PRECISÃO REDUZ CONFLITOS
 
-Comunicar com desfusão é comunicar com precisão — e precisão reduz conflitos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de desfusão inteiro. A redução de conflitos se verifica nos sinais: as conversas que terminam em hipóteses negociáveis, e não em veredictos opostos —; as relações que sobrevivem às divergências porque nenhuma
+Registro cuidadoso sustenta decisões clínicas de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de desfusão inteiro. A redução de conflitos se verifica nos sinais: as conversas que terminam em hipóteses negociáveis, e não em veredictos opostos —; as relações que sobrevivem às divergências porque nenhuma
 
 das partes absolutizou a sua mente —; e o trabalho que volta a falar de tarefas, e não de intenções presumidas. Cada sinal corresponde a um gesto da gramática funcionando: falar nomeando, escutar notando. Note que a tese fecha o arco do módulo: da literalidade à desfusão, das técnicas à relação, das aplicações à comunicação — o sistema completo é a liberdade diante da própria
 
@@ -436,5 +436,5 @@ e leitura no contexto de desfusão e comunicação, o aluno amplia seu repertór
 
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de desfusão e comunicação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em desfusão e comunicação.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em desfusão e comunicação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em desfusão e comunicação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

@@ -87,7 +87,6 @@ Parentes necessitados e desconhecidos necessitados comunica valores de solidarie
 generosas familiares concretas internalizam disposições compassivas através de experiências emocionais diretas vivenciadas conjuntamente com adultos responsáveis durante visitas solidárias realizadas a. Respeito às diferenças entre membros familiares praticado através de escutas tolerantes dirigidas a opiniões. Gostos e ritmos pessoais divergentes existentes entre gerações conviventes naquela residência familiar compartilhada permanentemente através de rotinas educativas equilibradas aplicadas sistematicamente entre parentes próximos participantes
 
 de. Biografias relacionais interligadas através de diversidades individuais respeitadas cotidianamente entre familiares conviventes naquela unidade doméstica específica organizada através de valores democráticos aplicados domesticamente entre gerações participantes. Famílias que toleram divergências de gostos musicais. Escolhas profissionais e ritmos de vida entre membros conviventes constroem climas domésticos pluralistas nos quais crianças aprendem respeitos às diversidades humanas através de modelagens parentais aplicadas.`,
-
   `TRABALHO E REUNIÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -170,12 +169,11 @@ questionamentos respeitosos entre colegas participantes daquelas deliberações.
 
 comportamentos seguidas de impactos concretos sobre trabalhos coletivos realizados conjuntamente. Pergunte quais circunstâncias situacionais produziram aqueles comportamentos observados durante interações laborais recentes realizadas entre colegas participantes. Escute explicações completas sem interrupções permitindo contextos invisíveis que influenciaram comportamentos durante aquelas implementações coletivas realizadas. Registre acordos comportamentais construídos durante aquelas conversas privadas observando cumprimentos posteriores realizados pelo colega participante daquela interação avaliativa.
 
-Conflitos processuais recorrentes merecem análises coletivas entre equipes afetadas por falhas repetidas observadas. Falhas repetidas frequentemente nascem de aprovações centralizadas demais ou comunicações departamentais deficientes entre equipes interligadas. Analise gargalos recorrentes mapeando etapas onde atrasos se concentram sistematicamente ao longo daqueles projetos compartilhados específicos. Proponha redesenhos processuais simples testados em pequena escala antes de alterações organizacionais amplas realizadas institucionalmente entre
+Conflitos processuais recorrentes merecem análises coletivas entre equipes afetadas por falhas repetidas observadas. Falhas repetidas frequentemente nascem de aprovações centralizadas demais ou comunicações departamentais deficientes entre equipes interligadas. Análise gargalos recorrentes mapeando etapas onde atrasos se concentram sistematicamente ao longo daqueles projetos compartilhados específicos. Proponha redesenhos processuais simples testados em pequena escala antes de alterações organizacionais amplas realizadas institucionalmente entre
 
 equipes participantes. Registre melhorias processuais obtidas através daquelas análises coletivas comparando tempos de execução anteriores e posteriores àqueles redesenhos aplicados sistematicamente. Mediações realizadas por terceiros neutros ajudam quando diálogos diretos entre as partes envolvidas permanecem bloqueados. Mediadores experientes conduzem conversas através de escutas alternadas que reduzem interrupções defensivas frequentes entre interlocutores tensionados participantes daquelas interações difíceis realizadas. Escolha mediadores respeitados
 
 pelas duas partes envolvidas naqueles conflitos laborais específicos observados durante interações profissionais cotidianas compartilhadas entre colegas conviventes naquela organização frequentada regularmente por você. Prepare a sua versão dos fatos em frases curtas e verificáveis antes daquelas sessões de mediação realizadas com terceiros neutros convidados a facilitarem aquelas conversas difíceis. Importantes entre partes divergentes participantes daqueles conflitos laborais específicos analisados conjuntamente.`,
-
   `AMIZADES E COMUNIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ vivida integralmente dedicada entre responsabilidades familiares. Redes de apoio
 importantes participantes daquelas redes relacionais territoriais mantidas através de constâncias participativas demonstradas repetidamente entre moradores responsáveis pela. Qualidade daquelas vidas comunitárias compartilhadas cotidianamente entre gerações participantes daquelas localidades residenciais específicas analisadas detalhadamente por você através de observações sociais continuadas aplicadas às dinâmicas participativas. Emergentes naquela vizinhança frequentada diariamente por você ao longo da sua experiência comunitária acumulada incorporada àquelas associações
 
 territoriais específicas compartilhadas entre pessoas significativas importantes participantes daquelas. Redes relacionais comunitárias mantidas através de constâncias cidadania demonstradas repetidamente entre moradores conviventes ao longo de anos de participação aplicada consistentemente entre vizinhos próximos responsáveis pela. Qualidade daquelas convivências urbanas compartilhadas cotidianamente entre gerações participantes daquelas localidades residenciais específicas frequentadas diariamente por famílias inteiras conviventes ao longo de décadas vindouras construídas coletivamente.`,
-
   `REDES SOCIAIS COM CONSCIÊNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ plataformas sociais contemporâneas frequentadas diariamente por audiências num
 daquelas redes globais conectadas. Pesquisas prévias simples sobre normas culturais de públicos específicos orientam formulações comunicativas adequadas àquelas audiências internacionais numerosas conectadas através daquelas plataformas digitais globais modernas frequentes. Presença digital construída ao longo de anos torna-se patrimônio reputacional valioso para carreiras contemporâneas. Históricos digitais acessíveis demonstram valores, competências e integridades através de interações públicas registradas sistematicamente ao longo de
 
 trajetórias profissionais compartilhadas digitalmente. Avaliadores futuros consultam registros digitais públicos antes de decisões profissionais importantes sobre candidatos conectados através daquelas plataformas tecnológicas globais modernas frequentes. Revise anualmente a sua presença digital pública buscando o seu próprio nome em plataformas sociais contemporâneas frequentes. Remova ou corrija publicamente conteúdos antigos incompatíveis com valores atuais seus identificados durante aquela revisão anual sistemática realizada.`,
-
   `IMPASSES E DISCORDÂNCIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ brigas domésticas constroem culturas relacionais maduras aplicadas através de 
 
 gerações conviventes através de rotinas educativas aplicadas sempre entre parentes responsáveis por modelagens. Comportamentais consistentes oferecidas sempre às crianças vistoras atentas daquelas trocas domésticas valiosas feitas juntas entre familiares próximos participantes daquelas convivências prolongadas mantidas através de diálogos respeitosos. Desenvolvidos gradualmente ao longo de anos divididos entre gerações conviventes naquela residência familiar certa organizada através de limites claros combinados com afeto constante
 
-demonstrado repetidamente entre parentes participantes de biografias relacionais interligadas profundamente. Crianças testemunhas de reparos parentais sinceros internalizam resoluções pacíficas de conflitos através de modelagens vistas cotidianamente durante trocas domésticas valiosas feitas juntas entre pais responsáveis e. Filhos aprendizes conviventes naquela residência familiar dividida sempre através de rotinas educativas equilibradas aplicadas sempre entre gerações participantes de convivências familiares prolongadas feitas através de diálogos.`,
+demonstrado repetidamente entre parentes participantes de biografias relacionais interligadas profundamente. Crianças testemunhas de reparos parentais sinceros internalizam resoluções pacíficas de conflitos através de modelagens vistas cotidianamente durante trocas domésticas valiosas feitas juntas entre pais responsáveis e. Filhos aprendizes conviventes naquela residência familiar dividida sempre através de rotinas educativas equilibradas aplicadas sempre entre gerações participantes de convivências familiares prolongadas feitas através de diálogos.`
 ];

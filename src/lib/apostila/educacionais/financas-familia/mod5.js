@@ -87,7 +87,6 @@ pequeno o bastante para caber com folga já no primeiro mês. Registrem na pasta
 Guarde esse combinado junto dos números da reserva, para ser consultado nos momentos de decisão sob pressão. Ao final do exercício, a família terá um sistema completo de proteção funcionando: número calculado, meta definida, conta separada, aporte automatizado e regras claras de uso e reposição. Simulem ainda, em uma conversa rápida de dez minutos, um imprevisto típico da realidade da família, como
 
 um conserto urgente ou um mês de renda reduzida. Percorram juntos, em voz alta, como a reserva seria acionada, quais despesas seriam cortadas temporariamente e qual seria o plano de reposição dos valores utilizados. Esse ensaio verbal transforma um sistema abstrato de proteção em uma sequência conhecida de ações, que a família executará com muito mais calma quando o imprevisto real finalmente aparecer um dia.`,
-
   `CRÉDITO, EMPRÉSTIMO E CUIDADO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ pasta de finanças, em ordem de vencimento. Ao final do exercício, a família s
 Créditos com juros baixos e parcelas confortáveis podem permanecer sem culpa alguma, desde que o comprometimento total continue dentro do teto prudente da casa. Já os compromissos de custo alto ou prazo sufocante merecem ação imediata, começando pela renegociação daquele que mais pesa no orçamento mensal. Ao final da auditoria, estabeleçam um ritual mensal simples de conferência: somar todas as parcelas ativas.
 
 comparar com o teto de comprometimento e registrar qualquer compromisso novo antes que ele seja assumido. Esse ritual de poucos minutos mantém a casa permanentemente consciente do próprio nível de endividamento, impedindo o acúmulo invisível que produz crises silenciosas. Com o quadro completo atualizado e o ritual instalado, a família passa a usar crédito como ferramenta deliberada, e não como improviso recorrente.`,
-
   `EDUCAÇÃO FINANCEIRA DOS FILHOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ revistos nesse encontro com a mesma naturalidade de uma conversa sobre escola, s
 a principal qualidade financeira que desejam ver desenvolvida nele até a vida adulta. Essa frase simples serve como bússola para futuras conversas e decisões educativas, lembrando a família do destino de longo prazo por trás de cada pequena prática do presente. Guardada na pasta junto do plano por idade, ela transforma intenções difusas em um projeto familiar concreto e acompanhável ao longo dos anos.
 
 Registrem ainda, na mesma folha, a data da próxima conversa financeira com cada filho e o tema dela. Datas escritas transformam intenções educativas em compromissos de calendário, ao lado de escola, saúde e outras obrigações da casa. Com datas e temas registrados, a educação financeira dos filhos passa a acontecer com regularidade, e não apenas quando surge inspiração no momento.`,
-
   `PLANEJAMENTO DE LONGO PRAZO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ Registrem nessa mesma folha a data de hoje como marco oficial do início do plan
 filhos na medida adequada a cada idade, explicando em linguagem simples o que a família está construindo e por quê. Crianças podem entender metas visuais de poupança para a casa; adolescentes conseguem acompanhar a lógica dos aportes e dos prazos com crescente profundidade. Ao final, celebrem juntos o primeiro aporte de longo prazo realizado, marcando o momento como o nascimento oficial de um patrimônio familiar
 
 construído com método, conversa e paciência. Marquem ainda nesta semana a primeira conferência mensal do mapa, encontro breve para comparar aportes realizados com o plano desenhado. Essa conferência inaugural instala o ritmo que sustentará o planejamento por anos, impedindo que a folha vire um plano correto, porém abandonado. Ao final, atualizem os números e celebrem juntos o primeiro mês de construção do futuro da família.`,
-
   `PROSPERIDADE COM TRANQUILIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ com datas e responsáveis, exatamente como fizeram com os compromissos dos tempo
 
 reabram padrões de consumo impulsivo recém-superados: a festa deve ser tão consciente quanto o caminho que a tornou possível. Celebrem com a certeza tranquila de quem construiu, tijolo por tijolo, uma relação próspera e honesta com o dinheiro, capaz de sustentar a vida que a própria família escolheu viver. Escrevam ainda, antes de encerrar o encontro, uma breve carta da família ao seu eu futuro.
 
-para ser relida na revisão anual do próximo ano. Nela cabem os compromissos assumidos nesta fase próspera, os medos que ficaram para trás e os sonhos que a família escolheu perseguir com os recursos agora organizados. Guardem a carta na primeira página da pasta de finanças, onde será encontrada por qualquer membro da família nos momentos de dúvida sobre o rumo construído em conjunto.`,
+para ser relida na revisão anual do próximo ano. Nela cabem os compromissos assumidos nesta fase próspera, os medos que ficaram para trás e os sonhos que a família escolheu perseguir com os recursos agora organizados. Guardem a carta na primeira página da pasta de finanças, onde será encontrada por qualquer membro da família nos momentos de dúvida sobre o rumo construído em conjunto.`
 ];

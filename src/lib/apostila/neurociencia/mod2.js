@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`BASES NEURAIS DA APRENDIZAGEM
+  `BASES NEURAIS DA APRENDIZAGEM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -64,7 +64,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. REMODELAR MELHOR COM MÉTODO
 
-Aprender é remodelar circuitos — e treinar com método remodela melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método é a diferença entre a experiência e a aprendizagem. O remodelar melhor se verifica nos sinais: os circuitos modificados pela prática combinada com relevância e repetição —; as três estações trabalhando na divisão desenhada
+Registro cuidadoso sustenta decisões clínicas com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método é a diferença entre a experiência e a aprendizagem. O remodelar melhor se verifica nos sinais: os circuitos modificados pela prática combinada com relevância e repetição —; as três estações trabalhando na divisão desenhada
 
 do treino —; e os princípios de espaçamento, recuperação e sono governando o plano inteiro. Cada sinal corresponde a um gesto funcionando: ativar, distribuir, consolidar. Note que a tese fecha o arco com a definição inaugural: a aprendizagem modificando conexões neurais é exatamente o remodelar que o fecho promete — a tese e o método são o mesmo desenho visto da biologia e do treino.
 
@@ -89,23 +89,23 @@ a condução do trabalho profissional. Ao aprofundar Atividade e leitura no cont
 observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de bases neurais da aprendizagem, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em
 
 bases neurais da aprendizagem, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em bases neurais da aprendizagem que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`MEMÓRIA: TIPOS E PROCESSOS
+  `MEMÓRIA: TIPOS E PROCESSOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. SISTEMAS COM CIRCUITOS E TEMPOS PRÓPRIOS
 
-Memória se organiza em sistemas — declarativa, procedural, de trabalho, emocional — com circuitos e tempos próprios. A aula apresenta os tipos, processos de codificação, consolidação e recuperação, e evidências de estudos clássicos e contemporâneos. Conhecer sistemas de memória orienta práticas de ensino e cuidado. Memória se organiza em sistemas — declarativa, procedural, de trabalho, emocional — com circuitos e tempos próprios.
+Memória se organiza em sistemas — declarativa, procedural, de trabalho, emocional — com circuitos e tempos próprios ao longo do tempo. A aula apresenta os tipos, processos de codificação, consolidação e recuperação, e evidências de estudos clássicos e contemporâneos. Conhecer sistemas de memória orienta práticas de ensino e cuidado. Formação continuada sustenta o exercício profissional diário de forma consistente com registro
 
-Essa é a definição inaugural do texto-base, e a sua enumeração quádrupla forma o mapa dos sistemas que guardam a experiência. A declarativa é o primeiro sistema: os fatos e os episódios guardados com o seu contexto — o que se sabe dizer sobre o que viveu. A procedural é o segundo sistema: os gestos e os hábitos guardados no gesto
+cuidadoso ao longo do tempo. Essa é a definição inaugural do texto-base, e a sua enumeração quádrupla forma o mapa dos sistemas que guardam a experiência. A declarativa é o primeiro sistema: os fatos e os episódios guardados com o seu contexto — o que se sabe dizer sobre o que viveu. A procedural é o segundo sistema: os gestos e
 
-— o que se sabe fazer sem conseguir dizer. A de trabalho é o terceiro sistema: a bancada imediata da mente — o que se sustenta por segundos enquanto se usa. E a emocional é o quarto sistema: as marcas afetivas dos encontros — o que o corpo aprendeu a temer ou buscar. Os quatro sistemas juntos são a memória organizada completa.
+os hábitos guardados no gesto — o que se sabe fazer sem conseguir dizer. A de trabalho é o terceiro sistema: a bancada imediata da mente — o que se sustenta por segundos enquanto se usa. E a emocional é o quarto sistema: as marcas afetivas dos encontros — o que o corpo aprendeu a temer ou buscar. Os quatro sistemas
 
-Note que a enumeração funda a aula: os tipos, os processos de codificação, consolidação e recuperação, e as evidências de estudos clássicos e contemporâneos são os gestos desdobrados. A aula inteira é o desenho dos sistemas e dos seus processos. Para o aluno, a pergunta inaugural diante do que foi aprendido é a do sistema: qual deles guarda este conteúdo
+juntos são a memória organizada completa. Note que a enumeração funda a aula: os tipos, os processos de codificação, consolidação e recuperação, e as evidências de estudos clássicos e contemporâneos são os gestos desdobrados. A aula inteira é o desenho dos sistemas e dos seus processos. Para o aluno, a pergunta inaugural diante do que foi aprendido é a do
 
-— com o circuito e o tempo correspondentes nomeados? Por fim, a memória ensina que lembrar é sistema: quatro guardas com tempos próprios — cada conteúdo mora no sistema desenhado para o seu tipo de duração. Dessa forma, Sistemas com circuitos e — trabalhado aqui a partir de memória: tipos e processos — deixa de ser apenas um conteúdo da
+sistema: qual deles guarda este conteúdo — com o circuito e o tempo correspondentes nomeados? Por fim, a memória ensina que lembrar é sistema: quatro guardas com tempos próprios — cada conteúdo mora no sistema desenhado para o seu tipo de duração. Dessa forma, Sistemas com circuitos e tempos próprios deixa de ser apenas um conteúdo da aula e se
 
-aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sistemas com circuitos e no contexto de memória: tipos e processos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Sistemas com circuitos e tempos próprios, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. TIPOS E SEUS CIRCUITOS
 
@@ -151,7 +151,7 @@ tempo em Evidências clássicas e contemporâneas, como se faz em memória: tipo
 
 5. ORIENTAR ENSINO E CUIDADO
 
-Conhecer sistemas de memória orienta práticas de ensino e cuidado. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é a prescrição. A orientação se verifica nos sinais: o ensino desenhando a codificação com a atenção e a relevância dos sistemas —; o cuidado respeitando os tempos próprios de
+Estudo contínuo qualifica a prática profissional ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é a prescrição. A orientação se verifica nos sinais: o ensino desenhando a codificação com a atenção e a relevância dos sistemas —; o cuidado respeitando os tempos próprios de
 
 cada guarda no acompanhamento —; e as práticas escolhidas pelo sistema que o conteúdo precisa habitar. Cada sinal corresponde a um sistema sendo respeitado na sua morada: o declarativo consolidado, o procedural repetido, o de trabalho protegido. Note que a tese fecha o arco com a definição inaugural: os quatro sistemas com circuitos e tempos próprios são exatamente a orientação
 
@@ -176,13 +176,13 @@ critério permanente de qualidade para a leitura, o planejamento e a condução 
 processos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de memória: tipos e processos, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 Investir tempo em Atividade e leitura, como se faz em memória: tipos e processos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Atividade e leitura em memória: tipos e processos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-`CONDICIONAMENTO E CIRCUITOS CEREBRAIS
+  `CONDICIONAMENTO E CIRCUITOS CEREBRAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. BASES NEURAIS MAPEADAS
 
-Condicionamento clássico e operante têm bases neurais mapeadas — amígdala, estriado, cerebelo, vias dopaminérgicas. A aula apresenta os circuitos do condicionamento, suas implicações para terapias comportamentais e aplicações clínicas. Condicionamento compreendido em nível neural é intervenção de precisão. Circuitos mapeados orientam intervenções comportamentais precisas. Condicionamento clássico e operante têm bases neurais mapeadas — amígdala, estriado, cerebelo, vias dopaminérgicas. Essa é
+Condicionamento clássico e operante têm bases neurais mapeadas — amígdala, estriado, cerebelo, vias dopaminérgicas. A aula apresenta os circuitos do condicionamento, suas implicações para terapias comportamentais e aplicações clínicas. Condicionamento compreendido em nível neural é intervenção de precisão. Circuitos mapeados orientam intervenções comportamentais precisas. A prática consistente resulta de supervisão, estudo e reflexão com método de forma consistente. Essa é
 
 a enumeração inaugural do texto-base, e os seus quatro territórios formam o mapa neural do condicionamento. A amígdala é o primeiro território: o aprendizado emocional do pareamento — o sinal que prevê o perigo ou a recompensa ganhando o poder de disparar a resposta. O estriado é o segundo território: o reforço do operante executado — o comportamento seguido da
 
@@ -196,17 +196,17 @@ da aula e se transforma em critério permanente de qualidade para a leitura, o p
 
 2. CIRCUITOS DO CLÁSSICO E DO OPERANTE
 
-A aula apresenta os circuitos do condicionamento, e este tópico desenha os dois grandes circuitos na sua mecânica de pareamento. O clássico percorre os seus gestos: o sinal neutro pareado ao evento — a amígdala e o cerebelo gravando a previsão conjuntamente —; e a resposta condicionada disparada pelo sinal — o corpo respondendo ao anúncio como responderia ao evento.
+A aula apresenta os circuitos do condicionamento, e este tópico desenha os dois grandes circuitos na sua mecânica de pareamento ao longo do tempo. O clássico percorre os seus gestos: o sinal neutro pareado ao evento — a amígdala e o cerebelo gravando a previsão conjuntamente —; e a resposta condicionada disparada pelo sinal — o corpo respondendo ao anúncio como
 
-O operante percorre os seus gestos: o comportamento seguido da consequência — o estriado e as vias dopaminérgicas esculpindo a frequência do gesto —; e a extinção desenhada — a consequência retirada e o circuito enfraquecendo pela depressão sináptica. Cada circuito é a associação em sua forma neural: prever dispara, consequenciar esculpe. Note que os dois circuitos são as duas
+responderia ao evento. O operante percorre os seus gestos: o comportamento seguido da consequência — o estriado e as vias dopaminérgicas esculpindo a frequência do gesto —; e a extinção desenhada — a consequência retirada e o circuito enfraquecendo pela depressão sináptica. Cada circuito é a associação em sua forma neural: prever dispara, consequenciar esculpe. Note que os dois circuitos são
 
-grandes aprendizagens associativas do curso de comportamento em sua forma cerebral: o pareamento clássico e o reforço operante, agora com os territórios nomeados atrás de cada gesto comportamental. Para o aluno, o desenho declara os circuitos do caso: os dois pareamentos nomeados por aprendizagem, com os territórios correspondentes conferidos em cada tempo. Por fim, os circuitos ensinam que o clássico
+as duas grandes aprendizagens associativas do curso de comportamento em sua forma cerebral: o pareamento clássico e o reforço operante, agora com os territórios nomeados atrás de cada gesto comportamental. Para o aluno, o desenho declara os circuitos do caso: os dois pareamentos nomeados por aprendizagem, com os territórios correspondentes conferidos em cada tempo. Por fim, os circuitos ensinam que
 
-prevê e o operante esculpe: a amígdala anuncia, o estriado molda — as duas associações fundamento têm a sua arquitetura neural completa. Dessa forma, Circuitos do clássico e — trabalhado aqui a partir de condicionamento e circuitos cerebrais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
+o clássico prevê e o operante esculpe: a amígdala anuncia, o estriado molda — as duas associações fundamento têm a sua arquitetura neural completa. Dessa forma, Circuitos do clássico e do operante deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia
 
-e a condução do trabalho profissional. Ao aprofundar Circuitos do clássico e no contexto de condicionamento e circuitos cerebrais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Circuitos do clássico e, no estudo de condicionamento e circuitos cerebrais.
+após dia. Ao aprofundar Circuitos do clássico e do operante, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Circuitos do clássico e do operante com método de forma consistente. sustenta uma prática mais
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Circuitos do clássico e, como se faz em condicionamento e circuitos cerebrais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Circuitos do clássico e do operante significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. IMPLICAÇÕES PARA TERAPIAS COMPORTAMENTAIS
 
@@ -238,7 +238,7 @@ condicionamento e circuitos cerebrais também protege o aluno de generalizaçõe
 
 5. INTERVENÇÃO DE PRECISÃO
 
-Condicionamento compreendido em nível neural é intervenção de precisão. Circuitos mapeados orientam intervenções comportamentais precisas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o mapa tornado desenho de sessão. A precisão se verifica nos sinais: o circuito do medo sendo despareado pela exposição desenhada sobre a amígdala —; o comportamento novo sendo
+Observação cuidadosa reduz incertezas com método de forma consistente. Supervisão protege a prática clínica realizada. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o mapa tornado desenho de sessão. A precisão se verifica nos sinais: o circuito do medo sendo despareado pela exposição desenhada sobre a amígdala —; o comportamento novo sendo
 
 esculpido pelas consequências programadas sobre o estriado —; e a calibragem motora sendo reconstruída pelos tempos precisos do cerebelo. Cada sinal corresponde a um território funcionando na intervenção: anunciar, esculpir, calibrar. Note que a tese fecha o arco com a enumeração inaugural: amígdala, estriado, cerebelo e vias dopaminérgicas mapeados são exatamente a precisão que o fecho promete — o mapa e a sessão são o
 
@@ -263,13 +263,13 @@ de qualidade para a leitura, o planejamento e a condução do trabalho profissio
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em condicionamento e circuitos cerebrais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 Esse aprofundamento em Atividade e leitura dentro de condicionamento e circuitos cerebrais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e leitura em condicionamento e circuitos cerebrais faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-`ESQUECIMENTO E RETENÇÃO
+  `ESQUECIMENTO E RETENÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ESQUECER É FUNÇÃO
 
-Esquecer é função — não falha — de sistemas que filtram, consolidam e reorganizam informações. A aula estuda mecanismos de esquecimento, curvas de retenção e estratégias baseadas em neurociência para consolidar aprendizados. Entender o esquecimento ensina a reter melhor — e ensinar bem é prever esquecimentos. Esquecer é função — não falha — de sistemas que filtram, consolidam e reorganizam informações.
+Esquecer é função — não falha — de sistemas que filtram, consolidam e reorganizam informações. A aula estuda mecanismos de esquecimento, curvas de retenção e estratégias baseadas em neurociência para consolidar aprendizados. Entender o esquecimento ensina a reter melhor — e ensinar bem é prever esquecimentos. Escuta atenta evita equívocos frequentes de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a definição inaugural do texto-base, e a sua negativa central forma a tese de fundo da aula inteira. A função é a primeira ideia: o esquecimento como o trabalho dos sistemas, e não como o seu acidente — a filtragem decidindo o que merece a guarda permanente. O não falha é a segunda ideia, nomeada por contraste: a perda como o desenho
 
@@ -325,17 +325,17 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. PREVER ESQUECIMENTOS PARA ENSINAR BEM
 
-Entender o esquecimento ensina a reter melhor — e ensinar bem é prever esquecimentos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a previsão é o ensino tornado desenho sobre a curva. A previsão se verifica nos sinais: os marcos de revisão instalados sobre a curva de retenção conhecida —; os mecanismos de perda
+A avaliação contínua do progresso permite celebrar conquistas parciais e redirecionar esforços com realismo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a previsão é o ensino tornado desenho sobre a curva. A previsão se verifica nos sinais: os marcos de revisão instalados sobre a curva de retenção conhecida —; os
 
-nomeados orientando o antídoto desenhado em cada conteúdo —; e a consolidação protegida pelo sono e pela recuperação ativa no plano inteiro. Cada sinal corresponde a um gesto funcionando: prever, responder, consolidar. Note que a tese fecha o arco com a definição inaugural: filtrar, consolidar e reorganizar como função é exatamente o prever que o fecho promete — quem conhece a função desenha sobre ela.
+mecanismos de perda nomeados orientando o antídoto desenhado em cada conteúdo —; e a consolidação protegida pelo sono e pela recuperação ativa no plano inteiro. Cada sinal corresponde a um gesto funcionando: prever, responder, consolidar. Note que a tese fecha o arco com a definição inaugural: filtrar, consolidar e reorganizar como função é exatamente o prever que o fecho promete —
 
-e o ensino vira a previsão executada. Para o aluno, a verificação final é a da previsão: o seu ensino está desenhado sobre a curva conhecida — com os esquecimentos previstos e respondidos verificavelmente? Por fim, o esquecimento fecha a aula ligando função a ensino: entender o esquecer ensina a reter — prever a perda é a metade silenciosa de todo ensino bem desenhado. Dessa
+quem conhece a função desenha sobre ela. e o ensino vira a previsão executada. Para o aluno, a verificação final é a da previsão: o seu ensino está desenhado sobre a curva conhecida — com os esquecimentos previstos e respondidos verificavelmente? Por fim, o esquecimento fecha a aula ligando função a ensino: entender o esquecer ensina a reter — prever a
 
-forma, Prever esquecimentos para ensinar — trabalhado aqui a partir de esquecimento e retenção — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prever esquecimentos para ensinar no contexto de esquecimento e retenção, o aluno amplia seu repertório de leitura da realidade clínica e
+perda é a metade silenciosa de todo ensino bem desenhado. Dessa forma, Prever esquecimentos para ensinar bem deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Prever esquecimentos para ensinar bem, o aluno amplia seu repertório de leitura da realidade
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Prever esquecimentos para ensinar dentro de esquecimento e retenção também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Prever esquecimentos para ensinar, no estudo de esquecimento
+clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Prever esquecimentos para ensinar bem também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo. Esse cuidado com Prever
 
-e retenção, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Prever esquecimentos para ensinar, como se faz em esquecimento e retenção, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+esquecimentos para ensinar bem sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas. Investir tempo em Prever esquecimentos para ensinar bem significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em esquecimento e retenção, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
 esquecimento e retenção também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em esquecimento e retenção que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`APLICAÇÕES EDUCACIONAIS
+  `APLICAÇÕES EDUCACIONAIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ESPAÇAMENTO E RECUPERAÇÃO ATIVA
 
-Neurociência aplicada à educação orienta práticas de ensino — espaçamento, recuperação ativa, sono após aprender, relevância emocional. A aula apresenta princípios de neuroeducação, evidências de eficácia e cuidados com simplificações. Neurociência educacional bem aplicada ensina melhor — e ensinar melhor transforma trajetórias. Neurociência aplicada à educação orienta práticas de ensino — espaçamento, recuperação ativa, sono após aprender, relevância emocional. Essa é a enumeração
+Neurociência aplicada à educação orienta práticas de ensino — espaçamento, recuperação ativa, sono após aprender, relevância emocional. A aula apresenta princípios de neuroeducação, evidências de eficácia e cuidados com simplificações. Neurociência educacional bem aplicada ensina melhor — e ensinar melhor transforma trajetórias. Compreender o contexto de vida da pessoa atendida amplia a precisão das interpretações e das escolhas técnicas. Essa é a enumeração
 
 inaugural do texto-base, e os seus dois primeiros gestos abrem o desenho da neuroeducação aplicada neste tópico. O espaçamento é o primeiro gesto: as sessões distribuídas no tempo com a consolidação ocorrendo entre os encontros — o capítulo inteiro do esquecimento e da retenção aplicado ao calendário da turma. A recuperação ativa é o segundo gesto: o conteúdo requerido da memória em vez de reapresentado
 
@@ -370,17 +370,17 @@ o aluno amplia seu repertório de leitura da realidade clínica e passa a reconh
 
 2. SONO APÓS APRENDER E RELEVÂNCIA EMOCIONAL
 
-Sono após aprender e relevância emocional — os dois gestos restantes da enumeração inaugural do texto-base — recebem neste tópico o desenho detalhado que a aplicação educacional exige. O sono percorre os seus gestos: a consolidação noturna desenhada — a transferência do traço para a guarda duradoura durante as horas de descanso —; a rotina do aluno protegida — os horários de
+Sono após aprender e relevância emocional — os dois gestos restantes da enumeração inaugural do texto-base — recebem neste tópico o desenho detalhado que a aplicação educacional exige. O sono percorre os seus gestos: a consolidação noturna desenhada — a transferência do traço para a guarda duradoura durante as horas de descanso —; a rotina do aluno protegida — os horários de sono
 
-sono tratados como parte do plano de aprendizagem, e não como o resto dela —; e a revisão vespertina instalada — o conteúdo do dia requerido antes da noite, o traço pronto para a consolidação. A relevância percorre os seus gestos: o vínculo afetivo nomeado — o conteúdo ligado ao que o aluno já valoriza —; e a história pessoal convocada — a experiência do
+tratados como parte do plano de aprendizagem, e não como o resto dela —; e a revisão vespertina instalada — o conteúdo do dia requerido antes da noite, o traço pronto para a consolidação. A relevância percorre os seus gestos: o vínculo afetivo nomeado — o conteúdo ligado ao que o aluno já valoriza —; e a história pessoal convocada — a experiência
 
-aluno como a pista de recuperação mais forte desenhada. Cada gesto é a biologia em prescrição pedagógica: dormir consolida, significar fixa. Note que os dois gestos são os ativadores da aula de bases neurais aplicados à escola: a relevância emocional ligando a plasticidade e o sono executando a remodelação. A neuroeducação é a lista de ativadores tornado grade curricular. Para o aluno, o desenho declara
+do aluno como a pista de recuperação mais forte desenhada. Cada gesto é a biologia em prescrição pedagógica: dormir consolida, significar fixa. Note que os dois gestos são os ativadores da aula de bases neurais aplicados à escola: a relevância emocional ligando a plasticidade e o sono executando a remodelação. A neuroeducação é a lista de ativadores tornado grade curricular. Para o aluno,
 
-os dois gestos do caso: o sono nomeado no plano da turma e a relevância correspondente desenhada por conteúdo ensinado. Por fim, os gestos ensinam que a escola dorme e significa: proteger a noite, ligar o afeto — o ensino que consolida é o que desenha os dois ativadores juntos. Dessa forma, Sono após aprender e — trabalhado aqui a partir de aplicações educacionais —
+o desenho declara os dois gestos do caso: o sono nomeado no plano da turma e a relevância correspondente desenhada por conteúdo ensinado. Por fim, os gestos ensinam que a escola dorme e significa: proteger a noite, ligar o afeto — o ensino que consolida é o que desenha os dois ativadores juntos. Dessa forma, Sono após aprender e relevância emocional deixa de
 
-deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sono após aprender e no contexto de aplicações educacionais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sono após aprender e relevância emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente.
 
-Investir tempo em Sono após aprender e, como se faz em aplicações educacionais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Sono após aprender e em aplicações educacionais faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Investir tempo em Sono após aprender e relevância emocional significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo. Esse cuidado constante com Sono após aprender e em aplicações educacionais faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 3. PRINCÍPIOS DE NEUROEDUCAÇÃO
 
@@ -406,13 +406,13 @@ nomeado atrás de cada prática, sem a metáfora vendida como ciência —; e a 
 
 o cuidado protege a tradução dela. O campo que declara as suas fronteiras ensina com mais segurança do que o que vende promessas. Para o aluno, o desenho declara evidências e cuidados do caso: os territórios nomeados, os neuromitos correspondentes vigiados e a fronteira registrada no plano de ensino. Por fim, as evidências ensinam que ensinar sobre a biologia se sustenta ponderando e
 
-se protege limitando: ensaios lidos com proporcionalidade, neuromitos vigiados com o roteiro — a neuroeducação honesta conhece exatamente onde a sua evidência termina. Dessa forma, Evidências de eficácia e — trabalhado aqui a partir de aplicações educacionais — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+se protege limitando: ensaios lidos com proporcionalidade, neuromitos vigiados com o roteiro — a neuroeducação honesta conhece exatamente onde a sua evidência termina. Dessa forma, Evidências de eficácia e cuidados deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
-Ao aprofundar Evidências de eficácia e no contexto de aplicações educacionais, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Evidências de eficácia e em aplicações educacionais faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Ao aprofundar Evidências de eficácia e cuidados, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse cuidado constante com Evidências de eficácia e em aplicações educacionais faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 5. ENSINAR MELHOR TRANSFORMA TRAJETÓRIAS
 
-Neurociência educacional bem aplicada ensina melhor — e ensinar melhor transforma trajetórias. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a transformação é o produto da aplicação fiel. A transformação se verifica nos sinais: o espaçamento e a recuperação instalados na rotina real das turmas —; o sono e a relevância protegidos no desenho do
+Critério claro evita erros com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a transformação é o produto da aplicação fiel. A transformação se verifica nos sinais: o espaçamento e a recuperação instalados na rotina real das turmas —; o sono e a relevância protegidos no desenho do
 
 ensino inteiro —; e as trajetórias dos alunos mudando pela soma dos gestos executados com constância. Cada sinal corresponde a um gesto funcionando: distribuir, requerer, significar. Note que a tese fecha o arco com a enumeração inaugural: espaçamento, recuperação ativa, sono após aprender e relevância emocional presentes são exatamente o ensinar melhor que o fecho promete — os quatro gestos e a trajetória são o
 
@@ -436,5 +436,5 @@ qualidade para a leitura, o planejamento e a condução do trabalho profissional
 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em aplicações educacionais, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura
 
-dentro de aplicações educacionais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em aplicações educacionais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+dentro de aplicações educacionais também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em aplicações educacionais que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

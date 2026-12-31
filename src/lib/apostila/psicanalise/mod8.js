@@ -1,6 +1,6 @@
 // Apostila de Psicanálise — Módulo 8: Subjetividade e contextos.
 export default [
-`LAÇOS E PERTENCIMENTO
+  `LAÇOS E PERTENCIMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -16,7 +16,7 @@ onde se sente pertencente — e onde se sente estrangeira apesar da convivência
 
 pessoas ligadas por parentesco, adoção, convivência ou escolha. Os vínculos oferecem possibilidades de cuidado e pertencimento, mas também podem envolver conflitos, desigualdades e violência. A escuta começa perguntando quem é importante para a pessoa, sem pressupor que exista uma composição familiar ideal. Algumas pessoas contam com parentes próximos; outras encontram cuidado em amizades, comunidades ou famílias escolhidas. Perguntar quem oferece apoio e
 
-quem produz insegurança é mais informativo do que presumir que todos os familiares tenham a mesma função. A pessoa define como deseja nomear seus vínculos. Ao aprofundar Laços e pertencimento no contexto de laços e pertencimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+quem produz insegurança é mais informativo do que presumir que todos os familiares tenham a mesma função. A pessoa define como deseja nomear seus vínculos. Ao aprofundar Laços e pertencimento no contexto de laços e pertencimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. HISTÓRIAS E LUGARES
 
@@ -30,7 +30,7 @@ está sendo repetido, o que está sendo reparado, o que está sendo recusado? Tr
 
 formas de comunicação e experiências de separação podem atravessar gerações. Na perspectiva psicanalítica, identificações e repetições são modos possíveis de investigar essas histórias. Não se deve supor que um padrão se transmita inevitavelmente ou que uma pessoa seja apenas produto de sua família. Histórias transmitidas podem incluir valores, perdas, migrações e formas de lidar com conflitos. A investigação não deve apresentar repetição como destino inevitável.
 
-Mudanças de contexto e novas relações criam possibilidades diferentes, e relatos sobre gerações anteriores podem conter lacunas ou interpretações. Dessa forma, Histórias e lugares — trabalhado aqui a partir de laços e pertencimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+Mudanças de contexto e novas relações criam possibilidades diferentes, e relatos sobre gerações anteriores podem conter lacunas ou interpretações. Dessa forma, Histórias e lugares — trabalhado aqui a partir de laços e pertencimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 3. AFETO E AMBIVALÊNCIA
 
@@ -44,7 +44,7 @@ mas sustentar a mistura até que o material a organize. Sentimentos contraditór
 
 dependência, mágoa e necessidade de distância. Reconhecer ambivalência não exige reconciliar pessoas nem justificar situações prejudiciais. Em vez de determinar quem está certo, a escuta procura compreender o que cada vínculo representa para quem busca atendimento e quais escolhas são seguras. Amar alguém e desejar distância de certos comportamentos não são experiências necessariamente contraditórias. A pessoa pode precisar de tempo
 
-para reconhecer seus limites. O profissional não deve determinar que perdoe, rompa ou mantenha contato apenas porque uma teoria valoriza ou critica o vínculo familiar. Investir tempo em Afeto e ambivalência, como se faz em laços e pertencimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+para reconhecer seus limites. O profissional não deve determinar que perdoe, rompa ou mantenha contato apenas porque uma teoria valoriza ou critica o vínculo familiar. Investir tempo em Afeto e ambivalência, como se faz em laços e pertencimento, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. EXEMPLO FICTÍCIO
 
@@ -58,7 +58,7 @@ de fato, se você dissesse não? Responder a essa pergunta com o paciente — o 
 
 Uma pessoa adulta sente culpa ao estabelecer limites com um familiar que pede ajuda financeira. Pode-se investigar seus valores, possibilidades materiais e história da relação. Também é importante avaliar se há coerção ou dependência econômica. A solução não deve ser imposta em nome da harmonia familiar. No caso do pedido financeiro, vale perguntar sobre renda, acordos anteriores e se existe liberdade para recusar. A
 
-culpa pode ter muitos sentidos; ela não prova obrigação real. A intervenção também precisa considerar se há dependência, ameaça ou acesso a apoio material. Dessa forma, Exemplo fictício — trabalhado aqui a partir de laços e pertencimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+culpa pode ter muitos sentidos; ela não prova obrigação real. A intervenção também precisa considerar se há dependência, ameaça ou acesso a apoio material. Dessa forma, Exemplo fictício — trabalhado aqui a partir de laços e pertencimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. PROTEÇÃO E REDE
 
@@ -72,7 +72,7 @@ a avaliação precede o encontro, e a rede precede a conversa — nessa ordem, s
 
 recomendações genéricas de diálogo podem aumentar o risco. É necessário considerar segurança, autonomia e acesso aos serviços competentes. Atender uma pessoa individualmente não autoriza compartilhar seu relato com familiares; qualquer articulação exige observar consentimento, sigilo e deveres legais aplicáveis. Se houver coerção ou violência, planejar uma conversa conjunta sem avaliação pode aumentar o perigo. Considere a rede de proteção e as preferências da pessoa.
 
-respeitando obrigações legais. A colaboração com familiares, quando pertinente, não elimina o dever de preservar informações do atendimento individual. Dessa forma, Proteção e rede — trabalhado aqui a partir de laços e pertencimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+respeitando obrigações legais. A colaboração com familiares, quando pertinente, não elimina o dever de preservar informações do atendimento individual. Dessa forma, Proteção e rede — trabalhado aqui a partir de laços e pertencimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,13 +82,12 @@ no estilo de uma intervenção clínica. Em seguida, trabalhe o exemplo do pedid
 
 de diálogo em situações de violência, formulando a ordem das operações: avaliar risco, proteger, articular rede, e só então — se e quando seguro — considerar qualquer encontro. O parágrafo deve poder ser lido por um serviço de proteção sem parecer abstração clínica. Desenhe, com personagens fictícios, um mapa de vínculos que inclua pelo menos uma relação escolhida e não apenas parentes.
 
-No exemplo, que perguntas respeitam tanto o afeto quanto os limites materiais? Leia um texto introdutório sobre identificação e discuta seus limites para compreender as famílias atuais. Dessa forma, Atividade e leitura — trabalhado aqui a partir de laços e pertencimento — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a
+No exemplo, que perguntas respeitam tanto o afeto quanto os limites materiais? Leia um texto introdutório sobre identificação e discuta seus limites para compreender as famílias atuais. Dessa forma, Atividade e leitura — trabalhado aqui a partir de laços e pertencimento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a
 
-leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de laços e pertencimento, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de laços e pertencimento, sustenta
+leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de laços e pertencimento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de laços e pertencimento, sustenta
 
-uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em laços e pertencimento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-
-`SUJEITO EM CONTEXTO
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Atividade e leitura em laços e pertencimento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `SUJEITO EM CONTEXTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -104,7 +103,7 @@ com que palavras ela nomeia seu sofrimento, a quem ela pode recorrer nesses mund
 
 cultura, história e relações sociais. Sofrimentos semelhantes podem ser narrados de maneiras diferentes conforme crenças, comunidades e condições de vida. Reconhecer esse contexto não elimina a singularidade; ajuda a compreender a pessoa para além de uma teoria aplicada de fora. Cultura não é uma lista fixa de características de um povo. Pessoas participam de várias comunidades e podem discordar das normas de cada uma.
 
-Perguntar sobre o que é significativo para aquela pessoa evita transformar sua origem em estereótipo e permite reconhecer mudanças ao longo da vida. Dessa forma, Sujeito em contexto — trabalhado aqui a partir de sujeito em contexto — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+Perguntar sobre o que é significativo para aquela pessoa evita transformar sua origem em estereótipo e permite reconhecer mudanças ao longo da vida. Dessa forma, Sujeito em contexto — trabalhado aqui a partir de sujeito em contexto — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 2. DESIGUALDADE E SOFRIMENTO
 
@@ -114,11 +113,11 @@ trabalho não se resolve apenas mudando a interpretação do sujeito sobre ela. 
 
 modos singulares, e é essa singularidade que a clínica trata. A ordem correta é a dupla: reconhecer o fato social em sua força, e escutar a economia subjetiva que ele atravessa — sem reduzir um registro ao outro. Para o aluno, a conduta prática inclui a articulação de rede discutida nos módulos anteriores: direitos, serviços, proteção. Um paciente faminto, sem moradia ou sob ameaça não
 
-precisa primeiro de interpretação; precisa de um profissional que saiba reconhecer o que está fora do alcance da escuta — e agir em consequência. Por fim, desigualdade e sofrimento ensinam que a clínica psicanalítica é também uma clínica da realidade social: quem a pratica sem essa consciência transforma, em sintomas individuais, problemas que são coletivos — erro que este módulo existe para prevenir. Racismo, pobreza.
+precisa primeiro de interpretação; precisa de um profissional que saiba reconhecer o que está fora do alcance da escuta — e agir em consequência. Por fim, desigualdade e sofrimento ensinam que a clínica psicanalítica é também uma clínica da realidade social: quem a prática sem essa consciência transforma, em sintomas individuais, problemas que são coletivos — erro que este módulo existe para prevenir. Racismo, pobreza.
 
 discriminação, violência e precarização podem produzir sofrimento concreto e limitar escolhas. Não é adequado explicar esses efeitos somente como conflitos internos ou problemas individuais de adaptação. A escuta deve reconhecer a realidade social e considerar recursos, redes e direitos acessíveis à pessoa. Uma dificuldade causada por condições precárias de trabalho não se resolve apenas mudando a interpretação individual. A escuta pode incluir efeitos emocionais e.
 
-ao mesmo tempo, reconhecer necessidades materiais e direitos. Encaminhamento à assistência ou a outros serviços pode ser pertinente conforme o contexto. Dessa forma, Desigualdade e sofrimento — trabalhado aqui a partir de sujeito em contexto — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+ao mesmo tempo, reconhecer necessidades materiais e direitos. Encaminhamento à assistência ou a outros serviços pode ser pertinente conforme o contexto. Dessa forma, Desigualdade e sofrimento — trabalhado aqui a partir de sujeito em contexto — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 3. LINGUAGEM E SIGNIFICADO
 
@@ -132,7 +131,7 @@ caso: registrar as palavras-chave com que o paciente nomeia seu sofrimento e seu
 
 outro antes de lhe oferecer o seu. Palavras sobre tristeza, família, espiritualidade ou saúde podem ter sentidos variados. Em vez de presumir que compartilha a mesma definição, o profissional pode perguntar o que uma expressão significa para quem a utiliza. Diferenças culturais não são sintomas por si só, e práticas comunitárias podem ser fontes de proteção e pertencimento. A linguagem do sofrimento pode envolver corpo.
 
-relações, religião ou termos médicos. Nenhuma dessas formas deve ser tomada automaticamente como superior. Quando houver barreiras de idioma ou comunicação, ajustes e recursos acessíveis devem ser considerados para que a pessoa participe efetivamente do cuidado. Esse cuidado constante com Linguagem e significado em sujeito em contexto faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+relações, religião ou termos médicos. Nenhuma dessas formas deve ser tomada automaticamente como superior. Quando houver barreiras de idioma ou comunicação, ajustes e recursos acessíveis devem ser considerados para que a pessoa participe efetivamente do cuidado. Esse cuidado constante com Linguagem e significado em sujeito em contexto faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. EXEMPLO FICTÍCIO
 
@@ -146,7 +145,7 @@ quer fazer com o que viveu — denunciar, reconstruir laços, descansar, elabora
 
 angústia depois de episódios de racismo na universidade e começa a evitar determinados espaços. Antes de interpretar a evitação apenas como defesa psíquica, é necessário reconhecer os episódios e ouvir suas necessidades de segurança e apoio. A pessoa pode decidir que recursos institucionais ou comunitários deseja buscar. A estudante pode desejar apoio institucional, acolhimento de pessoas próximas, tempo para pensar ou outras respostas. Não cabe
 
-exigir que explique ou prove repetidamente a discriminação ao profissional. A decisão sobre próximos passos deve considerar segurança, autonomia e as possibilidades concretas disponíveis. Dessa forma, Exemplo fictício — trabalhado aqui a partir de sujeito em contexto — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+exigir que explique ou prove repetidamente a discriminação ao profissional. A decisão sobre próximos passos deve considerar segurança, autonomia e as possibilidades concretas disponíveis. Dessa forma, Exemplo fictício — trabalhado aqui a partir de sujeito em contexto — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. REFLEXÃO SOBRE O PROFISSIONAL
 
@@ -160,7 +159,7 @@ pressuposto nomeado é um viés que pode ser vigiado; cada um não nomeado traba
 
 está fora da cultura ou livre de vieses. Supervisão, estudo e escuta de perspectivas diversas ajudam a perceber generalizações e relações de poder. O cuidado não exige que a pessoa eduque continuamente o profissional sobre discriminação; cabe a ele buscar formação e responder com respeito. Reconhecer vieses implica estudar e também reparar quando uma fala do profissional produz dano. Em supervisão, é possível examinar uma
 
-interpretação que ignorou raça ou classe e construir outra leitura. A pessoa atendida não deve ser responsabilizada pela falta de preparo de quem oferece o cuidado. Ao aprofundar Reflexão sobre o profissional no contexto de sujeito em contexto, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+interpretação que ignorou raça ou classe e construir outra leitura. A pessoa atendida não deve ser responsabilizada pela falta de preparo de quem oferece o cuidado. Ao aprofundar Reflexão sobre o profissional no contexto de sujeito em contexto, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 6. ATIVIDADE E LEITURA
 
@@ -170,13 +169,12 @@ reconstrua seus sentidos possíveis em mundos diferentes. Para cada sentido, for
 
 estudo, conversa com quem vive essa experiência. Por último, escreva um protocolo breve de reparação para um dano produzido por uma fala do profissional: reconhecimento, nomeação do efeito sem defesa, revisão da conduta, acompanhamento do impacto. O protocolo deve poder ser usado em qualquer contexto de cuidado, não apenas no clínico. No exemplo, liste fatores sociais e subjetivos sem reduzir um ao outro.
 
-Como acolher a experiência de racismo sem presumir o que a estudante deve fazer? Para ampliar a discussão, leia Pele negra, máscaras brancas, de Frantz Fanon, considerando seus diálogos e críticas à psicanálise. Dessa forma, Atividade e leitura — trabalhado aqui a partir de sujeito em contexto — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+Como acolher a experiência de racismo sem presumir o que a estudante deve fazer? Para ampliar a discussão, leia Pele negra, máscaras brancas, de Frantz Fanon, considerando seus diálogos e críticas à psicanálise. Dessa forma, Atividade e leitura — trabalhado aqui a partir de sujeito em contexto — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de sujeito em contexto, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de sujeito em contexto.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de sujeito em contexto, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de sujeito em contexto.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em sujeito em contexto, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-
-`DIVERSIDADE NÃO É PATOLOGIA
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em sujeito em contexto, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `DIVERSIDADE NÃO É PATOLOGIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -220,7 +218,7 @@ em que época, sustentado por quê — e o que disto sobrevive ao exame atual?".
 
 historicidade — nem idólatra do passado, nem iconoclasta do presente. Algumas teorias psicanalíticas históricas refletiram normas e preconceitos de seu tempo. Estudá-las não autoriza reproduzir patologização, estereótipos ou explicações familiares deterministas. Há leituras contemporâneas plurais e críticas; o compromisso clínico é com direitos, dignidade e atualização profissional. Ao ler um texto histórico, identifique as categorias de sua época e como foram questionadas. Não confunda a
 
-importância de estudar um autor com obrigação de repetir suas conclusões sobre gênero e sexualidade. A formação ética inclui atualização e abertura às críticas produzidas por grupos historicamente marginalizados. Ao longo da formacao em diversidade não é patologia, Revisitar a tradição sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+importância de estudar um autor com obrigação de repetir suas conclusões sobre gênero e sexualidade. A formação ética inclui atualização e abertura às críticas produzidas por grupos historicamente marginalizados. Ao longo da formação em diversidade não é patologia, Revisitar a tradição será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 4. EXEMPLO FICTÍCIO
 
@@ -234,7 +232,7 @@ A identidade comparecerá na escuta por si — como ela mesma a apresentar — e
 
 sofrimento após ser desrespeitada no trabalho. A escuta pode acolher os efeitos da discriminação e perguntar sobre apoio, segurança e desejos de cuidado. Não se deve presumir que sua identidade seja a causa do sofrimento ou exigir uma narrativa específica sobre sua infância. No exemplo, pode ser útil perguntar em quais situações o desrespeito ocorre, que apoios existem e o que a pessoa gostaria de
 
-fazer. Uma rede de confiança ou orientação especializada pode ser relevante. Não pressupor uma solução única protege a autonomia e reconhece riscos concretos. Dessa forma, Exemplo fictício — trabalhado aqui a partir de diversidade não é patologia — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+fazer. Uma rede de confiança ou orientação especializada pode ser relevante. Não pressupor uma solução única protege a autonomia e reconhece riscos concretos. Dessa forma, Exemplo fictício — trabalhado aqui a partir de diversidade não é patologia — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. CONSENTIMENTO E SEGURANÇA
 
@@ -248,7 +246,7 @@ com que finalidade, com que autorização? Quando a resposta é incerta, a infor
 
 nome anterior ou orientação a familiares ou instituições sem observar consentimento e deveres legais. Práticas que prometem mudar ou suprimir identidade de gênero ou orientação sexual podem causar danos e não devem ser oferecidas como tratamento. Encaminhamentos devem respeitar autonomia e competência profissional. A privacidade pode ser decisiva quando a pessoa enfrenta preconceito ou violência. Informações não devem ser reveladas a terceiros por curiosidade ou
 
-para pressionar uma decisão. Profissionais devem consultar suas normas atuais, reconhecer limitações e encaminhar com respeito quando uma necessidade exceder sua formação. Dessa forma, Consentimento e segurança — trabalhado aqui a partir de diversidade não é patologia — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+para pressionar uma decisão. Profissionais devem consultar suas normas atuais, reconhecer limitações e encaminhar com respeito quando uma necessidade exceder sua formação. Dessa forma, Consentimento e segurança — trabalhado aqui a partir de diversidade não é patologia — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,13 +256,12 @@ que apoios, que instituições — e uma subjetiva — efeitos do desrespeito, r
 
 Escreva o resultado como uma ficha de leitura datada. Por último, redija um protocolo mínimo de proteção de informações sensíveis: o que se registra, onde se guarda, quem acessa, o que só circula com autorização expressa e específica. O protocolo deve poder ser afixado numa sala de equipe sem produzir constrangimento em ninguém. Diferencie identidade, expressão e orientação em suas próprias palavras. No exemplo.
 
-proponha duas perguntas que não partam de pressupostos sobre a pessoa. Consulte materiais atuais de direitos humanos e as orientações do conselho profissional aplicável sobre atendimento respeitoso à diversidade. Dessa forma, Atividade e leitura — trabalhado aqui a partir de diversidade não é patologia — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+proponha duas perguntas que não partam de pressupostos sobre a pessoa. Consulte materiais atuais de direitos humanos e as orientações do conselho profissional aplicável sobre atendimento respeitoso à diversidade. Dessa forma, Atividade e leitura — trabalhado aqui a partir de diversidade não é patologia — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de diversidade não é patologia, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de diversidade não é patologia tambem protege
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de diversidade não é patologia, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de diversidade não é patologia também protege
 
-o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de diversidade não é patologia, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
-`O QUE PODE SER PERDIDO
+o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de diversidade não é patologia, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `O QUE PODE SER PERDIDO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -308,7 +305,7 @@ inteiro: não patologizar o luto normal com modelos rígidos, e não normalizar 
 
 e não cronometrado — pela clínica. Tristeza, saudade, raiva, alívio ou sentimentos contraditórios podem aparecer no luto. Sua presença isolada não autoriza um diagnóstico. Quando o sofrimento é intenso, persistente ou compromete a segurança e a vida cotidiana, uma avaliação por profissional habilitado pode ajudar a identificar necessidades e opções de cuidado. Modelos de fases podem ajudar algumas pessoas a nomear experiências.
 
-mas não estabelecem uma sequência obrigatória nem um prazo para o luto. Avaliações de saúde consideram contexto, sofrimento, duração e funcionamento. Apenas profissionais habilitados podem realizar os atos diagnósticos que lhes são reservados. Esse cuidado constante com Tristeza, diagnóstico e tempo em o que pode ser faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+mas não estabelecem uma sequência obrigatória nem um prazo para o luto. Avaliações de saúde consideram contexto, sofrimento, duração e funcionamento. Apenas profissionais habilitados podem realizar os atos diagnósticos que lhes são reservados. Esse cuidado constante com Tristeza, diagnóstico e tempo em o que pode ser faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 4. EXEMPLO FICTÍCIO
 
@@ -322,7 +319,7 @@ o exemplo treina a pergunta sem moral: como tem sido, o que tem aparecido, o que
 
 que sustenta essa pluralidade devolve ao enlutado a companhia da própria complexidade. Após a morte de uma amiga, uma pessoa diz que às vezes sente alívio porque acompanhou um longo período de sofrimento. Em vez de corrigir esse sentimento, o profissional pode acolher sua complexidade e perguntar como ela está atravessando a perda. Apoio prático, descanso e rituais escolhidos também podem ser importantes. A ambivalência
 
-no exemplo não diminui o afeto pela amiga. Uma pergunta como “Como tem sido conviver com esses sentimentos diferentes?” permite que a pessoa encontre suas palavras. Oferecer soluções apressadas ou dizer que deveria sentir apenas tristeza pode aumentar a culpa. Esse cuidado constante com Exemplo fictício em o que pode ser faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+no exemplo não diminui o afeto pela amiga. Uma pergunta como “Como tem sido conviver com esses sentimentos diferentes?” permite que a pessoa encontre suas palavras. Oferecer soluções apressadas ou dizer que deveria sentir apenas tristeza pode aumentar a culpa. Esse cuidado constante com Exemplo fictício em o que pode ser faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. CUIDADO SEM PRESSA
 
@@ -336,7 +333,7 @@ atenção continuada ao longo do tempo que o luto exige. Sessões, rede, rituais
 
 Evite frases que determinem quando alguém deve superar uma perda. Investigue risco de forma cuidadosa se houver sinais de desesperança intensa ou ideias de morte e acione apoio adequado. O acompanhamento psicanalítico não substitui cuidados médicos, sociais ou emergenciais quando necessários. Se houver fala sobre não querer viver, pergunte diretamente e busque apoio de acordo com a urgência e suas competências.
 
-Acompanhar o luto não significa assumir que todo pensamento de morte tem o mesmo risco. Em perigo imediato, acione o serviço de emergência local. Investir tempo em Cuidado sem pressa, como se faz em o que pode ser, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+Acompanhar o luto não significa assumir que todo pensamento de morte tem o mesmo risco. Em perigo imediato, acione o serviço de emergência local. Investir tempo em Cuidado sem pressa, como se faz em o que pode ser, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 6. ATIVIDADE E LEITURA
 
@@ -346,13 +343,12 @@ Para cada pergunta, anote o que ela permite dizer que uma pergunta neutra bloque
 
 monte o protocolo duplo do cuidado sem pressa: à esquerda, frases e gestos de respeito ao tempo do luto; à direita, sinais que exigem investigação de risco e sua conduta correspondente. O protocolo deve caber em uma página e poder orientar um primeiro atendimento com um enlutado. Liste três perdas que não envolvam morte e explique por que cada luto pode ser diferente.
 
-Que resposta acolheria a ambivalência no exemplo? Leia Luto e melancolia, de Freud, de 1917, e compare sua formulação histórica com pesquisas e orientações atuais sobre luto. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o que pode ser — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Que resposta acolheria a ambivalência no exemplo? Leia Luto e melancolia, de Freud, de 1917, e compare sua formulação histórica com pesquisas e orientações atuais sobre luto. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o que pode ser — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que pode ser, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o que pode ser.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que pode ser, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o que pode ser.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o que pode ser, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-
-`DESENVOLVIMENTO E SINGULARIDADE
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o que pode ser, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `DESENVOLVIMENTO E SINGULARIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -368,7 +364,7 @@ vive seus dias, com quem, sob que exigências — e onde, nesses contextos, ela 
 
 um produto acabado. Infância e adolescência envolvem mudanças corporais, cognitivas, emocionais e sociais, mas cada trajetória tem ritmo e contexto próprios. Brincadeiras, amizades, escola e relações familiares podem ser importantes formas de expressão. Não se deve diagnosticar ou prever o futuro de uma pessoa jovem a partir de um comportamento isolado. Crianças e adolescentes vivem em contextos de escola, família, amizades, cultura digital e comunidade.
 
-Mudanças nessas relações podem ser sentidas de formas diferentes. Perguntas precisam considerar idade e acessibilidade, sem presumir que um comportamento seja apenas rebeldia ou sintoma. Ao aprofundar Desenvolvimento e singularidade no contexto de desenvolvimento e singularidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+Mudanças nessas relações podem ser sentidas de formas diferentes. Perguntas precisam considerar idade e acessibilidade, sem presumir que um comportamento seja apenas rebeldia ou sintoma. Ao aprofundar Desenvolvimento e singularidade no contexto de desenvolvimento e singularidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. ESCUTA ADEQUADA À IDADE
 
@@ -410,7 +406,7 @@ o conteúdo que o acordo tornou possível. Inverter essa ordem — formalizar se
 
 na escola e receia que toda conversa seja relatada à família. O profissional pode explicar os limites de confidencialidade e combinar como tratar informações com responsáveis. Também precisa investigar segurança e acolher a possibilidade de violência ou discriminação, sem prometer uma solução imediata. No caso da adolescente, pode-se perguntar que tipo de informação ela receia compartilhar e quais apoios percebe como seguros.
 
-A resposta não deve ser usada para prometer sigilo ilimitado. Se houver risco atual, explique as medidas necessárias e busque participação da adolescente sempre que possível. Ao longo da formacao em desenvolvimento e singularidade, Exemplo fictício sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+A resposta não deve ser usada para prometer sigilo ilimitado. Se houver risco atual, explique as medidas necessárias e busque participação da adolescente sempre que possível. Ao longo da formação em desenvolvimento e singularidade, Exemplo fictício será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 5. COMPETÊNCIA E PROTEÇÃO
 
@@ -424,7 +420,7 @@ e quem paga é sempre o mais vulnerável dos três interlocutores. Por fim, comp
 
 escola e rede de proteção quando apropriado. Suspeita de abuso não deve ser investigada por perguntas sugestivas ou reduzida a fantasia. Busque os serviços competentes e siga as normas aplicáveis, protegendo a pessoa de exposição desnecessária. Suspeita de violência exige atenção à proteção e aos procedimentos competentes, não entrevistas repetidas para obter uma narrativa perfeita. Profissionais devem conhecer seus deveres e
 
-os canais locais. A escola e a família podem participar quando apropriado, mas o compartilhamento deve ser necessário e cuidadoso. Dessa forma, Competência e proteção — trabalhado aqui a partir de desenvolvimento e singularidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+os canais locais. A escola e a família podem participar quando apropriado, mas o compartilhamento deve ser necessário e cuidadoso. Dessa forma, Competência e proteção — trabalhado aqui a partir de desenvolvimento e singularidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,7 +432,7 @@ ambiente digital, comunidade. Para cada contexto, indique uma exigência, um rec
 
 Escreva uma explicação breve sobre confidencialidade dirigida a uma pessoa adolescente, sem prometer sigilo absoluto. Que perguntas verificariam segurança sem exigir detalhes? Consulte o Estatuto da Criança e do Adolescente e orientações atuais de sua profissão sobre atendimento e proteção. Dessa forma, Atividade e leitura — trabalhado aqui a partir de desenvolvimento e singularidade — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de desenvolvimento e singularidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de desenvolvimento e singularidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
-Investir tempo em Atividade e leitura, como se faz em desenvolvimento e singularidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse cuidado constante com Atividade e leitura em desenvolvimento e singularidade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`
+Investir tempo em Atividade e leitura, como se faz em desenvolvimento e singularidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Atividade e leitura em desenvolvimento e singularidade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`
 ];

@@ -1,6 +1,6 @@
 // Apostila de Psicanálise — Módulo 6: Escolas clássicas e pós-freudianas.
 export default [
-`A CONTRIBUIÇÃO DE MELANIE KLEIN
+  `A CONTRIBUIÇÃO DE MELANIE KLEIN
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -30,7 +30,7 @@ não conteúdos a anunciar ao paciente. Dizer a alguém o que sua fantasia incon
 
 importância às fantasias inconscientes e às ansiedades na organização da experiência. Seus conceitos são hipóteses teóricas sobre a vida psíquica, não observações diretas do pensamento de bebês. A leitura deve considerar os debates sobre o desenvolvimento e as diferenças entre a teoria kleiniana e outras abordagens. As fantasias inconscientes descritas por Klein não são histórias conscientes que possam ser simplesmente perguntadas a um bebê. São
 
-construções teóricas desenvolvidas a partir de interpretações clínicas. Pesquisas contemporâneas sobre desenvolvimento usam métodos variados e não confirmam automaticamente cada formulação kleiniana. Dessa forma, Fantasia e ansiedade — trabalhado aqui a partir de a contribuição de melanie — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+construções teóricas desenvolvidas a partir de interpretações clínicas. Pesquisas contemporâneas sobre desenvolvimento usam métodos variados e não confirmam automaticamente cada formulação kleiniana. Dessa forma, Fantasia e ansiedade — trabalhado aqui a partir de a contribuição de melanie — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 3. POSIÇÕES E INTEGRAÇÃO
 
@@ -38,7 +38,7 @@ As posições esquizoparanoide e depressiva nomeiam, na teoria kleiniana, dois m
 
 são a mesma pessoa — e experimenta culpa, preocupação e o desejo de reparar. A distinção decisiva, sublinhada no texto-base, é terminológica e clínica: posição depressiva não é diagnóstico de depressão. É um modo de organização psíquica, acessível a qualquer sujeito, que pode apresentar-se combinado com a outra posição ao longo da vida. Confundir os registros produz erros de formulação
 
-e de linguagem com pacientes. Note que a posição depressiva marca, na teoria, um ganho desenvolvimentista: a capacidade de sustentar ambivalência — amar e odiar a mesma pessoa sem cindir o mundo. A clínica adulta conhece bem esse ganho: pacientes que passam a tolerar a complexidade de seus vínculos estão, nessa linguagem, trabalhando na passagem entre posições. Para o aluno.
+e de linguagem com pacientes. Note que a posição depressiva marca, na teoria, um ganho desenvolvimentista: a capacidade de sustentar ambivalência — amar e odiar a mesma pessoa sem cindir o mundo. A clínica adulta conhece bem esse ganho: pacientes que passam a tolerar a complexidade de seus vínculos estão, nessa linguagem, trabalhando na passagem entre posições. Observação cuidadosa reduz incertezas.
 
 o uso prudente do esquema é heurístico: ele sugere perguntas sobre como o paciente organiza bons e maus objetos, como lida com a ambivalência e que lugar a culpa e a reparação ocupam em sua economia. Usado como diagnóstico pronto, o esquema trai a si mesmo. Por fim, as posições ensinam que a vida psíquica não progride por estágios abandonados:
 
@@ -58,7 +58,7 @@ sustentado pelos dois primeiros, autoriza hipóteses — sempre provisórias, se
 
 Em um caso fictício, uma criança brinca que um personagem quebra e depois conserta um brinquedo. A teoria poderia convidar a pensar agressividade, perda e reparação, mas o jogo não prova um conflito específico. Trabalho com crianças exige formação própria, proteção, atenção ao desenvolvimento e participação adequada dos responsáveis e da rede. O brincar pode comunicar temas importantes, mas também envolver curiosidade.
 
-repetição motora ou invenção sem relação direta com um conflito. O profissional deve observar a criança ao longo do tempo e perguntar quando apropriado, sem usar cada ação como prova. Formação específica e proteção são indispensáveis. Esse cuidado constante com O brincar e um em a contribuição de melanie faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+repetição motora ou invenção sem relação direta com um conflito. O profissional deve observar a criança ao longo do tempo e perguntar quando apropriado, sem usar cada ação como prova. Formação específica e proteção são indispensáveis. Esse cuidado constante com O brincar e um em a contribuição de melanie faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. LIMITES DA INTERPRETAÇÃO
 
@@ -72,7 +72,7 @@ a mesma fidelidade com que se descrevem sonhos — e se interpretam com a mesma 
 
 É importante observar o conjunto, tolerar a dúvida e considerar explicações alternativas. O relato de violência não deve ser descartado como fantasia; diante de suspeita, seguem-se as medidas de proteção e as competências aplicáveis. A expressão reparação, em Klein, refere-se a movimentos de cuidado e restauração na relação com objetos internos e externos, dentro de sua teoria. Não deve ser usada para
 
-exigir que uma criança ou adulto perdoe alguém que lhe causou dano. Reconciliação e segurança dependem do contexto concreto. Dessa forma, Limites da interpretação — trabalhado aqui a partir de a contribuição de melanie — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+exigir que uma criança ou adulto perdoe alguém que lhe causou dano. Reconciliação e segurança dependem do contexto concreto. Dessa forma, Limites da interpretação — trabalhado aqui a partir de a contribuição de melanie — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -84,11 +84,10 @@ descritiva e interrogativa. Compare os efeitos de cada uma sobre a continuidade 
 
 Explique por que posição depressiva não é o mesmo que diagnóstico de depressão. No exemplo do brinquedo, formule duas leituras possíveis sem escolher uma como verdade. Leia Notas sobre alguns mecanismos esquizoides, de Klein, de 1946, junto a uma introdução crítica à sua obra. Dessa forma, Atividade e leitura — trabalhado aqui a partir de a contribuição de melanie — deixa de
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de a contribuição de melanie, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de a contribuição de melanie, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
-Esse cuidado com Atividade e leitura, no estudo de a contribuição de melanie, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em a contribuição de melanie faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-
-`ANNA FREUD E O EGO
+Esse cuidado com Atividade e leitura, no estudo de a contribuição de melanie, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em a contribuição de melanie faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `ANNA FREUD E O EGO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -132,7 +131,7 @@ A resposta orienta tanto a linguagem das intervenções quanto o ritmo do trabal
 
 presente e o recurso em construção. Anna Freud destacou a necessidade de considerar recursos e tarefas do desenvolvimento infantil. Modelos de desenvolvimento devem ser utilizados como orientações gerais, não para impor uma trajetória única. Condições de vida, cultura, deficiência, experiências e composição familiar influenciam as possibilidades de cada criança. Ao pensar desenvolvimento, não confunda diferença com atraso ou patologia. Experiências de deficiência, neurodivergência, cultura e
 
-desigualdade exigem atenção específica e respeito. A avaliação deve envolver profissionais competentes quando houver uma necessidade de saúde ou de apoio educacional. Dessa forma, Atenção ao desenvolvimento — trabalhado aqui a partir de anna freud e o — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+desigualdade exigem atenção específica e respeito. A avaliação deve envolver profissionais competentes quando houver uma necessidade de saúde ou de apoio educacional. Dessa forma, Atenção ao desenvolvimento — trabalhado aqui a partir de anna freud e o — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 4. EXEMPLO FICTÍCIO
 
@@ -146,7 +145,7 @@ que só registra perdas produz formulações mancas, por mais verdadeiras que pa
 
 Isso pode ser uma maneira de lidar com a separação, mas também pode refletir alívio, timidez ou falta de interesse no assunto. O profissional habilitado observa o contexto, escuta a criança e evita concluir que ela esteja necessariamente negando sofrimento. No caso da mudança de escola, vale investigar o que a criança perdeu, o que ganhou e como foram preparados os vínculos no novo ambiente.
 
-Talvez ela esteja contente e reservada, ou precise de apoio para uma dificuldade. Uma expressão emocional discreta não decide entre essas possibilidades. Ao aprofundar Exemplo fictício no contexto de anna freud e o, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+Talvez ela esteja contente e reservada, ou precise de apoio para uma dificuldade. Uma expressão emocional discreta não decide entre essas possibilidades. Ao aprofundar Exemplo fictício no contexto de anna freud e o, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 5. RELAÇÃO COM A FAMÍLIA E PROTEÇÃO
 
@@ -160,7 +159,7 @@ detalhes: são o material dos quais nascem os conflitos que destroem tratamentos
 
 confidencialidade e participação de responsáveis conforme idade, contexto e normas aplicáveis. A voz da criança importa. Quando houver suspeita de violência, não se deve tratá-la apenas como expressão de conflito psíquico: a rede de proteção precisa ser considerada. A criança pode ter direitos de privacidade que precisam ser explicados aos responsáveis de acordo com o contexto e as normas pertinentes.
 
-Compartilhamento não deve ser automático nem omitir deveres de proteção. Diante de suspeita de violência, evite interrogatórios e busque orientação da rede competente. Ao aprofundar Relação com a família no contexto de anna freud e o, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+Compartilhamento não deve ser automático nem omitir deveres de proteção. Diante de suspeita de violência, evite interrogatórios e busque orientação da rede competente. Ao aprofundar Relação com a família e proteção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -170,13 +169,12 @@ da mudança de escola em três leituras concorrentes: defesa por isolamento do a
 
 comunicação com a escola, canais de proteção. Cabeçalho claro, linguagem acessível a uma família sem formação técnica. Por último, formule três perguntas de avaliação de recursos para uma criança hipotética, orientadas pelas linhas de desenvolvimento: o que ela já consegue com palavras, com o corpo brincante, com os vínculos. As perguntas devem medir possibilidades, e não apenas déficits. Escolha uma defesa e descreva
 
-como ela poderia proteger e também limitar uma pessoa em situações diferentes. Compare o exemplo da mudança de escola com duas hipóteses alternativas. Leia O ego e os mecanismos de defesa, de Anna Freud, publicado em 1936. Dessa forma, Atividade e leitura — trabalhado aqui a partir de anna freud e o — deixa de ser apenas um conteudo da aula e se transforma em
+como ela poderia proteger e também limitar uma pessoa em situações diferentes. Compare o exemplo da mudança de escola com duas hipóteses alternativas. Leia O ego e os mecanismos de defesa, de Anna Freud, publicado em 1936. Dessa forma, Atividade e leitura — trabalhado aqui a partir de anna freud e o — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de anna freud e o, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em anna
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de anna freud e o, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em anna
 
-freud e o, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de anna freud e o tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-
-`O AMBIENTE SUFICIENTEMENTE BOM
+freud e o, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de anna freud e o também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `O AMBIENTE SUFICIENTEMENTE BOM
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -248,7 +246,7 @@ em algum lugar, um verdadeiro self que sobreviveu — e a clínica começa por e
 
 concordar com todos e sente dificuldade de reconhecer o que deseja. Uma leitura winnicottiana pode abrir perguntas sobre adaptação e segurança nas relações. Também é necessário considerar riscos concretos, como ambiente de trabalho autoritário, sem supor que toda concordância tenha origem no cuidado infantil. Uma pergunta possível no exemplo seria: “Em quais situações você sente que pode discordar com segurança?”. Essa formulação inclui o ambiente
 
-presente e não exige atribuir o padrão à infância. Se houver ameaça real, proteger-se pode ser mais importante que incentivar uma expressão imediata. Dessa forma, Exemplo fictício — trabalhado aqui a partir de o ambiente suficientemente bom — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+presente e não exige atribuir o padrão à infância. Se houver ameaça real, proteger-se pode ser mais importante que incentivar uma expressão imediata. Dessa forma, Exemplo fictício — trabalhado aqui a partir de o ambiente suficientemente bom — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -258,13 +256,12 @@ formule uma hipótese sobre o que a torna segura ou perigosa. Conclua indicando 
 
 em linguagem acessível a um leigo. Por último, redija um parágrafo sobre o ambiente suficientemente bom aplicado ao próprio setting analítico: o que nele corresponde à adaptação, à falha tolerável e à reparação. O parágrafo deve servir como critério para revisar o manejo de qualquer tratamento. Explique holding com um exemplo que não pressuponha uma família de composição específica. No caso fictício.
 
-que pergunta permitiria explorar segurança e espontaneidade? Leia O brincar e a realidade, de Winnicott, publicado em 1971, relacionando o brincar à ideia de espaço potencial. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o ambiente suficientemente bom — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+que pergunta permitiria explorar segurança e espontaneidade? Leia O brincar e a realidade, de Winnicott, publicado em 1971, relacionando o brincar à ideia de espaço potencial. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o ambiente suficientemente bom — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o ambiente suficientemente bom, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o ambiente suficientemente bom.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o ambiente suficientemente bom, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o ambiente suficientemente bom.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o ambiente suficientemente bom, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-
-`BION E A EXPERIÊNCIA EMOCIONAL
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o ambiente suficientemente bom, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `BION E A EXPERIÊNCIA EMOCIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -294,7 +291,7 @@ neste momento, consegue conter o quê — e o que precisa ser contido pela dupla
 
 intacta. A ideia de continente e conteúdo descreve uma relação em que experiências inicialmente difíceis podem ser acolhidas e transformadas. A capacidade de acolher não significa absorver os problemas de outra pessoa nem controlar o que ela sente. É uma metáfora teórica para refletir sobre comunicação, cuidado e possibilidade de elaboração. A relação continente-conteúdo não é uma via de mão única em
 
-que um profissional recebe tudo e resolve tudo. Trata-se de um modelo para investigar como experiências podem ser acolhidas ou tornar-se mais difíceis na relação. Limites profissionais, rede de apoio e condições de segurança continuam necessários. Esse cuidado constante com Continente e conteúdo em bion e a experiência faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+que um profissional recebe tudo e resolve tudo. Trata-se de um modelo para investigar como experiências podem ser acolhidas ou tornar-se mais difíceis na relação. Limites profissionais, rede de apoio e condições de segurança continuam necessários. Esse cuidado constante com Continente e conteúdo em bion e a experiência faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. ELEMENTOS E FUNÇÃO ALFA
 
@@ -336,7 +333,7 @@ nomear o elemento, e só então — muito depois — interpretar o que a nomeaç
 
 Uma pessoa chega muito agitada e diz não conseguir organizar o que sente. Em vez de oferecer uma interpretação complexa imediatamente, o profissional pode ajudá-la a nomear o que é possível, verificar suas necessidades atuais e considerar apoio adicional. Agitação intensa ou risco podem exigir avaliação especializada e medidas de urgência. Se a pessoa está agitada, pergunte o que está acontecendo agora
 
-e se ela consegue identificar uma necessidade imediata. Uma conversa simples pode ser mais útil que termos técnicos. Caso haja perigo, alteração grave ou necessidade médica, procure a rede apropriada sem esperar que a experiência seja interpretada. Esse cuidado constante com Exemplo fictício em bion e a experiência faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+e se ela consegue identificar uma necessidade imediata. Uma conversa simples pode ser mais útil que termos técnicos. Caso haja perigo, alteração grave ou necessidade médica, procure a rede apropriada sem esperar que a experiência seja interpretada. Esse cuidado constante com Exemplo fictício em bion e a experiência faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -344,15 +341,14 @@ Explique continente e conteúdo sem afirmar que o profissional sabe tudo sobre a
 
 ela espera produzir — de descarga a nomeação, de nomeação a pensamento. Em seguida, traduza a máxima de suspender memória e desejo para três regras práticas de sessão: o que observar antes de consultar o arquivo do caso, como registrar a surpresa, quando o arquivo pode — e deve — ser consultado. As regras devem valer para um analista de qualquer escola.
 
-Por último, redija um parágrafo aplicando a distinção beta/alfa à diferença entre interpretar e conter, tomando um caso fictício de descarga em ação. O parágrafo deve concluir com um critério para decidir, em cada momento, qual dos dois gestos a clínica exige. Explique continente e conteúdo sem afirmar que o profissional sabe tudo sobre a pessoa. No exemplo, qual seria
+Por último, redija um parágrafo aplicando a distinção beta/alfa à diferença entre interpretar e conter, tomando um caso fictício de descarga em ação. O parágrafo deve concluir com um critério para decidir, em cada momento, qual dos dois gestos a clínica exige. Escuta atenta evita equívocos frequentes com método de forma consistente ao longo do tempo. No exemplo, qual seria
 
-uma intervenção de acolhimento e qual responsabilidade não pode esperar? Leia Aprender com a experiência, de Bion, de 1962, usando uma introdução para acompanhar seus conceitos. Dessa forma, Atividade e leitura — trabalhado aqui a partir de bion e a experiência — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+uma intervenção de acolhimento e qual responsabilidade não pode esperar? Leia Aprender com a experiência, de Bion, de 1962, usando uma introdução para acompanhar seus conceitos. Dessa forma, Atividade e leitura — trabalhado aqui a partir de bion e a experiência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de bion e a experiência, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de bion e a experiência.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de bion e a experiência, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de bion e a experiência.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formacao em bion e a experiência, Atividade e leitura sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
-
-`UMA RELEITURA DE FREUD
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao longo da formação em bion e a experiência, Atividade e leitura será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`,
+  `UMA RELEITURA DE FREUD
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -424,7 +420,7 @@ cinco palavras mais repetidas, seus contextos, seus afetos, suas pontes entre pr
 
 ou se reconheça como nó. Uma pessoa repete a palavra “cobrança” ao falar de trabalho e de família. Uma pergunta sobre o que ela entende por cobrança pode abrir associações diferentes em cada contexto. Dizer que a palavra prova uma causa oculta seria uma aplicação mecânica, incompatível com a atenção à singularidade do discurso. No exemplo da cobrança, a palavra pode descrever uma exigência financeira.
 
-uma crítica ou uma expectativa pessoal. O profissional pode perguntar quais sentidos aparecem em cada uso e ouvir a resposta. Se houver cobrança abusiva efetiva, é necessário reconhecê-la em vez de tratá-la apenas como significante. Esse cuidado constante com Exemplo fictício em uma releitura de freud faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+uma crítica ou uma expectativa pessoal. O profissional pode perguntar quais sentidos aparecem em cada uso e ouvir a resposta. Se houver cobrança abusiva efetiva, é necessário reconhecê-la em vez de tratá-la apenas como significante. Esse cuidado constante com Exemplo fictício em uma releitura de freud faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -434,9 +430,9 @@ comum — um termo que você repete sem perceber — e reconstrua sua cadeia: pr
 
 mais à formulação — e por que essa resistência é, ela mesma, um dado clínico. Por último, redija um parágrafo distinguindo necessidade, demanda e desejo num pedido concreto qualquer, mostrando o que cada registro exigiria para ser atendido. O parágrafo deve poder ser lido por um colega de outra escola sem parecer caricatura de nenhuma delas. Escolha uma palavra com dois sentidos cotidianos e explique
 
-por que seu uso depende do contexto. Compare uma pergunta sobre a palavra repetida com uma interpretação fechada. Para iniciar, leia O estádio do espelho, texto de Lacan apresentado em 1949, acompanhado de comentário introdutório. Dessa forma, Atividade e leitura — trabalhado aqui a partir de uma releitura de freud — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente
+por que seu uso depende do contexto. Compare uma pergunta sobre a palavra repetida com uma interpretação fechada. Para iniciar, leia O estádio do espelho, texto de Lacan apresentado em 1949, acompanhado de comentário introdutório. Dessa forma, Atividade e leitura — trabalhado aqui a partir de uma releitura de freud — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 
-de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de uma releitura de freud, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de uma releitura de freud.
+de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de uma releitura de freud, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de uma releitura de freud.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em uma releitura de freud, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em uma releitura de freud, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`
 ];

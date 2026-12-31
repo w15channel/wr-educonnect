@@ -87,7 +87,6 @@ Peça licença para discordar quando a outra pessoa terminar de falar, e resuma 
 Registre no caderno como aquela conversa terminou: houve aproximação, distância ou uma síntese útil construída pelos dois? Ao final de duas semanas de prática registrada, releia todo o material produzido nestes exercícios semanais de respeito mútuo. Procure nos registros os gestos que mais aproximaram vocês, as discordâncias que terminaram bem e os momentos de maior segurança. Verifique honestamente se houve
 
 algum sinal de diminuição do medo ao falar, ao discordar e ao pedir espaço um para o outro. Escreva, ao lado da lista inicial de gestos, a sua avaliação sincera sobre o efeito da prática na qualidade do vínculo atual. Se os efeitos foram positivos, transforme dois dos gestos em rituais permanentes e agende uma revisão mensal no calendário do casal.`,
-
   `LIMITES CLAROS E FIRMES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ Relembre a cena registrando no caderno o que foi dito, o que você sentiu no cor
 deseja respeitá-lo melhor. Pergunte se há algo concreto que você possa fazer para honrar aquela fronteira nas próximas semanas de convivência compartilhada. Ao final de duas semanas de prática registrada, releia todo o material produzido nestes exercícios semanais sobre limites claros. Procure nos registros as frases que funcionaram, as conversas que terminaram bem e os momentos em que o corpo
 
 relaxou depois do não. Verifique honestamente se houve redução do ressentimento silencioso e aumento da liberdade para falar sem medo na relação atual. Escreva ao lado da lista inicial de limites a sua avaliação sincera sobre cada fronteira: mantida, ajustada ou ainda em construção. Transforme os limites bem-sucedidos em regras permanentes da convivência, e agende uma revisão mensal com a pessoa importante.`,
-
   `COMUNICAÇÃO HONESTA NO DIA A DIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ Descreva o fato sem julgamento, nomeie o sentimento com precisão e declare a ne
 Registre no caderno a conversa completa: as suas palavras, a resposta recebida, o acordo feito e a sensação corporal posterior ao reparo. Ao final de duas semanas completas de rituais registrados, releia todo o material produzido nestes exercícios semanais de comunicação honesta. Procure nos registros as frases que abriram conversa, os horários que protegeram o diálogo e os reparos que reduziram mágoas pequenas.
 
 Verifique honestamente se houve aumento da sensação de ser verdadeiramente vista ou visto pela pessoa importante na sua vida afetiva. Escreva ao lado da lista inicial de rituais a sua avaliação sincera: mantido, ajustado ou substituído por um formato mais sustentável. Combine com a pessoa importante a versão definitiva dos rituais para o próximo trimestre, marcando revisões mensais no calendário compartilhado.`,
-
   `AMIZADES E COMUNIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ pessoa da sua relação principal sobre o mapa da rede, compartilhando as descob
 Combinem um gesto conjunto de comunidade, como participar de um grupo, convidar amizades para casa ou apoiar um projeto solidário do bairro. Ao final de duas semanas completas de prática registrada, releia todo o material produzido nestes exercícios semanais sobre redes afetivas. Procure nos registros as reconexões que aqueceram o coração, os gestos de ajuda completados e os momentos de verdadeiro pertencimento sentido. Verifique honestamente
 
 se a relação principal ficou mais leve, se a solidão diminuiu e se a sua disponibilidade afetiva geral aumentou no período. Atualize o mapa da rede com as mudanças observadas, marcando os vínculos fortalecidos e aqueles que pedem limites mais claros daqui em diante. Escreva, ao lado do mapa atualizado, três compromissos afetivos para o próximo trimestre, com gestos pequenos, datas prováveis e pessoas nomeadas.`,
-
   `ESCOLHER BEM AS SUAS COMPANHIAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -372,7 +368,7 @@ Converse com uma pessoa de confiança sobre esse critério de escolha, perguntan
 
 2. OBSERVAR COMO VOCÊ SE SENTE APÓS CADA CONVÍVIO
 
-Observe como você se sente depois de cada convívio importante, porque o corpo registra a qualidade das companhias antes da razão conseguir nomeá-la. Mais leve ou mais pequeno? Mais animado ou mais cansado? Essas quatro perguntas simples funcionam como um termômetro afetivo confiável e imediato. Companhias que nutrem deixam o corpo mais solto, a respiração mais funda e a mente mais clara para
+Observe como você se sente depois de cada convívio importante, porque o corpo registra a qualidade das companhias antes da razão conseguir nomeá-la. Mais leve ou mais pequeno? Identificáveis nas suas palavras registradas. Essas quatro perguntas simples funcionam como um termômetro afetivo confiável e imediato. Companhias que nutrem deixam o corpo mais solto, a respiração mais funda e a mente mais clara para
 
 os compromissos seguintes do dia. Companhias que consomem deixam ombros tensos, mandíbula contraída e uma ruminação mental que continua horas depois do encontro ter terminado. Registre essas sensações no seu caderno pessoal logo após cada convívio significativo, enquanto a memória corporal ainda está viva e precisa. Crie uma ficha simples de observação pós-convívio para usar durante todo o período desta aula e também nas semanas
 
@@ -438,5 +434,5 @@ Busque nesta semana uma nova companhia potencial participando de um ambiente com
 
 quem respeita limites visíveis nos pequenos gestos. Converse com pelo menos uma pessoa nova durante aquele encontro, perguntando sobre a sua ligação com o grupo e sobre o que ela mais valoriza naquele espaço. Ao final de duas semanas completas de prática registrada, releia todo o material produzido nestes exercícios semanais de escolha de companhias. Procure nos registros os gestos de investimento
 
-que mais aproximaram você das companhias prioritárias e as reduções que mais devolveram a sua energia. Verifique honestamente se a sua rotina afetiva ficou mais leve, mais animada e mais verdadeira depois dessas pequenas decisões conscientes e registradas por escrito. Atualize a sua lista de companhias prioritárias e de exposições dosadas, registrando ao lado de cada nome a decisão vigente para o próximo trimestre inteiro.`,
+que mais aproximaram você das companhias prioritárias e as reduções que mais devolveram a sua energia. Verifique honestamente se a sua rotina afetiva ficou mais leve, mais animada e mais verdadeira depois dessas pequenas decisões conscientes e registradas por escrito. Atualize a sua lista de companhias prioritárias e de exposições dosadas, registrando ao lado de cada nome a decisão vigente para o próximo trimestre inteiro.`
 ];

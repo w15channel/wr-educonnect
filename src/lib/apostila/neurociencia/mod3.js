@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`O CIRCUITO DAS EMOÇÕES
+  `O CIRCUITO DAS EMOÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. QUATRO TERRITÓRIOS, UM CIRCUITO
 
-Emoções emergem de circuitos — amígdala, ínsula, córtex pré-frontal, estriado — que avaliam significados e preparam ações. A aula apresenta os circuitos emocionais, modelos neurobiológicos de emoção e integração com teorias psicológicas. Circuito emocional compreendido é o mapa da regulação. Emoções emergem de circuitos — amígdala, ínsula, córtex pré-frontal, estriado — que avaliam significados e preparam ações. Essa é a enumeração inaugural do texto-base.
+Emoções emergem de circuitos — amígdala, ínsula, córtex pré-frontal, estriado — que avaliam significados e preparam ações. A aula apresenta os circuitos emocionais, modelos neurobiológicos de emoção e integração com teorias psicológicas. Circuito emocional compreendido é o mapa da regulação. Dia após dia, escuta protege o vínculo de forma consistente com registro cuidadoso ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e os seus quatro territórios formam o circuito emocional completo. A amígdala é o primeiro território: a avaliação rápida do que aproxima e do que ameaça — o significado afetivo decidido antes da deliberação. A ínsula é o segundo território: o corpo percebido por dentro — as sensações viscerais convertidas em sentimento. O córtex pré-frontal é o terceiro território: a modulação e
 
@@ -64,7 +64,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. O MAPA DA REGULAÇÃO
 
-Circuito emocional compreendido é o mapa da regulação. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é a condição de regular o que se conhece. O mapa se verifica nos sinais: a amígdala sendo modulada pelo pré-frontal nos episódios regulados —; a ínsula sendo lida como a informação corporal que orienta a resposta
+Limites claros protegem o atendimento realizado com método. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapa é a condição de regular o que se conhece. O mapa se verifica nos sinais: a amígdala sendo modulada pelo pré-frontal nos episódios regulados —; a ínsula sendo lida como a informação corporal que orienta a resposta
 
 certa —; e o estriado sendo dirigido para a ação escolhida em vez da ação disparada. Cada sinal corresponde a um território sendo governado pelo conhecimento do circuito inteiro. Note que a tese fecha o arco com a definição inaugural: os quatro territórios que avaliam significados e preparam ações são exatamente o mapa que o fecho promete — compreender o circuito e regular a emoção
 
@@ -89,7 +89,7 @@ planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e 
 organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o circuito das emoções, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
 o circuito das emoções também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Tratar Atividade e leitura em o circuito das emoções com esse nível de cuidado fortalece a identidade profissional em construção e demonstra respeito pelas pessoas atendidas, que esperam um trabalho sério, presente e bem orientado.`,
-`MEDO, ANSIEDADE E DETECÇÃO DE AMEAÇA
+  `MEDO, ANSIEDADE E DETECÇÃO DE AMEAÇA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -129,11 +129,11 @@ medo do sinal original, o alarme se espalhando pelo mapa —; e as respostas def
 
 do condicionamento em sua forma defensiva: a amígdala gravando a previsão exatamente como o pareamento clássico desenhou. A ansiedade clínica é esse circuito operando fora do sinal certo — exatamente o território das intervenções seguintes. Para o aluno, o desenho declara o condicionamento do caso: os três gestos nomeados por aprendizagem de medo, com as respostas correspondentes conferidas no repertório defensivo.
 
-Por fim, o condicionamento ensina que o alarme aprende e se espalha: parear, generalizar e responder — o medo treinado é o circuito defensivo tornado hábito de previsão. Dessa forma, Condicionamento de medo e — trabalhado aqui a partir de medo, ansiedade e detecção — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, o condicionamento ensina que o alarme aprende e se espalha: parear, generalizar e responder — o medo treinado é o circuito defensivo tornado hábito de previsão. Esse cuidado com Condicionamento de medo e respostas defensivas sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Condicionamento de medo e no contexto de medo, ansiedade e detecção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Condicionamento de medo e, como se faz em medo, ansiedade e detecção.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Condicionamento de medo e respostas defensivas, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Condicionamento de medo e respostas defensivas com método ao longo do tempo.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Condicionamento de medo e dentro de medo, ansiedade e detecção também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Condicionamento de medo e respostas defensivas também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 4. EXTINÇÃO E INTERVENÇÕES
 
@@ -151,7 +151,7 @@ Investir tempo em Extinção e intervenções, como se faz em medo, ansiedade e 
 
 5. TRATAR COM PRECISÃO
 
-Compreender o medo em nível neural trata-o com precisão. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o mapa do alarme tornado desenho clínico. A precisão se verifica nos sinais: a via rápida sendo respeitada na velocidade das exposições desenhadas —; o pareamento sendo desfeito pela repetição do sinal sem o
+Supervisão regular corrige rotas com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a precisão é o mapa do alarme tornado desenho clínico. A precisão se verifica nos sinais: a via rápida sendo respeitada na velocidade das exposições desenhadas —; o pareamento sendo desfeito pela repetição do sinal sem o
 
 perigo —; e a inibição pré-frontal sendo treinada como a nova resposta do circuito inteiro. Cada sinal corresponde a um gesto funcionando: detectar, desparear, inibir. Note que a tese fecha o arco com a definição inaugural: os sistemas que detectam ameaças rapidamente são exatamente o alvo que a precisão do fecho promete — conhecer o alarme e tratá-lo são o mesmo desenho visto da anatomia
 
@@ -176,13 +176,13 @@ deixa de ser apenas um conteúdo da aula e se transforma em critério permanente
 de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de medo, ansiedade e detecção também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de medo, ansiedade e detecção, sustenta uma prática
 
 mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em medo, ansiedade e detecção, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
-`RECOMPENSA E MOTIVAÇÃO
+  `RECOMPENSA E MOTIVAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. VIAS DOPAMINÉRGICAS MESOLÍMBICAS
 
-Sistemas de recompensa — vias dopaminérgicas mesolímbicas — motivam comportamentos dirigidos a objetivos. A aula apresenta a neurobiologia da motivação, recompensas imediatas e tardias, e aplicações em mudança de comportamento. Motivação compreendida se orienta melhor — e motivações orientadas constroem hábitos. Sistemas de recompensa — vias dopaminérgicas mesolímbicas — motivam comportamentos dirigidos a objetivos. Essa é a definição inaugural do texto-base.
+Sistemas de recompensa — vias dopaminérgicas mesolímbicas — motivam comportamentos dirigidos a objetivos. A aula apresenta a neurobiologia da motivação, recompensas imediatas e tardias, e aplicações em mudança de comportamento. Motivação compreendida se orienta melhor — e motivações orientadas constroem hábitos. Escuta atenta evita equívocos frequentes com método com critério ao longo do tempo. Essa é a definição inaugural do texto-base.
 
 e o sistema nomeado forma o desenho motivacional que a aula detalha. As vias são a primeira ideia: a arquitetura dopaminérgica ligando os territórios da recompensa — o sinal químico distribuído do centro às estações da motivação. A motivação é a segunda ideia: o comportamento dirigido a objetivos sendo energizado pelo sistema — a busca organizada pela economia da recompensa.
 
@@ -214,7 +214,7 @@ Recompensas imediatas e tardias são o segundo núcleo do texto-base, e este tó
 
 pesar na balança —; e o desconto temporal medido — a curva com que cada pessoa desvaloriza o futuro, desenhada como a assinatura motivacional do caso. Cada tipo é a recompensa em seu horizonte: o agora pesa, o depois representa, a curva assina. Note que a tensão é exatamente o território dos hábitos: o comportamento imediato vence pela proximidade; o tardio vence pela representação treinada.
 
-Orientar motivações é redesenhar os dois horizontes no mesmo plano. Para o aluno, o desenho declara as recompensas do caso: os dois horizontes nomeados por objetivo, com a curva correspondente conferida no comportamento observado. Por fim, as recompensas ensinam que motivar é pesar horizontes: o imediato descontando, o tardio representando — a mudança de comportamento começa exatamente nessa balança temporal. Dessa forma.
+Orientar motivações é redesenhar os dois horizontes no mesmo plano. Para o aluno, o desenho declara as recompensas do caso: os dois horizontes nomeados por objetivo, com a curva correspondente conferida no comportamento observado. Por fim, as recompensas ensinam que motivar é pesar horizontes: o imediato descontando, o tardio representando — a mudança de comportamento começa exatamente nessa balança temporal. Observação cuidadosa reduz incertezas.
 
 Recompensas imediatas e tardias — trabalhado aqui a partir de recompensa e motivação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Recompensas imediatas e tardias no contexto de recompensa e motivação, o aluno amplia seu repertório de leitura da realidade clínica e
 
@@ -230,19 +230,19 @@ e próximos pela representação frontal do plano —; e os hábitos construído
 
 aqui os territórios neurais que os sustentam. O desenho comportamental e o mapa neural são o mesmo plano em duas línguas. Para o aluno, o desenho declara as aplicações do caso: os três gestos nomeados por hábito trabalhado, com as recompensas correspondentes desenhadas nos dois horizontes. Por fim, as aplicações ensinam que mudar comportamento é redesenhar recompensas: ancorar no imediato, representar o tardio — o
 
-hábito novo é o sistema de recompensa reeducado pelo plano. Dessa forma, Aplicações em mudança de — trabalhado aqui a partir de recompensa e motivação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aplicações em mudança de no contexto de recompensa e motivação.
+hábito novo é o sistema de recompensa reeducado pelo plano. Investir tempo em Aplicações em mudança de comportamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Aplicações em mudança de comportamento ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Aplicações em mudança de, como se faz em recompensa e motivação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Aplicações em mudança de comportamento significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
-Esse aprofundamento em Aplicações em mudança de dentro de recompensa e motivação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Aplicações em mudança de em recompensa e motivação faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Esse aprofundamento em Aplicações em mudança de comportamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo. Esse cuidado constante com Aplicações em mudança de em recompensa e motivação faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 5. MOTIVAÇÕES ORIENTADAS CONSTROEM HÁBITOS
 
-Motivação compreendida se orienta melhor — e motivações orientadas constroem hábitos. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a orientação é o produto da compreensão do sistema. A construção se verifica nos sinais: as recompensas imediatas redesenhadas ancorando o comportamento novo no presente —; os objetivos tardios representados sustentando a direção
+Teoria orienta a prática cotidiana realizada com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a orientação é o produto da compreensão do sistema. A construção se verifica nos sinais: as recompensas imediatas redesenhadas ancorando o comportamento novo no presente —; os objetivos tardios representados sustentando a direção
 
 ao longo do tempo —; e os hábitos automatizados pelo circuito do estriado na repetição recompensada. Cada sinal corresponde a um gesto funcionando: ancorar, representar, automatizar. Note que a tese fecha o arco com a definição inaugural: as vias dopaminérgicas motivando comportamentos dirigidos a objetivos são exatamente as motivações orientadas que o fecho promete — compreender o sistema e construir o hábito são o
 
-mesmo desenho visto da neurobiologia e da prática. Para o aluno, a verificação final é a da construção: as motivações deste caso estão compreendidas e orientadas — com os hábitos se construindo verificavelmente? Por fim, a motivação compreendida fecha a aula ligando sistema a hábito: orientar o querer constrói o hábito — a recompensa desenhada é a motivação tornado arquitetura do comportamento cotidiano. Dessa forma.
+mesmo desenho visto da neurobiologia e da prática. Para o aluno, a verificação final é a da construção: as motivações deste caso estão compreendidas e orientadas — com os hábitos se construindo verificavelmente? A escuta atenta, aliada a método, permite distinguir com clareza o que é urgência do que é apenas ruído. Limites claros protegem o atendimento realizado com método.
 
 Motivações orientadas constroem hábitos — trabalhado aqui a partir de recompensa e motivação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Motivações orientadas constroem hábitos no contexto de recompensa e motivação, o aluno amplia seu repertório de leitura da realidade clínica e
 
@@ -263,7 +263,7 @@ a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em recompensa e motivação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
 recompensa e motivação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em recompensa e motivação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`REGULAÇÃO EMOCIONAL
+  `REGULAÇÃO EMOCIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -277,9 +277,9 @@ antes da descarga completa. E as respostas límbicas são o terceiro objeto: o m
 
 A aula inteira é o desenho do governar a emoção por treino. Para o aluno, a pergunta inaugural diante da emoção intensa é a da modulação: os circuitos frontais estão modulando esta resposta — com o governo nomeado antes da descarga? Por fim, a regulação ensina que governar é modular descendo: o andar superior ajustando o profundo — a emoção
 
-regulada é a hierarquia dos andares operando consciente. Dessa forma, Circuitos frontais que modulam — trabalhado aqui a partir de regulação emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Circuitos frontais que modulam no contexto de regulação emocional.
+regulada é a hierarquia dos andares operando consciente. Esse cuidado com Circuitos frontais que modulam o límbico sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Circuitos frontais que modulam o límbico com método.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Circuitos frontais que modulam, como se faz em regulação emocional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Circuitos frontais que modulam o límbico significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais ao longo do tempo.
 
 2. MECANISMOS NEURAIS DE REGULAÇÃO
 
@@ -325,17 +325,17 @@ se faz em regulação emocional, significa construir uma base sólida para as pr
 
 5. HABILIDADE NEURAL QUE SE DESENVOLVE
 
-Regulação é habilidade neural — e habilidades neurais se desenvolvem com prática. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a treinabilidade é o produto dos mecanismos desenhados. O desenvolvimento se verifica nos sinais: os circuitos frontais modulando com mais eficiência a cada ciclo de treino —; as estratégias repertoriadas sendo escolhidas
+Escuta atenta evita conclusões apressadas e injustas com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a treinabilidade é o produto dos mecanismos desenhados. O desenvolvimento se verifica nos sinais: os circuitos frontais modulando com mais eficiência a cada ciclo de treino —; as estratégias repertoriadas sendo escolhidas com
 
-com o custo conhecido de cada uma —; e a janela de tolerância ampliada sustentando os mecanismos nos dias difíceis. Cada sinal corresponde a um gesto funcionando: modular, escolher, sustentar. Note que a tese fecha o arco com a definição inaugural: os circuitos pré-frontais modulando respostas límbicas são exatamente a habilidade que o fecho promete — a arquitetura e o treino são o
+o custo conhecido de cada uma —; e a janela de tolerância ampliada sustentando os mecanismos nos dias difíceis. Cada sinal corresponde a um gesto funcionando: modular, escolher, sustentar. Note que a tese fecha o arco com a definição inaugural: os circuitos pré-frontais modulando respostas límbicas são exatamente a habilidade que o fecho promete — a arquitetura e o treino são o mesmo
 
-mesmo desenho visto da anatomia e do exercício. Para o aluno, a verificação final é a do desenvolvimento: a regulação deste caso está se desenvolvendo com a prática desenhada — com os mecanismos e os efeitos conferidos? Por fim, a regulação fecha a aula ligando anatomia a habilidade: a capacidade se treina porque é neural — cada prática é a plasticidade frontal tornado governo emocional.
+desenho visto da anatomia e do exercício. Para o aluno, a verificação final é a do desenvolvimento: a regulação deste caso está se desenvolvendo com a prática desenhada — com os mecanismos e os efeitos conferidos? Por fim, a regulação fecha a aula ligando anatomia a habilidade: a capacidade se treina porque é neural — cada prática é a plasticidade frontal tornado governo
 
-Dessa forma, Habilidade neural que se — trabalhado aqui a partir de regulação emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Habilidade neural que se no contexto de regulação emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa
+emocional. Dessa forma, Habilidade neural que se desenvolve deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Habilidade neural que se desenvolve, o aluno amplia seu repertório de leitura da realidade clínica e passa a
 
-a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Habilidade neural que se, no estudo de regulação emocional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Habilidade neural que se, como se faz em regulação emocional.
+reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Habilidade neural que se desenvolve sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo. Investir tempo em Habilidade neural que se desenvolve com método de forma
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Habilidade neural que se dentro de regulação emocional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+consistente. significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Habilidade neural que se desenvolve também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,7 +350,7 @@ para a leitura, o planejamento e a condução do trabalho profissional. Ao aprof
 pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de regulação emocional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura.
 
 como se faz em regulação emocional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em regulação emocional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`EMOÇÃO E DECISÃO
+  `EMOÇÃO E DECISÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -384,17 +384,17 @@ Investir tempo em Marcadores somáticos, como se faz em emoção e decisão, sig
 
 3. AVALIAÇÕES RÁPIDAS E PONDERAÇÕES CONSCIENTES
 
-Avaliações rápidas e ponderações conscientes completam a enumeração do texto-base, e este tópico desenha os dois tempos da decisão integrada. As avaliações rápidas são o primeiro tempo: a leitura automática das opções pelos circuitos profundos — o valor aproximado decidido antes da análise nas suas primeiras impressões. As ponderações conscientes são o segundo tempo: o exame deliberado das alternativas pelo andar superior — os critérios.
+Avaliações rápidas e ponderações conscientes completam a enumeração do texto-base, e este tópico desenha os dois tempos da decisão integrada. As avaliações rápidas são o primeiro tempo: a leitura automática das opções pelos circuitos profundos — o valor aproximado decidido antes da análise nas suas primeiras impressões. As ponderações conscientes são o segundo tempo: o exame deliberado das alternativas pelo andar superior —
 
-os dados e as consequências comparados com calma. Cada tempo é uma estação da decisão: impressionar primeiro, ponderar depois — e a integração é a conversa entre as duas estações. Note que os dois tempos são os dois andares das aulas anteriores em sua forma decisória: a via rápida avaliando e a via lenta ponderando, exatamente o modelo dos dois andares aplicado à escolha.
+os critérios. os dados e as consequências comparados com calma. Cada tempo é uma estação da decisão: impressionar primeiro, ponderar depois — e a integração é a conversa entre as duas estações. Note que os dois tempos são os dois andares das aulas anteriores em sua forma decisória: a via rápida avaliando e a via lenta ponderando, exatamente o modelo dos dois andares
 
-A decisão ruim costuma ser a estação errada decidindo sozinha. Para o aluno, o desenho declara os dois tempos do caso: a impressão nomeada por opção e a ponderação correspondente desenhada antes da escolha final tomada. Por fim, os tempos ensinam que decidir tem duas estações: impressionar e ponderar — a integração é a conversa desenhada entre a rapidez e a calma. Dessa forma.
+aplicado à escolha. A decisão ruim costuma ser a estação errada decidindo sozinha. Para o aluno, o desenho declara os dois tempos do caso: a impressão nomeada por opção e a ponderação correspondente desenhada antes da escolha final tomada. Por fim, os tempos ensinam que decidir tem duas estações: impressionar e ponderar — a integração é a conversa desenhada entre a rapidez e
 
-Avaliações rápidas e ponderações — trabalhado aqui a partir de emoção e decisão — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliações rápidas e ponderações no contexto de emoção e decisão, o aluno amplia seu repertório de leitura da realidade clínica e
+a calma. Dessa forma. Esse cuidado com Avaliações rápidas e ponderações conscientes sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Avaliações rápidas e ponderações conscientes, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Avaliações rápidas e ponderações, no estudo de emoção e decisão, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Avaliações rápidas e ponderações, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Avaliações rápidas e ponderações conscientes significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Avaliações rápidas e ponderações conscientes
 
-emoção e decisão, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Avaliações rápidas e ponderações dentro de emoção e decisão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Avaliações rápidas e ponderações conscientes também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 4. MODELOS NEUROBIOLÓGICOS E IMPLICAÇÕES
 
@@ -412,7 +412,7 @@ Esse aprofundamento em Modelos neurobiológicos e implicações dentro de emoç�
 
 5. INTEGRAR BEM SE TREINA
 
-Decidir bem é integrar bem — e integrações se treinam com conhecimento. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o treino é o conhecimento tornado integração executada. O treinar se verifica nos sinais: os marcadores sendo consultados com o arquivo de experiências bem organizado —; as avaliações rápidas sendo ponderadas pelas estações superiores antes
+Limites claros protegem o atendimento realizado com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o treino é o conhecimento tornado integração executada. O treinar se verifica nos sinais: os marcadores sendo consultados com o arquivo de experiências bem organizado —; as avaliações rápidas sendo ponderadas pelas estações superiores antes
 
 da escolha —; e as decisões sendo revistas nos efeitos para recalibrar os dois tempos. Cada sinal corresponde a um gesto funcionando: consultar, ponderar, revisar. Note que a tese fecha o arco com a definição inaugural: emoção e razão integradas são exatamente o integrar bem que o fecho promete — a tese e o treino são o mesmo desenho visto da arquitetura e do exercício.
 
@@ -436,5 +436,5 @@ o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade 
 
 porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em emoção e decisão, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de
 
-emoção e decisão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em emoção e decisão que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+emoção e decisão também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em emoção e decisão que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

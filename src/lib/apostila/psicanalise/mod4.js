@@ -1,6 +1,6 @@
 // Apostila de Psicanálise — Módulo 4: Método e escuta clássica.
 export default [
-`O CONVITE À FALA
+  `O CONVITE À FALA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -16,7 +16,7 @@ essa simplicidade é o resultado de muito refinamento técnico. Por fim, a assoc
 
 do método freudiano: a pessoa é convidada a dizer o que lhe vier à mente, inclusive ideias que pareçam sem importância, embaraçosas ou desconectadas. Não se trata de uma obrigação de revelar tudo. O convite depende de um vínculo em que a pessoa possa escolher seu ritmo e expressar desconforto. A formulação histórica da regra fundamental surge em um método específico, construído em determinada época.
 
-Hoje, explicar o convite com palavras simples e verificar se ele faz sentido para a pessoa é mais importante do que exigir uma performance de fala contínua. O consentimento e o direito de interromper permanecem. Esse cuidado constante com O convite à fala em o convite à fala faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Hoje, explicar o convite com palavras simples e verificar se ele faz sentido para a pessoa é mais importante do que exigir uma performance de fala contínua. O consentimento e o direito de interromper permanecem. Esse cuidado constante com O convite à fala em o convite à fala faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. COMO O PROCESSO ACONTECE
 
@@ -72,7 +72,7 @@ sem que isso desabone nem a técnica nem o paciente. Por fim, os limites declara
 
 segurança nem é adequada da mesma forma a todos os contextos. Pessoas em crise, crianças ou pessoas com necessidades específicas podem requerer adaptações e cuidados especializados. O método não autoriza insistir em detalhes traumáticos ou ultrapassar os limites consentidos no enquadre. Uma pessoa em sofrimento intenso pode precisar primeiro de orientações concretas, estabilização ou avaliação por outro serviço. O método deve ser adaptado
 
-às condições de cuidado e às competências disponíveis. Sigilo, proteção de dados e limites da relação permanecem relevantes independentemente da técnica utilizada. Dessa forma, Limites do método — trabalhado aqui a partir de o convite à fala — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+às condições de cuidado e às competências disponíveis. Sigilo, proteção de dados e limites da relação permanecem relevantes independentemente da técnica utilizada. Dessa forma, Limites do método — trabalhado aqui a partir de o convite à fala — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -84,11 +84,10 @@ para falar livremente numa sessão e, para cada uma, uma conduta técnica adequa
 
 e como se decide o momento de introduzi-la. O parágrafo deve poder ser lido por um colega de outra abordagem sem parecer defesa corporativa. Escreva um convite simples à associação livre, evitando a ideia de que a pessoa é obrigada a contar tudo. Em seguida, elabore uma pergunta aberta para o exemplo da reunião. Leia Recomendações aos médicos que exercem a psicanálise, de Freud.
 
-de 1912, considerando as mudanças de contexto e de técnica. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o convite à fala — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o convite à fala.
+de 1912, considerando as mudanças de contexto e de técnica. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o convite à fala — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o convite à fala.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o convite à fala, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
-`UMA ESCUTA SEM SELEÇÃO PREMATURA
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o convite à fala, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `UMA ESCUTA SEM SELEÇÃO PREMATURA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -118,7 +117,7 @@ de fidelidade — o que foi dito, quando, com que afeto, cercado de quê. Descri
 
 e não a teoria preferida do analista. Palavras recorrentes, contradições aparentes, mudanças de tom e relações entre acontecimentos podem levantar perguntas. Cada observação precisa ser situada no contexto e compartilhada com cuidado quando for útil. O profissional também presta atenção a necessidades práticas, segurança e condições de acessibilidade que podem influenciar o encontro. Observar uma repetição não significa que ela tenha sempre a mesma função.
 
-Uma palavra pode reaparecer porque descreve uma condição concreta, porque tem valor afetivo ou por hábito de linguagem. O contexto e as associações da pessoa ajudam a avaliar se vale a pena explorar o detalhe. Esse cuidado constante com O que pode ser em uma escuta sem seleção faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Uma palavra pode reaparecer porque descreve uma condição concreta, porque tem valor afetivo ou por hábito de linguagem. O contexto e as associações da pessoa ajudam a avaliar se vale a pena explorar o detalhe. Esse cuidado constante com O que pode ser em uma escuta sem seleção faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. O RISCO DA CONFIRMAÇÃO
 
@@ -132,7 +131,7 @@ Hipótese sem condição de refutação não é hipótese clínica; é crença c
 
 pode ignorar dificuldades financeiras, discriminação ou sintomas físicos relevantes. A atenção flutuante convida a perceber esse viés e a admitir outras hipóteses. Não se trata de abandonar a teoria, mas de impedir que ela decida antecipadamente o sentido do relato. Viés de confirmação ocorre quando buscamos apenas elementos favoráveis ao que já acreditamos. Na formação, uma forma de reduzi-lo é escrever hipóteses
 
-alternativas e reconhecer quais informações não se encaixam nelas. Supervisão e diálogo com outros saberes tornam visíveis pontos que uma única leitura pode ignorar. E esse conjunto de atencao a O risco da confirmação em uma escuta sem seleção que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+alternativas e reconhecer quais informações não se encaixam nelas. Supervisão e diálogo com outros saberes tornam visíveis pontos que uma única leitura pode ignorar. E esse conjunto de atencao a O risco da confirmação em uma escuta sem seleção que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 4. EXEMPLO FICTÍCIO
 
@@ -160,7 +159,7 @@ Esse inventário, revisto ao longo da formação, é um mapa de riscos e um inst
 
 à suspensão. Supervisão e estudo ajudam a reconhecer pontos cegos. Uma observação não é um diagnóstico, e a pessoa atendida pode discordar de uma associação proposta; sua resposta é parte importante da avaliação da intervenção. Quem escuta tem história, valores e limites; não há uma posição completamente fora da relação. Isso exige observar reações próprias sem colocá-las automaticamente sobre a
 
-pessoa atendida. Quando necessário, registrar informações de segurança e buscar apoio é compatível com uma escuta aberta. Dessa forma, A posição de quem — trabalhado aqui a partir de uma escuta sem seleção — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+pessoa atendida. Quando necessário, registrar informações de segurança e buscar apoio é compatível com uma escuta aberta. Dessa forma, A posição de quem escuta deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -172,11 +171,10 @@ hipótese sobre sua origem na sua história. O inventário deve ser revisto — 
 
 A partir do exemplo, formule duas hipóteses diferentes e uma pergunta que não favoreça nenhuma delas. Anote como uma crença prévia poderia limitar a escuta. Leia Recomendações aos médicos que exercem a psicanálise, de Freud, de 1912, e compare sua orientação com as exigências éticas atuais. Dessa forma, Atividade e leitura — trabalhado aqui a partir de uma escuta sem seleção — deixa
 
-de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de uma escuta sem seleção, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de uma escuta sem seleção, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
-Esse cuidado com Atividade e leitura, no estudo de uma escuta sem seleção, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em uma escuta sem seleção faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-
-`O SONHO NA TEORIA FREUDIANA
+Esse cuidado com Atividade e leitura, no estudo de uma escuta sem seleção, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em uma escuta sem seleção faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `O SONHO NA TEORIA FREUDIANA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -214,7 +212,7 @@ A importância das associações do sonhador é a tese metodológica central do 
 
 uma tentação a recusar. A pergunta de Freud — "o que lhe ocorre quando lembra essa imagem?" — é o gesto técnico fundamental. Ela devolve a autoria do sentido a quem sonhou e transforma a interpretação numa construção colaborativa. O analista que decodifica sem perguntar substitui o trabalho do paciente pelo seu próprio repertório — e produz, no máximo, um horóscopo onírico.
 
-Note que aceitar a resposta do paciente inclui aceitar o "não sei", o "nada me ocorre", o desvio para outro elemento. As associações têm suas resistências, e o não-associar é também um dado: um elemento em torno do qual a associação falha costuma ser um elemento próximo ao conflito. A escuta do bloqueio faz parte do método. Para o aluno.
+Note que aceitar a resposta do paciente inclui aceitar o "não sei", o "nada me ocorre", o desvio para outro elemento. As associações têm suas resistências, e o não-associar é também um dado: um elemento em torno do qual a associação falha costuma ser um elemento próximo ao conflito. A escuta do bloqueio faz parte do método. Estudo constante qualifica práticas.
 
 a disciplina é severa e libertadora: nunca interpretar um elemento de sonho sem as associações de quem sonhou; nunca aceitar, de um livro de símbolos, o que só o material do paciente pode sustentar. Essa disciplina, internalizada, protege toda a prática interpretativa posterior. Por fim, a primazia das associações é a declaração de método de toda a psicanálise freudiana: o sentido não
 
@@ -248,7 +246,7 @@ Saber distinguir os casos é competência formada, não dom. Por fim, o tópico 
 
 A interpretação psicanalítica não substitui investigação clínica nem deve levar à suspensão de tratamentos. O relato de sonho não prova um acontecimento passado, e nenhuma imagem justifica induzir lembranças ou conclusões sobre abuso. Alterações de sono também se relacionam a rotina, condições médicas, medicamentos e ambiente. Pesadelos podem ocorrer em diferentes situações e não provam trauma. Quando houver sofrimento relevante.
 
-é apropriado considerar avaliação por profissional habilitado e discutir possibilidades de cuidado sem interromper tratamentos existentes. Dessa forma, Sono, sofrimento e limites — trabalhado aqui a partir de o sonho na teoria — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+é apropriado considerar avaliação por profissional habilitado e discutir possibilidades de cuidado sem interromper tratamentos existentes. Dessa forma, Sono, sofrimento e limites — trabalhado aqui a partir de o sonho na teoria — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -260,11 +258,10 @@ sono exige avaliação médica: pesadelos recorrentes incapacitantes, insônia p
 
 disciplina de leitura a substitui. O parágrafo deve defender a primazia das associações sem caricaturar os antigos livros de sonhos. Diferencie conteúdo manifesto e associações possíveis no exemplo do trem. Escreva uma pergunta aberta e uma interpretação categórica a evitar. Leia trechos de A interpretação dos sonhos, de Freud, de 1900, e compare a proposta com conhecimentos atuais sobre sono e sonhos.
 
-Dessa forma, Atividade e leitura — trabalhado aqui a partir de o sonho na teoria — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o sonho na teoria, o aluno amplia seu repertorio
+Dessa forma, Atividade e leitura — trabalhado aqui a partir de o sonho na teoria — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o sonho na teoria, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o sonho na teoria, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
-`O QUE SÃO ATOS FALHOS
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o sonho na teoria, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `O QUE SÃO ATOS FALHOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -336,7 +333,7 @@ Por fim, o tópico fecha um arco com o módulo 1: a disciplina dos indícios, ap
 
 a conversa, se existe confiança e como a pessoa reage. A supervisão é útil quando o profissional percebe necessidade de encontrar sinais em tudo. Questões de memória persistentes ou preocupantes podem exigir avaliação de saúde apropriada. Comentários sobre erros podem produzir vergonha, sobretudo quando repetidos ou apresentados como leitura infalível. Antes de intervir, pergunte se a observação é necessária e
 
-se há espaço para discordância. Em dificuldades persistentes de memória, considerar saúde, sono e contexto pode ser essencial. Dessa forma, Cuidados na intervenção — trabalhado aqui a partir de o que são atos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+se há espaço para discordância. Em dificuldades persistentes de memória, considerar saúde, sono e contexto pode ser essencial. Dessa forma, Cuidados na intervenção — trabalhado aqui a partir de o que são atos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -346,13 +343,12 @@ hipótese psicanalítica como hipótese. Ao lado de cada andar, anote o que o se
 
 no início de um tratamento, a primeira costuma ser a correta. Por último, redija um parágrafo sobre os efeitos da interpretação repetida de erros cotidianos: vigilância, vergonha, inibição da fala. Proponha três critérios para decidir quando um lapso merece trabalho clínico — recorrência, afeto, lugar na cadeia associativa — justificando cada um. Pense em três explicações possíveis para um esquecimento, incluindo uma não psicanalítica.
 
-Qual pergunta respeitaria a liberdade da pessoa de considerar o episódio irrelevante? Leia Psicopatologia da vida cotidiana, de Freud, publicada em 1901, distinguindo seus exemplos históricos de evidências conclusivas. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o que são atos — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Qual pergunta respeitaria a liberdade da pessoa de considerar o episódio irrelevante? Leia Psicopatologia da vida cotidiana, de Freud, publicada em 1901, distinguindo seus exemplos históricos de evidências conclusivas. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o que são atos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que são atos, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o que são atos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que são atos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o que são atos.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o que são atos, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-
-`O QUE É ENQUADRE
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em o que são atos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `O QUE É ENQUADRE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -368,7 +364,7 @@ Quem improvisa as condições iniciais passará o tratamento inteiro administran
 
 de condições que organiza o trabalho: horário, duração, frequência, local ou modalidade remota, honorários e formas de contato. Ele busca oferecer continuidade e previsibilidade, não impor uma relação rígida de obediência. Os combinados devem ser apresentados com clareza e ajustados às necessidades e possibilidades reais. O enquadre não é apenas uma lista de regras administrativas: ele esclarece responsabilidades e cria uma base para o encontro.
 
-Deve considerar acessibilidade, cultura, condições financeiras e modalidade de atendimento. Mudanças podem ser negociadas sem que toda exceção seja interpretada como problema individual. Esse cuidado com O que é enquadre, no estudo de o que é enquadre, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+Deve considerar acessibilidade, cultura, condições financeiras e modalidade de atendimento. Mudanças podem ser negociadas sem que toda exceção seja interpretada como problema individual. Esse cuidado com O que é enquadre, no estudo de o que é enquadre, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 2. ACORDO E CONSENTIMENTO
 
@@ -410,7 +406,7 @@ cuidado com familiares, transporte: a realidade do paciente é matéria do enqua
 
 que sua realidade foi escutada. Uma pessoa informa que trabalha em turnos e não consegue manter sempre o mesmo horário. Em vez de tratar a dificuldade imediatamente como resistência, investigue alternativas possíveis e o impacto da instabilidade. Um acordo viável pode preservar o cuidado sem ignorar as condições materiais que organizam sua vida. A flexibilidade no caso dos turnos pode
 
-envolver horários combinados com antecedência ou outra modalidade viável. Nem sempre será possível atender a todas as necessidades, mas a conversa deve ser transparente. Caso o enquadre não seja adequado, pode-se discutir encaminhamento sem culpabilizar a pessoa. Esse cuidado constante com Exemplo fictício em o que é enquadre faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+envolver horários combinados com antecedência ou outra modalidade viável. Nem sempre será possível atender a todas as necessidades, mas a conversa deve ser transparente. Caso o enquadre não seja adequado, pode-se discutir encaminhamento sem culpabilizar a pessoa. Esse cuidado constante com Exemplo fictício em o que é enquadre faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 5. MUDANÇAS E ENCERRAMENTO
 
@@ -424,7 +420,7 @@ Avisos tempestivos, motivos declarados com honestidade possível e disponibilida
 
 torna digno da confiança que recebeu. Férias, mudança de profissional ou encerramento do acompanhamento merecem conversa antecipada quando possível. Dificuldades de pagamento, necessidades de encaminhamento ou insatisfação não justificam abandono. Na presença de risco, o enquadre inclui orientar o acesso à rede de urgência: uma sessão agendada não substitui atendimento emergencial. Encerrar um acompanhamento pode despertar dúvidas ou sentimentos diversos
 
-para ambos. Quando houver condições, vale revisar o percurso, explicar recursos disponíveis e combinar a transição. Um encerramento ético respeita a decisão da pessoa e considera necessidades urgentes que não podem ficar sem orientação. Esse cuidado constante com Mudanças e encerramento em o que é enquadre faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+para ambos. Quando houver condições, vale revisar o percurso, explicar recursos disponíveis e combinar a transição. Um encerramento ético respeita a decisão da pessoa e considera necessidades urgentes que não podem ficar sem orientação. Esse cuidado constante com Mudanças e encerramento em o que é enquadre faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,7 +432,7 @@ O roteiro deve poder servir tanto para um encerramento planejado quanto para uma
 
 Escreva uma proposta breve de combinados para um atendimento fictício, incluindo sigilo, contato e cancelamento. Como você negociaria a situação do trabalho em turnos? Consulte as normas de sua profissão e instituição e leia Sobre o início do tratamento, de Freud, de 1913, identificando aspectos que exigem atualização. Dessa forma, Atividade e leitura — trabalhado aqui a partir de o que é enquadre — deixa
 
-de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que é enquadre, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que é enquadre, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
-Esse cuidado com Atividade e leitura, no estudo de o que é enquadre, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em o que é enquadre faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`
+Esse cuidado com Atividade e leitura, no estudo de o que é enquadre, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com Atividade e leitura em o que é enquadre faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`
 ];

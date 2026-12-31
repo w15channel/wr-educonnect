@@ -87,7 +87,6 @@ porque tensão localizada costuma revelar exatamente o ponto que pede ajuste sin
 Depois de duas semanas completas de prática registrada, releia todo o material produzido nestes exercícios semanais sobre influência sem manipulação. Procure nos registros os momentos em que o teste do espelho evitou um atalho, as conversas em que um não foi recebido sem punição e os reparos feitos com honestidade. Verifique honestamente se a sua confiança para influenciar pessoas aumentou sem que
 
 aumentassem a culpa, a pressa ou a tentação de vencer a qualquer custo. Escreva, ao lado do plano inicial da primeira conversa, a sua avaliação sincera sobre o método limpo comparado aos seus hábitos antigos de persuasão cotidiana. Se os efeitos foram positivos, transforme o teste do espelho em um ritual permanente de preparação para conversas importantes da sua agenda relacional inteira.`,
-
   `CONFIANÇA: A BASE DE TUDO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ o gesto no seu caderno antes de executá-lo, descrevendo o que será feito, quan
 pedidos ou preocupações legítimas na relação. Escreva um reparo completo para um erro antigo ainda não reparado integralmente, usando a estrutura de reconhecimento, impacto, compensação e prevenção futura. Se o reparo for seguro e apropriado, execute-o nesta semana entregando à pessoa afetada as palavras claras, o gesto compensatório possível e o novo procedimento preventivo combinado. Se o reparo não puder ser entregue diretamente, registre-o por
 
 escrito no seu caderno como um compromisso de procedimento futuro nas relações semelhantes que você construir. Depois de duas semanas completas de prática registrada, releia todo o material produzido nestes exercícios semanais sobre promessas, coerência e reparos honestos. Verifique honestamente se a sua taxa de micro-promessas cumpridas aumentou, se algum reparo foi concluído e se a escuta alheia se tornou mais aberta em alguma relação.`,
-
   `EXEMPLO VALE MAIS QUE DISCURSO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ positivo produzido por ele sobre o resultado compartilhado daquela atividade con
 Depois de duas semanas completas de prática registrada, releia todo o material produzido nestes exercícios semanais sobre exemplo e pequenos gestos ensináveis. Procure nos registros os gestos mais repetidos, os ambientes onde eles mais influenciaram pessoas e os momentos em que a imitação espontânea apareceu sem qualquer pedido seu. Verifique honestamente se a sua coerência visível aumentou em algum ambiente específico, e se a sua
 
 vaidade de ser admirado diminuiu nos gestos praticados em privado absoluto. Escreva, ao lado da lista inicial do gesto escolhido, a sua avaliação sincera sobre o efeito daquele exemplo silencioso nas pessoas que conviveram com você no período registrado. Transforme os gestos mais bem-sucedidos em práticas permanentes da sua rotina, incorporando-os ao seu repertório pessoal de dez pequenos gestos ensináveis para o próximo ano inteiro.`,
-
   `O QUE ESTÁ AO SEU ALCANCE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ vez, e não como condenações da sua personalidade inteira. Escreva na terceira
 nãos alheios. Procure nos registros as conversas em que você respeitou o seu alcance sem insistência excessiva, os nãos recebidos com serenidade e as revisões proporcionais feitas sem autoflagelação prolongada. Verifique honestamente se a sua ansiedade diante de recusas importantes diminuiu, se a sua insistência ficou mais rara e se as pessoas próximas conversam com você com franqueza maior. Escreva.
 
 ao lado das listas iniciais da primeira situação escolhida, a sua avaliação sincera sobre a diferença entre influenciar dentro do alcance e tentar controlar além dos limites reais. Transforme a frase de retorno da sua declaração de alcance em um lembrete permanente para as próximas conversas difíceis da sua agenda relacional pessoal e profissional inteira. Releia esse arquivo mensalmente com calma.`,
-
   `INFLUÊNCIA COM ÉTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -362,7 +358,7 @@ Influência sem ética é veneno disfarçado de habilidade. Os princípios são 
 
 com ética dorme tranquilo e mantém relações limpas. Pense sempre no teste do dia seguinte: você se sentiria à vontade se seus métodos fossem amplamente conhecidos? Se sim, siga em frente com tranquilidade. Influência sem ética é veneno disfarçado de habilidade, porque transforma técnicas legítimas de convencimento em instrumentos de dominação silenciosa sobre outras pessoas. Uma pessoa persuasiva sem princípios
 
-pode obter vitórias rápidas em vendas, campanhas e negociações, pagando o preço dessas vitórias com a própria reputação ao longo do tempo. Observe a metáfora do veneno com atenção, porque ela descreve com precisão o efeito de longo prazo da persuasão sem ética sobre quem a pratica. O veneno inicial produz resultados rápidos e agradáveis: vendas fechadas, votos obtidos, obediência
+pode obter vitórias rápidas em vendas, campanhas e negociações, pagando o preço dessas vitórias com a própria reputação ao longo do tempo. Observe a metáfora do veneno com atenção, porque ela descreve com precisão o efeito de longo prazo da persuasão sem ética sobre quem a prática. O veneno inicial produz resultados rápidos e agradáveis: vendas fechadas, votos obtidos, obediência
 
 conquistada e aplausos de plateias que ignoram os métodos empregados nos bastidores. O efeito tardio, porém, é corrosivo: desconfiança generalizada, reputação destruída e uma solidão social crescente ao redor de quem venceu muitas batalhas por meios desonestos. Revisite uma ocasião em que você cedeu a um atalho antiético para obter um sim importante de alguém em uma situação profissional ou pessoal qualquer.
 
@@ -438,5 +434,5 @@ o atalho por uma formulação verdadeira, proporcional e completa, ensaiando a f
 
 velocidade de decisão, qualidade do acordo e sensação corporal de integridade preservada ao final de cada episódio. Depois de duas semanas completas de prática registrada, releia todo o material produzido nestes exercícios semanais sobre influência com ética e proteção da reputação pessoal. Procure nos registros os momentos em que princípios inegociáveis foram mantidos sob pressão, os benefícios mútuos foram desenhados com transparência e os atalhos
 
-tentadores foram recusados com custo assumido. Verifique honestamente se a sua confiança para influenciar pessoas aumentou sem que aumentassem a culpa, a pressa artificial ou a dependência de truques para obter concordâncias alheias frequentes. Escreva, ao lado da lista inicial de princípios, a sua avaliação sincera sobre o efeito da ética completa na durabilidade dos acordos obtidos durante aquele período de prática deliberada e registrada.`,
+tentadores foram recusados com custo assumido. Verifique honestamente se a sua confiança para influenciar pessoas aumentou sem que aumentassem a culpa, a pressa artificial ou a dependência de truques para obter concordâncias alheias frequentes. Escreva, ao lado da lista inicial de princípios, a sua avaliação sincera sobre o efeito da ética completa na durabilidade dos acordos obtidos durante aquele período de prática deliberada e registrada.`
 ];

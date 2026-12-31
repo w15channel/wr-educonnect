@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ABRANGÊNCIA EMOCIONAL
+  `ABRANGÊNCIA EMOCIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. SENTIR TUDO SEM SE DESORGANIZAR
 
-Abrangência emocional é a capacidade de sentir tudo o que se sente sem se desorganizar. A aula trabalha a expansão da janela emocional com práticas de contato gradual, aceitação e regulação. Abrangência cultivada amplia vida — e vidas amplas enfrentam melhor os tempos difíceis. Abrangência emocional é a capacidade de sentir tudo o que se sente sem se desorganizar. Essa é a definição inaugural
+Abrangência emocional é a capacidade de sentir tudo o que se sente sem se desorganizar. A aula trabalha a expansão da janela emocional com práticas de contato gradual, aceitação e regulação. Abrangência cultivada amplia vida — e vidas amplas enfrentam melhor os tempos difíceis. Formação continuada sustenta o exercício profissional diário com método com critério ao longo do tempo. Essa é a definição inaugural
 
 do texto-base, e a sua dupla cláusula — sentir tudo, sem desorganizar — forma o desenho da capacidade inteira. O sentir tudo é a primeira cláusula: a experiência emocional integralmente permitida — a tristeza sentida como tristeza, o medo como medo, a alegria como alegria — sem a supressão nem a fuga. O sem se desorganizar é a segunda cláusula: a organização preservada na presença
 
@@ -16,9 +16,9 @@ da emoção intensa — a pessoa continua capaz dentro do que sente, a janela n�
 
 com as práticas de contato gradual, aceitação e regulação são os três gestos desdobrados — a aula inteira é o desenho da capacidade cultivada. Para o aluno, a pergunta inaugural diante da emoção intensa é a da abrangência: consigo senti-la inteira — sem me desorganizar e sem fugir dela? Por fim, a abrangência ensina que sentir é capacidade: tudo o que se sente, com a
 
-organização de pé — a janela emocional se cultiva como qualquer repertório. Dessa forma, Sentir tudo sem se — trabalhado aqui a partir de abrangência emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Sentir tudo sem se no contexto de abrangência emocional.
+organização de pé — a janela emocional se cultiva como qualquer repertório. Dessa forma, Sentir tudo sem se desorganizar deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Sentir tudo sem se desorganizar de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sentir tudo sem se, no estudo de abrangência emocional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Sentir tudo sem se desorganizar sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. EXPANSÃO DA JANELA EMOCIONAL
 
@@ -64,17 +64,17 @@ faz em abrangência emocional, significa construir uma base sólida para as pró
 
 5. VIDAS AMPLAS NOS TEMPOS DIFÍCEIS
 
-Abrangência cultivada amplia vida — e vidas amplas enfrentam melhor os tempos difíceis. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a ampliação da vida é o produto da capacidade cultivada. A ampliação se verifica nos sinais: as emoções sentidas inteiras sem a desorganização —; a janela emocional alargada pelos contatos graduados —; e
+Registro claro sustenta decisões consistentes ao longo do tempo ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a ampliação da vida é o produto da capacidade cultivada. A ampliação se verifica nos sinais: as emoções sentidas inteiras sem a desorganização —; a janela emocional alargada pelos contatos graduados —; e
 
-os tempos difíceis enfrentados com a presença em vez da fuga. Cada sinal corresponde a um gesto funcionando: o contato, a aceitação, a regulação. Note que a tese fecha o arco com a definição inaugural: sentir tudo sem se desorganizar é exatamente a vida ampla que o fecho promete — a capacidade e a vida são o mesmo desenho visto do treino e do destino.
+os tempos difíceis enfrentados com a presença em vez da fuga. Cada sinal corresponde a um gesto funcionando: o contato, a aceitação, a regulação. Note que a tese fecha o arco com a definição inaugural: sentir tudo sem se desorganizar é exatamente a vida ampla que o fecho promete — a capacidade e a vida são o mesmo desenho visto do treino e do
 
-A aula seguinte desenha a postura interna que sustenta a abrangência: a autocompaixão. Para o aluno, a verificação final é a da ampliação: a vida emocional deste caso está mais ampla — com os três gestos declarados e conferidos? Por fim, a vida ampla fecha a aula ligando capacidade a existência: abrangência cultivada amplia a vida — sentir tudo sem se desorganizar é a liberdade
+destino. A aula seguinte desenha a postura interna que sustenta a abrangência: a autocompaixão. Para o aluno, a verificação final é a da ampliação: a vida emocional deste caso está mais ampla — com os três gestos declarados e conferidos? Por fim, a vida ampla fecha a aula ligando capacidade a existência: abrangência cultivada amplia a vida — sentir tudo sem se desorganizar é
 
-afetiva. Dessa forma, Vidas amplas nos tempos — trabalhado aqui a partir de abrangência emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Vidas amplas nos tempos no contexto de abrangência emocional, o aluno amplia seu repertório de leitura da realidade clínica e
+a liberdade afetiva. Dessa forma, Vidas amplas nos tempos difíceis deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Vidas amplas nos tempos difíceis, o aluno amplia seu repertório de leitura da realidade clínica e passa
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Vidas amplas nos tempos dentro de abrangência emocional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Vidas amplas nos tempos, no estudo de abrangência emocional.
+a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Vidas amplas nos tempos difíceis também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente. Investir tempo em Vidas amplas nos tempos difíceis ao longo do
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Vidas amplas nos tempos, como se faz em abrangência emocional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+tempo. sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Vidas amplas nos tempos difíceis significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 6. ATIVIDADE E LEITURA
 
@@ -89,23 +89,23 @@ Ao aprofundar Atividade e leitura no contexto de abrangência emocional, o aluno
 e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em abrangência emocional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de abrangência emocional também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em abrangência emocional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`AUTOCOMPAIXÃO
+  `AUTOCOMPAIXÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A GENTILEZA QUE SE OFERECE A UM AMIGO
 
-Autocompaixão — tratar a si com a gentileza que se oferece a um amigo — reduz sofrimento e sustenta resiliência. A aula apresenta os componentes da autocompaixão, práticas de treino e evidências científicas. Autocompaixão treinada muda a relação consigo — e relações consigo mudam tudo. Autocompaixão — tratar a si com a gentileza que se oferece a um amigo —
+Autocompaixão — tratar a si com a gentileza que se oferece a um amigo — reduz sofrimento e sustenta resiliência. A aula apresenta os componentes da autocompaixão, práticas de treino e evidências científicas. Autocompaixão treinada muda a relação consigo — e relações consigo mudam tudo. A avaliação contínua é a segunda perna: os processos e os resultados medidos nos marcos
 
-reduz sofrimento e sustenta resiliência. Essa é a definição inaugural do texto-base, e a sua imagem comparativa — o amigo como a medida do trato consigo — forma o gesto inteiro da aula em uma frase. O tratar-se com gentileza é a primeira ideia: a voz interna reposicionada do crítico para o aliado — o tom com que a pessoa
+desenhados, com as interpretações proporcionais. Essa é a definição inaugural do texto-base, e a sua imagem comparativa — o amigo como a medida do trato consigo — forma o gesto inteiro da aula em uma frase. O tratar-se com gentileza é a primeira ideia: a voz interna reposicionada do crítico para o aliado — o tom com que a pessoa
 
 se fala no sofrimento tornado o do amigo diante da dor alheia. O reduzir o sofrimento é o segundo produto: a dor que não se soma ao autoataque diminui — o sofrimento primário permanece, o secundário se dissolve. E o sustentar a resiliência é o terceiro produto: a pessoa que se trata com gentileza se recupera dos golpes sem a
 
 vergonha que paralisa. As três ideias são a definição completa. Note que a definição funda a aula: os componentes da autocompaixão, as práticas de treino e as evidências científicas são os três gestos desdobrados — a aula inteira é o desenho da gentileza treinável consigo. Para o aluno, a pergunta inaugural diante do próprio sofrimento é a do amigo: como
 
-eu trataria um amigo nesta dor — e por que o trato comigo é diferente? Por fim, a autocompaixão ensina que a gentileza consigo é treinável: a medida do amigo aplicada a si — a relação interna redesenhada produz resiliência pelo sofrimento reduzido. Dessa forma, A gentileza que se — trabalhado aqui a partir de autocompaixão — deixa de ser
+eu trataria um amigo nesta dor — e por que o trato comigo é diferente? Por fim, a autocompaixão ensina que a gentileza consigo é treinável: a medida do amigo aplicada a si — a relação interna redesenhada produz resiliência pelo sofrimento reduzido. Dessa forma, A gentileza que se oferece a um amigo deixa de ser apenas um conteúdo da
 
-apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A gentileza que se no contexto de autocompaixão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar A gentileza que se oferece a um amigo, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. COMPONENTES DA AUTOCOMPAIXÃO
 
@@ -151,7 +151,7 @@ Evidências científicas, como se faz em autocompaixão, significa construir uma
 
 5. RELAÇÕES CONSIGO MUDAM TUDO
 
-Autocompaixão treinada muda a relação consigo — e relações consigo mudam tudo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a relação interna é o território que a gentileza transforma. A mudança se verifica nos sinais: a voz interna falando como o amigo no sofrimento —; o sofrimento secundário dissolvido pela ausência do autoataque —.
+Cuidado contínuo traz clareza com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a relação interna é o território que a gentileza transforma. A mudança se verifica nos sinais: a voz interna falando como o amigo no sofrimento —; o sofrimento secundário dissolvido pela ausência do autoataque —.
 
 e a resiliência sustentada pelos três componentes operando juntos. Cada sinal corresponde a um gesto funcionando: a atenção, a humanidade comum, a gentileza. Note que a tese fecha o arco com a definição inaugural: tratar-se como o amigo é exatamente a relação redesenhada que o fecho promete — a imagem comparativa vira a postura permanente. A aula seguinte desenha o território onde
 
@@ -176,13 +176,13 @@ e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no co
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em autocompaixão, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de autocompaixão
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em autocompaixão que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`RUMINAÇÃO E PREOCUPAÇÃO
+  `RUMINAÇÃO E PREOCUPAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PASSADO REPETIDO, FUTURO ANSIOSO
 
-Ruminação — repetição de pensamentos sobre o passado; preocupação — ansiedade sobre o futuro — consomem energia e amplificam sofrimentos. A aula estuda mecanismos, reconhecimento e práticas de desengajamento atencional. Sair da ruminação é recuperar tempo e clareza — e clareza decide melhor. Ruminação — repetição de pensamentos sobre o passado; preocupação — ansiedade sobre o futuro — consomem energia e amplificam sofrimentos.
+Ruminação — repetição de pensamentos sobre o passado; preocupação — ansiedade sobre o futuro — consomem energia e amplificam sofrimentos. A aula estuda mecanismos, reconhecimento e práticas de desengajamento atencional. Sair da ruminação é recuperar tempo e clareza — e clareza decide melhor. Perguntar com intenção clínica costuma abrir informações que a pressa em concluir tende a fechar com método de forma consistente.
 
 Essa é a definição inaugural do texto-base, e a sua simetria temporal — o passado repetido, o futuro ansioso — forma o mapa dos dois consumos. A ruminação é o primeiro território: os pensamentos sobre o passado repetidos em loop — o episódio revivido, a conversa refeita, o erro reexaminado sem a conclusão — a mente presa no que já passou.
 
@@ -238,7 +238,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. TEMPO E CLAREZA RECUPERADOS
 
-Sair da ruminação é recuperar tempo e clareza — e clareza decide melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a recuperação do tempo é o produto do desengajamento. A recuperação se verifica nos sinais: a energia liberada do loop devolvida às tarefas do presente —; a clareza restaurada
+Critério claro orienta intervenções seguras com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a recuperação do tempo é o produto do desengajamento. A recuperação se verifica nos sinais: a energia liberada do loop devolvida às tarefas do presente —; a clareza restaurada
 
 para as decisões que a ruminação turvava —; e o tempo vivido em vez de repetido, o dia habitado em vez de revivido. Cada sinal corresponde a um gesto funcionando: o reconhecimento, a nomeação, o retorno. Note que a tese fecha o arco com a definição inaugural: os dois fusos de ausência consumindo a energia são exatamente o que o
 
@@ -263,13 +263,13 @@ e leitura no contexto de ruminação e preocupação, o aluno amplia seu repert�
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de ruminação e preocupação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em ruminação e preocupação.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em ruminação e preocupação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`MEDO E ANSIEDADE
+  `MEDO E ANSIEDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. VIDAS PRESAS E CAMINHOS DE LIBERDADE
 
-Medo e ansiedade, quando excessivos, prendem vidas — e a atenção plena oferece caminhos de liberdade. A aula apresenta práticas de contato com medos, regulação fisiológica e reorientação atencional, com base em evidências. Medos enfrentados com método diminuem — e liberdade prática cresce. Medo e ansiedade, quando excessivos, prendem vidas — e a atenção plena oferece caminhos de liberdade. Essa é a
+Medo e ansiedade, quando excessivos, prendem vidas — e a atenção plena oferece caminhos de liberdade. A aula apresenta práticas de contato com medos, regulação fisiológica e reorientação atencional, com base em evidências. Medos enfrentados com método diminuem — e liberdade prática cresce. Prática reflexiva melhora resultados ao longo do tempo com método com critério ao longo do tempo. Essa é a
 
 definição inaugural do texto-base, e a sua dupla imagem — a prisão e o caminho — forma o arco da aula inteira. O prender é a primeira imagem: o medo excessivo estreitando a vida — os lugares evitados, as conversas adiadas, as escolhas governadas pela esquiva — a existência encolhida pelo alarme. O caminho é a segunda imagem: a atenção plena oferecendo
 
@@ -277,9 +277,9 @@ as vias de saída — o contato com os medos em vez da fuga, a regulação do co
 
 práticas de contato com os medos, a regulação fisiológica e a reorientação atencional são os três gestos desdobrados, com a base em evidências como a sua sustentação — a aula inteira é o desenho da libertação pelo contato. Para o aluno, a pergunta inaugural diante do medo excessivo é a do caminho: qual gesto de contato, regulação ou reorientação este caso pede primeiro? Por fim.
 
-o medo ensina que a prisão tem caminhos: contactar, regular e reorientar — a atenção plena é a chave desenhada da libertação. Dessa forma, Vidas presas e caminhos — trabalhado aqui a partir de medo e ansiedade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+o medo ensina que a prisão tem caminhos: contactar, regular e reorientar — a atenção plena é a chave desenhada da libertação. Dessa forma, Vidas presas e caminhos de liberdade deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo.
 
-Ao aprofundar Vidas presas e caminhos no contexto de medo e ansiedade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Vidas presas e caminhos em medo e ansiedade faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Ao aprofundar Vidas presas e caminhos de liberdade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Esse cuidado constante com Vidas presas e caminhos em medo e ansiedade faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. PRÁTICAS DE CONTATO COM MEDOS
 
@@ -289,11 +289,11 @@ corpo sem a saída precipitada —; e a descoberta do desligamento — o sistema
 
 mantém pela fuga que o alimenta — a atenção plena oferece o encontro governado como a via de saída, exatamente a exposição desenhada com a postura da aceitação. Para o aluno, o desenho declara o contato do caso: a escada nomeada, a permanência desenhada e o desligamento conferido correspondente por degrau. Por fim, o contato ensina que medo se enfrenta contactando: aproximar, permanecer e
 
-descobrir — a prisão se abre pela porta do encontro. Dessa forma, Práticas de contato com — trabalhado aqui a partir de medo e ansiedade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Práticas de contato com no contexto de medo e ansiedade.
+descobrir — a prisão se abre pela porta do encontro. Investir tempo em Práticas de contato com medos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Práticas de contato com medos ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Práticas de contato com, no estudo de medo e ansiedade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Práticas de contato com medos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
-Investir tempo em Práticas de contato com, como se faz em medo e ansiedade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse cuidado constante com Práticas de contato com em medo e ansiedade faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Investir tempo em Práticas de contato com medos significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo. Esse cuidado constante com Práticas de contato com em medo e ansiedade faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 3. REGULAÇÃO FISIOLÓGICA
 
@@ -325,7 +325,7 @@ e ansiedade também protege o aluno de generalizações apressadas, pois cada ob
 
 5. LIBERDADE PRÁTICA QUE CRESCE
 
-Medos enfrentados com método diminuem — e liberdade prática cresce. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o enfrentamento metódico é o caminho da diminuição. A diminuição se verifica nos sinais: os territórios evitados retomados degrau a degrau —; a ativação regulada devolvendo a faixa nos encontros —; e a atenção
+Cuidado contínuo traz clareza com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o enfrentamento metódico é o caminho da diminuição. A diminuição se verifica nos sinais: os territórios evitados retomados degrau a degrau —; a ativação regulada devolvendo a faixa nos encontros —; e a atenção
 
 reorientada sustentando a vida fora do alarme. Cada sinal corresponde a um gesto funcionando: o contato, a regulação, a reorientação. Note que a tese fecha o arco com a definição inaugural: a vida presa pelo medo excessivo é exatamente a que o contato metódico liberta — os caminhos oferecidos pela atenção plena são as três vias desenhadas. A aula seguinte desenha o repertório completo para
 
@@ -350,13 +350,13 @@ Ao aprofundar Atividade e leitura no contexto de medo e ansiedade, o aluno ampli
 de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de medo e ansiedade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em medo e ansiedade.
 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse conjunto de atenção a Atividade e leitura em medo e ansiedade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PRÁTICAS PARA EMOÇÕES DIFÍCEIS
+  `PRÁTICAS PARA EMOÇÕES DIFÍCEIS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. APOIO NOS MOMENTOS DIFÍCEIS
 
-Práticas específicas — acolhimento de emoções, respiração em crises, meditações de compaixão — apoiam momentos difíceis. A aula apresenta um repertório de práticas para emoções intensas, com critérios de uso. Práticas preparadas respondem quando mais se precisa — e preparação é cuidado. Práticas específicas — acolhimento de emoções, respiração em crises, meditações de compaixão — apoiam momentos difíceis. Essa é a enumeração inaugural do texto-base.
+Práticas específicas — acolhimento de emoções, respiração em crises, meditações de compaixão — apoiam momentos difíceis. A aula apresenta um repertório de práticas para emoções intensas, com critérios de uso. Práticas preparadas respondem quando mais se precisa — e preparação é cuidado. Com método, supervisão regular corrige rotas de forma consistente com registro cuidadoso ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e as suas três práticas formam o kit de emergência emocional. O acolhimento de emoções é a primeira prática: a emoção intensa hospedada com a presença — a sensação habitada no corpo, o nome dado sem o julgamento — a abrangência aplicada ao momento mais quente. A respiração em crises é a segunda prática: a expiração prolongada como o sinal de desligamento
 
@@ -402,17 +402,17 @@ Meditações de compaixão são a terceira prática da enumeração, e este tóp
 
 a respiração acompanhando as frases, o corpo participando do gesto —; e a extensão gradual — a boa vontade estendida dos outros difíceis aos neutros e aos queridos, a compaixão treinada na sua escala completa. Cada forma treina o componente da autocompaixão que o momento pede: a frase instala a gentileza; a imagem instala a presença; a extensão instala a humanidade comum.
 
-E os critérios governam o kit: a intensidade lida na janela — a crise aguda pedindo primeiro a respiração, o acolhimento na sequência —; o repertório da pessoa — a prática já treinada escolhida sobre a novidade —; e a segurança do momento — o gesto que cabe no cenário real sem a exposição desnecessária. Cada critério filtra a escolha: a intensidade ordena a sequência.
+E os critérios governam o kit: a intensidade lida na janela — a crise aguda pedindo primeiro a respiração, o acolhimento na sequência —; o repertório da pessoa — a prática já treinada escolhida sobre a novidade —; e a segurança do momento — o gesto que cabe no cenário real sem a exposição desnecessária. Cada critério filtra a escolha: a
 
-o repertório ordena a familiaridade; a segurança ordena a forma. Para o aluno, o desenho declara a meditação e os critérios do caso: a forma nomeada e os três filtros aplicados correspondentes. Por fim, a compaixão ensina que kit se usa por critérios: intensidade, repertório e segurança — a prática certa é a que o momento e a pessoa pedem.
+intensidade ordena a sequência. o repertório ordena a familiaridade; a segurança ordena a forma. Para o aluno, o desenho declara a meditação e os critérios do caso: a forma nomeada e os três filtros aplicados correspondentes. Por fim, a compaixão ensina que kit se usa por critérios: intensidade, repertório e segurança — a prática certa é a que o momento e
 
-Dessa forma, Meditações de compaixão e — trabalhado aqui a partir de práticas para emoções difíceis — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Meditações de compaixão e no contexto de práticas para emoções difíceis, o aluno amplia seu
+a pessoa pedem. Dessa forma, Meditações de compaixão e critérios de uso deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Ao aprofundar Meditações de compaixão e critérios de uso, o aluno amplia seu repertório
 
-repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Meditações de compaixão e, no estudo de práticas para emoções difíceis, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Meditações de compaixão e critérios de uso sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 5. PREPARAÇÃO É CUIDADO
 
-Práticas preparadas respondem quando mais se precisa — e preparação é cuidado. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de emoções inteiro. A preparação se verifica nos sinais: o kit conhecido com os gestos treinados nos momentos calmos —; os critérios nomeados para a escolha no momento quente —; e
+A supervisão protege a prática realizada com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de emoções inteiro. A preparação se verifica nos sinais: o kit conhecido com os gestos treinados nos momentos calmos —; os critérios nomeados para a escolha no momento quente —; e
 
 as práticas respondendo na crise pelo treino prévio, e não pela improvisação. Cada sinal corresponde a uma prática funcionando: o acolhimento que hospeda, a respiração que devolve, a compaixão que sustenta. Note que a tese fecha o arco com a enumeração inaugural: as três práticas específicas apoiam os momentos difíceis exatamente porque foram preparadas antes deles — o repertório é o cuidado tornado gesto disponível.
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de práticas para emoções difíc
 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em práticas para emoções difíceis, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de práticas para
 
-emoções difíceis também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em práticas para emoções difíceis que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+emoções difíceis também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em práticas para emoções difíceis que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

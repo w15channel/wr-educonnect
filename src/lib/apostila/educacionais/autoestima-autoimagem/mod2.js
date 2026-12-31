@@ -87,7 +87,6 @@ descrição do mundo. Ao final da semana, registre por escrito como você se sen
 os resultados da auditoria diante de você, identifique as três contas ou formatos que mais produziram inquietação comparativa no período. Para cada um deles, execute uma ação concreta: silenciar, deixar de seguir ou reduzir a exposição nas próximas semanas. Substitua cada espaço removido por uma conta que exiba corpos reais em rotinas verdadeiras. Ao final da semana de experimento sem
 
 comparação deliberada, escreva como o espelho das manhãs foi percebido em comparação com o início do período. Registre os momentos em que nomear as imagens como propaganda interrompeu a comparação automática antes da inquietação duradoura. Guarde esse registro junto da auditoria inicial, formando a evidência pessoal de que redesenhar as telas redesenha também a relação diária com o próprio corpo real.`,
-
   `CUIDAR DO CORPO SEM PUNIÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ entre os dias de intenção punitiva e os dias de intenção cuidadosa registrad
 da intenção diante de cada nova prática de cuidado adotada. Escolha uma palavra-âncora de intenção para repetir antes das práticas corporais importantes da próxima semana. Pode ser cuidado, respeito ou celebração, dita em voz baixa antes de se exercitar, comer ou descansar. Essa âncora funciona como interruptor gentil entre punição e carinho, lembrando a cada prática qual intenção comanda os seus gestos.
 
 Compartilhe por fim, com uma pessoa próxima, uma descoberta da semana sobre cuidar e punir o próprio corpo. Falar sobre intenções em voz alta, com quem escuta sem julgar, consolida o aprendizado melhor do que o registro solitário. Guarde o comparativo e a palavra-âncora no diário pessoal, como referência para os dias em que a intenção punitiva tentar reassumir o comando dos seus cuidados.`,
-
   `IMAGEM CORPORAL AO LONGO DA VIDA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ que você deseja cuidar nela na fase presente da vida. Não é necessário produ
 voltar a pedir o mesmo trabalho gentil de integração biográfica. Convide, se fizer sentido, uma pessoa querida de outra geração para partilhar o exercício, comparando linhas do tempo e fotografias em uma conversa tranquila e sem competição. Ouvir como outra pessoa atravessou transições semelhantes — com medos, lutos e aceitações parecidos com os seus — reduz a sensação de atravessar essas mudanças em solidão absoluta.
 
 Ao final, monte uma pequena exposição em uma única página: a linha do tempo, a fotografia legendada e a carta de paz convivendo lado a lado. Essa página funciona como retrato completo e justo da sua biografia corporal, capaz de ser consultado quando o espelho parecer hostil ao corpo presente. Guarde-a no caderno pessoal, disponível para as próximas transições da vida.`,
-
   `LINGUAGEM QUE MACHUCA (E QUE CURA)
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ comando interno. Não se cobre perfeição de uso imediato nem eliminação comp
 sua vida inteira. Escolha uma pessoa de confiança para compartilhar o inventário, pedindo que ela indique uma frase justa que usa com você nos dias difíceis. Ouvir formulações respeitosas de quem conhece você de perto oferece material concreto para substituir as frases punitivas mais antigas. Registre essa frase junto das suas cinco substituições, formando um pequeno banco de linguagem curativa
 
 construído com participação afetiva. Ao final de um mês, releia o inventário completo e observe quais substituições já aparecem espontaneamente nos momentos de frustração. Celebre cada ocorrência como evidência de que o diálogo interno está sendo reescrito pela repetição deliberada. Mantenha o inventário no caderno pessoal, acrescentando novas frases sempre que a voz antiga revelar uma formulação ainda não mapeada.`,
-
   `ACEITAR E TRANSFORMAR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ com o dia provável de execução assinalado no calendário ou na margem da pró
 
 prazos irreais estabelecidos sob entusiasmo inicial do exercício realizado nesta semana. Guarde as duas listas e o registro do primeiro passo gentil no mesmo caderno pessoal, formando o documento vivo sobre o qual a atitude dupla de aceitação e movimento continuará sendo praticada e refinada nas próximas estações da sua biografia corporal e emocional completa. Escolha ainda um item da primeira lista — a dos
 
-territórios aceitos com paz — para celebrar explicitamente nesta semana, com um gesto pequeno proporcional à sua importância atual. Celebrar o aceito com a mesma deliberacidade usada apenas nas conquistas de transformação corrige um viés da contabilidade interna, que registrava apenas dívidas de desenvolvimento e jamais créditos de paz construída. Esse gesto reforça exatamente a energia que financiará o primeiro passo gentil da segunda lista.`,
+territórios aceitos com paz — para celebrar explicitamente nesta semana, com um gesto pequeno proporcional à sua importância atual. Celebrar o aceito com a mesma deliberacidade usada apenas nas conquistas de transformação corrige um viés da contabilidade interna, que registrava apenas dívidas de desenvolvimento e jamais créditos de paz construída. Esse gesto reforça exatamente a energia que financiará o primeiro passo gentil da segunda lista.`
 ];

@@ -2,23 +2,23 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`PERSPECTIVA DE SI
+  `PERSPECTIVA DE SI
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O PONTO DE VISTA DE ONDE SE VÊ
 
-O self como contexto é a perspectiva de observar — o ponto de vista do qual se vê pensamentos e experiências mudarem. A aula apresenta o conceito, sua diferença do autoconceito e exercícios de tomada de perspectiva. Perspectiva de si é âncora — e âncoras sustentam em tempestades. O self como contexto é a perspectiva de observar — o ponto de vista
+O self como contexto é a perspectiva de observar — o ponto de vista do qual se vê pensamentos e experiências mudarem. A aula apresenta o conceito, sua diferença do autoconceito e exercícios de tomada de perspectiva. Perspectiva de si é âncora — e âncoras sustentam em tempestades. Desenhe depois o protocolo de manejo de estagnação de um serviço hipotético: as
 
-do qual se vê pensamentos e experiências mudarem. Essa é a definição inaugural do texto-base, e sua imagem — o ponto de vista — é o conceito que a aula inteira desenha. O ponto de vista é o primeiro elemento: existe, em cada pessoa, um lugar do qual os pensamentos e as experiências são observados — a perspectiva que nota o conteúdo
+leituras possíveis, os manejos correspondentes e a comunicação desenhada. Essa é a definição inaugural do texto-base, e sua imagem — o ponto de vista — é o conceito que a aula inteira desenha. O ponto de vista é o primeiro elemento: existe, em cada pessoa, um lugar do qual os pensamentos e as experiências são observados — a perspectiva que nota
 
-mudando sem mudar com ele. Os pensamentos e as experiências mudarem são o segundo: os conteúdos são transitórios por natureza — a frase que hoje governa amanhã soa estranha, a emoção intensa cede em horas — e apenas o ponto de vista permanece. A perspectiva é, portanto, a parte do self que não muda com o que muda — a âncora da aula.
+o conteúdo mudando sem mudar com ele. Os pensamentos e as experiências mudarem são o segundo: os conteúdos são transitórios por natureza — a frase que hoje governa amanhã soa estranha, a emoção intensa cede em horas — e apenas o ponto de vista permanece. A perspectiva é, portanto, a parte do self que não muda com o que muda
 
-na metáfora do fechamento. Note que a definição não propõe um eu metafísico separado: propõe uma perspectiva treinável — o lugar de observação que se exercita até virar postura. A aula seguinte a diferenciará do autoconceito; esta instala a imagem. Para o aluno, a pergunta inaugural diante do conteúdo interno é a do ponto de vista: de onde estou observando
+— a âncora da aula. na metáfora do fechamento. Note que a definição não propõe um eu metafísico separado: propõe uma perspectiva treinável — o lugar de observação que se exercita até virar postura. A aula seguinte a diferenciará do autoconceito; esta instala a imagem. Para o aluno, a pergunta inaugural diante do conteúdo interno é a do ponto de
 
-isto — e o que muda se eu mudo de lugar? Por fim, a perspectiva ensina que existe um lugar que não muda: o ponto de vista do observador — a âncora sobre a qual o self se sustenta. Dessa forma, O ponto de vista — trabalhado aqui a partir de perspectiva de si — deixa de ser apenas um
+vista: de onde estou observando isto — e o que muda se eu mudo de lugar? Por fim, a perspectiva ensina que existe um lugar que não muda: o ponto de vista do observador — a âncora sobre a qual o self se sustenta. Dessa forma, O ponto de vista de onde se vê deixa de ser apenas um conteúdo
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O ponto de vista no contexto de perspectiva de si, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O ponto de vista de onde se vê, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método.
 
 2. O CONCEITO DE SELF COMO CONTEXTO
 
@@ -28,11 +28,11 @@ as memórias — tudo o que aparece no palco — transitórios, variáveis, gove
 
 identitária da desfusão: desfunde-se dos pensamentos porque existe um lugar de onde eles são notados. O self como contexto é o fundamento perspectivo dos processos receptivos — a aceitação e a desfusão pousam sobre ele. Para o aluno, o mapa declara: os conteúdos do caso nomeados como conteúdos — e o lugar de observação a partir do qual serão trabalhados.
 
-Por fim, o conceito ensina que o self é contexto, não conteúdo: o palco não é a peça — a perspectiva é o lugar onde o trabalho acontece. Dessa forma, O conceito de self — trabalhado aqui a partir de perspectiva de si — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, o conceito ensina que o self é contexto, não conteúdo: o palco não é a peça — a perspectiva é o lugar onde o trabalho acontece. Dessa forma, O conceito de self como contexto deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método com critério ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar O conceito de self no contexto de perspectiva de si, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com O conceito de self, no estudo de perspectiva de si.
+o planejamento e a condução do trabalho profissional. Ao aprofundar O conceito de self como contexto, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em O conceito de self como contexto ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O conceito de self, como se faz em perspectiva de si, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em O conceito de self como contexto significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método de forma consistente.
 
 3. DIFERENÇA DO AUTOCONCEITO
 
@@ -50,21 +50,21 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 4. EXERCÍCIOS DE TOMADA DE PERSPECTIVA
 
-Exercícios de tomada de perspectiva completam o núcleo aplicado do texto-base, e este tópico os organiza nos formatos do treino. O exercício da observação é o inaugural: os pensamentos notados como eventos que passam diante do observador — a mente vista funcionando, sem seguimento nem combate — a perspectiva instalada por repetição. O exercício da metáfora é o segundo: o céu e o clima.
+Exercícios de tomada de perspectiva completam o núcleo aplicado do texto-base, e este tópico os organiza nos formatos do treino. O exercício da observação é o inaugural: os pensamentos notados como eventos que passam diante do observador — a mente vista funcionando, sem seguimento nem combate — a perspectiva instalada por repetição. O exercício da metáfora é o segundo: o céu
 
-o palco e a peça, o rio e as folhas — as figuras que instalam o lugar do observador na linguagem da pessoa. E o exercício da troca de assento é o terceiro: a mesma situação notada de dois lugares — o lugar do conteúdo e o lugar do observador — a mobilidade perspectívica exercitada deliberadamente. Note que cada exercício tem a
+e o clima. o palco e a peça, o rio e as folhas — as figuras que instalam o lugar do observador na linguagem da pessoa. E o exercício da troca de assento é o terceiro: a mesma situação notada de dois lugares — o lugar do conteúdo e o lugar do observador — a mobilidade perspectívica exercitada deliberadamente. Note que
 
-sua função na construção: a observação instala o lugar; a metáfora o nomeia; a troca o mobiliza. A perspectiva treinada é a composição dos três — o observador que se sabe observador em qualquer conteúdo. Para o aluno, o plano declara os exercícios por caso: a observação, a metáfora e a troca de assento — com os registros de verificação no diário de práticas.
+cada exercício tem a sua função na construção: a observação instala o lugar; a metáfora o nomeia; a troca o mobiliza. A perspectiva treinada é a composição dos três — o observador que se sabe observador em qualquer conteúdo. Para o aluno, o plano declara os exercícios por caso: a observação, a metáfora e a troca de assento — com os
 
-Por fim, os exercícios ensinam que perspectiva se treina por formatos: observar, figurar e trocar — o lugar do observador se constrói por exercício. Dessa forma, Exercícios de tomada de — trabalhado aqui a partir de perspectiva de si — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
+registros de verificação no diário de práticas. Por fim, os exercícios ensinam que perspectiva se treina por formatos: observar, figurar e trocar — o lugar do observador se constrói por exercício. Dessa forma, Exercícios de tomada de perspectiva deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-planejamento e a condução do trabalho profissional. Ao aprofundar Exercícios de tomada de no contexto de perspectiva de si, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Exercícios de tomada de, como se faz em perspectiva de si.
+a condução do trabalho profissional. Ao aprofundar Exercícios de tomada de perspectiva, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Exercícios de tomada de perspectiva com método ao longo do tempo. significa construir
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Exercícios de tomada de dentro de perspectiva de si também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Exercícios de tomada de perspectiva também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 5. ÂNCORAS EM TEMPESTADES
 
-Perspectiva de si é âncora — e âncoras sustentam em tempestades. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a perspectiva é o recurso que permanece quando os conteúdos se agitam. A âncora se verifica na tempestade: a emoção intensa, o pensamento avassalador, a crise — o conteúdo em movimento
+A supervisão protege a prática realizada com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a perspectiva é o recurso que permanece quando os conteúdos se agitam. A âncora se verifica na tempestade: a emoção intensa, o pensamento avassalador, a crise — o conteúdo em movimento
 
 máximo — e o observador que nota o movimento sem ser arrastado por ele. E se verifica na duração: a perspectiva construída antes da tempestade é a que sustenta durante ela — exatamente como todo recurso treinado do curso: o que se ensaiou em calma responde no pico. Note que a tese fecha o arco com a desfusão: a desidentificação
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de perspectiva de si, o aluno ampl
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de perspectiva de si também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de perspectiva de si.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em perspectiva de si que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`AUTOCONCEITO E FLEXIBILIDADE
+  `AUTOCONCEITO E FLEXIBILIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. CONCEITOS QUE PRENDEM E LIBERTAM
 
-Autoconceitos rígidos — "sou ansioso", "sou fracassado" — prendem; autoconceitos flexíveis — "tenho experiências de ansiedade" — libertam. A aula trabalha flexibilidade de autoconceito, exercícios de reenquadramento identitário e evidências de efeitos. Identidade flexível é identidade viva — e viva se adapta. Autoconceitos rígidos — "sou ansioso", "sou fracassado" — prendem; autoconceitos flexíveis — "tenho experiências de ansiedade" — libertam. Essa é a oposição inaugural
+Autoconceitos rígidos — "sou ansioso", "sou fracassado" — prendem; autoconceitos flexíveis — "tenho experiências de ansiedade" — libertam. A aula trabalha flexibilidade de autoconceito, exercícios de reenquadramento identitário e evidências de efeitos. Identidade flexível é identidade viva — e viva se adapta. A avaliação contínua do progresso permite celebrar conquistas parciais e redirecionar esforços com realismo ao longo do tempo. Essa é a oposição inaugural
 
 do texto-base, e seus dois polos formam o diagnóstico identitário da aula. O polo rígido é o primeiro: a etiqueta tomada como essência — "sou ansioso" define o que a pessoa é, e cada episódio de ansiedade confirma a definição; "sou fracassado" condena a identidade previamente a qualquer tentativa. A prisão é literal: o conceito rígido governa as escolhas — o ansioso não se expõe.
 
@@ -103,9 +103,9 @@ o fracassado não tenta — e a vida se estreita dentro da etiqueta. O polo flex
 
 Note que a oposição é gramatical antes de ser psicológica: "sou" contra "tenho" — a essência contra o evento. A aula inteira trabalha essa gramática identitária. Para o aluno, a pergunta inaugural diante da fala do paciente é a gramatical: a identidade está sendo afirmada como essência — ou descrita como experiência? Por fim, os conceitos ensinam que "sou" prende e "tenho" liberta: a
 
-essência contra o evento — a gramática é o diagnóstico. Dessa forma, Conceitos que prendem e — trabalhado aqui a partir de autoconceito e flexibilidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Conceitos que prendem e no contexto de autoconceito e flexibilidade.
+essência contra o evento — a gramática é o diagnóstico. Investir tempo em Conceitos que prendem e libertam significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Conceitos que prendem e libertam ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Conceitos que prendem e, no estudo de autoconceito e flexibilidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Conceitos que prendem e libertam significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 2. FLEXIBILIDADE DE AUTOCONCEITO
 
@@ -151,7 +151,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. IDENTIDADE VIVA SE ADAPTA
 
-Identidade flexível é identidade viva — e viva se adapta. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a flexibilidade do autoconceito é a condição da adaptação saudável. A adaptação se verifica nos sinais: a pessoa que muda de papel sem perder o fio de si —; a etiqueta antiga
+Escuta atenta evita equívocos frequentes com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a flexibilidade do autoconceito é a condição da adaptação saudável. A adaptação se verifica nos sinais: a pessoa que muda de papel sem perder o fio de si —; a etiqueta antiga
 
 que deixa de governar as escolhas novas —; e a narrativa de si que se reconta com a experiência, em vez de ser defendida contra ela. Cada sinal corresponde a um gesto da flexibilidade funcionando: o evento descrito, a pluralidade habitada, a revisão permitida. Note que a tese fecha o arco com a perspectiva da aula anterior: o lugar do
 
@@ -176,23 +176,23 @@ Atividade e leitura no contexto de autoconceito e flexibilidade, o aluno amplia 
 e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em autoconceito e flexibilidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de autoconceito e flexibilidade
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em autoconceito e flexibilidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PRÁTICAS DE PERSPECTIVA
+  `PRÁTICAS DE PERSPECTIVA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. TREINAR O SELF COMO CONTEXTO
 
-Práticas de perspectiva — meditações do observador, exercícios de si como espaço, narrativas em terceira pessoa — treinam o self como contexto. A aula apresenta o repertório de práticas e aplicações clínicas. Perspectiva treinada é recurso em crises — e recursos treinados respondem quando se precisa. Essa é a tríade inaugural do texto-base, e seus três formatos formam o repertório do treino perspectivo.
+Práticas de perspectiva — meditações do observador, exercícios de si como espaço, narrativas em terceira pessoa — treinam o self como contexto. A aula apresenta o repertório de práticas e aplicações clínicas. Perspectiva treinada é recurso em crises — e recursos treinados respondem quando se precisa. Essa é a tríade inaugural do texto-base, e seus três formatos formam o repertório do
 
-As meditações do observador são o primeiro formato: as práticas sentadas de observação dos próprios pensamentos e sensações como eventos que passam — o lugar do observador instalado pela repetição. Os exercícios de si como espaço são o segundo: as metáforas corporais do hospedeiro — o corpo como o lugar onde as experiências acontecem, sem ser nenhuma delas — a
+treino perspectivo. As meditações do observador são o primeiro formato: as práticas sentadas de observação dos próprios pensamentos e sensações como eventos que passam — o lugar do observador instalado pela repetição. Os exercícios de si como espaço são o segundo: as metáforas corporais do hospedeiro — o corpo como o lugar onde as experiências acontecem, sem ser nenhuma delas —
 
-perspectiva encarnada no gesto. E as narrativas em terceira pessoa são o terceiro: a história de si contada de fora — a perspectiva do observador aplicada à própria biografia — a gramática da aula anterior tornada prática narrativa. Note que os três formatos compartilham o mesmo destino: o lugar do observador tornado postura disponível — em crise, em sessão e no cotidiano.
+a perspectiva encarnada no gesto. E as narrativas em terceira pessoa são o terceiro: a história de si contada de fora — a perspectiva do observador aplicada à própria biografia — a gramática da aula anterior tornada prática narrativa. Note que os três formatos compartilham o mesmo destino: o lugar do observador tornado postura disponível — em crise, em sessão e
 
-A perspectiva treinada é o recurso que a tese de fechamento nomeará. Para o aluno, a pergunta inaugural diante do repertório é a do lugar: que prática instala o observador nesta pessoa — a meditação, o espaço ou a narrativa? Por fim, as práticas ensinam que o observador se treina por formatos: meditar, hospedar e narrar — o self como
+no cotidiano. A perspectiva treinada é o recurso que a tese de fechamento nomeará. Para o aluno, a pergunta inaugural diante do repertório é a do lugar: que prática instala o observador nesta pessoa — a meditação, o espaço ou a narrativa? Por fim, as práticas ensinam que o observador se treina por formatos: meditar, hospedar e narrar — o
 
-contexto é um treino. Dessa forma, Treinar o self como — trabalhado aqui a partir de práticas de perspectiva — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Treinar o self como no contexto de práticas de perspectiva, o aluno
+self como contexto é um treino. Investir tempo em Treinar o self como contexto significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Treinar o self como contexto, o aluno amplia seu
 
-amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. É esse conjunto de atenção a Treinar o self como em práticas de perspectiva que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. É esse conjunto de atenção a Treinar o self como em práticas de perspectiva que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.
 
 2. UM REPERTÓRIO DE PRÁTICAS
 
@@ -263,23 +263,23 @@ Ao aprofundar Atividade e leitura no contexto de práticas de perspectiva, o alu
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em práticas de perspectiva, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de práticas de perspectiva
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em práticas de perspectiva que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`SELF E IDENTIDADE PROFISSIONAL
+  `SELF E IDENTIDADE PROFISSIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. IDENTIDADES QUE ADOECEM E DESENVOLVEM
 
-Identidades profissionais rígidas adoecem; flexíveis, desenvolvem-se. A aula aplica o self como contexto à vida profissional — papéis, frustrações, transições — com foco em saúde mental do profissional. Identidade profissional flexível sustenta carreiras longas — e carreiras longas cuidam de mais gente. Identidades profissionais rígidas adoecem; flexíveis, desenvolvem-se. Essa é a oposição inaugural do texto-base, e seus dois polos formam o diagnóstico profissional da aula.
+Identidades profissionais rígidas adoecem; flexíveis, desenvolvem-se. A aula aplica o self como contexto à vida profissional — papéis, frustrações, transições — com foco em saúde mental do profissional. Identidade profissional flexível sustenta carreiras longas — e carreiras longas cuidam de mais gente. Estudo contínuo qualifica a prática profissional. Essa é a oposição inaugural do texto-base, e seus dois polos formam o diagnóstico profissional
 
-O polo rígido é o primeiro: a identidade profissional tomada como essência — "sou o meu cargo", "sou o que produzo" — a etiqueta do ofício fundida com o eu. A rigidez adoece porque cada frustração da profissão vira uma ameaça ao eu — a crítica ao trabalho é ouvida como veredicto sobre a pessoa, a transição de cargo como perda de identidade.
+da aula. O polo rígido é o primeiro: a identidade profissional tomada como essência — "sou o meu cargo", "sou o que produzo" — a etiqueta do ofício fundida com o eu. A rigidez adoece porque cada frustração da profissão vira uma ameaça ao eu — a crítica ao trabalho é ouvida como veredicto sobre a pessoa, a transição de cargo como perda
 
-O polo flexível é o segundo: "tenho experiências profissionais" — os papéis habitados como eventos, a identidade maior que qualquer cargo — a pessoa atravessa frustrações e transições sem perder o fio de si. O desenvolvimento é a consequência: a identidade flexível permite aprender, mudar de rota e crescer — a rígida, apenas defender. Note que a oposição é a gramática identitária
+de identidade. O polo flexível é o segundo: "tenho experiências profissionais" — os papéis habitados como eventos, a identidade maior que qualquer cargo — a pessoa atravessa frustrações e transições sem perder o fio de si. O desenvolvimento é a consequência: a identidade flexível permite aprender, mudar de rota e crescer — a rígida, apenas defender. Note que a oposição é a gramática
 
-da aula anterior aplicada ao ofício: "sou" contra "tenho" — a essência contra o evento, agora no território da carreira. Para o aluno, a pergunta inaugural diante do profissional em sofrimento é a gramatical: a identidade está fundida ao cargo — ou o cargo é habitado como experiência? Por fim, as identidades ensinam que o cargo não é o eu: rígidas adoecem, flexíveis
+identitária da aula anterior aplicada ao ofício: "sou" contra "tenho" — a essência contra o evento, agora no território da carreira. Para o aluno, a pergunta inaugural diante do profissional em sofrimento é a gramatical: a identidade está fundida ao cargo — ou o cargo é habitado como experiência? Por fim, as identidades ensinam que o cargo não é o eu: rígidas adoecem,
 
-desenvolvem — a gramática decide a carreira. Dessa forma, Identidades que adoecem e — trabalhado aqui a partir de self e identidade profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Identidades que adoecem e no contexto de self e identidade profissional, o
+flexíveis desenvolvem — a gramática decide a carreira. Dessa forma, Identidades que adoecem e desenvolvem deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Identidades que adoecem e desenvolvem, o aluno amplia seu
 
-aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Identidades que adoecem e, no estudo de self e identidade profissional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Identidades que adoecem e desenvolvem sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 2. SELF COMO CONTEXTO NA VIDA PROFISSIONAL
 
@@ -289,11 +289,11 @@ o segundo: a carreira contada de fora — "ela construiu experiências naquela f
 
 sua função clínica completa: o profissional que dispõe do lugar do observador dispõe da plataforma para os processos ativos — os valores orientam a carreira, e a ação comprometida a percorre, sem que cada revés ameace o eu. Para o aluno, o desenho declara: os papéis nomeados como conteúdos, a narrativa profissional reescrita e a perspectiva instalada — o ofício desenhado do lugar do observador.
 
-Por fim, a transferência ensina que o profissional habita papéis do lugar do observador: o cargo como evento — a identidade maior que o ofício sustenta a carreira. Dessa forma, Self como contexto na — trabalhado aqui a partir de self e identidade profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a transferência ensina que o profissional habita papéis do lugar do observador: o cargo como evento — a identidade maior que o ofício sustenta a carreira. Esse cuidado com Self como contexto na vida profissional sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Self como contexto na no contexto de self e identidade profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Self como contexto na, no estudo de self e identidade profissional.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Self como contexto na vida profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Self como contexto na vida profissional com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Self como contexto na, como se faz em self e identidade profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Self como contexto na vida profissional significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. PAPÉIS, FRUSTRAÇÕES E TRANSIÇÕES
 
@@ -325,17 +325,17 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. CARREIRAS LONGAS CUIDAM DE MAIS GENTE
 
-Identidade profissional flexível sustenta carreiras longas — e carreiras longas cuidam de mais gente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a temporalidade é o argumento — a carreira é o instrumento de cuidado mais duradouro. A sustentação se verifica nos sinais: o profissional que atravessa décadas de frustrações
+Registro claro sustenta decisões consistentes ao longo do tempo com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a temporalidade é o argumento — a carreira é o instrumento de cuidado mais duradouro. A sustentação se verifica nos sinais: o profissional que atravessa décadas de frustrações
 
 e transições sem se fundir a nenhum cargo —; a identidade que se desenvolve com as experiências, em vez de se defender delas —; e o cuidado oferecido a mais pessoas por mais tempo, porque a carreira não quebrou no meio. Cada sinal corresponde a um gesto da perspectiva funcionando no tempo. Note que a tese fecha o arco com
 
 o autocuidado da DBT: o desenvolvimento contínuo sustenta carreiras — e a identidade flexível é a sua versão íntima. O lugar do observador é o que permite ao profissional durar sem se rigidificar nem se perder. Para o aluno, a verificação final é a da duração: a identidade profissional deste caso está flexível para atravessar as transições — com a saúde correspondente?
 
-Por fim, as carreiras longas fecham a aula ligando identidade a duração: flexível sustenta, rígida quebra — a perspectiva é o que faz a carreira cuidar por mais tempo. Dessa forma, Carreiras longas cuidam de — trabalhado aqui a partir de self e identidade profissional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, as carreiras longas fecham a aula ligando identidade a duração: flexível sustenta, rígida quebra — a perspectiva é o que faz a carreira cuidar por mais tempo. Esse cuidado com Carreiras longas cuidam de mais gente sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Carreiras longas cuidam de no contexto de self e identidade profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Carreiras longas cuidam de, no estudo de self e identidade profissional.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Carreiras longas cuidam de mais gente, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Carreiras longas cuidam de mais gente com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Carreiras longas cuidam de, como se faz em self e identidade profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Carreiras longas cuidam de mais gente significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,23 +350,23 @@ Ao aprofundar Atividade e leitura no contexto de self e identidade profissional,
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em self e identidade profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de self e
 
 identidade profissional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em self e identidade profissional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`SELF EM RELAÇÃO
+  `SELF EM RELAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. VER O OUTRO SEM REDUZI-LO A RÓTULOS
 
-Em relações, o self como contexto permite ver o outro sem reduzi-lo a rótulos — e a si sem se fixar em papéis. A aula trabalha perspectiva relacional, empata flexível e comunicação que reconhece processos. Self em relação é a base de vínculos maduros — e vínculos maduros sustentam saúde. Em relações, o self como contexto permite ver o outro
+Em relações, o self como contexto permite ver o outro sem reduzi-lo a rótulos — e a si sem se fixar em papéis. A aula trabalha perspectiva relacional, empata flexível e comunicação que reconhece processos. Self em relação é a base de vínculos maduros — e vínculos maduros sustentam saúde. E as substâncias são o quarto: o uso endereçado pela função que
 
-sem reduzi-lo a rótulos — e a si sem se fixar em papéis. Essa é a definição inaugural do texto-base, e seus dois gestos — ver o outro sem rótulos e ver a si sem papéis — formam a perspectiva relacional. Ver o outro sem rótulos é o primeiro gesto: a pessoa do outro notada como presença e processo, e não como
+cumpre — a regulação química substituída pela abertura e pelos valores. Essa é a definição inaugural do texto-base, e seus dois gestos — ver o outro sem rótulos e ver a si sem papéis — formam a perspectiva relacional. Ver o outro sem rótulos é o primeiro gesto: a pessoa do outro notada como presença e processo, e não como a etiqueta
 
-a etiqueta que a nossa mente lhe colou — "o difícil", "a sensível", "o ausente" — os rótulos dissolvidos na observação do lugar do observador. Ver a si sem se fixar em papéis é o segundo: os próprios papéis na relação — o parceiro, o filho, o colega — notados como conteúdos habitados, sem a fusão que os torna a identidade inteira.
+que a nossa mente lhe colou — "o difícil", "a sensível", "o ausente" — os rótulos dissolvidos na observação do lugar do observador. Ver a si sem se fixar em papéis é o segundo: os próprios papéis na relação — o parceiro, o filho, o colega — notados como conteúdos habitados, sem a fusão que os torna a identidade inteira. Os dois
 
-Os dois gestos juntos são a perspectiva relacional: duas pessoas se encontrando como processos, e não como etiquetas mútuas. Note que a definição é a gramática identitária das aulas anteriores aplicada ao vínculo: "sou" e "ele é" fundidos contra "tenho experiências" e "ele tem experiências" — a essência contra o processo, nos dois lados do encontro. Para o aluno, a pergunta inaugural diante da relação
+gestos juntos são a perspectiva relacional: duas pessoas se encontrando como processos, e não como etiquetas mútuas. Note que a definição é a gramática identitária das aulas anteriores aplicada ao vínculo: "sou" e "ele é" fundidos contra "tenho experiências" e "ele tem experiências" — a essência contra o processo, nos dois lados do encontro. Para o aluno, a pergunta inaugural diante da
 
-tensionada é a dos rótulos: o outro está sendo visto como processo — ou reduzido à etiqueta que lhe colei? Por fim, a perspectiva ensina que relações se veem do observador: o outro sem rótulos, a si sem papéis — o encontro de processos é o vínculo maduro. Dessa forma, Ver o outro sem — trabalhado aqui a partir de self em relação — deixa
+relação tensionada é a dos rótulos: o outro está sendo visto como processo — ou reduzido à etiqueta que lhe colei? Por fim, a perspectiva ensina que relações se veem do observador: o outro sem rótulos, a si sem papéis — o encontro de processos é o vínculo maduro. Dessa forma, Ver o outro sem reduzi-lo a rótulos deixa de ser apenas
 
-de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ver o outro sem no contexto de self em relação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Ver o outro sem reduzi-lo a rótulos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado de forma consistente.
 
 2. PERSPECTIVA RELACIONAL
 
@@ -412,7 +412,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. VÍNCULOS MADUROS SUSTENTAM SAÚDE
 
-Self em relação é a base de vínculos maduros — e vínculos maduros sustentam saúde. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo do self inteiro. A maturidade do vínculo se verifica nos sinais: a relação que sobrevive às divergências porque nenhum dos lados foi reduzido à sua etiqueta —.
+Formação continuada sustenta o exercício profissional diário com método com critério ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo do self inteiro. A maturidade do vínculo se verifica nos sinais: a relação que sobrevive às divergências porque nenhum dos lados foi reduzido à sua etiqueta —.
 
 o si que permanece íntegro porque nenhum papel o fixou —; e a rede de proteção tecida pelos vínculos perspectivados, exatamente como a aula de preservação da DBT descreveu. Cada sinal corresponde a um gesto da aula funcionando: ver sem rótulos, observar-se sem papéis, comunicar processos. Note que a tese fecha o arco do módulo: da perspectiva à identidade flexível, das práticas às carreiras
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de self em relação, o aluno ampl
 
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de self em relação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de self em relação.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em self em relação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em self em relação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

@@ -1,37 +1,37 @@
 // Apostila de Sexologia — Módulo 7: Sexualidade na juventude, vida adulta e maturidade.
 // A ordem acompanha as aulas de sexualityCurriculum.js.
 export default [
-`JUVENTUDE E CONSTRUÇÃO DE VÍNCULOS
+  `JUVENTUDE E CONSTRUÇÃO DE VÍNCULOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. JUVENTUDE COMO FASE DE CONSTRUÇÃO
 
-A juventude — dos 15 aos 29 anos, conforme o Estatuto da Juventude (Lei 12.852/2013) — é fase de decisões formativas: estudos, trabalho, primeiros vínculos afetivos longos e construção de projeto de vida. A sexualidade nesse período vive-se com intensidade descoberta — e com decisões que repercutem por décadas: parceiros, contracepção, prevenção, e formatos de relação desejados. A geração atual
+A juventude — dos 15 aos 29 anos, conforme o Estatuto da Juventude (Lei 12.852/2013) — é fase de decisões formativas: estudos, trabalho, primeiros vínculos afetivos longos e construção de projeto de vida ao longo do tempo. A sexualidade nesse período vive-se com intensidade descoberta — e com decisões que repercutem por décadas: parceiros, contracepção, prevenção, e formatos de relação desejados
 
-de jovens vive configurações inéditas: iniciação sexual mais cedo com casamento mais tarde, internet como espaço de socialização afetiva, e repertórios de relacionamento expandidos — namoro a distância, aplicativos, não monogamias, relações fluidas. Profissionais que atuam com jovens precisam dominar esses repertórios — sem desatualização e sem exotização. A construção de vínculos na juventude é aprendizado prático: escolher parceiros, negociar
+com critério. A geração atual de jovens vive configurações inéditas: iniciação sexual mais cedo com casamento mais tarde, internet como espaço de socialização afetiva, e repertórios de relacionamento expandidos — namoro a distância, aplicativos, não monogamias, relações fluidas pouco a pouco. Profissionais que atuam com jovens precisam dominar esses repertórios — sem desatualização e sem exotização. A construção de vínculos na
 
-acordos, lidar com ciúmes e rejeição, construir confiança. O trabalho profissional oferece repertório informado para essas escolhas. As desigualdades marcam a juventude: jovens negros, periféricos, LGBTQIA+, com deficiência e do campo enfrentam barreiras específicas em formação, trabalho e saúde sexual. Políticas de juventude — e práticas profissionais — que ignoram essas desigualdades oferecem cuidado formalmente igual e materialmente desigual. A
+juventude é aprendizado prático: escolher parceiros, negociar acordos, lidar com ciúmes e rejeição, construir confiança. O trabalho profissional oferece repertório informado para essas escolhas. As desigualdades marcam a juventude: jovens negros, periféricos, LGBTQIA+, com deficiência e do campo enfrentam barreiras específicas em formação, trabalho e saúde sexual. Políticas de juventude — e práticas profissionais — que ignoram essas desigualdades oferecem
 
-equidade é critério de qualidade que esta formação sustenta. Os riscos da juventude são documentados: violência (primeira causa de morte de jovens no Brasil, especialmente homens negros periféricos), uso abusivo de substâncias, saúde sexual com riscos, e saúde mental em declínio em pesquisas internacionais. Profissionais que conhecem esses indicadores priorizam ações — e articulam rede de proteção e cuidado. Esta
+cuidado formalmente igual e materialmente desigual. A equidade é critério de qualidade que esta formação sustenta. Os riscos da juventude são documentados: violência (primeira causa de morte de jovens no Brasil, especialmente homens negros periféricos), uso abusivo de substâncias, saúde sexual com riscos, e saúde mental em declínio em pesquisas internacionais. Profissionais que conhecem esses indicadores priorizam ações — e
 
-aula apresenta a juventude como fase de construção — de vínculos, de projeto de vida, de sexualidade —, e prepara para as aulas seguintes sobre intimidade adulta, comunicação e maturidade. O objetivo é formar profissionais capazes de acompanhar jovens nesse percurso com técnica, atualidade e respeito por suas escolhas. Dessa forma, Juventude como fase de — trabalhado aqui a partir
+articulam rede de proteção e cuidado. Esta aula apresenta a juventude como fase de construção — de vínculos, de projeto de vida, de sexualidade —, e prepara para as aulas seguintes sobre intimidade adulta, comunicação e maturidade. O objetivo é formar profissionais capazes de acompanhar jovens nesse percurso com técnica, atualidade e respeito por suas escolhas. Dessa forma, Juventude como
 
-de juventude e construção de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse cuidado constante com Juventude como fase de em juventude e construção de faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+fase de construção deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Esse cuidado constante com Juventude como fase de em juventude e construção de faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 2. PRIMEIROS VÍNCULOS LONGOS E SUAS DIMENSÕES
 
-Os primeiros relacionamentos longos da juventude — namoro sério, cohabitação, união estável — são escola de intimidade adulta: descoberta de convivência, negociação de hábitos, planejamento financeiro, e discussões sobre futuro (filhos, casamento, moradia). Essas experiências constroem repertório relacional — e merecem acompanhamento profissional quando há sofrimento ou conflito. Os formatos de vínculo se diversificam: namoro tradicional, casamento, união estável, relações à distância.
+Os primeiros relacionamentos longos da juventude — namoro sério, cohabitação, união estável — são escola de intimidade adulta: descoberta de convivência, negociação de hábitos, planejamento financeiro, e discussões sobre futuro (filhos, casamento, moradia). Essas experiências constroem repertório relacional — e merecem acompanhamento profissional quando há sofrimento ou conflito. Os formatos de vínculo se diversificam: namoro tradicional, casamento, união estável, relações à distância. não monogamias
 
-não monogamias éticas, e arranjos informais. A escolha de formato é legítima — e o critério clínico não é o formato, e sim a qualidade: comunicação, consentimento, respeito e bem-estar. Profissionais que avaliam qualidade — e não formatos — oferecem cuidado atual e não normatizante. A cohabitação antes do casamento — prática crescente — é campo de aprendizado real: divisão de tarefas.
+éticas, e arranjos informais. A escolha de formato é legítima — e o critério clínico não é o formato, e sim a qualidade: comunicação, consentimento, respeito e bem-estar. Profissionais que avaliam qualidade — e não formatos — oferecem cuidado atual e não normatizante. A cohabitação antes do casamento — prática crescente — é campo de aprendizado real: divisão de tarefas. dinheiro, sexualidade cotidiana, e
 
-dinheiro, sexualidade cotidiana, e famílias de origem. Pesquisas sobre cohabitação mostram resultados diversos conforme contexto cultural e econômico — e o trabalho profissional foca em habilidades de convivência, e não em julgamentos sobre formato. Os conflitos de expectativa são comuns: "ele quer casar, ela não", "ela quer filhos, ele não", "ele quer abertura, ela quer monogamia". Esses desencontros — legítimos de ambos os lados —
+famílias de origem. Pesquisas sobre cohabitação mostram resultados diversos conforme contexto cultural e econômico — e o trabalho profissional foca em habilidades de convivência, e não em julgamentos sobre formato. Os conflitos de expectativa são comuns: "ele quer casar, ela não", "ela quer filhos, ele não", "ele quer abertura, ela quer monogamia". Esses desencontros — legítimos de ambos os lados — são trabalho
 
-são trabalho clínico de mediação: identificar desejos, negociar possibilidades, e, quando não há acordo, trabalhar decisões de continuidade. Mediações bem conduzidas poupam anos de sofrimento. A pressão social por vínculos — "já é hora de casar", "quando vem o bebê?" — exerce efeitos reais sobre decisões de jovens, especialmente mulheres. O trabalho profissional dessas pressões é autonomia: distinguir desejo próprio de expectativa alheia, e sustentar
+clínico de mediação: identificar desejos, negociar possibilidades, e, quando não há acordo, trabalhar decisões de continuidade. Mediações bem conduzidas poupam anos de sofrimento. A pressão social por vínculos — "já é hora de casar", "quando vem o bebê?" — exerce efeitos reais sobre decisões de jovens, especialmente mulheres. O trabalho profissional dessas pressões é autonomia: distinguir desejo próprio de expectativa alheia, e sustentar
 
-escolhas conscientes — inclusive a escolha de não casar, não ter filhos, ou viver formatos alternativos. Para o profissional, acompanhar a construção de vínculos é clínica de desenvolvimento relacional: oferecer repertório, mediar conflitos, e sustentar autonomia. Esta aula propõe desenvolver essa competência — com estudo de dinâmica de casal e prática supervisionada — como campo central da atuação em sexualidade de jovens e adultos. Esse
+escolhas conscientes — inclusive a escolha de não casar, não ter filhos, ou viver formatos alternativos. Para o profissional, acompanhar a construção de vínculos é clínica de desenvolvimento relacional: oferecer repertório, mediar conflitos, e sustentar autonomia. Esta aula propõe desenvolver essa competência — com estudo de dinâmica de casal e prática supervisionada — como campo central da atuação em sexualidade de jovens e
 
-aprofundamento em Primeiros vínculos longos e dentro de juventude e construção de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Primeiros vínculos longos e em juventude e construção de faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+adultos. Esse aprofundamento em Primeiros vínculos longos e suas dimensões também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Primeiros vínculos longos e em juventude e construção de faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. SEXUALIDADE, TRABALHO E PROJETO DE VIDA
 
@@ -43,9 +43,9 @@ e organizações com políticas claras registram menos violências. Profissionai
 
 DIU), sobre fertilidade e idade, e media conversas de casal sobre timing — trabalho de alto valor para decisões de vida. A saúde mental dos jovens trabalhadores e estudantes — burnout, ansiedade, depressão crescente em pesquisas — afeta diretamente sexualidade: desejo, desempenho e vínculos sofrem sob estresse crônico. Profissionais que avaliam saúde sexual sem levar em conta saúde mental e condições de vida oferecem
 
-diagnóstico incompleto — e tratamento limitado. Para o profissional, a prática integral com jovens exige leitura ampla: sexualidade articulada com trabalho, saúde mental e projeto de vida. Esta aula propõe desenvolver essa leitura — e oferecer cuidado que reconhece a pessoa inteira, em sua vida real, com suas pressões e possibilidades. Esse cuidado com Sexualidade, trabalho e projeto, no estudo de juventude e construção de.
+diagnóstico incompleto — e tratamento limitado. Para o profissional, a prática integral com jovens exige leitura ampla: sexualidade articulada com trabalho, saúde mental e projeto de vida. Esta aula propõe desenvolver essa leitura — e oferecer cuidado que reconhece a pessoa inteira, em sua vida real, com suas pressões e possibilidades. Investir tempo em Sexualidade, trabalho e projeto de vida com método de forma consistente.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Sexualidade, trabalho e projeto no contexto de juventude e construção de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Sexualidade, trabalho e projeto de vida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 4. APLICATIVOS, CULTURA DIGITAL E NOVOS ENCONTROS
 
@@ -57,9 +57,9 @@ digital — encontros em locais públicos, comunicação com amigos sobre parade
 
 e a psicoeducação de segurança inclui cuidados com anonimato, blackmail e violência. A mediação consciente de tecnologia é habilidade que se ensina: uso intencional de apps (quando, quanto, para quê), comunicação honesta de intenções ("procuro relação séria", "procuro encontros"), e manejo de rejeição digital. Jovens com repertório de mediação vivem a cultura digital com menos dano — e com mais possibilidades reais de vínculo.
 
-Para o profissional, dominar a cultura digital de encontros é competência atual — e não opcional: pacientes jovens vivem suas vidas afetivas em telas. Esta aula propõe atualização prática nesse campo — e trabalho clínico que integra dimensões digitais e presenciais da intimidade contemporânea. Esse cuidado constante com Aplicativos, cultura digital e em juventude e construção de faz diferenca em toda a trajetoria profissional do
+Para o profissional, dominar a cultura digital de encontros é competência atual — e não opcional: pacientes jovens vivem suas vidas afetivas em telas. Esta aula propõe atualização prática nesse campo — e trabalho clínico que integra dimensões digitais e presenciais da intimidade contemporânea. Esse cuidado constante com Aplicativos, cultura digital e em juventude e construção de faz diferença em toda a trajetoria profissional do
 
-aluno em formacao continuada e supervisionada. Cada passo em juventude e construção de fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. A compreensao de Aplicativos, cultura digital e em juventude e construção de nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+aluno em formação continuada e supervisionada. Cada passo em juventude e construção de fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. A compreensão de Aplicativos, cultura digital e novos encontros não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente.
 
 5. DECISÕES REPRODUTIVAS E AUTONOMIA
 
@@ -73,7 +73,7 @@ desejo próprio de expectativa, e sustentar decisões conscientes. Profissionais
 
 segundo avaliações de programas. Para o profissional, a mediação de decisões reprodutivas é prática de excelência: informação atualizada, mediação de casal, e sustentação de autonomia. Esta aula oferece esse repertório — e propõe que você o desenvolva com atualização permanente sobre métodos, fertilidade e direitos reprodutivos. Tratar Decisões reprodutivas e autonomia em juventude e construção de com esse nivel de
 
-cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Decisões reprodutivas e autonomia em juventude e construção de que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Decisões reprodutivas e autonomia em juventude e construção de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -81,14 +81,14 @@ Elabore seu guia de construção de vínculos para jovens: cinco tópicos — co
 
 casal discute expectativas divergentes — ela quer casar e filhos em dois anos; ele quer focar na carreira e adiar. Conduzir dez minutos de mediação — identificando desejos, negociando possibilidades, e sustentando autonomia de ambos — e receber feedback de colegas é parte essencial. Pesquise dados de saúde sexual de jovens em sua região — gravidez, IST, uso de contracepção (boletins do Ministério da Saúde.
 
-secretarias). Produza um diagnóstico de uma página com fatores de risco locais e três ações de prevenção recomendadas. Compartilhe com colegas e serviços de juventude de sua região. Analise um caso simulado: um jovem de 22 anos relata ansiedade em encontros por aplicativo — "nunca sei o que escrever, e sempre sou bloqueado". Descreva sua abordagem: avaliação (autoestima, expectativas, experiências).
+secretarias). Produza um diagnóstico de uma página com fatores de risco locais e três ações de prevenção recomendadas. Compartilhe com colegas e serviços de juventude de sua região. Análise um caso simulado: um jovem de 22 anos relata ansiedade em encontros por aplicativo — "nunca sei o que escrever, e sempre sou bloqueado". Descreva sua abordagem: avaliação (autoestima, expectativas, experiências).
 
 psicoeducação sobre cultura digital, e trabalho de habilidades comunicativas. Ensaiar com colegas é parte da atividade. Por fim, registre em seu caderno de formação suas memórias de juventude: que decisões afetivas e reprodutivas você tomou, com que informação e apoio, e como isso ressoa em sua prática com jovens. Profissionais que conhecem suas próprias histórias jovens atendem com empatia — e sem projeção.
 
 Esse registro é autoconhecimento em serviço da excelência. Para consolidar, compartilhe com colegas seus guias e planos, comparando abordagens para diferentes públicos — jovens, adultos, maduros. A prática de acompanhamento vitalício se aprimora com a troca profissional — e o acervo construído em conjunto torna-se recurso permanente de sua atuação. Profissionais que constroem juntos oferecem cuidado mais consistente a pessoas de todas as idades. Esse
 
-aprofundamento em Atividade e prática profissional dentro de juventude e construção de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado constante com Atividade e prática profissional em juventude e construção de faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`VIDA ADULTA E INTIMIDADE
+aprofundamento em Atividade e prática profissional dentro de juventude e construção de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado constante com Atividade e prática profissional em juventude e construção de faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `VIDA ADULTA E INTIMIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -104,7 +104,7 @@ adulto. O trabalho clínico de intimidade é, em grande parte, trabalho de segur
 
 Para o profissional, trabalhar intimidade adulta é clínica de casal e de pessoa: oferecer repertório de dimensões, trabalhar vulnerabilidade, e sustentar intencionalidade. Esta aula propõe desenvolver essa competência — com estudo de dinâmica de vínculo e prática supervisionada — como campo central da atuação em sexualidade adulta. Tratar Intimidade adulta: mais do em vida adulta e intimidade com esse nivel
 
-de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Intimidade adulta: mais do em vida adulta e intimidade que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Intimidade adulta: mais do em vida adulta e intimidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 2. SEXUALIDADE COTIDIANA: DESEJO, ROTINA E NECESSIDADES
 
@@ -118,7 +118,7 @@ pontos de sensibilidade) são temas de psicoeducação que transformam vidas sex
 
 A sexualidade não depende de casal — e a clínica madura reconhece essa autonomia. Para o profissional, a sexualidade cotidiana é campo de excelência clínica: desejo, rotina, necessidades e prazer — trabalhados com psicoeducação, comunicação e técnica. Esta aula oferece esse repertório — e propõe que você o desenvolva com estudo de terapia sexual e prática supervisionada com casais e pessoas adultas.
 
-E esse conjunto de atencao a Sexualidade cotidiana: desejo, rotina em vida adulta e intimidade que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Sexualidade cotidiana: desejo, rotina em vida adulta e intimidade faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+E esse conjunto de atencao a Sexualidade cotidiana: desejo, rotina em vida adulta e intimidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Sexualidade cotidiana: desejo, rotina em vida adulta e intimidade faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. CRIANÇAS, TRABALHO E O CASAL: NEGOCIAÇÃO DE PAPÉIS
 
@@ -130,9 +130,9 @@ A pressão por "voltar ao normal" — de parceiros, de mídias, de si — produz
 
 e não "ajuda" — melhora sexualidade e satisfação conjugal. Profissionais que trabalham divisão de tarefas como tema sexual oferecem intervenção prática e transformadora. A parentalidade de casais do mesmo gênero e famílias diversas atravessa os mesmos desafios — com camadas de negociação específicas (papéis sem script de gênero, pressões sociais). O trabalho profissional com famílias diversas usa o mesmo repertório de negociação
 
-— com competência cultural, como já trabalhado neste curso. Para o profissional, a transição à parentalidade é campo de prevenção e mediação: acompanhar casais antes e depois de filhos, oferecer ferramentas de negociação, e sustentar sexualidade como parte do cuidado familiar. Esta aula propõe desenvolver essa competência — como prática de alto valor para famílias. Ao longo da formacao em vida adulta e intimidade.
+— com competência cultural, como já trabalhado neste curso. Para o profissional, a transição à parentalidade é campo de prevenção e mediação: acompanhar casais antes e depois de filhos, oferecer ferramentas de negociação, e sustentar sexualidade como parte do cuidado familiar. Esta aula propõe desenvolver essa competência — como prática de alto valor para famílias. Ao longo da formação em vida adulta e intimidade.
 
-Crianças, trabalho e o sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Crianças, trabalho e o em vida adulta e intimidade com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+Crianças, trabalho e o será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Crianças, trabalho e o em vida adulta e intimidade com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 4. TRAIÇÃO, CONFLITO E RECONSTRUÇÃO
 
@@ -146,7 +146,7 @@ danos familiares — e são prática de excelência que esta aula apresenta. Os 
 
 Para o profissional, trabalhar conflito e traição é clínica de alta responsabilidade: envolver-se sem tomar partido, sustentar esperança sem promessas, e conduzir processos com técnica. Esta aula propõe desenvolver essa competência — com estudo de terapia de casal e supervisão de casos — como campo central da atuação em sexualidade adulta. Tratar Traição, conflito e reconstrução em vida adulta e intimidade com
 
-esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Traição, conflito e reconstrução em vida adulta e intimidade que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao a Traição, conflito e reconstrução em vida adulta e intimidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 5. SEXUALIDADE, SAÚDE E VIDA ADULTA
 
@@ -158,9 +158,9 @@ câncer de próstata ou mama com sexualidade preservada — são trabalhos de ad
 
 O tratamento integrado — saúde mental e sexual trabalhadas juntas — é padrão de qualidade. Profissionais que articulam psiquiatria, psicoterapia e sexologia oferecem cuidado que nenhuma dessas áreas alcança isoladamente. A prevenção na vida adulta — testagem, vacinas, exames preventivos, saúde cardiovascular — sustenta sexualidade no longo prazo: saúde sexual se sustenta em saúde geral. Profissionais que trabalham prevenção como parte da sexualidade oferecem cuidado
 
-de longo prazo — e protegem vidas sexuais em todas as fases. Para o profissional, a integração sexualidade-saúde é prática de excelência: perguntar, avaliar, encaminhar e adaptar. Esta aula oferece esse repertório — e propõe que você o desenvolva com atualização em saúde sexual e articulação com equipes de saúde — como padrão de cuidado integral. Ao longo da formacao em vida adulta e intimidade.
+de longo prazo — e protegem vidas sexuais em todas as fases. Para o profissional, a integração sexualidade-saúde é prática de excelência: perguntar, avaliar, encaminhar e adaptar. Esta aula oferece esse repertório — e propõe que você o desenvolva com atualização em saúde sexual e articulação com equipes de saúde — como padrão de cuidado integral. Observar com método amplia a precisão de forma consistente.
 
-Sexualidade, saúde e vida sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Sexualidade, saúde e vida em vida adulta e intimidade com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+Sexualidade, saúde e vida será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Sexualidade, saúde e vida em vida adulta e intimidade com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -168,14 +168,14 @@ Elabore seu guia de intimidade para casais adultos: cinco dimensões da intimida
 
 o nascimento do bebê, nada funciona" — cansaço, recuperação corporal, e desencontro de desejos. Conduzir quinze minutos de atendimento — psicoeducação, negociação de tempo, e repertório — com colegas revezando papéis, e receber feedback é parte essencial. Pesquise como a sexualidade é abordada em seu contexto profissional de saúde (ou em serviços de sua região): profissionais perguntam sobre sexualidade? Existem protocolos? Produza um diagnóstico de
 
-uma página com lacunas e três recomendações de melhoria — e discuta com colegas de sua rede. Analise um caso simulado de conflito crônico: um casal de dez anos de casamento briga semanalmente por tarefas domésticas e há três meses sem sexo. Descreva sua abordagem: avaliação de padrões de conflito, comunicação, e sexualidade; plano de intervenção com técnicas de terapia de casal; e metas realistas.
+uma página com lacunas e três recomendações de melhoria — e discuta com colegas de sua rede. Análise um caso simulado de conflito crônico: um casal de dez anos de casamento briga semanalmente por tarefas domésticas e há três meses sem sexo. Descreva sua abordagem: avaliação de padrões de conflito, comunicação, e sexualidade; plano de intervenção com técnicas de terapia de casal; e metas realistas.
 
 Ensaiar com colegas é parte da atividade. Por fim, registre em seu caderno de formação suas reflexões sobre intimidade adulta: que modelo de intimidade você herdou, que práticas cultiva (ou gostaria de cultivar), e como isso informa sua atuação profissional. Profissionais que trabalham intimidade com consciência própria oferecem cuidado mais autêntico — e mais eficaz. Por fim, revise suas anotações e identifique os pontos
 
 que exigem mais estudo — terapia de casal, adaptação de repertório, sexualidade pós-parto — e inclua-os em seu plano de formação continuada. A intimidade adulta é campo profundo e em constante transformação — e esta aula é uma etapa de sua preparação, que se completa com prática supervisionada e atualização permanente. Esse cuidado com Atividade e prática profissional, no estudo de vida adulta e intimidade.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Atividade e prática profissional no contexto de vida adulta e intimidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.`,
-`COMUNICAÇÃO E CONSENTIMENTO
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Ao aprofundar Atividade e prática profissional no contexto de vida adulta e intimidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.`,
+  `COMUNICAÇÃO E CONSENTIMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -189,9 +189,9 @@ em casa — transformam fórmulas em hábito — e hábitos em mudanças reais d
 
 brigas circulares. O trabalho de escuta se treina — com prática deliberada e feedback. A comunicação de afeto — elogios, gratidão, carinho expresso — é nutrição relacional documentada: pesquisas mostram que proporções positivas de interação (cinco positivas para cada negativa, em trabalhos de Gottman) sustentam vínculos saudáveis. Cultivar positividade — deliberadamente, em meio à rotina — é prática que profissionais
 
-ensinam a casais. Para o profissional, trabalhar comunicação é trabalho de fundamento: antes de conteúdo sexual, trabalha-se o canal — sem comunicação, nenhuma técnica funciona. Esta aula propõe desenvolver competência em ensino de comunicação — assertiva, ativa e afetiva — como prática central da atuação com casais e pessoas adultas. Ao longo da formacao em comunicação e consentimento, Comunicação como
+ensinam a casais. Para o profissional, trabalhar comunicação é trabalho de fundamento: antes de conteúdo sexual, trabalha-se o canal — sem comunicação, nenhuma técnica funciona. Esta aula propõe desenvolver competência em ensino de comunicação — assertiva, ativa e afetiva — como prática central da atuação com casais e pessoas adultas. Ao longo da formação em comunicação e consentimento, Comunicação como
 
-fundamento do sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Comunicação como fundamento do em comunicação e consentimento com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+fundamento do será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Comunicação como fundamento do em comunicação e consentimento com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 2. CONSENTIMENTO: PRÁTICA CONTÍNUA, E NÃO CONTRATO
 
@@ -205,7 +205,7 @@ e relações nesse contexto carregam riscos de violação. Psicoeducação sobre
 
 Profissionais que trabalham consentimento conjugal — com precisão legal e sensibilidade clínica — protegem pessoas e qualificam vínculos. Para o profissional, o consentimento é tema de prática permanente: em atendimentos, formações e materiais. Esta aula propõe desenvolver essa prática — com linguagem natural, exemplos concretos e integração com comunicação — como padrão ético e clínico da atuação em sexualidade. E
 
-esse conjunto de atencao a Consentimento: prática contínua, e em comunicação e consentimento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Consentimento: prática contínua, e em comunicação e consentimento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+esse conjunto de atencao a Consentimento: prática contínua, e em comunicação e consentimento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Consentimento: prática contínua, e em comunicação e consentimento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. COMUNICANDO DESEJOS, LIMITES E FANTASIAS
 
@@ -219,7 +219,7 @@ sem medo de punição constroem intimidade segura — e profissionais que ensina
 
 é o que esta aula propõe como horizonte da prática profissional com casais. Para o profissional, ensinar comunicação sexual é prática de excelência: ferramentas, ensaios, e acompanhamento. Esta aula oferece esse repertório — e propõe que você o desenvolva com estudo de terapia sexual e prática supervisionada — como campo central da atuação em sexualidade adulta. Quando Comunicando desejos, limites e e trabalhado em
 
-comunicação e consentimento com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Comunicando desejos, limites e, como se faz em comunicação e consentimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+comunicação e consentimento com rigor e sensibilidade, o aluno desenvolve seguranca para agir sem rigidez, mantendo o respeito pela singularidade de cada pessoa atendida no seu processo. Investir tempo em Comunicando desejos, limites e fantasias significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 4. CONFLITO COMO OPORTUNIDADE — E SEUS LIMITES
 
@@ -227,13 +227,13 @@ O conflito é parte inevitável de vínculos — e não sinal de fracasso: casai
 
 quebram: nomear o ciclo ("estamos no nosso ciclo de fuga e perseguição") já reduz sua força. O trabalho clínico de casal — em abordagens focadas em emoção — consiste, em grande parte, em identificar e reprogramar esses ciclos. A reparação pós-briga — pedir desculpas, reconhecer o impacto, reconectar — é habilidade que sustenta vínculos: pesquisas mostram que a qualidade da reparação — e não a
 
-ausência de brigas — prediz longevidade de casais. Ensinar reparação — com linguagem e prática — é intervenção de alto valor em terapia de casal. Os limites do conflito são claros: violência — física, psicológica, sexual, patrimonial — não é conflito, é violência — e exige proteção, e não mediação. Profissionais distinguem conflito de violência com avaliação técnica — e quando há violência, priorizam proteção
+ausência de brigas — prediz longevidade de casais. Ensinar reparação — com linguagem e prática — é intervenção de alto valor em terapia de casal. Os limites do conflito são claros: violência — física, psicológica, sexual, patrimonial — não é conflito, é violência — e exige proteção, e não mediação. Profissionais distinguem conflito de violência com avaliação técnica — e quando há violência, priorizam
 
-da vítima, com acionamento de rede e marcos legais (Lei Maria da Penha). Essa distinção é salvadora — e é linha vermelha profissional. Quando o conflito é insolúvel — valores divergentes sobre filhos, formatos de relação, ou projetos de vida —, o trabalho é de decisão: negociar acordos possíveis, ou separar com consciência. Nem todo conflito se resolve — e profissionais maduros trabalham a incompletude.
+proteção da vítima, com acionamento de rede e marcos legais (Lei Maria da Penha). Essa distinção é salvadora — e é linha vermelha profissional. Quando o conflito é insolúvel — valores divergentes sobre filhos, formatos de relação, ou projetos de vida —, o trabalho é de decisão: negociar acordos possíveis, ou separar com consciência. Nem todo conflito se resolve — e profissionais maduros trabalham
 
-sem promessas falsas de reconciliação universal. Para o profissional, trabalhar conflito é prática de mediação: ciclos, reparação, limites e decisões. Esta aula propõe desenvolver essa competência — com estudo de terapia de casal e supervisão — como prática central da atuação em sexualidade de adultos — e com excelência ética em situações de violência. Investir tempo em Conflito como oportunidade —, como se faz em
+a incompletude. sem promessas falsas de reconciliação universal. Para o profissional, trabalhar conflito é prática de mediação: ciclos, reparação, limites e decisões. Esta aula propõe desenvolver essa competência — com estudo de terapia de casal e supervisão — como prática central da atuação em sexualidade de adultos — e com excelência ética em situações de violência. Investir tempo em Conflito como oportunidade — e
 
-comunicação e consentimento, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Conflito como oportunidade — dentro de comunicação e consentimento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+seus limites significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Conflito como oportunidade — e seus limites também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 5. LINGUAGENS DE AFETO E VÍNCULOS DIVERSOS
 
@@ -245,9 +245,9 @@ não monogâmicos éticos, relações à distância, casais sem cohabitação �
 
 de excelência — comunicação, prazer, segurança — oferecem cuidado integral. A linguagem do amor muda com o tempo: o que se expressava com intensidade juvenil muda para cuidados cotidianos na maturidade — e casais que não atualizam linguagens sentem-se "não amados". Trabalhar atualização de linguagens afetivas — ao longo das fases do vínculo — é prática de manutenção que esta aula apresenta. Para o profissional.
 
-dominar linguagens de afeto e diversidade de vínculos é repertório de atendimento universal: qualquer pessoa ou casal que busca ajuda merece profissional que compreende seu formato — e trabalha seus fundamentos. Esta aula propõe desenvolver essa universalidade de competência — com estudo e prática. Esse cuidado constante com Linguagens de afeto e em comunicação e consentimento faz diferenca em toda a trajetoria profissional do aluno
+dominar linguagens de afeto e diversidade de vínculos é repertório de atendimento universal: qualquer pessoa ou casal que busca ajuda merece profissional que compreende seu formato — e trabalha seus fundamentos. Esta aula propõe desenvolver essa universalidade de competência — com estudo e prática. Esse cuidado constante com Linguagens de afeto e em comunicação e consentimento faz diferença em toda a trajetoria profissional do aluno
 
-em formacao continuada e supervisionada. Cada passo em comunicação e consentimento fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Linguagens de afeto e, no estudo de comunicação e consentimento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+em formação continuada e supervisionada. Cada passo em comunicação e consentimento fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse cuidado com Linguagens de afeto e vínculos diversos sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -255,14 +255,14 @@ Elabore seu kit de comunicação para casais: quatro ferramentas — fórmula de
 
 paciente relata que o marido "insiste até eu ceder" — e ela não sabe se é violência. Conduzir quinze minutos de acolhimento — avaliação, psicoeducação sobre consentimento, e avaliação de risco — com colegas revezando papéis, e discutir as fronteiras entre conflito e violência é parte essencial. Pesquise ferramentas validadas de avaliação de casal (questionários de satisfação, comunicação, conflito) disponíveis em literatura profissional.
 
-Avalie duas ferramentas com critérios: fundamentação teórica, praticidade, e adequação ao contexto brasileiro. Escreva uma resenha de cada — e compartilhe com colegas seu parecer sobre uso prático. Analise um caso simulado de conflito insolúvel: um casal discute há anos sobre ter filhos — ela quer, ele não —, e nenhuma negociação avançou. Descreva sua abordagem: exploração de valores, mediação.
+Avalie duas ferramentas com critérios: fundamentação teórica, praticidade, e adequação ao contexto brasileiro. Escreva uma resenha de cada — e compartilhe com colegas seu parecer sobre uso prático. Análise um caso simulado de conflito insolúvel: um casal discute há anos sobre ter filhos — ela quer, ele não —, e nenhuma negociação avançou. Descreva sua abordagem: exploração de valores, mediação.
 
 e trabalho de decisão (continuar com acordo, ou separar). Ensaiar com colegas — em supervisão — é parte da atividade. Por fim, registre em seu caderno de formação suas reflexões sobre comunicação e consentimento: que padrões comunicativos você pratica em seus vínculos, que habilidades precisa desenvolver, e como isso informa sua atuação com casais. Profissionais que trabalham comunicação com consciência própria oferecem
 
 cuidado autêntico — e mais eficaz. Para consolidar, compartilhe com colegas o kit e as ferramentas que você produziu — comunicação, consentimento, conflito — e construam juntos um acervo de recursos para casais e pessoas adultas. A prática de comunicação sexual se sustenta em repertórios testados e compartilhados — e profissionais que colaboram oferecem serviços mais completos e confiáveis a quem buscam ajuda.
 
-E esse conjunto de atencao a Atividade e prática profissional em comunicação e consentimento que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Atividade e prática profissional em comunicação e consentimento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.`,
-`MATURIDADE E ENVELHECIMENTO
+E esse conjunto de atencao a Atividade e prática profissional em comunicação e consentimento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Atividade e prática profissional em comunicação e consentimento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.`,
+  `MATURIDADE E ENVELHECIMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -276,23 +276,23 @@ maturidade são específicos: "homem velho que quer sexo é ridículo", "mulher 
 
 décadas no armário e se assumem na maturidade. Cada configuração tem desafios próprios — e merece profissional que a compreende, com repertório atualizado. Os desafios reais da sexualidade madura — mudanças hormonais, saúde, medicamentos, luto, e disponibilidade de parceiros — são trabalhados com técnica, e não com fatalismo. Abordagens eficazes existem — terapia sexual, adaptação de repertório, cuidado médico integrado — e
 
-serão apresentadas nas próximas aulas. Para o profissional, atender pessoas maduras é campo de excelência subexplorado — e de demanda crescente com o envelhecimento populacional. Esta aula propõe desenvolver essa competência — com dados, repertório e sensibilidade — como prática de justiça e qualidade em sexualidade ao longo da vida. Ao aprofundar Sexualidade na maturidade: mitos no contexto de maturidade e envelhecimento.
+serão apresentadas nas próximas aulas. Para o profissional, atender pessoas maduras é campo de excelência subexplorado — e de demanda crescente com o envelhecimento populacional. Esta aula propõe desenvolver essa competência — com dados, repertório e sensibilidade — como prática de justiça e qualidade em sexualidade ao longo da vida. Investir tempo em Sexualidade na maturidade: mitos e realidades de forma consistente.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Sexualidade na maturidade: mitos em maturidade e envelhecimento nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Sexualidade na maturidade: mitos e realidades não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas com método.
 
 2. MUDANÇAS HORMONAIS E CORPORAIS: MENOPAUSA E ANDROPAUSA
 
-A menopausa — cessação dos ciclos menstruais, em média entre 45 e 55 anos — traz mudanças hormonais que afetam sexualidade: secura vaginal, dor na penetração, mudanças de desejo e ondas de calor. Tratamentos eficazes — lubrificantes, hidratantes vaginais, terapia hormonal (com avaliação médica individual), e fisioterapia pélvica — existem e devem ser informados. A "andropausa" — declínio gradual da testosterona com a
+A menopausa — cessação dos ciclos menstruais, em média entre 45 e 55 anos — traz mudanças hormonais que afetam sexualidade: secura vaginal, dor na penetração, mudanças de desejo e ondas de calor. Tratamentos eficazes — lubrificantes, hidratantes vaginais, terapia hormonal (com avaliação médica individual), e fisioterapia pélvica — existem e devem ser informados. A "andropausa" — declínio gradual da testosterona com
 
-idade — é processo mais gradual que a menopausa, com efeitos variáveis: mudanças de desejo, energia e função erétil. Avaliação hormonal e médica é recomendada — e tratamentos (quando indicados) melhoram qualidade de vida. Profissionais que informam sobre essas mudanças — sem alarmismo e sem negligência — oferecem cuidado integral. A disfunção sexual na maturidade tem causas frequentemente combinadas: vasculares, hormonais, medicamentosas, psicológicas e relacionais.
+a idade — é processo mais gradual que a menopausa, com efeitos variáveis: mudanças de desejo, energia e função erétil. Avaliação hormonal e médica é recomendada — e tratamentos (quando indicados) melhoram qualidade de vida. Profissionais que informam sobre essas mudanças — sem alarmismo e sem negligência — oferecem cuidado integral. A disfunção sexual na maturidade tem causas frequentemente combinadas: vasculares, hormonais,
 
-A avaliação integral — que esta formação sustenta como padrão — identifica causas múltiplas e oferece tratamento combinado: médico, psicológico e relacional. Essa abordagem integrada é padrão de excelência em sexologia clínica. A imagem corporal na maturidade — marcas do tempo, mudanças de peso, cirurgias — afeta sexualidade: vergonha corporal é comum — e trabalho clínico de aceitação e repertório é possível e eficaz.
+medicamentosas, psicológicas e relacionais. A avaliação integral — que esta formação sustenta como padrão — identifica causas múltiplas e oferece tratamento combinado: médico, psicológico e relacional. Essa abordagem integrada é padrão de excelência em sexologia clínica. A imagem corporal na maturidade — marcas do tempo, mudanças de peso, cirurgias — afeta sexualidade: vergonha corporal é comum — e trabalho clínico de aceitação
 
-Profissionais que trabalham imagem corporal madura oferecem intervenções que devolvem prazer a pessoas envergonhadas de corpos que mudaram. A prevenção na maturidade — exames de próstata e mama, saúde cardiovascular, testagem de IST (que cresce em idosos em pesquisas), e vacinas — sustenta sexualidade de longo prazo. Profissionais que integram prevenção à sexualidade madura oferecem cuidado completo — e protegem
+e repertório é possível e eficaz. Profissionais que trabalham imagem corporal madura oferecem intervenções que devolvem prazer a pessoas envergonhadas de corpos que mudaram. A prevenção na maturidade — exames de próstata e mama, saúde cardiovascular, testagem de IST (que cresce em idosos em pesquisas), e vacinas — sustenta sexualidade de longo prazo. Profissionais que integram prevenção à sexualidade madura oferecem cuidado
 
-vidas sexuais em todas as fases. Para o profissional, dominar mudanças hormonais e corporais da maturidade é competência técnica obrigatória: informação atualizada, encaminhamentos médicos precisos, e trabalho clínico integrado. Esta aula oferece esse repertório — e propõe que você o desenvolva com atualização em saúde sexual do envelhecimento. Esse aprofundamento em Mudanças hormonais e corporais: dentro de maturidade e envelhecimento
+completo — e protegem vidas sexuais em todas as fases. Para o profissional, dominar mudanças hormonais e corporais da maturidade é competência técnica obrigatória: informação atualizada, encaminhamentos médicos precisos, e trabalho clínico integrado. Esta aula oferece esse repertório — e propõe que você o desenvolva com atualização em saúde sexual do envelhecimento. Esse aprofundamento em Mudanças hormonais e corporais: menopausa e andropausa
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em maturidade e envelhecimento, Mudanças hormonais e corporais: sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em maturidade e envelhecimento, Mudanças hormonais e corporais: será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. LUTO, RECOMEÇOS E NOVOS VÍNCULOS
 
@@ -304,9 +304,9 @@ de medos: "será que sou velho demais para recomeçar?", "quem vai me querer ass
 
 de mediação — com técnicas de casal e competência para complexidades familiares — é prática especializada que esta aula apresenta. A sexualidade de pessoas viúvas e divorciadas solteiras — autoconhecimento, encontros, intimidade casual ou buscada — é campo de cuidado legítimo: pessoas maduras solteiras têm sexualidades ativas, com desafios de mercado de encontros, imagem corporal e novas tecnologias (aplicativos para maduros).
 
-Profissionais que oferecem repertório atualizado para essas pessoas atendem com excelência. Para o profissional, trabalhar luto e recomeços é clínica de resiliência: suportar dor, oferecer esperança prática, e acompanhar reconstruções. Esta aula propõe desenvolver essa competência — com estudo de luto e sexualidade, e prática supervisionada — como campo de atuação em maturidade. Ao aprofundar Luto, recomeços e novos no contexto de maturidade e envelhecimento.
+Profissionais que oferecem repertório atualizado para essas pessoas atendem com excelência. Para o profissional, trabalhar luto e recomeços é clínica de resiliência: suportar dor, oferecer esperança prática, e acompanhar reconstruções. Esta aula propõe desenvolver essa competência — com estudo de luto e sexualidade, e prática supervisionada — como campo de atuação em maturidade. Investir tempo em Luto, recomeços e novos vínculos ao longo do tempo.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. A compreensao de Luto, recomeços e novos em maturidade e envelhecimento nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. A compreensão de Luto, recomeços e novos vínculos não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas de forma consistente.
 
 4. SEXUALIDADE E SAÚDE NA MATURIDADE
 
@@ -318,23 +318,23 @@ devolve qualidade de vida a sobreviventes. Profissionais formados nesse campo s�
 
 A prevenção sexual na maturidade — testagem (IST cresce em idosos por novos parceiros e menos uso de preservativo), vacinas, exames — é prática que profissionais devem promover: sexualidade segura em todas as idades. A ideia de que "idoso não precisa de preservativo" é mito perigoso — e sua correção é prática de prevenção obrigatória. Para o profissional, integrar saúde e sexualidade
 
-na maturidade é prática de excelência: avaliação integral, articulação médica, e repertório de adaptação. Esta aula oferece esse repertório — e propõe que você o desenvolva com atualização em saúde sexual do envelhecimento e articulação interprofissional. Esse cuidado constante com Sexualidade e saúde na em maturidade e envelhecimento faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+na maturidade é prática de excelência: avaliação integral, articulação médica, e repertório de adaptação. Esta aula oferece esse repertório — e propõe que você o desenvolva com atualização em saúde sexual do envelhecimento e articulação interprofissional. Esse cuidado constante com Sexualidade e saúde na em maturidade e envelhecimento faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
-Cada passo em maturidade e envelhecimento fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Sexualidade e saúde na, no estudo de maturidade e envelhecimento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+Cada passo em maturidade e envelhecimento fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Investir tempo em Sexualidade e saúde na maturidade significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente.
 
 5. CUIDADOS, CUIDADORES E SEXUALIDADE INSTITUCIONAL
 
 A maturidade traz novas configurações de cuidado: cuidar de pais idosos, de parceiros doentes, e — futuramente — receber cuidado. A sexualidade nessas configurações é frequentemente silenciada: cuidadores exaustos sem sexualidade, idosos em instituições sem privacidade, e casais que se tornam cuidador-paciente. Profissionais que abrem esses temas oferecem alívio e soluções práticas. A sexualidade em instituições de longa permanência — ILPIs.
 
-casas de repouso — é direito frequentemente violado: falta de privacidade, normas moralizantes, e preconceito de equipes. Diretrizes internacionais de gerontologia recomendam respeito à sexualidade institucional — com políticas de privacidade e formação de equipes. Profissionais que atuam em contextos institucionais promovem essas políticas. A exaustão de cuidadores — burnout, depressão, perda de intimidade conjugal — é demanda comum e subatendida: cuidadores
+casas de repouso — é direito frequentemente violado: falta de privacidade, normas moralizantes, e preconceito de equipes. Diretrizes internacionais de gerontologia recomendam respeito à sexualidade institucional — com políticas de privacidade e formação de equipes. Profissionais que atuam em contextos institucionais promovem essas políticas. A exaustão de cuidadores — burnout, depressão, perda de intimidade conjugal — é demanda comum e
 
-de idosos e doentes crônicos relatam sexualidade negligenciada e sofrimento silencioso. Suporte a cuidadores — com grupos, formação, e trabalho de sexualidade — é prática de prevenção que esta aula apresenta. A sexualidade de pessoas com dependência — idosos com demência, pessoas com dependência física — é questão ética complexa: consentimento, proteção e dignidade. Profissionais que trabalham esses contextos — com bioética.
+subatendida: cuidadores de idosos e doentes crônicos relatam sexualidade negligenciada e sofrimento silencioso. Suporte a cuidadores — com grupos, formação, e trabalho de sexualidade — é prática de prevenção que esta aula apresenta. A sexualidade de pessoas com dependência — idosos com demência, pessoas com dependência física — é questão ética complexa: consentimento, proteção e dignidade. Profissionais que trabalham esses
 
-avaliação de capacidade, e políticas institucionais — oferecem cuidado que respeita direitos sem negligenciar proteção. A preparação para o próprio envelhecimento — planejar saúde, sexualidade e cuidados — é prática de adultos de todas as idades: profissionais que trabalham sexualidade ao longo da vida incluem essas conversas em atendimentos — e oferecem perspectiva de longo prazo que qualifica decisões presentes.
+contextos — com bioética. avaliação de capacidade, e políticas institucionais — oferecem cuidado que respeita direitos sem negligenciar proteção. A preparação para o próprio envelhecimento — planejar saúde, sexualidade e cuidados — é prática de adultos de todas as idades: profissionais que trabalham sexualidade ao longo da vida incluem essas conversas em atendimentos — e oferecem perspectiva de longo prazo
 
-Para o profissional, os contextos de cuidado são campo de atuação emergente: instituições, cuidadores, e famílias em configurações de dependência. Esta aula propõe desenvolver essa competência — com estudo de gerontologia e bioética — como prática de excelência em sexualidade madura. Dessa forma, Cuidados, cuidadores e sexualidade — trabalhado aqui a partir de maturidade e envelhecimento — deixa de ser
+que qualifica decisões presentes. Para o profissional, os contextos de cuidado são campo de atuação emergente: instituições, cuidadores, e famílias em configurações de dependência. Esta aula propõe desenvolver essa competência — com estudo de gerontologia e bioética — como prática de excelência em sexualidade madura. Dessa forma, Cuidados, cuidadores e sexualidade institucional deixa de ser apenas um conteúdo da aula
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Esse aprofundamento em Cuidados, cuidadores e sexualidade dentro de maturidade e envelhecimento tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Esse aprofundamento em Cuidados, cuidadores e sexualidade institucional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -342,14 +342,14 @@ Elabore seu guia de sexualidade na maturidade: cinco tópicos — mudanças horm
 
 anos relata desejo sexual e culpa — "meu marido morreu há um ano, e eu penso em sexo, me sinto suja". Conduzir quinze minutos de acolhimento — normalização, trabalho de luto e desejo, e psicoeducação — com colegas revezando papéis, e receber feedback é parte essencial. Pesquise a realidade de sexualidade em instituições de longa permanência em sua região (ou
 
-em literatura nacional): existem políticas de privacidade? Formação de equipes? Produza um diagnóstico de uma página com recomendações de melhoria — e discuta com colegas de rede gerontológica. Analise um caso simulado de saúde e sexualidade: um homem de 58 anos, diabético, relata disfunção erétil após mudança de medicação — e teme "não ser mais homem". Descreva sua abordagem: avaliação
+em literatura nacional): existem políticas de privacidade? Formação de equipes? Produza um diagnóstico de uma página com recomendações de melhoria — e discuta com colegas de rede gerontológica. Análise um caso simulado de saúde e sexualidade: um homem de 58 anos, diabético, relata disfunção erétil após mudança de medicação — e teme "não ser mais homem". Descreva sua abordagem: avaliação
 
 integral (saúde, medicação, psicológico, relacional), encaminhamento médico, e trabalho de sexualidade e masculinidade. Ensaiar com colegas é parte da atividade. Por fim, registre em seu caderno de formação suas reflexões sobre maturidade e envelhecimento: que mitos você mesmo carrega sobre sexualidade madura, e como planeja envelhecer em sua sexualidade. Profissionais que trabalham envelhecimento com consciência própria oferecem cuidado autêntico —
 
 e se prepara para suas próprias fases futuras. Para consolidar, compartilhe com colegas os guias e diagnósticos produzidos — maturidade, saúde, cuidados institucionais — e discuta como aplicá-los em contextos reais de sua região. A atuação em sexualidade madura é campo de demanda crescente — e profissionais preparados para ela oferecem cuidado de excelência a populações que frequentemente ficam sem atendimento.
 
-Cada passo em maturidade e envelhecimento fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Atividade e prática profissional, no estudo de maturidade e envelhecimento, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-`SAÚDE E MUDANÇAS AO LONGO DA VIDA
+A leitura cuidadosa do contexto evita interpretações apressadas e protege a pessoa de conclusões injustas de forma consistente ao longo do tempo. Esse cuidado com Atividade e prática profissional, no estudo de maturidade e envelhecimento, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `SAÚDE E MUDANÇAS AO LONGO DA VIDA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -363,23 +363,23 @@ de ciclo vital — proposta por psicólogos do desenvolvimento, como Erik Erikso
 
 em pesquisas de longevidade — é mensagem de esperança prática que profissionais oferecem a pessoas de todas as idades. A leitura integral da vida — saúde, trabalho, vínculos, valores, contexto — sustenta o cuidado sexual em qualquer fase: sexualidade não acontece no vácuo, e profissionais que a integram à vida inteira oferecem diagnóstico completo e tratamento eficaz. Essa leitura integral
 
-é padrão desta formação. Para o profissional, trabalhar sexualidade ao longo da vida é prática de acompanhamento — e não de atendimento pontual. Esta aula propõe desenvolver essa visão de ciclo vital — com estudo de desenvolvimento e prática de acompanhamento — como horizonte da atuação em sexualidade. Ao longo da formacao em saúde e mudanças ao, Sexualidade como processo
+é padrão desta formação. Para o profissional, trabalhar sexualidade ao longo da vida é prática de acompanhamento — e não de atendimento pontual. Esta aula propõe desenvolver essa visão de ciclo vital — com estudo de desenvolvimento e prática de acompanhamento — como horizonte da atuação em sexualidade. Ao longo da formação em saúde e mudanças ao, Sexualidade como processo
 
-vitalício sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Sexualidade como processo vitalício em saúde e mudanças ao com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+vitalício será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Sexualidade como processo vitalício em saúde e mudanças ao com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 2. MARCOS DE SAÚDE EM CADA FASE
 
-Cada fase da vida tem marcos de saúde sexual: na infância, desenvolvimento e proteção; na adolescência, prevenção e formação; na juventude, contracepção e saúde reprodutiva; na maturidade, saúde crônica e adaptação; na velhice, prevenção e qualidade de vida. Profissionais que dominam esses marcos oferecem cuidado fase-a-fase — e articulam com serviços de saúde. A vacinação de HPV — dos 9
+Cada fase da vida tem marcos de saúde sexual: na infância, desenvolvimento e proteção; na adolescência, prevenção e formação; na juventude, contracepção e saúde reprodutiva; na maturidade, saúde crônica e adaptação; na velhice, prevenção e qualidade de vida. Profissionais que dominam esses marcos oferecem cuidado fase-a-fase — e articulam com serviços de saúde. A vacinação de HPV — dos 9 aos
 
-aos 14 anos, no SUS — é marco de prevenção com evidência de eficácia contra cânceres; a testagem de IST — periódica conforme atividade sexual — é marco de todas as fases adultas; a vacina de herpes e hepatites — para populações específicas — completa o painel de prevenção. Profissionais que informam sobre prevenção atualizada oferecem proteção real. Os exames
+14 anos, no SUS — é marco de prevenção com evidência de eficácia contra cânceres; a testagem de IST — periódica conforme atividade sexual — é marco de todas as fases adultas; a vacina de herpes e hepatites — para populações específicas — completa o painel de prevenção. Profissionais que informam sobre prevenção atualizada oferecem proteção real. Os exames preventivos
 
-preventivos — ginecológicos (Papanicolau, mamografia), urológicos (próstata), e de saúde cardiovascular — sustentam sexualidade de longo prazo: saúde sexual se sustenta em saúde geral. Profissionais que integram prevenção geral à sexualidade oferecem cuidado completo — e formam pacientes para autocuidado permanente. A saúde reprodutiva ao longo da vida — planejamento familiar, fertilidade, menopausa, andropausa — é percurso que profissionais acompanham
+— ginecológicos (Papanicolau, mamografia), urológicos (próstata), e de saúde cardiovascular — sustentam sexualidade de longo prazo: saúde sexual se sustenta em saúde geral. Profissionais que integram prevenção geral à sexualidade oferecem cuidado completo — e formam pacientes para autocuidado permanente. A saúde reprodutiva ao longo da vida — planejamento familiar, fertilidade, menopausa, andropausa — é percurso que profissionais acompanham com
 
-com informação e encaminhamento. Cada fase reprodutiva tem decisões próprias — e acompanhamento informado qualifica essas decisões, para pessoas e casais. A saúde mental ao longo da vida — desenvolvimento emocional, crises, resiliência — sustenta sexualidade em todas as fases: pessoas com saúde mental cuidada vivem sexualidades mais saudáveis. Profissionais que integram saúde mental e sexual oferecem cuidado que nenhuma
+informação e encaminhamento. Cada fase reprodutiva tem decisões próprias — e acompanhamento informado qualifica essas decisões, para pessoas e casais. A saúde mental ao longo da vida — desenvolvimento emocional, crises, resiliência — sustenta sexualidade em todas as fases: pessoas com saúde mental cuidada vivem sexualidades mais saudáveis. Profissionais que integram saúde mental e sexual oferecem cuidado que nenhuma das
 
-das áreas alcança isoladamente. Para o profissional, dominar marcos de saúde por fase é competência de acompanhamento: informação atualizada, encaminhamentos precisos, e prevenção integrada. Esta aula oferece esse repertório — e propõe que você o mantenha atualizado — como prática de excelência em saúde sexual vitalícia. Esse aprofundamento em Marcos de saúde em dentro de saúde e mudanças ao tambem
+áreas alcança isoladamente. Para o profissional, dominar marcos de saúde por fase é competência de acompanhamento: informação atualizada, encaminhamentos precisos, e prevenção integrada. Esta aula oferece esse repertório — e propõe que você o mantenha atualizado — como prática de excelência em saúde sexual vitalícia. Esse aprofundamento em Marcos de saúde em cada fase também protege o aluno de generalizações
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em saúde e mudanças ao, Marcos de saúde em sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas dia após dia. Ao longo da formação em saúde e mudanças ao, Marcos de saúde em será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 3. ADAPTAÇÃO COMO PRÁTICA DE EXCELÊNCIA
 
@@ -391,9 +391,9 @@ Psicoeducação sobre expectativas é intervenção que esta aula apresenta como
 
 adaptação — e não fracasso: pessoas e casais que buscam sexólogos, terapeutas e médicos adaptam-se melhor e mais cedo. Profissionais que normalizam a busca de ajuda — "cuidar da sexualidade é como cuidar da saúde" — reduzem barreiras e melhoram resultados. Para o profissional, ensinar adaptação é o coração da prática vitalícia: repertório, expectativas, comunicação e busca de ajuda. Esta aula propõe desenvolver essa prática
 
-— com estudo e criatividade clínica — como competência central da atuação em sexualidade ao longo da vida. Esse aprofundamento em Adaptação como prática de dentro de saúde e mudanças ao tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em saúde e mudanças
+— com estudo e criatividade clínica — como competência central da atuação em sexualidade ao longo da vida. Esse aprofundamento em Adaptação como prática de excelência também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método de forma consistente. Ao longo da formação em saúde e mudanças
 
-ao, Adaptação como prática de sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Adaptação como prática de em saúde e mudanças ao com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+ao, Adaptação como prática de será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade. Tratar Adaptação como prática de em saúde e mudanças ao com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 4. REDE DE CUIDADO VITALÍCIO
 
@@ -405,9 +405,9 @@ oferecem cuidado contínuo que nenhum setor isolado alcança, com responsabilida
 
 A família e a comunidade completam a rede de cuidado vitalício: famílias informadas protegem sexualidades em todas as fases, e comunidades acolhedoras sustentam bem-estar. Profissionais que trabalham com famílias e comunidades — como sustentado neste curso — ampliam o alcance do cuidado para além do consultório. Para o profissional, construir rede vitalícia é prática de carreira: contatos, fluxos, atualização e articulação permanente entre serviços.
 
-Esta aula propõe desenvolver essa prática — com planejamento, persistência e revisão periódica de contatos e caminhos — como infraestrutura de excelência profissional em sexualidade ao longo de toda a vida. Cada passo em saúde e mudanças ao fortalece a base para os proximos conteudos e para a pratica clinica diaria, sempre com responsabilidade. Esse cuidado com Rede de cuidado vitalício, no estudo de
+Esta aula propõe desenvolver essa prática — com planejamento, persistência e revisão periódica de contatos e caminhos — como infraestrutura de excelência profissional em sexualidade ao longo de toda a vida. Cada passo em saúde e mudanças ao fortalece a base para os proximos conteúdos e para a prática clínica diaria, sempre com responsabilidade. Esse cuidado com Rede de cuidado vitalício, no estudo de
 
-saúde e mudanças ao, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensao de Rede de cuidado vitalício em saúde e mudanças ao nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+saúde e mudanças ao, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. A compreensão de Rede de cuidado vitalício em saúde e mudanças ao não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 5. SÍNTESE DO MÓDULO: VIVER A SEXUALIDADE EM CADA FASE
 
@@ -421,7 +421,7 @@ comunicação e cuidado. Essa possibilidade — concreta, cotidiana, e construí
 
 pélvico, educação —, e o percurso que você faz aqui é formação de excelência. Continue com o mesmo compromisso. Tratar Síntese do módulo: viver em saúde e mudanças ao com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado. E esse conjunto de atencao
 
-a Síntese do módulo: viver em saúde e mudanças ao que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario. Esse cuidado constante com Síntese do módulo: viver em saúde e mudanças ao faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+a Síntese do módulo: viver em saúde e mudanças ao que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario. Esse cuidado constante com Síntese do módulo: viver em saúde e mudanças ao faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E PRÁTICA PROFISSIONAL
 
@@ -429,11 +429,11 @@ Elabore seu plano de acompanhamento vitalício: descreva como você acompanharia
 
 maturidade (55 e 58 anos) busca ajuda para "reinventar a vida sexual" após filhos saírem de casa. Conduzir quinze minutos de atendimento — avaliação, psicoeducação sobre maturidade, e negociação de repertório — com colegas revezando papéis, e receber feedback é parte essencial. Mapeie sua rede de cuidado vitalício: profissionais de saúde, saúde mental, educação, e serviços públicos de sua região — com especialidades e contatos.
 
-Inclua critérios de seleção de parceiros confiáveis. Atualizar esse mapa anualmente e compartilhar com colegas é prática recomendada. Analise um caso simulado de adaptação: uma mulher de 48 anos, após tratamento de câncer de mama, relata perda de desejo e vergonha de seu corpo. Descreva sua abordagem: avaliação integral (saúde, hormonal, psicológico, relacional), adaptação de repertório, e trabalho de imagem corporal. Ensaiar
+Inclua critérios de seleção de parceiros confiáveis. Atualizar esse mapa anualmente e compartilhar com colegas é prática recomendada. Análise um caso simulado de adaptação: uma mulher de 48 anos, após tratamento de câncer de mama, relata perda de desejo e vergonha de seu corpo. Descreva sua abordagem: avaliação integral (saúde, hormonal, psicológico, relacional), adaptação de repertório, e trabalho de imagem corporal. Ensaiar
 
 com colegas é parte da atividade. Por fim, registre em seu caderno de formação sua reflexão de síntese: o que este módulo mudou em sua visão de sexualidade ao longo da vida, que práticas incorporará, e que pontos exige mais estudo. Essa revisão — honesta e específica — consolida aprendizados e orienta sua formação continuada — em sexualidade vitalícia. Para consolidar este módulo, releia suas
 
 declarações e planos produzidos ao longo destas cinco aulas — vínculos, intimidade, comunicação, maturidade, saúde vitalícia — e observe como sua prática já mudou, ou como se propõe a mudar. Essa revisão final transforma aulas em competência profissional — e você está mais preparado para atuar em sexualidade ao longo de toda a vida. Esse aprofundamento em Atividade e prática profissional dentro de saúde e
 
-mudanças ao tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Ao longo da formacao em saúde e mudanças ao, Atividade e prática profissional sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`
+mudanças ao também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Ao longo da formação em saúde e mudanças ao, Atividade e prática profissional será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.`
 ];

@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ESTUDOS DE CASO
+  `ESTUDOS DE CASO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. AVALIAR, PLANEJAR E CONDUZIR COM MÉTODO
 
-Estudos de caso integram a formação: avaliar, planejar e conduzir casos com o modelo de flexibilidade psicológica. A aula apresenta casos-tipo, discussões de formulação funcional e decisões clínicas com supervisão. Casos estudados com método formam profissionais que decidem com segurança. Estudos de caso integram a formação: avaliar, planejar e conduzir casos com o modelo de flexibilidade psicológica. Essa é a tríade inaugural do texto-base, e
+Estudos de caso integram a formação: avaliar, planejar e conduzir casos com o modelo de flexibilidade psicológica. A aula apresenta casos-tipo, discussões de formulação funcional e decisões clínicas com supervisão. Casos estudados com método formam profissionais que decidem com segurança. Com método, registro cuidadoso sustenta boas decisões tomadas com método de forma consistente ao longo do tempo. Essa é a tríade inaugural do texto-base, e
 
 seus três verbos formam o arco completo do estudo de caso como instrumento de formação. Avaliar é o primeiro verbo: o caso desdobrado na admissão completa — a análise funcional, o perfil do hexágono medido, a avaliação de risco, o mapa biossocial. Planejar é o segundo: o tratamento desenhado sobre a avaliação — os alvos de processo, as técnicas escolhidas, os ritmos e os marcos
 
@@ -16,9 +16,9 @@ declarados. Conduzir é o terceiro: o caso acompanhado no tempo — as interven�
 
 O caso é a sala onde todas as aulas se encontram — a integração antes da integração final do curso. Para o aluno, a pergunta inaugural diante do caso-tipo é a do arco completo: avaliar, planejar e conduzir estão desenhados — com os instrumentos de cada verbo nomeados? Por fim, os estudos de caso ensinam que formar é integrar no caso: avaliar, planejar e
 
-conduzir — o arco completo é o método em movimento. Dessa forma, Avaliar, planejar e conduzir — trabalhado aqui a partir de estudos de caso — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Avaliar, planejar e conduzir no contexto de estudos de caso.
+conduzir — o arco completo é o método em movimento. Dessa forma, Avaliar, planejar e conduzir com método deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional com método com critério ao longo do tempo. Investir tempo em Avaliar, planejar e conduzir com método de forma consistente.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Avaliar, planejar e conduzir, no estudo de estudos de caso, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Avaliar, planejar e conduzir com método sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método ao longo do tempo.
 
 2. CASOS-TIPO
 
@@ -64,7 +64,7 @@ estudos de caso, significa construir uma base sólida para as próximas etapas d
 
 5. DECIDIR COM SEGURANÇA
 
-Casos estudados com método formam profissionais que decidem com segurança. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método de estudo é a formação do julgamento clínico. A segurança se verifica nos sinais: a decisão tomada com a avaliação completa na mesa —; a função analisada antes do gesto —.
+Limites claros protegem o atendimento realizado ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o método de estudo é a formação do julgamento clínico. A segurança se verifica nos sinais: a decisão tomada com a avaliação completa na mesa —; a função analisada antes do gesto —.
 
 e o registro que sustenta a decisão nos marcos futuros. A precisão se verifica nos resultados: o processo tocado correspondendo ao efeito previsto — a previsão confirmada nas trajetórias da bateria. Cada sinal corresponde a um verbo da tríade inaugural funcionando no tempo. Note que a tese fecha o arco com a formação: o profissional que estuda casos com método dispõe do
 
@@ -89,13 +89,13 @@ Ao aprofundar Atividade e leitura no contexto de estudos de caso, o aluno amplia
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em estudos de caso, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de estudos de caso
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em estudos de caso que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`SUPERVISÃO
+  `SUPERVISÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PRÁTICA CALIBRADA PELA SUPERVISÃO
 
-Supervisão mantém a prática ACT calibrada: discutir casos, revisar formulações funcionais, receber feedback estruturado. A aula apresenta formatos de supervisão, uso produtivo de feedback e desenvolvimento por prática deliberada. Supervisão é humildade organizada — e humildade sustenta competência ao longo do tempo. Supervisão mantém a prática ACT calibrada: discutir casos, revisar formulações funcionais, receber feedback estruturado. Essa é a tríade inaugural do texto-base, e o
+Supervisão mantém a prática ACT calibrada: discutir casos, revisar formulações funcionais, receber feedback estruturado. A aula apresenta formatos de supervisão, uso produtivo de feedback e desenvolvimento por prática deliberada. Supervisão é humildade organizada — e humildade sustenta competência ao longo do tempo. Escuta protege o vínculo de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tríade inaugural do texto-base, e o
 
 seu verbo — calibrada — indica o mecanismo: a prática é um instrumento que deriva, e a supervisão é a recalibração permanente. A discussão de casos é o primeiro gesto: o caso trazido com os seus dados — a análise funcional, o perfil, os registros — e pensado em conjunto. A revisão de formulações funcionais é o segundo: as hipóteses relidas com o olhar externo
 
@@ -151,7 +151,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. HUMILDADE SUSTENTA COMPETÊNCIA
 
-Supervisão é humildade organizada — e humildade sustenta competência ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a supervisão é a instituição da humildade, e a humildade é a condição da competência duradoura. A sustentação se verifica nos sinais: o profissional que permanece no trabalho por décadas com
+Observação cuidadosa reduz incertezas com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a supervisão é a instituição da humildade, e a humildade é a condição da competência duradoura. A sustentação se verifica nos sinais: o profissional que permanece no trabalho por décadas com
 
 a prática calibrada —; o repertório que cresce com a prática deliberada e o feedback —; e a competência que se renova porque o olhar externo nunca foi dispensado. Cada sinal corresponde a um gesto da tríade funcionando no tempo: discutir, revisar e receber. Note que a tese fecha o arco com o desenvolvimento da DBT: a supervisão contínua sustenta carreiras longas nas
 
@@ -176,13 +176,13 @@ da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e o
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em supervisão, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. É esse
 
 conjunto de atenção a Atividade e leitura em supervisão que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário. Ao longo da formação em supervisão, Atividade e leitura será retomado em casos práticos e discussões supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistência e responsabilidade.`,
-`ÉTICA E LIMITES
+  `ÉTICA E LIMITES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. SEGURANÇA É O COMPROMISSO PRIMÁRIO
 
-A prática ética trata de consentimento informado, sigilo, limites de atuação e encaminhamentos responsáveis. A aula revisa códigos éticos da profissão, dilemas comuns do dia a dia e protocolos de derivação. Limites conhecidos e respeitados praticam com segurança — e segurança é o compromisso primário do cuidado. Limites conhecidos e respeitados praticam com segurança — e segurança é o compromisso primário do cuidado.
+A prática ética trata de consentimento informado, sigilo, limites de atuação e encaminhamentos responsáveis. A aula revisa códigos éticos da profissão, dilemas comuns do dia a dia e protocolos de derivação. Limites conhecidos e respeitados praticam com segurança — e segurança é o compromisso primário do cuidado. A responsabilidade ética orienta cada decisão, do planejamento inicial ao encerramento cuidadoso do acompanhamento com método.
 
 Essa é a tese de fechamento do texto-base, antecipada aqui como a tese inaugural da aula: a ética não é a moldura decorativa da prática — é o seu fundamento de proteção. A segurança tem os seus destinatários nomeados: a pessoa em tratamento — o consentimento informado, o sigilo, os limites declarados —; a equipe — a consulta, a supervisão.
 
@@ -190,9 +190,9 @@ a documentação que protege o processo —; e o profissional — o escopo conhe
 
 é a mesma que torna a proteção indispensável. A ética é proporcional à vulnerabilidade — quanto mais grave o cuidado, mais densa a moldura. Para o aluno, a pergunta inaugural diante do caso é a da proteção: todos os envolvidos estão protegidos — com o consentimento, o sigilo e os limites declarados? Por fim, a ética ensina que proteger é o fundamento: pessoa, equipe e
 
-profissional — a segurança é o compromisso primário do cuidado. Dessa forma, Segurança é o compromisso — trabalhado aqui a partir de ética e limites — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Segurança é o compromisso no contexto de ética e limites.
+profissional — a segurança é o compromisso primário do cuidado. Investir tempo em Segurança é o compromisso primário significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Segurança é o compromisso primário ao longo do tempo.
 
-o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Segurança é o compromisso, como se faz em ética e limites, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Segurança é o compromisso primário significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 2. CONSENTIMENTO INFORMADO E SIGILO
 
@@ -226,15 +226,15 @@ e limites também protege o aluno de generalizações apressadas, pois cada obse
 
 A aula revisa códigos éticos da profissão, dilemas comuns do dia a dia e protocolos de derivação, e este tópico desenha os dois últimos territórios da enumeração. Os dilemas comuns são o primeiro território: as colisões de deveres do cotidiano clínico — a autonomia da pessoa que recusa o socorro e a segurança que pede a intervenção —; a confidencialidade do material e
 
-a proteção da vida na crise —; a franqueza dos resultados e a esperança que o tratamento necessita. Cada dilema é resolvido com o procedimento correspondente: a consulta de equipe convocada, os códigos profissionais consultados, a decisão documentada com a justificativa. E os protocolos de derivação são o segundo território: os destinos nomeados antes da necessidade — o que excede o escopo transferido com a
+a proteção da vida na crise —; a franqueza dos resultados e a esperança que o tratamento necessita. Cada dilema é resolvido com o procedimento correspondente: a consulta de equipe convocada, os códigos profissionais consultados, a decisão documentada com a justificativa. E os protocolos de derivação são o segundo território: os destinos nomeados antes da necessidade — o que excede o escopo transferido
 
-transição comunicada e acompanhada, exatamente como o módulo de segurança da DBT desenhou. Note que o dilema não tem a solução algorítmica: tem o procedimento — consultar, referenciar, documentar. O profissional ético não é o que nunca enfrenta o dilema: é o que o enfrenta com o procedimento inteiro disponível. Para o aluno, o protocolo declara: os limites por caso, o procedimento de dilemas e
+com a transição comunicada e acompanhada, exatamente como o módulo de segurança da DBT desenhou. Note que o dilema não tem a solução algorítmica: tem o procedimento — consultar, referenciar, documentar. O profissional ético não é o que nunca enfrenta o dilema: é o que o enfrenta com o procedimento inteiro disponível. Para o aluno, o protocolo declara: os limites por caso, o
 
-os protocolos de derivação — a ética tornada método de decisão. Por fim, os dilemas ensinam que ética é procedimento: consultar, referenciar e derivar — a decisão grave se toma com a equipe e com o registro. Dessa forma, Dilemas comuns e protocolos — trabalhado aqui a partir de ética e limites — deixa de ser apenas um conteúdo da aula e se transforma em
+procedimento de dilemas e os protocolos de derivação — a ética tornada método de decisão. Por fim, os dilemas ensinam que ética é procedimento: consultar, referenciar e derivar — a decisão grave se toma com a equipe e com o registro. Dessa forma, Dilemas comuns e protocolos de derivação deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Dilemas comuns e protocolos no contexto de ética e limites, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Dilemas comuns e protocolos, como se faz em
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Dilemas comuns e protocolos de derivação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em Dilemas comuns e protocolos de derivação
 
-ética e limites, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Dilemas comuns e protocolos dentro de ética e limites também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Dilemas comuns e protocolos de derivação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 5. PRATICAR COM SEGURANÇA
 
@@ -263,13 +263,13 @@ mais clareza padrões, riscos e oportunidades de intervenção em cada encontro 
 significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de ética e limites também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 É esse conjunto de atenção a Atividade e leitura em ética e limites que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário. Esse cuidado constante com Atividade e leitura em ética e limites faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.`,
-`COMUNICAÇÃO COM CLIENTES
+  `COMUNICAÇÃO COM CLIENTES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. O MODELO EM LINGUAGEM ACESSÍVEL
 
-Comunicar o modelo da ACT — flexibilidade, valores, aceitação e ação — em linguagem acessível constrói alianças sólidas. A aula trabalha roteiros de psicoeducação, comunicação de expectativas realistas e manejo de dúvidas frequentes. Comunicação clara sustenta engajamento terapêutico — e engajamento sustenta resultados duradouros. Comunicar o modelo da ACT — flexibilidade, valores, aceitação e ação — em linguagem acessível constrói alianças sólidas.
+Comunicar o modelo da ACT — flexibilidade, valores, aceitação e ação — em linguagem acessível constrói alianças sólidas. A aula trabalha roteiros de psicoeducação, comunicação de expectativas realistas e manejo de dúvidas frequentes. Comunicação clara sustenta engajamento terapêutico — e engajamento sustenta resultados duradouros. A prática consistente resulta de supervisão, estudo e reflexão com método de forma consistente ao longo do tempo.
 
 Essa é a tese inaugural do texto-base, e a sua tradução — o modelo em linguagem acessível — é o gesto que a aula inteira desenha. A linguagem acessível é o primeiro gesto: o hexágono traduzido para as palavras da vida da pessoa — a flexibilidade como abrir-se e agir pelo que importa —; os valores como o norte escolhido —; a aceitação
 
@@ -277,9 +277,9 @@ como hospedar o que se sente —; a ação como os passos da semana. A aliança 
 
 Os conceitos permanecem intactos nos princípios — a ciência contextual, os seis processos, a síntese dialética — e mudam apenas as palavras. A pessoa recebe o método inteiro, e não a sua caricatura. Para o aluno, a pergunta inaugural diante da primeira sessão é a da tradução: o modelo foi comunicado na linguagem desta pessoa — com as suas metáforas e os seus exemplos?
 
-Por fim, a comunicação ensina que traduzir é fidelizar: o modelo inteiro em palavras acessíveis — a aliança nasce da compreensão. Dessa forma, O modelo em linguagem — trabalhado aqui a partir de comunicação com clientes — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+Por fim, a comunicação ensina que traduzir é fidelizar: o modelo inteiro em palavras acessíveis — a aliança nasce da compreensão. Investir tempo em O modelo em linguagem acessível significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar O modelo em linguagem no contexto de comunicação com clientes, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com O modelo em linguagem em comunicação com clientes faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Ao aprofundar O modelo em linguagem acessível, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado constante com O modelo em linguagem em comunicação com clientes faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. ROTEIROS DE PSICOEDUCAÇÃO
 
@@ -325,7 +325,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. ENGAJAMENTO SUSTENTA RESULTADOS DURADOUROS
 
-Comunicação clara sustenta engajamento terapêutico — e engajamento sustenta resultados duradouros. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a clareza comunicacional é a condição do engajamento, e o engajamento é a condição da duração. O engajamento se verifica nos sinais: a pessoa que executa os passos entre sessões porque compreende o desenho —; as
+Limites claros protegem o atendimento realizado com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a clareza comunicacional é a condição do engajamento, e o engajamento é a condição da duração. O engajamento se verifica nos sinais: a pessoa que executa os passos entre sessões porque compreende o desenho —; as
 
 dúvidas trazidas à sessão em vez de resolvidas pela evasão —; e a aliança que sobrevive às recaídas porque a moldura foi declarada desde o início. E a duração se verifica no produto: os resultados que persistem além da alta, sustentados pelos recursos generalizados — exatamente o desenho da persistência do módulo de valores. Note que a tese fecha o arco com a aula de
 
@@ -350,23 +350,23 @@ Ao aprofundar Atividade e leitura no contexto de comunicação com clientes, o a
 escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em comunicação com clientes, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de comunicação com clientes
 
 também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em comunicação com clientes que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`INTEGRAÇÃO E PRÓXIMOS PASSOS
+  `INTEGRAÇÃO E PRÓXIMOS PASSOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. PROCESSOS, AVALIAÇÃO, ÉTICA E APLICAÇÃO EM UM SÓ SISTEMA
 
-A integração final reúne processos, avaliação, ética e aplicação em uma prática coerente. A aula sintetiza o curso e desenha próximos passos — especialização, prática supervisionada, contribuição profissional. Integrar é fechar a formação — e abrir uma prática responsável e viva. A integração final reúne processos, avaliação, ética e aplicação em uma prática coerente. Essa é a enumeração inaugural do texto-base.
+A integração final reúne processos, avaliação, ética e aplicação em uma prática coerente. A aula sintetiza o curso e desenha próximos passos — especialização, prática supervisionada, contribuição profissional. Integrar é fechar a formação — e abrir uma prática responsável e viva. Revisar condutas com honestidade fortalece a competência técnica com método de forma consistente. Essa é a enumeração inaugural do texto-base.
 
-e seus quatro elementos formam o inventário do profissional formado ao final do curso. Os processos são o primeiro conjunto: a flexibilidade e os seus seis processos — aceitação, desfusão, presente, self como contexto, valores e ação comprometida — o repertório central dos módulos centrais. A avaliação é o segundo: a medição do hexágono, a análise funcional, o planejamento, a avaliação de
+e seus quatro elementos formam o inventário do profissional formado ao final do curso. Os processos são o primeiro conjunto: a flexibilidade e os seus seis processos — aceitação, desfusão, presente, self como contexto, valores e ação comprometida — o repertório central dos módulos centrais. A avaliação é o segundo: a medição do hexágono, a análise funcional, o planejamento, a avaliação
 
-resultados e o ajuste — o sistema de governo do tratamento. A ética é o terceiro: o consentimento, o sigilo, os limites e a responsabilidade com as populações atendidas — a moldura que governa todos os outros conjuntos. E a aplicação é o quarto: os territórios clínicos, de saúde, de trabalho e de educação onde o sistema opera — a prática no mundo real.
+de resultados e o ajuste — o sistema de governo do tratamento. A ética é o terceiro: o consentimento, o sigilo, os limites e a responsabilidade com as populações atendidas — a moldura que governa todos os outros conjuntos. E a aplicação é o quarto: os territórios clínicos, de saúde, de trabalho e de educação onde o sistema opera — a
 
-Os quatro juntos são a prática coerente. Note que a coerência é a palavra-chave da enumeração: os quatro conjuntos não são capítulos adjacentes — são um sistema. O processo orienta a intervenção; a avaliação verifica o processo; a ética moldura os dois; a aplicação os situa no mundo. A integração é a demonstração de que o curso era um sistema, e não uma coletânea.
+prática no mundo real. Os quatro juntos são a prática coerente. Note que a coerência é a palavra-chave da enumeração: os quatro conjuntos não são capítulos adjacentes — são um sistema. O processo orienta a intervenção; a avaliação verifica o processo; a ética moldura os dois; a aplicação os situa no mundo. A integração é a demonstração de que o curso
 
-Para o aluno, a pergunta inaugural da integração é a do inventário: os quatro conjuntos estão presentes na prática deste caso — com a coerência correspondente? Por fim, a integração ensina que formar é sistematizar: processos, avaliação, ética e aplicação — a prática coerente é o curso inteiro em funcionamento. Dessa forma, Processos, avaliação, ética e — trabalhado aqui a
+era um sistema, e não uma coletânea. Para o aluno, a pergunta inaugural da integração é a do inventário: os quatro conjuntos estão presentes na prática deste caso — com a coerência correspondente? Por fim, a integração ensina que formar é sistematizar: processos, avaliação, ética e aplicação — a prática coerente é o curso inteiro em funcionamento. Dessa forma, Processos, avaliação,
 
-partir de integração e próximos passos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Processos, avaliação, ética e em integração e próximos passos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+ética e aplicação em um só sistema deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Esse cuidado constante com Processos, avaliação, ética e em integração e próximos passos faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. PERCURSOS DO CURSO
 
@@ -404,25 +404,25 @@ segundo: o formado que devolve ao campo — a supervisão dos novos, o ensino do
 
 entre o curso concluído e a carreira que começa: a formação encerrada no diploma sem prática acompanhada vira mapa sem território — e a contribuição devolve o território ao mapa comum do campo. O profissional integrado atravessou a ponte nos dois sentidos, recebendo e transmitindo. Para o aluno, o desenho declara: a prática acompanhada planejada e a primeira contribuição desenhada — a travessia tornada projeto.
 
-Por fim, os próximos passos ensinam que o curso abre a profissão: praticar supervisionado e contribuir — a formação se completa fora da sala de aula. Dessa forma, Prática supervisionada e contribuição — trabalhado aqui a partir de integração e próximos passos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, os próximos passos ensinam que o curso abre a profissão: praticar supervisionado e contribuir — a formação se completa fora da sala de aula. Dessa forma, Prática supervisionada e contribuição profissional deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Prática supervisionada e contribuição no contexto de integração e próximos passos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Prática supervisionada e contribuição, no estudo de integração e próximos passos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Prática supervisionada e contribuição profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Prática supervisionada e contribuição profissional com método ao longo do tempo.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Prática supervisionada e contribuição, como se faz em integração e próximos passos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Prática supervisionada e contribuição profissional sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. ABRIR UMA PRÁTICA RESPONSÁVEL E VIVA
 
-Integrar é fechar a formação — e abrir uma prática responsável e viva. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo final e do curso inteiro. O fechamento se verifica no inventário: os quatro conjuntos presentes e coerentes — processos, avaliação, ética e aplicação — funcionando como sistema na prática do formado.
+Prática reflexiva melhora resultados ao longo do tempo com método de forma consistente. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula, do módulo final e do curso inteiro. O fechamento se verifica no inventário: os quatro conjuntos presentes e coerentes — processos, avaliação, ética e aplicação — funcionando como sistema na prática do formado.
 
 A abertura se verifica na trajetória: a especialização desenhada, a prática supervisionada em curso, a contribuição começando — o profissional que sai do curso com o mapa e com o próximo passo nomeado. Cada verificação corresponde a um conjunto do tópico inaugural em funcionamento. Note que a tese fecha o arco inteiro do curso: da ciência contextual do módulo primeiro
 
 à integração do último — o sistema completo, da filosofia à ética, do conceito ao caso, da formação à profissão. A prática responsável e viva é o produto — e o produto está desenhado. Para o aluno, a verificação final é a da coerência: a prática deste formado dispõe dos quatro conjuntos como sistema — com os próximos passos nomeados?
 
-Por fim, a integração fecha o curso ligando formação a profissão: integrar é fechar e abrir — a prática responsável e viva é a abertura que o fechamento autoriza. Dessa forma, Abrir uma prática responsável — trabalhado aqui a partir de integração e próximos passos — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
+Por fim, a integração fecha o curso ligando formação a profissão: integrar é fechar e abrir — a prática responsável e viva é a abertura que o fechamento autoriza. Esse cuidado com Abrir uma prática responsável e viva sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado ao longo do tempo.
 
-o planejamento e a condução do trabalho profissional. Ao aprofundar Abrir uma prática responsável no contexto de integração e próximos passos, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Abrir uma prática responsável, no estudo de integração e próximos passos.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Abrir uma prática responsável e viva, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Investir tempo em Abrir uma prática responsável e viva com método de forma consistente.
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Abrir uma prática responsável, como se faz em integração e próximos passos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Abrir uma prática responsável e viva significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,5 +436,5 @@ Ao aprofundar Atividade e leitura no contexto de integração e próximos passos
 
 orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em integração e próximos passos, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de integração e
 
-próximos passos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em integração e próximos passos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+próximos passos também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em integração e próximos passos que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];

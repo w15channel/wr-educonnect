@@ -132,6 +132,42 @@ describe('ApostilaPrintModal (exportador real do PDF)', () => {
   });
 });
 
+// Guard de sentido (auditoria 2026-12-30): o guard estrutural aprovava texto
+// degradado gerado em lote. Três defeitos já vistos em produção agora travam:
+// salada com enxerto de "qualquer", encadeamento telegráfico entre frases e
+// enchimento repetitivo de uma palavra de conteúdo. Limiares calibrados no
+// corpus limpo completo (máx. legítimos: qualquer 6,6%, cadeia 0,087,
+// palavra-topo 8 — enumeração clínica; TTR mínimo 0,45).
+const SENSE_STOPWORDS = new Set('de da do das dos em no na nos nas um uma uns umas o a os as e ou que se por para com sem ao à aos às é são ser foi está estão como mais muito já ainda também só sua seu suas seus ele ela eles elas você vocês eu nós meu minha teu tua este esta esse essa aquele aquela isto isso aquilo quando onde porque pois mas assim então aí aqui lá cá não sim sobre entre desde até após antes depois durante contra conforme segundo perante mediante salvo exceto além aquém dele dela deles delas nesse nessa naquele naquela nisso'.split(/\s+/));
+const senseWords = (text) => String(text).toLowerCase().match(/[\p{L}]+/gu) || [];
+function expectParagraphSense(label, paragraph) {
+  const words = senseWords(paragraph);
+  const total = words.length || 1;
+  const freq = {};
+  let qualquer = 0;
+  words.forEach((word) => { freq[word] = (freq[word] || 0) + 1; if (word === 'qualquer') qualquer += 1; });
+  expect(qualquer / total, `${label}: densidade de "qualquer" (anti-salada)`).toBeLessThan(0.10);
+  expect(Object.keys(freq).length / total, `${label}: diversidade lexical mínima (anti-enchimento)`).toBeGreaterThanOrEqual(0.44);
+  let top = 0;
+  Object.entries(freq).forEach(([word, count]) => { if (word.length >= 5 && !SENSE_STOPWORDS.has(word)) top = Math.max(top, count); });
+  expect(top, `${label}: palavra de conteúdo repetida no máximo 9x (anti-enchimento)`).toBeLessThanOrEqual(9);
+}
+function lessonChainRatio(paragraphs) {
+  let chained = 0; let transitions = 0;
+  paragraphs.forEach((paragraph) => {
+    const sentences = String(paragraph).split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
+    sentences.forEach((sentence, index) => {
+      if (index === 0) return;
+      transitions += 1;
+      const prev = senseWords(sentences[index - 1]); const cur = senseWords(sentence);
+      if (!prev.length || !cur.length) return;
+      const last2 = prev.slice(-2);
+      if (cur[0] === prev[prev.length - 1] || (cur.length > 1 && cur[0] === last2[0] && cur[1] === last2[1])) chained += 1;
+    });
+  });
+  return transitions ? chained / transitions : 0;
+}
+
 function expectLessonReady(label, content) {
   expect(content, label).toContain(PROFESSOR_LINE);
   expect(content, label).not.toMatch(/<[^>]+>/);
@@ -140,6 +176,11 @@ function expectLessonReady(label, content) {
   const analysis = analyzeLesson(topics);
   expect(analysis.issues, label).toEqual([]);
   expect(analysis.valid, label).toBe(true);
+  topics.forEach((topic) => topic.paragraphs.forEach((paragraph) => expectParagraphSense(label, paragraph)));
+  expect(
+    lessonChainRatio(topics.flatMap((topic) => topic.paragraphs)),
+    `${label}: encadeamento telegráfico entre frases (anti-cadeia)`,
+  ).toBeLessThanOrEqual(0.35);
   topics.forEach((topic, index) => {
     expect(topicFitsOnePageAtBaseFont(topic, index === 0), `${label} tópico ${index + 1} em 1 página`).toBe(true);
     expect(fittedTopicFill(topic, index === 0), `${label} tópico ${index + 1} preenche a página (≥90% após ajuste)`).toBeGreaterThanOrEqual(MIN_FILL_AFTER_FIT);

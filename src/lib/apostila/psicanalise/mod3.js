@@ -1,6 +1,6 @@
 // Apostila de Psicanálise — Módulo 3: Formação psíquica e desenvolvimento.
 export default [
-`CONSTITUIÇÃO SUBJETIVA
+  `CONSTITUIÇÃO SUBJETIVA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -16,7 +16,7 @@ A primeira pergunta busca uma essência; a segunda abre um trabalho clínico. Po
 
 A constituição subjetiva diz respeito aos processos pelos quais uma pessoa se reconhece e constrói modos próprios de sentir, desejar e relacionar-se. Para diferentes autores psicanalíticos, experiências corporais, linguagem, vínculos e ambiente participam desse percurso. Não existe uma sequência única capaz de prever a vida de alguém a partir dos primeiros anos. Subjetividade não é uma característica isolada que surge pronta.
 
-Diferentes escolas dão peso variável ao corpo, às fantasias e às relações; nenhuma delas permite substituir a observação do contexto real por um roteiro universal. Ao aprofundar Constituição subjetiva no contexto de constituição subjetiva, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+Diferentes escolas dão peso variável ao corpo, às fantasias e às relações; nenhuma delas permite substituir a observação do contexto real por um roteiro universal. Ao aprofundar Constituição subjetiva no contexto de constituição subjetiva, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. CUIDADO E RELAÇÕES INICIAIS
 
@@ -58,7 +58,7 @@ descrever efeitos observáveis e sentidos pelo sujeito, sem decretar destinos a 
 
 mas não determinam automaticamente um transtorno ou uma trajetória. Relações posteriores, recursos individuais, acesso a cuidados e condições sociais também importam. Evite responsabilizar cuidadores por toda dificuldade e considere desigualdades, apoio disponível e acontecimentos ao longo da vida. Resiliência não significa invulnerabilidade nem responsabilidade individual de superar qualquer adversidade. Trata-se de processos influenciados por recursos, relações e oportunidades que mudam
 
-ao longo do tempo. Reconhecer possibilidades de recuperação não diminui a gravidade de situações de negligência, violência ou privação. Dessa forma, Desenvolvimento não é destino — trabalhado aqui a partir de constituição subjetiva — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+ao longo do tempo. Reconhecer possibilidades de recuperação não diminui a gravidade de situações de negligência, violência ou privação. Dessa forma, Desenvolvimento não é destino — trabalhado aqui a partir de constituição subjetiva — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. EXEMPLO FICTÍCIO
 
@@ -72,7 +72,7 @@ escutar também os recursos devolve a pessoa inteira à sala. Por fim, a dificul
 
 e descreve dificuldade de se sentir pertencente. É possível investigar como ela viveu essas transições e que vínculos ajudaram a atravessá-las, sem concluir que todas as suas relações atuais resultam da infância. O sentido das experiências precisa ser construído com ela, não deduzido de uma teoria. Perguntas possíveis seriam: “O que ajudava você a se sentir em casa?” e “Como essas mudanças são lembradas hoje?”.
 
-A pessoa pode descrever experiências positivas, negativas ou ambas. Não é necessário presumir uma falta de vínculo, e a história atual de pertencimento pode trazer elementos novos. Ao aprofundar Exemplo fictício no contexto de constituição subjetiva, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+A pessoa pode descrever experiências positivas, negativas ou ambas. Não é necessário presumir uma falta de vínculo, e a história atual de pertencimento pode trazer elementos novos. Ao aprofundar Exemplo fictício no contexto de constituição subjetiva, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 6. ATIVIDADE E LEITURA
 
@@ -84,11 +84,10 @@ quando começou, em que relações se formou, o que o mantém hoje, o que o enfr
 
 boa permitiria trabalhar na clínica. Perguntar bem é metade da escuta; este exercício treina a metade esquecida. Liste fatores relacionais, sociais e individuais que podem participar da constituição subjetiva. Por que conhecer uma experiência infantil não permite prever o futuro de alguém? Para ampliar o debate, leia O ambiente e os processos de maturação, de Donald Winnicott, observando o papel
 
-atribuído ao cuidado e ao ambiente. Dessa forma, Atividade e leitura — trabalhado aqui a partir de constituição subjetiva — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de constituição subjetiva, o aluno amplia
+atribuído ao cuidado e ao ambiente. Dessa forma, Atividade e leitura — trabalhado aqui a partir de constituição subjetiva — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de constituição subjetiva, o aluno amplia
 
-seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de constituição subjetiva, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
-`A PROPOSTA FREUDIANA
+seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de constituição subjetiva, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `A PROPOSTA FREUDIANA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -160,7 +159,7 @@ teoria é precisamente o erro que a ética desta formação existe para prevenir
 
 devem ser compreendidas conforme o desenvolvimento, sem julgamentos adultos. Qualquer suspeita ou relato de abuso exige acolhimento, proteção e acionamento da rede competente conforme as normas aplicáveis. O profissional não deve conduzir perguntas sugestivas, prometer segredo absoluto ou interpretar violência como desejo da criança. Quando há preocupação com o comportamento ou relato de uma criança, procure orientação especializada e siga os procedimentos de proteção pertinentes.
 
-Não coloque sobre ela a responsabilidade de evitar a violência. Um adulto nunca deve interpretar diferença de comportamento, roupa ou curiosidade como consentimento. Dessa forma, Proteção da criança — trabalhado aqui a partir de a proposta freudiana — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+Não coloque sobre ela a responsabilidade de evitar a violência. Um adulto nunca deve interpretar diferença de comportamento, roupa ou curiosidade como consentimento. Dessa forma, Proteção da criança — trabalhado aqui a partir de a proposta freudiana — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -170,13 +169,12 @@ Conclua escrevendo por que um hábito isolado nunca sustenta, sozinho, a terceir
 
 monte a ordem das operações diante de um sinal de risco envolvendo uma criança: proteção imediata, comunicação aos canais competentes, busca de orientação especializada, e só depois qualquer elaboração teórica. Justifique cada passo em uma frase, indicando o fundamento ético e legal correspondente. Resuma as fases propostas por Freud e acrescente ao lado de cada uma uma ressalva contra generalizações.
 
-Por que sexualidade infantil, nesse modelo, não significa consentimento para práticas adultas? Leia trechos de Três ensaios sobre a teoria da sexualidade, de 1905, acompanhados de comentários críticos contemporâneos. Dessa forma, Atividade e leitura — trabalhado aqui a partir de a proposta freudiana — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade
+Por que sexualidade infantil, nesse modelo, não significa consentimento para práticas adultas? Leia trechos de Três ensaios sobre a teoria da sexualidade, de 1905, acompanhados de comentários críticos contemporâneos. Dessa forma, Atividade e leitura — trabalhado aqui a partir de a proposta freudiana — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
 
-para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de a proposta freudiana, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em a proposta freudiana.
+para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de a proposta freudiana, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em a proposta freudiana.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em a proposta freudiana que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-
-`UMA FORMULAÇÃO SOBRE RELAÇÕES
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em a proposta freudiana que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `UMA FORMULAÇÃO SOBRE RELAÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -220,7 +218,7 @@ Aprender a distinguir a pergunta herdada da resposta provisória é a competênc
 
 incluindo Lacan, enfatizaram dimensões simbólicas e a inscrição de limites na linguagem e nas relações. Outras correntes questionaram a centralidade do Édipo ou propuseram modelos diferentes de desenvolvimento. Ao comparar escolas, é preciso verificar o significado que cada uma dá aos termos, em vez de supor que todos os usem igualmente. Na releitura lacaniana, termos como lei e função paterna têm sentidos teóricos específicos.
 
-não equivalentes à exigência de um pai biológico presente. Outras autoras e autores criticam essa centralidade. Ao comparar leituras, procure fontes que expliquem tanto as contribuições quanto as objeções. A compreensao de Leituras posteriores em uma formulação sobre relações nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+não equivalentes à exigência de um pai biológico presente. Outras autoras e autores criticam essa centralidade. Ao comparar leituras, procure fontes que expliquem tanto as contribuições quanto as objeções. A compreensão de Leituras posteriores em uma formulação sobre relações não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 4. FAMÍLIAS E DIVERSIDADE
 
@@ -248,7 +246,7 @@ A disciplina de manter a direita plural até que o material decida é a marca da
 
 O conceito serve à escuta; jamais o inverso. Se uma pessoa relata ciúmes em uma relação familiar, há muitas possibilidades de compreensão, inclusive disputas concretas por atenção ou segurança. Uma hipótese teórica não substitui o relato, o contexto e a investigação de possíveis violências. Especialmente com crianças, proteção e atuação dentro das competências são prioritárias. Diante de uma descrição de ciúme.
 
-perguntas sobre acontecimentos recentes e sobre o significado da relação são mais úteis do que impor uma explicação. Caso exista medo ou relato de agressão, a prioridade é proteção. Nenhuma teoria sobre desejo infantil pode justificar ou relativizar violência. Esse cuidado constante com Cuidado na escuta em uma formulação sobre relações faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+perguntas sobre acontecimentos recentes e sobre o significado da relação são mais úteis do que impor uma explicação. Caso exista medo ou relato de agressão, a prioridade é proteção. Nenhuma teoria sobre desejo infantil pode justificar ou relativizar violência. Esse cuidado constante com Cuidado na escuta em uma formulação sobre relações faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 6. ATIVIDADE E LEITURA
 
@@ -260,11 +258,10 @@ e que novo ponto cego introduz? Escreva a comparação em linguagem própria, de
 
 o exercício treina exatamente a tradução estrutural que este tópico exige. Distinga o mito grego da formulação psicanalítica e explique por que o conceito não deve ser aplicado como uma regra a todas as famílias. Compare uma leitura clássica com uma releitura crítica. Consulte O eu e o id, de Freud, e procure um comentário contemporâneo sobre suas limitações históricas.
 
-Dessa forma, Atividade e leitura — trabalhado aqui a partir de uma formulação sobre relações — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de uma formulação sobre relações, o aluno amplia seu repertorio
+Dessa forma, Atividade e leitura — trabalhado aqui a partir de uma formulação sobre relações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de uma formulação sobre relações, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em uma formulação sobre relações, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-
-`NARCISISMO NA TEORIA
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em uma formulação sobre relações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `NARCISISMO NA TEORIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -314,7 +311,7 @@ uma professora acolhia dúvidas e tornar esse valor parte de sua própria maneir
 
 Os ideais ocupam uma posição peculiar na economia psíquica: orientam projetos e sustentam esforços, mas cobram perfeição ao preço de sofrimento quando se tornam exigências absolutas. A diferença entre um ideal que orienta e um ideal que persegue não está no conteúdo — pode ser o mesmo ideal — mas no regime: aspiração negociável versus tirania interna sem apelação. O texto-base aponta
 
-a distinção com precisão: desejar realizar bem uma tarefa é saudável; sentir que qualquer erro destrói o próprio valor é a assinatura do ideal tirânico. Note que a segunda forma se reconhece menos pelo que o sujeito busca e mais pelo que teme: não o fracasso concreto, mas a vergonha, a desvalorização total, a queda da imagem de si. Para o aluno.
+a distinção com precisão: desejar realizar bem uma tarefa é saudável; sentir que qualquer erro destrói o próprio valor é a assinatura do ideal tirânico. Note que a segunda forma se reconhece menos pelo que o sujeito busca e mais pelo que teme: não o fracasso concreto, mas a vergonha, a desvalorização total, a queda da imagem de si. Limites definidos protegem atendimentos.
 
 a escuta dos ideais pede atenção à sua genealogia: todo ideal tirânico tem endereço — uma identificação, uma promessa, uma dívida herdada. Perguntar "a serviço de quem está esta exigência?" costuma deslocar a conversa do terreno abstrato do "quero ser perfeito" para o terreno histórico das identificações que armam a cobrança. Há também um manejo técnico a aprender: ideais não se combatem de frente.
 
@@ -336,7 +333,7 @@ em descrições do fenômeno observado. Por fim, a escuta sem rótulos protege t
 
 Pergunte como a pessoa se vê, que experiências de reconhecimento ou desvalorização relata e quais recursos possui. Se houver necessidade de avaliação diagnóstica ou outro cuidado especializado, o encaminhamento depende da habilitação e da rede disponível. Diagnósticos exigem avaliação apropriada por profissionais habilitados e não podem ser estabelecidos por rótulos de redes sociais. Se a pessoa descreve uma relação prejudicial, interessa compreender comportamentos.
 
-limites e segurança, mesmo sem classificar a personalidade do outro. Nomear fatos é mais cuidadoso do que distribuir diagnósticos. Dessa forma, Escuta sem rótulos — trabalhado aqui a partir de narcisismo na teoria — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+limites e segurança, mesmo sem classificar a personalidade do outro. Nomear fatos é mais cuidadoso do que distribuir diagnósticos. Dessa forma, Escuta sem rótulos — trabalhado aqui a partir de narcisismo na teoria — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -348,11 +345,10 @@ Identifique seu endereço histórico — de quem foi herdado, o que promete prot
 
 Compare o que se ganha e o que se perde na troca, e conclua sobre o estatuto clínico das descrições. Diferencie o uso cotidiano da palavra narcisismo de seu uso teórico. Identifique, em um exemplo fictício, um ideal e uma possível identificação, lembrando que são hipóteses. Leia Introdução ao narcisismo, de Freud, de 1914, e compare com uma leitura posterior
 
-sobre a formação do eu. Dessa forma, Atividade e leitura — trabalhado aqui a partir de narcisismo na teoria — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de narcisismo na teoria, o aluno
+sobre a formação do eu. Dessa forma, Atividade e leitura — trabalhado aqui a partir de narcisismo na teoria — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de narcisismo na teoria, o aluno
 
-amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de narcisismo na teoria tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-
-`EXPERIÊNCIA POTENCIALMENTE TRAUMÁTICA
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de narcisismo na teoria também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `EXPERIÊNCIA POTENCIALMENTE TRAUMÁTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -382,7 +378,7 @@ de o paciente habitar essa memória? A resposta — mais ou menos visitável, ma
 
 Elaborar não é esquecer, reviver detalhes obrigatoriamente ou chegar a uma interpretação única. Pode envolver encontrar palavras, reconhecer sentimentos, recuperar segurança e construir novas formas de relação com a experiência. O processo não é linear: avanços e momentos de dificuldade podem coexistir, e cada pessoa tem seu ritmo. Elaboração pode incluir mudanças na maneira de contar a história, mas não precisa assumir uma forma específica.
 
-Às vezes o trabalho inicial consiste em recuperar rotinas e segurança. A ideia de que uma pessoa precisa reviver o evento intensamente para melhorar pode ser prejudicial e não deve orientar intervenções sem formação apropriada. Esse cuidado constante com Elaboração e tempo em experiência potencialmente traumática faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+Às vezes o trabalho inicial consiste em recuperar rotinas e segurança. A ideia de que uma pessoa precisa reviver o evento intensamente para melhorar pode ser prejudicial e não deve orientar intervenções sem formação apropriada. Esse cuidado constante com Elaboração e tempo em experiência potencialmente traumática faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. MEMÓRIA E SUGESTÃO
 
@@ -410,7 +406,7 @@ Por fim, o acolhimento ensina que a clínica do trauma é também uma clínica d
 
 não deseja descrever o episódio. A resposta inicial pode reconhecer seu sofrimento, perguntar do que ela precisa agora e combinar opções de cuidado. Respeitar sua decisão de não detalhar não impede avaliar segurança atual e oferecer acesso à rede adequada. No caso fictício, pode ser útil perguntar se a ameaça continua, quem oferece apoio e quais recursos são acessíveis. A
 
-pessoa pode escolher não falar sobre a experiência naquele momento. Segurança e consentimento são condições de cuidado, não obstáculos ao avanço da terapia. Ao aprofundar Exemplo de acolhimento no contexto de experiência potencialmente traumática, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+pessoa pode escolher não falar sobre a experiência naquele momento. Segurança e consentimento são condições de cuidado, não obstáculos ao avanço da terapia. Ao aprofundar Exemplo de acolhimento no contexto de experiência potencialmente traumática, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 5. REDE E LIMITES
 
@@ -424,7 +420,7 @@ os fluxos de encaminhamento, os colegas de outras especialidades. A rede improvi
 
 necessidades médicas, sintomas intensos ou situação envolvendo criança ou adolescente, busque a rede de saúde e proteção conforme as normas aplicáveis. Acompanhamento especializado pode ser necessário. A escuta psicanalítica não substitui medidas de segurança, avaliação médica ou outros tratamentos indicados. Violência contra crianças e adolescentes exige especial atenção às regras de proteção e aos canais apropriados. Se há necessidade médica urgente ou perigo imediato.
 
-acione serviços de emergência. Supervisão ajuda em dúvidas clínicas, mas não deve atrasar uma medida de proteção necessária. Dessa forma, Rede e limites — trabalhado aqui a partir de experiência potencialmente traumática — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+acione serviços de emergência. Supervisão ajuda em dúvidas clínicas, mas não deve atrasar uma medida de proteção necessária. Dessa forma, Rede e limites — trabalhado aqui a partir de experiência potencialmente traumática — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -436,7 +432,7 @@ proteção à criança, apoio psicossocial, assistência jurídica. Para cada po
 
 a primeira — e como a proteção da pessoa precede qualquer uma das duas. O parágrafo deve deixar clara a ordem das operações aprendida neste módulo. Escreva duas frases de acolhimento que não pressionem a pessoa a narrar detalhes. Que fatores, além do evento, podem interferir na elaboração? Para comparar perspectivas, leia Recordar, repetir e elaborar, de Freud, de 1914.
 
-e uma referência atual sobre cuidado informado por trauma. Dessa forma, Atividade e leitura — trabalhado aqui a partir de experiência potencialmente traumática — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de experiência potencialmente traumática.
+e uma referência atual sobre cuidado informado por trauma. Dessa forma, Atividade e leitura — trabalhado aqui a partir de experiência potencialmente traumática — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de experiência potencialmente traumática.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de experiência potencialmente traumática, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de experiência potencialmente traumática, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`
 ];

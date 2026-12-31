@@ -2,7 +2,7 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`ACEITAÇÃO DA REALIDADE
+  `ACEITAÇÃO DA REALIDADE
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -18,21 +18,21 @@ Note que os três gestos formam a postura completa: ver o real, sem aprová-lo, 
 
 sem resignar — e a energia está livre para o que pode mudar? Por fim, a aceitação ensina que reconhecer é o primeiro passo: a realidade vista sem briga — a base sobre a qual a tolerância se construirá. Dessa forma, Reconhecer o que é — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um
 
-conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Reconhecer o que é no contexto de aceitação da realidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Reconhecer o que é no contexto de aceitação da realidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 2. PRINCÍPIOS DE ACEITAÇÃO DA DBT
 
-A aula apresenta os princípios de aceitação da DBT, e este tópico os organiza na arquitetura que o grupo de habilidades ensina. O primeiro princípio é o da realidade como ela é: os fatos não precisam da nossa aprovação para existir — a dor, a perda e o limite estão dados, e a luta contra a sua existência é o sofrimento acrescido.
+A aula apresenta os princípios de aceitação da DBT, e este tópico os organiza na arquitetura que o grupo de habilidades ensina com critério. O primeiro princípio é o da realidade como ela é: os fatos não precisam da nossa aprovação para existir — a dor, a perda e o limite estão dados, e a luta contra a sua existência é
 
-O segundo é o da causa e efeito: a realidade é a cadeia dos acontecimentos — aceitar é reconhecer a cadeia, e não apenas o elo presente. O terceiro é o do momento presente: a aceitação acontece agora — a realidade aceita é a deste instante, praticada sessão a sessão, como a atenção plena do módulo anterior. Note que os
+o sofrimento acrescido pouco a pouco. O segundo é o da causa e efeito: a realidade é a cadeia dos acontecimentos — aceitar é reconhecer a cadeia, e não apenas o elo presente ao longo da trajetória. O terceiro é o do momento presente: a aceitação acontece agora — a realidade aceita é a deste instante, praticada sessão a sessão, como
 
-princípios têm a sua função no sistema: eles sustentam a tolerância ao mal-estar dos módulos seguintes — sem a aceitação da realidade, a crise é atravessada em guerra interna permanente. A aceitação é o solo; a tolerância é a construção. Para o aluno, o ensino declara os três princípios com os seus exercícios — a arquitetura tornada prática no grupo.
+a atenção plena do módulo anterior com calma. Note que os princípios têm a sua função no sistema: eles sustentam a tolerância ao mal-estar dos módulos seguintes — sem a aceitação da realidade, a crise é atravessada em guerra interna permanente passo a passo. A aceitação é o solo; a tolerância é a construção. Para o aluno, o ensino declara
 
-Por fim, os princípios ensinam que aceitar tem fundamento: realidade, causalidade e presente — a base da tolerância é uma postura ensinável. Dessa forma, Princípios de aceitação da — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+os três princípios com os seus exercícios — a arquitetura tornada prática no grupo. Por fim, os princípios ensinam que aceitar tem fundamento: realidade, causalidade e presente — a base da tolerância é uma postura ensinável. Dessa forma, Princípios de aceitação da DBT deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para
 
-a conducao do trabalho profissional. Ao aprofundar Princípios de aceitação da no contexto de aceitação da realidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Princípios de aceitação da, no estudo de aceitação da realidade, sustenta uma pratica
+a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Princípios de aceitação da DBT, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Princípios de aceitação da DBT
 
-mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Princípios de aceitação da, como se faz em aceitação da realidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do tempo. Investir tempo em Princípios de aceitação da DBT significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 3. FUNDAMENTOS COMPORTAMENTAIS
 
@@ -42,11 +42,11 @@ nela sem fuga — e a permanência ensina ao sistema que o fato é suportável, 
 
 comportamento observável — a postura do corpo, a palavra que nomeia o fato, a energia redirecionada — ensinável e verificável como qualquer habilidade do currículo. Para o aluno, a verificação é a do comportamento: a aceitação deste paciente aparece nos gestos — a nomeação do fato, a energia liberada, a permanência sem fuga? Por fim, os fundamentos ensinam que aceitar é comportamental: extinção da luta.
 
-exposição ao real e modelagem — a postura se treina como técnica. Dessa forma, Fundamentos comportamentais — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Fundamentos comportamentais no contexto de aceitação da realidade, o aluno
+exposição ao real e modelagem — a postura se treina como técnica. Dessa forma, Fundamentos comportamentais — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Fundamentos comportamentais no contexto de aceitação da realidade, o aluno
 
-amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Fundamentos comportamentais, no estudo de aceitação da realidade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Fundamentos
+amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Fundamentos comportamentais, no estudo de aceitação da realidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Fundamentos
 
-comportamentais, como se faz em aceitação da realidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. A compreensao de Fundamentos comportamentais em aceitação da realidade nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+comportamentais, como se faz em aceitação da realidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. A compreensão de Fundamentos comportamentais em aceitação da realidade não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 4. ACEITAÇÃO VERSUS PASSIVIDADE
 
@@ -56,25 +56,25 @@ com escolha: o fato reconhecido integralmente — e a energia, liberada exatamen
 
 versão aplicada da síntese dialética: aceitar o que é para mudar o que pode ser — os dois polos sem recuar de nenhum. A passividade é um polo só; a aceitação radical é a síntese. Para o aluno, o teste é o do comportamento seguinte: diante do fato aceito, a energia foi liberada para a ação possível — ou recolhida na imobilidade?
 
-Por fim, a distinção ensina que aceitar é o oposto de desistir: a realidade reconhecida libera a ação — e a ação é a prova da aceitação. Dessa forma, Aceitação versus passividade — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a distinção ensina que aceitar é o oposto de desistir: a realidade reconhecida libera a ação — e a ação é a prova da aceitação. Dessa forma, Aceitação versus passividade — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Aceitação versus passividade no contexto de aceitação da realidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Aceitação versus passividade, no estudo de aceitação da realidade, sustenta uma
+o planejamento e a condução do trabalho profissional. Ao aprofundar Aceitação versus passividade no contexto de aceitação da realidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aceitação versus passividade, no estudo de aceitação da realidade, sustenta uma
 
-pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aceitação versus passividade, como se faz em aceitação da realidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+pratica mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aceitação versus passividade, como se faz em aceitação da realidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. MUDANÇAS REAIS COMEÇAM NO REAL
 
-Aceitar é o primeiro passo de qualquer mudança real — e mudanças reais começam no real. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a aceitação não é o fim do caminho — é a sua condição de partida. A mudança real começa no real porque só o real pode ser mudado: a energia
+A supervisão protege a prática realizada de forma consistente com registro cuidadoso ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a aceitação não é o fim do caminho — é a sua condição de partida. A mudança real começa no real porque só o real pode ser mudado:
 
-gasta negando o fato não está disponível para alterar o que o fato permite alterar. O paciente que aceita a perda concreta pode construir a vida que a perda ainda permite; o que a nega permanece preso à vida que já não existe. A aceitação é, nesse sentido exato, a alavanca da mudança — a síntese dialética tornada movimento. Note que a tese fecha o
+a energia gasta negando o fato não está disponível para alterar o que o fato permite alterar. O paciente que aceita a perda concreta pode construir a vida que a perda ainda permite; o que a nega permanece preso à vida que já não existe. A aceitação é, nesse sentido exato, a alavanca da mudança — a síntese dialética tornada movimento. Note
 
-arco com os fundamentos do curso: a aceitação e a mudança como gestos simultâneos — a postura do terapeuta é a postura que o paciente aprende. O módulo seguinte construirá sobre esta base as técnicas de sobrevivência às crises. Para o aluno, a verificação final é a da alavanca: diante do fato doloroso deste caso, a energia está liberada para a mudança possível — ou
+que a tese fecha o arco com os fundamentos do curso: a aceitação e a mudança como gestos simultâneos — a postura do terapeuta é a postura que o paciente aprende. O módulo seguinte construirá sobre esta base as técnicas de sobrevivência às crises. Para o aluno, a verificação final é a da alavanca: diante do fato doloroso deste caso, a
 
-presa na negação do fato? Por fim, a aceitação fecha a aula ligando realidade a mudança: começar no real é o primeiro passo — e o passo dado no real é o que sustenta todos os seguintes. Dessa forma, Mudanças reais começam no — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteudo da aula e se transforma em
+energia está liberada para a mudança possível — ou presa na negação do fato? Por fim, a aceitação fecha a aula ligando realidade a mudança: começar no real é o primeiro passo — e o passo dado no real é o que sustenta todos os seguintes. Dessa forma, Mudanças reais começam no real deixa de ser apenas um conteúdo da aula
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Mudanças reais começam no no contexto de aceitação da realidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Mudanças reais começam no, no estudo de aceitação
+e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Mudanças reais começam no real, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com
 
-da realidade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Mudanças reais começam no, como se faz em aceitação da realidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+Mudanças reais começam no real sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas. Investir tempo em Mudanças reais começam no real significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -82,20 +82,20 @@ Descreva a postura de aceitação diante de um fato fictício doloroso: o reconh
 
 poder ser conduzido em três sessões. Em seguida, tome um caso fictício de confusão entre aceitação e passividade e produza o diagnóstico completo: onde a postura deslizou, que comportamento seguinte a denunciou e que correção a restaura. O diagnóstico deve terminar como redesenho da postura. Por último, redija um parágrafo sobre a aceitação como alavanca da mudança, declarando como você verificará a energia liberada.
 
-O parágrafo deve concluir com a pergunta de comportamento seguinte aplicada ao próximo fato doloroso que você acompanhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta de comportamento seguinte aplicada ao próximo fato doloroso que você acompanhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de aceitação da realidade — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de aceitação da realidade, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de aceitação da realidade, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a
+Ao aprofundar Atividade e leitura no contexto de aceitação da realidade, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de aceitação da realidade, sustenta uma prática mais consistente, porque organiza a observação, orienta a
 
-escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em aceitação da realidade, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de aceitação da realidade
+escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em aceitação da realidade, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de aceitação da realidade
 
-tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em aceitação da realidade que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`TÉCNICAS DE SOBREVIVÊNCIA A CRISES
+também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em aceitação da realidade que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `TÉCNICAS DE SOBREVIVÊNCIA A CRISES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. ATRAVESSAR SEM PIORAR
 
-Técnicas de sobrevivência — distração, autocalmaria, pros e contras, radical aceitação momentânea — atravessam crises sem piorá-las. A aula apresenta o repertório de crises da DBT, treino de uso sob pressão e planos de acionamento. Crise atravessada com habilidade não vira catástrofe — e catástrofes evitadas salvam vidas. Técnicas de sobrevivência — distração, autocalmaria, pros e contras, radical aceitação momentânea — atravessam crises sem piorá-las.
+Técnicas de sobrevivência — distração, autocalmaria, pros e contras, radical aceitação momentânea — atravessam crises sem piorá-las. A aula apresenta o repertório de crises da DBT, treino de uso sob pressão e planos de acionamento. Crise atravessada com habilidade não vira catástrofe — e catástrofes evitadas salvam vidas. Observação metódica reduz riscos desnecessários no atendimento de forma consistente com registro cuidadoso ao longo do tempo.
 
 Essa é a enumeração do texto-base, e seus quatro gestos formam o repertório de crise do currículo dialético. A crise é o momento em que a emoção governa integralmente: a ativação no pico, a janela de tolerância fechada, as habilidades de mudança inacessíveis. As técnicas de sobrevivência não pretendem resolver a crise — pretendem atravessá-la: sobreviver ao pico sem produzir
 
@@ -103,9 +103,9 @@ as consequências que a urgência pede. A distração desvia a atenção do gati
 
 As técnicas compram as horas que a cedência necessita, com o comportamento preservado nesse intervalo. Para o aluno, a pergunta inaugural diante da crise é a da sobrevivência: que gesto atravessa este pico sem piorá-lo — escolhido do repertório treinado? Por fim, as técnicas ensinam que a crise se atravessa ganhando tempo: distrair, acalmar, deliberar, aceitar momentaneamente — o pico
 
-cede para quem sobrevive a ele. Dessa forma, Atravessar sem piorar — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atravessar sem piorar no contexto de técnicas de sobrevivência a.
+cede para quem sobrevive a ele. Dessa forma, Atravessar sem piorar — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atravessar sem piorar no contexto de técnicas de sobrevivência a.
 
-o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atravessar sem piorar, no estudo de técnicas de sobrevivência a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atravessar sem piorar, no estudo de técnicas de sobrevivência a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 2. O REPERTÓRIO DE CRISES
 
@@ -117,9 +117,9 @@ da postura: reconhecer o fato presente sem a luta — a energia que a negação 
 
 o repertório pessoal de cada família: os itens declarados, ensaiados em calma e verificados no diário. Por fim, o repertório ensina que crise se atravessa com inventário: quatro famílias, itens pessoais — o que foi desenhado em calma é o que está disponível no pico. Dessa forma, O repertório de crises — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser
 
-apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar O repertório de crises no contexto de técnicas de sobrevivência a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse
+apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O repertório de crises no contexto de técnicas de sobrevivência a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse
 
-cuidado com O repertório de crises, no estudo de técnicas de sobrevivência a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com O repertório de crises em técnicas de sobrevivência a faz diferenca em toda a trajetoria profissional do aluno em formacao continuada e supervisionada.
+cuidado com O repertório de crises, no estudo de técnicas de sobrevivência a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado constante com O repertório de crises em técnicas de sobrevivência a faz diferença em toda a trajetoria profissional do aluno em formação continuada e supervisionada.
 
 3. TREINO DE USO SOB PRESSÃO
 
@@ -129,11 +129,11 @@ gesto se torne familiar ao corpo. A simulação com ativação moderada: os cen�
 
 treino sob pressão respeita a hierarquia: a crise com risco de vida tem a sua prioridade e o seu plano de segurança, construídos com a equipe — as técnicas de sobrevivência operam dentro dessa moldura, e não no lugar dela. Para o aluno, o desenho declara os três tempos: o ensaio, a simulação e a verificação — com os registros de cada um. Por fim.
 
-o treino sob pressão ensina que o repertório se constrói antes: o que se ensaiou em calma é o que responde no pico — a crise não aceita improviso. Dessa forma, Treino de uso sob — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+o treino sob pressão ensina que o repertório se constrói antes: o que se ensaiou em calma é o que responde no pico — a crise não aceita improviso. Dessa forma, Treino de uso sob pressão deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Treino de uso sob no contexto de técnicas de sobrevivência a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Treino de uso sob, no estudo de técnicas de sobrevivência a.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Treino de uso sob pressão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Treino de uso sob pressão com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Treino de uso sob, como se faz em técnicas de sobrevivência a, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Treino de uso sob pressão sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 4. PLANOS DE ACIONAMENTO
 
@@ -143,25 +143,25 @@ crise excede a sobrevivência e pede a rede de emergência —; e os contatos co
 
 são promovidos, os que falharam são substituídos. O plano é um documento vivo, revisado nos marcos da terapia individual. Para o aluno, o plano declara: os sinais, a sequência, os limites e os contatos — o acionamento desenhado antes da crise. Por fim, os planos ensinam que crise se atravessa com documento: sinais, sequência e rede — o plano escrito é o que a ativação
 
-consegue ler. Dessa forma, Planos de acionamento — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Planos de acionamento no contexto de técnicas de sobrevivência a, o aluno amplia seu repertorio de leitura da
+consegue ler. Dessa forma, Planos de acionamento — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Planos de acionamento no contexto de técnicas de sobrevivência a, o aluno amplia seu repertório de leitura da
 
-realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Planos de acionamento dentro de técnicas de sobrevivência a tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Planos de acionamento, no estudo
+realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Planos de acionamento dentro de técnicas de sobrevivência a também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Planos de acionamento, no estudo
 
-de técnicas de sobrevivência a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Tratar Planos de acionamento em técnicas de sobrevivência a com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
+de técnicas de sobrevivência a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Tratar Planos de acionamento em técnicas de sobrevivência a com esse nivel de cuidado fortalece a identidade profissional em construcao e demonstra respeito pelas pessoas atendidas, que esperam um trabalho serio, presente e bem orientado.
 
 5. CATÁSTROFES EVITADAS SALVAM VIDAS
 
-Crise atravessada com habilidade não vira catástrofe — e catástrofes evitadas salvam vidas. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sobrevivência à crise é, ela mesma, um desfecho clínico. A catástrofe evitada é o comportamento destrutivo que não aconteceu: a autolesão adiada até a cedência do pico, a palavra irreversível não dita.
+Registro claro sustenta decisões consistentes ao longo do tempo ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a sobrevivência à crise é, ela mesma, um desfecho clínico. A catástrofe evitada é o comportamento destrutivo que não aconteceu: a autolesão adiada até a cedência do pico, a palavra irreversível não dita.
 
 a fuga não executada. Cada catástrofe evitada é um ganho concreto do tratamento — a vida preservada nas suas consequências imediatas e na sua trajetória inteira. O diário de crises, com os seus atravessamentos registrados, é a contabilidade dessas vidas salvas em parcelas. Note que a tese fecha o arco com a hierarquia de alvos: o risco de vida primeiro
 
-— e as técnicas de sobrevivência são o instrumento desse primeiro nível. A tolerância ao mal-estar é a moldura maior; a sobrevivência à crise é a sua aplicação no pico. Para o aluno, a verificação final é a da contabilidade: as crises deste caso foram atravessadas com o repertório e o plano — com os registros que o demonstram? Por fim.
+— e as técnicas de sobrevivência são o instrumento desse primeiro nível. A tolerância ao mal-estar é a moldura maior; a sobrevivência à crise é a sua aplicação no pico. Para o aluno, a verificação final é a da contabilidade: as crises deste caso foram atravessadas com o repertório e o plano — com os registros que o demonstram? Critério claro evita erros.
 
-a sobrevivência fecha a aula ligando crise a vida: atravessar sem piorar é salvar — e cada pico atravessado é uma catástrofe a menos no caminho. Dessa forma, Catástrofes evitadas salvam vidas — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+a sobrevivência fecha a aula ligando crise a vida: atravessar sem piorar é salvar — e cada pico atravessado é uma catástrofe a menos no caminho. Dessa forma, Catástrofes evitadas salvam vidas — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Catástrofes evitadas salvam vidas no contexto de técnicas de sobrevivência a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Catástrofes evitadas salvam vidas dentro de técnicas de sobrevivência a tambem
+o planejamento e a condução do trabalho profissional. Ao aprofundar Catástrofes evitadas salvam vidas no contexto de técnicas de sobrevivência a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Catástrofes evitadas salvam vidas dentro de técnicas de sobrevivência a também
 
-protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Catástrofes evitadas salvam vidas, no estudo de técnicas de sobrevivência a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Catástrofes evitadas salvam vidas, no estudo de técnicas de sobrevivência a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -169,20 +169,20 @@ Construa o repertório de crises pessoal de um paciente fictício nas quatro fam
 
 incluir a moldura do plano de segurança. Em seguida, escreva o plano de acionamento completo de um caso fictício: os sinais de entrada, a sequência dos gestos, os limites e os contatos da rede. O plano deve caber num cartão carregado pela pessoa. Por último, redija um parágrafo sobre a contabilidade das catástrofes evitadas, declarando como você a registrará no diário de crises.
 
-O parágrafo deve concluir com a pergunta de acionamento aplicada ao próximo plano de crise que você desenhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta de acionamento aplicada ao próximo plano de crise que você desenhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de técnicas de sobrevivência a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de técnicas de sobrevivência a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de técnicas de sobrevivência a tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer
+Ao aprofundar Atividade e leitura no contexto de técnicas de sobrevivência a, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de técnicas de sobrevivência a também protege o aluno de generalizações apressadas, pois cada observação passa a nascer
 
-de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de técnicas de sobrevivência a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em técnicas de sobrevivência a.
+de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de técnicas de sobrevivência a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em técnicas de sobrevivência a.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em técnicas de sobrevivência a que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`ACEITAÇÃO RADICAL VERSUS RESIGNAÇÃO
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em técnicas de sobrevivência a que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `ACEITAÇÃO RADICAL VERSUS RESIGNAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. RECONHECER PARA LIBERAR ENERGIA
 
-Aceitação radical não é resignação: é reconhecer plenamente o que não se pode mudar para liberar energia ao que se pode. A aula diferencia os estados, trabalha resistências comuns e apresenta exercícios de aceitação. Radicalmente aceitar é estratégia ativa — e estratégias ativas libertam. Aceitação radical não é resignação: é reconhecer plenamente o que não se pode mudar para liberar energia ao que se pode.
+Aceitação radical não é resignação: é reconhecer plenamente o que não se pode mudar para liberar energia ao que se pode. A aula diferencia os estados, trabalha resistências comuns e apresenta exercícios de aceitação. Radicalmente aceitar é estratégia ativa — e estratégias ativas libertam. Critério técnico protege tanto a pessoa atendida quanto o profissional que conduz o processo com responsabilidade com método de forma consistente.
 
 Essa é a tese inaugural desta aula, e sua estrutura define a distinção: a aceitação radical é um gesto ativo com destino energético, não uma entrega passiva. O reconhecimento pleno é a primeira metade do gesto: o fato é aceito sem a luta interna — a perda pela perda, o limite pelo limite, a pessoa que partiu pela partida. A liberação de energia é a
 
@@ -190,9 +190,9 @@ segunda metade: a energia que a negação e a briga interna consumiam fica dispo
 
 conceitual: as duas posturas se distinguem pelo comportamento seguinte — a resignação recolhe; a aceitação radical redireciona. A aula inteira desenha esse teste. Para o aluno, a pergunta inaugural diante do fato imutável é a da energia: ela está presa na negação — ou liberada para o que pode ser mudado? Por fim, a distinção ensina que aceitar radicalmente é reconhecer para liberar: o fato
 
-por inteiro — a energia para onde muda resolve. Dessa forma, Reconhecer para liberar energia — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Reconhecer para liberar energia no contexto de aceitação radical versus
+por inteiro — a energia para onde muda resolve. Dessa forma, Reconhecer para liberar energia — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Reconhecer para liberar energia no contexto de aceitação radical versus
 
-resignação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Ao longo da formacao em aceitação radical versus resignação, Reconhecer para liberar energia sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+resignação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Ao longo da formação em aceitação radical versus resignação, Reconhecer para liberar energia será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 2. DIFERENCIAR OS ESTADOS
 
@@ -202,11 +202,11 @@ aceito com a ferida aberta, sem elaboração. A aceitação radical tem os seus 
 
 fato, a resignação ao fato — três modos de não habitar a realidade, contra o quarto modo: habitá-la. Note que o mapa orienta o diagnóstico da postura: diante do paciente parado diante do fato, em que estado ele está? A intervenção difere radicalmente conforme a resposta — a luta pede a aceitação; a resignação pede a ativação. Para o aluno, a avaliação da postura declara
 
-o estado presente e o gesto de transição correspondente — o mapa aplicado ao caso. Por fim, a diferenciação ensina que os estados se leem pelo comportamento: energia presa, recolhida ou redirecionada — o mapa decide a intervenção. Dessa forma, Diferenciar os estados — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteudo da aula e se transforma
+o estado presente e o gesto de transição correspondente — o mapa aplicado ao caso. Por fim, a diferenciação ensina que os estados se leem pelo comportamento: energia presa, recolhida ou redirecionada — o mapa decide a intervenção. Dessa forma, Diferenciar os estados — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteúdo da aula e se transforma
 
-em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Diferenciar os estados no contexto de aceitação radical versus resignação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Diferenciar os estados, no estudo de aceitação
+em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Diferenciar os estados no contexto de aceitação radical versus resignação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Diferenciar os estados, no estudo de aceitação
 
-radical versus resignação, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Diferenciar os estados em aceitação radical versus resignação que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+radical versus resignação, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. E esse conjunto de atencao a Diferenciar os estados em aceitação radical versus resignação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 3. RESISTÊNCIAS COMUNS
 
@@ -216,11 +216,11 @@ da luta: "se eu aceitar, a injustiça vence" — a fantasia de que a negação �
 
 Note que as resistências são trabalhadas com a postura dialética: validação completa da proteção que a resistência oferece — o zelo pela justiça, pela memória, pela dignidade — seguida do trabalho ativo sobre a confusão. A resistência não é defeito: é a defesa tentando proteger algo valioso com o instrumento errado. Para o aluno, o desenho declara as resistências deste caso e
 
-os manejos correspondentes — sem a guerra contra a defesa. Por fim, as resistências ensinam que recusar a aceitação protege alguma coisa: nomear a proteção — e trocar o instrumento — é o trabalho. Dessa forma, Resistências comuns — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteudo da aula e se transforma em criterio
+os manejos correspondentes — sem a guerra contra a defesa. Por fim, as resistências ensinam que recusar a aceitação protege alguma coisa: nomear a proteção — e trocar o instrumento — é o trabalho. Dessa forma, Resistências comuns — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteúdo da aula e se transforma em critério
 
-permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Resistências comuns no contexto de aceitação radical versus resignação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Resistências comuns, como se faz em aceitação radical versus resignação.
+permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Resistências comuns no contexto de aceitação radical versus resignação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Resistências comuns, como se faz em aceitação radical versus resignação.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Resistências comuns dentro de aceitação radical versus resignação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Resistências comuns dentro de aceitação radical versus resignação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 4. EXERCÍCIOS DE ACEITAÇÃO
 
@@ -230,25 +230,25 @@ postura corporal é o do corpo: a aceitação ensaiada na respiração e na posi
 
 construída por degraus, e não por salto. Note que cada exercício tem a sua verificação: o destino da energia nomeado e executado — o comportamento seguinte como prova de que a aceitação foi radical, e não resignação disfarçada. Para o aluno, o plano de exercícios declara: a nomeação, a postura e a progressão — com os registros correspondentes no diário.
 
-Por fim, os exercícios ensinam que a aceitação se treina por degraus: nomear, posturar, progredir — a radicalidade é uma construção, e construções têm andaimes. Dessa forma, Exercícios de aceitação — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, os exercícios ensinam que a aceitação se treina por degraus: nomear, posturar, progredir — a radicalidade é uma construção, e construções têm andaimes. Dessa forma, Exercícios de aceitação — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Exercícios de aceitação no contexto de aceitação radical versus resignação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Exercícios de aceitação, no estudo de aceitação radical versus resignação.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Exercícios de aceitação no contexto de aceitação radical versus resignação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Exercícios de aceitação, no estudo de aceitação radical versus resignação.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Exercícios de aceitação, como se faz em aceitação radical versus resignação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Exercícios de aceitação, como se faz em aceitação radical versus resignação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 5. ESTRATÉGIAS ATIVAS LIBERTAM
 
-Radicalmente aceitar é estratégia ativa — e estratégias ativas libertam. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a palavra "radical" não é retórica — é a descrição exata da atividade do gesto. A atividade se verifica no destino da energia: cada aceitação radical consumada produz um movimento nomeável — o plano refeito.
+Limites claros protegem o atendimento realizado ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a palavra "radical" não é retórica — é a descrição exata da atividade do gesto. A atividade se verifica no destino da energia: cada aceitação radical consumada produz um movimento nomeável — o plano refeito.
 
 a conversa feita, o capítulo novo iniciado. A libertação se verifica na consequência: a vida que volta a ter territórios possíveis ocupados — a pessoa deixa de ser a prisioneira do fato e volta a ser a autora dos seus gestos seguintes. As duas verificações são a prova de que a aceitação radical é estratégia, e não estado de espírito.
 
 Note que a tese fecha o arco com a síntese dialética do curso: aceitar radicalmente o que não se pode mudar para mudar ativamente o que se pode — os dois polos em um único gesto. A aula de tolerância seguinte construirá sobre esta postura. Para o aluno, a verificação final é a do movimento: diante do fato imutável deste caso, a aceitação produziu
 
-um gesto nomeável — ou permaneceu uma declaração? Por fim, as estratégias ativas fecham a aula ligando aceitação a liberdade: radicalmente aceitar liberta a energia — e a energia liberada é a vida retomada. Dessa forma, Estratégias ativas libertam — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de
+um gesto nomeável — ou permaneceu uma declaração? Por fim, as estratégias ativas fecham a aula ligando aceitação a liberdade: radicalmente aceitar liberta a energia — e a energia liberada é a vida retomada. Dessa forma, Estratégias ativas libertam — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
 
-qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Estratégias ativas libertam no contexto de aceitação radical versus resignação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Estratégias ativas libertam, como se faz em aceitação radical versus resignação.
+qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estratégias ativas libertam no contexto de aceitação radical versus resignação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Estratégias ativas libertam, como se faz em aceitação radical versus resignação.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Estratégias ativas libertam dentro de aceitação radical versus resignação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Estratégias ativas libertam dentro de aceitação radical versus resignação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
 
 6. ATIVIDADE E LEITURA
 
@@ -256,30 +256,30 @@ Mapeie os dois estados diante de um fato fictício: os sinais da resignação e 
 
 defesa antes de trabalhar a confusão. Em seguida, monte o plano de exercícios de aceitação de um caso hipotético: a nomeação, a postura corporal e a progressão por degraus — com os registros de verificação. O plano deve terminar com o destino da energia nomeado. Por último, redija um parágrafo sobre a aceitação radical como estratégia ativa, declarando o movimento verificável que você esperará dela.
 
-O parágrafo deve concluir com a pergunta de energia aplicada ao próximo fato imutável que você acompanhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+O parágrafo deve concluir com a pergunta de energia aplicada ao próximo fato imutável que você acompanhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de aceitação radical versus resignação — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de aceitação radical versus resignação, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de aceitação radical versus resignação, sustenta uma pratica mais consistente, porque organiza a observacao.
+Ao aprofundar Atividade e leitura no contexto de aceitação radical versus resignação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de aceitação radical versus resignação, sustenta uma prática mais consistente, porque organiza a observação.
 
-orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em aceitação radical versus resignação, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de aceitação radical
+orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em aceitação radical versus resignação, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de aceitação radical
 
-versus resignação tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Atividade e leitura em aceitação radical versus resignação que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`TOLERÂNCIA À DOR EMOCIONAL
+versus resignação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Atividade e leitura em aceitação radical versus resignação que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `TOLERÂNCIA À DOR EMOCIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DOR QUE SE SUPORTA SEM AMPLIFICAR
 
-A dor emocional, como a física, se tolera com estratégias — sem pânico nem fuga desesperada. A aula apresenta posturas de tolerância, autocompaixão prática e a lógica do sofrimento que se suporta versus o sofrimento que se amplifica. Tolerância treinada amplia janelas — e janelas amplas vivem melhor. A dor emocional, como a física, se tolera com estratégias — sem pânico nem fuga desesperada.
+A dor emocional, como a física, se tolera com estratégias — sem pânico nem fuga desesperada. A aula apresenta posturas de tolerância, autocompaixão prática e a lógica do sofrimento que se suporta versus o sofrimento que se amplifica. Tolerância treinada amplia janelas — e janelas amplas vivem melhor. Estudo contínuo qualifica a escuta profissional de forma consistente com registro cuidadoso ao longo
 
-Essa é a tese inaugural desta aula, e sua comparação com a dor física indica o mecanismo: a dor emocional também tem o seu limiar, a sua duração e as suas estratégias de manejo. A primeira metade da comparação é a do limiar: a dor emocional intensa ultrapassa a janela do suportável e dispara o pânico ou a fuga —
+do tempo. Essa é a tese inaugural desta aula, e sua comparação com a dor física indica o mecanismo: a dor emocional também tem o seu limiar, a sua duração e as suas estratégias de manejo. A primeira metade da comparação é a do limiar: a dor emocional intensa ultrapassa a janela do suportável e dispara o pânico ou a fuga —
 
-os dois comportamentos que o texto-base recusa. A segunda é a da duração: a dor, física ou emocional, é um pico temporal — ela cede com o tempo, desde que não seja realimentada. A terceira é a das estratégias: como a dor física se maneja com a imobilização, o distanciamento e o analgésico, a dor emocional se maneja com a postura.
+os dois comportamentos que o texto-base recusa. A segunda é a da duração: a dor, física ou emocional, é um pico temporal — ela cede com o tempo, desde que não seja realimentada. A terceira é a das estratégias: como a dor física se maneja com a imobilização, o distanciamento e o analgésico, a dor emocional se maneja com a postura. a
 
-a distração e a aceitação — o repertório de sobrevivência da aula anterior, aqui aprofundado como tolerância. Note que a comparação não banaliza: a dor emocional não é "menor" que a física — é manejável pelos mesmos princípios, o que é uma notícia de esperança clínica. O que a física ensina há séculos, a emoção pode aprender. Para o aluno, a pergunta inaugural
+distração e a aceitação — o repertório de sobrevivência da aula anterior, aqui aprofundado como tolerância. Note que a comparação não banaliza: a dor emocional não é "menor" que a física — é manejável pelos mesmos princípios, o que é uma notícia de esperança clínica. O que a física ensina há séculos, a emoção pode aprender. Para o aluno, a pergunta
 
-diante da dor presente é a da janela: onde está o limiar deste paciente — e que estratégia o mantém dentro dele? Por fim, a tolerância ensina que a dor emocional tem manejo: limiar, duração e estratégia — sem pânico nem fuga, a dor se atravessa. Dessa forma, Dor que se suporta — trabalhado aqui a partir de tolerância à dor emocional — deixa de
+inaugural diante da dor presente é a da janela: onde está o limiar deste paciente — e que estratégia o mantém dentro dele? Por fim, a tolerância ensina que a dor emocional tem manejo: limiar, duração e estratégia — sem pânico nem fuga, a dor se atravessa. Dessa forma, Dor que se suporta sem amplificar deixa de ser apenas um conteúdo
 
-ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Dor que se suporta no contexto de tolerância à dor emocional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Dor que se suporta sem amplificar, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. POSTURAS DE TOLERÂNCIA
 
@@ -289,11 +289,11 @@ A postura mental é a segunda: a mente como observadora da dor — a sensação 
 
 Note que as três posturas se compõem: o corpo acalmado sustenta a mente observadora; a mente observadora sustenta a moldura temporal; a moldura sustenta a travessia inteira. A tolerância treinada é a composição das três — nenhuma isolada sustenta o pico completo. Para o aluno, o ensino declara as três posturas com os seus exercícios e as verificações no diário de crises.
 
-Por fim, as posturas ensinam que tolerar é compor gestos: corpo, mente e tempo — a travessia se sustenta nas três pernas. Dessa forma, Posturas de tolerância — trabalhado aqui a partir de tolerância à dor emocional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+Por fim, as posturas ensinam que tolerar é compor gestos: corpo, mente e tempo — a travessia se sustenta nas três pernas. Dessa forma, Posturas de tolerância — trabalhado aqui a partir de tolerância à dor emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar Posturas de tolerância no contexto de tolerância à dor emocional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Posturas de tolerância, no estudo de tolerância à dor emocional, sustenta uma pratica
+a condução do trabalho profissional. Ao aprofundar Posturas de tolerância no contexto de tolerância à dor emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Posturas de tolerância, no estudo de tolerância à dor emocional, sustenta uma prática
 
-mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Posturas de tolerância, como se faz em tolerância à dor emocional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Posturas de tolerância, como se faz em tolerância à dor emocional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. AUTOCOMPAIXÃO PRÁTICA
 
@@ -303,11 +303,11 @@ e eu posso cuidar de mim agora". A humanidade comum em vez do isolamento: a dor 
 
 Cada gesto tem a sua frase treinada e o seu exercício. Note que a autocompaixão não é autoindulgência: ela não libera o comportamento destrutivo — libera a pessoa para atravessar a dor sem a segunda ferida da hostilidade consigo. A compaixão é a postura; a tolerância é o seu efeito. Para o aluno, o desenho declara as três frases treinadas e os
 
-exercícios correspondentes — a autocompaixão como prática de crise. Por fim, a autocompaixão ensina que a dor se atravessa com cuidado de si: bondade, humanidade comum e atenção — o tom interno é o analgésico relacional. Dessa forma, Autocompaixão prática — trabalhado aqui a partir de tolerância à dor emocional — deixa de ser apenas um conteudo da aula e se transforma
+exercícios correspondentes — a autocompaixão como prática de crise. Por fim, a autocompaixão ensina que a dor se atravessa com cuidado de si: bondade, humanidade comum e atenção — o tom interno é o analgésico relacional. Dessa forma, Autocompaixão prática — trabalhado aqui a partir de tolerância à dor emocional — deixa de ser apenas um conteúdo da aula e se transforma
 
-em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Autocompaixão prática no contexto de tolerância à dor emocional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Autocompaixão prática dentro de tolerância à
+em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Autocompaixão prática no contexto de tolerância à dor emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Autocompaixão prática dentro de tolerância à
 
-dor emocional tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Autocompaixão prática, no estudo de tolerância à dor emocional, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.
+dor emocional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Autocompaixão prática, no estudo de tolerância à dor emocional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.
 
 4. SOFRIMENTO QUE SE SUPORTA VERSUS SOFRIMENTO QUE SE AMPLIFICA
 
@@ -317,25 +317,25 @@ a guerra contra ela: a segunda seta — a ruminação que realimenta, a resistê
 
 Note que a distinção não culpabiliza: a amplificação é o modo-padrão da mente desregulada, não uma falha moral. O treino de tolerância é exatamente a construção do repertório que reduz a segunda seta, sessão a sessão. Para o aluno, a análise de cada episódio doloroso declara as duas setas: qual a dor devida, qual a amplificação treinável — e por qual gesto a tolerância entra.
 
-Por fim, a distinção ensina que metade do sofrimento é arquitetura: a primeira seta se suporta; a segunda se desmonta — a tolerância é essa desmontagem treinada. Dessa forma, Sofrimento que se suporta — trabalhado aqui a partir de tolerância à dor emocional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Por fim, a distinção ensina que metade do sofrimento é arquitetura: a primeira seta se suporta; a segunda se desmonta — a tolerância é essa desmontagem treinada. Dessa forma, Sofrimento que se suporta versus sofrimento que se amplifica deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura com método ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Sofrimento que se suporta no contexto de tolerância à dor emocional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Sofrimento que se suporta, no estudo de tolerância à dor emocional.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Sofrimento que se suporta versus sofrimento que se amplifica, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método. Investir tempo em Sofrimento que se suporta versus sofrimento que se amplifica com método.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sofrimento que se suporta, como se faz em tolerância à dor emocional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Sofrimento que se suporta versus sofrimento que se amplifica significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais de forma consistente.
 
 5. JANELAS AMPLAS VIVEM MELHOR
 
-Tolerância treinada amplia janelas — e janelas amplas vivem melhor. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a janela de tolerância é a medida clínica do progresso. A janela ampliada se verifica nos sinais: a dor que antes disparava a fuga agora é atravessada com as posturas —; o
+Observação cuidadosa reduz incertezas com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a janela de tolerância é a medida clínica do progresso. A janela ampliada se verifica nos sinais: a dor que antes disparava a fuga agora é atravessada com as posturas —; o
 
 pico que antes durava dias agora cede em horas —; e a vida que se alarga porque os territórios antes intocáveis ganham entrada. Cada sinal corresponde a um gesto de tolerância consolidado: a postura, a autocompaixão, a recusa da segunda seta. Note que a tese fecha o arco do módulo de tolerância: da aceitação da realidade às técnicas de crise.
 
 da aceitação radical à tolerância da dor — o sistema completo é a capacitação para suportar a vida sem destruí-la. A aula final do módulo desenha a generalização dessas habilidades para a vida inteira. Para o aluno, a verificação final é a da janela: a janela de tolerância deste caso mediu-se maior nos marcos — com os sinais correspondentes? Por fim.
 
-as janelas amplas fecham a aula ligando tolerância a vida: tolerar treinado amplia o suportável — e o suportável alargado é a vida possível. Dessa forma, Janelas amplas vivem melhor — trabalhado aqui a partir de tolerância à dor emocional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+as janelas amplas fecham a aula ligando tolerância a vida: tolerar treinado amplia o suportável — e o suportável alargado é a vida possível. Dessa forma, Janelas amplas vivem melhor — trabalhado aqui a partir de tolerância à dor emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Janelas amplas vivem melhor no contexto de tolerância à dor emocional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Janelas amplas vivem melhor, no estudo de tolerância à dor emocional.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Janelas amplas vivem melhor no contexto de tolerância à dor emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Janelas amplas vivem melhor, no estudo de tolerância à dor emocional.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Janelas amplas vivem melhor, como se faz em tolerância à dor emocional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Janelas amplas vivem melhor, como se faz em tolerância à dor emocional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 6. ATIVIDADE E LEITURA
 
@@ -343,30 +343,30 @@ Desenhe as três posturas de tolerância para um paciente fictício no pico da d
 
 entre compaixão e autoindulgência. Em seguida, tome um episódio fictício de dor amplificada e produza sua análise das duas setas: a dor devida, a amplificação nomeada gesto a gesto e o ponto de entrada da tolerância. A análise deve terminar como intervenção registrada. Por último, redija um parágrafo sobre a janela de tolerância como medida do progresso, declarando os sinais pelos quais você a medirá.
 
-O parágrafo deve concluir com a pergunta de amplificação aplicada à próxima crise que você acompanhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de tolerância à dor emocional — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade
+O parágrafo deve concluir com a pergunta de amplificação aplicada à próxima crise que você acompanhar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de tolerância à dor emocional — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade
 
-e leitura no contexto de tolerância à dor emocional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de tolerância à dor emocional tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros.
+e leitura no contexto de tolerância à dor emocional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de tolerância à dor emocional também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros.
 
-de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de tolerância à dor emocional, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em tolerância à dor emocional.
+de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de tolerância à dor emocional, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em tolerância à dor emocional.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em tolerância à dor emocional que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
-`PRÁTICA E GENERALIZAÇÃO DE HABILIDADES
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em tolerância à dor emocional que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`,
+  `PRÁTICA E GENERALIZAÇÃO DE HABILIDADES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. HABILIDADES QUE SAEM DA SESSÃO
 
-Habilidades só funcionam quando praticadas e generalizadas — usadas fora da sessão, em contextos reais. A aula apresenta formas de treino, diários de habilidades e estratégias de generalização. Habilidade que se generaliza vira recurso de vida — e recursos de vida sustentam recuperações. Habilidades só funcionam quando praticadas e generalizadas — usadas fora da sessão, em contextos reais. Essa é a tese inaugural desta aula.
+Habilidades só funcionam quando praticadas e generalizadas — usadas fora da sessão, em contextos reais. A aula apresenta formas de treino, diários de habilidades e estratégias de generalização. Habilidade que se generaliza vira recurso de vida — e recursos de vida sustentam recuperações. Com método, critério claro evita erros com método de forma consistente ao longo do tempo. Essa é a tese inaugural desta
 
-e sua condição dupla define o objetivo de todo o currículo: a habilidade que não atravessa a porta da sala não regula nada. A prática é o primeiro requisito: a habilidade ensaiada na sessão é uma primeira versão — ela só se consolida com a repetição nas situações reais, onde a ativação, o contexto e as pessoas reais a testam. A generalização é o segundo:
+aula. e sua condição dupla define o objetivo de todo o currículo: a habilidade que não atravessa a porta da sala não regula nada. A prática é o primeiro requisito: a habilidade ensaiada na sessão é uma primeira versão — ela só se consolida com a repetição nas situações reais, onde a ativação, o contexto e as pessoas reais a testam. A generalização é
 
-a habilidade treinada num contexto precisa funcionar nos outros — a observação que serve na sessão precisa servir na fila, na conversa difícil, na crise das três da manhã. As duas condições juntas formam o critério de conclusão de cada família do currículo. Note que a DBT foi desenhada exatamente para esse problema: o coaching telefônico existe para sustentar a transferência no momento da necessidade
+o segundo: a habilidade treinada num contexto precisa funcionar nos outros — a observação que serve na sessão precisa servir na fila, na conversa difícil, na crise das três da manhã. As duas condições juntas formam o critério de conclusão de cada família do currículo. Note que a DBT foi desenhada exatamente para esse problema: o coaching telefônico existe para sustentar a transferência no
 
-— a arquitetura do tratamento já prevê a travessia da sala para a vida. A aula inteira detalha os gestos dessa travessia. Para o aluno, a pergunta inaugural diante de cada habilidade ensinada é a da travessia: onde ela será praticada esta semana, e como a sua generalização será verificada? Por fim, a generalização ensina que a sala é o ensaio: a vida é a
+momento da necessidade — a arquitetura do tratamento já prevê a travessia da sala para a vida. A aula inteira detalha os gestos dessa travessia. Para o aluno, a pergunta inaugural diante de cada habilidade ensinada é a da travessia: onde ela será praticada esta semana, e como a sua generalização será verificada? Por fim, a generalização ensina que a sala é o ensaio:
 
-apresentação — e a habilidade só funciona quando apresentada. Dessa forma, Habilidades que saem da — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Habilidades que saem da no contexto de prática e generalização
+a vida é a apresentação — e a habilidade só funciona quando apresentada. Dessa forma, Habilidades que saem da sessão deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Habilidades que saem da sessão,
 
-de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Ao longo da formacao em prática e generalização de, Habilidades que saem da sera retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
+o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Ao longo da formação em prática e generalização de, Habilidades que saem da será retomado em casos praticos e discussoes supervisionadas, o que ajuda o aluno a ligar teoria e atendimento real com naturalidade, consistencia e responsabilidade.
 
 2. FORMAS DE TREINO
 
@@ -376,11 +376,11 @@ o formato da transferência: as tarefas de casa desenhadas por habilidade — a 
 
 constrói a versão; o domicílio a repete; a crise a prova. A habilidade que parou no primeiro formato é um conhecimento — a que atravessou os três é um recurso. Para o aluno, o desenho declara os três formatos por habilidade: o ensaio guiado, a tarefa domiciliar e a prova sob ativação — com os registros de cada um. Por fim.
 
-as formas de treino ensinam que consolidar é repetir em contextos crescentes: protegido, domiciliar e real — a habilidade amadurece atravessando os três. Dessa forma, Formas de treino — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento
+as formas de treino ensinam que consolidar é repetir em contextos crescentes: protegido, domiciliar e real — a habilidade amadurece atravessando os três. Dessa forma, Formas de treino — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento
 
-e a conducao do trabalho profissional. Ao aprofundar Formas de treino no contexto de prática e generalização de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Formas de treino, no estudo de prática e generalização de, sustenta uma
+e a condução do trabalho profissional. Ao aprofundar Formas de treino no contexto de prática e generalização de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Formas de treino, no estudo de prática e generalização de, sustenta uma
 
-pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Formas de treino, como se faz em prática e generalização de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+pratica mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Formas de treino, como se faz em prática e generalização de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 3. DIÁRIOS DE HABILIDADES
 
@@ -390,11 +390,11 @@ decidir — a frequência da prática, os efeitos observados, os ajustes de dese
 
 e não a redação exaustiva —; a privacidade protegida — o diário é documento do tratamento, com o sigilo correspondente —; e a revisão conjunta — o terapeuta lê o diário com o paciente, nunca sobre ele. Para o aluno, o ensino do diário declara: o formato, os momentos de preenchimento e o uso nas revisões — a ficha tornada hábito.
 
-Por fim, os diários ensinam que o treino precisa de memória escrita: registrar é verificar — e verificar é sustentar a consolidação. Dessa forma, Diários de habilidades — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e
+Por fim, os diários ensinam que o treino precisa de memória escrita: registrar é verificar — e verificar é sustentar a consolidação. Dessa forma, Diários de habilidades — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e
 
-a conducao do trabalho profissional. Ao aprofundar Diários de habilidades no contexto de prática e generalização de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Diários de habilidades, no estudo de prática e generalização de, sustenta uma pratica
+a condução do trabalho profissional. Ao aprofundar Diários de habilidades no contexto de prática e generalização de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Diários de habilidades, no estudo de prática e generalização de, sustenta uma prática
 
-mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Diários de habilidades, como se faz em prática e generalização de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Diários de habilidades, como se faz em prática e generalização de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
 
 4. ESTRATÉGIAS DE GENERALIZAÇÃO
 
@@ -404,25 +404,25 @@ gatilhos nomeados — a porta, a pausa, a respiração — ligam a habilidade ao
 
 novo surge onde nunca foi ensaiado. Esse sinal é o desfecho que o módulo inteiro busca. Para o aluno, o desenho declara: os contextos de ensino, as âncoras e as variações — a transferência projetada, e não esperada. Por fim, as estratégias ensinam que generalizar é projetar a travessia: múltiplos contextos, âncoras e variações — a habilidade que chega a todos os lugares da vida.
 
-Dessa forma, Estratégias de generalização — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Estratégias de generalização no contexto de prática e generalização de, o aluno amplia seu repertorio de leitura da realidade clinica
+Dessa forma, Estratégias de generalização — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Estratégias de generalização no contexto de prática e generalização de, o aluno amplia seu repertório de leitura da realidade clínica
 
-e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Estratégias de generalização, como se faz em prática e generalização de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Estratégias de generalização dentro de prática e
+e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Estratégias de generalização, como se faz em prática e generalização de, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Estratégias de generalização dentro de prática e
 
-generalização de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. E esse conjunto de atencao a Estratégias de generalização em prática e generalização de que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.
+generalização de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. E esse conjunto de atencao a Estratégias de generalização em prática e generalização de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.
 
 5. RECURSOS DE VIDA SUSTENTAM RECUPERAÇÕES
 
-Habilidade que se generaliza vira recurso de vida — e recursos de vida sustentam recuperações. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de tolerância inteiro. O recurso de vida se verifica na permanência: a habilidade que continua trabalhando quando o tratamento termina —; a pessoa que dispõe do
+Estudo contínuo qualifica a escuta profissional com método de forma consistente ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo de tolerância inteiro. O recurso de vida se verifica na permanência: a habilidade que continua trabalhando quando o tratamento termina —; a pessoa que dispõe do
 
 repertório nas crises futuras sem o terapeuta ao lado —; e a recuperação que se sustenta porque os recursos são dela, e não emprestados da estrutura. Cada recurso corresponde a uma habilidade generalizada do currículo — a recuperação é o acervo de habilidades tornado propriedade da pessoa. Note que a tese fecha o arco do módulo: da aceitação da realidade à generalização
 
 — o sistema completo é a capacitação para atravessar a vida com os próprios recursos. A regulação emocional e a efetividade interpessoal dos módulos seguintes completarão o currículo. Para o aluno, a verificação final é a da propriedade: as habilidades deste caso já funcionam fora da sessão, nos contextos reais — com os registros dos diários que o demonstram? Por fim, os recursos
 
-de vida fecham a aula e o módulo ligando treino a recuperação: a habilidade generalizada é o recurso — e recursos próprios são o que sustentam a recuperação inteira. Dessa forma, Recursos de vida sustentam — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+de vida fecham a aula e o módulo ligando treino a recuperação: a habilidade generalizada é o recurso — e recursos próprios são o que sustentam a recuperação inteira. Dessa forma, Recursos de vida sustentam recuperações deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura de forma consistente com registro cuidadoso ao longo do tempo.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Recursos de vida sustentam no contexto de prática e generalização de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Recursos de vida sustentam, no estudo de prática e generalização de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Recursos de vida sustentam recuperações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Recursos de vida sustentam recuperações com método ao longo do tempo.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Recursos de vida sustentam, como se faz em prática e generalização de, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Recursos de vida sustentam recuperações sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -430,11 +430,11 @@ Desenhe o plano de treino de uma habilidade fictícia nos três formatos: o ensa
 
 O diário deve respeitar a privacidade e a sustentabilidade do registro. Em seguida, tome uma habilidade fictícia treinada num só contexto e produza seu plano de generalização: os contextos variados, as âncoras situacionais e a verificação da transferência. O plano deve terminar com o sinal de generalização esperado. Por último, redija um parágrafo sobre os recursos de vida como produto do tratamento, declarando como
 
-você verificará a propriedade das habilidades. O parágrafo deve concluir com a pergunta de travessia aplicada à próxima habilidade que você ensinar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+você verificará a propriedade das habilidades. O parágrafo deve concluir com a pergunta de travessia aplicada à próxima habilidade que você ensinar. Dessa forma, Atividade e leitura — trabalhado aqui a partir de prática e generalização de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
-Ao aprofundar Atividade e leitura no contexto de prática e generalização de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de prática e generalização de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer
+Ao aprofundar Atividade e leitura no contexto de prática e generalização de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse aprofundamento em Atividade e leitura dentro de prática e generalização de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer
 
-de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas. Esse cuidado com Atividade e leitura, no estudo de prática e generalização de, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em prática e generalização de.
+de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de prática e generalização de, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em prática e generalização de.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. E esse conjunto de atencao a Atividade e leitura em prática e generalização de que diferencia uma atuacao apenas intuitiva de uma atuacao tecnicamente sustentada, capaz de aprender com cada experiencia e de corrigir rotas quando necessario.`,
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. E esse conjunto de atencao a Atividade e leitura em prática e generalização de que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessario.`
 ];

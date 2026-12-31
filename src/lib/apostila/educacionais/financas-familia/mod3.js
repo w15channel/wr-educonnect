@@ -87,7 +87,6 @@ com o caminho de cada dívida riscado à medida que ela for encerrada. Convide t
 O encontro deve terminar com três números escritos em destaque: o saldo total das dívidas, a soma mensal das parcelas e a soma mensal dos juros, que serão o ponto de partida oficial de todo o trabalho seguinte. Na semana seguinte, façam uma primeira revisão rápida da folha, corrigindo saldos que mudaram e acrescentando qualquer compromisso esquecido na pressa do primeiro dia.
 
 Esse segundo olhar costuma ser surpreendentemente produtivo, porque a família já está mais calma e enxerga melhor o conjunto depois de dormir sobre os números. A partir daí, o mapa passa a ser um documento vivo da casa, atualizado a cada pagamento, a cada negociação e a cada novo compromisso, servindo de base para todas as aulas que vêm a seguir neste módulo.`,
-
   `PRIORIZAR E NEGOCIAR
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -175,7 +174,6 @@ celebrando cada acordo concluído como uma etapa real de um caminho que está fi
 a ansiedade costuma tomar o lugar dos números. Chegar à ligação real com o roteiro já ensaiado muda completamente a qualidade da conversa e a postura de quem negocia em nome da família inteira. Repita esse ciclo completo para cada dívida da lista, sempre um compromisso por vez, na ordem de prioridade combinada no plano. Nem toda negociação termina na primeira ligação.
 
 e algumas exigem retorno, contraproposta e novo prazo de reflexão, o que é perfeitamente normal no processo. O importante é manter o ritmo: cada acordo escrito e cada parcela cumprida aproximam a família da folha de dívidas zerada, com a mesma disciplina serena do início ao fim do caminho. Semana após semana, acordo após acordo, o plano vai ganhando corpo até a liberdade completa.`,
-
   `JUROS: O QUE É PRECISO SABER
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -263,7 +261,6 @@ fechada sem a resposta escrita ou falada em voz alta para todos os adultos envol
 para descobrir quanto o crédito específico custou à família. Escrevam esse custo em destaque ao lado da dívida na folha de dívidas, para que o número continue visível nas próximas decisões de compra da casa. Em seguida, simulem três cenários diferentes para a mesma compra hipotética: pagar à vista com o desconto máximo negociável, parcelar na própria loja e financiar com um
 
 empréstimo pessoal de custo menor. Calculem o valor total pago em cada cenário e organizem os resultados em uma tabela simples, com o custo final de cada caminho lado a lado. Ao ver a diferença entre os cenários escrita na própria letra da família, os adultos entendem sem discurso algum por que a modalidade escolhida importa tanto quanto o preço do produto.`,
-
   `PLANO DE QUITAÇÃO REALISTA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -351,7 +348,6 @@ e tratem esse conjunto de documentos como o centro de comando da reorganização
 imprevistos. Anotem o número na página do plano e só avancem quando todos os adultos da casa concordarem que aquele valor cabe na vida real, sem sacrificar moradia, alimentação e saúde. Em seguida, apliquem o método de ordenação escolhido às dívidas listadas no mapa, projetando mês a mês quando cada uma será encerrada e em que data a última parcela
 
 será paga. Programem os débitos automáticos possíveis, marquem os rituais de revisão no calendário e escrevam as regras de ajuste para meses apertados. Ao final da tarde de trabalho, a família terá sobre a mesa um documento completo e realista, capaz de transformar os próximos meses em uma sequência conhecida de passos, e não em uma nova sequência de sustos.`,
-
   `RECOMEÇAR SEM VERGONHA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -438,5 +434,5 @@ Durante esse encontro, façam um balanço honesto do caminho percorrido, relendo
 
 par de documentos juntos na pasta, como prova permanente de que método, paciência e conversa conjunta funcionam na prática. Definam por fim o primeiro objetivo da nova fase, que será tratado em detalhes no próximo módulo: a construção da reserva de emergência da família. Escolham um valor inicial modesto para a meta e um aporte mensal fixo que caiba com
 
-folga no orçamento já liberado das dívidas. Esse primeiro passo da nova jornada transforma o encerramento de um ciclo longo e difícil em abertura de outro, muito mais tranquilo, no qual a mesma disciplina serena passa a construir segurança em vez de apenas reparar danos. Celebrar esse primeiro aporte, ainda que pequeno, marca simbolicamente a virada completa da história financeira da família.`,
+folga no orçamento já liberado das dívidas. Esse primeiro passo da nova jornada transforma o encerramento de um ciclo longo e difícil em abertura de outro, muito mais tranquilo, no qual a mesma disciplina serena passa a construir segurança em vez de apenas reparar danos. Celebrar esse primeiro aporte, ainda que pequeno, marca simbolicamente a virada completa da história financeira da família.`
 ];

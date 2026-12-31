@@ -449,17 +449,17 @@ O terapeuta que percebe recuos após avanços, nomeia a ambivalência da mudanç
 
 6. AVALIAÇÃO COMO ATO DE RESPEITO COM O TEMPO DO PACIENTE
 
-Neste tópico, você aprende que avaliar o progresso é ato de respeito com o investimento emocional, financeiro e existencial que o paciente faz ao buscar tratamento. O paciente que investe tempo, dinheiro e energia em terapia tem direito de saber se o investimento está produzindo retorno. A avaliação de progresso, feita com seriedade e transparência, é forma ética de prestar contas ao paciente.
+Neste tópico, você aprende que avaliar o progresso é ato de respeito com o investimento emocional, financeiro e existencial que o paciente faz ao buscar tratamento. O paciente que investe tempo, dinheiro e energia em terapia tem direito de saber se o investimento está produzindo retorno. A avaliação de progresso, feita com seriedade e transparência, é forma ética de prestar contas ao
 
-Na prática, revise avanços, limites e próximos passos com transparência ética. Periodicamente, faça balanço com o paciente: o que mudou desde que começamos? O que não mudou? O que precisa ser ajustado? Esses balanços comunicam ao paciente que o terapeuta está pensando sobre o progresso e não apenas conduzindo sessões sem avaliar. O aluno-terapeuta precisa compreender que a avaliação de progresso
+paciente. Na prática, revise avanços, limites e próximos passos com transparência ética. Periodicamente, faça balanço com o paciente: o que mudou desde que começamos? O que permanece igual? O que precisa ser ajustado? Esses balanços comunicam ao paciente que o terapeuta está pensando sobre o progresso e não apenas conduzindo sessões sem avaliar. O aluno-terapeuta precisa compreender que a avaliação de progresso
 
 é também forma de fortalecer a aliança terapêutica. Quando o terapeuta avalia e compartilha os resultados com o paciente, comunica: estou pensando sobre o seu caso, me importo com o seu progresso e quero que o tratamento funcione. Essa postura fortalece a confiança do paciente no terapeuta. Também é importante usar a avaliação como momento de celebrar avanços. O paciente que está
 
-em tratamento há meses pode ter esquecido o quanto melhorou. Quando o terapeuta revisa e mostra: quando você chegou aqui, você não conseguia sair de casa; agora você está trabalhando — esse balanço oferece visão de progresso que a vivência cotidiana não proporciona. A intervenção se torna efetiva quando a avaliação de progresso conduz a conversa honesta sobre o futuro do tratamento.
+em tratamento há meses pode ter esquecido o quanto melhorou. Quando o terapeuta revisa e mostra: quando você chegou aqui, você não conseguia sair de casa; agora você está trabalhando — esse balanço oferece visão de progresso que a vivência cotidiana não proporciona. A intervenção se torna efetiva quando a avaliação de progresso conduz a conversa honesta sobre o futuro do
 
-Se o progresso é sólido, pode ser hora de espaçar sessões ou pensar em encerramento. Se o progresso é parcial, pode ser hora de ajustar o plano. Se não há progresso, pode ser hora de reconsiderar a abordagem ou encaminhar para outro profissional. Em síntese, avaliar o progresso é ato de respeito com o investimento emocional, financeiro e existencial do paciente.
+tratamento. Se o progresso é sólido, pode ser hora de espaçar sessões ou pensar em encerramento. Se o progresso é parcial, pode ser hora de ajustar o plano. Se não há progresso, pode ser hora de reconsiderar a abordagem ou encaminhar para outro profissional. Em síntese, avaliar o progresso é ato de respeito com o investimento emocional, financeiro e existencial do
 
-O terapeuta que avalia com seriedade, compartilha resultados com transparência, celebra avanços e conduz conversa honesta sobre o futuro do tratamento oferece cuidado ético que respeita o paciente. Esse cuidado com Avaliação como ato de sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+paciente. O terapeuta que avalia com seriedade, compartilha resultados com transparência, celebra avanços e conduz conversa honesta sobre o futuro do tratamento oferece cuidado ético que respeita o paciente. Esse cuidado com Avaliação como ato de sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
     },
   ],
 };

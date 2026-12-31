@@ -1,6 +1,6 @@
 // Apostila de Psicanálise — Módulo 5: Relação analítica e manejo.
 export default [
-`O QUE É TRANSFERÊNCIA
+  `O QUE É TRANSFERÊNCIA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -84,11 +84,10 @@ escuta o pedido sem atendê-lo. Inclua ao menos um pedido de contato fora do set
 
 reparação devida da interpretação possível — e por que inverter essa ordem compromete o vínculo. No exemplo da mudança de horário, diferencie um fato observável de duas hipóteses sobre o que a pessoa sentiu. Como reconhecer uma possível falha do profissional? Leia A dinâmica da transferência, de Freud, de 1912, e compare o texto com uma abordagem posterior do vínculo.
 
-Dessa forma, Atividade e leitura — trabalhado aqui a partir de o que é transferência — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que é transferência, o aluno amplia seu repertorio
+Dessa forma, Atividade e leitura — trabalhado aqui a partir de o que é transferência — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de o que é transferência, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o que é transferência, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
-`REAÇÕES DO PROFISSIONAL
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de o que é transferência, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `REAÇÕES DO PROFISSIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -132,7 +131,7 @@ e revisá-las em supervisão. O caderno converte impressão em método — e é,
 
 Uma pergunta útil é: o que ocorreu na sessão antes de eu sentir isso e que outras explicações são possíveis? O profissional pode examinar sua própria participação, sem transformar a emoção em diagnóstico da pessoa. Supervisão e análise pessoal, quando disponíveis, oferecem espaços diferentes para aprofundar a reflexão. É útil separar observação, reação e interpretação: “a pessoa pediu uma resposta”, “senti pressa” e “talvez eu
 
-tema decepcionar” são afirmações de natureza diferente. Essa distinção impede que uma hipótese seja apresentada como fato. Também abre espaço para considerar a perspectiva da pessoa. Ao aprofundar Da reação à hipótese no contexto de reações do profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+tema decepcionar” são afirmações de natureza diferente. Essa distinção impede que uma hipótese seja apresentada como fato. Também abre espaço para considerar a perspectiva da pessoa. Ao aprofundar Da reação à hipótese no contexto de reações do profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 4. EXEMPLO FICTÍCIO
 
@@ -146,7 +145,7 @@ Resgatar promete ser necessário; escutar promete apenas ser útil. A clínica e
 
 o profissional sente urgência de resolver todos os problemas. Antes de prometer o que não pode cumprir, pode acolher a necessidade apresentada, verificar os recursos disponíveis e observar seu impulso em supervisão. A urgência pessoal não define o que o outro precisa nem autoriza decisões sem consentimento. No exemplo, o profissional pode perguntar quais necessidades são mais urgentes e quais recursos estão acessíveis.
 
-Não precisa prometer resolver problemas financeiros, familiares ou de saúde sozinho. Uma resposta compartilhada pode incluir encaminhamento, informação e continuidade do acompanhamento conforme competência. Ao aprofundar Exemplo fictício no contexto de reações do profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+Não precisa prometer resolver problemas financeiros, familiares ou de saúde sozinho. Uma resposta compartilhada pode incluir encaminhamento, informação e continuidade do acompanhamento conforme competência. Ao aprofundar Exemplo fictício no contexto de reações do profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 5. CUIDADO COM FRONTEIRAS
 
@@ -170,13 +169,12 @@ qualquer — tédio, irritação, proteção excessiva, admiração — e decomp
 
 para cada um, o destino correto do impulso: supervisão, análise pessoal, nenhum. Justifique cada destino em uma frase. Por último, redija um parágrafo sobre a diferença entre usar a contratransferência e ser usado por ela, ilustrando com um exemplo fictício de cada caso. O parágrafo deve deixar claro por que a elaboração fora da sessão é a condição do uso dentro dela.
 
-Descreva três explicações possíveis para a pressa sentida no exemplo e uma maneira de preservar a autonomia da pessoa. Para aprofundar, leia Sobre a contratransferência, de Paula Heimann, de 1950, comparando sua perspectiva com a formulação freudiana inicial. Dessa forma, Atividade e leitura — trabalhado aqui a partir de reações do profissional — deixa de ser apenas um conteudo da aula e se transforma em
+Descreva três explicações possíveis para a pressa sentida no exemplo e uma maneira de preservar a autonomia da pessoa. Para aprofundar, leia Sobre a contratransferência, de Paula Heimann, de 1950, comparando sua perspectiva com a formulação freudiana inicial. Dessa forma, Atividade e leitura — trabalhado aqui a partir de reações do profissional — deixa de ser apenas um conteúdo da aula e se transforma em
 
-criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de reações do profissional, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de reações do profissional.
+critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de reações do profissional, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de reações do profissional.
 
-sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em reações do profissional, significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais.`,
-
-`RESISTÊNCIA NO PROCESSO
+sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em reações do profissional, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.`,
+  `RESISTÊNCIA NO PROCESSO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -220,7 +218,7 @@ Pular o primeiro andar é o erro que produz formulações elegantes sobre pacien
 
 conversados considerando transporte, trabalho, cuidado com familiares e os acordos estabelecidos. Uma falha do profissional ou uma intervenção invasiva pode produzir afastamento. A escuta ética inclui revisar o próprio comportamento antes de atribuir o impasse exclusivamente ao paciente. Se uma sessão é difícil de frequentar por transporte ou jornada de trabalho, rever horários pode ser mais útil do que interpretar a ausência. Da mesma forma.
 
-uma pergunta insensível pode provocar silêncio. Examinar essas condições não impede investigar sentidos, mas impede que a teoria substitua os fatos. Dessa forma, A participação do enquadre — trabalhado aqui a partir de resistência no processo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+uma pergunta insensível pode provocar silêncio. Examinar essas condições não impede investigar sentidos, mas impede que a teoria substitua os fatos. Dessa forma, A participação do enquadre — trabalhado aqui a partir de resistência no processo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 4. EXEMPLO FICTÍCIO
 
@@ -234,7 +232,7 @@ a pressa do analista — e o paciente paga por ela. Por fim, o retorno posterior
 
 O profissional pode reconhecer a escolha e perguntar se há algo de que ela precisa para se sentir mais confortável. Insistir para obter detalhes ou interpretar o silêncio como prova de recalque reduziria sua autonomia. Ao respeitar a escolha de mudar de assunto, o profissional preserva a possibilidade de retomar o tema mais tarde, se a pessoa desejar. Uma frase simples pode
 
-reconhecer o limite: “Podemos falar de outra coisa agora”. Isso não encerra a atenção à segurança quando houver sinais de risco. Dessa forma, Exemplo fictício — trabalhado aqui a partir de resistência no processo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+reconhecer o limite: “Podemos falar de outra coisa agora”. Isso não encerra a atenção à segurança quando houver sinais de risco. Dessa forma, Exemplo fictício — trabalhado aqui a partir de resistência no processo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. SUPERVISÃO E FLEXIBILIDADE
 
@@ -248,7 +246,7 @@ deste ponto" é uma das mais produtivas de qualquer supervisão. Quem a esconde 
 
 onde esse rumo se verifica e se corrige. Quando um impasse persiste, supervisão pode ajudar a distinguir hipótese teórica, dificuldade prática e limite do atendimento. A intervenção pode incluir esclarecer o enquadre, reparar uma falha ou avaliar outro recurso de cuidado. Não há obrigação de transformar toda pausa em material interpretativo. Na supervisão, apresente o impasse sem identificar a pessoa desnecessariamente e descreva o que
 
-você fez e como ela respondeu. Procure alternativas, incluindo reparação e adaptação do atendimento. A pergunta é se o cuidado está atendendo à pessoa, não como obter obediência a uma técnica. A compreensao de Supervisão e flexibilidade em resistência no processo nao se esgota na teoria: ela se confirma na repeticao orientada da pratica, na supervisao cuidadosa e na revisao constante das proprias condutas adotadas.
+você fez e como ela respondeu. Procure alternativas, incluindo reparação e adaptação do atendimento. A pergunta é se o cuidado está atendendo à pessoa, não como obter obediência a uma técnica. A compreensão de Supervisão e flexibilidade em resistência no processo não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.
 
 6. ATIVIDADE E LEITURA
 
@@ -260,11 +258,10 @@ o que já foi tentado, hipóteses concorrentes em três famílias. O texto deve 
 
 distinguir os dois usos — por exemplo, em que ponto da investigação o termo pode ser empregado. Liste quatro razões diferentes para uma falta e identifique quais informações ainda seriam necessárias. Escreva uma resposta respeitosa para a pessoa que prefere mudar de assunto. Leia Recordar, repetir e elaborar, de Freud, de 1914, observando como a noção de resistência aparece no
 
-contexto da obra. Dessa forma, Atividade e leitura — trabalhado aqui a partir de resistência no processo — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de resistência no processo, o aluno amplia seu
+contexto da obra. Dessa forma, Atividade e leitura — trabalhado aqui a partir de resistência no processo — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de resistência no processo, o aluno amplia seu
 
-repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de resistência no processo, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
-
-`INTERVENIR É DIFERENTE DE EXPLICAR TUDO
+repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de resistência no processo, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`,
+  `INTERVENIR É DIFERENTE DE EXPLICAR TUDO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -308,7 +305,7 @@ em escala pequena, o método inteiro da psicanálise aplicada a si mesma. Por fi
 
 Considere a aliança, a segurança, a intensidade emocional e a capacidade de a pessoa refletir naquele instante. Depois de intervir, escute a resposta: se ela não reconhece a hipótese, não insista para provar que está certa; reveja-a. Depois de uma intervenção, observe não apenas concordância verbal, mas também se a pessoa teve espaço para perguntar, discordar ou retomar seu relato.
 
-Algumas pessoas concordam por receio de contrariar uma autoridade. Isso torna ainda mais importante explicitar que a hipótese pode estar equivocada. Dessa forma, Tempo e resposta — trabalhado aqui a partir de intervenir é diferente de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+Algumas pessoas concordam por receio de contrariar uma autoridade. Isso torna ainda mais importante explicitar que a hipótese pode estar equivocada. Dessa forma, Tempo e resposta — trabalhado aqui a partir de intervenir é diferente de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 4. EXEMPLO FICTÍCIO
 
@@ -322,7 +319,7 @@ perguntar primeiro o que, na própria conduta, o produz ou o alimenta. É a perg
 
 relata medo de discordar do analista e também descreve dificuldade de discordar no trabalho. Uma formulação possível seria perguntar se ela percebe alguma semelhança entre as situações. Antes disso, importa verificar se algo no comportamento do profissional a fez sentir-se intimidada. A resposta dela orientará o próximo passo. No caso da dificuldade de discordar, o profissional pode revisar seu tom de voz e o modo
 
-como reagiu anteriormente. Se houve uma atitude intimidante, cabe reconhecê-la. Uma comparação com o trabalho só é útil se não apagar esse possível acontecimento na própria sessão. Ao aprofundar Exemplo fictício no contexto de intervenir é diferente de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+como reagiu anteriormente. Se houve uma atitude intimidante, cabe reconhecê-la. Uma comparação com o trabalho só é útil se não apagar esse possível acontecimento na própria sessão. Ao aprofundar Exemplo fictício no contexto de intervenir é diferente de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
 5. NÃO CAUSAR DANO
 
@@ -336,7 +333,7 @@ verdade teórica e preservar a pessoa, preserva-se a pessoa — a verdade, se fo
 
 Interpretações não substituem orientações de segurança diante de risco nem autorizam pressionar alguém a relatar trauma. Na dúvida, pode ser melhor permanecer na escuta, verificar a compreensão ou buscar supervisão. Intervenções dependem de formação e de respeito às competências legais do profissional. Na presença de desorganização intensa, violência em curso ou risco imediato, pode ser necessário priorizar apoio concreto. Uma interpretação pode esperar.
 
-a segurança não. Busque supervisão para aprimorar o raciocínio, mas acione a rede urgente sem atraso quando o contexto exigir. Dessa forma, Não causar dano — trabalhado aqui a partir de intervenir é diferente de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+a segurança não. Busque supervisão para aprimorar o raciocínio, mas acione a rede urgente sem atraso quando o contexto exigir. Dessa forma, Não causar dano — trabalhado aqui a partir de intervenir é diferente de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 6. ATIVIDADE E LEITURA
 
@@ -346,13 +343,12 @@ anote o fundamento observável e o efeito que produziu no material seguinte. O e
 
 qualquer momento de qualquer tratamento. Por último, redija um parágrafo sobre a diferença entre dizer a verdade teórica e preservar a pessoa, tomando como exemplo uma interpretação que você formularia mas adiaría. Justifique o adiamento em termos de aliança, tempo e risco — mostrando que adiar também é intervir. Transforme a frase categórica “você não discorda porque teme ser abandonado” em uma pergunta aberta.
 
-Como responder se a pessoa discordar? Leia Construções em análise, de Freud, de 1937, e discuta a diferença entre uma construção fundamentada e uma certeza imposta. Dessa forma, Atividade e leitura — trabalhado aqui a partir de intervenir é diferente de — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura.
+Como responder se a pessoa discordar? Leia Construções em análise, de Freud, de 1937, e discuta a diferença entre uma construção fundamentada e uma certeza imposta. Dessa forma, Atividade e leitura — trabalhado aqui a partir de intervenir é diferente de — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura.
 
-o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de intervenir é diferente de, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em intervenir é diferente de.
+o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de intervenir é diferente de, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Atividade e leitura, como se faz em intervenir é diferente de.
 
-significa construir uma base solida para as proximas etapas da formacao, pois cada conceito aqui consolidado sera retomado, ampliado e aplicado em situacoes reais. Esse aprofundamento em Atividade e leitura dentro de intervenir é diferente de tambem protege o aluno de generalizacoes apressadas, pois cada observacao passa a nascer de criterios claros, de escuta atenta e de registro cuidadoso das situacoes vividas.`,
-
-`PARA QUE SERVE A SUPERVISÃO
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de intervenir é diferente de também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.`,
+  `PARA QUE SERVE A SUPERVISÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -368,7 +364,7 @@ o benefício preventivo do dispositivo — que é, exatamente, pensar o trabalho
 
 conduzido por pessoa qualificada, no qual se examinam hipóteses, intervenções, limites e aspectos éticos. Não substitui formação, responsabilidade individual ou atendimento de urgência. Seu objetivo é ampliar a compreensão e a qualidade do cuidado, não obter uma receita infalível. A supervisão pode ser individual ou em grupo e deve ter condições claras de confidencialidade, competência e responsabilidade. É importante saber quem participa.
 
-quais informações são necessárias e que procedimentos a instituição adota. A hierarquia de formação não elimina o direito de questionar uma orientação inadequada. Ao aprofundar Para que serve a no contexto de para que serve a, o aluno amplia seu repertorio de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado.
+quais informações são necessárias e que procedimentos a instituição adota. A hierarquia de formação não elimina o direito de questionar uma orientação inadequada. Ao aprofundar Para que serve a supervisão, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo.
 
 2. COMO APRESENTAR UM CASO
 
@@ -382,7 +378,7 @@ intervenções, minhas hipóteses e dúvidas. O que não couber nos blocos, ou p
 
 os fatos relevantes, as intervenções realizadas e suas dúvidas. Diferencie o que a pessoa relatou daquilo que você interpretou. Compartilhe apenas informações necessárias, retire identificadores sempre que possível e observe consentimento, regras institucionais, sigilo e legislação aplicável. Em exemplos de estudo, prefira casos fictícios. Dados aparentemente indiretos, como local de trabalho, datas e composição familiar, podem identificar alguém quando combinados. Por isso, trocar apenas o
 
-nome pode não ser suficiente. Considere a finalidade da discussão, a minimização das informações e as regras legais, profissionais e institucionais. Dessa forma, Como apresentar um caso — trabalhado aqui a partir de para que serve a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+nome pode não ser suficiente. Considere a finalidade da discussão, a minimização das informações e as regras legais, profissionais e institucionais. Dessa forma, Como apresentar um caso — trabalhado aqui a partir de para que serve a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 3. APRENDER COM O IMPASSE
 
@@ -396,7 +392,7 @@ supervisão produtiva — e os profissionais experientes a reconhecem como sinal
 
 reações intensas, interrupções ou necessidade de encaminhamento. O supervisor também pode oferecer leituras alternativas e apontar situações em que o próprio serviço precisa ser revisto. Discordâncias devem ser discutidas sem hierarquia transformar uma hipótese em ordem incontestável. Uma apresentação útil inclui também o que ainda não se sabe e alternativas não psicanalíticas relevantes. O supervisor pode perguntar como o profissional chegou à
 
-hipótese e quais respostas da pessoa apoiam ou questionam a intervenção. Essa prática reduz a tendência de defender uma conclusão pronta. Dessa forma, Aprender com o impasse — trabalhado aqui a partir de para que serve a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+hipótese e quais respostas da pessoa apoiam ou questionam a intervenção. Essa prática reduz a tendência de defender uma conclusão pronta. Dessa forma, Aprender com o impasse — trabalhado aqui a partir de para que serve a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 4. CUIDADO COM QUEM CUIDA
 
@@ -410,7 +406,7 @@ estará sem recursos para construí-las. Por fim, cuidar de quem cuida não é c
 
 interferem na disponibilidade para escutar. Análise pessoal pode integrar o percurso de formação, mas não deve ser imposta como solução única para dificuldades profissionais. Identificar esgotamento e buscar apoio é parte de uma atuação responsável. Cuidar do profissional inclui reconhecer limites, procurar apoio e ajustar condições de trabalho quando possível. Não é correto responsabilizar apenas o indivíduo por problemas de sobrecarga institucional.
 
-A análise pessoal, quando escolhida e disponível, tem finalidade diferente da supervisão e deve preservar a privacidade. Dessa forma, Cuidado com quem cuida — trabalhado aqui a partir de para que serve a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional.
+A análise pessoal, quando escolhida e disponível, tem finalidade diferente da supervisão e deve preservar a privacidade. Dessa forma, Cuidado com quem cuida — trabalhado aqui a partir de para que serve a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
 
 5. EXEMPLO FICTÍCIO
 
@@ -436,7 +432,7 @@ Marque com honestidade os pontos deficitários e escreva, para cada um, um gesto
 
 A classificação das perguntas é, ela mesma, um exercício de clareza sobre o que a supervisão pode oferecer. Monte uma apresentação fictícia de caso em cinco linhas: demanda, contexto, intervenção, resposta e dúvida, sem dados identificáveis. Que informações não deveriam ser compartilhadas? Consulte as orientações éticas de sua instituição e leia Análise terminável e interminável, de Freud, de 1937, sobre limites do trabalho analítico.
 
-Dessa forma, Atividade e leitura — trabalhado aqui a partir de para que serve a — deixa de ser apenas um conteudo da aula e se transforma em criterio permanente de qualidade para a leitura, o planejamento e a conducao do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de para que serve a, o aluno amplia seu repertorio
+Dessa forma, Atividade e leitura — trabalhado aqui a partir de para que serve a — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Atividade e leitura no contexto de para que serve a, o aluno amplia seu repertório
 
-de leitura da realidade clinica e passa a reconhecer com mais clareza padroes, riscos e oportunidades de intervencao em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de para que serve a, sustenta uma pratica mais consistente, porque organiza a observacao, orienta a escuta e favorece decisoes tecnicas melhor fundamentadas ao longo de todo o atendimento profissional.`
+de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Atividade e leitura, no estudo de para que serve a, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional.`
 ];

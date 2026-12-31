@@ -2,13 +2,13 @@
 // Formato reduzido (título + parágrafo de ~6 linhas) — expansão posterior
 // para o critério completo (6 tópicos × 5 parágrafos, ≥1200 palavras).
 export default [
-`CLARIFICAÇÃO DE VALORES
+  `CLARIFICAÇÃO DE VALORES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DIREÇÕES ESCOLHIDAS DE VIDA
 
-Valores — direções escolhidas de vida — são o norte da ação comprometida. A aula apresenta métodos de clarificação de valores, exercícios de elucidação e diferenciação entre valores herdados e escolhidos. Valores claros orientam vidas — e vidas orientadas realizam mais. Valores — direções escolhidas de vida — são o norte da ação comprometida. Essa é a definição inaugural do texto-base, e sua imagem
+Valores — direções escolhidas de vida — são o norte da ação comprometida. A aula apresenta métodos de clarificação de valores, exercícios de elucidação e diferenciação entre valores herdados e escolhidos. Valores claros orientam vidas — e vidas orientadas realizam mais. Registro cuidadoso sustenta decisões clínicas com método com critério ao longo do tempo. Essa é a definição inaugural do texto-base, e sua imagem
 
 — o norte — é o conceito que a aula inteira desenha: o valor como a direção que orienta manhã e movimento. A direção é o primeiro elemento: o valor não é um ponto de chegada, e sim um rumo que se habita — ser um pai presente, viver com honestidade, cuidar com generosidade. A escolha é o segundo: a direção é eleita pela pessoa.
 
@@ -64,7 +64,7 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. VIDAS ORIENTADAS REALIZAM MAIS
 
-Valores claros orientam vidas — e vidas orientadas realizam mais. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a clareza do norte é o que converte movimento em realização. A orientação se verifica nos sinais: a semana desenhada pelas direções declaradas, e não pelas urgências alheias —; a decisão difícil
+Limites claros protegem o atendimento realizado ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a clareza do norte é o que converte movimento em realização. A orientação se verifica nos sinais: a semana desenhada pelas direções declaradas, e não pelas urgências alheias —; a decisão difícil
 
 tomada pelo rumo, e não pelo alívio imediato —; e a sensação de coerência entre a vida vivida e a vida escolhida. Cada sinal corresponde a um método funcionando: o norte explicitado, a autoria assumida, a hierarquia declarada. Note que a tese fecha o arco com o hexágono: os valores são o processo ativo que orienta — e a sua
 
@@ -89,13 +89,13 @@ leitura no contexto de clarificação de valores, o aluno amplia seu repertório
 decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em clarificação de valores, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de clarificação de valores também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em clarificação de valores que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`VALORES E METAS: DIFERENÇAS PRÁTICAS
+  `VALORES E METAS: DIFERENÇAS PRÁTICAS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. DIREÇÕES CONTÍNUAS, MARCOS ALCANÇÁVEIS
 
-Valores são direções contínuas da vida; metas, marcos alcançáveis ao longo do caminho. A aula diferencia os dois conceitos, trabalha erros comuns de confusão e apresenta a tradução de valores em metas concretas e verificáveis. Distinção clara orienta planejamento — e planejamento orientado realiza direções de vida. Valores são direções contínuas da vida; metas, marcos alcançáveis ao longo do caminho.
+Valores são direções contínuas da vida; metas, marcos alcançáveis ao longo do caminho. A aula diferencia os dois conceitos, trabalha erros comuns de confusão e apresenta a tradução de valores em metas concretas e verificáveis. Distinção clara orienta planejamento — e planejamento orientado realiza direções de vida. Decisões fundamentadas protegem o processo terapêutico acompanhado com método ao longo do tempo.
 
 A direção contínua é o primeiro polo: o valor como rumo sem termo — "ser um pai presente" não se conclui nunca, porque a cada dia a presença se exerce de novo. O marco alcançável é o segundo polo: a meta como ponto datado do caminho — "ligar para o meu pai toda terça de manhã, por um mês" —
 
@@ -151,7 +151,7 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 5. PLANEJAMENTO ORIENTADO REALIZA DIREÇÕES
 
-Distinção clara orienta planejamento — e planejamento orientado realiza direções de vida. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a clareza gramatical é a condição do planejamento que realiza. A realização se verifica nos sinais: os marcos atingidos sem o vazio do "e agora?" — a direção permanecendo por trás de cada etapa —.
+Teoria orienta a prática cotidiana realizada com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: a clareza gramatical é a condição do planejamento que realiza. A realização se verifica nos sinais: os marcos atingidos sem o vazio do "e agora?" — a direção permanecendo por trás de cada etapa —.
 
 as direções habitadas sem a frustração do prazo impossível —; e a semana desenhada com os dois polos no seu lugar. Cada sinal corresponde a um polo bem tratado: a direção nomeada, o marco datado. Note que a tese fecha o arco com a clarificação: os valores claros da aula anterior encontram aqui a sua gramática executável. Para o aluno.
 
@@ -176,27 +176,27 @@ e leitura no contexto de valores e metas: diferenças, o aluno amplia seu repert
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de valores e metas: diferenças também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de valores e metas: diferenças.
 
 sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em valores e metas: diferenças que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PLANEJAMENTO DE AÇÕES
+  `PLANEJAMENTO DE AÇÕES
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. A ENGENHARIA DA VIDA ESCOLHIDA
 
-Ação comprometida se planeja: ações pequenas, proporcionais, conectadas a valores, com contornos de obstáculos. A aula apresenta roteiros de planejamento de ação, formação de planos de comportamento e integração com rotinas. Planejar ações é a engenharia da vida escolhida — e vidas escolhidas constroem-se passo a passo. Planejar ações é a engenharia da vida escolhida — e vidas escolhidas constroem-se
+Ação comprometida se planeja: ações pequenas, proporcionais, conectadas a valores, com contornos de obstáculos ao longo do tempo. A aula apresenta roteiros de planejamento de ação, formação de planos de comportamento e integração com rotinas com critério. Planejar ações é a engenharia da vida escolhida — e vidas escolhidas constroem-se passo a passo. Ajustar é sinal de prática viva — e
 
-passo a passo. Essa é a tese de fechamento do texto-base, antecipada aqui como a tese inaugural da aula: a ação comprometida é uma obra de engenharia, e o planejamento é a sua planta. A engenharia é a primeira imagem: como a ponte não se constrói por entusiasmo, a vida escolhida não se constrói por intenção — constrói-se por planta.
+práticas vivas respondem com precisão ao que encontram. Essa é a tese de fechamento do texto-base, antecipada aqui como a tese inaugural da aula: a ação comprometida é uma obra de engenharia, e o planejamento é a sua planta. A engenharia é a primeira imagem: como a ponte não se constrói por entusiasmo, a vida escolhida não se constrói por
 
-medida e sequência de passos. Os passos são a segunda imagem: a obra se compõe de gestos pequenos e executáveis — a ligação feita, a página escrita, a conversa realizada — cada um verificável no seu dia. A vida escolhida é o terceiro elemento: a obra tem dono e destino — os valores claros das aulas anteriores são o projeto
+intenção — constrói-se por planta. medida e sequência de passos. Os passos são a segunda imagem: a obra se compõe de gestos pequenos e executáveis — a ligação feita, a página escrita, a conversa realizada — cada um verificável no seu dia. A vida escolhida é o terceiro elemento: a obra tem dono e destino — os valores claros das
 
-da construção. Note que a imagem protege de dois erros simétricos: a intenção sem planta — o valor declarado que nunca vira semana — e a planta sem projeto — a lista de tarefas sem a direção que as ordena. A engenharia é a planta a serviço do projeto. Para o aluno, a pergunta inaugural diante do valor declarado é
+aulas anteriores são o projeto da construção. Note que a imagem protege de dois erros simétricos: a intenção sem planta — o valor declarado que nunca vira semana — e a planta sem projeto — a lista de tarefas sem a direção que as ordena. A engenharia é a planta a serviço do projeto. Para o aluno, a pergunta inaugural
 
-a da planta: que passos concretos constroem esta direção — nesta semana, com estas mãos? Por fim, o planejamento ensina que a vida escolhida se constrói por engenharia: planta, medida e passo — a intenção vira obra pelo desenho. Dessa forma, A engenharia da vida — trabalhado aqui a partir de planejamento de ações — deixa de ser apenas um
+diante do valor declarado é a da planta: que passos concretos constroem esta direção — nesta semana, com estas mãos? Por fim, o planejamento ensina que a vida escolhida se constrói por engenharia: planta, medida e passo — a intenção vira obra pelo desenho. Dessa forma, A engenharia da vida escolhida deixa de ser apenas um conteúdo da aula e
 
-conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar A engenharia da vida no contexto de planejamento de ações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
+se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar A engenharia da vida escolhida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente.
 
 2. AÇÕES PEQUENAS E PROPORCIONAIS
 
-Ação comprometida se planeja: ações pequenas, proporcionais, conectadas a valores, com contornos de obstáculos. Essa é a enumeração inaugural do texto-base, e seus quatro qualificadores formam o padrão da ação bem planejada. Pequenas é o primeiro qualificador: a ação dimensionada para caber no dia real — a ligação de dez minutos, não a conversa perfeita de três horas — o tamanho que a vida sustenta.
+Escuta protege o vínculo de forma consistente com registro cuidadoso ao longo do tempo. Essa é a enumeração inaugural do texto-base, e seus quatro qualificadores formam o padrão da ação bem planejada. Pequenas é o primeiro qualificador: a ação dimensionada para caber no dia real — a ligação de dez minutos, não a conversa perfeita de três horas — o tamanho que a vida sustenta.
 
 Proporcionais é o segundo: a ação calibrada pela janela e pelos recursos do momento — nem a dose insignificante que não move, nem a dose heroica que abandona na segunda semana. Conectadas a valores é o terceiro: cada ação declara a direção que serve — a ligação à presença, a página à aprendizagem — o fio entre o gesto e o norte.
 
@@ -210,17 +210,17 @@ Esse cuidado com Ações pequenas e proporcionais, no estudo de planejamento de 
 
 3. ROTEIROS DE PLANEJAMENTO DE AÇÃO
 
-A aula apresenta roteiros de planejamento de ação, e este tópico os detalha na sequência executável do ciclo semanal. O roteiro percorre os seus tempos: a direção revisitada — o valor da semana nomeado —; as ações desenhadas — os passos pequenos com os quatro qualificadores aplicados —; o calendário instalado — cada ação com o seu dia e a sua hora de ancoragem —.
+A aula apresenta roteiros de planejamento de ação, e este tópico os detalha na sequência executável do ciclo semanal. O roteiro percorre os seus tempos: a direção revisitada — o valor da semana nomeado —; as ações desenhadas — os passos pequenos com os quatro qualificadores aplicados —; o calendário instalado — cada ação com o seu dia e a sua hora de
 
-e a revisão da semana anterior — o que foi feito, o que encontrou obstáculo, o que se redesenha. Cada tempo tem o seu gesto: revisitar orienta; desenhar dimensiona; instalar agenda; revisar aprende. Note que o roteiro é o mesmo ciclo da solução de problemas da DBT em versão semanal de vida: gerar, avaliar, testar e revisar — a engenharia da ação com
+ancoragem —. e a revisão da semana anterior — o que foi feito, o que encontrou obstáculo, o que se redesenha. Cada tempo tem o seu gesto: revisitar orienta; desenhar dimensiona; instalar agenda; revisar aprende. Note que o roteiro é o mesmo ciclo da solução de problemas da DBT em versão semanal de vida: gerar, avaliar, testar e revisar — a engenharia da
 
-o método de mudança como a sua máquina. Os dois cursos convergem no ciclo. Para o aluno, o plano declara o roteiro da semana: a direção, as ações qualificadas, o calendário e a revisão desenhados — o ciclo tornado rotina. Por fim, os roteiros ensinam que planejar é um ciclo semanal: revisitar, desenhar, instalar e revisar — a obra avança pela planta revisada. Dessa forma.
+ação com o método de mudança como a sua máquina. Os dois cursos convergem no ciclo. Para o aluno, o plano declara o roteiro da semana: a direção, as ações qualificadas, o calendário e a revisão desenhados — o ciclo tornado rotina. Por fim, os roteiros ensinam que planejar é um ciclo semanal: revisitar, desenhar, instalar e revisar — a obra avança pela
 
-Roteiros de planejamento de — trabalhado aqui a partir de planejamento de ações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Roteiros de planejamento de no contexto de planejamento de ações, o aluno amplia seu repertório de leitura da realidade clínica e
+planta revisada. Dessa forma. Esse cuidado com Roteiros de planejamento de ação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado de forma consistente com registro cuidadoso ao longo do tempo. Ao aprofundar Roteiros de planejamento de ação, o aluno amplia seu repertório de leitura da realidade clínica e
 
-passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Roteiros de planejamento de, no estudo de planejamento de ações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Roteiros de planejamento de, como se faz em
+passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em Roteiros de planejamento de ação significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática com método de forma consistente. Investir tempo em Roteiros de planejamento de ação
 
-planejamento de ações, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Roteiros de planejamento de dentro de planejamento de ações também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Roteiros de planejamento de ação também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas ao longo do tempo.
 
 4. INTEGRAÇÃO COM ROTINAS
 
@@ -238,17 +238,17 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 5. PASSO A PASSO, A VIDA SE CONSTRÓI
 
-Vidas escolhidas constroem-se passo a passo — a conclusão da tese, e este tópico a formula como a síntese da aula: a acumulação é o mecanismo da realização. A acumulação se verifica nos sinais: os passos pequenos executados que, somados, redesenham a semana —; a direção que deixa de ser declaração e vira a biografia dos gestos —; e a vida que a pessoa reconhece
+Vidas escolhidas constroem-se passo a passo — a conclusão da tese, e este tópico a formula como a síntese da aula: a acumulação é o mecanismo da realização. A acumulação se verifica nos sinais: os passos pequenos executados que, somados, redesenham a semana —; a direção que deixa de ser declaração e vira a biografia dos gestos —; e a vida que a pessoa
 
-como a sua, porque foi construída pelas suas mãos. Cada sinal corresponde a um qualificador funcionando: a ação pequena sustentada, a proporcional calibrada, a conectada orientada, a contornada resiliente. Note que a tese fecha o arco com os valores: o norte claro da clarificação e os marcos datados da distinção encontram aqui a sua execução semanal. A aula seguinte desenha os obstáculos que a obra
+reconhece como a sua, porque foi construída pelas suas mãos. Cada sinal corresponde a um qualificador funcionando: a ação pequena sustentada, a proporcional calibrada, a conectada orientada, a contornada resiliente. Note que a tese fecha o arco com os valores: o norte claro da clarificação e os marcos datados da distinção encontram aqui a sua execução semanal. A aula seguinte desenha os obstáculos que
 
-encontrará — e o plano para atravessá-los. Para o aluno, a verificação final é a da obra: as ações deste caso estão ancoradas nas rotinas — com a semana orientada correspondente? Por fim, os passos constroem e fecham a aula ligando planta a vida: planejar é construir passo a passo — a vida escolhida é a soma das ações comprometidas. Dessa forma, Passo a passo.
+a obra encontrará — e o plano para atravessá-los. Para o aluno, a verificação final é a da obra: as ações deste caso estão ancoradas nas rotinas — com a semana orientada correspondente? Por fim, os passos constroem e fecham a aula ligando planta a vida: planejar é construir passo a passo — a vida escolhida é a soma das ações comprometidas. A vida
 
-a — trabalhado aqui a partir de planejamento de ações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Passo a passo, a no contexto de planejamento de ações, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
+se constrói assim. a — trabalhado aqui a partir de planejamento de ações — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Passo a passo, a vida se constrói, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer
 
-com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Passo a passo, a, no estudo de planejamento de ações, sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Passo a passo, a, como se faz em planejamento de ações.
+com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Passo a passo, a vida se constrói sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas de forma consistente com registro cuidadoso ao longo do tempo. Investir tempo em Passo a passo, a vida se constrói ao longo do
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Passo a passo, a dentro de planejamento de ações também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+tempo. significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Passo a passo, a vida se constrói também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas com método.
 
 6. ATIVIDADE E LEITURA
 
@@ -263,13 +263,13 @@ Esse cuidado com Atividade e leitura, no estudo de planejamento de ações, sust
 pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de planejamento de ações também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em
 
 planejamento de ações que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário. A compreensão de Atividade e leitura em planejamento de ações não se esgota na teoria: ela se confirma na repetição orientada da prática, na supervisão cuidadosa e na revisão constante das próprias condutas adotadas.`,
-`BARREIRAS À AÇÃO COMPROMETIDA
+  `BARREIRAS À AÇÃO COMPROMETIDA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. BARREIRAS PREVISTAS E TRABALHADAS
 
-Medo, preguiça cognitiva, evitação, desânimo — barreiras à ação comprometida são previstas e trabalhadas. A aula apresenta mapeamento de barreiras, estratégias de enfrentamento e o uso da aceitação como alavanca de ação. Barreiras conhecidas não surpreendem — e não surpreender já é meio caminho. Medo, preguiça cognitiva, evitação, desânimo — barreiras à ação comprometida são previstas e trabalhadas. Essa é a enumeração inaugural do texto-base.
+Medo, preguiça cognitiva, evitação, desânimo — barreiras à ação comprometida são previstas e trabalhadas. A aula apresenta mapeamento de barreiras, estratégias de enfrentamento e o uso da aceitação como alavanca de ação. Barreiras conhecidas não surpreendem — e não surpreender já é meio caminho. Revisar condutas com honestidade fortalece a competência técnica com método ao longo do tempo. Essa é a enumeração inaugural do texto-base.
 
 e seus quatro obstáculos formam o mapa de terreno da engenharia da aula anterior. O medo é a primeira barreira: o receio do resultado, do julgamento, da própria experiência que a ação provocará — a ativação que pede a fuga antes do primeiro passo. A preguiça cognitiva é a segunda: o custo mental do esforço — a mente que adia o gesto
 
@@ -313,29 +313,29 @@ sustenta uma prática mais consistente, porque organiza a observação, orienta 
 
 O uso da aceitação como alavanca de ação completa o texto-base, e este tópico desenha a articulação central: como a abertura à experiência destrava o comportamento que o medo travava. A alavanca opera pelo mecanismo da aula de aceitação: a experiência temida — a ativação, a vergonha, a incerteza — é contatada com disposição, e não combatida — e a energia que a
 
-luta consumia fica disponível para o passo. A sequência é a da síntese dialética aplicada à ação: aceitar o que se sente — a ativação presente, notada e hospedada — para mudar o que se faz — o passo dado apesar dela, em direção ao valor. Cada travessia completa é uma prova experiencial: o medo atravessado ensina ao sistema que a experiência é suportável —
+luta consumia fica disponível para o passo. A sequência é a da síntese dialética aplicada à ação: aceitar o que se sente — a ativação presente, notada e hospedada — para mudar o que se faz — o passo dado apesar dela, em direção ao valor. Cada travessia completa é uma prova experiencial: o medo atravessado ensina ao sistema que a experiência é
 
-e a próxima ação encontra menos resistência. Note que a alavanca resolve o aparente paradoxo do módulo: a aceitação — o processo receptivo — é o que alimenta o processo mais ativo. Abrir-se para agir: a receptividade é a condição da ação comprometida, e não o seu oposto. Para o aluno, o desenho declara: a experiência temida de cada ação bloqueada, a abertura correspondente e
+suportável — e a próxima ação encontra menos resistência. Note que a alavanca resolve o aparente paradoxo do módulo: a aceitação — o processo receptivo — é o que alimenta o processo mais ativo. Abrir-se para agir: a receptividade é a condição da ação comprometida, e não o seu oposto. Para o aluno, o desenho declara: a experiência temida de cada ação bloqueada,
 
-o passo destravado — a alavanca tornada sequência clínica. Por fim, a alavanca ensina que aceitar destrava agir: a experiência hospedada libera o passo — a receptividade é a engenharia da ação. Dessa forma, Aceitação como alavanca de — trabalhado aqui a partir de barreiras à ação comprometida — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade
+a abertura correspondente e o passo destravado — a alavanca tornada sequência clínica. Por fim, a alavanca ensina que aceitar destrava agir: a experiência hospedada libera o passo — a receptividade é a engenharia da ação. Dessa forma, Aceitação como alavanca de ação deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar Aceitação como alavanca de no contexto de barreiras à ação comprometida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Aceitação como alavanca de, no estudo de barreiras à ação comprometida.
+planejamento e a condução do trabalho profissional. Ao aprofundar Aceitação como alavanca de ação, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método ao longo do tempo. Investir tempo em Aceitação como alavanca de ação com método ao longo do tempo. sustenta uma
 
-sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Aceitação como alavanca de, como se faz em barreiras à ação comprometida, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Esse cuidado com Aceitação como alavanca de ação sustenta uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do atendimento realizado com método com critério ao longo do tempo.
 
 5. NÃO SURPREENDER JÁ É MEIO CAMINHO
 
-Barreiras conhecidas não surpreendem — e não surpreender já é meio caminho. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapeamento é, ele mesmo, metade da travessia. O meio caminho se verifica nos sinais: a barreira encontrada no caminho reconhecida como a prevista — e não como a prova
+Observação metódica reduz riscos desnecessários no atendimento com método de forma consistente com critério. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula: o mapeamento é, ele mesmo, metade da travessia pouco a pouco. O meio caminho se verifica nos sinais: a barreira encontrada no caminho reconhecida como a prevista — e
 
-de que a obra é impossível —; o contorno correspondente acionado sem o pânico da novidade —; e o passo retomado na mesma semana, em vez do abandono do projeto. Cada sinal corresponde a um gesto do mapeamento funcionando: a previsão, o nome, o contorno desenhado. Note que a tese fecha o arco com o planejamento: a planta que incluía
+não como a prova de que a obra é impossível —; o contorno correspondente acionado sem o pânico da novidade —; e o passo retomado na mesma semana, em vez do abandono do projeto ao longo da trajetória. Cada sinal corresponde a um gesto do mapeamento funcionando: a previsão, o nome, o contorno desenhado com calma. Note que a tese
 
-o terreno encontra o terreno incluído — a engenharia estava certa. A aula seguinte desenha o que acontece quando, apesar de tudo, se cai: a persistência e o reengajamento. Para o aluno, a verificação final é a da previsão: as barreiras encontradas neste caso estavam mapeadas — com os contornos acionados sem surpresa? Por fim, o meio caminho fecha a
+fecha o arco com o planejamento: a planta que incluía o terreno encontra o terreno incluído — a engenharia estava certa passo a passo. A aula seguinte desenha o que acontece quando, apesar de tudo, se cai: a persistência e o reengajamento. Para o aluno, a verificação final é a da previsão: as barreiras encontradas neste caso estavam mapeadas —
 
-aula ligando previsão a travessia: conhecer as barreiras é percorrer metade — a outra metade é o enfrentamento desenhado. Dessa forma, Não surpreender já é — trabalhado aqui a partir de barreiras à ação comprometida — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução
+com os contornos acionados sem surpresa? Por fim, o meio caminho fecha a aula ligando previsão a travessia: conhecer as barreiras é percorrer metade — a outra metade é o enfrentamento desenhado. Dessa forma, Não surpreender já é meio caminho deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o
 
-do trabalho profissional. Ao aprofundar Não surpreender já é no contexto de barreiras à ação comprometida, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado com Não surpreender já é, no estudo de barreiras à ação comprometida, sustenta uma prática
+planejamento e a condução do trabalho profissional dia após dia. Ao aprofundar Não surpreender já é meio caminho, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado com Não surpreender já é meio caminho sustenta
 
-mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Não surpreender já é, como se faz em barreiras à ação comprometida, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais.
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo do tempo. Investir tempo em Não surpreender já é meio caminho significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais com método ao longo do tempo.
 
 6. ATIVIDADE E LEITURA
 
@@ -350,13 +350,13 @@ de barreiras à ação comprometida, o aluno amplia seu repertório de leitura d
 técnicas melhor fundamentadas ao longo de todo o atendimento profissional. Investir tempo em Atividade e leitura, como se faz em barreiras à ação comprometida, significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de barreiras à ação comprometida também
 
 protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. É esse conjunto de atenção a Atividade e leitura em barreiras à ação comprometida que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
-`PERSISTÊNCIA E REENGAJAMENTO
+  `PERSISTÊNCIA E REENGAJAMENTO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. REENGAJAR-SE SEMPRE QUE SE CAI
 
-Persistir não é insistência cega — é reengajar-se em valores sempre que se cai. A aula trabalha recaídas de propósito, autocompaixão prática e o ciclo de queda e retomada com exemplos concretos. Persistência madura reengaja sem dramatizar — e reengajamentos sucessivos constroem trajetórias que duram. Persistir não é insistência cega — é reengajar-se em valores sempre que se cai. Essa é a
+Persistir não é insistência cega — é reengajar-se em valores sempre que se cai. A aula trabalha recaídas de propósito, autocompaixão prática e o ciclo de queda e retomada com exemplos concretos. Persistência madura reengaja sem dramatizar — e reengajamentos sucessivos constroem trajetórias que duram. Decisões fundamentadas protegem o processo terapêutico acompanhado de forma consistente ao longo do tempo. Essa é a
 
 tese inaugural do texto-base, e sua distinção — insistência contra reengajamento — é a definição que a aula inteira desenha. A insistência cega é o primeiro polo: a repetição do gesto falho sem exame — o mesmo passo, na mesma dose, no mesmo terreno — a teimosia que confunde a fidelidade ao valor com a fidelidade ao plano. O reengajamento é o
 
@@ -364,9 +364,9 @@ segundo polo: o retorno à direção após a queda — com o exame do que aconte
 
 distinção é a versão aplicada da síntese dialética: aceitar a queda como ela é — sem dramatizar nem negar — para mudar o passo que a próxima tentativa encontrará. A persistência madura é esse ciclo completo. Para o aluno, a pergunta inaugural diante da queda é a do retorno: insistirei no gesto falho — ou reengajarei na direção com o passo redesenhado? Por fim, a
 
-persistência ensina que cair faz parte e retornar é a habilidade: reengajar com exame — a insistência cega é o erro simétrico. Dessa forma, Reengajar-se sempre que se — trabalhado aqui a partir de persistência e reengajamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a leitura, o planejamento e a condução do trabalho profissional.
+persistência ensina que cair faz parte e retornar é a habilidade: reengajar com exame — a insistência cega é o erro simétrico. Investir tempo em Reengajar-se sempre que se cai significa construir uma base sólida para as próximas etapas da formação, pois cada conceito consolidado será retomado, ampliado e aplicado em situações reais de prática de forma consistente com registro cuidadoso ao longo do tempo.
 
-Ao aprofundar Reengajar-se sempre que se no contexto de persistência e reengajamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Esse cuidado constante com Reengajar-se sempre que se em persistência e reengajamento faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
+Ao aprofundar Reengajar-se sempre que se cai, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado com método de forma consistente. Esse cuidado constante com Reengajar-se sempre que se em persistência e reengajamento faz diferença em toda a trajetória profissional do aluno em formação continuada e supervisionada.
 
 2. RECAÍDAS DE PROPÓSITO
 
@@ -400,19 +400,19 @@ significa construir uma base sólida para as próximas etapas da formação, poi
 
 O ciclo de queda e retomada com exemplos concretos completa o texto-base, e este tópico desenha a sequência completa: o ritmo real da obra ao longo do tempo. O ciclo percorre os seus tempos: a construção — os passos comprometidos executados nas semanas boas —; a queda — a recaída com o seu episódio e a sua leitura funcional —; o retorno
 
-— o reengajamento com o passo redesenhado e a dose proporcional —; e a consolidação — a obra retomada com o terreno conhecido, mais resistente à próxima queda. Cada volta do ciclo deixa a construção mais forte — o terreno mapeado pelas quedas anteriores é o terreno dos contornos seguintes. O ciclo não é a falha do plano: é o plano funcionando no tempo real.
+— o reengajamento com o passo redesenhado e a dose proporcional —; e a consolidação — a obra retomada com o terreno conhecido, mais resistente à próxima queda. Cada volta do ciclo deixa a construção mais forte — o terreno mapeado pelas quedas anteriores é o terreno dos contornos seguintes. O ciclo não é a falha do plano: é o plano funcionando
 
-Note que o ciclo tem a sua contabilidade: os reengajamentos sucessivos são o indicador da trajetória — a persistência madura se mede pela contagem dos retornos, e não pela ausência das quedas. A obra que nunca caiu nunca foi construída no terreno real. Para o aluno, o desenho declara: o ciclo completo de um caso com exemplo concreto — construção, queda.
+no tempo real. Note que o ciclo tem a sua contabilidade: os reengajamentos sucessivos são o indicador da trajetória — a persistência madura se mede pela contagem dos retornos, e não pela ausência das quedas. A obra que nunca caiu nunca foi construída no terreno real. Para o aluno, o desenho declara: o ciclo completo de um caso com exemplo concreto —
 
-retorno e consolidação narrados com os gestos de cada tempo. Por fim, o ciclo ensina que a trajetória se constrói em voltas: cair, ler, retornar e consolidar — o ritmo real da vida escolhida. Dessa forma, O ciclo de queda — trabalhado aqui a partir de persistência e reengajamento — deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de
+construção, queda. retorno e consolidação narrados com os gestos de cada tempo. Por fim, o ciclo ensina que a trajetória se constrói em voltas: cair, ler, retornar e consolidar — o ritmo real da vida escolhida. Dessa forma, O ciclo de queda e retomada deixa de ser apenas um conteúdo da aula e se transforma em critério permanente de qualidade para a
 
-qualidade para a leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O ciclo de queda no contexto de persistência e reengajamento, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado. Investir tempo em O ciclo de queda, como se faz em persistência e reengajamento.
+leitura, o planejamento e a condução do trabalho profissional. Ao aprofundar O ciclo de queda e retomada, o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado ao longo do tempo. Investir tempo em O ciclo de queda e retomada com método de forma consistente.
 
-significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O ciclo de queda dentro de persistência e reengajamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas.
+significa construir uma base sólida para as próximas etapas da formação, pois cada conceito aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em O ciclo de queda e retomada também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas de forma consistente.
 
 5. TRAJETÓRIAS QUE DURAM
 
-Persistência madura reengaja sem dramatizar — e reengajamentos sucessivos constroem trajetórias que duram. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo dos valores inteiro. A duração se verifica nos sinais: a direção atravessando anos de ciclos de queda e retorno —; os reengajamentos contados como a prova da trajetória.
+Decisões fundamentadas protegem o processo terapêutico acompanhado com método ao longo do tempo. Essa é a tese de fechamento do texto-base, e este tópico a formula como a síntese da aula e do módulo dos valores inteiro. A duração se verifica nos sinais: a direção atravessando anos de ciclos de queda e retorno —; os reengajamentos contados como a prova da trajetória.
 
 e não as quedas como a sua refutação —; e a vida que a pessoa reconhece como a sua escolhida, construída passo a passo com as voltas do ciclo. Cada sinal corresponde a um tempo do ciclo funcionando no longo prazo. Note que a tese fecha o arco do módulo: da clarificação ao planejamento, das barreiras à persistência — o
 
@@ -436,5 +436,5 @@ no contexto de persistência e reengajamento, o aluno amplia seu repertório de 
 
 aqui consolidado será retomado, ampliado e aplicado em situações reais. Esse aprofundamento em Atividade e leitura dentro de persistência e reengajamento também protege o aluno de generalizações apressadas, pois cada observação passa a nascer de critérios claros, de escuta atenta e de registro cuidadoso das situações vividas. Esse cuidado com Atividade e leitura, no estudo de persistência e reengajamento, sustenta
 
-uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em persistência e reengajamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`,
+uma prática mais consistente, porque organiza a observação, orienta a escuta e favorece decisões técnicas melhor fundamentadas ao longo de todo o atendimento profissional. É esse conjunto de atenção a Atividade e leitura em persistência e reengajamento que diferencia uma atuação apenas intuitiva de uma atuação tecnicamente sustentada, capaz de aprender com cada experiência e de corrigir rotas quando necessário.`
 ];
