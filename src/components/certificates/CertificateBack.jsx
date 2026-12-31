@@ -1,12 +1,21 @@
 import React from 'react';
 import { CERT_W, CERT_H } from '@/pages/AdminCertificateGenerator';
 import { formatDuration } from '@/lib/durationUtils';
+import {
+  WR_ENTITY,
+  getCertificateIdentity,
+  getDefaultCertificateIdentity,
+} from '@/lib/certificateIdentity';
 
 const NAVY = '#1a2d5a';
 const GOLD = '#c9a227';
 const WHITE = '#ffffff';
 
 export default function CertificateBack({ cert, certRef }) {
+  const identity = getCertificateIdentity(cert?.course)
+    || getCertificateIdentity(cert?.courseName)
+    || getDefaultCertificateIdentity();
+  const ACCENT = identity?.colors?.print || GOLD;
   // Carga horária em minutos, exibida como tempo (HH:MM:SS).
   const classMinutes = (cls) => Number(cls.minutes) || (Number(cls.hours) || 0) * 60;
   const totalClassMinutes = cert.classes?.reduce((s, c) => s + classMinutes(c), 0) || 0;
@@ -41,8 +50,11 @@ export default function CertificateBack({ cert, certRef }) {
       {/* Header */}
       <div style={{ position: 'absolute', top: 22, left: 28, right: 28, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <div>
-          <div style={{ fontFamily: "'Cinzel', serif", fontSize: 9, color: GOLD, letterSpacing: 3, textTransform: 'uppercase', fontWeight: 700 }}>Verso do Certificado</div>
+          <div style={{ fontFamily: "'Cinzel', serif", fontSize: 9, color: ACCENT, letterSpacing: 3, textTransform: 'uppercase', fontWeight: 700 }}>{WR_ENTITY.name}</div>
           <div style={{ fontFamily: "'Cinzel', serif", fontSize: 18, color: NAVY, fontWeight: 900, letterSpacing: 2, marginTop: 2, textTransform: 'uppercase' }}>Registro Acadêmico</div>
+          {identity?.tagline && (
+            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: 12, fontStyle: 'italic', color: ACCENT, marginTop: 1 }}>{identity.tagline}</div>
+          )}
         </div>
         <div style={{ textAlign: 'right' }}>
           <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: 13, color: NAVY, letterSpacing: 0.5 }}>{cert.studentName || '—'}</div>
@@ -58,7 +70,7 @@ export default function CertificateBack({ cert, certRef }) {
 
         {/* Left column: class table */}
         <div style={{ flex: '1 1 0', background: WHITE, border: `2px solid ${GOLD}`, borderRadius: 8, padding: 14, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
-          <div style={{ fontFamily: "'Cinzel', serif", fontSize: 10, color: GOLD, fontWeight: 900, textTransform: 'uppercase', letterSpacing: 2, marginBottom: 8 }}>Grade Curricular</div>
+          <div style={{ fontFamily: "'Cinzel', serif", fontSize: 10, fontWeight: 900, textTransform: 'uppercase', letterSpacing: 2, marginBottom: 8, color: ACCENT }}>Grade Curricular</div>
 
           {/* Table header */}
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 65px 65px', gap: 6, borderBottom: `1px solid ${GOLD}`, paddingBottom: 5, marginBottom: 4 }}>

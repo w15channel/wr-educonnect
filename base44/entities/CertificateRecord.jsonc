@@ -52,7 +52,7 @@
     },
     "template_id": {
       "type": "string",
-      "description": "ID do template de certificado usado"
+      "description": "ID do design do Canva usado no certificado do curso (ver CANVA_LINKS_BY_COURSE em src/lib/certificateIdentity.js)"
     },
     "total_hours": {
       "type": "number",

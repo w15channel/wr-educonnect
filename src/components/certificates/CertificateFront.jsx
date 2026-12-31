@@ -2,9 +2,14 @@ import React, { useRef, useState, useCallback, useEffect } from 'react';
 import { CERT_W, CERT_H, makeVerifUrl } from '@/pages/AdminCertificateGenerator';
 import { formatDuration } from '@/lib/durationUtils';
 import { getDefaultCertificateTemplate } from '@/lib/generateReceiptImage';
-import { certificateArtForCourse } from '@/lib/certificateArt';
+import {
+  WR_ENTITY,
+  TCC_OFFICIAL_CERT_BG,
+  getCertificateIdentity,
+  getDefaultCertificateIdentity,
+} from '@/lib/certificateIdentity';
 
-const CERT_BG_HQ = 'https://media.base44.com/images/public/69f55577840a3c93cee191be/c2484fbeb_certificado-concluso_OFICIAL.png';
+const CERT_BG_HQ = TCC_OFFICIAL_CERT_BG;
 
 // v2 key — forces reset when background changes
 const POSITIONS_KEY = 'wr_cert_front_positions_v2';
@@ -107,9 +112,19 @@ function DraggableElement({ id, x, y, onMove, editMode, children, anchor = 'cent
 export default function CertificateFront({ cert, certRef, editMode = false, positions, onPositionsChange, backgroundUrl }) {
   const verifUrl = makeVerifUrl(cert.verificationCode);
 
+  // Identidade do certificado: entidade WR-EDU (azul-marinho/dourado) +
+  // identidade do curso (cor do tema, divisão e lema) resolvidas pelo slug
+  // ou, para registros antigos, pelo nome do curso.
+  const identity = getCertificateIdentity(cert?.course)
+    || getCertificateIdentity(cert?.courseName)
+    || getDefaultCertificateIdentity();
+  const accentPrint = identity?.colors?.print || WR_ENTITY.colors.goldDark;
+  const accent = identity?.colors?.accent || WR_ENTITY.colors.gold;
+  const navy = WR_ENTITY.colors.navy;
+
   // Background priority: explicit backgroundUrl > course-exclusive art >
   // saved AI template > official background.
-  const courseArt = certificateArtForCourse(cert?.course);
+  const courseArt = identity?.art || '';
   const [resolvedBg, setResolvedBg] = useState(backgroundUrl || courseArt || CERT_BG_HQ);
   useEffect(() => {
     if (backgroundUrl) { setResolvedBg(backgroundUrl); return; }
@@ -157,12 +172,31 @@ export default function CertificateFront({ cert, certRef, editMode = false, posi
         }}
       />
 
-      {/* Gratification text */}
+      {/* Gratification text + selo da entidade emissora (WR-EDU) */}
       <DraggableElement id="gratification" editMode={editMode} x={positions.gratification.x} y={positions.gratification.y} onMove={handleMove} anchor="top-center">
+        <div style={{ textAlign: 'center', width: 700, marginBottom: 10 }}>
+          <div style={{
+            fontFamily: "'Cinzel', serif",
+            fontSize: 12,
+            color: navy,
+            fontWeight: 700,
+            letterSpacing: 3,
+            textTransform: 'uppercase',
+            lineHeight: 1.3,
+          }}>
+            {WR_ENTITY.name}
+          </div>
+          <div style={{
+            margin: '6px auto 0',
+            width: 240,
+            height: 2,
+            background: `linear-gradient(90deg, transparent, ${accentPrint}, ${WR_ENTITY.colors.gold}, transparent)`,
+          }} />
+        </div>
         <div style={{
           fontFamily: "'Cormorant Garamond', Georgia, serif",
           fontSize: 22,
-          color: '#1a2d5a',
+          color: navy,
           letterSpacing: 1,
           fontStyle: 'italic',
           lineHeight: 1.4,
@@ -205,16 +239,48 @@ export default function CertificateFront({ cert, certRef, editMode = false, posi
             {cert.bodyText}
           </div>
           {cert.courseName && (
-            <div style={{
-              fontFamily: "'Cinzel', serif",
-              fontSize: 15,
-              color: '#1a2d5a',
-              fontWeight: 700,
-              letterSpacing: 2,
-              textTransform: 'uppercase',
-              marginTop: 10,
-            }}>
-              {cert.courseName}
+            <div style={{ marginTop: 12 }}>
+              {identity?.divisionLabel && (
+                <div style={{
+                  fontFamily: "'Cinzel', serif",
+                  fontSize: 10,
+                  color: WR_ENTITY.colors.goldDark,
+                  fontWeight: 700,
+                  letterSpacing: 3,
+                  textTransform: 'uppercase',
+                }}>
+                  {identity.divisionLabel}
+                </div>
+              )}
+              <div style={{
+                fontFamily: "'Cinzel', serif",
+                fontSize: 15,
+                color: accentPrint,
+                fontWeight: 700,
+                letterSpacing: 2,
+                textTransform: 'uppercase',
+                marginTop: 4,
+              }}>
+                {cert.courseName}
+              </div>
+              <div style={{
+                margin: '8px auto 0',
+                width: 160,
+                height: 2,
+                background: `linear-gradient(90deg, transparent, ${accent}, transparent)`,
+              }} />
+              {identity?.tagline && (
+                <div style={{
+                  fontFamily: "'Cormorant Garamond', Georgia, serif",
+                  fontSize: 15,
+                  fontStyle: 'italic',
+                  color: accentPrint,
+                  marginTop: 7,
+                  letterSpacing: 0.4,
+                }}>
+                  {identity.tagline}
+                </div>
+              )}
             </div>
           )}
           <div style={{

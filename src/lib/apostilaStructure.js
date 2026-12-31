@@ -5,7 +5,6 @@ export const TOPIC_COUNT = 6;
 export const PARAGRAPHS_PER_TOPIC = 6;
 export const MIN_WORDS = 60;
 export const MAX_WORDS = 65;
-const NORMALIZED_WORDS_PER_PARAGRAPH = 62;
 
 const TOPIC_TITLE = /^([1-6])[.)]\s+(.+)$/;
 
@@ -17,28 +16,121 @@ export const isInRange = (paragraph) => {
 
 const normalizeParagraph = (value = '') => String(value).replace(/\s+/g, ' ').trim();
 
+const SENTENCE_ABBREV = new Set([
+  'dr', 'dra', 'sr', 'sra', 'prof', 'profa', 'etc', 'ex', 'pág', 'cap', 'vol', 'nº', 'vs',
+  'art', 'arts', 'inc', 'par', 'al', 'fl', 'p', 'ed', 'org', 'apud', 'cf', 'fig', 'tab', 'seg', 'ter', 'min', 'máx',
+]);
+
 /**
- * Corrige deterministicamente a extensão sem bloquear a geração: mantém parágrafos
- * já válidos; caso contrário, recompõe o conteúdo em seis blocos de 62 palavras.
- * Se faltar texto, completa usando o texto-base recebido pelo gerador.
+ * Divide em frases protegendo abreviaturas e reparando pontos finais falsos
+ * deixados pelo antigo fatiamento por contagem de palavras ("...não. está...").
+ */
+export function splitSentences(text = '') {
+  let flat = String(text).replace(/\s+/g, ' ').trim();
+  flat = flat.replace(/(\S+)\.\s+([a-zà-ÿ])/g, (match, word, next) => (
+    SENTENCE_ABBREV.has(word.replace(/^[("“]/, '').toLowerCase()) ? match : `${word} ${next}`
+  ));
+  const parts = [];
+  let lastIndex = 0;
+  for (const match of flat.matchAll(/([.!?]["”)]?)\s+(?=[A-ZÀ-Þ"“(])/gu)) {
+    const sentenceEnd = match.index + match[1].length;
+    parts.push(flat.slice(lastIndex, sentenceEnd));
+    lastIndex = match.index + match[0].length;
+  }
+  parts.push(flat.slice(lastIndex));
+  const trimmedParts = parts.map((part) => part.trim()).filter(Boolean);
+  const sentences = [];
+  for (const part of trimmedParts) {
+    const previous = sentences[sentences.length - 1];
+    const previousWord = previous
+      ? previous.split(/\s+/).pop().replace(/[.,;:“”"()]/g, '').toLowerCase()
+      : '';
+    if (previous && SENTENCE_ABBREV.has(previousWord)) sentences[sentences.length - 1] = `${previous} ${part}`;
+    else sentences.push(part);
+  }
+  if (sentences.length && !/[.!?]["”)]?$/.test(sentences[sentences.length - 1])) {
+    sentences[sentences.length - 1] += '.';
+  }
+  return sentences;
+}
+
+const SENSE_MIN_WORDS_PER_PARAGRAPH = 20;
+const SENSE_MAX_WORDS_PER_PARAGRAPH = 95;
+const endsCompleteSentence = (paragraph) => /[.!?]["”)]?$/.test(String(paragraph).trim());
+const startsCompleteSentence = (paragraph) => /^[\p{Lu}\d"“(]/u.test(String(paragraph).trim());
+const isSenseValidParagraph = (paragraph) => {
+  const words = countWords(paragraph);
+  return words >= SENSE_MIN_WORDS_PER_PARAGRAPH
+    && words <= SENSE_MAX_WORDS_PER_PARAGRAPH
+    && endsCompleteSentence(paragraph)
+    && startsCompleteSentence(paragraph);
+};
+
+/** Particiona frases contíguas em grupos balanceados, quebrando somente em fins de frase. */
+function groupSentencesIntoParagraphs(sentences, groupCount) {
+  const total = sentences.length;
+  const groups = Math.min(groupCount, total);
+  if (!groups) return [];
+  const prefix = [0];
+  sentences.forEach((sentence) => prefix.push(prefix[prefix.length - 1] + countWords(sentence)));
+  const target = prefix[total] / groups;
+  const groupCost = (count) => {
+    let cost = (count - target) ** 2;
+    if (count < 38) cost += ((38 - count) * 5) ** 2;
+    if (count > 85) cost += ((count - 85) * 5) ** 2;
+    return cost;
+  };
+  const dp = Array.from({ length: groups + 1 }, () => Array(total + 1).fill(Infinity));
+  const parent = Array.from({ length: groups + 1 }, () => Array(total + 1).fill(-1));
+  dp[0][0] = 0;
+  for (let g = 1; g <= groups; g += 1) {
+    for (let j = g; j <= total; j += 1) {
+      for (let i = g - 1; i < j; i += 1) {
+        if (!Number.isFinite(dp[g - 1][i])) continue;
+        const cost = dp[g - 1][i] + groupCost(prefix[j] - prefix[i]);
+        if (cost < dp[g][j]) {
+          dp[g][j] = cost;
+          parent[g][j] = i;
+        }
+      }
+    }
+  }
+  const paragraphs = [];
+  let end = total;
+  for (let g = groups; g >= 1; g -= 1) {
+    const start = parent[g][end];
+    paragraphs.unshift(sentences.slice(start, end).join(' '));
+    end = start;
+  }
+  return paragraphs;
+}
+
+/**
+ * Corrige deterministicamente a extensão sem bloquear a geração:
+ * - parágrafos no formato legado (60–65 palavras) são mantidos intactos;
+ * - parágrafos-sense (frases completas de 20–95 palavras) também são mantidos;
+ * - qualquer outro formato é reagrupado em seis parágrafos quebrando somente
+ *   em fins de frase — nunca no meio de uma frase e nunca repetindo palavras
+ *   do texto-base para "completar" a contagem.
  */
 export function normalizeTopicParagraphs(paragraphs, fallbackText = '') {
   const current = Array.isArray(paragraphs) ? paragraphs.map(normalizeParagraph).filter(Boolean) : [];
   if (current.length === PARAGRAPHS_PER_TOPIC && current.every(isInRange)) return current;
+  if (current.length === PARAGRAPHS_PER_TOPIC && current.every(isSenseValidParagraph)) return current;
 
-  let words = current.flatMap((paragraph) => paragraph.split(/\s+/).filter(Boolean));
-  const fallbackWords = normalizeParagraph(fallbackText).split(/\s+/).filter(Boolean);
-  const seed = words.length ? words : fallbackWords;
-  if (!seed.length) seed.push('Conteúdo', 'didático', 'da', 'aula', 'em', 'desenvolvimento.');
-
-  const target = PARAGRAPHS_PER_TOPIC * NORMALIZED_WORDS_PER_PARAGRAPH;
-  while (words.length < target) words.push(seed[words.length % seed.length]);
-  words = words.slice(0, target);
-
-  return Array.from({ length: PARAGRAPHS_PER_TOPIC }, (_, index) => {
-    const start = index * NORMALIZED_WORDS_PER_PARAGRAPH;
-    return words.slice(start, start + NORMALIZED_WORDS_PER_PARAGRAPH).join(' ');
-  });
+  let sentences = splitSentences(current.join(' '));
+  if (sentences.length < PARAGRAPHS_PER_TOPIC) {
+    const seen = new Set(sentences);
+    for (const extra of splitSentences(fallbackText)) {
+      if (!seen.has(extra)) {
+        sentences.push(extra);
+        seen.add(extra);
+      }
+      if (sentences.length >= PARAGRAPHS_PER_TOPIC) break;
+    }
+  }
+  if (!sentences.length) return ['Conteúdo didático da aula em desenvolvimento.'];
+  return groupSentencesIntoParagraphs(sentences, PARAGRAPHS_PER_TOPIC);
 }
 
 /** Analisa o formato final em blocos, tolerando quebras simples inseridas pela IA dentro dos parágrafos. */

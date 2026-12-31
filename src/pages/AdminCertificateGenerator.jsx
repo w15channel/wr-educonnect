@@ -38,6 +38,14 @@ import {
   setDefaultCertificateTemplate,
   downloadCertificateImage,
 } from '@/lib/generateReceiptImage';
+import {
+  CERTIFICATE_IDENTITIES,
+  WR_ENTITY,
+  buildCertificateTexts,
+  getCertificateIdentity,
+  resolveCanvaLink,
+} from '@/lib/certificateIdentity';
+import CanvaCertificatesPanel from '@/components/certificates/CanvaCertificatesPanel';
 
 const POSITIONS_KEY = 'wr_cert_front_positions_v2';
 const CLIPBOARD_KEY = 'wr_cert_clipboard';
@@ -72,29 +80,15 @@ const CERT_BG_SOURCES = [
   { label: 'background Google Drive', src: CERT_BG_DRIVE_DIRECT },
 ];
 
-export const COURSE_LABELS = {
-  tcc: 'Formacao Profissional em Terapia TC',
-  psicanalise: 'Formacao Profissional em Psicanalise Freudiana',
-  sexologia: 'Formacao Profissional em Sexologia Integrativa',
-};
+// Todos os cursos do portal têm identidade de certificado (WR-EDU + curso)
+// e textos oficiais — ver src/lib/certificateIdentity.js.
+export const COURSE_LABELS = Object.fromEntries(
+  CERTIFICATE_IDENTITIES.map((identity) => [identity.slug, identity.qualification]),
+);
 
-const COURSE_TEMPLATES = {
-  tcc: {
-    courseName: 'Formação Profissional em Terapia Comportamental',
-    gratificationText: 'É com imensa satisfação que certificamos que',
-    bodyText: 'concluiu com êxito o curso de Formação Profissional em Terapia Comportamental, cumprindo todos os requisitos pedagógicos, avaliações e carga horária estabelecidos pela instituição.',
-  },
-  psicanalise: {
-    courseName: 'Formação Profissional em Psicanálise Freudiana',
-    gratificationText: 'É com imensa satisfação que certificamos que',
-    bodyText: 'concluiu com êxito o curso de Formação Profissional em Psicanálise Freudiana, cumprindo todos os requisitos pedagógicos, avaliações e carga horária estabelecidos pela instituição.',
-  },
-  sexologia: {
-    courseName: 'Formação Profissional em Sexologia Integrativa',
-    gratificationText: 'É com imensa satisfação que certificamos que',
-    bodyText: 'concluiu com êxito o curso de Formação Profissional em Sexologia Integrativa, cumprindo todos os requisitos pedagógicos, avaliações e carga horária estabelecidos pela instituição.',
-  },
-};
+const COURSE_TEMPLATES = Object.fromEntries(
+  CERTIFICATE_IDENTITIES.map((identity) => [identity.slug, buildCertificateTexts(identity.slug)]),
+);
 
 const GROUPED_CATEGORIES = new Set([
   'Tarefa',
@@ -201,14 +195,15 @@ function cleanText(value) {
   return String(value || '').replace(/\s+/g, ' ').trim();
 }
 
-function createEmptyCert(courseName = '') {
+function createEmptyCert(courseName = '', courseSlug = '') {
+  const identity = getCertificateIdentity(courseSlug);
   return {
     studentName: '',
     studentDocument: '',
     studentEmail: '',
     studentAccessCode: '',
     courseName,
-    course: '',
+    course: identity?.slug || courseSlug || '',
     gratificationText: 'É com imensa satisfação que certificamos que',
     bodyText: 'concluiu com êxito o curso de formação profissional, cumprindo todos os requisitos pedagógicos, avaliações e carga horária estabelecidos pela instituição.',
     totalHours: 120,
@@ -265,7 +260,7 @@ export default function AdminCertificateGenerator() {
   const frontRef = useRef(null);
   const backRef = useRef(null);
 
-  const [cert, setCert] = useState(() => createEmptyCert(getCourseName(session?.course)));
+  const [cert, setCert] = useState(() => createEmptyCert(getCourseName(session?.course), session?.course || ''));
   const [students, setStudents] = useState([]);
   const [studentKey, setStudentKey] = useState('');
   const [savedId, setSavedId] = useState(null);
@@ -322,8 +317,28 @@ export default function AdminCertificateGenerator() {
   useEffect(() => {
     const courseName = getCourseName(session?.course);
     if (!courseName) return;
-    setCert((previous) => previous.courseName ? previous : { ...previous, courseName });
+    setCert((previous) => (previous.courseName && previous.course)
+      ? previous
+      : { ...previous, courseName: previous.courseName || courseName, course: previous.course || session?.course || '' });
   }, [session?.course]);
+
+  // Aplica a identidade de um curso do portal (seleção manual ou painel Canva):
+  // slug, nome oficial e textos de conclusão passam a ser os do curso.
+  const applyCourseIdentity = useCallback((courseSlug) => {
+    const identity = getCertificateIdentity(courseSlug);
+    if (!identity) return;
+    const texts = buildCertificateTexts(identity.slug);
+    setCert((previous) => ({
+      ...previous,
+      course: identity.slug,
+      courseName: texts.courseName,
+      gratificationText: texts.gratificationText,
+      bodyText: texts.bodyText,
+    }));
+  }, []);
+
+  const currentIdentity = getCertificateIdentity(cert.course) || getCertificateIdentity(cert.courseName);
+  const currentCanvaLink = resolveCanvaLink(currentIdentity || CERTIFICATE_IDENTITIES[0]);
 
   useEffect(() => {
     let mounted = true;
@@ -369,6 +384,7 @@ export default function AdminCertificateGenerator() {
       studentName: cleanText(student.student_name || student.profile_name) || previous.studentName,
       studentEmail: studentEmail || previous.studentEmail,
       studentAccessCode: cleanAccessCode || previous.studentAccessCode,
+      course: getCertificateIdentity(course)?.slug || course,
       courseName: template.courseName || getCourseName(course, previous.courseName),
       gratificationText: template.gratificationText || previous.gratificationText,
       bodyText: template.bodyText || previous.bodyText,
@@ -461,9 +477,10 @@ export default function AdminCertificateGenerator() {
           student_email: studentEmail,
           student_access_code: normalizeCode(student.code),
           course_name: template.courseName || getCourseName(course),
-          course_slug: course,
+          course_slug: getCertificateIdentity(course)?.slug || course,
+          template_id: resolveCanvaLink(getCertificateIdentity(course)).designId || '',
           description: template.bodyText || '',
-          coordinator_name: 'William Ribeiro S.',
+          coordinator_name: WR_ENTITY.coordinator,
           honor_title: '',
           honor_description: '',
           issue_date: todayPtBr(),
@@ -575,6 +592,9 @@ export default function AdminCertificateGenerator() {
     try {
       const matchedStudent = students.find((student) => getStudentOptionValue(student) === studentKey);
       const verificationCode = normalizeCode(cert.verificationCode);
+      const certIdentity = getCertificateIdentity(cert.course)
+        || getCertificateIdentity(matchedStudent?.course)
+        || getCertificateIdentity(session?.course);
       const payload = {
         verification_code: verificationCode,
         student_name: cleanText(cert.studentName),
@@ -582,9 +602,10 @@ export default function AdminCertificateGenerator() {
         student_email: cleanText(cert.studentEmail).toLowerCase(),
         student_access_code: normalizeCode(cert.studentAccessCode),
         course_name: cleanText(cert.courseName),
-        course_slug: matchedStudent?.course || session?.course || '',
+        course_slug: certIdentity?.slug || cert.course || matchedStudent?.course || session?.course || '',
+        template_id: resolveCanvaLink(certIdentity).designId || '',
         description: cleanText(cert.bodyText),
-        coordinator_name: 'William Ribeiro S.',
+        coordinator_name: WR_ENTITY.coordinator,
         honor_title: cleanText(cert.honorTitle),
         honor_description: cleanText(cert.honorDescription),
         issue_date: cleanText(cert.issueDate),
@@ -655,6 +676,7 @@ export default function AdminCertificateGenerator() {
         studentDocument: record.student_document || '',
         studentEmail: record.student_email || '',
         studentAccessCode: record.student_access_code || '',
+        course: record.course_slug || getCertificateIdentity(record.course_name)?.slug || '',
         courseName: record.course_name || '',
         bodyText: record.description || createEmptyCert().bodyText,
         totalHours: toNumber(record.total_hours, 120),
@@ -915,7 +937,7 @@ export default function AdminCertificateGenerator() {
           </div>
           <div>
             <h2 className="text-xl font-black text-foreground">Gerador de Certificados</h2>
-            <p className="text-xs text-muted-foreground">Frente e verso com gabarito oficial · Automação de emissão</p>
+            <p className="text-xs text-muted-foreground">Frente e verso com identidade WR-EDU e do curso · Designs no Canva · Automação de emissão</p>
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
@@ -955,7 +977,25 @@ export default function AdminCertificateGenerator() {
         <button onClick={() => { setActivePanel('eligibility'); if (!eligibleStudents.length) calculateEligibility(); }} className={`inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-xs font-bold transition ${activePanel === 'eligibility' ? 'bg-primary text-primary-foreground' : 'border border-border bg-background text-foreground hover:bg-secondary'}`}>
           <Users size={14} /> Elegibilidade
         </button>
+        <button onClick={() => setActivePanel('canva')} className={`inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-xs font-bold transition ${activePanel === 'canva' ? 'bg-primary text-primary-foreground' : 'border border-border bg-background text-foreground hover:bg-secondary'}`}>
+          <Palette size={14} /> Certificados Canva
+          <span className="ml-1 bg-emerald-500 text-white text-[9px] font-black rounded-full px-1.5 py-0.5 leading-none">
+            {CERTIFICATE_IDENTITIES.filter((identity) => identity.canva.designId).length}/{CERTIFICATE_IDENTITIES.length}
+          </span>
+        </button>
       </div>
+
+      {/* ── Painel: Certificados Canva por curso ── */}
+      {activePanel === 'canva' && (
+        <CanvaCertificatesPanel
+          onUseCourse={(identity) => {
+            applyCourseIdentity(identity.slug);
+            setActivePanel('generator');
+            setActiveTab('front');
+            toast.success(`Identidade de ${identity.qualification} aplicada ao gerador.`);
+          }}
+        />
+      )}
 
       {/* ── Painel: Solicitações Pendentes ── */}
       {activePanel === 'requests' && (
@@ -1097,6 +1137,43 @@ export default function AdminCertificateGenerator() {
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wide text-muted-foreground mb-1">Texto de gratificação antes do nome</label>
                   <textarea className={TEXTAREA} rows={2} value={cert.gratificationText} onChange={(event) => upd('gratificationText', event.target.value)} />
+                </div>
+                <div>
+                  <label className="block text-xs font-bold uppercase tracking-wide text-muted-foreground mb-1">Curso do portal (identidade do certificado)</label>
+                  <select
+                    className={INPUT}
+                    value={currentIdentity?.slug || cert.course || ''}
+                    onChange={(event) => applyCourseIdentity(event.target.value)}
+                  >
+                    <option value="">Selecione o curso...</option>
+                    {CERTIFICATE_IDENTITIES.map((identity) => (
+                      <option key={identity.slug} value={identity.slug}>
+                        {identity.qualification} — {identity.divisionLabel}
+                      </option>
+                    ))}
+                  </select>
+                  {currentIdentity && (
+                    <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-muted-foreground">
+                      <span
+                        className="inline-block h-3 w-3 rounded-sm border border-black/10"
+                        style={{ backgroundColor: currentIdentity.colors.print }}
+                        title={`Cor de impressão do curso: ${currentIdentity.colors.print}`}
+                      />
+                      <span className="italic">“{currentIdentity.tagline}”</span>
+                      {currentCanvaLink.designId ? (
+                        <a
+                          href={currentCanvaLink.editUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-bold text-emerald-600 hover:underline"
+                        >
+                          Abrir este curso no Canva
+                        </a>
+                      ) : (
+                        <span className="font-bold text-amber-600">Design no Canva pendente — arte do site vinculada</span>
+                      )}
+                    </div>
+                  )}
                 </div>
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wide text-muted-foreground mb-1">Curso</label>
