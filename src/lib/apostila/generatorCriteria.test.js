@@ -312,7 +312,7 @@ describe('apostila pronta — critérios do gerador + PDF 1 tópico/página (TC)
 
 // Cursos completos sob o criterio de sentido (2026-12-30/31): alem dos
 // tres originais, sexologia entrou na extensao de 2026-12-31.
-const SENSE_COURSES = new Set(['aconselhamento-familiar', 'psicanalise', 'sexologia', 'consultoria-teologica', 'cuidados-idosos']);
+const SENSE_COURSES = new Set(['aconselhamento-familiar', 'psicanalise', 'sexologia', 'consultoria-teologica', 'cuidados-idosos', 'logoterapia']);
 
 describe('apostila pronta — cursos completos normalizados', () => {
   READY_COURSES.forEach((courseId) => {
