@@ -338,6 +338,7 @@ const SENSE_EDU_COURSES = new Set([
   'habitos-produtividade',
   'novos-relacionamentos',
   'sexualidade-conjugal',
+  'criacao-educacao-filhos',
 ]);
 const READY_EDU_COURSES = [
   'preparatorio-noivos-namorados',
