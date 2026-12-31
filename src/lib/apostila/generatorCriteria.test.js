@@ -310,7 +310,9 @@ describe('apostila pronta — critérios do gerador + PDF 1 tópico/página (TC)
   });
 });
 
-const SENSE_COURSES = new Set(['aconselhamento-familiar', 'psicanalise']);
+// Cursos completos sob o criterio de sentido (2026-12-30/31): alem dos
+// tres originais, sexologia entrou na extensao de 2026-12-31.
+const SENSE_COURSES = new Set(['aconselhamento-familiar', 'psicanalise', 'sexologia']);
 
 describe('apostila pronta — cursos completos normalizados', () => {
   READY_COURSES.forEach((courseId) => {
@@ -326,6 +328,16 @@ describe('apostila pronta — cursos completos normalizados', () => {
 
 // Educacionais: 15 cursos × 25 aulas (linguagem simples), normalizados
 // sob o mesmo critério. Entram aqui conforme forem concluídos.
+// Sob o critério de SENTIDO desde a extensão de 2026-12-31 (ver
+// scripts/adequar_apostilas_sentido_ext.py); os demais seguem no guard
+// estrutural do PR #405 até a adequação correspondente.
+const SENSE_EDU_COURSES = new Set([
+  'autoestima-autoimagem',
+  'financas-familia',
+  'gestao-emocional-estresse',
+  'habitos-produtividade',
+  'novos-relacionamentos',
+]);
 const READY_EDU_COURSES = [
   'preparatorio-noivos-namorados',
   'criacao-educacao-filhos',
@@ -349,7 +361,8 @@ describe('apostila pronta — educacionais normalizados', () => {
     it(`${courseId}: 25 aulas conformes (estrutura + PDF + unicidade)`, () => {
       const lessons = workbookLessons(courseId);
       expect(lessons, courseId).toHaveLength(25);
-      const allTopics = lessons.flatMap((lesson) => expectLessonReady(`${courseId}/${lesson.id}`, lesson.content));
+      const check = SENSE_EDU_COURSES.has(courseId) ? expectLessonReadySense : expectLessonReady;
+      const allTopics = lessons.flatMap((lesson) => check(`${courseId}/${lesson.id}`, lesson.content));
       expectUniqueParagraphs(courseId, allTopics);
     });
   });
