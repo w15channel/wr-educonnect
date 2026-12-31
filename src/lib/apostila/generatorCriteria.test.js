@@ -234,6 +234,14 @@ function expectLessonReadySense(label, content) {
   expect(content, label).not.toMatch(/<[^>]+>/);
   const topics = parseLesson(content);
   expect(topics, label).toHaveLength(6);
+  // Guarda lexical do PR #405 também vale no caminho de sentido: os dois
+  // conjuntos de critérios são complementares (anti-salada/anti-enchimento
+  // + fronteira de frase/anti-banco), não alternativas.
+  topics.forEach((topic) => topic.paragraphs.forEach((paragraph) => expectParagraphSense(label, paragraph)));
+  expect(
+    lessonChainRatio(topics.flatMap((topic) => topic.paragraphs)),
+    `${label}: encadeamento telegráfico entre frases (anti-cadeia)`,
+  ).toBeLessThanOrEqual(0.35);
   const seenSentences = new Set();
   topics.forEach((topic, index) => {
     expect(topic.paragraphs, `${label} tópico ${index + 1}`).toHaveLength(6);
