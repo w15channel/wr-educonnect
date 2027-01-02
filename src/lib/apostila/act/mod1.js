@@ -78,17 +78,17 @@ Para o aluno, a verificação final é a do critério: diante da técnica nova, 
 
 6. ATIVIDADE E LEITURA
 
-Construa a análise funcional completa de um comportamento fictício: os antecedentes, a função cumprida e as consequências mantidas — com o contexto verbal que o sustenta nomeado. A análise deve tratar formas idênticas com funções declaradas.
+Construa a análise funcional completa de um comportamento fictício. Registre os antecedentes imediatos, a função cumprida pela ação e as consequências que mantêm o comportamento, nomeando também o contexto verbal que o sustenta. Trabalhe com um episódio concreto e observável, descrito com falas e gestos, e não com uma descrição genérica de personalidade.
 
-Desenhe depois a formulação contextual de um caso hipotético: a pessoa na situação, com a história de aprendizagem declarada e o critério pragmático que validará a formulação. A atividade constrói a análise funcional completa de um comportamento fictício.
+Feche a análise classificando cada forma idêntica do comportamento pela sua função: duas ações iguais na aparência podem cumprir funções declaradas distintas, e é a função — e não a forma — que a análise deve tratar. Antes de entregar, confira se cada consequência nomeada explica de fato por que o comportamento se repete.
 
-Os antecedentes são nomeados na primeira parte do registro desenhado. A função cumprida pela ação é declarada na segunda parte. As consequências que mantêm o comportamento fecham o registro. O contexto verbal é situado governando a ação registrada. A análise trata formas idênticas com funções declaradas distintas.
+Desenhe depois a formulação contextual de um caso hipotético. Situe a pessoa na situação presente, declare a sua história de aprendizagem e enuncie o critério pragmático que validará a formulação: o que deverá mudar, de forma observável, para que a equipe considere a hipótese confirmada pelo trabalho.
 
-Depois a formulação contextual recebe um caso hipotético completo. A pessoa é desenhada na situação com a sua história declarada. O critério pragmático é aplicado à formulação do caso hipotético. O desenho demonstra a unidade de análise completa no papel.
+A formulação deve demonstrar a unidade de análise completa, com pessoa, contexto, história e função em um único mapa legível. Evite diagnósticos por rótulo: cada item precisa apontar para um comportamento situado e para a condição de contexto que o mantém na vida da pessoa atendida.
 
-Em seguida uma intervenção fictícia recebe a classificação pela base. Ela muda o conteúdo da experiência ou a relação com ela? A classificação termina como decisão de filiação técnica registrada. O desenho deve demonstrar a unidade de análise completa.
+Em seguida, tome uma intervenção fictícia e produza a sua classificação pela base teórica do curso. Pergunte, diante dela: esta intervenção muda o conteúdo da experiência ou muda a relação da pessoa com essa experiência? Declare também o contexto-alvo em que a intervenção atuaria.
 
-Em seguida, tome uma intervenção fictícia qualquer e produza sua classificação pela base: ela muda o conteúdo da experiência ou a relação com ela — com o contexto-alvo declarado. A classificação deve terminar como decisão de filiação técnica.`,
+Sua classificação deve terminar como decisão de filiação técnica registrada, com a justificativa ancorada no critério pragmático. Por último, redija um parágrafo curto sobre a base contextual como critério permanente do seu trabalho, declarando a pergunta que você fará primeiro diante de um caso novo: o que esta situação pede que seja observado?`,
   `O MODELO DE FLEXIBILIDADE PSICOLÓGICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -165,17 +165,17 @@ Por fim, a meta fecha a aula ligando modelo a clínica: flexibilidade é o eixo 
 
 6. ATIVIDADE E LEITURA
 
-Construa o mapa diagnóstico de um caso fictício nos seis componentes: os sinais clínicos do colapso de cada faceta declarados, com a faceta inaugural identificada. O mapa deve terminar indicando a intervenção correspondente. Desenhe depois a bateria de flexibilidade de um caso hipotético: os instrumentos de processo, os marcos de aplicação e a leitura das trajetórias.
+Construa o mapa diagnóstico de um caso fictício nos seis componentes do modelo. Para cada faceta, declare os sinais clínicos do colapso observados no caso e, ao final, identifique a faceta inaugural — aquela cujo trabalho deve abrir a intervenção. Não descreva traços de personalidade: descreva comportamentos e contextos.
 
-A atividade constrói o mapa diagnóstico de um caso fictício nos seis componentes. Os sinais clínicos do colapso são declarados faceta a faceta no mapa. A faceta inaugural do trabalho é indicada no desenho construído. O mapa termina indicando a intervenção correspondente ao colapso.
+O mapa deve terminar indicando a intervenção correspondente ao colapso inaugural identificado. Antes de entregar, confira se cada faceta declarada tem sinais verificáveis no caso, e não apenas uma impressão clínica geral sobre a pessoa fictícia construída para o exercício aplicado.
 
-Depois a bateria de flexibilidade recebe um caso hipotético completo. Os instrumentos de processo são nomeados no desenho da bateria. Os marcos de aplicação são desenhados ao longo do caso hipotético. A leitura das trajetórias fecha o desenho da bateria aplicada.
+Desenhe depois a bateria de flexibilidade de um caso hipotético. Especifique os instrumentos de processo escolhidos, os marcos de aplicação ao longo do tratamento — admissão, marcos intermediários e alta — e como as trajetórias dos escores serão lidas para decidir os próximos passos do plano.
 
-O desenho demonstra a meta medida nos instrumentos de processo. Em seguida um território de desempenho fictício recebe o plano correspondente. A faceta colapsada é nomeada no plano do território desenhado. O plano mostra a capacidade instalada fora da clínica registrada.
+O desenho deve demonstrar a meta medida nos instrumentos de processo, e não apenas a melhora de sintomas relatada. Justifique cada instrumento pela faceta que ele cobre: uma bateria completa acompanha os seis processos sem concentrar todas as medições em um único território do funcionamento.
 
-A verificação confere a meta medida nos dois instrumentos lado a lado no desenho completo aplicado ao território fictício examinado inteiro aqui formulado agora. O instrumento de processo e o instrumento de desfecho são lidos juntos para decidir o próximo território trabalhado no desenho completo formulado aqui agora.
+Em seguida, tome um território de desempenho fictício — esporte, trabalho ou estudo — e produza o plano de flexibilidade correspondente. Nomeie a faceta colapsada naquele território, desenhe a intervenção indicada e declare o indicador de execução que mostrará o efeito fora do consultório.
 
-O desenho deve demonstrar a meta medida. Em seguida, tome um território de desempenho fictício — esporte, trabalho ou estudo — e produza o plano de flexibilidade correspondente: a faceta colapsada, a intervenção e o indicador de execução. O plano deve mostrar a capacidade fora da clínica.`,
+O plano deve mostrar a capacidade instalada fora da clínica, com verificação no ambiente real da pessoa. Por último, redija um parágrafo curto sobre a flexibilidade como meta única da intervenção, declarando a faceta que você avaliará primeiro ao receber um caso novo no seu trabalho: qual processo você observa antes dos demais?`,
   `EVITAÇÃO EXPERIENCIAL: O SOFRIMENTO QUE AUMENTA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -252,17 +252,17 @@ Para o aluno, a verificação final é a do motor: diante deste caso, a evitaç�
 
 6. ATIVIDADE E LEITURA
 
-Construa o inventário de mecanismos de evitação de um caso fictício: as quatro formas declaradas com a frequência e o custo imediato de cada uma. O inventário deve terminar nomeando a experiência que a fuga impede de contatar.
+Construa o inventário de mecanismos de evitação de um caso fictício. Para cada uma das quatro formas de fuga, declare a frequência com que aparece na vida da pessoa e o custo imediato que produz — o alívio breve pago com a vida que se estreita. Use episódios datados, e não descrições vagas.
 
-Desenhe depois o mapa de custos completo de uma vida hipotética em fuga: os territórios estreitados, as amplificações observadas e a divergência dos valores. A atividade constrói o inventário de mecanismos de evitação de um caso fictício. As quatro formas são declaradas com a frequência de cada uma.
+O inventário deve terminar nomeando a experiência que a fuga impede de contatar: é esse contato evitado que a intervenção precisará restabelecer. Antes de entregar, confira se cada forma inventariada aparece ligada a uma situação concreta do caso, com hora, lugar e comportamento observável.
 
-O custo imediato de cada forma fecha o inventário construído. O inventário termina nomeando a experiência impedida de contatar. Depois o mapa de custos recebe uma vida hipotética em fuga completa. Os territórios estreitados são nomeados no mapa da vida hipotética. As amplificações observadas são desenhadas no mesmo mapa construído.
+Desenhe depois o mapa completo de custos de uma vida hipotética em fuga. Declare os territórios que a evitação foi estreitando, as amplificações observadas ao longo do tempo — o problema que cresce porque nunca é contatado — e a divergência crescente entre a vida vivida e os valores declarados. Cada território estreitado precisa do seu episódio de perda com data e situação declaradas, porque a contabilidade de custos só convence quando cada item nomeia o que a fuga anterior já cobrou da pessoa.
 
-A divergência dos valores fecha a contabilidade desenhada do mapa. O mapa demonstra a contabilidade da evitação no papel entregue. Em seguida um relato clínico fictício recebe a identificação diagnóstica. As ausências são mapeadas no relato recebido para análise desenhada. Os mecanismos são inventariados na mesma identificação produzida inteira.
+O mapa deve demonstrar a contabilidade da evitação: o que a fuga economiza no curto prazo e o que cobra no longo. Evite tratar o custo como juízo moral sobre a pessoa; o mapa lê um funcionamento aprendido, mantido pelas consequências imediatas que cada fuga entrega.
 
-A identificação termina como plano de intervenção registrado no caso. A revisão confere as ausências mapeadas contra os mecanismos inventariados na identificação produzida inteira no caso fictício examinado completo aqui formulado agora. O plano de intervenção registrado recebe a ordem de trabalho conferida ao fim da atividade desenhada inteira aqui formulada agora completa aqui.
+Em seguida, tome um relato clínico fictício e produza a sua identificação diagnóstica. Mapeie as ausências que o relato revela, inventarie os mecanismos de evitação presentes e desenhe o processo de desligamento correspondente ao funcionamento identificado no caso apresentado para análise. O desligamento desenhado ao final deve começar pelo mecanismo mais barato de abandonar no momento presente, e não pelo mais grave em abstrato, para que o primeiro passo do plano caiba na semana real do caso.
 
-O mapa deve demonstrar a contabilidade da evitação. Em seguida, tome um relato clínico fictício e produza sua identificação diagnóstica: as ausências mapeadas, os mecanismos inventariados e o processo de desligamento correspondente. A identificação deve terminar como plano de intervenção.`,
+A identificação deve terminar como plano de intervenção registrado, com o primeiro alvo de trabalho declarado. Por último, redija um parágrafo curto sobre a evitação como motor transdiagnóstico, declarando o mecanismo que você inventariará primeiro em um caso novo: por onde a fuga costuma começar?`,
   `OS SEIS PROCESSOS CENTRAIS DA ACT
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -339,17 +339,17 @@ Para o aluno, o exercício declara o hexágono do caso: os seis vértices avalia
 
 6. ATIVIDADE E LEITURA
 
-Desenhe o hexágono diagnóstico completo de um caso fictício: os seis vértices avaliados com os sinais correspondentes e o processo inaugural destacado. O desenho deve terminar indicando a ordem de trabalho. Construa depois o plano do par receptivo de um caso hipotético: a aceitação e a desfusão diagnosticadas, com os exercícios de entrada correspondentes.
+Desenhe o hexágono diagnóstico completo de um caso fictício. Para cada um dos seis vértices, avalie os sinais correspondentes no caso e destaque o processo inaugural — o primeiro a ser trabalhado. Cada vértice precisa de sinais comportamentais observáveis, e não de uma nota abstrata de funcionamento geral.
 
-A atividade desenha o hexágono diagnóstico completo de um caso fictício desenhado. Os seis vértices são avaliados com os sinais correspondentes no desenho. O processo inaugural do trabalho é destacado no mapa construído. O desenho termina indicando a ordem de trabalho do caso fictício.
+O desenho deve terminar indicando a ordem de trabalho do caso, com a justificativa da sequência escolhida. Antes de entregar, confira se a ordem proposta respeita o diagnóstico: o processo inaugural destacado no mapa é o mesmo que abre o plano desenhado a partir dele.
 
-Depois o plano do par receptivo recebe um caso hipotético completo. A aceitação é diagnosticada no plano desenhado do caso hipotético. A desfusão é diagnosticada no mesmo plano com os exercícios correspondentes. Os exercícios de entrada são instalados entre os dois processos diagnosticados. O plano demonstra a articulação dos dois fronts no caso hipotético desenhado.
+Construa depois o plano do par receptivo de um caso hipotético. Diagnostique a aceitação e a desfusão nesse caso e desenhe os exercícios de entrada correspondentes a cada processo, declarando a dose, o contexto de aplicação e o sinal de que o exercício cumpriu a sua função em sessão.
 
-Em seguida um caso fictício recebe o plano do par ativo completo. As direções são nomeadas no plano do caso fictício examinado inteiro. Os passos comprometidos da primeira semana são desenhados no mesmo plano. Os ajustes aparecem registrados entre as semanas do plano construído aplicado.
+O plano deve demonstrar a articulação dos dois fronts receptivos trabalhando juntos sobre o mesmo caso. Descreva a sequência das sessões iniciais sem transformar os exercícios em rituais fixos: cada prática precisa estar ligada ao sinal diagnóstico que a justificou no plano construído.
 
-O plano termina com a vida orientada declarada no papel entregue. A revisão semanal confere as direções nomeadas contra os passos comprometidos executados no plano do caso fictício examinado inteiro aqui formulado agora. Os ajustes registrados são relidos fechando o papel entregue desenhado ao fim da atividade completa inteira aqui formulada agora completa aqui.
+Em seguida, tome um caso fictício e produza o plano do par ativo. Nomeie as direções escolhidas pela pessoa, desenhe os passos comprometidos da primeira semana — pequenos, proporcionais e conectados aos valores — e registre os ajustes previstos para quando os obstáculos aparecerem.
 
-O plano deve demonstrar a articulação dos dois fronts. Em seguida, tome um caso fictício e produza o plano do par ativo: as direções nomeadas, os passos comprometidos da primeira semana e os ajustes desenhados. O plano deve terminar com a vida orientada declarada.`,
+O plano deve terminar com a vida orientada declarada, executável na semana real. Por último, redija um parágrafo curto sobre o repertório completo dos seis processos trabalhando como um sistema, declarando o par — receptivo ou ativo — que você avaliará primeiro em um caso novo: por qual porta você entra?`,
   `ÉTICA E ALCANCE DA PRÁTICA
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -426,15 +426,15 @@ Para o aluno, a verificação final é a da moldura: o caso deste paciente tem o
 
 6. ATIVIDADE E LEITURA
 
-Construa o termo de consentimento de um serviço fictício de ACT: o desenho informado, os limites conversados e as revisões por marco declarados. O termo deve poder ser compreendido pela pessoa antes da admissão.
+Construa o termo de consentimento de um serviço fictício de ACT. Redija o desenho informado do tratamento, os limites conversados com a pessoa e as revisões por marco previstas, em linguagem que a própria pessoa consiga compreender antes da admissão ao serviço desenhado para o exercício.
 
-Desenhe depois o mapa de fronteiras de um caso hipotético: o escopo positivo, os quadros de formação especializada e as articulações médicas correspondentes. A atividade constrói o termo de consentimento de um serviço fictício de ACT. O desenho informado é redigido na primeira parte do termo construído.
+O termo deve poder ser compreendido pela pessoa antes da admissão — teste cada cláusula perguntando se um leigo a entenderia sem ajuda. Evite juridiquês e promessas de resultado: o documento informa o desenho, os limites e as revisões, e protege os dois lados do contrato de cuidado.
 
-Os limites conversados são declarados na mesma redação do termo fictício. As revisões por marco são situadas ao longo do termo desenhado aplicado. O termo deve poder ser compreendido pela pessoa antes da admissão desenhada. Depois o mapa de fronteiras recebe um caso hipotético completo desenhado.
+Desenhe depois o mapa de fronteiras de um caso hipotético. Delimite o escopo positivo do trabalho, os quadros que exigem formação especializada correspondente e as articulações médicas necessárias ao caso, declarando onde o serviço atua, onde ele para e com quem ele se articula.
 
-O escopo positivo é nomeado no mapa do caso hipotético examinado inteiro. Os quadros de formação especializada são situados no mesmo mapa construído. As articulações médicas correspondentes são desenhadas entre os quadros nomeados. O mapa termina com os destinos nomeados no papel entregue desenhado.
+O mapa deve terminar com os destinos nomeados para o que excede o escopo. Antes de entregar, confira se cada fronteira desenhada tem um destino declarado — profissional, serviço ou rede — porque uma fronteira sem destino é apenas uma intenção, e não um plano de cuidado.
 
-Em seguida um caso fictício de fronteira recebe o encaminhamento completo. A conversa com a pessoa é desenhada na primeira parte do encaminhamento produzido. A transição comunicada é conferida na mesma produção aplicada ao caso inteiro. O encaminhamento termina como registro protegido no documento entregue ao fim.
+Em seguida, tome um caso fictício de fronteira de escopo e produza o seu encaminhamento completo. Desenhe a conversa com a pessoa sobre a transferência, a transição comunicada entre os profissionais e a confirmação da chegada ao destino, com os registros que protegem a continuidade do cuidado.
 
-O mapa deve terminar com os destinos nomeados. Em seguida, tome um caso fictício de fronteira de escopo e produza seu encaminhamento completo: a conversa com a pessoa, a transição comunicada e a confirmação da chegada. O encaminhamento deve terminar como registro protegido.`
+O encaminhamento deve terminar como registro protegido no documento do caso. Por último, redija um parágrafo curto sobre a responsabilidade como proteção de todos os envolvidos, declarando a moldura que você instalará primeiro em um serviço novo: onde o seu cuidado começa — e onde, declaradamente, ele termina?`
 ];

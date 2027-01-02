@@ -78,17 +78,17 @@ Para o aluno, a verificação final é a do movimento: diante da experiência do
 
 6. ATIVIDADE E LEITURA
 
-Mapeie os dois estados diante de uma experiência fictícia dolorosa: os sinais da resignação e da aceitação, com o comportamento seguinte de cada um. O mapa deve terminar indicando o estado presente do personagem. Desenhe depois o trabalho com uma resistência comum fictícia à palavra aceitação: a proteção que ela oferece, a sua nomeação e o manejo dialético correspondente.
+Mapeie os dois estados diante de uma experiência fictícia dolorosa. Declare os sinais da resignação — a desistência disfarçada de aceitação — e os sinais da aceitação genuína, com o comportamento seguinte que cada estado produz na vida do personagem construído para o exercício.
 
-A atividade mapeia os dois estados diante de uma experiência fictícia dolorosa. Os sinais da resignação são nomeados na primeira parte do mapa desenhado. Os sinais da aceitação são nomeados na segunda parte do mesmo mapa. O comportamento seguinte de cada estado fecha o mapa construído aplicado.
+O mapa deve terminar indicando o estado presente do personagem no episódio narrado. Antes de entregar, confira se os sinais declarados são comportamentos observáveis em situação, e não adjetivos sobre o personagem: resignação e aceitação se distinguem pelo que a pessoa faz depois da dificuldade.
 
-O mapa termina indicando o estado presente do personagem fictício examinado. Depois o trabalho com uma resistência comum fictícia recebe o desenho completo. A proteção oferecida pela resistência é nomeada no desenho produzido inteiro. A sua nomeação é desenhada com o manejo dialético correspondente do caso.
+Desenhe depois o trabalho com uma resistência comum fictícia à palavra aceitação. Declare a proteção que essa palavra oferece à pessoa — o que ela teme perder ao aceitá-la —, nomeie essa proteção em linguagem dela e desenhe o manejo dialético correspondente, que valida a defesa antes de trabalhá-la.
 
-O desenho valida a defesa antes de trabalhar a confusão presente nela. Em seguida o plano de treino da disposição recebe um caso hipotético completo. Os três territórios são nomeados no plano do caso hipotético desenhado inteiro. A sensação, o pensamento e a emoção organizam a gradação dos exercícios aplicados.
+O desenho deve validar a defesa antes de trabalhar a confusão presente nela. Evite discutir a palavra em abstrato: o trabalho endereça a função que a recusa cumpre para aquela pessoa, no caso fictício desenhado para o treino da postura dialética com a resistência.
 
-O plano termina com o comportamento seguinte nomeado no papel entregue desenhado. A gradação dos exercícios aplicados é conferida contra a sensação, o pensamento e a emoção nomeados no plano do caso hipotético desenhado inteiro completo aqui formulado agora.
+Em seguida, monte o plano de treino da disposição de um caso hipotético nos três territórios: sensação, pensamento e emoção. Para cada território, desenhe a gradação dos exercícios de contato com a disposição correspondente e declare a verificação comportamental prevista ao final do treino.
 
-O desenho deve validar a defesa antes de trabalhar a confusão. Em seguida, monte o plano de treino da disposição de um caso hipotético nos três territórios: sensação, pensamento e emoção — com a gradação dos exercícios e a verificação comportamental. O plano deve terminar com o comportamento seguinte nomeado.`,
+O plano deve terminar com o comportamento seguinte nomeado, observável fora do treino. Por último, redija um parágrafo curto sobre a aceitação como estratégia ativa — e não como passividade —, declarando o movimento verificável que você treinará primeiro com um paciente resistente: o que muda, de fato, na primeira semana?`,
   `ABRANGÊNCIA EMOCIONAL
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -165,17 +165,17 @@ Para o aluno, a verificação final é a do mapa: a vida deste caso alargou nos 
 
 6. ATIVIDADE E LEITURA
 
-Mapeie a janela emocional de um caso fictício: as emoções acessíveis, as evadidas e a dose de contato inaugural correspondente. O mapa deve terminar com a expansão desenhada como programa. Desenhe depois os três formatos de contato de um plano hipotético: guiado, domiciliar e prolongado — com as emoções-contato e os registros de verificação.
+Mapeie a janela emocional de um caso fictício. Declare as emoções acessíveis à pessoa, as emoções sistematicamente evadidas e a dose de contato inaugural correspondente ao trabalho de expansão desenhado para o caso construído no exercício aplicado de leitura da janela afetiva.
 
-A atividade mapeia a janela emocional de um caso fictício desenhado completo. As emoções acessíveis são nomeadas na primeira parte do mapa construído. As emoções evadidas são nomeadas na segunda parte do mesmo mapa aplicado. A dose de contato inaugural correspondente fecha o mapa do caso fictício examinado.
+O mapa deve terminar com a expansão desenhada como programa, e não como desejo genérico de sentir mais. Antes de entregar, confira se a dose inaugural cabe na janela atual da pessoa: expansão se constrói por contato dosado, jamais por inundação deliberada do repertório afetivo.
 
-O mapa termina com a expansão desenhada como programa de treino completo. Depois os três formatos de contato recebem um plano hipotético completo desenhado. O guiado é nomeado no plano hipotético com a emoção-contato correspondente desenhada. O domiciliar é nomeado no mesmo plano com o registro de verificação aplicado.
+Desenhe depois os três formatos de contato de um plano hipotético: guiado em sessão, domiciliar entre sessões e prolongado em situação real. Para cada formato, declare as emoções-contato trabalhadas e os registros de verificação que mostrarão a janela se movendo ao longo das semanas de treino. Cada formato declarado no desenho precisa do seu registro correspondente previsto ao lado, porque programa de contato sem registro vira uma sequência de intenções que ninguém consegue reler nas semanas seguintes do treino.
 
-O prolongado fecha o desenho com a travessia completa registrada no plano inteiro. O desenho demonstra a capacidade instalada fora da sessão no caso hipotético desenhado. Em seguida uma semana fictícia de treino recebe a leitura completa produzida inteira.
+O desenho deve demonstrar a capacidade fora da sessão, com transferência para a vida da pessoa. Declare onde cada formato será registrado e relido: sem registro do contato domiciliar e prolongado, o programa vira uma sequência de intenções, e não um treino verificável de abrangência afetiva.
 
-Os contatos completados são nomeados na leitura da semana fictícia examinada desenhada. A janela remapada é conferida na mesma leitura aplicada ao treino semanal completo. A leitura termina como decisão registrada no papel entregue ao fim da atividade.
+Em seguida, tome uma semana fictícia de treino de abrangência e produza a sua leitura. Nomeie os contatos completados, remappeie a janela ao final da semana e declare o ajuste de dose que os dados da semana sustentam para a semana seguinte do plano hipotético trabalhado. O remap ao final da semana deve ser desenhado sobre a janela inicial declarada no mapa, para que a expansão apareça como movimento medido entre dois retratos, e não como impressão solta sobre o sentir da pessoa.
 
-O desenho deve demonstrar a capacidade fora da sessão. Em seguida tome uma semana fictícia de treino de abrangência e produza sua leitura: os contatos completados, a janela remapada e o ajuste de dose que os dados sustentam. A leitura deve terminar como decisão registrada.`,
+A leitura deve terminar como decisão registrada, e não como impressão solta. Por último, redija um parágrafo curto sobre o paradoxo da abertura — sentir mais para sofrer menos —, declarando a emoção-contato que você escolherá primeiro: qual emoção evadida abre a expansão desta janela?`,
   `ABERTURA A SENSAÇÕES E PENSAMENTOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -252,17 +252,17 @@ Para o aluno, a verificação final é a da relação: diante do conteúdo inter
 
 6. ATIVIDADE E LEITURA
 
-Construa o mapa de posturas de abertura de um caso fictício diante de um desconforto concreto: o corpo, a mente e a ação declarados, com os exercícios de entrada de cada uma. O mapa deve poder ser acionado no momento do contato.
+Construa o mapa de posturas de abertura de um caso fictício diante de um desconforto concreto. Declare o corpo, a mente e a ação antes do contato e o exercício de entrada correspondente a cada postura, de modo que o mapa possa ser acionado por completo no momento do contato real.
 
-Desenhe depois o programa de contato nos três formatos de um caso hipotético: breve, sustentado e em ação — com os desconfortos-contato e a gradação das doses. A atividade constrói o mapa de posturas de abertura de um caso fictício diante de um desconforto concreto. O corpo é declarado na primeira parte do mapa construído aplicado.
+O mapa deve poder ser acionado no momento do contato, sem consulta demorada a anotações. Antes de entregar, teste cada postura perguntando se a pessoa conseguiria executá-la sozinha, sob desconforto: o que não cabe em segundos de prática não pertence ao mapa de abertura desenhado.
 
-A mente é declarada na segunda parte do mesmo mapa desenhado completo. A ação é declarada fechando o mapa do desconforto concreto examinado inteiro. Os exercícios correspondentes são instalados entre as três posturas declaradas no mapa. O mapa deve poder ser acionado no momento do contato com o desconforto registrado. Depois o programa de contato recebe um caso hipotético completo nos três formatos.
+Desenhe depois o programa de contato nos três formatos de um caso hipotético: breve, sustentado e em ação. Para cada formato, declare os desconfortos-contato escolhidos e a gradação das doses ao longo das semanas, do contato mais tolerável ao mais exigente do programa construído. A gradação das doses precisa ter o critério de subida escrito ao lado de cada formato, para que a decisão de avançar dependa do desempenho registrado no contato anterior, e não da ansiedade do terapeuta em progredir.
 
-O breve é nomeado no programa hipotético com o desconforto-contato correspondente desenhado. O sustentado é nomeado no mesmo programa com a gradação das doses aplicada inteira. O em ação fecha o desenho com a transferência para a vida registrada no programa completo. O programa deve demonstrar a construção por degraus no papel entregue desenhado.
+O programa deve demonstrar a construção por degraus, com cada formato preparando o seguinte. Declare os critérios para subir de dose — permanência presente no desconforto, sem fuga nem liquefação — e os sinais de que o formato atual ainda precisa ser consolidado antes do avanço.
 
-Em seguida um medo associado fictício recebe o manejo completo produzido inteiro. A forma do medo é nomeada no manejo do medo associado fictício examinado desenhado. O manejo correspondente é instalado na mesma produção aplicada ao medo nomeado completo. A verificação é conferida fechando o manejo desenhado ao fim da atividade inteira.
+Em seguida, tome um medo associado fictício à abertura e produza o seu manejo completo. Nomeie a forma do medo, desenhe o manejo correspondente dentro do programa de contato e declare a verificação do contato executado, com o registro do que a pessoa fez durante o desconforto temido. O registro de verificação ao final do manejo deve descrever o que a pessoa efetivamente fez durante o desconforto temido, com os gestos observáveis da permanência, e não apenas a intensidade relatada do medo associado ao contato.
 
-O manejo termina como próximo exercício desenhado no papel entregue ao final. O programa deve demonstrar a construção por degraus. Em seguida, tome um medo associado fictício à abertura e produza seu manejo completo: a forma do medo nomeada, o manejo correspondente e a verificação do contato executado. O manejo deve terminar como próximo exercício desenhado.`,
+O manejo deve terminar como próximo exercício desenhado no papel, pronto para a sessão seguinte. Por último, redija um parágrafo curto sobre a abertura como habilidade treinável, declarando a postura que você instalará primeiro com um paciente que combate cada desconforto: por onde o contato começa?`,
   `PRÁTICAS DE ACEITAÇÃO
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -339,17 +339,17 @@ Para o aluno, a verificação final é a da cadeia: as práticas deste caso est�
 
 6. ATIVIDADE E LEITURA
 
-Construa o repertório de práticas de um caso fictício nas três famílias: os itens respiratórios, de imagem e comportamentais declarados e personalizados. O repertório deve poder ser ensaiado antes de ir para casa. Desenhe depois a matriz de critérios de escolha de um plano hipotético: a dose, o contexto e a adesão avaliados para três situações concretas.
+Construa o repertório de práticas de um caso fictício nas três famílias: itens respiratórios, itens de imagem e itens comportamentais, todos declarados e personalizados para a pessoa do caso. O repertório precisa caber na rotina real dela — ensaiável antes de ir para casa, e não apenas em sessão.
 
-A atividade constrói o repertório de práticas de um caso fictício nas três famílias desenhadas. Os itens respiratórios são declarados na primeira família do repertório construído completo. Os itens de imagem são declarados na segunda família do mesmo repertório aplicado inteiro. Os itens comportamentais fecham a terceira família personalizada no repertório fictício examinado.
+O repertório deve poder ser ensaiado antes de ir para casa com a pessoa treinada. Antes de entregar, confira se cada item das três famílias tem instrução executável em menos de dois minutos: prática de abertura que depende de condições ideais não sobrevive à semana real do paciente.
 
-O repertório deve poder ser ensaiado antes de ir para casa com a pessoa treinada desenhada. Depois a matriz de critérios recebe um plano hipotético completo desenhado para escolha das práticas. A dose é avaliada na matriz do plano hipotético para três situações concretas nomeadas.
+Desenhe depois a matriz de critérios de escolha de um plano hipotético. Para três situações concretas da pessoa, avalie a dose, o contexto e a adesão provável de cada prática candidata e justifique, item a item, quais práticas entram no plano e quais ficam para outra fase do treino. A matriz deve registrar também o que ficou de fora do plano inicial e por qual critério cada prática foi adiada, para que a escolha feita possa ser revista quando dose, contexto ou adesão mudarem no caso.
 
-O contexto é avaliado na mesma matriz entre as três situações desenhadas do plano completo. A adesão é avaliada fechando a matriz com a viabilidade registrada das escolhas aplicadas. A matriz termina com as práticas escolhidas justificadas no papel entregue desenhado completo.
+A matriz deve terminar com as práticas escolhidas justificadas no papel. A justificativa precisa nascer dos três critérios declarados — dose cabível, contexto favorável e adesão esperada —, e não da preferência do terapeuta: a matriz torna a escolha auditável por quem lê o plano depois.
 
-Em seguida uma rotina fictícia recebe a integração completa produzida na atividade desenhada inteira. As âncoras temporais são instaladas na rotina fictícia examinada com os momentos estáveis nomeados. A progressão é desenhada entre as âncoras da mesma rotina fictícia aplicada completa. Os registros de verificação são conferidos fechando a integração produzida ao fim da atividade.
+Em seguida, tome uma rotina fictícia e produza a sua integração completa. Instale as âncoras temporais das práticas nos momentos estáveis do dia, desenhe a progressão das semanas e declare os registros de verificação que mostrarão a abertura sendo sustentada pelo cotidiano da pessoa. As âncoras temporais instaladas na rotina precisam funcionar nos dias ruins declarados no plano, e não apenas nos dias ideais, porque é na semana difícil que a prática sustentada prova valer mais do que a intenção inicial.
 
-A integração demonstra o cotidiano sustentando a abertura na rotina fictícia desenhada entregue. A matriz deve terminar com as práticas escolhidas justificadas. Em seguida, tome uma rotina fictícia e produza sua integração completa: as âncoras temporais instaladas, a progressão desenhada e os registros de verificação previstos. A integração deve demonstrar o cotidiano sustentando a abertura.`,
+A integração deve demonstrar o cotidiano sustentando a abertura, e não a abertura competindo com o cotidiano. Por último, redija um parágrafo curto sobre a prática sustentada como mudança de relação, declarando a âncora que você instalará primeiro: em que momento estável do dia a sua prática vai morar?`,
   `ACEITAÇÃO EM CONTEXTOS CLÍNICOS
 Prof. William Ribeiro | WR-EDU® | Instituto de Desenvolvimento Humano
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -426,15 +426,15 @@ Para o aluno, a verificação final é a da precisão: a aplicação deste caso 
 
 6. ATIVIDADE E LEITURA
 
-Construa o mapa de aplicações por contexto de um caso fictício: a ansiedade, a dor, o luto ou a cronicidade declarados, com a postura, a dose e a verificação correspondentes. O mapa deve terminar com a estrutura do caso justificada.
+Construa o mapa de aplicações por contexto de um caso fictício. Escolha um contexto — ansiedade, dor, luto ou cronicidade — e declare a postura de abertura correspondente, a dose inicial e a verificação prevista, justificando a estrutura do caso desenhado para o exercício de aplicação contextual.
 
-Desenhe depois o desenho de cuidados de um caso grave hipotético: a moldura de segurança, a dosagem da abertura e a validação da história declaradas. A atividade constrói o mapa de aplicações por contexto de um caso fictício desenhado completo. Um contexto é declarado no mapa do caso fictício entre ansiedade, dor, luto ou cronicidade.
+O mapa deve terminar com a estrutura do caso justificada: por que esta postura, nesta dose, neste contexto. Antes de entregar, confira se ansiedade, dor, luto e cronicidade foram tratados como contextos distintos, e não como sinônimos intercambiáveis de sofrimento genérico na aplicação da aceitação.
 
-A postura correspondente é nomeada na primeira parte do mapa construído aplicado inteiro. A dose correspondente é desenhada na segunda parte do mesmo mapa do caso fictício examinado. A verificação correspondente fecha o mapa com a estrutura do caso justificada no papel entregue. O mapa termina com a estrutura do caso justificada na redação completa desenhada aqui.
+Desenhe depois o desenho de cuidados de um caso grave hipotético. Declare a moldura de segurança que governa o trabalho, a dosagem da abertura compatível com a janela estreita do caso e a validação da história da pessoa como primeira providência clínica do desenho construído. A dosagem inaugurada no desenho deve ser declarada em minutos e em frequência semanal escritos no papel, para que a prudência do caso grave não dependa da memória de quem executa o cuidado ao longo das semanas.
 
-Depois o desenho de cuidados recebe um caso grave hipotético completo desenhado para prudência aplicada. A moldura de segurança é nomeada no desenho do caso grave hipotético examinado inteiro desenhado. A dosagem da abertura é desenhada na mesma moldura com a janela estreita considerada completa. A validação da história é declarada fechando o desenho de cuidados do caso grave hipotético inteiro.
+O desenho deve demonstrar a prudência como projeto, e não como cautela improvisada. Cada decisão de dose precisa apontar para a moldura declarada: em contexto grave, a abertura se instala dentro dos limites de segurança, e um gesto fora deles é erro de desenho, e não ousadia técnica.
 
-O desenho demonstra a prudência como projeto no caso grave desenhado entregue completo aqui. Em seguida um plano clínico fictício recebe a integração completa produzida na atividade desenhada inteira. A regulação é articulada na primeira parte da integração do plano clínico fictício examinado completo. A rede é comunicada na segunda parte da mesma integração produzida aplicada ao plano fictício inteiro.
+Em seguida, tome um plano clínico fictício e produza a sua integração completa. Articule a regulação emocional ao trabalho de aceitação, comunique a rede envolvida no caso e sustente o hexágono inteiro sobre a postura de abertura, mostrando o processo funcionando em rede no plano desenhado. A comunicação com a rede envolvida deve deixar registrado quem faz o quê em cada etapa do plano integrado, porque abertura sustentada em caso grave não se sustenta sobre boa vontade não declarada dos parceiros envolvidos.
 
-O hexágono é sustentado fechando a integração com o processo em rede demonstrado no papel entregue. O desenho deve demonstrar a prudência como projeto. Em seguida, tome um plano clínico fictício e produza sua integração completa: a regulação articulada, a rede comunicada e o hexágono sustentado pela aceitação. A integração deve mostrar o processo em rede.`
+A integração deve mostrar o processo em rede, com cada parceiro em seu território. Por último, redija um parágrafo curto sobre a aceitação como técnica precisa — nunca como passividade —, declarando a fronteira que você recusará ultrapassar com um paciente: onde a abertura para, por prudência?`
 ];
