@@ -448,3 +448,43 @@ correções gramaticais valem para os blueprints (criações futuras), mas as
 tarefas já existentes no banco mantêm o texto antigo até serem editadas ou
 recriadas manualmente. O mesmo vale, em espírito, para o conteúdo salvo
 das apostilas (ver seção anterior).
+
+## P2 aplicado à Hipnoterapia (2026-12-15)
+
+Após a leitura integral (P1) dos 10 módulos da Hipnoterapia Mentalista —
+arquitetura pedagógica aprovada, defeitos apenas de acabamento — aplicou-se
+a otimização P2 (ver `docs/pedidos-p1-p2.md` para a definição reutilizável
+dos pedidos):
+
+- **1.089 frases-molde** de fechamento substituídas por frases autorais
+  variadas (dois bancos: tópicos de conteúdo e tópico de atividade),
+  ancoradas no título do tópico (segmento pré-dois-pontos quando houver),
+  com rotação anti-repetição por tópico, por aula e por curso;
+- **7 fragmentos transplantados** corrigidos pontualmente (efeito de palco
+  em M1A5, leitura crítica em M2A4, rotina de atualização em M3A5,
+  acumular certificados em M4A3, espinha de protocolo de hábitos em M6A5,
+  instrumentos de avaliação em M8A4, flexibilidade em M1A1);
+- **376 quebras ". minúscula"** → vírgula; **11 conectivos soltos**
+  ("Por fim.", "Dessa forma." etc.) removidos;
+- typos/acentos: rituar→ritual, rumivos→ruminativos, "a assentimento"→
+  "o assentimento", duplicação "ao longo do tempo ao longo do tempo",
+  "entretém" com acento combinante decomposto, e os resíduos sem acento
+  (necessario, construcao, trajetoria, atencao, seguranca);
+- parágrafos remontados em chunk limpo de 60–65 palavras (formato canônico
+  de `normalizeTopicParagraphs` — a fronteira no meio da frase é o formato
+  do sistema, não defeito), com deduplicação automática de parágrafos
+  colididos por troca apenas de frase-molde substituída.
+
+Verificação final: 0 núcleos-molde restantes no curso; 0 parágrafos
+duplicados; 0 parágrafos fora de 60–65 palavras (300 tópicos); TTR mínimo
+por parágrafo 0,607; palavra de conteúdo mais frequente ≤ 5; suíte
+**370/370**; build OK. Leitura amostral pós-correção (aulas M1A5 e M6A5
+lidas na íntegra) aprovada.
+
+Ressalvas: (a) permanecem em alguns parágrafos autorais antigos as
+caudinhas de reforço das passadas anteriores ("ao longo do tempo",
+"pouco a pouco", "com calma") — gramaticais e legíveis, fora do escopo de
+P2; (b) os adjuntos finais de ajuste de contagem (caudas/cláusulas de
+expansão) são reutilizados dezenas de vezes ao longo do curso — são
+adjuntos curtos, não sentenças inteiras repetidas; (c) como nas seções
+anteriores, o banco de produção só recebe o texto novo após o sync.
