@@ -46,7 +46,7 @@ A segunda resistência é o medo da perda da luta interna. Se eu aceitar, a inju
 
 As resistências trabalham-se com a postura dialética desenhada sempre. A validação completa da proteção que a resistência oferece primeiro. O zelo pela justiça é validado antes do manejo desenhado depois. Note que as resistências são trabalhadas com a postura dialética: validação completa da proteção que a resistência oferece — o zelo pela justiça, pela dignidade, pela cura — seguida do trabalho ativo sobre a confusão.
 
-A resistência não é defeito: é a defesa tentando proteger algo valioso com o instrumento errado. Para o aluno, o desenho declara as resistências deste caso e os manejos correspondentes — sem a guerra contra a defesa. Por fim, as resistências ensinam que recusar a aceitação protege alguma coisa: nomear a proteção — e trocar o instrumento — é o trabalho.
+A resistência não deve ser lida como defeito: ela é a defesa tentando proteger algo valioso com o instrumento inadequado ao momento presente. Para o aluno, o desenho declara as resistências manifestadas neste caso concreto e os manejos correspondentes a cada uma — removendo a tentação da guerra contra a própria defesa do paciente. Por fim, as resistências ensinam uma leitura precisa: recusar a aceitação protege sempre alguma coisa ameaçada, e nomear essa proteção, trocando o instrumento de defesa, é exatamente o trabalho clínico.
 
 4. DISPOSIÇÃO TREINADA
 

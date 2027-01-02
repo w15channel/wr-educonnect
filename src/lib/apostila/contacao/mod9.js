@@ -224,7 +224,7 @@ Por fim, a comunicação honesta fecha o arco leitura-afirmação: quem lê crit
 
 4. SINAIS DE FRAQUEZA METODOLÓGICA
 
-Sinais de fraqueza metodológica são os indicadores que este tópico cataloga para reconhecimento à primeira leitura, porque a literatura aplicada está cheia deles — publicados com a aparência completa da ciência.
+Sinais de fraqueza metodológica são os indicadores que este tópico cataloga para reconhecimento na primeira leitura atenta, porque a literatura aplicada contemporânea está repleta deles — estudos publicados sob a aparência completa e polida da ciência rigorosa.
 
 Os sinais são conhecidos: amostras pequenas apresentadas como conclusivas; ausência de grupo de comparação em afirmações de eficácia; a mediação não descrita, de modo que o estudo não pode ser replicado nem comparado; seguimento ausente em afirmações de durabilidade; conclusões que excedem os dados em entusiasmo; e a confusão entre "intervenção com leitura" e biblioterapia protocolada, que infla o arquivo do campo com estudos de outra coisa. Note que os sinais não condenam o estudo à inutilidade: um estudo fraco, usado como hipótese geradora e citado como tal, é uma peça legítima.
 

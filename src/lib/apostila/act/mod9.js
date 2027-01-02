@@ -103,7 +103,7 @@ Os desenhos são o primeiro elemento: o tipo de estudo — o ensaio randomizado,
 
 As comparações são o terceiro: contra o que o tratamento foi medido — o tratamento usual, a lista de espera, a terapia especializada — a referência do tamanho do efeito. E os vieses são o quarto: os riscos de distorção declarados e não declarados — a seleção a publicação, a condução — a crítica que protege a conclusão.
 
-Note que os quatro elementos formam o interrogatório completo do estudo: a leitura crítica é a entrevista que o profissional faz com a literatura — com as mesmas perguntas que a avaliação faz com o paciente.
+Note que os quatro elementos enumerados compõem o interrogatório inteiro do estudo analisado: a leitura crítica funciona como a entrevista que o profissional conduz com a literatura científica — servindo-se das mesmas perguntas investigativas que a avaliação dirige ao paciente em atendimento.
 
 Para o aluno, a pergunta inaugural diante do estudo é a do protocolo: os quatro elementos foram interrogados — desenho, medida, comparação e viés — antes de qualquer conclusão? Por fim, a leitura crítica ensina que estudos se interrogam: desenho, medida, comparação e viés — a competência é o protocolo aplicado à literatura.
 
@@ -362,11 +362,11 @@ As aulas seguintes desenham a avaliação que verifica e o ajuste que corrige o 
 
 O cuidado é a sua execução na relação concreta: a validação presente, a síntese dialética sustentada, o tom que a pessoa necessita para permanecer no tratamento. Os resultados são o produto verificado: os comportamentos cedendo, a vida retomada, a recuperação sustentada pelos recursos próprios.
 
-A cadeia método–cuidado–resultado é a definição das boas práticas. Note que a cadeia tem a sua direção obrigatória: o método sem cuidado é técnica fria — a fidelidade sem a aliança abandona o paciente pelo caminho.
+A cadeia método, cuidado e resultado define as boas práticas deste sistema inteiro. Note que essa cadeia possui direção obrigatória, jamais invertível: o método executado sem cuidado degenera em técnica fria, e a fidelidade sem aliança abandona o paciente exatamente pelo caminho.
 
 O cuidado sem método é boa intenção — a relação sem o sistema não produz os resultados que a evidência promete. As boas práticas são os dois, juntos, com a ética como moldura.
 
-Para o aluno, a pergunta inaugural diante da própria prática é a da cadeia: o método está presente, o cuidado está presente e os resultados estão verificados — os três elos? Por fim, as boas práticas ensinam que método vira cuidado na relação: o sistema executado com validação — e o cuidado verificado em resultados.
+Para o aluno, a pergunta inaugural diante da própria prática é a da cadeia completa: o método comparece, o cuidado comparece e os resultados foram verificados — os três elos estão presentes e articulados? Por fim, as boas práticas ensinam que o método se converte em cuidado dentro da relação terapêutica: o sistema executado com validação contínua, e o cuidado confirmado nos resultados alcançados.
 
 2. CONDUTAS RECOMENDADAS
 

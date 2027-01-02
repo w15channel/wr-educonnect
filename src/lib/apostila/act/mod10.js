@@ -14,9 +14,9 @@ Essa é a tríade inaugural do texto-base, e seus três verbos formam o arco com
 
 Planejar é o segundo: o tratamento desenhado sobre a avaliação — os alvos de processo, as técnicas escolhidas, os ritmos e os marcos declarados. Conduzir é o terceiro: o caso acompanhado no tempo — as intervenções executadas, os marcos lidos, os ajustes decididos, a alta desenhada. Os três verbos juntos são o caso como o curso inteiro em miniatura.
 
-Note que o estudo de caso é a pedagogia do método: o conceito aprendido no módulo se verifica no caso; a habilidade aprendida no grupo se testa no caso. O caso é a sala onde todas as aulas se encontram — a integração antes da integração final do curso.
+Note que o estudo de caso funciona como a pedagogia do método inteiro: o conceito aprendido em cada módulo se verifica concretamente no caso apresentado; a habilidade treinada em grupo se testa sobre o mesmo caso. O caso é a sala de aula onde todas as lições do curso se encontram — a integração ensaiada antes da integração final e definitiva do curso.
 
-Para o aluno, a pergunta inaugural diante do caso-tipo é a do arco completo: avaliar, planejar e conduzir estão desenhados — com os instrumentos de cada verbo nomeados? Por fim, os estudos de caso ensinam que formar é integrar no caso: avaliar, planejar e conduzir — o arco completo é o método em movimento.
+Para o aluno, a pergunta inaugural diante do caso-tipo é a do arco completo do método: avaliar, planejar e conduzir foram desenhados passo a passo — com os instrumentos correspondentes a cada verbo devidamente nomeados? Por fim, os estudos de caso ensinam que formar um profissional é ensinar a integrar no caso concreto: avaliar, planejar e conduzir compõem o arco completo, e esse arco é o próprio método em movimento contínuo.
 
 Investir tempo em Avaliar, planejar e conduzir com método de forma consistente o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
@@ -109,7 +109,7 @@ Para o aluno, a pergunta inaugural diante da própria prática é a da calibraç
 
 2. FORMATOS DE SUPERVISÃO
 
-A aula apresenta formatos de supervisão, e este tópico os desenha nas variantes que a carreira e o serviço dispõem. A supervisão individual é o formato inaugural: o encontro regular com o supervisor — a sessão do terapeuta lida, as cadeias revisadas, as decisões examinadas — a recalibração caso a caso. A supervisão de grupo é o segundo formato: o grupo de profissionais com os casos trazidos em rodízio — a aprendizagem multiplicada pela variedade dos casos dos colegas.
+A aula apresenta os formatos de supervisão, e este tópico os desenha nas variantes disponíveis à carreira e ao serviço de saúde. A supervisão individual é o formato inaugural: o encontro regular com o supervisor — a sessão do terapeuta relida por ele, as cadeias revisadas em conjunto, as decisões examinadas com vagar — promovendo a recalibração caso a caso do julgamento. A supervisão de grupo é o segundo formato: o grupo de profissionais trazendo os casos em rodízio — a aprendizagem multiplicada pela variedade dos casos apresentados pelos colegas.
 
 E a supervisão de equipe é o terceiro: o serviço inteiro supervisionado — a consulta de casos com o olhar externo sobre o sistema. A supervisão de grupo é o segundo formato de supervisão desenhado completo no tópico completo aqui formulado agora completo aqui formulado inteiro. O grupo de profissionais traz os casos em rodízio com a aprendizagem multiplicada pela variedade dos casos desenhada completa no tópico completo formulado.
 
@@ -188,9 +188,9 @@ Limites conhecidos e respeitados praticam com segurança — e segurança é o c
 
 A segurança tem os seus destinatários nomeados: a pessoa em tratamento — o consentimento informado, o sigilo, os limites declarados —; a equipe — a consulta, a supervisão a documentação que protege o processo —; e o profissional — o escopo conhecido, os limites sustentados, a responsabilidade partilhada com a rede.
 
-Cada destinatário corresponde a uma forma da proteção: a informação, o registro e a moldura institucional. Note que a proteção é o compromisso primário exatamente porque o cuidado grave opera sobre pessoas vulneráveis: a desregulação que traz o paciente ao tratamento é a mesma que torna a proteção indispensável.
+Cada destinatário corresponde a uma forma específica da proteção devida: a informação prestada, o registro guardado e a moldura institucional que sustenta ambos. Note que a proteção ocupa o lugar de compromisso primário exatamente porque o cuidado grave incide sobre pessoas vulneráveis: a desregulação que conduz o paciente ao tratamento é a mesma condição que torna essa proteção indispensável.
 
-A ética é proporcional à vulnerabilidade — quanto mais grave o cuidado, mais densa a moldura. Para o aluno, a pergunta inaugural diante do caso é a da proteção: todos os envolvidos estão protegidos — com o consentimento, o sigilo e os limites declarados?
+A ética é proporcional à vulnerabilidade do cuidado prestado — quanto mais grave a situação clínica, mais densa precisa ser a moldura que a envolve. Para o aluno, a pergunta inaugural diante do caso é a da proteção integral: todos os envolvidos estão devidamente protegidos — com o consentimento informado, o sigilo profissional e os limites de atuação declarados e respeitados?
 
 Por fim, a ética ensina que proteger é o fundamento: pessoa, equipe e profissional — a segurança é o compromisso primário do cuidado. Investir tempo em Segurança é o compromisso primário ao longo do tempo o aluno amplia seu repertório de leitura da realidade clínica e passa a reconhecer com mais clareza padrões, riscos e oportunidades de intervenção em cada encontro realizado.
 
